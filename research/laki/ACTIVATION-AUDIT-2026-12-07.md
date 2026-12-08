@@ -6042,3 +6042,43 @@ The verbal-particle article gives time-aligned examples from Darb-e Gonbad recor
 ### Research status
 
 This section corrects a potential source-provenance confusion: laki_conv_1 is Sarmāje-Hosseinkhāni, not Kākāvandi. The Kākāvandi Darb-e Gonbad material is a separate oral corpus. The article provides timestamps for selected examples, but no claim is made here that the underlying recordings have been downloaded, listened to, or aligned. Audio access and rights must be verified before an audio annotation project begins.
+
+
+## 46. Verified audio-access boundary: Harsini dataset versus Kākāvandi field recordings
+
+### 1. Harsini audio is openly deposited as a separate dataset
+
+The University of Bamberg FD-Repo record for “The Laki variety of Harsin” is explicitly marked **Dataset Open**. It contains seven Harsini texts recorded in Harsin between 10 January and 27 February 2014, with:
+- laki-harsin_all-texts.pdf (1.4 MB), the transcribed texts;
+- laki-harsin_audio-files.zip (514.0 MB), the WAV recordings;
+- laki-harsin_corpus-overview.pdf (132.2 kB), the overview.
+
+The repository page exposes a direct “Download” link for the ZIP and gives its MD5 checksum as 04e40f0909c669c787340b944cc41f5c. This is a verified public deposit for Harsini, not for Kākāvandi. The corpus is citable as Belelli, Sara (2021), *The Laki variety of Harsin: Corpus and sound files*, University of Bamberg, DOI 10.48564/unibafd-53x0k-zxv69.
+
+### 2. Kākāvandi Darb-e Gonbad: what the publication verifies
+
+Belelli (2020), “Una leggenda in laki da Darb-e Gonbad,” states in footnote 1 that the published text was selected from a corpus collected during linguistic fieldwork in winter 2013–2014. The informant is identified as Seyyede Valiye Musavi, a native Laki speaker of the Kākāvandi community; the recording was made in Kermānšāh, where the family had been living.
+
+The article's abstract and introduction establish that the text is Kākāvandi Laki and that it concerns the shrine of Šāhzāde Mohammad at Darb-e Gonbad. The publication provides a transcription and linguistic commentary. The accessible article page examined for this audit does not itself expose a direct downloadable WAV object or a public dataset record for this particular legend.
+
+### 3. Do not infer access from citations or timestamps
+
+Belelli (2022) gives time-coded examples from the Kākāvandi oral corpus, and cites the 2020 Darb-e Gonbad publication. A timestamp in a scholarly article proves that the author analyzed a recording; it does not prove that the corresponding raw audio file is publicly downloadable now. Likewise, the open Harsini WAV deposit cannot be substituted for a Kākāvandi recording simply because both were collected in the same broad fieldwork period.
+
+### 4. Practical audio workflow
+
+- Use the Bamberg FD-Repo deposit for Harsini-only audio verification and phonetic comparison.
+- Use the published Darb-e Gonbad transcription as a citable text source for Kākāvandi until the exact audio object and its metadata are independently located.
+- For Kākāvandi particle claims, preserve Belelli's time-coded citations but mark direct audio re-listening as pending.
+- Do not copy or redistribute deposited audio until the applicable rights and reuse terms are checked.
+- Keep variety, speaker, recording date/location, source citation, file identity, timestamp, and annotation confidence in separate metadata fields.
+
+### Sources
+
+- University of Bamberg FD-Repo, “The Laki variety of Harsin,” dataset page, file inventory and checksums: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- Belelli, Sara (2020), “Una leggenda in laki da Darb-e Gonbad (Lorestan, Iran),” *Annali, Sezione orientale* 80(1–2), 80–109, DOI 10.1163/24685631-12340094. Author post-print: https://unora.unior.it/retrieve/dfd1bedd-7165-d55a-e053-3705fe0af723/Una%20leggenda%20in%20Laki_%28post-print%29_Sara%20Belelli.pdf
+- Belelli, Sara (2022), “Laki Verbal Particles,” §1.2 and examples in §§2.1–2.4: https://dspace.unitus.it/server/api/core/bitstreams/e8569806-bf1c-46d6-b685-503ee26f1bd5/content
+
+### Research status
+
+The Harsini audio dataset and its downloadable WAV archive are verified. The published Kākāvandi Darb-e Gonbad text and recording circumstances are verified, but a direct public WAV download for the exact Kākāvandi recording has not been located in the examined records. No audio has been downloaded, played, or aligned in this step.
