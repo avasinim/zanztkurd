@@ -2342,3 +2342,39 @@ These are the author's Harsini forms and glosses. Preserve the source transcript
 - Rasekh-Mahand, “The Laki of the Ahl-e Haqq community in Češin,” comparative discussion of Harsini and Kakavandi: https://uplopen.com/chapters/5960
 - Taghipour & Kahnemuyipour, “Agreement with Deficient Pronouns in Laki”: https://www.lingref.com/cpp/wccfl/38/paper3586.pdf
 - Mohammadirad (2020), *Laki Verbal Morphosyntax*: https://www.kurdipedia.org/files/books/2024/607385.PDF
+
+
+## 2026-12-08 — Harsini verbal negation and personal endings
+
+Primary source: Belelli (2021), §§3.13.4–3.13.5, pp. 159–161, with cross-reference to §2.5.1 for morphophonological alternations.
+
+### Negative prefixes
+
+Harsini uses two negative prefixes in the documented verbal system:
+
+- **ni-** combines with modal **ma-** to negate Present Indicative and Imperfect forms. Source examples: **ni-ma-ka-m** ‘I do not do’; **ni-ma-kird-im** ‘I was not doing / I did not do’.
+- **na-** negates the other tenses and moods; it excludes modal **bi-** when that prefix would otherwise occur.
+- Prefixation can trigger stem-initial changes, especially with stems beginning /b, d, h, w, y/. The surface form may not transparently preserve the unprefixed stem.
+- The book reports no attestation of **ma-** as a Prohibitive negator in its available Harsini material, a strategy found in some neighboring varieties. This absence is not proof that the form is impossible in Harsini.
+
+### Personal endings and alignment
+
+Belelli describes Harsini as having straightforward neutral alignment throughout its verbal system, with no tense/transitivity split of the type reported for some other Laki varieties. Personal endings mark person/number on finite verbs. Do not import Kakavandi/Aleshtari A-argument clitic alignment into Harsini.
+
+### Stem alternations are part of the paradigm
+
+The author emphasizes that modal and negative prefixes can change the initial consonant of a stem and may cause secondary vowel/glide coalescence. Stems beginning /b/ or /d/ can undergo lenition; initial /v/ may become /w/; initial /h/ may delete. Therefore, a learner-facing paradigm must show both the unprefixed stem and the attested prefixed surface forms, rather than mechanically concatenating morphemes.
+
+### Teaching cautions
+
+1. Teach **ni-** and **na-** as distinct negative strategies with their documented tense/mood distributions.
+2. Do not claim that **ma-** is the established Harsini Prohibitive marker; the corpus evidence is explicitly inconclusive.
+3. Teach morphophonological alternations alongside the prefixes; do not treat them as spelling irregularities.
+4. Keep Harsini neutral alignment distinct from past-transitive A-clitic alignment described for Kakavandi/Aleshtari.
+5. The detailed personal-ending paradigm should be transcribed directly from Belelli's Table 9 before learner-facing publication; do not reconstruct any unclear cell from memory or secondary summaries.
+
+### Sources checked
+
+- Belelli (2021), §§3.13.4–3.13.5, open monograph: https://unora.unior.it/handle/11574/204065
+- PDF section with negative prefixes and personal endings: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=180
+- Harsini monograph repository record and licence: https://fis.uni-bamberg.de/handle/uniba/51703
