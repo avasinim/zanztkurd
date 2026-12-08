@@ -5432,3 +5432,46 @@ For lexicographic work, this means:
 ### Research status
 
 This section adds a source-grounded framework for reading Harsini lexical evidence and for recording dialect labels, corpus provenance and loanword uncertainty. It does not yet provide a complete comparative glossary, nor does it establish a complete inventory of loanword strata for Laki. Those require direct examination of Chapter 7's glossary and additional independent dialect dictionaries and corpora.
+
+
+## 34. Harsini adjective comparison: comparative formation and standards
+
+### 1. Comparative suffixes
+
+Belelli (2021), §3.2.1, p.91, describes the Harsini comparative as formed by adding the stressed suffix **-tir** to an adjective. The study also confirms Fattah's (2000:271–343) report of an allomorph **-tirik** in the Harsin region, with evidence from the DoBeS corpus. The existence of both forms should be recorded, but the evidence cited here does not justify treating them as freely interchangeable in every phonological or grammatical environment.
+
+### 2. Degree modifiers
+
+A comparative adjective may be preceded by an adverbial degree qualifier, including:
+- **fira** ‘very’;
+- **xeylī** ‘very’;
+- **kamī** ‘a little’.
+
+The corpus example **kam-ī qöl-tirik=a** is translated by Belelli as ‘a bit coarser’. The example is especially useful because it shows a degree modifier preceding the comparative form.
+
+### 3. Marking the standard of comparison
+
+The standard of comparison is commonly introduced by the prepositions **va** or **až**, both of which can express ‘from’. The standard may occur before or after the comparative adjective. If no explicit standard is present, the comparative form can receive an intensive or attenuating interpretation rather than a fully explicit comparison between two entities.
+
+Belelli's example **wiž=ī badmaza-tir nīya** is translated ‘(The water) itself does not taste that bad’ (literally, ‘is not worse-tasting’). This illustrates that comparative morphology does not always require an overt second term.
+
+### 4. Dialectological significance and cautions
+
+The cited corpus passage includes a speaker's comment comparing the accent of Laki from Lorestān with Harsini. It reports a perception that the Lorestān accent sounds somewhat coarser, while also showing that the speaker distinguishes their own variety from that variety. This is metalinguistic evidence from a particular interaction, not an objective phonetic measurement and not a universal judgement about either variety.
+
+Course implications:
+1. Present **-tir** as the documented Harsini comparative suffix.
+2. Record **-tirik** as a regionally reported form confirmed by corpus evidence, while leaving its precise distribution open.
+3. Teach **va/až** as common introducers of the comparison standard, without assuming that every occurrence has only this function.
+4. Distinguish overt comparison from intensive or attenuating uses where the standard is omitted.
+5. Do not transfer the Harsini pattern to every Laki variety without independent evidence.
+6. Retain the source's Latin transcription; examples are not Avasin orthographic spellings.
+
+### Source
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.2.1 “Degrees of comparison”, p.91; DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+- Fattah (2000:271–343), as cited and discussed by Belelli for the regional **-tirik** form.
+
+### Research status
+
+This section documents Harsini comparative formation, degree modification and common marking of the comparison standard. It does not establish a full comparative paradigm across Laki dialects; further dialect-specific sources are needed.
