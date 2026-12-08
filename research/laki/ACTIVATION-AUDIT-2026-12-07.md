@@ -1460,3 +1460,33 @@ These inventories are not directly commensurable. Course 1 must not present one 
 Magiran record and abstract: https://www.magiran.com/paper/2292099/phonological-system-of-laki-dialect-in-kouhdasht-a-survey?lang=en
 
 Audit status: Kuhdasht abstract rechecked; full article remains inaccessible in this pass. No Avasin vowel graphemes approved.
+
+
+## 2026-12-07 — Further full-text verification: Nurabadi vowel Tables 7–10
+
+The author-uploaded full-text copy of Mirdehghan, Nuri & Hoseini Kargar (2015) was re-opened and its extracted text was checked directly around the later vowel comparison tables. This adds textual verification beyond Tables 3–6; it does **not** substitute for checking every IPA glyph against page images.
+
+### Tables 7–10: directly visible in the full-text extraction
+
+- **Table 7** presents an open-syllable comparison among /ɔ, ø, ɛ, ɑ/ and repeats the corresponding four-way set already used in Table 5 (e.g. /sɔ/, /sø/, /sɛ/, /sɑ/). The table and surrounding discussion treat these as vowel-quality contrasts. Because the table appears to reuse the Table 5 forms, do not count it as a new independent minimal-pair set.
+- **Table 8** presents a closed-syllable comparison among /u, a, ɑ/ with forms extracted as /qɑp/, /qap/ and /qup/. The source text extraction is imperfect; exact IPA glyphs and Persian gloss alignment need page-image verification before quoting.
+- **Table 9** contrasts /dɑː/ ‘mother’ with /dɑ/ ‘gave’, explicitly illustrating a long/short contrast in an open syllable.
+- **Table 10** contrasts /ʎɑːf/ ‘bed’ with /ʎɑf/ ‘flood’, illustrating a long/short contrast in a closed syllable.
+
+The article's discussion around Tables 9–10 explicitly says the long /ɑː/ differs from /ɑ/ by duration, and presents the two examples as evidence of distinctive vowel length. The source's exact vowel symbols are not consistently preserved by HTML/PDF text extraction, so these forms are normalized here only as a provisional readable representation of the contrast, not as a diplomatic transcription.
+
+### Evidence status correction
+
+- Tables 3–10 are now **textually inspected in the author-uploaded full-text copy**.
+- Tables 3–6 and 7–10 have not all been independently rechecked from clean page images in this pass. Some IPA glyphs and gloss alignments remain uncertain due to extraction corruption.
+- Therefore, the earlier statement that Tables 7–10 remain wholly unverified is superseded; they are text-inspected, while page-image verification remains incomplete.
+- This remains one Nurabadi-focused descriptive study. It does not settle the dialect's inventory for all speakers or all Laki varieties.
+
+### Teaching consequence
+
+The strongest teachable point from Tables 9–10 is not a particular Avasin spelling but the source's claim that vowel duration can distinguish lexical items in Nurabadi. A learner-facing unit should show the original source forms and glosses only after the two table images have been checked, and should keep the long/short contrast distinct from vowel-quality contrasts.
+
+### Source
+Mirdehghan, Mahinnaz, Mohammad Nuri & Niloufar Hoseini Kargar. 2015. “A Comparative Descriptive Analysis of Simple Vowels in Laki Nurabadi and Persian.” *Zabanshenakht* 5(10):147–166. Author-uploaded full-text copy (ResearchGate): https://www.researchgate.net/publication/388728773_A_Comparative_descriptive_analysis_of_simple_vowels_in_Laki_Nurabadi_and_Persian. Relevant extracted text: Tables 7–10 and accompanying discussion in the full text.
+
+Audit status: Tables 3–10 text-inspected; exact IPA glyphs/glosses and independent page-image verification remain open. No Avasin vowel graphemes approved.
