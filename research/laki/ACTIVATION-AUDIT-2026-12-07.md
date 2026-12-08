@@ -1204,3 +1204,31 @@ A second retrieval pass located the same 2015 Nurabadi article through the publi
 - ResearchGate author publication listing: https://www.researchgate.net/profile/Mahinnaz-Mirdehghan-Farashah
 
 Audit status remains: abstract cross-checked across multiple indexes; full text not obtained. No learner-facing chart or exercise authorized from this record alone.
+
+## 2026-12-07 — Course 1 orthography foundation: no established standard; distinguish scripts, transcription and Avasin proposal
+
+### Primary research source
+Ahmadi, Sina; Anastasopoulos, Antonios; Azin, Zahra; Belelli, Sara (2023), “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki,” EACL 2023 FieldMatters workshop, ACL Anthology paper 2023.fieldmatters-1, arXiv preprint 2304.01319.
+
+The paper explicitly states that Laki has no standard writing system or orthography. It notes that Persian script and Kurdish-adapted scripts are optional representational choices rather than conventionalized choices for Laki. The authors explain that, for their Harsin Laki corpus, they used a conventional transcription system grounded in Iranian linguistics; the corpus texts were manually transcribed, divided into annotation units and translated, with one text interlinearized. They state that the transcription can be transliterated because it is consistent.
+
+### Implications for Avasin Course 1
+1. The Avasin spelling framework must be introduced as a proposed educational orthography, not as an already accepted or community-wide Laki standard.
+2. Keep three layers distinct: (a) phonetic/phonological IPA; (b) a research transcription such as Belelli's Latin-based Harsini transcription; (c) Avasin's proposed learner-facing writing system. They serve different purposes and must not be silently converted into one another.
+3. Do not infer that a script is standardized merely because it is used in a particular book, online page, dictionary, or local publication. Record the actual source and dialect for each written sample.
+4. Orthographic design should be justified by the intended sound distinctions, readability, consistency, typing/search support, and the documented variation among Laki varieties. Any disputed grapheme mapping should be marked as a proposal or open decision.
+5. Preserve original source spelling and transcription alongside any Avasin rendering so later reviewers can reverse-check each form.
+
+### Further corroborating source
+Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon, introductory transcription notes and Table 2, explains the conventions used to transliterate Persian-script material and the author's Latin transcription conventions. The author explicitly notes that some arbitrary choices were necessary and may cause minor inconsistencies; source forms are normally retained as found, with limited normalization for cited Fattah examples. This is a researcher-specific transcription convention, not a community standard.
+
+### Important nuance / source limitation
+A newer 2025 ACL paper found in the search results includes a compact language profile claiming that Laki “employs the Kurdish Perso-Arabic script” and names the grapheme ۆ as characteristic. This broad statement does not demonstrate a universally accepted Laki orthography and appears in a general-purpose language appendix, whereas the Laki corpus paper is directly about orthographic practice and explicitly documents the absence of a standard. Treat the 2025 statement as a broad script-use description, not as evidence that Avasin should adopt a fixed script without dialect/community validation.
+
+Sources:
+- ACL Anthology full paper: https://aclanthology.org/2023.fieldmatters-1.pdf (especially printed pp.54–55; orthography discussion)
+- arXiv record: https://arxiv.org/abs/2304.01319
+- Belelli 2021 full book: https://doi.org/10.20378/irb-51703
+- 2025 ACL paper containing the broad script description: https://aclanthology.org/2025.acl-long.1451.pdf (appendix A.4; use cautiously as a secondary summary)
+
+Audit status: the absence of an established standard is directly supported by the 2023 corpus paper; the final Avasin grapheme inventory and mapping still require an explicit design decision and source-by-source testing.
