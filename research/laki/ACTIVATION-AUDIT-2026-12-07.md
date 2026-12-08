@@ -1565,3 +1565,41 @@ A separate University of Bamberg research-data record was located for Belelli's 
 Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. Bamberg: University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69. Research-data record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69. The record describes seven texts, WAV audio and PDF transcriptions, recorded in Harsin from 10 January to 27 February 2014.
 
 Audit status: Harsini audio corpus and transcription resource located and bibliographically verified; no audio file has yet been downloaded, listened to, segmented or acoustically analyzed in this project.
+
+
+## 2026-12-07 — Harsini corpus metadata and recording-method verification
+
+A fresh check of the University of Bamberg dataset record and Belelli's open dissertation provides more precise information than the initial corpus-discovery note.
+
+### Repository metadata (direct record check)
+
+The Bamberg record identifies the resource as an open dataset and lists:
+- laki-harsin_all-texts.pdf — 1.4 MB;
+- laki-harsin_audio-files.zip — 514.0 MB;
+- laki-harsin_corpus-overview.pdf — 132.2 kB.
+The record describes seven Harsini texts recorded in Harsin from 10 January to 27 February 2014. The record's total listed file payload is 515.5 MB. This verifies availability and file naming, not that the files have been retrieved or listened to in this project.
+
+### Recording and transcription method (dissertation text)
+
+Belelli reports that recordings were made as linear WAV at 44 kHz using an Olympus LS-11 recorder with built-in microphones. Recording interactions were conducted in Persian; the researcher attempted to minimize intervention, while acknowledging sporadic Persian code-mixing and code-switching. Seven texts were selected based on content, recording quality and fluency, with a total duration of 58 minutes and 53 seconds. Rough transcription and English translation were produced in situ; uncertain passages were later checked with native speakers. Audio processing included noise reduction, removal of unmeaningful silences and volume adjustment. A consistent Latin-script transcription system was then developed and the texts entered into FLEx.
+
+### Implications for phonology teaching and audio validation
+
+- This is a valuable documented speech sample, but it is a small, selected corpus of seven texts rather than a balanced sociolinguistic sample.
+- The recording format and nominal sample rate are known. However, the source does not establish in the inspected methods section that all files are untouched raw recordings; it explicitly reports audio processing. Preserve the published WAV as the corpus source and document any derived/filtered copy separately.
+- The total 58:53 duration is corpus-level duration, not 58:53 of isolated vowel tokens or controlled elicitation.
+- Because Persian was used in researcher–consultant interaction and occasional code-switching is reported, candidate Laki examples must be checked in context; code-switched tokens should not be used as evidence for Laki phonemic contrasts without justification.
+- In-situ rough transcription and later native-speaker checking are valuable, but the transcription must still be aligned to the corresponding audio before it is treated as an exact pronunciation model.
+- The corpus can support a careful Harsini pilot and example verification; it cannot by itself justify a universal Laki inventory or an Avasin-wide spelling decision.
+
+### Download/access status in this project
+
+The public record exposes preview/download controls and exact file names. An attempted direct retrieval of the 1.4 MB PDF through the available download route was not successful in this working session. No claim is made that the overview PDF, text PDF or 514 MB audio archive has been downloaded. The next concrete step is to retrieve the overview PDF through the record's preview/download interface, inspect its text list and speaker metadata, then obtain only the relevant audio files rather than downloading the full archive without a selection plan.
+
+### Sources
+
+- University of Bamberg, FD-Repo dataset record, “The Laki variety of Harsin,” DOI 10.48564/unibafd-53x0k-zxv69. Record lists the overview PDF, texts PDF and audio ZIP, with file sizes and dates: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, methodology section on recordings and text selection. Open dissertation record: https://unora.unior.it/handle/11574/204065
+- Book PDF text search result showing the recording setup, duration and selection procedure: https://fis.uni-bamberg.de/server/api/core/bitstreams/78dfee78-f166-440d-86ca-efb2b0001faa/content
+
+Audit status: corpus metadata and recording method checked against institutional record and dissertation; no corpus files downloaded or audio analyzed yet.
