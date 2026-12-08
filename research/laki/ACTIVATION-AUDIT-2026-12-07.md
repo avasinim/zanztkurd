@@ -1232,3 +1232,35 @@ Sources:
 - 2025 ACL paper containing the broad script description: https://aclanthology.org/2025.acl-long.1451.pdf (appendix A.4; use cautiously as a secondary summary)
 
 Audit status: the absence of an established standard is directly supported by the 2023 corpus paper; the final Avasin grapheme inventory and mapping still require an explicit design decision and source-by-source testing.
+
+
+
+## 2026-12-07 — Orthography research: documented script practices and Avasin design requirements
+
+This entry distinguishes actual script use in particular resources from a conventionalized Laki-wide orthography. The 2023 corpus-creation paper remains the strongest direct statement that Laki lacks a standard orthography. The following evidence describes practices found in individual scholarly and community resources, not proof of a shared standard.
+
+### Evidence map
+1. **Belelli (2021), Harsin corpus and grammar:** uses a researcher-defined Latin transcription for Harsini linguistic analysis, with a stated set of transliteration conventions and occasional normalization. It is not a Persian-script learner orthography and must remain a source transcription layer.
+2. **Ahmadi et al. (2023), Harsin corpus creation:** explicitly says Laki has no standard writing system/orthography; explains why the authors selected a consistent transcription system for corpus work. This directly supports the “Avasin proposal” label.
+3. **Community and online writing:** individual Laki texts may appear in Persian-derived or Kurdish-adapted Perso-Arabic script, and some online materials use Latin transliteration. Their existence demonstrates script use, not agreement on a fixed grapheme inventory, spelling rules, or dialect-wide conventions.
+4. **General-purpose language profiles:** brief descriptions that say Laki “uses Kurdish Perso-Arabic script” are too broad to override the direct corpus study's explicit observation that Laki has no standardized orthography. At most, such descriptions indicate a script family used in some contexts.
+
+### Avasin design requirements (provisional; not yet a final alphabet)
+- **Requirement A — phonological coverage:** the grapheme system must account for contrastive sounds in each explicitly supported variety; where varieties differ, note the variant rather than silently forcing one spelling.
+- **Requirement B — source reversibility:** retain the original audio/transcription and a documented mapping so every Avasin form can be traced back to its source.
+- **Requirement C — one-to-one clarity where feasible:** avoid a grapheme doing multiple unrelated jobs unless the distinction is reliably inferable; avoid assigning multiple graphemes to one phoneme without a stated reason.
+- **Requirement D — dialect labels:** each example must name the variety (e.g. Harsini, Kuhdashti, Nurabadi) and source, rather than imply a pan-Laki norm.
+- **Requirement E — digital usability:** test keyboard entry, Unicode normalization, search, sorting, rendering on mobile/desktop, copy/paste and ZWNJ behavior before publication.
+- **Requirement F — community validation:** collect feedback from speakers and educators from more than one Laki locality; scholarly phonological adequacy alone does not establish community acceptance.
+- **Requirement G — preserve linguistic distinctions:** do not erase vowel length/quality contrasts or consonant distinctions merely to simplify spelling; any neutralization must be an explicit, justified pedagogical decision.
+
+### What is not decided yet
+- No final Avasin alphabet/grapheme table is approved in this audit.
+- No complete mapping from Belelli IPA/Latin transcription to Avasin script has been approved.
+- No pan-Laki spelling for dialect-specific forms has been established.
+- No conclusion is made that Persian-derived script or Latin script is inherently preferable; the decision must be evaluated against the project's audience, dialect coverage, learning objectives and speaker feedback.
+
+### Next evidence gate
+Before finalizing the Course 1 orthography unit, compile a small parallel sample from each source variety: original source transcription, IPA where available, proposed Avasin spelling, morpheme/gloss/translation, dialect, and page/audio location. Then test the provisional grapheme choices against the recorded contrasts and ask speakers/educators from the represented varieties to review them.
+
+Audit status: design requirements recorded; actual grapheme inventory remains open. This entry is a design framework, not an adopted alphabet.
