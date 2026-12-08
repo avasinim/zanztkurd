@@ -607,7 +607,7 @@ The official Bamberg dataset record was opened directly and the file inventory w
 | 5 | Mardi xīyāɫpardāz (The daydreamer) | M.J. | 4:26 | 47.1 MB |
 | 6 | Žin līva (The crazy wife) | M.J. | 14:17 | 151.2 MB |
 | 7 | Mīmī nařadö (The demonic aunt) | M.G. | 5:44 | 60.7 MB |
-| | **Total** | | **58:53** | **620? MB nominal listed values; ZIP compressed archive is 514.0 MB** |
+| | **Total** | | **58:53** | **623.8 MB nominal listed values; ZIP compressed archive is 514.0 MB** |
 
 The nominal per-WAV sizes add to about 620 MB; the ZIP archive is 514.0 MB because it is compressed. Do not confuse the archive size with the uncompressed total.
 
