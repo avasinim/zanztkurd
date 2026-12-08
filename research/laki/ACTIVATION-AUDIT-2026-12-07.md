@@ -2435,3 +2435,67 @@ Belelli explicitly describes Harsini as having neutral alignment throughout the 
 ### Publication safeguards
 
 These tables are the Harsini descriptive paradigm, not a pan-Laki standard. Retain the source's Latin transcription in the research appendix. Any learner-facing Avasin-script transliteration must be separately reviewed and explicitly marked as editorial normalization. The author describes the transcription as provisional.
+
+
+## 2026-12-08 — Harsini compound past forms: Perfect and Pluperfect
+
+Primary source: Belelli (2021), §3.13.8, pp. 173–176, with the clitic-copula paradigms in §3.13.11.1. The forms below are Harsini-specific.
+
+### Present Perfect (Perfect)
+
+The construction is periphrastic:
+
+**Past stem + personal endings (Table 14) + 3SG Present clitic copula**
+
+The Present clitic copula is attached to the completed verbal form; it is not a separate full-word auxiliary in the examples. The source's paradigms for five verbs are:
+
+| Person | ‘sit’ | ‘do’ | ‘give’ | ‘come’ | ‘have’ |
+|---|---|---|---|---|---|
+| 1SG | ništima | kirdima | dāma | hātima | dāštima |
+| 2SG | nīštī(t)a | kirdī(t)a | dāy(t)a | hātī(t)a | dāštī(t)a |
+| 3SG | nīštīa | kirdīa | dāya | hātīa | dāštīa |
+| 1PL | nīštīm(in)a | kirdīm(in)a | dāym(in)a | hātīm(in)a | dāštīm(in)a |
+| 2PL | nīštītina | kirdītina | dāytina | hātītina | dāštītina |
+| 3PL | nīština | kirdina | dāna | hātina | dāština |
+
+Important phonological/analytical cautions:
+- In 3SG, /ī/ is realized between a consonant-final Past stem and the Present clitic copula. Belelli marks the analysis of this vowel as uncertain/not fully analyzed.
+- The final /s/ of the 3SG Present clitic copula is realized only when another suffix follows. Example: **dī-m=as=e** ‘I have seen her’.
+- Although called Present Perfect, Harsini often uses this form for past events generally, especially when temporal reference is not sufficiently specified. Its use is therefore broader than a narrow English “have done” equivalent.
+
+### Pluperfect (Past Perfect)
+
+The construction is:
+
+**Past stem + conjugated Past clitic copula**
+
+| Person | ‘sit’ | ‘do’ | ‘give’ | ‘come’ | ‘have’ |
+|---|---|---|---|---|---|
+| 1SG | ništüm | kirdüm | dāüm | hātüm | dāštüm |
+| 2SG | nīštüt | kirdüt | dāüt | hātüt | dāštüt |
+| 3SG | nīštü(t) | kirdü(t) | dāü(t) | hātü(t) | dāštü(t) |
+| 1PL | nīštümin | kirdümin | dāümin | hātümin | dāštüm(in) |
+| 2PL | nīštütin | kirdütin | dāütin | hātütin | dāštütin |
+| 3PL | nīštün | kirdün | dāün | hātün | dāštün |
+
+The Pluperfect locates an event before a past reference point, often one expressed by a Preterite. Example from the corpus: **kat=ün** ‘they had fallen’. In conditional protases and other subjunctive-requiring environments, some Pluperfect forms can convey Past Subjunctive-like meanings; do not collapse the two categories into one.
+
+### Do not confuse these with the copula's own perfect forms
+
+The paradigms above are compound forms of lexical verbs. Belelli separately gives the Perfect and Pluperfect of the copular verb ‘be/become’ in §3.13.11.1. Those forms have their own affirmative/negative paradigms (e.g. Perfect 1SG **bīma**, negative **nöüma**; Pluperfect 1SG **büm**, negative **nöüm**) and should be taught in a separate copula lesson, not substituted for the lexical-verb patterns above.
+
+### Curriculum and evidence limits
+
+1. Teach Preterite, Present Perfect and Pluperfect as distinct constructions.
+2. Teach the Present clitic copula and Past clitic copula before asking learners to build these compound paradigms.
+3. Explain that Harsini Perfect usage often covers general past-time reference; avoid one-to-one translation rules from English.
+4. Keep the Pluperfect's past-before-past function distinct from its documented subjunctive-like uses in certain contexts.
+5. The Past Participle is not the regular surface base of these Harsini constructions: the lexical base is generally identical to the Past stem, despite its historical relationship to a resultative participle.
+6. These paradigms are Harsini documentation, not a pan-Laki standard.
+
+### Sources checked
+
+- Belelli (2021), §3.13.8, pp. 173–176, searchable text and paradigms: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
+- Direct PDF, Perfect and Pluperfect discussion: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=194
+- Direct PDF, Pluperfect paradigm: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=196
+- Belelli (2021), official repository record and open-access PDF: https://unora.unior.it/handle/11574/204065
