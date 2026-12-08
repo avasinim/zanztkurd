@@ -445,3 +445,38 @@ Files inspected read-only: `lessons/catalog.html`, `lessons/index.json`, `learni
 6. No merge to `main`, no Pages deployment, and no production-data change without final review and explicit user approval.
 
 This update is a source-recovery and integration audit only; no production files were changed.
+
+
+## Full-text review: Taghipour (2021), “Definiteness in Laki” — 2026-12-07
+
+The full Cambridge Core article was recovered and reviewed (not merely the abstract): Sahar Taghipour, “Definiteness in Laki: Its interaction with demonstratives and number,” *Canadian Journal of Linguistics* 66(4), 548–575 (2021), DOI 10.1017/cnj.2021.32. Publisher full text: https://www.cambridge.org/core/journals/canadian-journal-of-linguistics-revue-canadienne-de-linguistique/article/definiteness-in-laki-its-interaction-with-demonstratives-and-number/3078DAA7002580658D038BA0AC860105
+
+### Dialect and empirical scope
+
+- Footnote 1 explicitly identifies the data as the Laki variety spoken in **Kuhdasht, western Lorestan**, drawing on Taghipour (2017). This is not Harsini evidence and must not be merged into the Harsini description.
+- The paper treats Laki as Southern Kurdish for its classification, while explicitly noting that some classifications separate Laki from Southern Kurdish. Preserve this as the author's classification choice, not a settled universal classification.
+- The paper thanks native speakers of Laki and Kermanshahi Kurdish; the Laki data scope is still explicitly Kuhdasht. Do not treat Kermanshahi comparison data as Laki evidence.
+
+### Descriptive findings reported in the article
+
+1. Laki nouns mark definiteness with `-a`. In modified definite noun phrases, the article reports a second phrase-final definite marker on the last modifier, alongside a DP-internal marker on the noun (pp. 548–555; examples are publisher-rendered as images in parts of the HTML).
+2. The two markers have different properties: stress assignment and syllable sensitivity differ. The DP-internal marker is sensitive to the syllable count of its nominal host; the phrase-final marker is not. The phrase-final marker bears primary DP stress in anaphoric definite contexts (pp. 550–553).
+3. The author argues that the DP-internal `-a` is not Ezafe. The article reports that Laki lacks Ezafe in the nominal domain in the relevant data; unlike Sorani, the linking element is not iteratively realized with each modifier (pp. 555–556).
+4. The article distinguishes **anaphoric** and **deictic** definite DPs. It analyzes the demonstrative `i` ‘this’ as normally deictic, while `a` ‘that’ can express either deictic or anaphoric definiteness (pp. 562–566). A footnote records a constrained, apparently anaphoric use of `i` without the expected agreement pattern and leaves the issue for future research (p. 573 n.22); do not teach the basic generalization as exceptionless.
+5. The article reports two number values, singular (unmarked) and plural (marked). In modified indefinite DPs the plural marker is on the noun; in modified anaphoric definite DPs the plural marker appears phrase-finally/on the last modifier under the author's analysis (pp. 559–562). In demonstrative DPs, number marking differs between deictic and anaphoric uses (pp. 567–569).
+6. The syntactic account—D-to-N agreement, Num-to-D head movement, and feature checking—is the author's theoretical proposal, not a simple descriptive rule. A learner lesson should separate observed forms/distribution from the proposed syntactic explanation.
+
+### Course-design decision
+
+- This is a **full-text-reviewed primary source** and a strong candidate for a Course 2 unit on nominal definiteness, demonstratives, and number marking.
+- The unit must be explicitly labelled **Kuhdasht Laki**, with separate columns for source form, gloss, translation, and Avasin orthographic adaptation (only after independent conversion review).
+- The paper's examples are partly embedded as images in Cambridge HTML; before reproducing any paradigm, inspect the PDF/page images and transcribe the examples accurately. The text review alone does not certify every example form.
+- Do not use the paper to assert that Harsini or every Laki variety has the same `-a` distribution, demonstrative inventory, or plural placement. Compare with Belelli (2021) Harsini and other dialect sources first.
+- Recommended sequence: (a) definiteness markers and modified vs bare DPs; (b) demonstratives and deictic/anaphoric distinction; (c) plural placement and its interaction with definiteness; (d) a separate advanced note on the author's syntactic analysis. Exercises must use only transcribed source examples or clearly marked constructed examples that are independently checked with a native speaker.
+
+### Updated source-confidence register
+
+- **Full text reviewed:** Taghipour (2021), Kuhdasht nominal definiteness/demonstratives/number; Taghipour & Kahnemuyipour (2021), Kuhdasht clitic-cluster/agreement; Belelli (2022), mixed-variety verbal particles; Taghipour & Kahnemuyipour (2025), Laki split alignment/agreement; Mohammadirad (2024), Kakevandi/Aleshtar external possession.
+- **Abstract and institutional record only:** Taghipour (2024) dissertation. University of Toronto alumni listing confirms title/year; the repository handle `https://hdl.handle.net/1807/140070` remains inaccessible in this review environment. The dissertation abstract describes an anterior-aspect-based account across five Kurdish dialects with a Laki-specific clitic-cluster analysis. The 2025 article instead foregrounds present-stem vs past-stem alignment. These formulations may be compatible or represent a development in the analysis; without the dissertation chapters, do not claim a contradiction or resolve it by inference.
+
+No production lessons, catalogue entries, or live mappings were created by this source review.
