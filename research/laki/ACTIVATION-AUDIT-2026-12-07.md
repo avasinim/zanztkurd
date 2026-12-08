@@ -138,3 +138,33 @@ This is a search result, not proof that no such file exists anywhere in the Libr
 - a checkpoint indexing recent work through lesson 40 with unresolved numbering conflict.
 
 No lesson 407–490 text has been imported into the site repository, and no claim is made that the previously discussed 487–490 topics have been recovered as full lesson files. Continue searching Library and prior conversation artifacts before writing or publishing those lessons.
+
+
+## Detailed review of Appendix Archive v1.6 — 2026-12-07
+
+The 12-page Library file `Avasin_Laki_Appendices_382-387_Archive_v1.6.docx` was read in full. Important: the document is a versioned bundle containing the preserved v1.3 A-past correction, v1.4 archive and appendices 382–385, later addition 386, and appendix 387. It is not six equally verified finished lessons.
+
+| Appendix | Topic | Evidence status in the archive | Editorial decision |
+|---|---|---|---|
+| 382 | Indefinite pronouns/adjectives and quantifiers | Working summary based on Belelli (2021), §3.6, pp. 111–118; sample examples are cited but archive explicitly requires direct PDF/context checking | Research draft; do not publish as a finished lesson |
+| 383 | Place and direction adverbs | Working list; meanings of `vera` and some `va/=a` constructions explicitly need rechecking in source examples | Research draft; verify each form in context |
+| 384 | Manner and time adverbs | Working list; several forms, including `ījürī/ajürī` and borrowed forms, require direct source verification | Research draft; not a final inventory |
+| 385 | Comparative/equative/superlative adjective and adverb forms | Explicitly marked source-verified against Belelli (2021), §3.2.1, pp. 91–93; includes limits on corpus examples and irregular/historical forms | Strongest candidate for a source-checked teaching unit, but still needs learner-text adaptation, dialect label (Harsini), and exercise/language review |
+| 386 | Degree and quantity adverbs | Added from Belelli (2021), §3.9.4, pp. 128–129; source-linked forms and functions are summarized, with explicit warning not to infer morphology beyond evidence | Source-backed research appendix; check original PDF examples before learner publication |
+| 387 | Discourse particles | Source-linked to Belelli (2021), §§3.10–3.10.1, pp. 129–131; extensive functional list and discussion of `=īš`, allomorphy and discourse shifts; meanings are context-dependent | Source-backed research appendix, not a fully validated exhaustive inventory; needs contextual source/example audit |
+
+### Preserved A-past correction (embedded v1.3)
+
+The archive's first two pages preserve a critical correction: **Harsini lacks A-past clitic indexing** according to Mohammadirad (2020), §8.3.1.7.2, p. 385; do not transfer Kakevandi A-past patterns to Harsini. It also distinguishes verbal subject affixes from object clitics, e.g. `mi-wāz-im=ē` where `-im` indexes the subject and `=ē` the object. Preserve source transcription exactly and keep dialect scope explicit.
+
+### Version integrity and scope
+
+- Retain v1.6 as the latest bundle; do not overwrite embedded v1.3/v1.4 history.
+- Appendix 385 is the only one in this 382–387 bundle explicitly declared verified against the cited source pages.
+- Appendix 386 was added in v1.5; appendix 387 was added in v1.6.
+- The document itself says it is not the complete archive for appendices 1–381; full original texts still need separate recovery.
+- These are Harsini-focused research summaries. They must not be relabelled as universal Laki rules or silently converted from Latin research transcription into Avasin orthography.
+
+### Practical course-planning consequence
+
+For Course 2, appendix 385 can be considered a candidate for a carefully scoped Harsini pilot lesson after learner-level adaptation and quality review. Appendices 382–384 require source checking first; 386–387 require contextual examples and scope review. None should be counted as production-ready solely because an appendix file exists.
