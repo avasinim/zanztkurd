@@ -3491,3 +3491,66 @@ The paper compares Češin with Harsin and Southern Kurdish and explicitly says 
 ### Research status
 
 This comparison falsifies a blanket statement that Laki either always has or never has ezafe. Harsini has a documented but variably realized `=i` ezafe, with juxtaposition dominant; Češin data report no ezafe particle and use juxtaposition. Harsini also has a distinct `=a` open-compound marker. The distinction between Harsini compound `=a` and Češin demonstrative `=a` requires careful syntactic analysis and must not be collapsed into one morpheme merely because the surface form is similar.
+
+## 2026-12-08 — Critical follow-up: Kuhdasht Laki and the disputed status of ezafe
+
+### 1. New primary comparative finding
+
+Sahar Taghipour (2021), “Definiteness in Laki: Its interaction with demonstratives and number,” *Canadian Journal of Linguistics* 66(4), 548–575, DOI 10.1017/cnj.2021.32, explicitly argues that the Laki variety spoken in Kuhdasht (western Lorestan) **lacks ezafe in its nominal domain**. In modified or possessed noun phrases, no linking element appears between the head and its modifier/possessor. The author also rejects an analysis of the noun-internal `-a` as ezafe: the distribution is non-iterative, unlike ezafe in languages such as Sorani, and the marker is analysed as part of the Laki definiteness system.
+
+This is important counter-evidence to any generalization from Harsini. It is not safe to say “Laki has ezafe” or “Laki has no ezafe” without specifying the variety and the data source.
+
+### 2. Scope of Taghipour's data
+
+Taghipour's footnote 1 explicitly identifies the data as the variety spoken in **Kuhdasht city**, not Harsin, Češin or explicitly Kākāvandi. The article follows a classification treating Laki as a Southern Kurdish variety, while acknowledging classification debate. Its conclusions about the absence of ezafe and the analysis of double definiteness must therefore be attributed to the Kuhdasht variety investigated.
+
+Taghipour's analysis:
+- Laki definite nouns can show a DP-internal definite marker and a phrase-final definite marker in modified definite noun phrases.
+- The two markers are not analysed as an ezafe linker plus a definite suffix.
+- The DP-internal `-a` is analysed as definite agreement between D and N in anaphoric definite DPs.
+- The phrase-final marker realizes D.
+- Double definiteness and number movement are restricted to anaphoric definite DPs; demonstratives distinguish anaphoric and deictic interpretations.
+
+These are syntactic analyses proposed by the author, not simply surface transcription facts. Teach them as an academic analysis with attribution, not as uncontested universal Laki rules.
+
+### 3. Reconciliation with Belelli (2021) and Rasekh-Mahand (2024)
+
+The sources now show a dialect-specific picture:
+
+| Variety | Source and data scope | Ezafe finding | What must not be inferred |
+|---|---|---|---|
+| Harsini | Belelli 2021, field corpus from Harsin and Parive | A generalized `=i` is available but rarely realized; juxtaposition dominates; strong speaker and within-speaker variation | Do not generalize to all Laki-Kermānshāhi or Laki proper |
+| Kuhdasht Laki | Taghipour 2021, variety spoken in Kuhdasht city | No nominal ezafe linker; DP-internal `-a` is not ezafe but part of definiteness marking | Do not transfer the analysis automatically to Harsin, Češin or Kākāvandi |
+| Češin Laki | Rasekh-Mahand 2024, field data from the Ahl-e Haqq community | Speakers in the reported data use juxtaposition and no ezafe particle | Do not generalize from this community to all Laki |
+| Kākāvandi Laki | Belelli 2020 grammatical sketch and Darb-e Gonbad texts; the ezafe issue has not yet been independently extracted and checked here | **Unresolved in this audit** | Do not assume it matches Harsin or Kuhdasht |
+
+### 4. Correction to earlier audit wording
+
+Earlier audit entries compared Harsini and Češin and described Harsini `=i` as ezafe. That description remains valid for the Harsini data. However, the broad introductory sentence “Laki has a documented but variably realized `=i` ezafe” must be understood as **Harsini-specific**, not a language-wide generalization. Taghipour's Kuhdasht data supply a direct counterexample to a universal ezafe analysis.
+
+The previous suggestion that the next step would be a direct Kākāvandi check remains open; this follow-up did not establish Kākāvandi ezafe behaviour. Belelli (2021) explicitly says the Kākāvandi dialect was beyond the scope of the book's main grammatical description, even though a few Kākāvandi samples were recorded.
+
+### 5. Course implications
+
+**Course 1 — introductory writing/phonology**
+- No orthographic representation for ezafe should be prescribed from these sources alone.
+- Keep the source forms and dialect labels visible in the research archive.
+- Do not add a written linker to learner text where the documented variety has none.
+
+**Course 2 — morphology and grammar**
+- Introduce the noun phrase through dialect-labelled patterns, not a single “Laki ezafe rule”.
+- Contrast Harsini's optional/variable `=i` with Kuhdasht and Češin juxtaposition.
+- Present Taghipour's double-definiteness account separately from the ezafe analysis.
+- Mark Kākāvandi as an evidence gap until Belelli (2020) and other direct Kākāvandi materials are checked.
+- In any future lesson, distinguish the surface form `-a` as a definite marker from Harsini compound marker `=a`; identical-looking forms need not be the same morpheme.
+
+### 6. Sources checked
+
+- Taghipour, Sahar (2021), “Definiteness in Laki: Its interaction with demonstratives and number,” *Canadian Journal of Linguistics* 66(4), 548–575, especially §§1–4 and footnote 1. DOI: https://doi.org/10.1017/cnj.2021.32
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.1.5.1–3.1.5.2, pp. 83–85. DOI: https://doi.org/10.20378/irb-51703
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 239–240. DOI: https://doi.org/10.1515/9783111168852-007
+- Belelli, Sara (2020), “Una leggenda in laki da Darb-e Gonbad (Lorestān, Iran),” *Annali Sezione Orientale* 80(1–2), 80–109, DOI: https://doi.org/10.1163/24685631-12340094. This is a Kākāvandi text and dialectological note, but the ezafe question remains to be checked directly.
+
+### Research status
+
+The current evidence supports a three-way contrast: variable ezafe in Harsini; no nominal ezafe in the Kuhdasht variety described by Taghipour; and no ezafe in the reported Češin field data. Kākāvandi remains unresolved. The audit therefore rejects a single generalized Laki ezafe rule and requires variety labels for every nominal-linking claim.
