@@ -4689,3 +4689,74 @@ Ordinals can function as adjectives or adverbs. In adjectival use, they follow t
 ### Research status
 
 The Harsini cardinal and ordinal inventories and their principal syntactic patterns are documented directly in Belelli (2021). No equivalent full paradigms for Češin or Kakavandi are established in this section. Cross-dialect comparison remains open; no missing forms have been supplied by analogy.
+
+
+## Research section 19 — Harsini classifiers and measure expressions
+
+### Scope and source
+
+Sara Belelli (2021), §3.8, pp. 124–125, describes enumerative classifiers and measure words in Harsini. The construction places a classifier or measure expression between a numeral (or the indefinite adjective **čan** ‘some’) and a singular counted noun. Although classifiers are semantically nouns, they function like uninflected particles: they do not take ezāfe in this construction and may often be omitted without a major change in meaning. This is a Harsini description; forms cited from Fattah (2000) but absent from Belelli's corpus must remain explicitly unverified for the corpus.
+
+### 1. Corpus-attested classifier: gila
+
+The only classifier attested in Belelli's Harsini corpus is **gila** ‘piece, unit’. It is frequent with small objects and occurs occasionally with animals and humans. Attested examples include:
+
+- **dö gila huř birsāq** — ‘two saddlebags of fritters’ [Text 1:67].
+- **si gila dit** — ‘three daughters’ [Texts 7:1, 7:2].
+- **si čwār gila āyl** — ‘three or four children’ [Text 5:45].
+
+The source notes that **gila** is reported by Fattah (2000:323) as much more common than the comparable **dāna** ‘grain’ (from Persian *dāne*), which is occasionally used in other varieties of the region, such as Pāyravand. Do not treat **dāna** as corpus-attested Harsini on this evidence.
+
+### 2. Other classifiers reported in the literature, not attested in this corpus
+
+Belelli quotes the following from Fattah (2000:321ff.) as forms reported with reference to Harsini, but none is attested in her own samples:
+
+- **sar** ‘head’: used to count cattle; diminutive forms **sarik/sarig** or **sarka** ‘small head’ can count small vegetables or objects.
+- **sīx** ‘spit (for roasting meat)’: used almost exclusively with **kabāw** ‘roasted meat’.
+- **liŋ** ‘leg’: counts one item from a pair, especially clothing.
+- **lam** ‘stomach, belly’: a classifier characteristic of the Laki-Kermanshahi group; used in a childbirth expression. Example cited from Fattah: **panj lam āyl āwird-ø** ‘she gave birth to five children’ (literally ‘five belly child bring.PST-3SG’).
+- **das** ‘hand’: generalized classifier for clothing or objects in a collection.
+
+The following are described as more recent Persian-influenced additions in regional vernaculars and are likewise unattested in Belelli's Harsini sample:
+
+- **tak** ‘single unit’, comparable to **liŋ** for one item of a pair.
+- **tā** ‘unit’, generalized for countable nouns.
+- **nafar** ‘person’ and **tan** ‘body’, used for counting humans.
+
+These forms must be labelled “reported by Fattah; not attested in Belelli's corpus”, not presented as directly observed Harsini corpus data.
+
+### 3. Measure words
+
+Measure words share the same syntactic position as classifiers: between the numeral and the singular counted noun, without ezāfe. Belelli lists:
+
+- **man** — a traditional weight measure of approximately three kilograms.
+- **kīlu** — kilo.
+- **mitr** — metre.
+- **qāšoq** — spoon.
+
+Corpus examples:
+
+- **ye man xwirī** — ‘a man of wool’ [Text 1:28].
+- **ye qāšoq řün** — ‘a spoon of butter’ [Text 5:33].
+
+As a general rule, classifiers and measure words are mutually exclusive in a single quantity expression. The corpus expression **dö gila huř birsāq** is an explicit counterexample, however, so the restriction must be taught as a general tendency rather than an absolute rule.
+
+### 4. Syntax and teaching implications
+
+1. The basic pattern is numeral/quantifier + classifier or measure word + singular noun.
+2. No ezāfe particle occurs between the classifier/measure word and the counted noun in these constructions.
+3. **gila** is the only classifier directly attested in Belelli's Harsini corpus; the remaining classifier inventory is reported from Fattah and must be labelled accordingly.
+4. Do not assume classifiers are required: the source says they may be omitted without significant change in meaning.
+5. Keep classifier **gila** distinct from measure words such as **man** and **qāšoq**.
+6. Do not claim classifier and measure word combinations are impossible: the corpus has a counterexample.
+7. Do not generalize the Harsini inventory to Češin, Kakavandi or all Laki without independent evidence.
+8. The examples use scholarly Latin transcription, not Avasin orthography.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Bamberg Studies in Kurdish Linguistics 2, §3.8, pp. 124–125, examples and discussion. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Fattah, Ismaïl Kamandâr (2000), *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*, pp. 321–324, as cited and critically qualified by Belelli (2021).
+
+### Research status
+
+The construction and **gila** examples are directly documented in Belelli's Harsini corpus. Other classifiers are reported through Fattah but are not attested in Belelli's sample. Measure-word examples are corpus-attested. Cross-dialect equivalence remains unestablished in this section.
