@@ -997,3 +997,52 @@ Web evidence:
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=184 (Present Indicative)
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=187 (Present Subjunctive)
 - https://unora.unior.it/handle/11574/204065 (official Harsini book record)
+
+
+## 2026-12-07 — Primary-source audit of checkpoint lessons 20–23 (Belelli 2021, §§3.9–3.12)
+
+Primary source: Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, printed pp.126–143. Full text reviewed from the accessible book copy and institutional record. These descriptions and examples are Harsini-specific and corpus-bound. This audit confirms source evidence and lesson boundaries; it does not recover the original Avasin learner-facing lesson texts.
+
+### Lesson 20 — Adverbs (§3.9, pp.126–128)
+- The category is deliberately broad and permeable: adjectives and nouns used adverbially, plus many adverbial expressions; it overlaps formally with prepositions. Adverbs function at clause/discourse level, and some modify adjectives/adverbs. Adjectives can be used adverbially when their quality applies to processes.
+- Manner: common adjective-adverbs include `qašaŋ` ‘properly/well’, `xās` ‘well/properly’, `řās` ‘right’, `zü` ‘quickly’; demonstrative forms `ījürī/ejürī` ‘this way’ and `ajürī` ‘that way’; reduplicated forms `zīzī`, `töntön`, `yaka yak` can convey intensity/distribution. `va/=a xwiš(h)āɫī` ‘happily’ is an adverbial construction.
+- Time: forms include `zü` ‘early’, `dīr` ‘late’, `īmšöw` ‘tonight’, `iska` ‘now’, borrowed `alʔān`, `hālā`, `avaɫ`, `āxir`, `baʕd`, `baʕdan`, and expressions `dögila/duwāra` ‘again’, `so/sob(h)` and `šöso` ‘next day/morning/tomorrow’. The form `har` has several grammatical/pragmatic functions and must not be assigned one fixed gloss.
+- Place: `ařyā/ařya` ‘back’, `ařer` ‘(to) here’, `era` ‘here’, `vera` ‘(to/from) here’, `wira` ‘there’, and phrases such as `va/=a sar` ‘up’, `va/=a nām` ‘inside’, `va/=a xwor` ‘down’. Several place adverbs also function as secondary prepositions or complex predicate elements.
+- Quantity/degree: `eqira` ‘this much’, `aqira` ‘that much’, `har čī` ‘however much’, `qirī` and `ye zaře` ‘a bit’, `fira` ‘much’, `lāaqaɫ` ‘at least’, `faqat` ‘only’. Some are Arabic loans.
+- Editorial caution: the examples are documented in Harsini texts; distinguish native forms, borrowed forms, reduplication, and phrase constructions. Avoid treating the list as exhaustive or all examples as native Laki roots.
+
+### Lesson 21 — Discourse particles and additive clitic (§3.10–3.10.1, pp.129–130)
+- Belelli defines discourse particles as a heterogeneous class containing nouns, adjectives, adverbs, interjections, clitics and complex expressions. Many are Arabic/Persian loans. Their meaning is highly context-dependent and often pragmatically rather than lexically defined.
+- Corpus examples include `āfarīn` ‘well done’, `anü` ‘then/but’, `dī` ‘so/then/well/anymore/thus/indeed’, `har` ‘just/only/exactly’, `řāsī` ‘by the way/truth be told’, `guyā` ‘apparently’, `yaʕnī` ‘that is to say’, `mas(aɫ)an` ‘for example’, `xu` ‘well/fine’, affirmative forms `a, ārī, āre, baɫe`, negative `na` and `xeyr`, interjections `āf, uf, hī, hu, ā, āy, ey, ay`, and expressions invoking God. Treat meanings as contextual glosses, not exact one-to-one dictionary equivalents.
+- Additive clitic `=īš` (rarer `=īž`) can mean ‘and, also, even, as for, indeed’; attaches to nouns, adjectives, adverbs, pronouns and verbs. Allomorphs are conditioned by the preceding sound: after /a/ usually `=yš/=yž`; after /ö, ī, y/ normally `=š/=ž`; after /w/ either series; after /e/ variants occur; after consonants the consonant may drop, yielding `=ī`.
+- It may mark topic shift or additive focus; can combine with Persian `(h)am`; forms such as `yöwš/öwš` are tentatively analyzed as pronoun + additive clitic. Preserve the author's tentative status.
+- Status: source-rich but pragmatic meanings require contextual teaching; do not make a memorization list with rigid equivalences.
+
+### Lesson 22 — Adpositions (§3.11, pp.131–142)
+- Harsini has primary prepositions, secondary prepositions and a small set of circumpositions. Many prepositions are polysemous and overlap with adverbs.
+- Primary `va` has a wide range (‘from, to, at, in, with, by, made of’), expressing location, source, direction, goal/recipient, manner, means, instrument and material. It is often cliticized as `=a`, which Belelli glosses `=DRCT`; it normally attaches to the preceding verb but can attach to non-verbal elements. Do not equate every `=a` with the demonstrative `=a` or the nominal definiteness suffix `-a`: context and position matter.
+- Other primary prepositions: `až` ‘from’ (sometimes phonologically reduced), `ařā` ‘to/for’, `čü` ‘as/like’ (only one dubious occurrence), `bī` ‘without’ (context unclear), `az` (one possible occasional variant of `až`), `bi` ‘to/by’ and `bā` ‘with’ (probably Persian-influenced/borrowed), and `dar` ‘in’ (one occurrence). Do not teach rare single-attestation forms as productive core grammar.
+- Bound pronouns cause special forms with prepositions: `va` and `=a` can show an epenthetic /n/ before clitics; `ařā` has forms such as `ař=e`, `ařā=y`, and 3PL `ařyān`. Preserve the exact source constructions.
+- Secondary prepositions are grammaticalized nouns/adjectives/adverbs, including temporal `var až` ‘before’, `qabl a` ‘before’, `baʕd a` ‘after’; spatial phrases `va/=a bān` ‘on/over’, `va/=a bin` ‘under/to/from’, `va/=a diɫ` ‘inside’, `va/=a döwr` ‘around’, `va/=a lā` ‘beside/near’, `va/=a nām` ‘inside’, `va/=a nwā` ‘in front of’, `va/=a pišt` ‘behind’, `va/=a sar` ‘on/over’, `va/=a šān` ‘next to’, `va/=a šun` ‘after/in search of’, `va/=a tu` ‘into’, `va/=a var` ‘before/in front of’, `va/=a žīr` ‘under’, and `ařā xātir` ‘because of/for the sake of’.
+- Complex secondary prepositions include `vagard/agard/ard` ‘with’, `varin/arin` ‘from/to/with/for/after’ (noted in combination with bound pronouns), and `vere` ‘towards/to’; `jür` and `mes(ɫ)e` ‘like/as’ are probably occasional Persian loans.
+- Circumpositions combine a preposition with a postposed clitic `=(a)rā`, `=(i)rā`, `=arā`, or `=ā`. The postposed element may add movement/figurative meaning; isolated uses are unclear. Belelli says these forms are presumably related to verbal particles but the relationship is opaque. Keep as an advanced research note, not a fully generalized rule.
+- Editorial caution: this is a high-density lesson. Split into primary prepositions, secondary/spatial-temporal constructions, and circumpositions, or keep the last as an advanced appendix. Preserve distinction between preposition `va`, clitic `=a`, demonstrative `=a`, and nominal suffix `-a`.
+
+### Lesson 23 — Conjunctions (§3.12, p.143)
+- Most frequent coordinator is clitic `=ö` ‘and’, usually repeated after each term in an enumeration; simple juxtaposition with pause and optional `=ö` before the last term is also possible. It may be reinforced by additive `=īš`.
+- Correlative conjunctions: `(h)am … (=ö) (h)am` ‘both … and’; `či … (=ö) či` ‘whether … or’ / ‘both … and’; `na … (=ö) na` ‘neither … nor’; `yā` ‘or’, including repeated `yā … (=ö) yā` ‘either … or’.
+- Clause-level conjunctions and adversative connectives are treated further in §3.14; e.g. `valī` ‘but/however’ appears in coordination of clauses. Do not overload this word/phrase coordination lesson with all clause-subordination material.
+- Status: source section clearly supports the core lesson; the earlier draft list should be compared to these exact forms and their optional `=ö` placement.
+
+### Source and teaching status
+1. Lessons 20–23 now have direct source-linked topic evidence, but no original learner-facing lesson texts were recovered in this pass.
+2. Harsini scope applies throughout; do not generalize these lexical lists and morphosyntactic patterns to all Laki dialects.
+3. Source transcription is provisional in places; preserve the author's uncertainty and example IDs. Avasin orthographic adaptation must be a separate reviewed layer.
+4. Particularly important contrast: `-a` definite suffix, `=a` demonstrative particle and `=a` directional clitic/preposition all occur in the same grammar but have different functions. Parse each occurrence morphosyntactically, never normalize by spelling alone.
+
+Web sources inspected:
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=147 (Adverbs, pp.126–128)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=150 (Discourse particles and additive clitic)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=152 (Adpositions)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=164 (Conjunctions)
+- https://unora.unior.it/handle/11574/204065 (official open-access Harsini monograph record)
