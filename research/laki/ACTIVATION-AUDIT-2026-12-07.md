@@ -1684,3 +1684,52 @@ Sources checked:
 - Direct DOI resolution attempt: https://doi.org/10.48564/unibafd-5ny05-56352 (not accessible in this retrieval session).
 
 Audit status: old record and file manifest rechecked; hub DOI confirmed as listed; new DOI destination not verified; no file download or audio analysis.
+
+
+## 2026-12-07 — Text 2 selected as the first Harsini audio-alignment pilot
+
+The full book text for Belelli (2021), Chapter 5, was rechecked. Text 2, **Čuwīna** (“The wooden girl”), is the best first pilot among the seven texts for a single-speaker alignment exercise:
+- Recorded in Harsin on 24 January 2014.
+- Consultant F.P., female, age 46 as reported; native to Harsin and resident in the city at recording time; elementary education.
+- Recorded in a relative's private home in Harsin.
+- Genre: tale of magic.
+- Duration in Table 15: 10:11.
+- Unlike Text 1, the book does not report multiple consultants alternating in Text 2. This makes it operationally simpler for a first speaker-consistent sample, though it remains one speaker and one narrative.
+
+### Verified text-to-audio anchors
+
+The printed transcription identifies each annotation unit by text number and paragraph number, and gives the corresponding audio start time in parentheses. The beginning of Text 2 is now verified in the book text:
+- [2:1] 00:00
+- [2:2] 00:05
+- [2:3] 00:09
+- [2:4] 00:17
+- [2:5] 00:26
+- [2:6] 00:31
+- [2:7] 00:33
+- [2:8] 00:37
+- [2:9] 00:42
+- [2:10] 00:51
+- [2:11] 00:57
+
+These are paragraph start times, not exact word-level boundaries. Do not treat them as precise vowel-token intervals. For acoustic measurement, each candidate word must be located in the corresponding WAV and its actual onset/offset measured; surrounding context and speaker turns must be preserved.
+
+### Why Text 2 is first, not the whole corpus
+
+Text 2 is selected because it is a single-consultant Harsin-native recording with clear introductory metadata and timestamped annotation units. It is not representative of all Laki, and it does not provide a controlled elicitation design. Initial pilot should:
+1. retrieve only the relevant audio asset after verifying the corpus archive's internal filename mapping;
+2. locate the first 11 timestamped units;
+3. exclude code-switching, unclear strings and non-native speech if any occur;
+4. select repeated candidate vowel environments only after listening and checking the transcription;
+5. record WAV filename, time range, orthographic/transcription form, gloss, environment, and confidence for each token.
+
+### Access identifier correction
+
+The current FD-Repo hub page (published 7 June 2026) is explicitly an access hub and says not to cite the hub itself. It lists Harsin under DOI 10.48564/unibafd-5ny05-56352, but clicking that DOI was inaccessible in this session. The older dataset-specific record remains directly accessible at DOI 10.48564/unibafd-53x0k-zxv69 and exposes the three files and checksums. Thus the new DOI is confirmed as a hub-listed access identifier only; its destination and file payload are still unverified. Do not describe the old record as superseded.
+
+Sources:
+- Belelli 2021, Chapter 5, Text 2, printed pp.253–255 onward; online text extraction: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
+- Belelli 2021, Table 15, printed p.227; Text 2 metadata and duration.
+- FD-Repo hub, published 2026-06-07, lines 13–15 and 36–42: https://fd-repo.uni-bamberg.de/records/gwpts-v7x40
+- Dataset-specific FD-Repo record, lines 11–30: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+
+Audit status: Text 2 metadata and first 11 paragraph start times verified against book text; exact word boundaries, WAV filename mapping, audio download and listening remain pending.
