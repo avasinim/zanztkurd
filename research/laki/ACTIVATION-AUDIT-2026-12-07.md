@@ -4919,3 +4919,122 @@ Examples include **āw=irā** ‘into the water’, **mašad=irā** ‘to Mashha
 ### Research status
 
 The Harsini inventory of primary prepositions, secondary prepositions and circumpositions is documented from Belelli's grammar. Some forms are rare, have one attestation, or have uncertain interpretation. No equivalent full paradigms for Češin or Kākāvandi are established in this section; comparative work remains open.
+
+
+## Research section 22 — Harsini coordination and subordination: clause-level syntax
+
+### Scope and source
+
+Based on Belelli (2021), §3.14, pp.195–210, with the conjunction inventory in §3.12, pp.143–144. The account is specifically about the Harsini variety documented in the book. The source distinguishes coordination (grammatically equivalent units) from subordination (a dependent clause related to a main clause). It emphasizes that subordinating link-words may be omitted, leaving parataxis; in such cases, the relationship is inferred from context. Tense and mood choice is semantically motivated rather than governed by a rigid sequence-of-tense rule.
+
+### 1. Coordination of clauses and sentences
+
+The conjunctions used to coordinate words and phrases also join clauses and sentences:
+
+- **=ö** ‘and’ coordinates clauses. Example (411): ‘He puts the rock at its entrance and goes away.’
+- **na … (=ö) na** ‘neither … nor’ coordinates negative alternatives. Example (412): ‘I am neither a sprite nor a human being.’
+- **či … (=ö) či** ‘whether … or’ / ‘both … and’ can coordinate alternatives or paired constituents. Example (413) uses it with two subjunctive verbs: ‘whether they get it or not, they must maintain this tradition.’
+- **yā** ‘or’ can occur alone, or be repeated as **yā … (=ö) yā** ‘either … or’. Example (414): ‘they are ten or twelve households.’
+- **valī** ‘but, however’ is an adversative connective joining clauses/sentences of equal rank. Example (415) occurs in a conditional narrative and contrasts the consequences of two alternatives.
+
+Coordinated clauses may also be juxtaposed without an overt conjunction, with or without a noticeable pause. Example (416) describes a sequence of actions (‘she fries it, puts it in a packet, and throws it to the bottom of the saddlebag’). Thus, absence of an overt conjunction does not mean that clauses are unrelated.
+
+### 2. Subordination: general properties
+
+Subordinating link-words include simple conjunctions and complex conjunctional phrases. The generalized complementizer **ki** and variants **ka, gi, ga** are by far the most frequent. They introduce subject and object complement clauses, relative clauses, and adverbial clauses with temporal, causal or consecutive meanings. They also combine with conjunctions, pronouns, adverbs and prepositions to form more specific subordinators.
+
+Subordinating elements are often omitted, producing parataxis. Where a subordinator is absent, the semantic relation must be recovered from context. Mood selection follows a broad semantic contrast:
+
+- **Subjunctive** is used when the dependent event is eventual, contingent, uncertain, possible, desired or otherwise non-factual.
+- **Indicative** is used when the event is presented as real or factual.
+- **Imperfective** can express irreality, particularly in counterfactual constructions.
+
+These are general tendencies, not mechanical rules: the source notes that tense and mood are selected according to meaning.
+
+### 3. Complement clauses
+
+Subject and object complement clauses can be introduced by **ki** (or its variants) or occur without an overt complementizer.
+
+- After verbs of saying, observing, verifying, knowing, believing or feeling, the dependent verb is normally **Indicative**. Examples include **ma-zān-im (ki) …** ‘I know (that) …’ and **mardim m-uš-in (ki) …** ‘people say (that) …’.
+- After a main verb expressing doubt, and after expressions of necessity, hope, decision, habit or volition, the **Subjunctive** is preferred.
+- Impersonal expressions of supposition, necessity, decision or evaluation also normally take the Subjunctive. If the event is already accomplished or its certainty is emphasized, the Indicative may occur instead.
+- Complement clauses can introduce direct speech after a verb of saying/thinking; the introductory verb can also be implicit.
+
+Do not teach **ki** as obligatory: omission and parataxis are documented. Do not teach the Subjunctive as a universal complement-clause marker: the main-clause meaning and the speaker's presentation of the event determine the choice.
+
+### 4. Relative clauses
+
+Relative clauses are introduced by **ki** (or variants) and follow their antecedent. The antecedent may be repeated or cross-referenced inside the relative clause by a personal or demonstrative pronoun.
+
+The source distinguishes:
+
+- **Restrictive/determinative** relatives, which identify or delimit the nominal head.
+- **Non-restrictive/appositive** relatives, which add supplementary information.
+- An intermediate type in cleft constructions, where a relative clause supplies essential information but is not a straightforward restrictive modifier.
+
+The head of a restrictive relative clause may optionally carry the relative particle **=ī** (realized **=y** before /a/ and /ā/ and not realized after /ī/). The particle is often omitted. A demonstrative adjective on the head normally excludes the relative particle, although an example with both is attested. In restrictive relatives, **ki** is closely attached in pronunciation to the nominal head; non-restrictive relatives are separated by a short pause and the head is not overtly marked.
+
+Indefinite relative clauses can be introduced by **har ke/har kī** ‘whoever’, **har čī** ‘whatever/whichever’, **har kām** ‘each one’, **har je** ‘wherever’, or a noun preceded by **har**. The complementizer can follow these expressions but is often omitted. Indicative is used for factual readings; Subjunctive is preferred for contingency or doubt.
+
+### 5. Adverbial clauses
+
+Belelli identifies temporal, purposive, consequential, causal, concessive and comparative relations. The source reports no adverbial clauses of comparison in the available Harsini material; this is an absence in the documented corpus, not proof that the construction is impossible.
+
+**Temporal clauses**
+
+- **ki** can introduce concomitant time (‘when’), placed after a nominal element in the dependent clause.
+- **tā** introduces ‘until, as long as, while’; it can also mean ‘as much as/as far as’.
+- **iska (ki)** means ‘as soon as’.
+- **baʕd (a ya) ki** means ‘after’.
+- **vaxtī (ki)** and **zamānī (ki)** mean ‘when’; they can combine with prepositions, e.g. **až vaxtī (ki)** ‘since’, **tā vaxtī (ki)** ‘until’, **tā zamānī (ki)** ‘until’.
+- Temporal clauses may be paratactic. When the temporal event precedes the main event, a Pluperfect may be used; Subjunctive may emphasize eventuality or uncertainty.
+
+**Purpose clauses**
+
+- **ki** or **tā** can introduce purpose (‘so that’); the dependent verb is Subjunctive.
+- Some purpose-like constructions use an Infinitive, but the source treats these examples cautiously (‘seem to involve’ an infinitive), so do not present this as an unrestricted rule.
+
+**Consequence clauses**
+
+- **ki** or **va jürī (ki)** ‘in a way that’ may introduce a result/consequence clause; parataxis is also possible.
+- The Subjunctive occurs when the consequence is eventual or not presented as an established fact.
+
+**Causal clauses**
+
+- **ki** alone can introduce a causal clause.
+- More frequent causal linkers include **čü(n) (ki)** ‘since, because’, **ařā (ya ki)** ‘for, because’, and **bi xātir (ya ki)** ‘because, on account of’.
+
+**Concessive clauses**
+
+- The attested concessive linker is **har čī** ‘whatever, however much, much as’. The complementizer may follow but is absent in all examples in the available corpus.
+- The Subjunctive is used when the dependent event is presented as eventual.
+
+### 6. Conditional clauses
+
+The most frequent conditional conjunction is **a(ga)r** ‘if’. The tense and mood in the protasis (condition) and apodosis (result) vary according to the semantics of the conditional.
+
+1. **Realizable or possible present/immediate-future condition:** the protasis normally uses Present Subjunctive; the apodosis uses Present Indicative (often future or habitual in meaning) or Imperative.
+2. **Condition in a future context but temporally prior to the result:** the protasis may use a Past tense, generally Preterite or Pluperfect functioning with a Past-Subjunctive interpretation. A rare Present Indicative protasis is also attested.
+3. **Past counterfactual:** the protasis uses Past Subjunctive and the apodosis Imperfective. The source notes uncertainty about whether Imperfective can replace Past Subjunctive in the protasis; this point must remain provisional.
+
+The book explicitly warns that the Past Subjunctive is sparsely attested in Harsini material. Do not overstate the paradigm or turn the observed pattern into an exceptionless formula.
+
+### 7. Analytical cautions and course implications
+
+1. Separate coordination from subordination: equal-rank units versus dependent clauses.
+2. Teach **ki** as a highly frequent generalized complementizer, not as the only possible subordinator and not as obligatory.
+3. Explain parataxis: clause relations can be conveyed without an overt conjunction.
+4. Present Indicative/Subjunctive selection semantically, not as a rigid tense-agreement sequence.
+5. Separate restrictive and non-restrictive relatives; explain the optional relative head marker **=ī** and its homophony with other morphemes.
+6. Teach temporal, purpose, result, causal and concessive clauses as distinct functions, with their attested linkers.
+7. Do not invent comparative adverbial clauses: none are attested in the available Harsini material according to the source.
+8. Treat Past Subjunctive and counterfactual patterns as provisional because evidence is limited.
+9. The source's Latin examples are scholarly transcription, not Avasin orthography; no pan-Laki generalization is made.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Bamberg Studies in Kurdish Linguistics 2, §3.12, pp.143–144; §3.14, pp.195–210. DOI: https://doi.org/10.20378/irb-51703. Official repository record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+
+### Research status
+
+Clause coordination, complement clauses, relative clauses, adverbial clauses and conditional clauses are documented from Belelli's Harsini grammar. Some constructions are optional, paratactic or sparsely attested. A parallel full comparison with Češin and Kākāvandi remains to be established.
