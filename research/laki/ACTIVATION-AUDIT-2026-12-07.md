@@ -632,3 +632,34 @@ The corpus record is a separate dataset from the book. Its own record identifies
 Source record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
 Audio ZIP preview: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69/preview/laki-harsin_audio-files.zip?include_deleted=0
 Text PDF preview: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69/preview/laki-harsin_all-texts.pdf?include_deleted=0
+
+
+## Repository integration audit: current Laki selection and preservation risks — 2026-12-07
+
+The current `main` branch was re-read for the six integration files. No changes were made to them.
+
+### Confirmed current UI state
+
+- `lessons/catalog.html` already contains the South Ring selector `#southChoices` and the Laki button `data-language="laki"`; the user-facing selection exists and must not be recreated.
+- `applyLanguageView(language)` currently sets `showCatalog` only for `central-course` and `phonetics`. A Laki selection therefore falls through to the generic `languageComing` message. This is the precise UI branch that must eventually be extended.
+- The current `lessons/index.json` top-level course metadata describes the Central Kurdish phonetics/phonology course; it is not a Laki course manifest. Do not append Laki lessons into this central catalog or reuse its progression IDs.
+- `COURSE-REGISTRY.md` and `PROJECT-CONTINUITY.md` contain fixed Central/Kurmanji course counts and mapping rules, but no Laki course definitions. The requested two Laki courses need a separately versioned registry section and unique course IDs, rather than silently changing the existing 58/38 course counts or mapping.
+- `learning.html` is the learning portal; the actual Laki selector is in the existing catalog hub. Do not build a duplicate South Ring entry point.
+
+### Source-text preservation risk in the existing global normalizer
+
+`script.js` has a global visible-text normalizer which applies replacements including `/وو/g -> "و"` and `/ییی/g -> "یی"` to text nodes across the document, excluding `code`, `pre`, `kbd`, and `samp` elements. This is an intentional site-wide Avasin spelling policy for authored UI text, but it can corrupt verbatim research transcriptions if a future lesson places source forms in ordinary paragraph/list/table text. This directly conflicts with the Laki project requirement to preserve source transcriptions exactly.
+
+Before publishing any Laki source material, the rendering layer must introduce an explicit source-preservation boundary (for example a dedicated `source-transcription` element/class that the normalizer skips, plus a separate Avasin-adaptation field). Do not globally disable or rewrite the normalizer for the whole site; that could alter existing courses. Also ensure IPA, source Latin transcription, morpheme segmentation, glosses, and Avasin-script adaptation are separately marked and styled.
+
+### Safe integration plan (not yet implemented)
+
+1. Recover original Laki lesson texts and resolve the documented 35–40 numbering conflict. Current Library search surfaced the 2026-11-28 closeout snapshot and 2026-12-06 continuation README, but not the missing verbatim lessons 1–34 or full original lesson sequence. The snapshot explicitly says those originals are not contained in it. Do not reconstruct them from the index.
+2. Define two isolated course IDs and two course manifests for Laki; preserve the South Ring selector and route its existing `data-language="laki"` value to a new Laki catalog view only after the actual lesson inventory is approved.
+3. Keep Laki lesson pages in a dedicated path/namespace, with independent progression keys and access checks. Do not reuse Central Kurdish `lessons/index.json` entries or existing `course-current` IDs.
+4. Add a source-text wrapper/escape contract before adding corpus examples, so the global normalizer cannot mutate source transcription.
+5. Test the selection, catalog, student access, progression, search/filter, mobile layout, and source-text exactness on the feature branch only. No production deploy or merge without explicit approval.
+
+### Current decision
+
+**No production UI changes yet.** The blocker is not the South Ring selector (it exists); the blockers are the missing original lesson texts, the unresolved lesson numbering, the lack of approved Laki course manifests, and the need for a source-transcription preservation boundary. This audit is grounded in the current `main` file contents and Library search; it does not claim the files do not exist anywhere outside the searched Library results.
