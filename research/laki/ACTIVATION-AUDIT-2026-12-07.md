@@ -4523,3 +4523,70 @@ Belelli treats `tir` separately in §3.6.1 (p. 118): it attaches prosodically to
 ### Research status
 
 The Harsini interrogative inventory, direct/indirect question use, animacy contrast, and principal indefinite expressions are directly checked against Belelli (2021). A few forms are explicitly single occurrences or secondarily cited from Fattah (2000); these are marked as limited evidence. No equivalent complete interrogative/indefinite paradigms for Češin or Kakavandi are asserted here.
+
+
+## Research section 17 — Harsini interrogatives and indefinites: forms, animacy and clause use
+
+### Scope and source control
+
+This section records the interrogative and indefinite systems documented for Harsini by Sara Belelli (2021), §§3.5–3.6, pp. 107–119. It is a dialect-specific descriptive record, not a pan-Laki paradigm. Belelli explicitly notes that interrogative words include pronouns (many also usable adjectivally) and adverbs, and that they occur in both direct and indirect questions. Interrogatives and indefinites partially preserve an animacy distinction: compare animate **kī** ‘who?’ with **ča/čī** ‘what?’ and related forms. The source's Latin transcription is retained here; it is not an Avasin orthographic proposal.
+
+### 1. Interrogative pronouns and adjectives
+
+- **kī** ‘who?’ is the animate interrogative pronoun. It occurs in direct questions and embedded/indirect questions. Example (146): **kī sar āyl-il-a mö-w(i)ř-ī?** ‘Who (could) slaughter the children?’ Example (147): **b-ün-im tö kī=t** ‘Let me see who you are.’
+- **ča** ‘what?’ is an interrogative pronoun. Example (148): **ča me-yt-ī=a nām=im?** ‘What do you want from my name?’
+- **če** ‘what?/which?’ is an interrogative adjective, not simply interchangeable with the pronoun **ča**. A noun modified by **če** is normally followed by an indefinite suffix. Example (149): **če hösn-ī dir-ītin homa?** ‘What virtue do you have?’
+- **čī** is reported as a pronominal form attested only before the enclitic third-person singular copula **=a** in the corpus: **ya čī=a?** ‘What is this?’ This restriction describes the available Harsini material; it should not be elevated to an exceptionless rule for all Laki.
+- **čü** ‘how?’ is another interrogative adverb. Example (152) asks how someone stole a camel: **ī šotor=a čü dözī-t=a?**
+
+The distinction between **ča** (pronoun) and **če** (adjective) is especially important for analysis and teaching. The indefinite suffix after a noun modified by **če** is part of the attested construction, not an optional spelling addition.
+
+### 2. Interrogative adverbs and prepositional combinations
+
+The Harsini inventory also includes spatial and reason/purpose interrogatives. The documented forms combine with prepositions to specify direction, source or purpose:
+
+- **ku / kura** ‘where?’; with **ařā** ‘to’, **ařā ku / ařā kura** means ‘where to?’ Example (163): **ařā ku=a ma-č-ī?** ‘Where are you going?’
+- **vere ku / vere kura** asks ‘towards which direction?’
+- **va ku** asks ‘from where?’ or in context ‘to where?’ Example (167): **tö va ku hāt-ī?** ‘Where did you come from?’
+- **va kī** asks ‘from/to whom?’
+- **ařā ča** means ‘what for?’ or ‘why?’
+- **va pey če** means ‘for what purpose?’ or ‘after what?’
+
+These forms show that interrogative meaning is not carried by a single isolated word alone: prepositions contribute spatial or purposive relations. The source also records the interrogatives in indirect questions, so a course description should not restrict them to sentence-initial direct questions.
+
+### 3. Indefinite pronouns and animacy
+
+Belelli describes Harsini indefinites as pronouns and adjectives, simple and complex. Many forms overlap or resemble one another and may also function as adverbs or relative pronouns. The animacy contrast is visible in pairs such as **kasī** ‘somebody’ versus **hinī** ‘something’, and **har kī / har ke** ‘whoever, anybody’ versus **har čī / har če** ‘whatever, anything’.
+
+Attested examples include:
+
+- **kas(ī)** ‘one, somebody, someone’; in negative sentences it can mean ‘nobody’. Example (171): **mi dī kas n-er-im** ‘Well, I have nobody.’ Example (172): **kas-ī b-āy b-öwr-et=e** ‘Someone would come and take it.’
+- **ahad(ī)** is described as comparable to **kas(ī)** in meaning and function. In the texts examined, it occurs only in combination with **hüč/hīč** ‘nothing, anything, none, any’, producing complex indefinites.
+- **yak(ī), yek(ī)** ‘one, somebody, someone’. Examples include **yak-ī m-uš-e** ‘one says’ and **yek-ī m-āy** ‘someone comes’. The form **yak** can also have a distributive reading ‘each (one)’ and, in some contexts, a reciprocal interpretation; each use must be diagnosed from context rather than assumed from the form alone.
+- **hüč** ‘any’ occurs with an indefinite-marked noun in a negative clause: **hüč xwidā-ī n-er-im** ‘I’m wretched!’ (literally, ‘I don’t have any God’).
+- **čan midat-ī** ‘some time’ and **har āw-ī** ‘whichever (kind of) water’ illustrate indefinite suffixes with quantifiers where singularity is not necessarily implied.
+
+### 4. Interaction with indefinite suffixes
+
+Indefinite suffixes **-e** and **-ī(k)** may attach directly to indefinite pronouns. With indefinite adjectives, they attach to the noun or noun phrase being modified. Indefinite adjectives normally precede the nominal they modify. The quasi-article **ye**, historically related to **yak** ‘one’, precedes a noun or noun phrase and may reinforce indefiniteness or singularity; it often co-occurs with an indefinite suffix, as in **ye žin-īk** ‘a woman’ and **ye pyā-ī** ‘a man’.
+
+Crucially, the suffix does not always signal a single countable individual: the source's **čan midat-ī** ‘some time’ and **har āw-ī** ‘whichever water’ show that the interpretation depends on the quantifier and construction. This prevents a simplistic equation of every indefinite suffix with singular ‘a/an’.
+
+### 5. Cautions and course implications
+
+1. Keep **kī** ‘who’ distinct from **ča/čī** ‘what’; the source explicitly describes an animacy distinction.
+2. Teach **ča** as a pronoun and **če** as an adjective, with the usual indefinite marking on the modified noun phrase.
+3. Mark **čī** before **=a** as a corpus observation, not a universal prohibition on other environments.
+4. Present **ku/kura** and preposition + interrogative combinations as adverbial constructions, not as members of the personal-pronoun paradigm.
+5. Separate **kasī**, **yakī**, **hüč**, **har kī/har čī**, and **čan** by meaning and syntactic function; do not flatten them into one generic ‘someone/something’ class.
+6. Preserve the difference between indefinite pronouns and indefinite adjectives, even where their surface forms overlap.
+7. Do not copy these Harsini forms into a general Laki lesson without comparative evidence from other varieties such as Češin and Kakavandi.
+8. The examples below are scholarly Latin transcription and glosses. They must not be silently converted into Avasin spelling or treated as a standardized Laki orthography.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Bamberg Studies in Kurdish Linguistics 2, §§3.5–3.6, pp. 107–119, especially examples (146)–(172). DOI: https://doi.org/10.20378/irb-51703. Official open-access record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+
+### Research status
+
+The Harsini interrogative and indefinite examples above are directly attested in Belelli's published grammar. No parallel complete paradigm for Češin or Kakavandi has been established in this section. The section therefore documents Harsini only and leaves cross-dialect equivalence open.
