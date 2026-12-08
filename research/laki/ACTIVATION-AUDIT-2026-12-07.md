@@ -2499,3 +2499,98 @@ The paradigms above are compound forms of lexical verbs. Belelli separately give
 - Direct PDF, Perfect and Pluperfect discussion: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=194
 - Direct PDF, Pluperfect paradigm: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=196
 - Belelli (2021), official repository record and open-access PDF: https://unora.unior.it/handle/11574/204065
+
+
+## 2026-12-08 — Harsini non-finite forms and copula paradigms
+
+Primary source: Belelli (2021), §§3.13.9 and 3.13.11.1–3.13.11.2, pp. 176–183. All forms below are explicitly Harsini; do not generalize them to every Laki variety.
+
+### Infinitive
+
+The Infinitive is formed from the Past stem with **-(i)n**. The vowel /i/ is realized only after consonant-final stems. It is a verbal noun and can take nominal suffixes and possessive bound pronouns, occur as subject/direct object/indirect object, and retain complements.
+
+Source example:
+- **āwird-in** ‘bringing’ (PST ‘bring’ + INF), in **āyl āwird-in za(h)mat=a** ‘Delivering a child is hard work’ (literally ‘bringing a child is effort’).
+
+Infinitives also appear to function as the predicate of purpose adverbial clauses (§3.14.2.3); Belelli phrases this observation cautiously.
+
+### Past Participle
+
+The Past Participle is formed from the Past stem with endings conditioned by the stem-final segment:
+- **-ī / -e** after consonant-final stems;
+- **-ā** after stems ending in /y/;
+- zero suffix after vowel-final stems, where the form coincides with the bare Past stem.
+
+It normally functions adjectivally and can also be nominal. It may retain complements. The corpus contains few examples, so its productivity and full distribution should not be overstated.
+
+Attested example:
+- **gwiɫ=a** ‘laughing’ (PST.PTCP) in a description of a person from whose mouth flowers emerge. In this context the participle has a Present-Gerund-like interpretation; it is not a basis for claiming that all Harsini participles are progressive.
+
+### Present clitic copula
+
+| Person | Form | Attested/conditioned variants |
+|---|---|---|
+| 1SG | **=im** | **=m** |
+| 2SG | **=ī(t)** | **=y(t), =t** |
+| 3SG | **=a(s)** | **=s(a)**; **=ya** is uncertain |
+| 1PL | **=īmin** | **=ymin, =min** |
+| 2PL | **=ītin** | **=ytin, =tin** |
+| 3PL | **=in** | **=n** |
+
+The bracketed/variant forms are conditioned by the preceding vowel. In particular, after /a/ or /ā/, the first listed alternative is used in the relevant persons; for 3SG after /a/, Belelli attests **=sa**, not Fattah's **=ya**. A possible **=ya** after /ā/ remains unconfirmed. For 1SG and 3PL after other vowels, /i/ is generally retained but may be dropped in rapid speech. Initial /a/ variants are attested for 1SG and 3PL, but their conditioning is not established.
+
+The Present clitic copula can itself serve as the predicate of ‘be’ clauses and is also used to build the lexical-verb Perfect. Its 3SG form occurs in the Harsini Perfect construction.
+
+### Negative Present copula
+
+The negative Present Indicative copula is **not enclitic**. Belelli records:
+
+| Person | Negative form |
+|---|---|
+| 1SG | **nī(i)m** |
+| 2SG | **nī(t)** |
+| 3SG | **nīya** |
+| 1PL | **nīmin** |
+| 2PL | **nītin** |
+| 3PL | **nī(i)n** |
+
+Do not derive these by simply attaching a negative prefix to the positive clitic copula; the source treats them as full negative forms.
+
+### Past clitic copula
+
+| Person | Form |
+|---|---|
+| 1SG | **=üm** |
+| 2SG | **=üt** |
+| 3SG | **=ü(t)** |
+| 1PL | **=ümin** |
+| 2PL | **=ütin** |
+| 3PL | **=ün** |
+
+The Past clitic copula forms the Pluperfect of lexical verbs. In the available Harsini material, these Past clitic forms are not attested as the main predicate of ordinary past ‘be’ clauses; the full Preterite of **bīn** ‘be/become’ is used instead.
+
+### The verb ‘be/become’ (bīn)
+
+The lexical verb **bīn** has Past stem **bī-** and Present stem **bu-**. It expresses both ‘be’ and ‘become’, but the Present Indicative forms are normally used for ‘become’, since present ‘be’ is usually expressed by the clitic copula.
+
+Belelli provides reconstructed paradigms for several cells and explicitly warns that many forms are unattested in the corpus and require native-speaker verification. The initial /b/ undergoes lenition after modal and negative morphemes; the resulting glide and vowel coalescence affect the surface forms. Therefore:
+- treat the published full paradigm as provisional where marked/reconstructed;
+- do not present unattested forms as corpus examples;
+- verify uncertain pronunciation and contractions with Harsini speakers before learner publication.
+
+### Teaching and publication safeguards
+
+1. Teach Infinitive as a nominalized verbal form, not merely an English-style dictionary label.
+2. Keep Past Participle evidence limited; its corpus frequency is low.
+3. Teach the Present clitic copula, negative Present copula and Past clitic copula as three distinct paradigms.
+4. Keep the lexical verb **bīn** separate from the copulas.
+5. Label reconstructed forms and uncertain allomorphs explicitly; native-speaker validation is required before turning them into fixed learner drills.
+6. Preserve the source's Latin transcription in research notes. Avasin-script transliteration is a separate editorial operation, not a claim that Belelli used that orthography.
+
+### Sources checked
+
+- Belelli (2021), §§3.13.9–3.13.11.2, open monograph: https://unora.unior.it/handle/11574/204065
+- Infinitive, p. 176: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=197
+- Past Participle, p. 177: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=198
+- Present and Past clitic copula, pp. 179–181: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=200
+- Verb ‘be/become’ and provisional paradigms, pp. 181–183: same open PDF, §§3.13.11.2.
