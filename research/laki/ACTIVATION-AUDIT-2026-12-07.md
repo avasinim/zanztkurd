@@ -3554,3 +3554,40 @@ The previous suggestion that the next step would be a direct Kākāvandi check r
 ### Research status
 
 The current evidence supports a three-way contrast: variable ezafe in Harsini; no nominal ezafe in the Kuhdasht variety described by Taghipour; and no ezafe in the reported Češin field data. Kākāvandi remains unresolved. The audit therefore rejects a single generalized Laki ezafe rule and requires variety labels for every nominal-linking claim.
+
+## 2026-12-08 — Kākāvandi nominal ezafe: primary-source verification
+
+Sara Belelli (2020), “Una leggenda in laki da Darb-e Gonbad (Lorestān, Iran),” §2.2 “Nome,” p. 85, directly describes the nominal phrase in Kākāvandi Laki (LK). The article's Darb-e Gonbad sample comes from fieldwork in 2013–2014; the author identifies the local speech as Kākāvandi Laki.
+
+The source states that Kākāvandi ezafe is a central vowel clitic `=i`, exceptionally realized in particularly careful speech. More commonly, the dependent element is juxtaposed after the head without a linker.
+
+Examples:
+- `ē tirafal=i māāšt=a` — ‘(from) these parts of Māhidāšt’ (overt ezafe).
+- `māl fīlṭānakas` — ‘the house of a certain person’ (juxtaposition, no overt linker).
+
+### Updated comparison
+
+| Variety | Source | Finding |
+|---|---|---|
+| Harsini | Belelli 2021, §3.1.5.1, pp. 83–85 | `=i` exists but is rarely realized; juxtaposition dominates; speaker variation |
+| Kākāvandi (Darb-e Gonbad) | Belelli 2020, §2.2, p. 85 | `=i` exceptionally realized in careful speech; juxtaposition more common |
+| Kuhdasht city variety | Taghipour 2021 | Author argues nominal ezafe is absent; internal `-a` belongs to definiteness marking |
+| Češin (Ahl-e Haqq community) | Rasekh-Mahand 2024, §4.1, pp. 239–240 | No ezafe particle in the reported field data; juxtaposition |
+
+### Geographic caution
+
+Darb-e Gonbad is in Kuhdasht County, but Belelli explicitly documents Kākāvandi Laki there. This must not be conflated with Taghipour's Kuhdasht city variety merely because both are within the broader county/region. The dialect label and actual field site matter.
+
+### Course implications
+
+- Course 1: do not prescribe a written ezafe vowel as a general spelling rule. Keep `=i` as source clitic notation until the Avasin sound-to-grapheme mapping is separately approved.
+- Course 2: teach nominal linking as dialect-specific variation. Compare Harsini and Kākāvandi (both rare/controlled `=i`, juxtaposition dominant) with Kuhdasht city and Češin (no ezafe in the cited descriptions).
+- Retain the original scholarly transcription and gloss for each example; do not convert it to Avasin script without a separate phonological and orthographic review.
+
+### Source
+
+Belelli, Sara (2020), “Una leggenda in laki da Darb-e Gonbad (Lorestān, Iran),” *Annali Sezione Orientale* 80(1–2), 80–109, §2.2, p. 85. DOI: https://doi.org/10.1163/24685631-12340094. Author post-print: https://unora.unior.it/retrieve/dfd1bedd-7165-d55a-e053-3705fe0af723/Una%20leggenda%20in%20Laki_%28post-print%29_Sara%20Belelli.pdf
+
+### Research status
+
+Kākāvandi is no longer an evidence gap for ezafe: the primary description directly records `=i`, exceptionally realized in careful speech, while juxtaposition is more common. The four-variety comparison is supported by direct descriptions but remains dialect-bounded; it does not establish a uniform rule for all Laki.
