@@ -1428,3 +1428,35 @@ Mirdehghan, Nuri & Hoseini Kargar (2015), “A Comparative Descriptive Analysis 
 - Mirdehghan, Mahinnaz, Mohammad Nuri & Niloufar Hoseini Kargar. 2015. “A Comparative Descriptive Analysis of Simple Vowels in Laki Nurabadi and Persian.” *Zabanshenakht* 5(10):147–166. Magiran record: https://www.magiran.com/volume/107319. Author-uploaded full text: https://www.researchgate.net/publication/388728773_A_Comparative_descriptive_analysis_of_simple_vowels_in_Laki_Nurabadi_and_Persian
 
 Audit status: Harsini vowel inventory checked in the full book; Nurabadi full text inspected and Tables 3–6 text checked; exact glyphs, Tables 7–10 and appendix remain open. No Avasin vowel grapheme inventory is approved.
+
+
+## 2026-12-07 — Kuhdasht phonology source re-check (Geravand et al. 2021)
+
+The Magiran bibliographic record and accessible abstract for Ramieh Geravand, Gholamhossein Karimi Doostan, Vahid Gholami & Omid Varzandeh, “Phonological System of Laki Dialect in Kouhdasht: A Survey,” *Journal of Iranian Dialects & Linguistics* 5(2), 2021, pp.295–314, were rechecked.
+
+### What the abstract directly supports
+- The target is the Laki variety of Kouhdasht.
+- The authors describe an analytic-descriptive study using field recordings from speakers reported as aged 30–70, alongside one author's native-speaker linguistic intuition and written sources.
+- The data were transcribed using IPA.
+- The abstract reports 27 consonants, nine simple vowels and six “compound vowels” (retain the abstract's wording; do not silently relabel these as six phonemic diphthongs).
+- It reports syllable structure C(C)V(C)(C), with no more than two consonants in onset or coda clusters.
+- It states that /L, ŋ, r/ cannot occur as single-consonant onsets; where the onset has two consonants, the second is /w/ or /y/.
+
+### Evidence boundary
+- This is still **abstract-level verification**. The accessible Magiran page exposes the abstract and bibliographic record, not the full paper's vowel chart, definitions, examples or detailed method.
+- No claim is made that the six “compound vowels” are phonemic diphthongs; their phonetic/phonological status must be established from the full paper.
+- The abstract does not give a participant count, speaker-by-speaker metadata, recording protocol, acoustic measurements, or minimal-pair tables.
+- The reported age range and native-speaker intuition must not be inflated into a claim of a representative or instrumentally validated sample.
+
+### Comparative and course decision
+Keep three separate evidence rows:
+1. Harsini: nine core vowel phonemes in Belelli (2021), full-book evidence, with the author's explicit caution about the need for further acoustic analysis.
+2. Nurabadi: sixteen proposed contrastive simple-vowel units in Mirdehghan et al. (2015), full text inspected; page-image verification of exact IPA glyphs and Tables 7–10/appendix remains incomplete.
+3. Kuhdasht: nine simple vowels plus six “compound vowels” in Geravand et al. (2021), abstract only.
+
+These inventories are not directly commensurable. Course 1 must not present one universal Laki vowel chart. A Harsini pilot may teach the Harsini system under its explicit variety label; comparative notes for Nurabadi and Kuhdasht must preserve their own evidence level and terminology.
+
+### Source
+Magiran record and abstract: https://www.magiran.com/paper/2292099/phonological-system-of-laki-dialect-in-kouhdasht-a-survey?lang=en
+
+Audit status: Kuhdasht abstract rechecked; full article remains inaccessible in this pass. No Avasin vowel graphemes approved.
