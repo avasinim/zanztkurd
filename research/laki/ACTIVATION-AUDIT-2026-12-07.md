@@ -5377,3 +5377,58 @@ The surface form **=a** can represent the cliticized preposition **va**, but it 
 ### Research status
 
 The Harsini primary/secondary/circumpositional system is documented from the grammar. Core items, marginal forms, clitic placement and unresolved links with verbal particles are now distinguished. A full cross-dialect comparison of adpositions remains pending.
+
+
+## 33. Harsini lexicon: dialect evidence, lexical variation and loanword caution
+
+### 1. Scope and source structure
+
+Belelli (2021), Chapter 7, is explicitly devoted to the Harsini lexicon: §7.1 “Some remarks on the lexicon of Harsini” begins on p.375; §7.2 introduces the glossary from p.379; lexical forms begin on p.383; a list of bound morphemes begins on p.459; and an English–Harsini index begins on p.467. The book is a documentation of the Harsin variety, not a comprehensive dictionary of every Laki dialect.
+
+The study's fieldwork and corpus design matter for interpreting lexical evidence: the author describes data collection in Harsin during field trips in 2014, and the companion Bamberg dataset contains seven recorded Harsini texts with audio and transcription PDFs. A word in the glossary, a word heard in one text, and a form elicited directly are not identical kinds of evidence; they should be labelled separately whenever the source permits.
+
+### 2. Lexicon as a dialectological signal
+
+Belelli notes that Laki-Kermānshāhi varieties share additional commonalities with neighbouring Laki dialects in morphology and lexicon, compared with more geographically distant Southern Kurdish varieties. Within the Laki-Kermānshāhi continuum, typical Laki traits decrease moving northwards and westwards from Harsin and Chehr, while similarities with neighbouring Southern Kurdish varieties increase. Harsin is described as having the greatest number of commonalities with Laki “proper”, including additional lexical items; Sahne is described as aligning more often with common Southern Kurdish features.
+
+This is evidence for a gradient dialect continuum, not a binary classification rule. The author also warns that Harsin contains more than one linguistic variety: Harsini and Kākāvandi Laki are both spoken in the city and should not be conflated. Therefore, a lexical item recorded in Harsin must not automatically be assigned to all residents or to all Laki.
+
+### 3. Illustrative lexical comparisons
+
+The book provides examples in which Harsini lexical forms align with Laki forms or differ from common Southern Kurdish forms. These are comparative illustrations, not a complete list of lexical correspondences:
+
+- ‘you (plural)’: Harsini **homa**, Laki **homa**, compared with a common Southern Kurdish form **īwa**.
+- ‘groom’: Harsini **zāmā**, with Laki forms including **zāmā** (and a Gawraju form **zāwā**), while several Southern Kurdish varieties have **zāwā**; the source also notes regional and Persian-influenced variants.
+- ‘eye’: Harsini **čam**, Laki **čam**, compared with common Southern Kurdish **čaw/čow**, though Ilām has **č(y)am**.
+- ‘donkey’: Harsini **xar**, Laki **xar**, and several Southern Kurdish varieties **xar**, while Gorani has **har**.
+
+These examples show why a single lexical form cannot by itself establish the historical classification of a variety. Some correspondences are shared across multiple branches, and some vary regionally.
+
+### 4. Loanwords and phonological integration
+
+The phonology chapter notes that some marginal consonants occur predominantly in loanwords, and that Arabic- and Persian-origin words can retain features that are reduced or absent in more integrated forms. For example, the source discusses simplification of consonant gemination in integrated loans, including **avaɫ** ‘first’ (Persian *avval*), **mama(d)** ‘Mohammad’ (Persian *mohammad*), **šalāq** ‘whip’ (Persian *šallāq*) and **kala** ‘head, skull’ (Persian *kalle*). It also notes that the transcription of certain Arabic-origin forms may preserve historical spelling cues that do not always correspond to a pronounced segment.
+
+For lexicographic work, this means:
+1. Do not infer the immediate donor language solely from a word's ultimate etymology.
+2. Distinguish borrowed vocabulary from inherited cognates only when the cited evidence supports that distinction.
+3. Record phonetic integration and variation rather than assuming a loanword has one invariant pronunciation.
+4. Keep the author's Latin transcription as source notation; do not convert it into Avasin orthography without a separately established mapping.
+
+### 5. Methodological rules for the Laki course archive
+
+- Label each lexical item by documented variety (e.g. Harsini, Kākāvandi, Češin) and by source.
+- Record page number, text number or corpus token where available.
+- Separate corpus-attested forms from elicited forms and forms cited from earlier literature.
+- Mark uncertain etymologies and possible Persian/Arabic/Turkic contact influence as hypotheses, not facts.
+- Do not use the Harsini glossary as a universal Laki wordlist.
+- Do not treat a form's presence in Harsin as proof that it belongs specifically to Harsini: the source highlights coexisting Harsini and Kākāvandi communities.
+- Build a comparative lexicon only when the same meaning and variety are independently documented in each source.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Bamberg Studies in Kurdish Linguistics 2, especially §§1.4–1.5, §2.1.3, §2.1.4 and Chapter 7, pp.375–467. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+- Belelli, Sara (2021), *The Laki variety of Harsin: Corpus and sound files*, Bamberg, DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69. Dataset record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69.
+
+### Research status
+
+This section adds a source-grounded framework for reading Harsini lexical evidence and for recording dialect labels, corpus provenance and loanword uncertainty. It does not yet provide a complete comparative glossary, nor does it establish a complete inventory of loanword strata for Laki. Those require direct examination of Chapter 7's glossary and additional independent dialect dictionaries and corpora.
