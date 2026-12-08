@@ -5475,3 +5475,53 @@ Course implications:
 ### Research status
 
 This section documents Harsini comparative formation, degree modification and common marking of the comparison standard. It does not establish a full comparative paradigm across Laki dialects; further dialect-specific sources are needed.
+
+
+## 35. Harsini superlative, equality comparison and intensive degree
+
+### 1. Superlative suffix -tirīn
+
+Belelli (2021), §3.2.1, pp.91–93, states that the Harsini superlative is formed with the stressed suffix **-tirīn**, segmentable as comparative **-tir** plus **-īn**. Examples given by the author include **nizīktirīn** ‘closest’ and **dürtirīn** ‘furthest’. The superlative adjective precedes its nominal head, with no ezāfe particle between adjective and noun.
+
+The source emphasizes that superlative examples in the available materials are scarce. The only corpus occurrence reported there is **be(h)tarīn řī** ‘the best way’. This is irregular: it is suppletive (there is no corresponding basic adjective in the paradigm as presented) and uses the variant suffix **-tarīn**, compared by the author with Persian **-tarin**. It must not be presented as a fully productive regular exceptionless pattern.
+
+### 2. Alternative comparative and superlative bases
+
+Some adjectives have alternative forms built on inherited comparative bases that do not occur independently in contemporary Harsini:
+- ‘good, fine, well’: **xu/xās**; comparative **xutir/xāstir** and superlative **xutirīn/xāstirīn**; alternative forms **be(h)tir** ‘better’ and **be(h)tirīn** ‘best’, based on an inherited element **beh**.
+- ‘much, many, a lot’: **zīyād/fira**; comparative **zīyātir/firatir**; alternative **bīštir** ‘more, further’, based on inherited **bīš**.
+
+These are lexicalized alternatives, not evidence that every adjective has an unattested independent base or can form the same pattern.
+
+### 3. Absolute superlative and reduplication
+
+An absolute superlative or very high degree can be expressed with the basic adjective preceded by degree adverbs such as **fira** ‘very’ and **xeylī** ‘very’. In the corpus example **xeylī tamis=a xeylī xu=a sar=it**, the repeated degree adverb intensifies the predicates; the source translation is ‘Your head is very clean; it is very good’.
+
+Reduplication can also convey an intensive or superlative-like meaning. Belelli cites **zīzī** ‘very quickly, at full speed’ and **düredür** ‘afar, far away’. These examples should be taught as lexicalized/intensive reduplicative formations, not as a universal rule that any adjective can be reduplicated to form a superlative.
+
+### 4. Equality comparison
+
+For comparison of equality, the adjective remains in its basic form. The standard is introduced by **jür** (or possibly **čü**) ‘like, as’. Examples include:
+- **pyā-ke=yš jür mi sāde=a** — ‘The man, well, is simple like me’.
+- **ye nafar jür mi dānā** — ‘A person as wise as me’.
+
+The source marks the analysis of **čü** as possible rather than certain; therefore, **jür** is the secure teaching example, while **čü** should remain a qualified note.
+
+### 5. Course implications and correction
+
+This section completes the Harsini comparison system that was only partly described in the preceding section:
+1. Comparative: stressed **-tir**; regionally reported **-tirik** is confirmed in the DoBeS corpus.
+2. Superlative: stressed **-tirīn**, with limited direct corpus evidence and some lexical irregularity.
+3. Equality: basic adjective + standard introduced by **jür** (possibly **čü**).
+4. Absolute high degree: **fira/xeylī** + basic adjective.
+5. Intensive meaning may also be expressed by lexicalized reduplication.
+6. The earlier section's statement that -tirīn would be a topic for future work is now superseded by this source-checked section; superlative formation is documented, though corpus attestations remain scarce.
+7. Do not generalize these Harsini patterns to all Laki varieties without separate evidence. All forms here preserve Belelli's Latin scholarly transcription and are not Avasin orthography.
+
+### Source
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.2.1 “Degrees of comparison”, pp.91–93. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+
+### Research status
+
+The Harsini comparative, superlative, equality and absolute/intensive comparison patterns are now documented from the primary grammar. Superlative evidence is explicitly limited; a comparative paradigm for Češin and Kākāvandi remains pending independent source verification.
