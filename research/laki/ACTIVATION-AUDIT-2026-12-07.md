@@ -2690,3 +2690,109 @@ This section adds the mood-specific paradigms and examples; it does not change t
 - Direct paradigm text for Present Subjunctive and irregular **dāštin**: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
 - Belelli (2021), Prohibitive paradigm and clitic-linked examples, p. 168: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=189
 - Official open-access monograph record: https://unora.unior.it/handle/11574/204065
+
+
+## 2026-12-08 — Harsini complex verbs, light verbs, particles, causatives and passives
+
+Primary source: Belelli (2021), §§3.13.1.3–3.13.2.2, pp. 150–157. This section documents Harsini only.
+
+### 1. Complex verb types
+
+Belelli distinguishes two broad patterns:
+1. A nominal component followed by a simple/light verb.
+2. A simple verb combined with a preverb or a postverbal particle.
+
+The nominal component can be a noun (action, abstract or concrete/instrumental), adjective, adverb or prepositional phrase. It carries most of the lexical meaning; the light verb contributes the verbal structure and inflection. This is a highly productive word-formation strategy in Harsini, and many nominal components are Arabic- or Persian-derived.
+
+### 2. Frequent light verbs with nominal components
+
+| Past stem / Present stem | Basic meaning | Attested semantic combinations (component + verb) |
+|---|---|---|
+| **kird- / ka-** | do, make | **kār** ‘work’; **daŋ** ‘call’; **šü** ‘marry’; **eʕlām** ‘announce’; **pāk** ‘clean’; **āzād** ‘free’; **tamām** ‘complete’; **gwim** ‘lose’ |
+| **bī- / bu-** (surface variants wī-/wu-) | become | **tamām** ‘end’; **řad** ‘pass’; **gwim** ‘get lost’ |
+| **āwird- / ār-** | bring | **šāns** ‘be lucky’; **xiř** ‘turn around’; **va/=a gīr** ‘find’ |
+| **hāt- / ā(y)-** | come | **va/=a gīr** ‘be found’ |
+| **kat- / kat-** | fall | **va/=a gīr** ‘be found by chance’; **va/=a miney** ‘follow/search for’; **va/=a řī** ‘start/set out’; **etefāq** ‘happen’ |
+| **dā- / de-** (surface yā-/e-) | give | **sar** ‘visit’; **guš** ‘listen’; **diru** ‘lie’; **xafat** ‘despise/humiliate’; **āgir** ‘set fire’; **edāma** ‘continue’; **sidā** ‘call’; **qarār** ‘establish/place’; **va/=a gīr** ‘catch/imprison’ |
+| **girt-, gird- / gir-** | take, get | **bāɫ** ‘take flight’; **āzīyatī** ‘be in mourning’; **va/=a nwā** ‘block’ |
+| **xword- / xwa-** | eat | **guɫ** ‘be deceived’ |
+| **dāšt- / dir-** (surface yāšt-/y(i)r-) | have | **dus** ‘like’; **fāyīda** ‘be useful/avail’ |
+| **čī- / č-** | go | **va/=a beyn** ‘be destroyed’; **va/=a das** ‘lose/be lost’ |
+| **nyā- / n-** | put, place | **va/a= dār** ‘cook/put on the stove’; **va/a= řuwāɫ** ‘chase’ |
+| **dī- / bīn-** (surface yī-/wīn-) | see | **xāw** ‘dream’ |
+| **kišyā- / kīš-** | draw | **tey** ‘mop’ |
+| **āyšt- / āž-** | throw | **řü** ‘demand/urge’ |
+
+These are lexical pairings, not a productive rule that any nominal can combine freely with any light verb. The same nominal component may occur with different light verbs and yield different meanings or valency.
+
+### 3. Inflection and modal prefix in complex verbs
+
+Complex verbs inflect on their verbal component like simple verbs. The key distinction is that the modal prefix **bi-**, obligatory with simple verbs in Subjunctive/Imperative constructions, is optional and often omitted with complex verbs containing nominal components.
+
+Attested example:
+- **mi ařā=t ča diris ka-m?** — ‘What shall I make for you?’
+  The verbal component **ka-** carries the 1SG ending; the nominal component is **diris**.
+
+Do not turn this optionality into a blanket rule for all complex verbs, especially those with verbal particles rather than nominal components.
+
+### 4. Verbal particles
+
+A second complex-verb type combines a simple verb with a semantically opaque particle. These particles add spatial or manner-related nuances. Harsini commonly uses postverbal particles where many other Southern Kurdish varieties use preverbs; this is described as a characteristic of the Laki-Kermānshāhi subgroup, with Sahne noted as a partial exception.
+
+| Particle | Typical nuance | Source example / gloss |
+|---|---|---|
+| **=ör** | movement upwards | **ma-pař(-e)=ör** ‘jumps up’; **ma-gir-e=ör=ī** ‘picks it up’ |
+| **=(e)r** (possibly =(a)r) | movement outwards | **āwird-im=as=er=e** ‘I brought her father out’ (idiomatic ‘I cursed her’) |
+| **=(i)rā / =(a)rā** | movement downwards or around | **gird-im=e=rā** ‘I encircled/besieged it’ |
+| **=ā** | movement backwards, repetition or change of state | **hāt-im=as=ā** ‘I have come back’; **bi-ka-t=ā** ‘unpack/open!’ |
+| **=(a)r** | with **dā-/de-**, ‘hit/beat/strike’ | lexical particle function noted by the author |
+| **=ow** | one attestation with **kird-/ka-**, ‘open’ | **kird-ø=ow** ‘he opened’ |
+
+The particle meanings are described as typical tendencies, not rigid one-to-one translations. Do not equate every postverbal particle with a single Kurdish preverb.
+
+### 5. Preverbs and evidential caution
+
+The preverb **dir** ‘out’ is reported by Fattah (2000) as rarely used in Harsini (e.g. **dir čī(i)n** ‘go out’, **dir hātin** ‘come out’, **dir āwirdin** ‘take out’). Belelli notes that the examples are not supported by additional primary data in the corpus at her disposal. Keep this as a secondary-source note, not a core productive Harsini rule.
+
+### 6. Causative / transitivizing morphology in simple verbs
+
+For some simple verbs, a causative/transitivizing derivation adds **-in-** to the Present stem and corresponds to a Past stem in **-ān-**. The resulting verbs are transitive and conjugate regularly.
+
+Source examples:
+- **gīrd-** ‘go around/search’ → **gīrdin- / *gīrdān-** ‘bring around, turn’.
+- **š(i)k-** ‘break (intransitive)’ → **š(i)kin- / šikān-** ‘break (transitive)’.
+
+The author cautions that not every derived form has a straightforward factitive ‘cause to X’ meaning; many are simply transitive counterparts of intransitive verbs. The more accurate functional description is therefore often **transitivizing -n-**, not a universal causative.
+
+Not all verbs participate: verbs with unpredictable stems generally lack this counterpart, and the derivation is lexically restricted.
+
+### 7. Passive morphology in simple verbs
+
+Passive forms are sparsely attested in the Harsini corpus. The documented pattern for simple transitive verbs is:
+- Present passive stem: active Present stem + **-ir-**.
+- Corresponding Past passive stem: ends in **-yā-**.
+
+Source illustration:
+- Active ‘cut’: Past **biřī-**, Present **biř-** (with attested surface forms affected by initial lenition).
+- Passive ‘be cut’: Past **biřyā-**, Present **biřir-**; attested Present Subjunctive 3SG **böwřire**.
+
+The **-ir-** passive Present marker is specifically associated with the Laki-Kermānshāhi group; most other Southern Kurdish varieties use **-ya-**. A proposed alternative passive Past pattern in **-iryā-** for a small set of verbs, including ‘put/place’, is explicitly not confirmed by the primary data. Do not teach it as established.
+
+For complex verbs, passive/valency changes are often lexical: the speaker selects a different light verb rather than applying a uniform passive suffix.
+
+### 8. Correction and learner-publication safeguards
+
+- Complex-verb pairings are lexical entries and must be individually verified; do not generate unattested combinations.
+- Distinguish nominal-component complex verbs from verbal-particle constructions.
+- Distinguish genuine causatives from transitivizing counterparts.
+- The Harsini passive corpus is limited; mark the pattern as documented but sparsely attested.
+- Preserve starred/reconstructed stems as reconstructions, not attested forms.
+- An earlier conversational example **na-kwiš-a=m** was not substantiated by the source passage checked for this section; do not reuse it as a Belelli example unless independently located and verified.
+- Keep source Latin transcription distinct from any future Avasin-script editorial transliteration.
+
+### Sources checked
+
+- Belelli (2021), §§3.13.1.3–3.13.2.2, pp. 150–157: https://unora.unior.it/handle/11574/204065
+- Direct PDF, complex verbs and particles, pp. 152–157: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=173
+- Direct PDF, causative/passive stems, pp. 150–152: same open monograph, §§3.13.1.3–3.13.1.4.
+- University of Bamberg open-access record and CC BY 4.0: https://fis.uni-bamberg.de/handle/uniba/51703
