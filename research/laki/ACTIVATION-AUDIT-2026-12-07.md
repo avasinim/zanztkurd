@@ -6264,3 +6264,69 @@ These are minimal or near-minimal pairs as classified by the author; not every p
 ### Research status
 
 This section records the nine-vowel Harsini analysis, phonetic variation and the author's minimal/near-minimal pairs. It is not a pan-Laki vowel chart. Acoustic verification and comparison with other Laki varieties are still needed before deriving Avasin grapheme rules.
+## 50. Harsini consonant contrasts: minimal and near-minimal pairs
+
+### 1. Purpose and evidence quality
+
+Belelli (2021), §2.1.2, lists minimal and near-minimal pairs from the available Harsini materials to support consonant contrasts. The examples are grouped by voicing, place, manner, nasality, lateral/rhotic distinctions and other contrasts. They are documentation-based examples, not the result of a controlled laboratory perception experiment. Some pairs support phonemic status only tentatively, especially for /ġ/, /ŋ/ and /ɫ/.
+
+### 2. Voicing contrasts
+
+- /p/ : /b/: pül ‘money’ – bül ‘ash’; pā ‘foot’ – bā ‘come!’
+- /t/ : /d/: tīr ‘arrow’ – dīr ‘late’; tā ‘until’ – dā ‘mother’; tö ‘you’ – dö ‘two’
+- /k/ : /g/: kuɫ ‘back’ – guɫ ‘deceit, trick’
+- /č/ : /j/: ču ‘wood’ – ju ‘canal’; čam ‘eye’ – jamʕ ‘assembly, together’
+- /f/ : /v/: farq ‘difference’ – vark ‘lamb’
+- /s/ : /z/: sard ‘cold’ – zard ‘yellow’; sar ‘head’ – zař ‘gold’
+- /š/ : /ž/: šīr ‘milk’ – žīr ‘under’
+
+### 3. Place contrasts
+
+- /p/ : /t/: pā ‘foot’ – tā ‘until’
+- /t/ : /č/: tü ‘berry’ – čü ‘how?’
+- /č/ : /k/: čam ‘eye’ – kam ‘little’; čuɫ ‘empty’ – kuɫ ‘back’
+- /k/ : /q/: kār ‘work’ – qār ‘cave’; eškāɫ ‘complication’ – ešqāɫ ‘rubbish’
+- /b/ : /d/: bār ‘load’ – dār ‘tree’
+- /d/ : /j/: dā ‘mother’ – jā ‘place’; dām ‘I gave’ – jām ‘cup, goblet’
+- /j/ : /g/: jā ‘place’ – gā ‘cow, calf’
+- /f/ : /s/: haf ‘seven’ – has ‘there is’
+- /f/ : /š/: pifī ‘(animal) lung’ – pišī ‘cat’
+- /s/ : /š/: sā ‘shadow’ – šā ‘king’; bus ‘stop!’ – buš ‘say!’
+- /š/ : /x/: šā ‘king’ – xā ‘egg, testicle’
+- /x/ : /h/: xar ‘donkey’ – har ‘each, every’
+- /v/ : /z/: var ‘in front, before’ – zař ‘gold’
+- /z/ : /ž/: nāz ‘delicate, sweet’ – nāž ‘don’t throw!’
+- /m/ : /n/: šām ‘dinner’ – šān ‘shoulder’; mān ‘they come’ – nān ‘bread’
+
+### 4. Manner and other consonant contrasts
+
+- Stop/fricative: /t/ : /s/ tā ‘until’ – sā ‘shadow’; /d/ : /z/ dī ‘then’ – zī ‘quickly’, bād ‘wind’ – bāz ‘falcon’.
+- Affricate/fricative: /č/ : /š/ čü ‘how?’ – šü ‘husband’.
+- Stop/fricative: /k/ : /x/ ku ‘where?’ – xu ‘well, fine’; /g/ : /x/ gā ‘ox/cow/calf’ – xā ‘egg’; /q/ : /x/ qār ‘cave’ – xār ‘thorn’.
+- Nasal/stop: /m/ : /b/ mār ‘snake’ – bār ‘load’; mīmī ‘aunt’ – bībī ‘old lady’; /n/ : /d/ bān ‘upper part, top’ – bād ‘wind’.
+- Rhotic/lateral: /ř/ : /l/ pař ‘feather’ – pal ‘leaf’ (also ‘feather’); kwiř ‘boy’ – kwil ‘all’. /r/ : /ɫ/ bār ‘load’ – bāɫ ‘wing’; gur ‘tomb’ – guɫ ‘deceit, trick’.
+- /q/ : /ġ/: qazā ‘food’ – ġazā ‘fate, destiny’. The source cautions that /ġ/ lacks unambiguous contrastive evidence except possibly word-initially.
+- /r/ : /ř/: parī ‘fairy’ – pařī ‘he/she/it jumped’; hur ‘houri’ – huř ‘saddlebag’.
+- /l/ : /ɫ/: kwil ‘all’ – gwiɫ ‘flower’.
+- /n/ : /ŋ/: mān ‘they come’ – māŋ ‘moon/month’; tan ‘body’ – taŋ ‘narrow, tight’; dan ‘they shall give’ – daŋ ‘call’.
+- /m/ : /ŋ/: dam ‘mouth’ – daŋ ‘call’; /g/ : /ŋ/: sag ‘dog’ – saŋ ‘stone’.
+
+### 5. Interpretive cautions
+
+- The source calls these minimal or near-minimal pairs; retain that qualification rather than presenting every pair as a perfectly matched minimal pair.
+- /ġ/ is marginal and strongly affected by loanword integration, speaker register and Persian literacy.
+- /ŋ/ may be a predictable allophone of /n/ before homorganic velars or the outcome of /ng/ reduction; its phonemic status remains uncertain despite isolated contrasting examples.
+- /ɫ/ is unstable in the Harsini material; its status requires caution.
+- /ř/ may be a positional variant of /r/ word-initially, but contrasts with /r/ elsewhere in the source's analysis.
+- Do not infer that every contrast listed is equally frequent or stable in every speaker's speech.
+- These are Harsini contrasts, not a pan-Laki inventory and not a direct Avasin grapheme list.
+
+### Sources
+
+- Belelli, Sara (2021), The Laki variety of Harsin: grammar, texts, lexicon, §2.1.2, pp.48–50. DOI: https://doi.org/10.20378/irb-51703
+- Official open PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- University of Bamberg Harsini corpus and audio: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+
+### Research status
+
+This section records the source's consonant minimal/near-minimal pairs and the qualifications required for uncertain segments. It is suitable as research evidence for later dialect comparison, not as a ready-made pan-Laki phoneme chart.
