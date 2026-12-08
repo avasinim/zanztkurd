@@ -146,7 +146,7 @@ Examples:
 - î duwe nefere ‘these two persons’ [BP.150], (73);
 - yerê danê hêɫê ‘three eggs’ [JH.81], (67);
 - duwê ferdê hardî ‘two sacks of flour’ [HB.61], (68);
-- çwar binê darê ‘four trees’ [KŞ.??], (69).
+- çwar binê darê ‘four trees’ (69).
 
 The classifiers and measure nouns dane ‘unit’, ferde ‘sack’, and bine ‘tree-unit’ agree in number with the preceding numeral. Numerals ‘two’ and ‘three’ normally carry the direct plural suffix -ê:
 - duwê kinaçê ‘two daughters’;
