@@ -2004,3 +2004,24 @@ Sources checked:
 - Old dataset-specific record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
 
 No corpus audio bytes were obtained; no archive extraction, checksum verification, playback or acoustic analysis was performed.
+
+
+## 2026-12-07 — Audio ZIP preview reveals exact Text 2 WAV filename
+
+A new inspection step succeeded: opening the official FD-Repo **Preview** link for `laki-harsin_audio-files.zip` produced a directory listing of all seven WAV files. The listing explicitly contains:
+- `laki-harsin_text-1.wav` — 105.9 MB
+- `laki-harsin_text-2.wav` — 107.8 MB
+- `laki-harsin_text-3.wav` — 50.4 MB
+- `laki-harsin_text-4.wav` — 100.7 MB
+- `laki-harsin_text-5.wav` — 47.1 MB
+- `laki-harsin_text-6.wav` — 151.2 MB
+- `laki-harsin_text-7.wav` — 60.7 MB
+
+This confirms the exact archive member filename for the second corpus text: `laki-harsin_text-2.wav`. It matches the second text, “Čuwīna (The Wooden Girl),” identified in Belelli (2021). The preview establishes the archive's member names and displayed sizes, but it does not provide the WAV bytes or prove that this particular WAV was downloaded or listened to.
+
+Official preview URL:
+https://fd-repo.uni-bamberg.de/records/53x0k-zxv69/preview/laki-harsin_audio-files.zip?include_deleted=0
+
+Source page: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+
+**Status update:** exact Text 2 filename is now verified from the official ZIP preview. Audio retrieval, local checksum validation, playback, acoustic measurements and word-level alignment remain outstanding.
