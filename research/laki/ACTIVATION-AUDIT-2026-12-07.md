@@ -2039,3 +2039,25 @@ A fresh read-only fetch of `main` reconfirmed the implementation boundary:
 A fresh search of the official Bamberg access-hub page again shows the Laki resource under DOI `10.48564/unibafd-5ny05-56352`, with the Zenodo field still `TBA`. This does not provide a second download mirror. The older dataset-specific record remains the only verified manifest source; the exact Text 2 archive member name was established from its ZIP preview, but the WAV bytes remain unavailable to this session.
 
 **Next implementation gate:** do not activate the existing Laki selector until lesson text, dialect scope, source citations, and the two-course catalog structure are verified. The current state is research-only; no course page or lesson JSON was created from incomplete evidence.
+
+
+## 2026-12-07 — Primary grammar source licensing and reuse conditions
+
+The current University of Bamberg publication record for Sara Belelli's *The Laki variety of Harsin: grammar, texts, lexicon* confirms:
+- DOI: `10.20378/irb-51703`
+- Publisher: University of Bamberg Press, 2021
+- Series: Bamberg Studies in Kurdish Linguistics 2
+- Length: xiv + 516 pages
+- License: Creative Commons Attribution 4.0 International (CC BY 4.0)
+- The official publication record links the research-data collection as `uniba/116797`.
+
+The official University of Naples repository also exposes the book as an open-access PDF (listed at 5.74 MB) and repeats the corpus-audio resource pointer. This provides a stable source for lesson research and proper attribution. CC BY 4.0 permits reuse and adaptation subject to attribution, license notice/link, and indication of changes; it does not turn the author's Harsini description into a universal Laki standard.
+
+**Curriculum handling:** cite Belelli (2021), include DOI and license, preserve dialect attribution (Harsin/Harsini), and clearly mark paraphrases, translations, adapted examples and any Avasin orthographic normalization as editorial changes. Do not copy the whole book or imply the author's provisional transcription is an accepted pan-Laki spelling norm.
+
+Sources:
+- Official Bamberg publication record: https://extern.fis.uni-bamberg.de/entities/publication/504e3859-755f-490b-a357-4c64b24719b3/
+- Official University of Naples repository record and PDF: https://unora.unior.it/handle/11574/204065
+- Publisher series record: https://www.uni-bamberg.de/ubp/verlagsprogramm/reihen/bamberg-studies-in-kurdish-linguistics/
+
+The newer corpus DOI destination `10.48564/unibafd-5ny05-56352` remains inaccessible through this web retrieval session. No audio download or playback is claimed.
