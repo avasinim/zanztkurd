@@ -4760,3 +4760,82 @@ As a general rule, classifiers and measure words are mutually exclusive in a sin
 ### Research status
 
 The construction and **gila** examples are directly documented in Belelli's Harsini corpus. Other classifiers are reported through Fattah but are not attested in Belelli's sample. Measure-word examples are corpus-attested. Cross-dialect equivalence remains unestablished in this section.
+
+
+## Research section 20 — Harsini adverbs: manner, time, place, quantity and degree
+
+### Scope
+
+Based on Belelli (2021), §3.9, pp. 126–129. The author defines the adverb class broadly: it includes adjectives and nouns used adverbially, as well as multiword adverbial expressions. Its boundaries overlap with prepositions. Adverbs may modify clauses/discourse or modify adjectives and other adverbs. Some time/place adverbs retain nominal properties: they can occur with prepositions, demonstratives, ezāfe or plural marking. Harsini adverbs also include Persian- and Arabic-origin loans. This is a Harsini description, not a pan-Laki inventory.
+
+### 1. Manner
+
+Most manner adverbs are adjective-adverbs, i.e. adjectives used to describe the manner of an action. Corpus examples include **qašaŋ** ‘properly, well’, **xās** ‘good, fine, well, properly’, **řās** ‘right’, **amānatī** ‘on deposit’, **zü** ‘quickly’, and **nāxwidāgā(h)** ‘unwittingly, accidentally’.
+
+Other patterns:
+
+- Demonstrative-based: **ījürī/ejürī** ‘this way, like this’; **ajürī** ‘that way, like that’.
+- Indefinite-based: **har nuʕ** ‘in every way’.
+- Arabic-origin adverbs: **hatman** ‘surely’, **ʕamdan** ‘intentionally’, **kwil(l)an** ‘totally, completely’, **hödudan** ‘approximately, more or less’.
+- Reduplication: **zīzī** ‘very quickly, at full speed’; **töntön** ‘very quickly’; **yaka yak** ‘one by one’. Reduplication generally adds intensifying or distributive meaning.
+- Preposition + abstract noun: **va/=a xwiš(h)āɫī** ‘happily’.
+
+Some manner adverbs can take the comparative marker **-tir**. Do not assume every adjective can be used adverbially: the quality must be applicable to a process expressed by a verb.
+
+### 2. Time
+
+Adjectives can function as time adverbs, e.g. **zü** ‘early’ and **dīr** ‘late’. Other time adverbs have nominal/deictic characteristics:
+
+- **īmšöw** ‘tonight’;
+- **īla** ‘this time, then’;
+- **anjā** ‘then’;
+- **iska** ‘now’.
+
+The inventory also includes Persian/Arabic-origin forms such as **alʔān** ‘now’, **hālā** ‘now’, **avaɫ** ‘at first, initially’, **āxir** ‘at last, finally’, **baʕd/baʕdan** ‘then, afterwards’, and **belaxara** ‘finally’.
+
+Other expressions include **pas** ‘then’, **dī** ‘then’, **dögila/duwāra** ‘again’, **so/sob(h)** and **šöso** ‘the next day/morning, tomorrow’, **ye dafʕa** ‘suddenly’, and **har** with a repetitive/continuative adverbial use. Belelli stresses that **har** has multiple functions: indefinite adjective, discourse particle, and emphatic/reiterative adverbial particle. Its function must be diagnosed from context, not inferred from form alone.
+
+The Persian-like plural ending **-hā** may mark adverbial time expressions, as in **modat(h)ā** ‘for some/a long time’. A comparable function is reported for Harsini plural **-al**, e.g. **zim(is)sānal** ‘in wintertime’, but Belelli attributes this example to Fattah (2000), not to her corpus.
+
+### 3. Place
+
+Place adverbs are mostly noun-adverbs, sometimes containing demonstrative or indefinite material. Examples include **īlā** ‘this way/side’, **alā** ‘that way/side’, and **har je** ‘wherever’. Many can also function as prepositions or occur in complex predicates.
+
+Attested forms include:
+
+- **ařyā/ařya** ‘back’;
+- **ařer** ‘(to) here’; **ařetā** ‘back’;
+- **dīm** ‘behind’;
+- **era** ‘here’; **vera** ‘(to/from) here’; **wira** ‘there’;
+- **va/=a deyšt** ‘outside’; **va/=a dimā** ‘back’;
+- **va/=a sar** ‘up(wards)’; **va/=a nām** ‘inside’;
+- **va/=a nwā** ‘before, over’; **va/=a xwor** ‘down(wards)’;
+- **maqrib** ‘west(wards)’.
+
+The plural marker **-al** may contribute approximation in place adverbs: **wirala** ‘thereabout’. Reduplication can also form place expressions, e.g. **va/=a düredür** ‘from afar’.
+
+### 4. Quantity and degree
+
+Quantity/degree adverbs may precede adjectives and form absolute superlatives. Some are demonstrative-based (**eqira** ‘this much’, **aqira** ‘that much’) or indefinite-based (**har čī** ‘however much’). Other examples include **qirī** ‘a bit’, **ye zaře** ‘a bit’, and **fira** ‘much’. Arabic-origin items include **lāaqaɫ** ‘at least’ and **faqat** ‘only’.
+
+### 5. Analytical cautions and course implications
+
+1. Do not treat the Harsini adverb class as a sharply bounded word class: it overlaps with adjectives, nouns and prepositions.
+2. Separate manner, time, place and quantity/degree by function, while noting that one form may have multiple uses.
+3. Teach adjective-adverbs as adjectives used adverbially, not as evidence that the adjective has necessarily changed lexical category.
+4. Keep reduplicated forms distinct from ordinary compounds; reduplication often adds intensity or distribution.
+5. Treat **har** as polyfunctional and resolve its role from syntax and discourse context.
+6. Mark **zim(is)sānal** as an example reported via Fattah, not as a Belelli corpus token.
+7. Place expressions may behave nominally and combine with prepositions, demonstratives, ezāfe or plural marking; do not assume all are simple invariant adverbs.
+8. Loanword origin (Persian/Arabic) is a descriptive observation, not a reason to exclude a form from the synchronic Harsini inventory.
+9. These forms are documented for Harsini; no generalization to all Laki varieties is made here.
+10. All examples preserve the scholarly Latin transcription and are not an Avasin orthographic standard.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Bamberg Studies in Kurdish Linguistics 2, §3.9, pp. 126–129. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Fattah, Ismaïl Kamandâr (2000), *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*, p. 654, cited by Belelli for **zim(is)sānal**.
+
+### Research status
+
+The main adverbial classes and examples are documented in Belelli's Harsini grammar. The source distinguishes corpus examples from forms cited through earlier literature. No full equivalent inventory for Češin or Kakavandi is established here; cross-dialect comparison remains open.
