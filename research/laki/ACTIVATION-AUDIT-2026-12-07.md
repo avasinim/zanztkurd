@@ -6193,3 +6193,74 @@ The description documents several conditioned variants:
 ### Research status
 
 This section summarizes the Harsini consonant inventory and the author's explicit cautions about marginal, uncertain and conditioned sounds. It is not a universal Laki consonant chart. Acoustic verification and cross-dialect comparison remain necessary before using these distinctions to define Avasin grapheme choices.
+
+## 49. Harsini vowel system: phonetic realization and minimal-pair evidence
+
+### 1. Inventory and analytical status
+
+Belelli (2021), §2.2, identifies nine core Harsini vowel phonemes: /ī, ü, u, i, e, ö, o, a, ā/. Two additional lax vowel sounds qualitatively close to [e] and [o] occur as marginal phonemes in less integrated Persian loans. The author stresses that vowel quality is more reliably contrastive than length; length is not marked systematically in the core phonetic inventory, although it is sometimes represented in phonetic transcriptions.
+
+### 2. Core phonetic values and distribution
+
+- /ī/ [i]: close front unrounded; typically long, but shorter in open unstressed syllables and word-finally. It can be difficult to distinguish from some realizations of /e/; the transcription may not identify every token with certainty.
+- /ü/ [y]: close front rounded; absent word-initially. It is often long in closed stressed syllables. Some words show variation between /ü/ and /ī/; <ü> can also represent a labio-palatal approximant [ɥ] in the transcription.
+- /u/ [u]: close back rounded; typically long, shorter in open unstressed syllables and word-finally; very rare or absent word-initially.
+- /i/ [ɘ]: central unrounded near-close/close-mid vowel with realizations [ɪ̈, ɘ, ə]. It may be extremely short and is frequently deleted in unstressed syllables adjacent to a stressed syllable.
+- /e/ [e]: close-mid front unrounded; usually long, but shorter in open unstressed syllables and word-finally. A slightly diphthongized [ej] realization occurs, but in the absence of clear contrasting pairs it is provisionally analyzed under /e/. A lax [e̞] occurs in less integrated Persian loans.
+- /ö/ [ø]: close-mid front rounded; usually half-long or short and restricted to a small set of monosyllables, e.g. döz ‘thief’, öw ‘he/she’, tö ‘you’.
+- /o/ [o]: close-mid back rounded, with a range from [o] to [ʊ]. A common medial realization is [wɘ], especially after syllable-initial velars /k, g, x/ or uvular /q/. A lax [o̞] occurs in less integrated Persian loans.
+- /a/ [a]: open front unrounded; usually short, may be longer in closed stressed syllables, and is often weakened in unstressed position before a stressed syllable.
+- /ā/ [ɑ]: open back unrounded; usually long, but shorter in open unstressed syllables, word-finally, and in /āy/ and /āw/. Near semivowels or nasals it may be rounded or raised toward [ɒ] or [ɔ].
+
+### 3. Minimal and near-minimal pairs
+
+The source provides contrasts showing that the vowel qualities distinguish lexical items:
+
+Height and height-related contrasts:
+- /ī/ : /e/: šīr ‘milk’ – šer ‘lion’.
+- /ü/ : /ö/: dü ‘smoke’ – dö ‘two’.
+- /ī/ : /a/: līvī ‘colostrum milk cheese’ – līva ‘crazy’.
+- /e/ : /a/: vere ‘towards’ – vera ‘(to/from) here’.
+- /u/ : /o/: guɫ ‘trick, deceit’ – goɫkārī ‘flower-growing’.
+
+Backness contrasts:
+- /ü/ : /u/: čü ‘how?’ – ču ‘wood’; kü ‘mountain’ – ku ‘where?’.
+- /ö/ : /o/: böwī ‘bride’ – bowe ‘his/her father’.
+- /a/ : /ā/: jamʕ ‘assembly, together’ – jām ‘goblet’.
+
+Roundness and other contrasts:
+- /ī/ : /ü/: dīr ‘late’ – dür ‘far’; kī ‘who?’ – kü ‘mountain’.
+- /e/ : /ö/: de ‘he/she/it may give’ – dö ‘two’.
+- /i/ : /ī/: dir ‘out’ – dīr ‘late’; si ‘three’ – sī ‘thirty’ (also ‘black’).
+- /i/ : /e/: si ‘three’ – se ‘black’.
+- /i/ : /o/: si ‘three’ – so ‘morning’.
+- /i/ : /a/: piř ‘full’ – pař ‘feather’.
+- /ü/ : /a/: sür ‘marriage’ – sar ‘head’.
+- /ö/ : /a/: döm ‘tail’ – dam ‘mouth’.
+- /o/ : /a/: koɫiŋ ‘pickaxe’ – kaɫiŋ ‘big, elder’.
+- /ī/ : /ā/: žīr ‘under’ – žār ‘poor’.
+- /ü/ : /ā/: dür ‘far’ – dār ‘tree’.
+- /ö/ : /ā/: lö ‘(river)bank’ – lā ‘side’.
+- /o/ : /ā/: so ‘morning’ – sā ‘shadow’.
+
+These are minimal or near-minimal pairs as classified by the author; not every pair should be presented as a perfectly controlled experimental contrast.
+
+### 4. Implications for phonology and spelling
+
+- Do not reduce the nine-vowel Harsini analysis to a simple five-vowel system.
+- Do not treat length as the only contrast: vowel quality and rounding are central to the documented distinctions.
+- Keep /i/ [ɘ] separate from /ī/ [i]; the short central vowel is especially unstable and often deleted in unstressed speech.
+- Keep /ü/ [y] distinct from /u/ [u], and /ö/ [ø] distinct from /o/ [o].
+- Do not elevate the lax loanword [e̞] and [o̞] to unrestricted native phonemes without additional evidence.
+- The author explicitly says that a deeper acoustic analysis is needed; several realizations and distributions remain provisional.
+- These are Harsini findings. They do not determine the inventory or grapheme choices for all Laki varieties, nor do they directly define Avasin orthography.
+
+### Sources
+
+- Belelli, Sara (2021), The Laki variety of Harsin: grammar, texts, lexicon, §2.2–2.2.2, pp.54–58. DOI: https://doi.org/10.20378/irb-51703
+- Official open PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- University of Bamberg Harsini audio and transcription corpus: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+
+### Research status
+
+This section records the nine-vowel Harsini analysis, phonetic variation and the author's minimal/near-minimal pairs. It is not a pan-Laki vowel chart. Acoustic verification and comparison with other Laki varieties are still needed before deriving Avasin grapheme rules.
