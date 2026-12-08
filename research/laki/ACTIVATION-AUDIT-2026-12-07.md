@@ -45,3 +45,16 @@
 6. Run catalog, navigation, progress, access-control, and regression tests before proposing a pull request.
 
 **Current verified result:** Laki is present as a South Ring selection, but its course catalog and lesson content are not yet wired into the live catalog. No production files were changed by this audit.
+
+## Latest continuity checkpoint recovered from the Library (2026-12-06)
+
+The Library contains `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx`. It records:
+- Course 1: introductory Laki orthography and phonology, with the orthography treated as an Avasin educational proposal unless a broader standard is evidenced.
+- Course 2: Laki morphology and grammar, including nominal morphology, pronouns/clitics, verbal inflection, syntax, and word formation.
+- Lesson progress in the latest sequence: lessons 20–40 are indexed, but the checkpoint explicitly says this is a progress index, not complete lesson text.
+- Lessons 35–40 conflict with the 2026-11-28 snapshot's lesson numbering. The conflict must be resolved from the original chat/archive before lesson 41 is authored or course numbering is published.
+- Lessons 35–40 and earlier verbal paradigms require source-by-source checking. Present Perfect and Pluperfect are specifically flagged as high-risk for errors.
+- The checkpoint requires separation of actual Laki learner text from Sorani research notes. Sorani-language scaffolding must not be presented as a completed Laki-language lesson.
+- The checkpoint states that the previous Closeout Pack v2 (2026-12-04) is retained byte-for-byte in the 2026-12-06 archive update.
+
+This checkpoint supersedes any assumption that lesson text 1–490 is already present in the repository. The archive is a continuity and preservation package, not proof that all lessons are complete or publication-ready.
