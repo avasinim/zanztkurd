@@ -1537,3 +1537,31 @@ The PDF's footnote 3 (printed p.182) explicitly states that the study finds **no
 - PDF page images inspected: abstract/inventory (internal p.0), Tables 7–10 (internal pp.8–9), Tables 11–29 (internal pp.9–16), conclusion and Appendix note (internal pp.16–18).
 
 Audit status: page-image checked abstract and Tables 7–29; Nurabadi's no-diphthong note verified; exact IPA inconsistency for a front vowel-length symbol remains flagged. No Avasin grapheme inventory approved.
+
+
+## 2026-12-07 — Harsini primary audio corpus identified and evidence plan updated
+
+A separate University of Bamberg research-data record was located for Belelli's Harsini documentation. It confirms that the associated corpus contains WAV sound files and PDF transcriptions for seven texts recorded in Harsin between 10 January and 27 February 2014. The record identifies the resource as a supplement to Belelli (2021), not as a separate dialect survey.
+
+### What this adds
+
+- The Harsini vowel description in Belelli (2021) is accompanied by a traceable primary speech corpus, rather than only a secondary inventory table.
+- The corpus is geographically and socially bounded: seven texts, recorded in Harsin over a short period. It must not be described as representative of every Laki variety or all Harsini speakers.
+- The existence of WAV files does not mean they have been downloaded, listened to, segmented, or acoustically measured in this project. Those tasks remain outstanding.
+- The corpus transcription PDFs can be used to locate candidate lexical items and align them with audio, subject to checking the original transcription conventions and the relevant recording.
+- Any future listening notes should record text ID, speaker ID where documented, timestamp/segment, transcription as published, audible realization, gloss, and confidence. Do not silently substitute Avasin spelling for the source transcription.
+
+### Controlled next step for the Harsini pilot
+
+1. Obtain the corpus overview and transcription PDFs from the Bamberg record; inspect the corpus metadata before selecting examples.
+2. Select a small set of vowel examples already discussed in Belelli §2.2, including potential minimal/near-minimal pairs.
+3. Locate each form in the corresponding WAV file and note exact time boundaries; if no alignment is available, mark it as manually located.
+4. Compare the source's phonemic analysis with the audible token without assuming that one token proves a phonemic contrast.
+5. Keep acoustic measurements (e.g. duration/formants) separate from auditory judgments; do not report measurements unless performed on the actual WAV files with reproducible settings.
+6. Only after this evidence review should Course 1 decide whether to teach a contrast as a core Harsini phonological feature or as a phonetic tendency/variation.
+
+### Source
+
+Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. Bamberg: University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69. Research-data record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69. The record describes seven texts, WAV audio and PDF transcriptions, recorded in Harsin from 10 January to 27 February 2014.
+
+Audit status: Harsini audio corpus and transcription resource located and bibliographically verified; no audio file has yet been downloaded, listened to, segmented or acoustically analyzed in this project.
