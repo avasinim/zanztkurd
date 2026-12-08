@@ -4168,3 +4168,71 @@ Do not simplify this into a single “Laki clitic rule”: dialect, construction
 ### Research status
 
 Direct-object clitic marking and dummy `ben` hosts are documented for Češin; the clitics are not obligatory object-agreement markers in the author's analysis. Kākāvandi now has a directly checked full clitic paradigm and explicit object, adpositional, possessive and A-past examples. The earlier dialect comparison is refined accordingly. Harsini's separate account remains distinct.
+
+
+## 2026-12-08 — Clitic placement domains, host selection, and stacking: Harsini vs Kākāvandi
+
+### 1. Harsini: enclitic attachment across lexical categories
+
+Belelli (2021), §3.3.2, pp. 96–100, describes Harsini bound pronouns as enclitics attaching to nouns, reflexive markers, verbs, adpositions, numerals and quantifiers. Their host is therefore not restricted to the verb.
+
+Examples:
+- `bowa=m` ‘my father’ — noun host.
+- `wiž=im` — reflexive marker plus 1SG clitic (the full paradigm is in Table 9, p. 101).
+- `ča ařā=tān` ‘what for you (PL)’ — adposition host.
+- `m-ār-et=e` ‘he brings him’ — verbal host, with an object clitic following the verb.
+- `xwaš=(i)m=a=yān=a` ‘I like them’ — a stacked sequence containing 1SG clitic, directional particle, 3PL clitic, and indicative particle.
+
+The 1SG `=im` and 2SG `=it` have shorter allomorphs `=m` and `=t` after vowels. The vowel /i/ is usually deleted when a bound pronoun is followed by another clitic. For 3SG, `=ī` and `=e` alternate after consonants; after a word ending in /ā/, the form is normally `=y`; after /a/, the clitic replaces the final vowel. Belelli notes that the `=ī/=e` alternation is not fully explained by the corpus.
+
+### 2. Harsini: object clitic and the preceding vowel element
+
+In direct-object function, the bound pronoun may be preceded by an /a/ element glossed NA by Belelli, rather than being attached directly to the verb:
+- `mö-ün-in-a=m` ‘they will see me’ (Text 2:71, example 116).
+
+The author explicitly leaves the status of this /a/ unresolved: it could be a directional particle, a euphonic element, or part of the bound pronoun under a possible pronunciation pattern. Do not silently analyze it as a definite marker or as a regular object prefix.
+
+### 3. Kākāvandi: VP-based domain and a grammaticalized 3SG clitic
+
+Mohammadirad (2020), §8.3.1.6.3, p. 379, classifies Kākāvandi clitic placement as VP-based. The 3SG clitic `=ē`, however, is described as having reached the endpoint of rightward drift and as grammaticalized on the verb. This means that the placement system cannot be reduced to the statement “every clitic attaches to the nearest noun” or “every clitic attaches to the verb”: the syntactic function and the stage of grammaticalization matter.
+
+The thesis separately documents an NP-level endoclitic in `kor=m-ē` ‘I saw a boy’ (example 201, p. 129): the A-past clitic interrupts the noun and its following indefinite marker. This is a rare morphophonological configuration and should be treated as an attested construction, not a general orthographic template.
+
+### 4. General typology is not a dialect-specific rule
+
+Mohammadirad's comparative framework distinguishes three broad cliticization domains across Western Iranian: clause, VP, and verb. In VP-based systems, clitics tend toward the left edge of the VP, while some systems allow clitics to attach to verbal morphological elements; in verb-based systems, the verb itself is the domain. The thesis also discusses rightward drift and the historical reanalysis of former second-position clitics.
+
+These are comparative typological categories, not a licence to assign every Laki variety the same placement rule. The Harsini description is based on Belelli's own corpus and grammar; Kākāvandi is described separately in Mohammadirad's thesis. Češin's article gives several host types and functions but does not provide an equally detailed full placement analysis in the sections checked here.
+
+### 5. Cluster ordering: record the evidence, avoid overgeneralization
+
+Mohammadirad proposes a cross-linguistic argument hierarchy for clitic clusters in Iranian languages (A > O > R > POS). This is a comparative hypothesis in the thesis, not a fully established cluster-order rule for every Laki dialect. Harsini's `xwaš=(i)m=a=yān=a` illustrates a concrete multi-clitic sequence, but its members include more than personal clitics and should not be used alone to infer the order of all possible person clitics.
+
+A systematic Laki-specific cluster study would need controlled examples with two or more bound arguments in the same clause, across dialects and tense/aspect constructions. The currently checked corpus does not justify a complete universal ordering table for Laki.
+
+### 6. Comparative summary
+
+| Variety | Attested host/domain facts | Important qualification |
+|---|---|---|
+| Harsini | Enclitics on nouns, reflexives, verbs, adpositions, numerals and quantifiers; object clitic can follow verb | /a/ before some object clitics has unresolved analysis; allomorphy and vowel deletion are context-sensitive |
+| Češin | Possessor on noun; adpositional complement on preposition; object clitic can use dummy `ben`; several indirect-participant constructions | Detailed placement domain and full multiple-clitic restrictions not established in the checked article |
+| Kākāvandi | VP-based clitic placement; 3SG `=ē` grammaticalized on verb; rare NP endoclitic | A-past clitic placement and NP endoclitic pattern must not be generalized to all Laki |
+
+### 7. Course implications
+
+- Course 2 should distinguish the **syntactic domain** of clitic placement from the **phonological host** to which a clitic is attached.
+- Teach Harsini host diversity and its allomorphy with source examples.
+- Mark the /a/ before some Harsini object clitics as unresolved in the source.
+- Teach Kākāvandi VP-based placement and the grammaticalized 3SG verbal clitic as dialect-specific facts.
+- Keep the Kākāvandi NP endoclitic example as an advanced descriptive note only.
+- Do not teach the cross-Iranian A > O > R > POS hierarchy as a proven pan-Laki rule without Laki-specific paradigms and elicitation.
+
+### 8. Sources checked
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.3.2, pp. 96–100, examples (101)–(120), and §3.3.3, Table 9, p. 101. DOI: https://doi.org/10.20378/irb-51703. Text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
+- Mohammadirad, Masoud (2020), *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*, §1.2 and abstract (clitic domains and hierarchy); §3.4.4, p. 129 (Kākāvandi NP endoclitic); §5 (clitic placement domains); §8.3.1.6.3–8.3.1.6.4, pp. 379–382 (Kākāvandi placement and multiple cliticization). PDF: https://masoudmohammadirad.com/Mohammadirad_PHD_thesis.pdf
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 240–243. DOI: https://doi.org/10.1515/9783111168852-007. PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf
+
+### Research status
+
+Harsini host diversity, allomorphy, clitic stacking and unresolved object-host /a/ are directly checked in Belelli. Kākāvandi VP-based placement, verbal grammaticalization of 3SG `=ē`, and the NP endoclitic example are directly checked in Mohammadirad. Češin functions and host types are directly described, but its full clitic placement restrictions remain a research gap. A universal Laki clitic-order rule is not established.
