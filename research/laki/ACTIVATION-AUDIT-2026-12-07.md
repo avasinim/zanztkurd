@@ -3422,3 +3422,72 @@ Thus the course should teach the particle as part of a verb-particle complex pre
 ### Research status after this addition
 
 The audit now records the particle system as a dialectological feature within a continuum, rather than a universal marker for every Laki variety. The strongest comparison is between Harsini/Laki-Kermānshāhi postverbal particles and common SK preverbs, with Sahne as a documented exception and Laki proper distinguished by other morphosyntactic features. This evidence supports course planning but does not yet validate a unified Avasin orthographic representation or a full dialect-wide learner paradigm.
+
+## 2026-12-08 — Ezafe, juxtaposition and open-compound marker: Harsin vs Češin
+
+### 1. Harsini: ezafe exists, but juxtaposition dominates
+
+Belelli (2021), §3.1.5.1, pp. 83–85, documents an ezafe clitic `=i` in Harsini. It can connect a nominal head to a dependent nominal, adjective, participle, numeral, adverb/adverbial phrase, pronoun or prepositional phrase. The relation may express qualification, possession, affiliation, specification or location.
+
+Crucially, the author reports that simple juxtaposition is the dominant pattern in Harsini and that native speakers rarely realize the ezafe particle in speech. Examples from the corpus:
+- `dit döwim` — ‘the second daughter’ (juxtaposition)
+- `kwiř pādišā` — ‘the king’s son’ (juxtaposition)
+- `dit=i döwim` — ‘the second daughter’ (with ezafe)
+- `kwiř=i pādšā` — ‘the king’s son’ (with ezafe)
+- `kāwiř=i zīyād` — ‘many sheep’
+- `xišt=i tiɫā` — ‘a gold ingot’
+
+Belelli notes substantial variation between speakers and within the same speaker; the causes are not established. Persian influence on the frequency of the comparable construction is raised as a possibility, not established as the sole explanation.
+
+### 2. Harsini: distinguish ezafe =i from compound marker =a
+
+The same section describes `=a` as a compound/open-compound linker, not as the same morpheme as ezafe `=i`. Its canonical structure is head noun + `=a` + determiner (usually adjective, less often noun), followed by the definite marker:
+- `dit=a büčk-aɫ-a` — ‘the younger daughter’.
+
+Belelli says the conditions selecting `=a` rather than `=i` are not fully clear. Definiteness and degree of semantic integration may matter. The construction also occurs with demonstrative adjectives. Therefore, a learner explanation must not label every linking vowel or every `=a` as ezafe.
+
+The Persian-like `=e` is separately reported in a small number of cases, apparently borrowed as a fixed unit or occurring through code-switching/code-mixing; the author does not treat it as a productive Harsini ezafe allomorph.
+
+### 3. Češin Laki: no ezafe particle in the reported field data
+
+Rasekh-Mahand (2024), §4.1, pp. 239–240, reports that the speakers in the Češin field data do not use an ezafe particle; they simply juxtapose the head and dependent element. Examples include:
+- `māšin barā-k=am` — ‘my brother’s car’
+- `kor gujer=am` — ‘my last son’
+- `nāma Ali` — ‘Ali’s letter’
+- `nana Ahmad` — ‘Ahmad’s mother’
+
+The paper compares Češin with Harsin and Southern Kurdish and explicitly says that Harsin has traces of ezafe but juxtaposition is dominant there too. Its conclusion is specific to the documented Češin speakers and data; it should not be generalized to every Laki variety.
+
+### 4. Comparative matrix
+
+| Feature | Harsini (Belelli 2021) | Češin (Rasekh-Mahand 2024) |
+|---|---|---|
+| Head + modifier without linker | Common; dominant tendency | Reported as the normal pattern |
+| Overt ezafe | `=i` exists; rarely realized in speech; speaker variation | Not used in the reported field data |
+| Open-compound linker | `=a`, distinct from ezafe; structure and conditioning partly unclear | Demonstrative `=a` is documented; do not assume it has the same syntactic distribution as Harsini compound marker |
+| Persian-like `=e` | Rare/fixed or code-mixed examples; not productive according to Belelli | Not reported in the cited section |
+| Evidence type | Seven-text Harsin corpus and field documentation | Natural field data, 89 minutes of audio/video, with elicitation where needed |
+
+### 5. Course implications
+
+**Course 1 — introductory writing/phonology**
+- Do not turn the scholarly Latin clitic notation `=i` into an Avasin spelling rule without an approved sound-to-grapheme analysis.
+- Do not insert visible ezafe vowels into every noun phrase: the documented Harsini speech pattern often has no overt linker.
+- Keep dialect and transcription labels attached to every example.
+
+**Course 2 — morphology and grammar**
+- Teach nominal linking as a variable construction: juxtaposition, ezafe `=i` (where attested), and the distinct open-compound linker `=a`.
+- Compare Harsin and Češin explicitly; the evidence supports dialect variation, not a universal Laki rule.
+- Distinguish the compound marker `=a` from demonstrative `=a` and from definiteness markers by syntactic position and function.
+- Note that Harsini ezafe may be omitted and that speaker-level variation remains unexplained.
+- Before a generalized Laki lesson is written, add primary documentation from Kākāvandi and other varieties, particularly a direct check of Mohammadirad (2020) for Kākāvandi.
+
+### 6. Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.1.5.1–3.1.5.2, pp. 83–85; §3.2, p. 89. DOI: 10.20378/irb-51703. PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 239–240. DOI: 10.1515/9783111168852-007. PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf
+- Aliyari Babolghani, Salman (2019), “Is Laki a Kurdish Dialect?” (comparative context; not used here as the primary source for the ezafe claims).
+
+### Research status
+
+This comparison falsifies a blanket statement that Laki either always has or never has ezafe. Harsini has a documented but variably realized `=i` ezafe, with juxtaposition dominant; Češin data report no ezafe particle and use juxtaposition. Harsini also has a distinct `=a` open-compound marker. The distinction between Harsini compound `=a` and Češin demonstrative `=a` requires careful syntactic analysis and must not be collapsed into one morpheme merely because the surface form is similar.
