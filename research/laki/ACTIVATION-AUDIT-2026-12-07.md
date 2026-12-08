@@ -1046,3 +1046,76 @@ Web sources inspected:
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=152 (Adpositions)
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=164 (Conjunctions)
 - https://unora.unior.it/handle/11574/204065 (official open-access Harsini monograph record)
+
+
+## 2026-12-07 — Course 1 primary-source audit foundation: Harsini phonetics/phonology (Belelli 2021, §§2.1–2.6)
+
+Primary source: Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 2, printed pp.39–70. The original Avasin lesson texts 1–19 were searched for in the Library using exact title/topic queries; the search returned duplicates of the 2026-11-28 closeout snapshot, not original lesson files. Therefore this section creates a source-audit map, NOT recovered original lesson texts and NOT a new lesson-number assignment.
+
+### Source map and evidence by topic
+
+| Source section | Printed pages | Evidence and editorial boundary |
+|---|---:|---|
+| §2.1 Consonants | 39–53 | Harsini consonant inventory, phonetic realization, minimal pairs, comparison, gemination. Several sounds have uncertain or marginal phonemic status. |
+| §2.2 Vowels | 54–58 | Harsini vowel inventory and realization, minimal/near-minimal pairs. Author explicitly calls for further acoustic analysis. |
+| §2.3 Diphthong-like sequences | 59–60 | Source uses “diphthong-like sequences”; avoid converting every sequence into a phonemic diphthong. |
+| §2.4 Syllable structure/clusters | 60–62 | Attested syllable patterns and constraints on initial, medial and final clusters; semivowels complicate cluster analysis. |
+| §2.5 Morphophonology | 63–68 | Vowel coarticulation/coalescence, epenthesis, deletion; many processes are conditioned by morpheme boundaries and speech rate. |
+| §2.6 Stress | 69–70 | Stress largely predictable but differs by word type and morphology; suffixes can attract stress while many clitics remain unstressed. |
+
+### Consonant inventory — Table 4, p.39 (source description)
+- The text reports 24 consonants: /p, b, t, d, k, g, q, č, j, f, v, s, z, š, ž, x, h, m, n, ŋ, l, ɫ, r, ř/. It marks /ŋ, ɫ, ř/ as uncertain in phonemic status.
+- Two semivowels /w, y/ are listed separately.
+- Three marginal phonemes /ʔ, ġ, ʕ/ are identified, predominantly in loanwords. Their realization varies with speaker sociolinguistic history and Persian literacy/register. Parentheses in the table mark marginal phonemes; asterisk marks uncertain status.
+- The source's table extraction layout is imperfect in plain text; do not reconstruct a full place/manner chart from flattened lines without visually checking the PDF table.
+- Gemination is attested in some Harsini materials but does not appear to have a straightforward distinctive role. The possible exception is tap /r/ vs trill /ř/ (e.g. xořamī vs pař); treat phonemic status cautiously.
+
+### Vowel inventory — Table 5, p.54–55
+- The source identifies nine core vowel phonemes: /ī, ü, u, i, e, ö, o, a, ā/. The symbols /e/ and /o/ are parenthesized in the inventory as marginal/less secure in the core system; two marginal sounds occur in less integrated Persian loans. Preserve the author's precise table notation.
+- Vowel quality is described as more reliably contrastive than length; length is not consistently marked in core phonetic representations and requires caution. The author says a more detailed acoustic analysis is needed.
+- The source gives minimal and near-minimal contrasts, including /ī/–/e/ (šīr ‘milk’ vs šer ‘lion’), /ü/–/ö/ (dü ‘smoke’ vs dö ‘two’), /u/–/o/, /a/–/ā/, /i/–/ī/ (dir ‘out’ vs dīr ‘late’), and several other quality contrasts. Preserve source forms and glosses; do not turn all pairs into universal Laki examples.
+- /ü/ is described as a close front rounded vowel, absent word-initially; /ī/ and /ü/ can vary in some lexical items despite contrast elsewhere. The grapheme <ü> can also represent a labio-palatal approximant [ɥ] in transcription. This is a key reason not to treat source transcription letters as an Avasin orthographic proposal without conversion rules.
+- The short central /i/ is unstable and often deleted in unstressed interconsonantal position (§2.5.3); do not automatically treat every written i as a full stable vowel.
+
+### Diphthong-like sequences — §2.3, pp.59–60
+- The source deliberately describes sequences as “diphthong-like”, not as an unqualified phonemic diphthong inventory. Semivowel /w/ and /y/ can be analyzed differently depending on context and transcription; some sequences are ambiguous between Cw/Cuw (or Caw) and Cy/Ciy, especially before low vowels.
+- The author says glide insertion and related phenomena have not been investigated in detail; transcriptions aim at readability and do not consistently mark all phonetic details. Any lesson should teach this as a source-specific descriptive issue, not a closed list of phonemic diphthongs.
+
+### Syllable structure and consonant clusters — §2.4, pp.60–62
+- Table 6 lists V, VC, VCC, CV, CVC, CVCC as basic attested syllable patterns; CV and CVC are most frequent. Marginal types CVCCC, CCV, CCVC and CCVCC may be included, many involving semivowels.
+- A single-vowel syllable is uncommon; all vowels except /ü/ can occur word-initially, while /u/ and /ö/ are very rare in that position. A non-phonemic glottal stop [ʔ] is normally realized before a vowel-initial syllable after a pause.
+- Word-initial clusters are in principle disallowed except when an unstressed vowel (usually /i/) is deleted in rapid speech. Attested examples include /br/, /pɫ/, /dr/, /kl/, /pr/, /gɫ/, /tr/, /fɫ/, /kr/, /pf/, /fr/, /pš/ and clusters involving semivowels /gw, nw, py, gy/.
+- Three-consonant sequences are rare; the source gives only one attested syllable coda case, deyšt ‘outside’, and says a continuant must occur in such sequences.
+- Do not teach the cluster list as unrestricted productive phonotactics; label attested vs marginal and note speech-rate vowel deletion.
+
+### Morphophonological processes — §2.5, pp.63–68
+- Vowel coarticulation/coalescence is conditioned by adjacent vowel quality, consonant environment and morpheme boundary. The prefixes ma-, bi-, na- can trigger deletion of initial /h/ or lenition of /v, b, d/ in the following verbal stem; resulting vowel/semivowel sequences may undergo secondary changes.
+- Source lists rules such as V (except /ī/) + /ī/ → /Vy/, /a/ + /a/ → /a/, /a/ + /y/ → /ey/, and context-specific /w/ sequences yielding /öw/, /ow/ or /öü/. These are source transcription/phonology descriptions; never apply them mechanically to unrelated words or dialects.
+- Epenthesis: in Harsini, hiatus after a 2SG Imperative ending in /a, ā/ plus a bound pronoun/clitic can be broken by inserted /t/; the usual 2SG imperative ending itself is zero. This differs from /r/ epenthesis reported in many Southern Kurdish varieties.
+- Deletion: short unstressed /i/ is commonly deleted between consonants, including in clitics, personal markers and verbal stems. Example transcription may retain optional vowel in parentheses; do not normalize it away without source note.
+- Belelli notes the transcription does not analytically mark all coarticulation/coalescence and that a more consistent graphic solution requires further research. Avasin orthographic proposal must remain a separate editorial layer.
+
+### Stress — §2.6, pp.69–70
+- Lexical stress is largely predictable; polysyllabic monomorphemic words and proper names are generally stressed on the final syllable (e.g. nizī́k, bowá, mamá). A few disyllabic adverbs/function words show initial stress, and focus can override default stress.
+- Compounds may have secondary stress on the final syllable of the first element.
+- Certain suffixes attract primary stress: definite -a/-ka, plural -al, comparative/superlative -tir/-tirīn, nominal tir ‘another’, and ordinal -im/-om. When multiple stress-attracting morphemes occur, stress falls on the last available host.
+- Many clitics/particles are unstressed, including indefinite -e/-ī(k), =a particles (directional/demonstrative/indicative), bound personal pronouns, enclitic copula, =īš/=īž, =ö, Ezāfe =i, and compounding =a. This provides a direct source warning against treating orthographic spacing as stress boundaries.
+- Verbal stress is more variable: ma- and bi- are usually unstressed; stress can fall on the stem or personal ending; negative ni- usually attracts primary stress. Do not teach one blanket stress rule for all lexical and inflected forms.
+
+### Reconciliation of source inventory differences
+- Belelli 2021: Harsini nine core vowel phonemes (with notation/phonetic uncertainty noted above).
+- Geravand et al. 2021: Kuhdasht study reports nine simple vowels and six diphthongs (already registered in prior audit; separate dialect).
+- Oxford Handbook source previously recorded an eight-vowel count; the full relevant passage and exact dialect methodology still require direct page review.
+- These figures cannot be combined into a single “Laki has X vowels” statement. Each must retain dialect, analytical criteria, and source citation.
+
+### Status and next gate
+1. Original Avasin Course 1 lessons 1–19 remain unrecovered: Library search surfaced only duplicated closeout snapshots, not the original lesson texts. No new lesson numbering or reconstructed lesson prose is claimed here.
+2. The source-backed Harsini phonology map is now recorded for §2.1–§2.6. Before converting it into learner-facing content, visually verify Tables 4–6 and all examples, especially uncertain phoneme notation and vowel length.
+3. Avasin writing rules and source IPA/transcription must be held in separate layers. Do not silently convert Belelli's Latin transcription to Avasin script.
+4. Do not call this Course 1 audit complete: other Laki varieties, the exact original lesson sequence, and the Oxford eight-vowel source still require recovery/review.
+
+Web sources inspected:
+- https://unora.unior.it/handle/11574/204065 (official book record and full-text access)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf (Belelli 2021, Chapter 2, pp.39–70)
+- https://www.kurdipedia.org/files/books/2024/607287.PDF?ver=133756984737875514 (searchable PDF copy used to inspect table/text sections)
+- https://fd-repo.uni-bamberg.de/records/53x0k-zxv69 (separate Harsini corpus and audio dataset)
