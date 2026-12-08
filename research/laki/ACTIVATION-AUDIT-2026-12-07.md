@@ -5567,3 +5567,57 @@ Belelli suggests a semantic connection: ‘more X’ may extend to ‘another X�
 ### Research status
 
 This section integrates stress assignment with the two functions of **-tir** and the intervening /ī/ discussed in the grammar. The phonological and morphological status of every individual token still requires corpus-level checking; no claim is made that the same stress or suffix distribution applies across all Laki varieties.
+
+
+## 37. Harsini verbal stem architecture: present and past stems
+
+### 1. Two principal stems
+
+Belelli (2021), §3.13, p.144, describes the Harsini verbal system as organized around a binary opposition between a **Present stem (PRS)** and a **Past stem (PST)**. Tense, mood and aspect constructions are built on these two stems, with additional contributions from modal prefixes, negative prefixes and personal endings.
+
+The Present stem is the base for:
+- Present Indicative;
+- Present Subjunctive;
+- Imperative and Prohibitive.
+
+The Past stem is the base for:
+- Preterite (Simple Past);
+- Imperfect;
+- Past Subjunctive;
+- Present Perfect and Pluperfect, when combined with the relevant copula;
+- Infinitive and Past Participle, as non-finite formations.
+
+The study conventionally uses the Past stem as the main dictionary citation form, even though dictionaries often list verbs by their Infinitive.
+
+### 2. Predictability is asymmetric
+
+The Past stem can generally be inferred from the Infinitive (§3.13.9.1), but the Present stem is not easily predictable from either the Past stem or the Infinitive, and vice versa. Consequently, a learner's dictionary or course glossary should record both stems rather than expecting the learner to derive one reliably from the other.
+
+The source also warns that only a limited number of Past stems are directly attested in the available corpus. Some unattested stems have been reconstructed from comparable verbs or secondary literature and are explicitly marked with an asterisk. Such reconstructed forms must remain labelled provisional; they must not be presented as corpus-attested facts.
+
+### 3. Prefix-triggered morphophonology
+
+When modal or negative prefixes attach to stems beginning with certain consonants, the stem onset may change:
+- initial /b/ or /d/ can undergo lenition, followed by coalescence between the prefix vowel and the resulting glide;
+- initial /v/ generally becomes the glide /w/;
+- initial /h/ is normally deleted after modal and negative prefixes, with secondary vowel coalescence.
+
+The grammar notes that these alternations can obscure the underlying stem. The reconstructed intermediate stages in the source are analytical representations, not necessarily forms audible as such in ordinary speech. Past stems can undergo analogous prefix-triggered processes, although unprefixed forms often make comparison easier.
+
+### 4. Implications for a Laki learning resource
+
+1. Store Present and Past stems as separate lexical fields.
+2. Keep the Infinitive as a related form, not as a substitute for the two stems.
+3. Mark reconstructed or unattested forms explicitly; do not silently normalize an asterisked reconstruction into a verified paradigm.
+4. Teach prefix-triggered lenition, glide formation and /h/ deletion as morphophonological processes, with the original stem shown beside its prefixed surface form.
+5. Keep this description labelled Harsini until corresponding evidence is independently documented for Češin, Kākāvandi and other Laki varieties.
+6. Retain the source's Latin scholarly transcription; no Avasin orthographic conversion is implied.
+
+### Source
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.13 and §3.13.1, pp.144–149; especially §3.13.1.1 on predictable stems. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+- Belelli, Sara (2021), *The Laki variety of Harsin: Corpus and sound files*, DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69. The dataset contains seven Harsini texts with recordings and transcription PDFs.
+
+### Research status
+
+This section establishes the architecture of the Harsini verbal system and the methodological need to document both stems. It does not reproduce the full verb-by-verb stem inventory; that requires a separate extraction and checking of §3.13.1 tables and the Chapter 7 glossary.
