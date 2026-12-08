@@ -4393,3 +4393,133 @@ The full text was not available in the sources checked for this section. Therefo
 ### Research status
 
 Harsini and Češin free-pronoun paradigms are directly documented in the checked sources. Harsini optional final /n/, discourse-sensitive alternation with bound forms, and third-person overlap with demonstratives are explicitly described by Belelli. Kakavandi has a dedicated peer-reviewed study, but its full paradigm is not transcribed here because the full text was not available for verification.
+
+
+## 2026-12-08 — Harsini interrogatives and indefinite expressions: forms, syntax, and animacy
+
+### 1. Scope and source quality
+
+This section is based on Belelli (2021), §§3.5–3.6, pp. 107–118, with examples from the Harsini text corpus and some forms explicitly attributed to Fattah (2000). It describes Harsini, not a standardized pan-Laki interrogative or indefinite paradigm. Belelli states that interrogative pronouns/adjectives and adverbs can occur in both direct and indirect questions.
+
+### 2. Interrogative pronouns and adjectives
+
+| Form | Meaning | Category / qualification |
+|---|---|---|
+| `kī` | who? | interrogative pronoun |
+| `ča` | what? | interrogative pronoun |
+| `čī` | what? | pronominal form attested only before enclitic 3SG copula `=a` in the corpus |
+| `če` | what? / which? | interrogative adjective; normally the modified noun bears an indefinite suffix |
+| `kām` | which one? | only one Harsini example, cited from Fattah (2000) |
+
+Examples:
+- `kī sar āyl-il-a mö-w(i)ř-ī?` ‘Who (could) slaughter the children?’ (Text 1:105).
+- `b-ün-im tö kī=t` ‘Let me see who you are’ (Text 2:103).
+- `ča me-yt-ī=a nām=im?` ‘What do you want from my name?’ (Text 6:59).
+- `če hösn-ī dir-ītin homa?` ‘What virtue do you have?’ (Text 4:86).
+- `ya čī=a?` ‘What is this?’ (Text 1:92).
+- `kām=yān birā-ka=t=a?` ‘Which of them is your brother?’ (Fattah 2000:682, cited by Belelli).
+
+The adjective `če` can also be exclamatory: `če āw xu-īk=a ya!` ‘What good water this is!’ The noun phrase contains the indefinite suffix on the adjective `xu`, in accordance with the source's phrasal marking analysis.
+
+### 3. Interrogative adverbs
+
+| Form | Meaning | Notes |
+|---|---|---|
+| `čü` | how? | manner |
+| `čijürī` | how? | manner/state |
+| `čan(ī)` | how much? / how many? | quantity |
+| `ku, kura` | where? | location |
+| `key` | when? | time |
+| `ařā` | why? | reason |
+| `ařā ku/kura` | to where? | with preposition ‘to’ |
+| `vere ku/kura` | in which direction? | with directional preposition |
+| `va ku` | from where? | source |
+| `va kī` | from whom? | source/person |
+| `ařā ča` | what for? / why? | purpose/reason |
+| `va pey če` | for what purpose? / after what? | complex prepositional phrase |
+
+Examples:
+- `ī šotor=a čü dözī-t=a?` ‘How did you steal this camel?’
+- `sar=im čijürī=a?` ‘How is my head?’
+- `dit hā-ø kura?` ‘Where is the girl?’
+- `ni-ma-zān-im [...] key ver(a) hāt-ø` ‘I don't know [...] when she came back here.’
+- `tö ařā īqira pakar=ī?` ‘Why are you so sad?’
+- `tö va ku hāt-ī?` ‘Where did you come from?’
+- `ařā ča bi-č-īmin?` ‘Why shall we go?’
+
+The forms `kām` and `mar` are particularly weakly attested in the Harsini corpus: `kām` occurs in one example attributed to Fattah; `mar` occurs once as a rhetorical question particle, roughly ‘isn't it true that…?’, conveying surprise, indignation or possibility. They must be labeled as limited attestations, not as high-frequency core forms.
+
+### 4. Indefinite pronouns and animacy
+
+Belelli identifies an animacy contrast in parts of the indefinite system, parallel to the interrogative distinction:
+- `kas(ī)` ‘someone / somebody’, and in negative clauses ‘nobody’;
+- `hin(ī)` or `ye hin(ī)` ‘something / this and that’;
+- `har kī / har ke` ‘whoever, anybody’;
+- `har čī / har če` ‘whatever, anything’.
+
+This is a partial lexical distinction, not a complete grammatical gender or noun-class system.
+
+### 5. Main indefinite forms recorded in Harsini
+
+| Form | Meaning | Grammatical note |
+|---|---|---|
+| `kas(ī)` | somebody; nobody in negative clauses | pronoun |
+| `ahad(ī)` | someone / nobody in relevant negative contexts | in corpus, attested in combinations with `hüč/hīč` |
+| `yak(ī), yek(ī)` | one, somebody, someone | pronoun; can also be distributive or reciprocal by construction |
+| `fiɫān / fiɫānī` | such-and-such, a certain person/thing | `fiɫān` pronoun/adjective; `fiɫānī` pronoun |
+| `yāru` | fellow, a certain person | pronoun |
+| `ye čī` | something | quasi-article `ye` + ‘thing’ |
+| `hin / ye hin(ī)` | thingy, something, this and that | indefinite entity; can also enter possessive construction |
+| `har` | any, every, whichever | adjective; suffix presence can affect reading |
+| `har čī / har če` | whatever, anything | pronoun/adjective |
+| `har ke / har kī` | whoever, anybody | pronoun |
+| `har kām` | whichever, anyone, each one | limited examples |
+| `hardik` | both | pronoun/adjective |
+| `har dö` | both | only one adjectival occurrence |
+| `hüč / hīč` | nothing, anything, none, any | occurs in negative and complex indefinite expressions |
+
+Examples:
+- `mi dī kas n-er-im` ‘Well, I have nobody’ (Text 2:61).
+- `kas-ī b-āy b-öwr-et=e` ‘Someone would come and take it’ (Text 5:36).
+- `yak-ī m-uš-e` ‘One says’ (Text 2:9).
+- `ye čī` ‘something’ (Text 6:44).
+- `har_čī ma-k-e` ‘Whatever he does…’ (Text 1:43).
+- `har_kī ma-nīš-ī` ‘Whoever sits down…’ (Text 4:109).
+- `čan midat-ī` ‘some time’ (Text 1:95).
+
+### 6. Indefinite suffixes and phrase structure
+
+Some indefinite pronouns combine directly with the suffixes `-e` and `-ī(k)`. With indefinite adjectives, the suffix normally attaches to the noun or noun phrase being modified. Indefinite adjectives usually precede the nominal.
+
+The quasi-article `ye`, derived from `yak` ‘one’, precedes a noun or noun phrase:
+- `ye küza` ‘a jug’;
+- `ye qāšoq řün` ‘a spoon of butter’.
+
+It often combines with an indefinite suffix:
+- `ye žin-īk` ‘a woman’;
+- `ye pyā-ī` ‘a man’.
+
+Indefinite suffixes can also co-occur with quantifiers such as `hüč` ‘any’, `čan` ‘some’ and `har` ‘every/whichever’, without necessarily expressing singularity. For `har`, Belelli notes a tendency: with an indefinite suffix, the meaning is commonly ‘whatever/whichever’; without it, ‘each/every’. This is a tendency described from the corpus, not an exceptionless rule.
+
+### 7. The form `tir` ‘other, another, else’
+
+Belelli treats `tir` separately in §3.6.1 (p. 118): it attaches prosodically to a noun and expresses ‘other/another/else’. A variant `tirik` is reported by Fattah and is attested in materials from the DoBeS archive. The suffix's exact morphological segmentation and relation to preceding indefinite marking require careful source-specific treatment; do not simply classify every preceding vowel as an indefinite suffix.
+
+### 8. Course implications
+
+- Build the interrogative lesson around the difference between person (`kī`), thing (`ča/čī`), property/selection (`če/kām`), manner, quantity, place, time and reason.
+- Keep `ča`, `čī` and `če` distinct; their categories and corpus distributions are not interchangeable.
+- Teach the preposition + interrogative combinations as phrase-level constructions, not as unrelated single words.
+- Introduce indefinite expressions by animacy and syntactic function, with negative contexts explicitly shown for `kas`.
+- Distinguish the quasi-article `ye` from the numeral `yak`, even though the former is historically derived from the latter.
+- Do not infer a productive paradigm from single attestations such as `kām`, `mar` or `har dö`.
+- All examples remain in Belelli's Latin scholarly transcription. Avasin-script spellings need a separate, evidence-based conversion stage.
+
+### 9. Sources checked
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.5, pp. 107–111; §3.6, pp. 111–118; §3.6.1, p. 118. DOI: https://doi.org/10.20378/irb-51703. Official open-access PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Fattah, Ismaïl Kamandâr (2000), examples and lexical forms cited secondarily by Belelli for `kām`, `mar`, `vere ku/kura`, `va kī`, and the variant `tirik`. These individual forms are not independently rechecked against the full Fattah text in this section.
+
+### Research status
+
+The Harsini interrogative inventory, direct/indirect question use, animacy contrast, and principal indefinite expressions are directly checked against Belelli (2021). A few forms are explicitly single occurrences or secondarily cited from Fattah (2000); these are marked as limited evidence. No equivalent complete interrogative/indefinite paradigms for Češin or Kakavandi are asserted here.
