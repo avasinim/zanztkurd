@@ -4097,3 +4097,74 @@ Similarly, in Harsini, the same-looking sequences can contain a definite suffix,
 ### Research status
 
 Possessive clitics are directly documented in Harsini and Češin, with broadly similar person/number inventories but distinct 3SG variants. Kākāvandi is reported to differ in its 3SG clitic and in the use of clitics for A-past marking. A complete Kākāvandi possessive paradigm has not been verified in the primary source during this pass. No unified pan-Laki clitic paradigm is established.
+
+
+## 2026-12-08 — Object clitics, dummy preposition hosts, and a fuller Kākāvandi paradigm
+
+### 1. Češin direct-object clitics
+
+Rasekh-Mahand (2024), §4.1, pp. 242–243, explicitly states that bound personal clitics mark direct objects in Češin whether or not the object is independently expressed as a noun phrase. However, the author does not analyze them as fully grammaticalized object-agreement markers because their use is not obligatory.
+
+Examples:
+- `xerř-m=ē` ‘I bought it’ (example 29).
+- `ben=et di-m` ‘I saw you’ (example 30).
+- `di-m ben=etān` ‘I saw you (PL)’ (example 31; retain the source's gloss as printed, though the surface clitic is the plural form).
+- `ona ben=em xeri-n` ‘They bought me (something)’ (example 32).
+
+A notable Češin feature is the dummy preposition `ben`, which has no inherent lexical meaning in these examples and serves as a host for object clitics. The author describes this as an independent development apparently not observed in Harsini or other Laki dialects in the region. This is a key dialect-specific fact and must not be generalized to all Laki.
+
+### 2. Češin indirect participants and experiencers
+
+The same clitic inventory also marks indirect participants, including experiencers:
+- `e māl-a=tān xoš=em hat` ‘I liked your house’ (example 27). The 1SG clitic `=em` marks the experiencer, while the verb is 3SG.
+- `hers ben=et gert=i` ‘He became angry’ (example 28), literally ‘anger took over me’; the experiencer clitic is introduced by a preposition.
+
+This confirms that one formal clitic series can serve possessive, object, adpositional-complement and experiencer functions. The syntactic function is determined by construction and host, not by the clitic form alone.
+
+### 3. Kākāvandi: full paradigm and syntactic functions
+
+Mohammadirad (2020), doctoral thesis, §8.3.1.6.1–8.3.1.6.2, pp. 378–379, Table 50, provides a fuller paradigm than the brief comparison in Rasekh-Mahand (2024):
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1 | `=(i)m` | `=(i)mān` |
+| 2 | `=(i)t` | `=(i)tān` |
+| 3 | `=ē` | `=(ā)n / =(a)n` |
+
+The 3PL clitic is often reduced to a single consonantal form. Mohammadirad lists four functions: adnominal possessor, O-pronominal NP, adpositional complement, and A-past NP. In his analysis, only the A-past function has obligatory clitic indexing.
+
+Examples from the thesis:
+- `dā=y` ‘her mother’ (possessor, example 969).
+- `tamis=ān-ā` ‘clean them’ (object clitic, example 970).
+- `a bin=ān` ‘to them’ (adpositional complement, example 971).
+- `māhī-a=m hwārd` ‘I ate the fish’ (A-past clitic, example 972).
+
+The thesis also documents an unusual NP-level endoclitic pattern in Kākāvandi: `kor=m-ē dī` ‘I saw a boy’ (example 201), where the 1SG A-clitic interrupts the noun and the following indefinite marker. By contrast, the clitic does not interrupt the noun and definite suffix in `kor-a=m dī` ‘I saw the boy’. Preserve this as a source-specific morphophonological observation, not a productive writing rule.
+
+### 4. Corrected comparison and scope
+
+The earlier brief note that Kākāvandi has 3SG `=ē` was accurate but incomplete. The full Table 50 additionally records 3PL `=(ā)n/=(a)n` and vowel-variable 1SG/2SG forms. This audit now records the full paradigm and the documented functions.
+
+The contrast remains:
+- Harsini (Belelli 2021): bound clitics do not function as A-past markers in the described system.
+- Češin (Rasekh-Mahand 2024): clitics mark possessors, objects, adpositional complements and some indirect participants; not A-past markers in the described variety.
+- Kākāvandi (Mohammadirad 2020): clitics also index A-past NPs, and this function is obligatory in the thesis account.
+
+Do not simplify this into a single “Laki clitic rule”: dialect, construction, clitic host, and alignment function all matter.
+
+### 5. Course implications
+
+- Course 2 should include a dedicated subsection on direct-object clitics and the distinction between pronominal object marking and obligatory agreement.
+- Teach the dummy host `ben` only as a documented feature of the Češin data.
+- Contrast the Češin object examples with Kākāvandi's A-past indexing; do not infer one from the other.
+- Include the full Kākāvandi paradigm only with a clear Kākāvandi label.
+- Treat Kākāvandi endoclitic examples as an advanced descriptive observation, not as an orthographic convention.
+
+### 6. Sources checked
+
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 242–243, examples (27)–(32). DOI: https://doi.org/10.1515/9783111168852-007. PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf
+- Mohammadirad, Masoud (2020), *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*, §8.3.1.6, pp. 377–383, especially Table 50 and examples (969)–(972), (201). Thesis PDF: https://masoudmohammadirad.com/Mohammadirad_PHD_thesis.pdf
+
+### Research status
+
+Direct-object clitic marking and dummy `ben` hosts are documented for Češin; the clitics are not obligatory object-agreement markers in the author's analysis. Kākāvandi now has a directly checked full clitic paradigm and explicit object, adpositional, possessive and A-past examples. The earlier dialect comparison is refined accordingly. Harsini's separate account remains distinct.
