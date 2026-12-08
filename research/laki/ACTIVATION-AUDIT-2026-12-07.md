@@ -1119,3 +1119,35 @@ Web sources inspected:
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf (Belelli 2021, Chapter 2, pp.39–70)
 - https://www.kurdipedia.org/files/books/2024/607287.PDF?ver=133756984737875514 (searchable PDF copy used to inspect table/text sections)
 - https://fd-repo.uni-bamberg.de/records/53x0k-zxv69 (separate Harsini corpus and audio dataset)
+
+
+## 2026-12-07 — Course 1 comparative source check: Kuhdasht phonology (Geravand et al. 2021)
+
+Source: Ramieh Geravand, Gholamhossein Karimi Doostan, Vahid Gholami & Omid Varzandeh (2021), “Phonological System of Laki Dialect in Kouhdasht: A Survey,” *Journal of Iranian Dialects & Linguistics* 5(2), pp.295–314. The publisher/index records and abstracts were recovered through Magiran. The full article body/PDF was not accessible in this pass; all details below are abstract-level only and must not be presented as a complete source audit.
+
+### Confirmed from the published abstract
+- Study scope is explicitly Laki of Kuhdasht, not Harsin/Harsini.
+- Method is described as analytic-descriptive; data gathered in field recordings from speakers aged 30–70, supplemented by one author's native-speaker linguistic intuition and written sources.
+- Data are transcribed in IPA.
+- Authors report 27 consonants, nine simple vowels, and six “compound vowels” (abstract terminology; do not silently relabel as six phonemic diphthongs without checking the article's analysis).
+- Syllable template is reported as C(C)V(C)(C); no onset or coda cluster exceeds two consonants.
+- In singleton onsets, /L, ŋ, r/ are reported as disallowed. In two-consonant onsets, the second consonant can only be /w/ or /y/ according to the abstract.
+
+### Comparison with Belelli (2021) Harsini
+- Both sources report nine simple/core vowels, but this superficial count does not establish identical phoneme inventories or identical phonetic realization.
+- Geravand et al. additionally report six compound vowel sequences; Belelli (2021) uses the cautious label “diphthong-like sequences” and discusses analytical ambiguity involving glides. Do not equate the two categories until the Kuhdasht article's definitions, examples and contrast tests have been checked.
+- Consonant totals differ: Kuhdasht abstract reports 27; Belelli's Harsini inventory lists 24 core consonants plus two semivowels, with several uncertain/marginal segments. Counting conventions may differ; do not claim a dialect contrast in the number of consonants until the full charts are compared.
+- Syllable template notation differs: Kuhdasht C(C)V(C)(C) vs Harsini source's inventory of common and marginal V/VC/VCC/CV/CVC/CVCC patterns. These may be compatible at a broad level, but their treatment of word-initial vowels, glides, and marginal clusters requires direct table comparison.
+
+### Editorial decision
+1. Treat Kuhdasht and Harsini as two separately documented varieties in Course 1.
+2. A comparison lesson can safely state the abstract-level findings above, with explicit citation and a warning that detailed inventory and examples remain unverified.
+3. Do not publish a 27-item consonant chart, a nine-vowel chart, or a six-diphthong table from the abstract alone.
+4. Before teaching the Kuhdasht inventory, recover pp.295–314 and inspect the consonant/vowel charts, minimal pairs, speaker metadata, and the authors' distinction between simple and compound vowels.
+5. Keep IPA source forms distinct from Avasin orthographic proposal; do not infer grapheme correspondences from this phonological abstract.
+
+Sources inspected:
+- Magiran English record/abstract: https://www.magiran.com/paper/2292099/phonological-system-of-laki-dialect-in-kouhdasht-a-survey?lang=en
+- Magiran journal issue record with Persian and English abstracts: https://www.magiran.com/volume/174441
+
+Audit status: abstract verified; full article unreviewed. This does not close the Kuhdasht phonology audit.
