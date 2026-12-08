@@ -2061,3 +2061,35 @@ Sources:
 - Publisher series record: https://www.uni-bamberg.de/ubp/verlagsprogramm/reihen/bamberg-studies-in-kurdish-linguistics/
 
 The newer corpus DOI destination `10.48564/unibafd-5ny05-56352` remains inaccessible through this web retrieval session. No audio download or playback is claimed.
+
+
+## 2026-12-07 — Comparative morphology paper and corpus-methods cross-check
+
+Two primary academic sources were checked in full/at abstract-and-table level for curriculum planning.
+
+### Belelli 2024 — nominal morphology
+Sara Belelli, “Laki Nominal Morphology in Historical and Comparative Perspective,” *Studia Iranica* 53(1), 2024, pp. 7–37, DOI `10.2143/SI.53.1.3295459`. The publisher page confirms the bibliographic details and abstract. The study explicitly frames Laki nominal morphosyntax against historical retention, areal convergence and contact-induced change, including Southern Kurdish, Gorani-Hawrami and Northern Lori. This is an important warning against explaining every shared form as proof of direct genealogical affiliation.
+
+Publisher page: https://poj.peeters-leuven.be/content.php?id=3295459&journal_code=SI&url=article
+
+The full article download link is available from the publisher page, but this audit has only verified the publisher metadata and abstract; do not claim a full-text review. Detailed forms and analyses must be checked in the article before turning them into learner-facing rules.
+
+### Ahmadi, Azin, Belelli & Anastasopoulos 2023 — corpus and orthography
+Sina Ahmadi, Zahra Azin, Sara Belelli & Antonios Anastasopoulos, “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki,” *Field Matters* (2023). Open PDF: https://aclanthology.org/2023.fieldmatters-1.7.pdf
+
+Verified details:
+- The paper describes the Harsini field corpus as seven traditional narratives (five folktales and two anecdotes), recorded as monologues from four speakers (three women and one man) native to Harsin or nearby Parive.
+- It explicitly states that Laki has no standard writing system or orthography; Persian script and Kurdified scripts are optional rather than conventional.
+- It describes Laki-Kermanshahi as an intermediate cluster between Southern Kurdish and Lorestani Laki, and notes a continuum from Sahne toward Harsin.
+- It warns that Harsini and other Laki-Kermanshahi varieties share some traits with Southern Kurdish, while Harsini is morphologically/lexically closer to Laki proper than Sahne.
+- Its comparative table reports Laki nominal forms including definite `-e, -ke`, plural `-ele`, indefinite `-ê, -î, -îk`, and indefinite plural `-el`; these are comparative table forms, not yet a verified universal paradigm and must be checked against the underlying dialect sources before teaching.
+- It contrasts Laki-Kermanshahi features such as Harsini 2nd-person endings `-ī(t)/-ītin` with Laki proper `-ī(n)/-īnān, -īnō(n)`; 3rd-person plural clitic `=yān` with Laki proper `=ān, =ō(n)`; and the absence of agentivity marking in past transitive conjugation in Laki-Kermanshahi compared with Laki proper. These are comparative observations from the paper, not universal rules.
+- The paper gives corpus statistics for seven Laki narratives: 6,340 tokens and 2,074 types. This is still a small, genre-restricted corpus.
+
+**Curriculum consequence:** the two-course plan must not collapse Harsini/Laki-Kermanshahi and Laki proper into one undifferentiated paradigm. Each lesson must name the target variety, distinguish source-attested forms from comparison, and avoid treating optional script practices as an already standardized orthography. Avasin writing conventions must be presented as a pedagogical proposal unless independently validated by speaker-community practice.
+
+Sources:
+- 2023 paper, pp. 53–56 and corpus-methods section: https://aclanthology.org/2023.fieldmatters-1.7.pdf
+- 2024 publisher abstract and bibliographic record: https://poj.peeters-leuven.be/content.php?id=3295459&journal_code=SI&url=article
+
+Evidence limit: the 2023 paper was inspected through the open PDF text; the 2024 publisher abstract and record were checked, not the complete article text. No new audio retrieval, playback or acoustic analysis was performed.
