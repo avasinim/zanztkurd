@@ -1661,3 +1661,26 @@ Sources checked:
 - Dataset-specific FD-Repo record, DOI 10.48564/unibafd-53x0k-zxv69, lines 0–30 and 58–108: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
 
 Audit status: DOI cross-reference documented; direct destination of the 5ny05 DOI not verified; no corpus files downloaded and no audio analyzed.
+
+
+## 2026-12-07 — Recheck of Harsin corpus access identifiers
+
+A fresh check confirms two distinct official records/routes:
+- The dataset-specific FD-Repo record remains available at DOI 10.48564/unibafd-53x0k-zxv69. It identifies the 2021 Harsin Laki corpus, seven recorded texts, and lists the three files with sizes and MD5 checksums.
+- The University of Bamberg's current language/corpus hub lists the same named 2021 resource under DOI 10.48564/unibafd-5ny05-56352.
+- The hub description repeats the same seven-text recording window and Harsin location. This supports that the hub entry refers to the same corpus resource, but does not establish that the file payloads are byte-identical or that the new DOI resolves to an updated dataset.
+- A direct attempt to open https://doi.org/10.48564/unibafd-5ny05-56352 failed in the current web retrieval environment. Therefore the destination, file manifest, checksums, and version of the new DOI remain unverified.
+
+Verified file list on the older dataset-specific record:
+1. laki-harsin_corpus-overview.pdf — 132.2 kB; MD5 509d35231cc04a212007f17972550160
+2. laki-harsin_all-texts.pdf — 1.4 MB; MD5 c24f6468370b2204cfe4fd5a48f1722b
+3. laki-harsin_audio-files.zip — 514.0 MB; MD5 04e40f0909c669c787340b944cc41f5c
+
+Operational conclusion: keep the old dataset-specific record as the verified file citation until the new DOI's destination is manually or technically confirmed. Do not call the new DOI a new corpus version. Do not claim any files have been downloaded or listened to. The overview PDF retrieval and audio analysis remain pending.
+
+Sources checked:
+- Dataset-specific record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- Current Bamberg language/corpus hub: https://extern.fis.uni-bamberg.de/en/entities/researchdata/a32bba66-44ea-4a4b-aaff-92e00d7b32c8/
+- Direct DOI resolution attempt: https://doi.org/10.48564/unibafd-5ny05-56352 (not accessible in this retrieval session).
+
+Audit status: old record and file manifest rechecked; hub DOI confirmed as listed; new DOI destination not verified; no file download or audio analysis.
