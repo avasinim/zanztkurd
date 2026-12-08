@@ -3796,3 +3796,60 @@ A broader comparative discussion in Belelli (2022) notes that plural types such 
 ### Research status
 
 Harsini plural morphology is now documented with primary examples, conditioned allomorphy, definite-plural stress interaction and a cautious marginal variant. The corresponding Kākāvandi and Češin plural paradigms still require independent extraction before a cross-variety generalization can be made.
+
+
+## 2026-12-08 — Češin plural morphology: definite plural -ela and comparison with Harsini
+
+### 1. Primary description of Češin
+
+Rasekh-Mahand (2024), §4.1, pp. 238–239, describes the definite plural suffix in the Laki of the Ahl-e Haqq community in Češin as `-ela`. The author analyses it as plural `-al` plus definite `-a`, with stress on the definite component and reduction of the unstressed plural vowel.
+
+Primary examples:
+- `koř-ela` ‘the boys’ (example 8).
+- `dār-ela` ‘the trees’ (example 9).
+- `ku-ela` ‘the mountains’ (example 10).
+- `ča-la` ‘the wells’ (example 11).
+- `nana-la` ‘the mothers’ (example 12).
+
+The source states that this definite plural marks count nouns and does not occur on mass nouns. When the plural marker follows stems ending in /a/ or /ā/, the form is further reduced to `-la`.
+
+### 2. Comparison with Harsini
+
+Belelli (2021), §3.1.4, pp. 80–81, describes Harsini plural marking as stressed `-al`, with allomorph `-l` after /ā/ and /a/. When combined with definite `-a`, the plural vowel is reduced under the stress pattern, as in `āyl-il-á` ‘the children/kids’ (example 63).
+
+The two descriptions therefore share a related morphological analysis, but the surface forms and paradigmatic presentation should remain variety-labelled:
+- Harsini: ordinary plural `-al`, conditioned `-l`; definite plural illustrated by `-il-á`.
+- Češin: definite plural `-ela`, reduced to `-la` after /a, ā/.
+
+Do not collapse these into one spelling form or assume identical full paradigms. The sources differ in scope and in the categories they explicitly illustrate.
+
+### 3. Contrast with Kuhdasht city
+
+Taghipour (2021) describes a different interaction between number and DP structure in the Kuhdasht-city variety: plural marking can occur on the noun in indefinite and deictic patterns, but phrase-finally on the last modifier in modified anaphoric definite DPs. This is a syntactic distributional analysis, not merely an allomorph of the Harsini/Češin suffix. Keep it separate.
+
+### 4. Kākāvandi evidence status
+
+The currently checked Kākāvandi source (Belelli 2020, Darb-e Gonbad text) established the nominal ezafe pattern, but the plural paradigm has not yet been independently extracted and verified from that article. Kākāvandi plural marking therefore remains an open evidence item in this audit. Do not infer it from Harsini or Češin.
+
+### 5. Course implications
+
+**Course 1 — introductory writing/phonology**
+- Do not turn `-al`, `-l`, `-ela`, `-la` or `-il-á` into Avasin orthographic rules.
+- Retain the source transcription, stress and morpheme boundaries.
+
+**Course 2 — morphology and grammar**
+- Teach Harsini and Češin as related but separately documented paradigms.
+- Explain the interaction between plural marking, definiteness and stress.
+- State the count/mass noun restriction reported for Češin.
+- Keep Taghipour's phrase-final plural placement in Kuhdasht as a distinct syntactic pattern.
+- Leave Kākāvandi marked as unresolved until direct examples are checked.
+
+### 6. Sources checked
+
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 238–239, examples (8)–(12). DOI: https://doi.org/10.1515/9783111168852-007. Open PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.1.4, pp. 80–81, examples (59)–(63). DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065
+- Taghipour, Sahar (2021), “Definiteness in Laki: Its interaction with demonstratives and number,” *Canadian Journal of Linguistics* 66(4), 548–575. DOI: https://doi.org/10.1017/cnj.2021.32
+
+### Research status
+
+A direct source-based comparison now exists for Harsini and Češin plural morphology. Their forms share a related PL/DEF analysis but are not identical in surface realization. Kuhdasht has a distinct phrase-level number-placement pattern in modified anaphoric DPs. Kākāvandi plural morphology remains unverified. No pan-Laki plural rule is justified by the current evidence.
