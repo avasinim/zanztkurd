@@ -5621,3 +5621,72 @@ The grammar notes that these alternations can obscure the underlying stem. The r
 ### Research status
 
 This section establishes the architecture of the Harsini verbal system and the methodological need to document both stems. It does not reproduce the full verb-by-verb stem inventory; that requires a separate extraction and checking of §3.13.1 tables and the Chapter 7 glossary.
+
+
+## 38. Harsini predictable verb-stem correspondences: empirical classes
+
+### 1. Past stem ending in /ī/ or /y/
+
+When the Past stem ends in /ī/ or /y/, the Present stem is normally formed by removing that final segment:
+- **namī- → nam-** ‘grab, catch’;
+- **xiřī- → xiř-** ‘buy’;
+- **řasī- → řas-** ‘arrive, reach’;
+- **pazī- → paz-** ‘cook’ (the Past stem is reconstructed and marked provisional in the source).
+
+The grammar also documents verbs with less straightforward onset alternations, including **dözī- → *döz-** ‘steal’ and **biřī- → *biř-** ‘cut’; the asterisk and parenthesized material in the source mark reconstructed underlying stages, not ordinary directly attested forms.
+
+### 2. Past stem ending in -yā-
+
+When the Past stem ends in **-yā-**, the Present stem normally corresponds to the form without that vocalic sequence. A weak /i/ in the Present stem is normally deleted when unstressed:
+- **kīšyā- → kīš-** ‘drag, draw’;
+- **turyā- → tur-** ‘get angry’ (Past stem reconstructed);
+- **nyā- → n-** ‘put, place’;
+- **šikyā- → š(i)k-** ‘break’ (reconstructed Past stem; the corpus Present form is **maškī**).
+
+The source explicitly excludes the morphological passive patterns of §3.13.1.4 from this generalization.
+
+### 3. Past stem ending in /d/ or /t/
+
+When the Past stem ends in /d/ or /t/, the Present stem normally omits that final consonant:
+- **mird- → mir-** ‘die’;
+- **girt-/gird- → gir-** ‘take, get’;
+- **kwišt- → kwiš-** ‘kill’;
+- **nīšt- → nīš-** ‘sit’;
+- **xaft- → xaf-** ‘sleep’.
+
+Some forms, such as **bird- → *bir-** ‘take’, include reconstructed stages or prefix-related alternations and must be read with the source's notation.
+
+### 4. Past stem ending in -is(t)- or -s(t)-
+
+When the Past stem ends in **-is(t)-** or **-s(t)-**, the Present stem normally corresponds to the form without this sequence. The /t/ in the Past stem is generally not pronounced, though careful speech may retain it:
+- **zānis(t)- → zān-** ‘know’;
+- **xās(t)- → xā-** ‘want’ (the Harsini Past form is reported as a single primary-data occurrence and is therefore limited evidence);
+- **tünis(t)- → tün-** ‘be able, can’ (reconstructed);
+- **bas(t)- → bas-** ‘tie’ (reconstructed).
+
+### 5. Irregular and unpredictable pairs
+
+Belelli separates these regular correspondences from unpredictable stem pairs involving vowel alternation, contraction and suppletion (§3.13.1.2). Therefore, the four patterns above are empirical tendencies for Harsini, not an algorithm that derives every Present stem. The grammar also notes verbs with high variability in neighbouring Southern Kurdish dialects and limited Harsini corpus attestations; for some of these, Past and Present stems coincide, but the evidence and forms are discussed individually.
+
+### 6. Prefixal sound changes are a separate layer
+
+The correspondences above describe the relation between unprefixed Past and Present stems. When modal or negative prefixes attach, initial /b/ and /d/ may undergo lenition and coalescence, /v/ may become /w/, and /h/ may delete. These prefix-conditioned surface changes must not be mistaken for the basic Past–Present stem correspondence.
+
+### 7. Lexicographic and teaching protocol
+
+For every verb entry:
+1. Record the infinitive, Past stem and Present stem separately.
+2. Assign a stem class only when the correspondence is supported by the source.
+3. Preserve asterisked reconstructions as provisional and visually distinct from attested forms.
+4. Record the citation/example number and dialect label.
+5. Keep unpredictable or suppletive pairs in a separate class rather than forcing them into a regular rule.
+6. Treat all forms here as Harsini source transcription, not as Avasin spelling or a pan-Laki paradigm.
+
+### Source
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.13.1–§3.13.1.2, pp.145–150. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+- Harsini corpus and sound files: Belelli (2021), DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
+
+### Research status
+
+This section records the empirical predictable stem classes and their limitations. It does not yet provide a complete verb inventory; irregular pairs, causatives, passives and individual corpus attestations require separate extraction from the following subsections and lexical appendix.
