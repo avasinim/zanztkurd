@@ -4839,3 +4839,83 @@ Quantity/degree adverbs may precede adjectives and form absolute superlatives. S
 ### Research status
 
 The main adverbial classes and examples are documented in Belelli's Harsini grammar. The source distinguishes corpus examples from forms cited through earlier literature. No full equivalent inventory for Češin or Kakavandi is established here; cross-dialect comparison remains open.
+
+
+## Research section 21 — Harsini discourse particles and adpositions
+
+### Scope and source
+
+Based on Belelli (2021), §§3.10–3.11, pp.129–142. The description below is specifically Harsini. Belelli notes that adpositions are a rich and diversified class in Harsini, including primary prepositions, secondary prepositions and a small set of circumpositions. Many prepositions are polysemous; their interpretation depends on the semantic relation and the construction. The author also notes that the presence or absence of particular prepositions can be relevant to the geolinguistic characterization of the Laki-Kermanshahi group, but this does not license treating every Harsini item as pan-Laki.
+
+### 1. Discourse particles: additive =īš
+
+Discourse particles form a heterogeneous class: nouns, adjectives, adverbs, interjections, clitics and complex expressions may serve discourse-pragmatic functions. Many forms are of Arabo-Persian origin. They provide contextual clues and can signal speaker–hearer relations, stance toward an utterance, or relations across a text.
+
+The additive clitic **=īš** means ‘also, too, as well’. It can attach to different hosts, including nominal and pronominal elements. In coordination it can reinforce the conjunction, e.g. **žin=ö pyā=yš** ‘women and men too / women and men’, with the additive clitic attached to the second conjunct. Another example **öw=š xu dī heywān-īk=a** is translated ‘Well then, it is an animal’, illustrating a discourse use with a pronominal host. Do not equate every occurrence of =īš with a simple lexical ‘also’: discourse context matters.
+
+### 2. Primary prepositions
+
+Primary prepositions are relatively few and generally simple, but many are polysemous.
+
+- **va**: ‘from, to, at, in, with, by, (made) of’. Spatially it can mark location, source and direction; figuratively it can introduce source/origin, goal, recipient or addressee. It also marks manner, means, instrument and material. Examples include **va tārīkī** ‘in darkness’, **va Harsīn** ‘from Harsin’, and **va pař** ‘with a feather’.
+- **až**: ‘from’, especially source/origin; occasionally used instead of **va**. Its initial consonant may be dropped in pronunciation, making it difficult to distinguish from the directional particle **=a**.
+- **ařā**: ‘to, for’, introducing goal, recipient or benefactive.
+- **čü**: ‘as, like’; only one occurrence in the corpus, and its interpretation is described as uncertain.
+- **bī**: ‘without’; the attested context is unclear.
+- **az**: a single attestation as a variant of **až**, perhaps influenced by Persian; not a productive alternate established by the evidence.
+- **bi**: ‘to, by’; probably a Persian-influenced form, occasionally used instead of **va** for goal/recipient/addressee.
+- **bā**: ‘with’; probably borrowed from Persian, occurring instead of the more common **vagard** for accompaniment.
+- **dar**: ‘in’; likely Persian borrowing, attested once.
+
+The preposition **va** is often cliticized to a preceding element and realized as **=a**. This creates a major analytical ambiguity: the same surface sequence **=a** may also be a demonstrative, indicative particle or another grammatical element. Its role must be identified from syntax, stress and meaning, not from spelling alone.
+
+Before bound pronouns, some prepositions show an inserted nasal element /n/, e.g. **va-n=ī**. Similar behavior is reported with the cliticized form **=a** in particular source/instrument constructions. The preposition **ařā** regularly takes the relevant vowel-initial form of the bound-pronoun series.
+
+### 3. Secondary and complex prepositions
+
+Secondary prepositions are often built from a noun/adverb plus a primary preposition or ezāfe particle. Attested examples include:
+
+- **va/=a pišt** ‘behind’;
+- **va/=a sar** ‘on, over, for, to’;
+- **va/=a šān** ‘next to’;
+- **va/=a šun** ‘after, in search of’;
+- **va/=a tah** ‘at/to/from the bottom of, under’;
+- **va/=a tu** ‘in, inside, into’;
+- **va/=a var** ‘on, in front of, before’;
+- **va/=a žīr** ‘under’;
+- **ařā xātir** ‘because of, for the sake of’.
+
+Other lexicalized complex prepositions include **vagard, agard, ard** ‘with’; **varin, arin** ‘from, to, with, for, after’ (the /n/-final form is described in combination with bound pronouns); and **vere** ‘towards, to’, whose attestation in the available material is limited. Secondary forms **jür** and **mes(ɫ)e** mean ‘like, as’; Belelli treats them as likely occasional Persian loans.
+
+Some combinations have limited or single attestations. For example, **va/=a tah** occurs once and appears to be followed by ezāfe. Do not present every listed meaning as equally frequent or every construction as fully productive.
+
+### 4. Circumpositions
+
+Circumpositions consist of a preposition (simple or complex) followed by a clitic/postposed element attached to the end of the modified nominal. The preposition carries most of the semantic content; the postposed element can emphasize movement or contribute a figurative sense. Attested patterns include:
+
+- **va/=a … =(a)rā**;
+- **va/=a … =(i)rā**;
+- **va/=a mil … =arā**;
+- **va/=a … =ā**, with a possible **=ava** variant in two examples.
+
+Examples include **āw=irā** ‘into the water’, **mašad=irā** ‘to Mashhad’, and **šöso=rā … alʔān** ‘from morning until now’. The postposed particles may occur alone in a few examples, but their function there is unclear. Belelli suggests a possible relationship between these postpositions and verbal particles, while explicitly noting that the relationship remains opaque.
+
+### 5. Analytical cautions and course implications
+
+1. Teach **va** as a highly polysemous preposition whose interpretation depends on the relation and construction, not as a one-to-one equivalent of a single English/Kurdish preposition.
+2. Distinguish the preposition **va** from its cliticized realization **=a**, and distinguish both from homophonous demonstrative/indicative particles.
+3. Keep rare forms (**čü**, **az**, **dar**, **bī**) labeled as limited or unclear attestations; do not infer productivity from one example.
+4. Separate primary prepositions from secondary/complex prepositions and circumpositions; they have different internal structures.
+5. The final postposition in a circumposition is not simply another preposition; it attaches to the end of the nominal constituent.
+6. Record bound-pronoun interaction, including nasal insertion with **va** and **=a**, as a morphophonological pattern requiring examples, not as a universal rule for all prepositions.
+7. Treat **=īš** as an additive/discourse clitic with pragmatic range, not only as a conjunction.
+8. The author notes potential geolinguistic significance for some prepositions, but cross-dialect conclusions require direct comparative evidence.
+9. All examples here are in scholarly transcription and must not be mistaken for an Avasin orthographic prescription.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Bamberg Studies in Kurdish Linguistics 2, §§3.10–3.11, pp.129–142. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+
+### Research status
+
+The Harsini inventory of primary prepositions, secondary prepositions and circumpositions is documented from Belelli's grammar. Some forms are rare, have one attestation, or have uncertain interpretation. No equivalent full paradigms for Češin or Kākāvandi are established in this section; comparative work remains open.
