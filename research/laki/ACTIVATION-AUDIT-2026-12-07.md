@@ -3734,3 +3734,65 @@ Do not teach a single combined “definite/indefinite/ezafe suffix” chart. Tea
 ### Research status
 
 This cross-check strengthens the evidence for dialect-specific nominal systems and clarifies the role of indefinite markers and plural placement. It does not establish a unified Laki nominal paradigm. Harsini, Kuhdasht-city and Češin data remain separately labelled; further Kākāvandi comparison is needed for definiteness and demonstratives, beyond the already checked ezafe description.
+
+
+## 2026-12-08 — Harsini plural morphology: suffixes, allomorphy and definite plurals
+
+### 1. Core plural marker
+
+Belelli (2021), §3.1.4, describes Harsini plural marking on count nouns and substantivized elements through stressed suffix `-al`. An allomorph `-l` occurs after stems ending in /ā/ and /a/.
+
+Primary examples:
+- `āyl-al` ‘children’ (Text 1:103).
+- `čirāwā-l` ‘horses’ (Text 1:48).
+
+Mass/uncountable nouns referring to collective, unitary or abstract entities normally do not occur in the plural. Unmarked nouns may be interpreted as singular or generic plural according to context; indefinite markers can also contribute to singular interpretation.
+
+### 2. Definite plurals and stress
+
+The plural suffix frequently combines with definite `-a`, forming definite plurals. Since the definite suffix attracts stress, the /a/ vowel of the plural suffix is reduced to /i/ in the resulting sequence. Belelli's example:
+- `sar āyl-il-á` ‘the head of the children/kids’ (Text 1:134).
+
+This is a morphophonological interaction between plural and definiteness, not evidence that the plural suffix is simply `-il` in every environment.
+
+### 3. Marginal variation
+
+Belelli also reports a marginal `-el` variant, apparently in the available corpus only with bound pronouns:
+- `dit-el=e` ‘his daughters’ (Text 2:3).
+- `žin-el=yān` ‘their wives’ (Text 4:165).
+
+The author explicitly cautions that the available data are too limited to identify the conditions governing this variation. Do not present `-el` as a fully productive alternative without further evidence.
+
+### 4. Demonstrative plural forms
+
+Harsini plural demonstrative pronouns include `yānala` ‘these ones’ and `awānala` ‘those ones’. The source describes the forms as involving demonstrative material and plural morphology; their internal structure should be taught from the relevant demonstrative section, not collapsed into the ordinary noun plural suffix alone.
+
+### 5. Comparative caution
+
+Taghipour (2021) documents a different distribution of plural marking in Kuhdasht Laki: in modified indefinite DPs the plural marker is on the noun, while in modified definite DPs it appears on the last modifier. This syntactic mobility should not be imported into Harsini without evidence. The two sources describe different varieties and different analytical problems.
+
+A broader comparative discussion in Belelli (2022) notes that plural types such as `-ala(ga)` occur in Laki-Kermanshahi and several southern dialect groups, while `-agān` is found in other Southern Kurdish subgroups. This supports regional variation, not a single pan-Laki suffix. The broad comparison is secondary context; the Harsini examples above remain grounded in the 2021 grammar.
+
+### 6. Course implications
+
+**Course 1 — introductory writing/phonology**
+- Do not turn the scholarly Latin suffixes `-al`, `-l`, `-el` into Avasin spelling rules.
+- Preserve the source's stress and morph boundaries in the research layer.
+- Any Avasin-script representation requires a separately approved sound-to-grapheme analysis.
+
+**Course 2 — morphology and grammar**
+- Introduce Harsini `-al` as the regular plural marker for count nouns.
+- Explain the conditioned `-l` allomorph and the interaction with definite `-a`.
+- Label `-el` as marginal and corpus-limited.
+- Separate ordinary nominal plural from plural demonstrative pronouns.
+- Contrast Harsini suffixal marking with Taghipour's phrase-level plural placement in modified Kuhdasht DPs; do not generalize one variety's pattern to another.
+
+### 7. Sources checked
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.1.4, pp. 80–82, examples (59)–(63); §3.4.2 for plural demonstrative pronouns. DOI: https://doi.org/10.20378/irb-51703. Official record and PDF: https://unora.unior.it/handle/11574/204065
+- Taghipour, Sahar (2021), “Definiteness in Laki: Its interaction with demonstratives and number,” *Canadian Journal of Linguistics* 66(4), 548–575. DOI: https://doi.org/10.1017/cnj.2021.32
+- Belelli, Sara (2022), comparative discussion of plural suffixes and Southern Kurdish dialect groupings, *Laki Verbal Particles* volume context / related comparative material, p. 97 in the cited PDF extract. https://www.kurdipedia.org/files/books/2022/452963.PDF
+
+### Research status
+
+Harsini plural morphology is now documented with primary examples, conditioned allomorphy, definite-plural stress interaction and a cautious marginal variant. The corresponding Kākāvandi and Češin plural paradigms still require independent extraction before a cross-variety generalization can be made.
