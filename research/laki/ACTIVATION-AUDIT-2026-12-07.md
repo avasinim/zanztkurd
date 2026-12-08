@@ -1351,3 +1351,44 @@ A fresh retrieval attempt was made for the full texts of Geravand et al. (2021) 
 - Mirdehghan, Mahinnaz, Mohammad Nuri & Niloufar Hoseini Kargar. 2015. “A Comparative Descriptive Analysis of Simple Vowels in Laki Nurabadi and Persian.” *Zabanshenakht* 5(10):147–166. Bibliographic record and abstract: https://www.magiran.com/volume/107319
 
 Audit status: Harsini inventory full-text checked; Kuhdasht and Nurabadi abstract-only; no final Avasin vowel grapheme inventory approved.
+
+## 2026-12-07 — Full-text review: Mirdehghan, Nuri & Hoseini Kargar (2015), Nurabadi vowels
+
+The previously abstract-only source is now upgraded to **full-text inspected**. An author-uploaded public full-text copy was located on ResearchGate; the journal's Magiran record independently confirms the article title, authors and bibliographic pagination (Zabanshenakht 5(10), 2015, pp.147–166). The uploaded PDF's internal running page numbers appear as 163–182, so cite the journal pagination in the bibliography and use section/table labels for pinpointing until the pagination discrepancy is resolved from the original journal issue.
+
+### Scope and method
+- The paper explicitly studies the Laki spoken in Nurabad city; its introductory discussion situates Nurabadi communities across several provinces, but the research informants are identified as speakers of Nurabad city.
+- The method is described as both library-based and field-based. Data are collected using one author's linguistic knowledge as a native speaker of Nurabadi Laki and compared with Standard Written Persian.
+- The paper does not clearly report a participant count, speaker demographics, recording protocol, or an acoustic measurement procedure in the inspected methods section. Do not describe this as a large instrumental/acoustic study or claim that all 16 categories are independently established by a multi-speaker sample.
+- The authors explicitly note earlier descriptions were incomplete and that earlier inventories differed. They cite an earlier work by Eydam (1367/1988) reporting 8 vowels and 24 consonants, and another account by Mirchaghari (1369/1990) reporting 8 vowel phonemes (6 simple + 2 compound). This historical disagreement is itself relevant evidence; it does not mean the earlier authors were necessarily describing identical samples or using identical criteria.
+
+### Full-text findings
+- The article proposes 16 contrastive simple-vowel units for Nurabadi, grouped as:
+  - back rounded: /u, ɔː, ɔ, ɑː, ɑ/;
+  - front spread/unrounded: /i, Iː, I, ɛ, aː, a/;
+  - front rounded: /y, øː, ø/;
+  - central: /ə, ɜ/.
+  Preserve the paper's notation as printed; its PDF text extraction inconsistently renders some IPA glyphs (notably I, ɛ, y, ø, ə), so the original page image should be checked before using the exact chart in a learner-facing resource.
+- The authors describe the inventory with articulatory features (front/back, rounded/unrounded, open/close, length) and give examples for the vowel categories.
+- Crucially, the article does not rely only on a count: it includes comparison tables and sets of near/minimal-pair examples (Tables 3–10) intended to demonstrate contrasts among vowels, including front-rounded vowels and distinctions involving /ɔ/, /ø/, /ɛ/, /ɑ/, and long/short /ɑː~ɑ/.
+- The article's examples include words transcribed in a Latin/IPA-like notation and Persian glosses. They are source data, not Avasin orthography. Do not copy examples into course material until their original PDF glyphs, Persian glosses and vowel length marks have been visually checked.
+- The study compares Nurabadi vowel categories with Standard Written Persian and argues that the Nurabadi system includes contrasts not found in Persian. The Persian comparison is a reference baseline, not evidence that the same 16-way system applies to other Laki varieties.
+
+### Critical interpretation
+1. The source now provides full-text, source-level evidence for the 16-unit proposal and includes contrastive examples. It is no longer accurate to label it “abstract only”.
+2. It remains a single-dialect analysis with a method that relies in part on one author's native-speaker linguistic knowledge; speaker count and independent acoustic validation are not clearly documented in the inspected methods section.
+3. The paper's own historical review reports other Nurabadi inventories (8 vowels in one source; 6 simple + 2 compound in another). Record this disagreement rather than presenting the 16-vowel account as uncontested.
+4. The 16 units are described as simple vowels, with length treated as distinctive. Do not reinterpret them as 16 vowel qualities without accounting for the paper's length contrasts.
+5. The evidence supports a Nurabadi-specific comparison module and an important warning about length. It does not support a universal Laki vowel chart or immediate grapheme selection for Avasin.
+
+### Course decision
+- Update evidence status: **full text reviewed; exact chart glyphs and example spellings still require page-image verification**.
+- Keep the Nurabadi vowel material as a distinct comparison unit. It may be used for teaching once the chart and example table images have been checked and the examples have been independently reviewed.
+- Preserve the dialect, original transcription, source gloss, translation, and Avasin rendering as separate fields.
+- Next: visually verify the chart and Tables 3–10; seek lawful full text for Geravand et al. (2021) Kuhdasht, which remains abstract-only because Magiran explicitly requires subscription for the paper.
+
+### Sources
+- Mirdehghan, Mahinnaz, Mohammad Nuri & Niloufar Hoseini Kargar. 2015. “A Comparative Descriptive Analysis of Simple Vowels in Laki Nurabadi and Persian.” *Zabanshenakht* 5(10):147–166. Magiran bibliographic record: https://www.magiran.com/paper/1542356/a-comparative-descriptive-analysis-of-simple-vowels-in-laki-nurabadi-and-persian?lang=en
+- Author-uploaded full text: https://www.researchgate.net/publication/388728773_A_Comparative_descriptive_analysis_of_simple_vowels_in_Laki_Nurabadi_and_Persian
+
+Audit status: full text reviewed. Page-image verification of IPA chart and example tables remains open; no Avasin vowel graphemes approved.
