@@ -4590,3 +4590,102 @@ Crucially, the suffix does not always signal a single countable individual: the 
 ### Research status
 
 The Harsini interrogative and indefinite examples above are directly attested in Belelli's published grammar. No parallel complete paradigm for Češin or Kakavandi has been established in this section. The section therefore documents Harsini only and leaves cross-dialect equivalence open.
+
+
+## Research section 18 — Harsini cardinal and ordinal numerals
+
+### Scope and evidence
+
+This section summarizes Sara Belelli (2021), §3.7, pp. 121–124. The cardinal list combines forms attested in the Harsini text corpus with forms obtained by direct elicitation and DoBeS Archive materials; the book explicitly distinguishes these evidence types through text references. The following is a description of Harsini, not a standardized pan-Laki numeral system. The source's Latin transcription is retained and must not be silently converted into Avasin orthography.
+
+### 1. Cardinal numerals
+
+The published inventory includes:
+
+| Value | Harsini form | Evidence note |
+|---:|---|---|
+| 0 | sifr | listed |
+| 1 | yak | corpus [1:98]; variant ye has quasi-article use |
+| 2 | dö | corpus [1:66] |
+| 3 | si | corpus [1:107] |
+| 4 | čwār | corpus [4:127] |
+| 5 | panj | listed |
+| 6 | šaš / šīš | corpus [7:65], [4:127] |
+| 7 | haf(t) | corpus [1:93] |
+| 8 | haš(t) | listed |
+| 9 | nö | listed |
+| 10 | da | listed |
+| 11 | yā(n)za | listed |
+| 12 | dwā(n)za | listed |
+| 13 | sinza | listed |
+| 14 | čwārda | listed |
+| 15 | pānza | listed |
+| 16 | šānza | listed |
+| 17 | hivda | listed |
+| 18 | hižda | listed |
+| 19 | nuzda | listed |
+| 20 | bīs | corpus [1:73] |
+| 30 | sī | listed |
+| 40 | č(ih)el | corpus [2:53] |
+| 50 | panjā | listed |
+| 60 | šas(t) | listed |
+| 70 | haftā(d) | listed |
+| 80 | haštā(d) | corpus [2:53] |
+| 90 | navad | listed |
+| 100 | sad | listed |
+| 200 | döüs | listed |
+| 300 | sīsad | listed |
+| 400 | čwārsad | corpus [4:93] |
+| 500 | pānsad | listed |
+| 1,000 | hizār | corpus [4:88] |
+| 1,000,000 | hizārhizār / milyān | listed alternatives |
+
+The table above records the forms as printed in the source; parenthesized consonants and slash variants are retained rather than regularized. Not every listed item has a corpus citation, because the author supplements corpus attestations with elicitation and archive materials.
+
+### 2. Compound numerals and word order
+
+In compound cardinal numerals, the larger element precedes the smaller one. The elements are joined by the conjunction **=ö**, as in **sī-ö-šaš** ‘thirty-six’. In rapid speech, this conjunction may reduce to an indefinite vowel-like sound /i/ or disappear. An example in the source is **čwārsadpanjā** ‘four hundred fifty’.
+
+Cardinal numerals precede the counted noun and do not take ezāfe in this construction. The counted noun follows in the singular, even when the numeral denotes a plural quantity:
+
+- **haštād ruž** — ‘eighty days’
+- **čihel šöw** — ‘forty nights’
+- **haf(t) kwinā** — ‘seven holes’
+
+An enumerative classifier may occur between numeral and noun; the Harsini classifier **gila** is treated separately in §3.8. Approximation can be expressed by placing **ye** before a numeral phrase, as in **ye haštād řuž** ‘about eighty days’, or by using a sequence of adjacent numerals, as in **dö si řuž** ‘two or three days’. The source also gives **dö si gila dit** ‘a couple of daughters’ and **si čwār gila āyl** ‘three or four children’.
+
+Distributive meaning is formed by repeating the numeral, usually with **=a** between the repeated forms: **yaka_yak=a** ‘one by one’. The form **duān** is also documented as a variant of **dö** ‘two’; although it can have a partitive sense, the author notes that at least one example does not clearly support a partitive interpretation. The word for ‘half’ is **nism**.
+
+### 3. Ordinal numerals
+
+The productive ordinal suffix is **-im**, with an occasional variant **-om**. With compound numerals, the suffix attaches to the final element. Examples:
+
+- **dit döwim** — ‘second daughter’
+- **ye māhi čārdahome** — ‘a moon of the fourteenth (night)’
+- **čārdahim / čārdahom** — ‘fourteenth’
+- **panjāhim / panjāhom** — ‘fiftieth’
+
+The ordinal ‘first’ is **yakim / yakom**, or the Arabic loan **avaɫ**. The ordinal of **si** ‘three’ is **siwim**. To avoid hiatus, a glottal fricative is realized after numerals ending in /a/ or /ā/; a homorganic glide occurs after numerals ending in /ö/ or /ī/, as in **döwim/döwom** ‘second’ and **sīyim/sīyom** ‘thirtieth’.
+
+Ordinals can function as adjectives or adverbs. In adjectival use, they follow the noun they modify, with or without ezāfe. Fattah (2000: 304) reports another series with **-īn** added after **-im/-om** (e.g. **haftimīn/haftomīn** ‘seventh’). Belelli notes that these forms are not attested in the materials available for her study; they therefore must not be taught as verified Harsini forms on the basis of this book.
+
+### 4. Grammatical implications and teaching cautions
+
+1. Do not infer plural morphology on the counted noun from the numerical meaning: Harsini cardinal numerals normally precede a singular counted noun.
+2. Distinguish the cardinal construction from ordinal adjective order: cardinals precede the noun; ordinals follow it.
+3. Teach **=ö** in compound numerals and its possible reduction/deletion in rapid speech as a phonological/prosodic observation, not as arbitrary spelling variation.
+4. Keep approximation (**ye** + numeral; adjacent-number sequences) separate from exact counting.
+5. Keep distributive repetition (**yaka_yak=a**) separate from ordinary compound numerals.
+6. Do not present every form in the cardinal list as corpus-attested: the author supplements the corpus with elicitation and DoBeS data.
+7. Do not teach the **-īn** ordinal series as established Harsini usage; it is cited from Fattah but absent from Belelli's available materials.
+8. The forms and rules in this section describe Harsini and require independent comparison before being generalized to Češin, Kakavandi, Kuhdasht or Laki more broadly.
+9. All examples here use the author's scholarly Latin transcription, not Avasin spelling.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Bamberg Studies in Kurdish Linguistics 2, §3.7.1–3.7.2, pp. 121–124. DOI: https://doi.org/10.20378/irb-51703. Official open-access record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Fattah, Ismaïl Kamandâr (2000), *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*, cited by Belelli for the unattested secondary ordinal series and some comparative forms.
+
+### Research status
+
+The Harsini cardinal and ordinal inventories and their principal syntactic patterns are documented directly in Belelli (2021). No equivalent full paradigms for Češin or Kakavandi are established in this section. Cross-dialect comparison remains open; no missing forms have been supplied by analogy.
