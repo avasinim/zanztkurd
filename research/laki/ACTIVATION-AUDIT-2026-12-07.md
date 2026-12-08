@@ -4309,3 +4309,87 @@ The checked Češin chapter documents personal clitics and their functions but d
 ### Research status
 
 The Harsini `wiž` paradigm, its syntactic functions, emphatic-subject use, topic-oriented extension, and the reciprocal use of `yak` are directly documented in Belelli (2021). The invariant `yaktir(ik)ī` and variant `vij` are reported secondarily from Fattah (2000), not attested in the corpus described by Belelli. A comparable Češin or Kakavandi reflexive paradigm remains unverified in the sources checked for this section.
+
+
+## 2026-12-08 — Independent personal pronouns: Harsini and Češin, with Kakavandi source limits
+
+### 1. Harsini independent paradigm
+
+Belelli (2021), §3.3.1, pp. 93–96, gives the following independent personal pronouns:
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1 | `mi(n)`, variant `ma` | `īma` |
+| 2 | `tö(n)` | `homa` |
+| 3 | `öw` | `awāna` |
+
+The final /n/ in 1SG and 2SG is optional. The forms without /n/ are most frequent; /n/ is more likely to remain before another morphological element, such as an enclitic copula, additive morpheme or conjunction. The source notes that Harsini has no dedicated third-person personal pronoun formally distinct from the demonstrative system: 3SG `öw` and 3PL `awāna` overlap formally or functionally with distal demonstrative forms.
+
+### 2. Harsini syntactic functions and discourse choice
+
+Independent pronouns can function as:
+- subject;
+- direct object;
+- complement of a preposition, expressing roles such as instrument, comitative, source, goal or recipient;
+- second element of an annexation construction, including possessive and partitive relations.
+
+In several non-subject functions, independent pronouns alternate with bound personal pronouns. Belelli describes independent forms in these positions as pragmatically selected variants, especially where contrast or a topic switch is intended. Thus, the choice is not simply a free stylistic replacement: information structure is relevant.
+
+Examples include:
+- `mi bi-č-im` ‘I shall go’ (1SG subject).
+- `ya hin min=a` ‘this thing is mine’ (1SG in a predicative/possessive construction).
+- `mi bi-wāz-im=a tö` ‘I shall claim you’ (independent pronoun in a clause with a second-person participant).
+- `hidīya mi bi-gir-ø` ‘Take my present’ (independent pronoun as the second element of an annexation construction).
+
+### 3. Češin independent paradigm
+
+Rasekh-Mahand (2024), §4.1, p. 241, gives the following free pronouns:
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1 | `me(n)` | `Ima` |
+| 2 | `to(n)` | `homa` |
+| 3 | `ow` | `awāna` |
+
+The same table lists the corresponding bound forms:
+- 1SG `=m`, 1PL `=mān`;
+- 2SG `=it`, 2PL `=tān`;
+- 3SG `=ē/=ey`, 3PL `=yān`.
+
+These forms are strikingly similar to the Harsini forms in the available descriptions, but similarity of paradigms does not establish that every syntactic distribution is identical. The Češin article describes its clitics as possessors, object markers, adpositional complements and indirect participants, while distinguishing them from the A-past marker function reported for Kakavandi.
+
+### 4. Kakavandi: a distinct specialist study exists
+
+Mirdehghan and Moradkhani, “Personal Pronouns in the Kakavandi Laki Dialect of Harsin (Kermanshah, Iran),” *Iranian Studies* 43(4), 2010, pp. 513–531, DOI 10.1080/00210862.2010.495569, is specifically devoted to independent and dependent pronouns in Kakavandi. Its abstract identifies subject, object, oblique and possessive functions, and reports agreement patterns with both ergative and non-ergative features.
+
+The full text was not available in the sources checked for this section. Therefore, no complete Kakavandi independent-pronoun paradigm is reconstructed here from Harsini, Češin or the separate clitic thesis. That table must be transcribed from the article itself or another directly verified Kakavandi source before it is used in course material.
+
+### 5. Comparative findings
+
+| Feature | Harsini | Češin | Kakavandi |
+|---|---|---|---|
+| 1SG free pronoun | `mi(n)`, `ma` | `me(n)` | Full paradigm not verified here |
+| 2SG free pronoun | `tö(n)` | `to(n)` | Full paradigm not verified here |
+| 3SG free pronoun | `öw` | `ow` | Full paradigm not verified here |
+| 1PL / 2PL / 3PL | `īma / homa / awāna` | `Ima / homa / awāna` | Full paradigm not verified here |
+| Discourse alternation | Independent vs bound forms may mark contrast/topic shift | Article records free and bound sets; finer pragmatic conditions need more evidence | Specialist study treats syntactic positions and functions; full text required |
+| Third-person relation to demonstratives | Formal/functional overlap explicitly noted | Requires independent detailed analysis | Not inferred |
+
+### 6. Course implications
+
+- Present free pronouns and bound pronouns in separate tables.
+- Explain that Harsini 1SG `mi(n)` has the attested variant `ma`; do not erase the variant.
+- Explain optional final /n/ in Harsini 1SG and 2SG.
+- Teach the Harsini overlap between third-person pronouns and demonstratives as a dialect-specific fact.
+- Use the Češin table as a separate dialect record, not as proof that all Laki varieties share identical paradigms.
+- Leave the Kakavandi free-pronoun table pending direct access to Mirdehghan and Moradkhani (2010). Do not fill missing cells by analogy.
+
+### 7. Sources checked
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.3.1, pp. 93–96, Table 7 and examples (89)–(100). DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, p. 241, Table 1. DOI: https://doi.org/10.1515/9783111168852-007. PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf
+- Mirdehghan, Mahinnaz, and Simin Moradkhani (2010), “Personal Pronouns in the Kakavandi Laki Dialect of Harsin (Kermanshah, Iran),” *Iranian Studies* 43(4), 513–531. DOI: https://doi.org/10.1080/00210862.2010.495569. Abstract and bibliographic record: https://www.tandfonline.com/doi/abs/10.1080/00210862.2010.495569
+
+### Research status
+
+Harsini and Češin free-pronoun paradigms are directly documented in the checked sources. Harsini optional final /n/, discourse-sensitive alternation with bound forms, and third-person overlap with demonstratives are explicitly described by Belelli. Kakavandi has a dedicated peer-reviewed study, but its full paradigm is not transcribed here because the full text was not available for verification.
