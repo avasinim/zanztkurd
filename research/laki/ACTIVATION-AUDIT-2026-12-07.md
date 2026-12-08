@@ -3260,3 +3260,91 @@ The article distinguishes these verbal particles from formally similar bound pos
 ### Research status after this addition
 
 The audit now separates three related but non-identical domains: (a) lexical derivation/reduplication/compounding in Belelli (2021), Chapter 4; (b) complex predicates involving verbal particles and light verbs; and (c) nominal compounds and bound postpositions. The verbal-particle article itself warns that its corpus evidence is fragmentary. A next research step is to cross-check the 2022 article's four-particle analysis against the original Harsin and Kākāvandi source passages and then compare it with the relevant Laki-Kermānshāhi dialect descriptions, without treating dictionary lists as equivalent to corpus evidence.
+
+## 2026-12-08 — Primary-example cross-check: verbal particles in Harsin and Kākāvandi
+
+This entry cross-checks the 2022 particle analysis against the Harsini grammar's §3.13.2.2 and the cited primary-text/conversation examples. It refines the earlier summary: source spellings and dialect labels must be retained separately.
+
+### 1. ÖR: examples and evidential strength
+
+**Harsin (Belelli 2021, Text 5, example 5:46; repeated as Belelli 2022, example 1):**
+- `ī=a sar mil žin-a ma-paṛ(-ē)=ör`
+- Glossed ‘This one (the child) jumps up onto the woman’s neck.’
+- The particle reinforces the upward trajectory of `paṛīn` ‘fly, jump’; the PP identifies the higher landmark.
+
+**Harsin (Belelli 2021, Text 5, example 5:28; repeated in Belelli 2022, example 3):**
+- `řün-a ma-gir-ē=ōr=i`
+- Glossed ‘He picks up/puts aside the butter.’
+- The source analyses the meaning as ‘up and away/aside’ rather than a simple vertical movement.
+
+**Kākāvandi (Darb-e Gonbad 1, 00:19–00:21; Belelli 2022, example 4):**
+- `yē čādir-ī hatar dō māl-al-mān dā=y-ōr`
+- Glossed ‘We would set up/pitch a tent, like a tent for two households.’
+- This is a separate Kākāvandi example, not a Harsin example.
+
+**Kākāvandi (Darb-e Gonbad 1, 00:41–00:47; Belelli 2022, example 5):**
+- A construction with `bi-cīn-y-ōr`, translated as collecting/gathering items ‘up’ to a full amount/limit.
+- Belelli analyses the particle's contribution as telic: it profiles reaching a final endpoint/goal.
+
+**Lexicographic vs corpus evidence:** Kiyāni Kulivand (2011) lists `ör` with nearly one hundred verbs, making it the most productive particle in that lexicon. That large list is not equivalent to nearly one hundred independently verified spontaneous corpus examples. The primary-text evidence above supports several semantic extensions, but the article says that in many complex predicates the particle's contribution is weak, opaque or idiomatic.
+
+### 2. ĒR / =(e)r: source spellings and dialect differences
+
+**Harsin (Belelli 2021, Text 6, example 6:48; discussed in Belelli 2022, example 17):**
+- `min=īš bow(a)=ē ōwird-im=as=ēr=ē`
+- Glossed ‘I cursed her father too’, literally analysed as ‘I brought her father out.’
+- The Harsini grammar's §3.13.2.2 writes the particle as `=(e)r` in its summary and example (303), while the 2022 article uses `ēr` in its cross-variety discussion. These are source transcription conventions; do not silently normalize them into one Avasin spelling.
+
+**Kākāvandi (Belelli 2020, §23; Belelli 2022, example 13):**
+- `ē sar=ā m-āž-in=ī=ēr`
+- Glossed ‘From the upper edge of the gravepit, they throw it down/in.’
+- This supports a downward/inward interpretation in Kākāvandi.
+
+**Aleshtar (Lazard 1992, IV.7 and IV.16; Belelli 2022, examples 14a–15):**
+- `ēr` is used for ‘inside/in(to)’ with a container-like landmark, and also ‘out of’ with an extraction verb.
+- This is important: the particle's spatial interpretation depends on the verb and the container/landmark relation; it cannot be taught as a single invariant translation ‘down’.
+
+**Harsin and the outward direction:** Belelli reports that Harsin more commonly uses preverbal `dir` for ‘out/exit’ in Fattah (2000: 436–442). Belelli (2021) explicitly says the postverbal particle account for outward movement is not supported by additional examples in her own primary data. Therefore the Harsin `=(e)r` example should not be used to claim that all outward constructions in Harsin require this particle.
+
+### 3. (I)RĀ: evidence remains especially weak
+
+- Belelli (2022) says the particle has scant attestation in Laki and Laki-Kermānshāhi textual corpora.
+- Kiyāni Kulivand's dictionary lists many combinations and meanings such as downward movement, abundance or firmness, but these are lexicographic descriptions.
+- The one cited Harsin/Laki-Kermānshāhi example from Fattah (2000: 448), `māt-a gird-im=ē=rā`, means ‘I besieged/encircled the house.’
+- Belelli explicitly cautions that the proposed ‘around’ reading is not supported by further primary Laki examples.
+- Harsini grammar §3.13.2.2 prints the form as `=(i)rā/=(a)rā`; retain this form in the Harsini-specific record.
+
+### 4. Ā: return, repetition and change of state
+
+**Harsin (Belelli 2021, Text 6, example 6:113):**
+- `hāt-im=as=ā` — ‘I have come back.’
+
+**Harsin (Belelli 2021, Text 4, example 4:134):**
+- `dar qār kird=ow` — ‘He opened the entrance of the cave.’
+- The Harsini grammar treats this `=ow` example as a rare/special combination with `kird-`; do not automatically rewrite it as `=ā`.
+
+**Kākāvandi (Belelli 2020, §21):**
+- A construction with `mow=ā` describes becoming upright/straight again after falling.
+- **Kākāvandi (Belelli 2020, §12):** `zenī bi=as=a` is glossed ‘He came back to life.’
+- The 2022 article analyses `ā` as more grammaticalized than the other three particles, with repetition, reiteration, reciprocity, return to a previous state and some change-of-state functions.
+
+### 5. Corrected teaching and archive rules
+
+1. **Do not merge dialect examples:** Harsin, Kākāvandi, Aleshtar and Sarmāje-Hosseinkhāni examples must be labelled individually.
+2. **Do not merge transcriptions:** preserve Harsini `=(e)r` where the 2021 grammar uses it and `ēr` where the 2022 article uses it. Record the source convention alongside each example.
+3. **Distinguish source types:** corpus example, published narrative text, conversation recording, older elicited/descriptive example and dictionary entry are different evidence classes.
+4. **Do not overstate productivity:** the nearly 100 `ör` combinations come from a lexicon; the particle's semantic contribution in actual corpus constructions can be weak or opaque.
+5. **Do not teach `ēr` as only ‘down’:** documented values include down, in/inside and out, conditioned by the verb and spatial configuration.
+6. **Keep `(i)rā` provisional:** the proposed ‘around’ value rests on one Harsin citation and needs more primary data.
+7. **Keep `ā` and `=ow` distinct:** the Harsin ‘open’ example is written `=ow` in the 2021 grammar, not simply normalized to `=ā`.
+8. **No audio verification claim:** this audit checked published transcriptions and the cited timestamps/metadata; it did not download, listen to or align the 514 MB Harsin audio archive.
+
+### Sources checked
+
+- Belelli, Sara (2022), “Laki Verbal Particles,” §§1.2, 2.1–2.4, pp. 46–60; examples 1–25: https://dspace.unitus.it/server/api/core/bitstreams/e8569806-bf1c-46d6-b685-503ee26f1bd5/content
+- Belelli, Sara (2021), *The Laki variety of Harsin*, §3.13.2.2, pp. 155–157; examples (301)–(310): https://unora.unior.it/handle/11574/204065
+- Harsin corpus dataset, seven recorded texts and transcription PDFs, DOI 10.48564/unibafd-53x0k-zxv69: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+
+### Status after cross-check
+
+The cross-check supports the existence of the four particles in the studied Laki/Laki-Kermānshāhi materials, but not a uniform four-particle paradigm with identical meanings and positions in every variety. The strongest direct Harsin examples for `ör`, `=(e)r` and `ā` are now tied to the Harsini grammar's text/example references. The `(i)rā` ‘around’ analysis remains explicitly weak. This remains research evidence, not learner-ready standardized orthography.
