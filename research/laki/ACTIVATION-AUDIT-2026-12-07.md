@@ -1392,3 +1392,39 @@ The previously abstract-only source is now upgraded to **full-text inspected**. 
 - Author-uploaded full text: https://www.researchgate.net/publication/388728773_A_Comparative_descriptive_analysis_of_simple_vowels_in_Laki_Nurabadi_and_Persian
 
 Audit status: full text reviewed. Page-image verification of IPA chart and example tables remains open; no Avasin vowel graphemes approved.
+
+
+## 2026-12-07 — Corrected page-level comparison: Harsini and Nurabadi vowel evidence
+
+This entry refines the preceding Nurabadi full-text note and supersedes any broader claim there that Tables 3–10 have all been visually checked.
+
+### Harsini: direct book evidence
+
+Belelli (2021), §2.2, printed pp.54–58, explicitly identifies nine core Harsini vowel phonemes: /ī, ü, u, i, e, ö, o, a, ā/. Two additional vowel qualities close to /e/ and /o/ are described as marginal in less integrated Persian loanwords. Belelli says Harsini vowel contrasts are better distinguished qualitatively than quantitatively; vowel length is not straightforwardly contrastive in the same way as vowel timbre and is not overtly marked in the core phoneme representation. The author also says a deeper acoustic analysis is warranted. These are Harsini-specific findings, not a pan-Laki inventory.
+
+### Nurabadi: verified scope and result
+
+Mirdehghan, Nuri & Hoseini Kargar (2015), “A Comparative Descriptive Analysis of Simple Vowels in Laki Nurabadi and Persian,” *Zabanshenakht* 5(10), pp.147–166, explicitly proposes 16 contrastive simple-vowel units for the Nurabad variety and emphasizes the distinctive role of vowel length. Its abstract groups the proposed units into back-rounded, front-spread/unrounded, front-rounded and central categories. The article's full text was inspected in the author-uploaded copy; its methods describe library and field work and rely partly on one author's native-speaker knowledge. The inspected method does not clearly report participant count, speaker demographics, a recording protocol, or instrumental acoustic measurements. The authors also review earlier, different Nurabadi vowel counts (including an eight-vowel account and a six-simple-plus-two-compound account). Thus the 16-unit analysis is a documented proposal, not an uncontested consensus.
+
+### Exact verification boundary
+
+- Nurabadi Tables 3–6 were inspected in the accessible article text and the relevant comparison examples were checked against that text.
+- The PDF text extraction contains unstable or corrupted IPA glyphs. The exact IPA spellings and Persian glosses must not be copied into learner material until verified from clean page images.
+- Tables 7–10 and the complete appendix have **not** been verified in this pass. The earlier wording suggesting that all Tables 3–10 had been checked is too broad and is corrected here.
+- The article's journal pagination is pp.147–166; the author-uploaded PDF appears to use a different internal running pagination. Use section/table identifiers as well as the journal citation until this discrepancy is resolved.
+- The Nurabadi examples remain source transcription, not Avasin orthography. Do not silently normalize, transliterate, or invent missing glyphs.
+
+### Course and orthography decision
+
+1. Keep separate source-labelled inventories: Harsini (Belelli: nine core phonemes) and Nurabadi (Mirdehghan et al.: proposed sixteen contrastive simple-vowel units).
+2. Do not add these counts together, average them, or present either as the universal number of Laki vowels.
+3. Do not choose Avasin graphemes from the inventory count alone. First verify the contrastive examples and audio for each intended variety, then decide which contrasts the course promises to represent.
+4. If Course 1 starts with Harsini, label its core vowel lesson Harsini and present Nurabadi as a separate comparative note with its evidence limitations. If the course claims multi-variety coverage, a community and source-based mapping is still required.
+5. Preserve source IPA/transcription, audio reference, gloss, translation, dialect label and proposed Avasin spelling as separate fields.
+
+### Sources
+
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §2.2, pp.54–58. DOI: 10.20378/irb-51703. Full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Mirdehghan, Mahinnaz, Mohammad Nuri & Niloufar Hoseini Kargar. 2015. “A Comparative Descriptive Analysis of Simple Vowels in Laki Nurabadi and Persian.” *Zabanshenakht* 5(10):147–166. Magiran record: https://www.magiran.com/volume/107319. Author-uploaded full text: https://www.researchgate.net/publication/388728773_A_Comparative_descriptive_analysis_of_simple_vowels_in_Laki_Nurabadi_and_Persian
+
+Audit status: Harsini vowel inventory checked in the full book; Nurabadi full text inspected and Tables 3–6 text checked; exact glyphs, Tables 7–10 and appendix remain open. No Avasin vowel grapheme inventory is approved.
