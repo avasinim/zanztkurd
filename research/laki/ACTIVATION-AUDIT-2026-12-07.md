@@ -3123,3 +3123,71 @@ Other conditional expressions:
 ### Research status after this addition
 
 The audit now covers the Harsini syntax chapter's coordination, complement clauses, relative clauses, adverbial clauses and conditional clauses. The next research block is Chapter 4 (word formation): derivation, reduplication and compounding. The syntactic notes remain research material and do not yet constitute learner-ready Laki lessons.
+
+## 2026-12-08 — Word formation: comparative source check and dialect limits
+
+Primary source: Belelli (2021), Chapter 4, “Word formation,” beginning at p. 213. The chapter treats derivation, reduplication and compounding in Harsini. The examples below retain the source's Latin transcription.
+
+### 1. Harsini derivation: source-backed inventory
+
+The source distinguishes suffixation from prefixation and explicitly reports that suffixation is more widespread.
+
+**Suffixes documented in §4.1:**
+- `-wāna, -wānik`: a limited set of nouns for accessories/jewellery, e.g. `kilik` ‘finger’ → `kilkawāna` ‘ring’; `mil` ‘neck’ → `milwānik` ‘necklace’.
+- `-ar, -ān`: agent/action nouns from Present stems, including `-kar` ‘doer’, `-dar` ‘giver’, `-xwar` ‘eater’; some resulting forms participate in further suffixation or composition.
+- `-ānī`: noun from noun, e.g. `lif` ‘member of a couple’ → `lifānī` ‘twin’.
+- `-(y)atī`: a small number of nouns, e.g. `āzīyatī` ‘mourning’.
+- `-āna`: nouns and adjective/adverbs, e.g. `čaq` ‘snap’ → `čaqāna` ‘finger snapping’.
+- `-akī`: adjectives/adverbs from nouns, adjectives or adverbs, e.g. `šöw` ‘night’ → `šöwakī` ‘at night’.
+
+The source separately lists occasional or borrowed suffixes such as `-ā`, `-īya` and `-an` as unproductive in Harsini. They must not be presented as freely productive native rules.
+
+**Prefixes documented in §4.1:**
+- `hām-`: shared possession of the quality/property expressed by the base; examples include `sā` ‘shadow’ → `hāmsā` ‘neighbour’.
+- `nā-`: negative/opposite meaning, e.g. `xwaš` ‘good, happy’ → `nāxwaš` ‘sick’; `řāhat` ‘comfortable’ → `nāřāhat` ‘uncomfortable’.
+- `lā-`: occurs in occasional, highly lexicalized loans; not a productive general rule.
+- `bī-` ‘without’ and `bā-` ‘with’ occur in forms such as `bīkār` ‘unemployed’, `bīčāra` ‘hopeless’, `bāxavar` ‘informed’ and `bāhuš` ‘intelligent’. Belelli notes that these forms may also be analysed as compounds, so their classification is not always unambiguous.
+
+### 2. Reduplication: structural patterns
+
+Belelli §4.2 reports reduplicated complex lexemes, mostly adjectives/adverbs but also nouns. Their meanings commonly involve repetition, distribution or intensity.
+
+Attested patterns include:
+- Direct juxtaposition: `tön` ‘quick’ → `töntön` ‘very quickly’; `zü/zī` ‘early’ → `zīzī` ‘very early’.
+- Sound imitation: `taktak` ‘knock’, `čiřčiř` ‘drip’, `wāpwāp` ‘bow-wow’, `qwitqwit` ‘cluck-a-luck’, `myowmyow` ‘meow-meow’.
+- Linking vowel or conjunction: `kiz` ‘burning sensation’ → `kizakiz`; `qwit` ‘cackle/cluck’ → `qwitöqāt`. The source treats the linker in `düredür` as uncertain; do not identify it confidently with Persian Ezafe.
+- Change within the repeated element: vowel change (often to /ā/) or initial consonant change (often to /m/), sometimes with a linker. The source also records a form whose second element is an Arabic broken plural: `řasm` ‘tradition’ → `řasmřosüm` ‘customs and traditions’.
+
+These are source-attested Harsini patterns, not a complete productive template for every Laki dialect.
+
+### 3. Compounding: classification
+
+Belelli §4.3 distinguishes:
+- **Copulative compounds:** two coordinated elements contribute jointly to the meaning; some are juxtaposed and others use `=ö`.
+- **Determinative compounds:** one element specifies or modifies the other. The ordering of head and modifier is not uniform across all examples.
+
+Some compounds may accept further derivational morphology. The boundaries between prefix-like elements and compound constituents are not always clear; in particular, `bī-` and `bā-` forms require cautious analysis.
+
+### 4. Comparative check: Češin Laki
+
+Rasekh-Mahand (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” DOI 10.1515/9783111168852-007, is an independent fieldwork-based description of another Laki variety. It compares selected nominal features with Harsini and Kakavandi, but it does **not** provide a parallel systematic account of derivational suffixes, reduplication and compound classes. It therefore cannot be used to confirm that the full Harsini Chapter 4 inventory is shared by Češin.
+
+The paper does, however, refer to Belelli's observation of an “open compound construction” among features shared by Laki and Kurdish varieties. This is a useful comparative lead, not evidence that every Harsini copulative/determinative pattern is identical in Češin. Rasekh-Mahand also emphasizes internal variation across Laki varieties; its data show that nominal morphology and clitic behaviour can differ between Češin, Harsini and Kakavandi.
+
+### 5. Comparative conclusion and editorial decisions
+
+1. **Confirmed for Harsini:** the derivational, reduplicative and compound patterns listed above, with the productivity restrictions and ambiguities stated by Belelli.
+2. **Not yet confirmed Laki-wide:** the exact suffix inventory, the productivity of each affix, the full reduplication templates, and the distribution of copulative versus determinative compounds.
+3. **Comparative lead only:** open-compound construction is mentioned as a broader Laki/Kurdish feature, but its structural details need a dialect-by-dialect source audit.
+4. **Do not conflate processes:** lexical compounding in Chapter 4 must be distinguished from complex predicates formed with verbal particles/light verbs in Chapter 3 and in Belelli's separate work on Laki verbal particles.
+5. Keep all source examples in their original Latin transcription. Avasin orthographic adaptation requires a separate, explicitly labelled editorial and native-speaker validation step.
+
+### Sources checked
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Chapter 4, “Word formation,” pp. 213 onward. Official open-access record: https://unora.unior.it/handle/11574/204065 ; direct PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” DOI: https://doi.org/10.1515/9783111168852-007 ; open chapter PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf
+- Belelli, Sara (2024), “Laki Nominal Morphology in Historical and Comparative Perspective,” *Studia Iranica* 53(1), 7–37, DOI: https://doi.org/10.2143/SI.53.1.3295459. This is relevant to nominal morphology and historical comparison, not a substitute for a direct Chapter 4 dialect comparison.
+
+### Research status after this addition
+
+The Harsini word-formation chapter has now been audited at the level of derivation, reduplication and compounding, and a separate Češin source has been checked for what it does—and does not—corroborate. The research record remains a source-linked audit, not a completed learner-facing Laki lesson or a validated unified Laki standard. A next useful block is to inspect the separate literature on Laki verbal particles and open/complex predicates, keeping it distinct from lexical word formation.
