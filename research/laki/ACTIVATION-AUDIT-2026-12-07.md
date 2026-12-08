@@ -2594,3 +2594,99 @@ Belelli provides reconstructed paradigms for several cells and explicitly warns 
 - Past Participle, p. 177: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=198
 - Present and Past clitic copula, pp. 179–181: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=200
 - Verb ‘be/become’ and provisional paradigms, pp. 181–183: same open PDF, §§3.13.11.2.
+
+
+## 2026-12-08 — Harsini Present Subjunctive, Imperative and Prohibitive
+
+Primary source: Belelli (2021), §3.13.6.2–3.13.6.3, pp. 167–169. Forms are Harsini-specific.
+
+### Present Subjunctive
+
+The regular formation is:
+
+**bi- + Present stem + personal ending (Table 12)**
+
+Belelli's paradigms for four verbs:
+
+| Person | ‘sit’ | ‘do’ | ‘give’ | ‘come’ |
+|---|---|---|---|---|
+| 1SG | **binīšim** | **bikam** | **bem** | **bām** |
+| 2SG | **binīšī(t)** | **bikey(t)** | **bey(t)** | **bāy(t)** |
+| 3SG | **binīše(t)/binīšī(t)** | **bike(t)** | **be(t)** | **bāy(t)** |
+| 1PL | **binīšīm(in)** | **bikeym(in)** | **beym(in)** | **bāym(in)** |
+| 2PL | **binīšītin** | **bikeytin** | **beytin** | **bāytin** |
+| 3PL | **binīšin** | **bikan** | **ben** | **bān** |
+
+The Subjunctive is used for unrealized or uncertain events: possibility, doubt, desire, condition, intention and potentiality. In independent clauses it can express exhortation/obligation in the first person and injunction in the third person. It is common in dependent clauses after modal expressions of necessity, possibility and volition.
+
+For complex verbs with nominal components, **bi-** may optionally be omitted on the verbal element. This is a construction-specific option, not a general rule to delete the prefix from simple verbs.
+
+### Negative Present Subjunctive
+
+The negative prefix **na-** replaces **bi-**; it does not simply follow it. Example from the source:
+- **na-řas-e** ‘so that it would not reach me’.
+
+Before stems beginning in /b, d, h, w, y/, **na-** can trigger changes to the initial consonant and secondary changes in the stem. Teach the attested surface form together with the underlying stem.
+
+### Irregular Subjunctive of ‘have’ (dāštin)
+
+The Present Subjunctive of **dāštin** is exceptional: it is formed from the Past stem plus the Past clitic copula, and is formally identical to the Pluperfect.
+
+| Person | Affirmative | Negative |
+|---|---|---|
+| 1SG | **dāštüm** | **n(y)āštüm** |
+| 2SG | **dāštüt** | **n(y)āštüt** |
+| 3SG | **dāštü(t)** | **n(y)āštü(t)** |
+| 1PL | **dāštümin** | **n(y)āštümin** |
+| 2PL | **dāštütin** | **n(y)āštütin** |
+| 3PL | **dāštün** | **n(y)āštün** |
+
+The source explains that **na-** causes lenition or complete deletion of the initial consonant. Do not regularize this verb using the ordinary **bi- + Present stem** template.
+
+### Imperative
+
+The Imperative has only 2SG and 2PL and is formed with **bi- + Present stem + imperative ending**.
+
+| Person | ‘sit’ | ‘do’ | ‘give’ | ‘come’ |
+|---|---|---|---|---|
+| 2SG | **binīš** | **bika** | **be** | **bā** |
+| 2PL | **binīšin/binīšan** | **bikan** | **be(a)n** | **bān** |
+
+With complex verbs containing nominal components, **bi-** can be omitted. An attested example is **dō huř diris kan** ‘Prepare two saddlebags’.
+
+### Prohibitive
+
+The negative prefix **na-** supersedes **bi-** in all documented Prohibitive forms.
+
+| Person | ‘sit’ | ‘do’ | ‘give’ | ‘come’ |
+|---|---|---|---|---|
+| 2SG | **nanīš** | **naka** | **ne** | **nā** |
+| 2PL | **nanīšin/nanīšan** | **nakan** | **n(e)an** | **nān** |
+
+The distinction between 2PL Imperative/Prohibitive and 3PL Subjunctive may be ambiguous in form; context can be necessary to identify the intended mood/person. Third-person injunctions, suggestions and prayers are expressed by the Subjunctive, not by an invented third-person Imperative.
+
+When an Imperative/Prohibitive is followed by a clitic, an intervening /t/ may appear after vowel-final stems, or /a/ after consonant-final stems. Belelli notes that the status of these elements as euphonic/epenthetic remains unclear. Do not encode them as a fully regular rule without qualification.
+
+### Important reconciliation with the negation section
+
+The general negative-prefix distribution previously recorded remains:
+- **ni-** with modal **ma-** for Present Indicative and Imperfect;
+- **na-** for the other tenses/moods, including the Present Subjunctive and Prohibitive, replacing **bi-**.
+This section adds the mood-specific paradigms and examples; it does not change that distribution.
+
+### Teaching safeguards
+
+1. Teach the Subjunctive by function as well as by form; it is not simply a future tense.
+2. Keep the four-verb paradigm source-attested and Harsini-specific.
+3. Teach **na-** as replacing **bi-**, with stem-initial morphophonological effects.
+4. Present **dāštin** as irregular and explicitly note its formal identity with the Pluperfect.
+5. Restrict Imperative/Prohibitive to 2SG and 2PL; use Subjunctive for third-person injunctions.
+6. Mark ambiguous 2PL/3PL forms and clitic-linked epenthetic segments as context-dependent or unresolved.
+7. Keep Avasin-script transliteration separate from the source's Latin transcription.
+
+### Sources checked
+
+- Belelli (2021), Present Subjunctive and Imperative/Prohibitive, pp. 167–169: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=188
+- Direct paradigm text for Present Subjunctive and irregular **dāštin**: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
+- Belelli (2021), Prohibitive paradigm and clitic-linked examples, p. 168: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=189
+- Official open-access monograph record: https://unora.unior.it/handle/11574/204065
