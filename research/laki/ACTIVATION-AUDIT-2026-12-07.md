@@ -6144,3 +6144,52 @@ The grammar cross-refers these patterns to the verbal stem descriptions. They sh
 ### Research status
 
 This section documents vowel coarticulation/coalescence, /t/ and /n/ insertion, short /i/ deletion, and prefix-triggered consonant alternations in Harsini. Some analyses are explicitly tentative in the source. These findings are not yet converted into Avasin spelling rules and should not be generalized to every Laki variety.
+
+
+## 48. Harsini consonants: phonemic inventory, marginal sounds, and conditioned variants
+
+### 1. Inventory and levels of certainty
+
+Belelli (2021), §2.1, lists 24 consonants for Harsini: /p, b, t, d, k, g, q, č, j, f, v, s, z, š, ž, x, h, m, n, ŋ, l, ɫ, r, ř/. The author explicitly marks /ŋ/, /ɫ/ and /ř/ as having uncertain phonemic status. Two semivowels /w, y/ are also described. Three additional consonants /ʔ, ġ, ʕ/ are marginal and occur predominantly in loanwords.
+
+This distinction is essential: the list is not simply a set of 29 equally stable consonant phonemes. The core inventory, uncertain-status segments, semivowels and marginal loanword sounds must be kept separate.
+
+### 2. Marginal sounds and loanword adaptation
+
+- /ġ/ [ɣ] has unstable status and lacks unambiguous minimal-pair support except possibly word-initially. In many words corresponding to Persian /ġ/, Harsini has /q/; the occurrence of [ɣ] may correlate with register, code-switching and the speaker's Persian literacy.
+- /ʕ/ [ʕ] is marginal, occurs word-initially in a small set of mostly Arabo-Persian items, and is usually lost medially. Its loss can lengthen the preceding vowel. In some transcriptions, the symbol is retained to identify the source lexeme even when [ʕ] is not pronounced.
+- /ʔ/ [ʔ] is limited and may be heard in careful pronunciation of Arabo-Persian loans, especially intervocalically. It is often absent in more integrated loans and may be replaced by a glide.
+
+These are not reliable evidence for a general native consonant contrast across all Laki varieties.
+
+### 3. Conditioned consonant realizations
+
+The description documents several conditioned variants:
+- /p, t, k/ can be slightly aspirated in syllable-initial position before vowels.
+- Historical /b/ and /d/ can lenite between vowels or after vowels; outcomes range from full stop retention through approximant-like realization to zero. The change is inconsistent and lexically conditioned.
+- Historical /g/ can similarly lenite, with alternations such as agard/ard ‘with’ and agar/ar ‘if’; full /g/ is retained in other words.
+- /q/ is normally a voiceless uvular stop word-initially, but can have fricative realizations approaching /x/ between vowels or word-finally.
+- /h/ is stable initially and intervocalically in many items, but may be deleted medially or finally, often with compensatory lengthening of the preceding vowel or a glottal stop.
+- /n/ is realized as [ŋ] before /g/; the sequence /ng/ is often reduced to [ŋ] word-finally. In a small group of numerals, /n/ may surface as nasalization of the preceding /ā/.
+- /l/ can have a palatalized realization in Harsini, especially in the plural suffix -al and in words such as gila, kwil and maʕlüm.
+- The status of dark /ɫ/ is tentative; it does not occur word-initially.
+- /r/ [ɾ] and /ř/ [r] are distinguished in the description, but the trill is also the regular word-initial realization. The analysis treats the phonemic status of /ř/ cautiously outside that position.
+
+### 4. Implications for teaching and Avasin orthography
+
+- Do not turn every phonetic variant into a separate grapheme.
+- Do not treat marginal loanword sounds as core native phonemes without evidence from the target variety.
+- Preserve the distinction between uncertain phonemic status and established allophony.
+- Do not infer that the Harsini alternations /b, d, g/ apply mechanically to every word; the source repeatedly notes lexical and contextual inconsistency.
+- The palatalized realization of /l/ and the uncertain status of /ŋ, ɫ, ř/ require direct comparison with other Laki varieties before any pan-Laki spelling decision.
+- The Latin transcription is a scholarly analytical notation, not an Avasin orthographic proposal.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §§2.1–2.1.4, pp.39–53. DOI: https://doi.org/10.20378/irb-51703
+- Official open PDF, Chapter 2: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- University of Bamberg publication record: https://fis.uni-bamberg.de/handle/uniba/51703
+
+### Research status
+
+This section summarizes the Harsini consonant inventory and the author's explicit cautions about marginal, uncertain and conditioned sounds. It is not a universal Laki consonant chart. Acoustic verification and cross-dialect comparison remain necessary before using these distinctions to define Avasin grapheme choices.
