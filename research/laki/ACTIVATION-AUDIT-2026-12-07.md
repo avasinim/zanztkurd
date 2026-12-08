@@ -1264,3 +1264,28 @@ This entry distinguishes actual script use in particular resources from a conven
 Before finalizing the Course 1 orthography unit, compile a small parallel sample from each source variety: original source transcription, IPA where available, proposed Avasin spelling, morpheme/gloss/translation, dialect, and page/audio location. Then test the provisional grapheme choices against the recorded contrasts and ask speakers/educators from the represented varieties to review them.
 
 Audit status: design requirements recorded; actual grapheme inventory remains open. This entry is a design framework, not an adopted alphabet.
+
+
+
+## 2026-12-07 — Refined evidence on real-world Harsini writing practices (Belelli 2021, introductory section p. xi)
+
+A direct search result from the full book text exposed an important nuance that should be added to the earlier “no standard orthography” finding. Belelli (2021: xi) says Harsini lacks a written norm and a well-grounded literary tradition, and is not normally used for writing. Occasional written representations do exist in poetry booklets and online conversations (websites, blogs, forums, social networks). In most observed cases, the script is Arabic-based and most often adapts Persian orthographic conventions; in a few cases, the Arabic-based script used for Kurdish is applied.
+
+### Reconciliation with Ahmadi et al. (2023)
+- Ahmadi et al. say there is no standard Laki writing system/orthography and that using Persian script or Kurdified scripts remains optional rather than conventionalized.
+- Belelli's Harsini-specific observation provides a more concrete description of actual use: occasional writing exists, predominantly Persian-convention Arabic script, with a few Kurdish-adapted Arabic-script cases.
+- These statements are compatible: **script use exists, but a stable, accepted orthographic norm does not**.
+- Scope matters: Belelli's observation is specifically about Harsini. It should not be automatically extended to all Laki varieties, nor should a few social-media examples be treated as a standardized corpus.
+
+### Implications for the Avasin design process
+1. Course 1 should explain that Laki is sometimes written in Arabic-based script, often following Persian conventions, and sometimes in a Kurdish-adapted script; these are documented practices, not a single agreed spelling standard.
+2. Do not frame the choice as “Latin vs Arabic” only. The relevant comparison includes Persian-convention Arabic script, Kurdish-adapted Arabic script, and Latin-based linguistic transcription; each has different audiences and functions.
+3. For any proposed Avasin Arabic-script rendering, test whether it can represent documented Harsini contrasts and compare it with actual local usage rather than importing a generic Kurdish or Persian alphabet wholesale.
+4. Keep Belelli's Latin transcription for linguistic traceability and retain original source forms. Do not replace source spellings with an Avasin form without a transparent conversion table.
+5. The Avasin course may explain multiple practices, but its own proposed spelling must be clearly labelled as a proposal pending dialect/community review.
+
+Source:
+- Belelli 2021, introductory transcription/context section, printed p. xi: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Ahmadi et al. 2023, orthography discussion, printed p.55: https://aclanthology.org/2023.fieldmatters-1.pdf
+
+Audit status: Harsini writing-practice description now directly verified at book p. xi; a comparative survey of writing practices in other Laki localities remains outstanding.
