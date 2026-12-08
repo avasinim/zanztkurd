@@ -416,3 +416,32 @@ The full 25-page article in *Linguistic Discovery* 18(1), pp. 1–25, was recove
 - **Harsini-specific descriptive base:** Belelli (2021) grammar and corpus; Mohammadirad (2020) clitic analysis as recorded in Appendix Archive v1.6. Maintain strict dialect and construction distinctions.
 
 No production lesson, catalog, or live mapping has been created by this source review.
+
+
+## Recovery attempt and integration-point recheck — 2026-12-07
+
+### Search for original lesson text
+
+A new Library search was run for the original Laki Course 1 lessons 1–25, Course 2 drafts, and exact lesson/appendix references. The search returned the 2026-11-28 closeout snapshot and its duplicate Library copies, plus the 2026-12-06 continuation checkpoint/README; it did **not** surface a distinct full-text file containing the original lessons 1–25 or the missing lesson bodies. The closeout snapshot itself explicitly says lessons 1–25 were preparatory research notes requiring source audit and that lessons 1–34 must be recovered from earlier conversations/files rather than reconstructed from memory. It also says its lesson sequence is a continuity index, not a substitute for original texts. Therefore this search result is a documented retrieval limitation, not proof that no original text exists in any Library folder or conversation.
+
+### Rechecked existing repository integration points on `main`
+
+Files inspected read-only: `lessons/catalog.html`, `lessons/index.json`, `learning.html`, `script.js`, `COURSE-REGISTRY.md`, and `PROJECT-CONTINUITY.md`.
+
+- South Ring already contains the Laki choice (`data-language="laki"`) in `lessons/catalog.html`. The Laki choice must be preserved; do not recreate or duplicate the South Ring or language card.
+- `applyLanguageView(language)` in `lessons/catalog.html` currently sets `showCatalog` only for `central-course` and `phonetics`. Any other language, including Laki, displays the generic coming-soon panel. This is the exact current catalog-routing blocker.
+- `lessons/index.json` currently defines the existing central-course lesson catalogue and its course registry; no Laki course data was found in the inspected JSON. Do not append placeholder Laki lesson entries or invented lesson counts.
+- `learning.html` already has a Laki label and South Ring language-selection path. The current task is to verify the route behavior and connect it to the catalog once real lesson content and page mappings are available.
+- `COURSE-REGISTRY.md` and `PROJECT-CONTINUITY.md` are currently centered on existing Kurdish/Kurmanji course registries and project continuity; no authoritative Laki two-course registry entry was found in the inspected text. A future additive Laki registry section is needed, with exact course names, dialect scope, source register, lesson IDs and approved counts only after source recovery and user confirmation.
+- The current `lessons/index.json` is not a blank general-purpose registry: it includes central-course IDs, file paths, numbering rules and existing progression settings. Any Laki integration must be additive and must not alter existing mappings or numbering.
+
+### Safety plan for eventual activation
+
+1. Keep Laki as the existing South Ring selection.
+2. Add a distinct Laki catalog data source/registry with two course IDs only after lesson inventory is evidenced.
+3. Keep the two course lesson-number sequences independent; do not reuse `017.html`–`058.html` or existing central-course mappings by assumption.
+4. Keep dialect metadata per lesson/source (Harsini, Kuhdasht, Kakevandi, Aleshtar, etc.) and do not collapse source forms into a universal Laki paradigm.
+5. Test the selection route, catalog rendering, course filters, lesson opening, progression/unlock behavior, and language labels in a test branch only.
+6. No merge to `main`, no Pages deployment, and no production-data change without final review and explicit user approval.
+
+This update is a source-recovery and integration audit only; no production files were changed.
