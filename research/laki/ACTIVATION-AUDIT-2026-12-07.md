@@ -287,3 +287,37 @@ The article states on p. 46 that the core description relies on a small 2014 Kā
 ### Teaching decision
 
 This source supports a **comparative research-based lesson**, not a universal four-item memorization chart. If adapted for learners, separate (a) the four source forms and gloss ranges, (b) variety-specific attestations, (c) postverbal vs preverbal placement, and (d) uncertainty/under-attestation. Retain the source's Latin transcription as evidence; do not automatically respell these items in Avasin orthography. No invented examples or generalized paradigms are permitted.
+
+
+## Full-text review: Taghipour & Kahnemuyipour (2021) — 2026-12-07
+
+Primary full text reviewed: Sahar Taghipour and Arsalan Kahnemuyipour, “Agreement with Deficient Pronouns in Laki: A Syntactic Repair to a Clitic Cluster Restriction,” in *Proceedings of the 38th West Coast Conference on Formal Linguistics*, pp. 417–426 (2021), Cascadilla Proceedings Project, document #3586.
+
+**Data variety:** footnote 1 explicitly identifies the data as the Laki variety spoken in Kuhdasht, western Lorestan. It notes that classifications differ on whether Laki is grouped with Southern Kurdish; the paper's classification choice is not a universally settled label.
+
+### Descriptive facts and examples
+
+- The authors distinguish verbal agreement suffixes (Series I) from second-position vP enclitics (Series II). Series I are shown with present transitive/intransitive clauses and past intransitive clauses. The table gives -(e)m, -(i)n, -i/Ø, -(i)men, -(i)nān, -(e)n across person/number values.
+- In past transitive clauses, subject agreement is generally shown with Series II enclitics on the first constituent in the vP. The table gives =(e)m, =(e)t, =i, =mān, =tān, =(ā)n.
+- Series II forms are also illustrated as pronominal clitics for direct objects, prepositional objects and possessors. The authors explicitly note that clitic doubling is not allowed in the described variety.
+- The authors state that present-vs-past labels are only an illustrative simplification: the split is not simply grammatical tense or a perfective/imperfective opposition. They point to past-stem verbs, including present perfect and past progressive forms, as showing the ergative pattern, and cite Taghipour (2017) for a temporal/stem-based account.
+- Their syntactic proposal links deficient pronouns and the clitic-cluster restriction: two Series II clitics cannot be realized adjacently on the same host; in certain configurations a deficient pronoun raises to the vP edge and is realized as a Series I suffix through agreement with T. This is the authors' analysis, not a directly observable label in the examples.
+
+### Critical limitations and relationship to later work
+
+- The paper does not attempt to explain the positional distribution of agreement suffixes/enclitics in every context and leaves some questions for future research.
+- Several judgements are marked as potentially speaker-variable or marginal; the authors discuss possible language-contact effects for some examples. Do not turn starred or variable judgements into universal prescriptions.
+- This is Kuhdasht data, not evidence that Harsini has the same system. Keep it separate from the Harsini-specific Mohammadirad (2020) finding preserved in Appendix Archive v1.6 concerning absence of A-past clitic indexing in Harsini.
+- The 2021 paper already discusses the stem-conditioned account and cites Taghipour (2017). Thus the 2025 paper's stem-conditioned description is not a wholly new observation; the later article develops a fuller account. The 2024 dissertation abstract's aspect-based formulation still requires chapter-level comparison before the research history can be reconciled.
+
+**Editorial status:** full-text verified for a Kuhdasht-specific research unit on agreement suffixes, enclitics, deficient pronouns and CCR. It is not a universal Laki lesson and is not sufficient by itself to define a Harsini paradigm. Any teaching adaptation must retain the Kuhdasht label, source transcription, glosses, variable judgements and a clear separation between observed forms and syntactic analysis.
+
+Source: https://www.lingref.com/cpp/wccfl/38/paper3586.pdf (no DOI is assigned in the proceedings record; cite the proceedings and document number rather than inventing one).
+
+### Updated source-confidence register
+
+- **Full text reviewed:** Taghipour & Kahnemuyipour (2021), Kuhdasht data; Belelli (2022), multi-variety verbal-particle study with explicitly fragmentary corpus; Taghipour & Kahnemuyipour (2025), publisher full text.
+- **Abstract/bibliographic evidence only:** Taghipour (2024) dissertation (handle resolves to an inaccessible endpoint in this review); Mohammadirad (2024) external-possession article (author page abstract and bibliography confirmed, full article not yet read).
+- **Harsini-specific source material:** Belelli (2021) grammar and recovered appendices; Mohammadirad (2020) clitic analysis as recorded in v1.6. Keep these dialect labels explicit and do not conflate them with Kuhdasht.
+
+No production lesson or site catalog has been created by this source review.
