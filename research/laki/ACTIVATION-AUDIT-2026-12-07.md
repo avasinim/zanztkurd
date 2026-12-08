@@ -2192,3 +2192,39 @@ Belelli's numeral discussion reports that cardinal numerals precede the counted 
 - Belelli (2021), open full text: https://unora.unior.it/handle/11574/204065
 - Harsin corpus metadata: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
 - Taghipour (2021), *Definiteness in Laki: Its interaction with demonstratives and number*, Cambridge Journal of Linguistics. This is separate comparative evidence and must not be conflated with Harsini: https://www.cambridge.org/core/journals/canadian-journal-of-linguistics-revue-canadienne-de-linguistique/article/definiteness-in-laki-its-interaction-with-demonstratives-and-number/3078DAA7002580658D038BA0AC860105
+
+
+## 2026-12-08 — Demonstratives, deictic marking, and dialect separation
+
+### Harsini demonstratives (Belelli 2021, §3.4, pp. 87–90)
+
+- Harsini has proximal and distal demonstrative adjectives: proximal **ī/e**, distal **a**.
+- Demonstrative adjectives are invariable for number and occur immediately before the noun or noun phrase they modify.
+- A demonstrative particle **=a** normally follows the nominal; with a multiword noun phrase it occurs at the phrase edge. The source documents exceptions, including some vowel-final proximal forms and cases involving conjunctions. The available examples are too limited to turn these exceptions into a broad phonological rule.
+- Demonstrative pronouns have separate singular and plural forms: proximal **ya** (sg), **yāna/yānala** (pl); distal **ava** (sg), **awāna/awānala** (pl). Preserve Belelli's transcription; do not silently normalize these forms into Avasin orthography.
+- Keep demonstrative adjectives distinct from demonstrative pronouns, and keep the demonstrative particle **=a** distinct from the definite suffix **-a** and the nominal linker **=a** described elsewhere in the book. Their similar surface shape does not establish that they are the same morpheme.
+
+### Kuhdasht Laki: independent research evidence (Taghipour 2021)
+
+Sahar Taghipour (2021), “Definiteness in Laki: Its interaction with demonstratives and number,” *Canadian Journal of Linguistics* 66(4):548–575, DOI 10.1017/cnj.2021.32, explicitly bases its data on the Laki variety spoken in Kuhdasht (western Lorestan), not Harsin.
+
+- The article analyzes two types of definite noun phrases: anaphoric and deictic.
+- Kuhdasht has two DP-initial demonstratives **i** ‘this’ and **a** ‘that’; the author argues that their distribution differs in the kinds of definiteness they express.
+- In the article's analysis, the DP-final **-a** after demonstratives is not automatically identified with the anaphoric definite marker; the author leaves its gloss cautious while developing the analysis.
+- Number marking interacts with definiteness: in modified indefinite DPs the plural marker appears on the noun, while in modified definite DPs it appears on the last modifier. This is a Kuhdasht result and must not be conflated with Belelli's Harsini paradigms.
+- This is a formal syntactic analysis, not a pan-Laki prescriptive grammar.
+
+### Course implications
+
+1. A Harsini lesson may teach **ī/e, a, =a**, and the pronoun paradigms only with Harsini labels and source examples.
+2. A separate comparative note may present Taghipour's Kuhdasht analysis, explicitly naming Kuhdasht.
+3. Do not equate every written **-a / =a**: distinguish the source's morphological analyses and syntactic positions.
+4. Do not combine the Harsini and Kuhdasht plural-placement rules into one universal Laki rule.
+5. The research supports a source-labelled draft lesson plan; it does not establish a unified Laki demonstrative or definiteness standard.
+
+### Sources checked
+
+- Belelli (2021), full open monograph: https://unora.unior.it/handle/11574/204065
+- Belelli (2021), demonstrative adjective section: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=109
+- Taghipour (2021), article and DOI: https://doi.org/10.1017/cnj.2021.32
+- Taghipour (2021), open PDF: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3078DAA7002580658D038BA0AC860105/S0008413121000323a.pdf
