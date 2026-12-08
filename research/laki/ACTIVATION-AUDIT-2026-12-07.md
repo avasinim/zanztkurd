@@ -232,3 +232,32 @@ These two sources justify planning two separate research-to-lesson units for Cou
 2. Stem-conditioned alignment, agreement suffixes, and pronominal clitics, separating descriptive paradigms from the 2025 syntactic account and reconciling its data scope with the Harsini clitic archive before presenting a dialect-specific rule.
 
 Neither source alone establishes the complete inventory of all Laki varieties. No production lesson or website catalog has been created by this source audit.
+
+
+## Further primary-source leads: Taghipour 2024 dissertation and Mohammadirad 2024 — 2026-12-07
+
+### Taghipour (2024), *Case and Phi-agreement in Laki: Parametrizing split-ergativity in Kurdish*
+
+The University of Toronto PhD dissertation is confirmed by the University of Toronto alumni listing and a dissertation record linking to handle `http://hdl.handle.net/1807/140070`. The available abstract says the thesis examines five Kurdish dialects, with primary focus on argument structure, case and agreement in Laki. Its analysis proposes an aspect-based split associated with an anterior aspect head and a non-thematic ErgP; it also treats Laki deficient-object raising as driven by a Clitic Cluster Restriction.
+
+This is not identical to the 2025 journal article's abstract and analysis, which describes the Laki split as conditioned by the verbal stem (present stem = accusative; past stem = ergative) and develops T/v as agreement loci. The 2025 article also discusses present/future perfect and past progressive data to argue that the split cannot be reduced to grammatical tense or perfective/imperfective aspect. This difference is an important research-history issue, not something to smooth over in a teaching lesson. The dissertation full text endpoint was not retrievable in the current web pass; its abstract and institutional alumni listing are verified, but chapter-level comparison remains outstanding.
+
+Sources:
+- University of Toronto PhD alumni listing: `https://www.linguistics.utoronto.ca/graduate-programs/phd-alumni`
+- Dissertation handle: `https://hdl.handle.net/1807/140070`
+- Abstract record: `https://dissertation.com/abstract/2322421`
+- 2025 published article: `https://doi.org/10.1007/s11049-025-09674-4`
+
+### Mohammadirad (2024), “External possession constructions in Laki”
+
+The author's publications page confirms the article in *Linguistic Discovery* 18(1), pp. 1–25. The published abstract describes a Laki external-possession construction involving a 3SG bound pronoun originating historically from genitive/dative clitics. It reports that this construction is restricted to third person, occurs with stative predicates including copular constructions, and is strongly conditioned by the body domain rather than affectedness alone. This is a relevant Course 2 source for possessive constructions and clitic functions, distinct from ordinary adnominal possession and direct-object marking.
+
+**Editorial status:** source lead verified bibliographically and at abstract level; full text, data variety, examples, and relationship to the Harsini/Kakavandi/Češin materials must be read before writing a lesson. Do not treat this abstract alone as a full grammar rule for every Laki variety.
+
+Sources:
+- Author's publications page: `https://masoudmohammadirad.github.io/publications.html`
+- Author's CV bibliography: `https://masoudmohammadirad.com/CV_Masoud_Mohammadirad.pdf`
+
+### New priority for Course 2 source review
+
+Before drafting a general lesson on ergativity/agreement, compare Taghipour 2024 dissertation chapters with Taghipour & Kahnemuyipour 2025 article and with dialect-specific descriptions (especially Mohammadirad 2020 and Belelli 2021). For external possession, read Mohammadirad 2024 in full and compare its dialect scope with the Harsini and Češin clitic evidence. Keep bibliographic confirmation, abstract-level evidence, and full-text verified evidence as separate confidence levels.
