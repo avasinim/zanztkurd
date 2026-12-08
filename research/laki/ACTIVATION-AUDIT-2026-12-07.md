@@ -536,3 +536,42 @@ The complete 538-page open-access PDF of Sara Belelli (2021), *The Laki Variety 
 - **Abstract/metadata only:** Taghipour (2024) dissertation. The institutional handle still could not be opened; the abstract is not a substitute for reading the thesis chapters.
 
 No production course files, lesson pages, catalog data, or main-branch files were changed by this source review.
+
+
+## Corpus text selection and first source-level pilot: Nameyna — 2026-12-07
+
+The full text of Belelli (2021), Chapter 5 and Chapter 6, was inspected through the indexed full-text copy. The Bamberg corpus landing page confirms that the associated primary dataset contains seven Harsini texts, PDF transcriptions and WAV recordings; the audio archive is 514 MB, so no claim is made that the audio ZIP has been downloaded or listened to in this pass. Dataset record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69 (DOI 10.48564/unibafd-53x0k-zxv69).
+
+### Why Text 1: Nameyna is the best first pilot
+
+- Chapter 5, Text 1: *Nameyna* (‘The felt-made girl’), begins on printed p.231. Chapter 6 provides the same Text 1 again with morpheme-by-morpheme interlinear glossing, beginning on printed p.343. This makes it the strongest available first text for checking transcription, segmentation, morphemes, glosses and translation against one another.
+- It is a Tale of Magic / Wonder Tale. The author compares its composite plot with tale types 510B (Cinderella / Peau d’Asne) and 706 (father who wants to marry his daughter); these are folklore classifications, not linguistic categories.
+- Recording date: 10 January 2014 (20 Dey 1392), in Harsin, in the private home of the narrator's female neighbour.
+- Main narrator M.G. was approximately 50, native to the rural village of Parive, had lived in Harsin since early marriage, and had no elementary schooling. Secondary speaker S.S. (the neighbour) intervenes sixteen times in Harsini or Persian, asking for clarification or commenting on the story. A third speaker contributes one Persian sentence at the start.
+- This metadata matters: do not flatten the whole text into an undifferentiated “Harsin city speaker” sample. Record narrator origin (Parive), residence (Harsin), speaker turns and code-switching separately. The book treats the selected corpus as Harsini, but the speaker's rural origin is explicitly stated.
+- Chapter 5 uses annotation units of the form `[text number:paragraph number]`; each annotation corresponds to a segment of the audio, with a time reference at the beginning of each unit. For Text 1, speaker initials are indicated because more than one consultant intervenes. The transcription is broadly phonemic with some phonetic rendering; unresolved sound/transcription problems remain possible.
+- Chapter 6 is a fully glossed sample of Text 1. Its interlinear abbreviations include BP (bound pronoun), SBJV, IND (indicative marker), DEF, ADD, COP, etc. The source explains that `=` marks enclitic boundaries and hyphens separate segmentable morphemes. Keep these conventions intact in the source layer.
+
+### Early linguistic checks from the fully glossed text
+
+- Opening line (printed p.343) is `dāstān badbaxtī wiž=im b-uš-im,` with the source gloss `story misfortune RFLX=BP.1SG SBJV-say.PRS-1SG`, translated by the author as “I shall tell the story of my own misfortune”. This is a useful introductory example of a bound pronoun plus subjunctive morphology, but it should not be converted into Avasin orthography without a separately reviewed conversion.
+- The first narrative passage includes explicit Persian code-switching, bracketed/marked as unglossed source material. These segments must not be presented as native Laki vocabulary or silently omitted from an edited teaching transcript.
+- The source uses a number of editorial uncertainty conventions: `{xxx}` for unclear material, `{? ...}` for provisional interpretation, `{# ...}` for speech errors/hesitations/fragments, and square brackets for listener-directed speech or translation clarification. Any extracted learner example must preserve or explicitly resolve those labels; never silently “repair” uncertain source data.
+- The source's transcription is provisional (front matter), and the author says unresolved issues may remain. Chapter 5 further notes speech pauses, fragments and hesitations are represented to retain the style of elocution. This reinforces the need for a diplomatic source transcription alongside any edited teaching text.
+
+### Course-design implications
+
+1. Use Nameyna as the first corpus-based pilot for Course 1 reading/transcription methodology and selected Course 2 morphology demonstrations; do not make the entire folktale itself a basic spelling lesson.
+2. Maintain a four-column evidence table for each extracted example: (a) exact source transcription, (b) morpheme segmentation/gloss, (c) author's translation, (d) proposed Avasin rendering with independent review status. Add annotation ID, audio timestamp, speaker initials, dialect/source provenance, and uncertainty flag.
+3. For each teaching example, check the exact audio interval against the PDF transcription before marking it audio-verified. The current review has inspected the text and its metadata, not listened to the recording.
+4. Nameyna is the strongest first candidate because it has full interlinear glossing; this does not establish that it is the most representative Harsini narrative or a representative sample of all Laki varieties.
+5. Do not copy the full folktale into the Avasin site until copyright/licence scope for the separate corpus PDF and the exact reuse conditions are checked. The book's CC BY 4.0 statement excludes cover, quotations and images; the dataset is separately licensed/recorded and must be checked independently.
+
+### Source access and limitation
+
+- The corpus record was opened and its metadata and file inventory checked. The PDF transcription is listed as 1.4 MB and the WAV ZIP as 514.0 MB.
+- The PDF download endpoint was not accessible through the current file-download runtime; therefore the full text was checked through the book's searchable/indexed full text, not by downloading the dataset PDF itself.
+- No WAV was downloaded or listened to in this pass. Audio alignment remains an explicit next task, not a completed verification.
+- The searchable book full text also exposes Chapter 5 narrative metadata and Chapter 6 glossed examples; cite Belelli (2021), Chapter 5 pp.227–374 and Chapter 6 pp.343–374, with exact page references for each eventual example.
+
+No production catalog, lesson content, or main-branch file was changed.
