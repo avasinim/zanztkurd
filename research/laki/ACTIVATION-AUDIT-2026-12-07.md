@@ -195,3 +195,40 @@ This is a focused Harsini clitic research note based on Mohammadirad (2020), §8
 - **Source leads requiring full reading before lesson design:** Belelli 2022 verbal particles; Taghipour & Kahnemuyipour 2025 split ergativity/agreement; Rasekh-Mahand 2024 Češin; Mirdehghan & Moradkhani 2010 Kakevandi pronouns.
 
 These appendices are evidence inputs for Course 2. They do not establish that the full original lesson sequence has been recovered, and none of these research notes should be counted as a production-ready course lesson without learner-facing text, exercises, references, language review, and explicit variety labels.
+
+
+## Primary-source verification: Belelli 2022 and Taghipour & Kahnemuyipour 2025 — 2026-12-07
+
+### Belelli (2022), “Laki Verbal Particles”
+
+Primary institutional record checked: University of Naples L'Orientale IRIS record, handle `https://hdl.handle.net/11574/208937`. The record confirms author, year, chapter title, and that the post-print PDF is listed as restricted to the institution's internal network. The public record abstract identifies the paper's dialectological focus: verbal/postverbal particles plus quasi-homonymous postpositions are discussed as a feature of Laki-Kermanshahi varieties transitional to Southern Kurdish. The full chapter text was independently accessible through the University of Tuscia repository PDF endpoint recorded below.
+
+The full-text extract at printed page 46 explicitly states that the description is based essentially on a small corpus of Kākāvandi oral material collected in 2014, supplemented by Aleshtar texts in Lazard (1992), lexicographic material (Kiyāni Kulivand 2011), and examples from Harsin and Sarmāje-Hosseinkhānī. The author explicitly says the available data remain fragmentary and sometimes contradictory, and calls for dedicated field research to check/revise provisional conclusions. The text identifies at least four commonly used particles: `ör`, `ər`, `(i)rā`, and `ā`; the wording “at least” and the stated data limitations must be retained in any teaching summary.
+
+**Editorial status:** strong primary-source evidence for a research unit on verbal particles, but not a complete Laki-wide inventory and not a ready-made unified orthographic lesson. Every example must retain its source variety and original transcription. The chapter's dialectological discussion should not be turned into an unqualified claim that all Laki varieties share identical particle systems.
+
+Public source URLs:
+- Institutional record: `https://unora.unior.it/handle/11574/208937`
+- Full-text repository endpoint: `https://dspace.unitus.it/server/api/core/bitstreams/e8569806-bf1c-46d6-b685-503ee26f1bd5/content`
+
+### Taghipour & Kahnemuyipour (2025), “Agreeing against the odds: When clitic clusters trigger agreement”
+
+Primary publisher record and full open-access article checked: *Natural Language & Linguistic Theory* 43, pp. 3027–3068; published 16 July 2025; DOI `10.1007/s11049-025-09674-4`. The article explicitly distinguishes present-stem clauses, which show accusative alignment, from past-stem clauses, which show ergative alignment. It argues that the split is conditioned by the verbal stem, not simply by grammatical tense or a perfective/imperfective contrast: the authors note that present/future perfect and past progressive clauses can also show the ergative pattern because they use the past stem.
+
+The paper distinguishes Series I agreement suffixes from Series II clitics. In the presented analysis, Series I suffixes are verbal agreement markers; Series II clitics occur with direct/indirect objects, possessors, and ergative subjects. It argues that the clitic-cluster restriction (CCR) affects whether deficient pronouns remain low or raise to the edge of vP, which in turn affects agreement with T. The authors support the account with direct-object, prepositional-object, possessive, and complex-predicate patterns, and compare the results with Ardalani Kurdish.
+
+**Dialect-scope caution:** the article's public text calls the language Laki but does not identify it as Harsini in the passages inspected; it cites earlier Laki work including Taghipour (2017). Therefore this study must be recorded as a separate Laki analysis with its own data/methodology audit. Do not use it to overturn the Harsini-specific Mohammadirad (2020) finding that Harsini lacks A-past clitic indexing. The two sources address different analyses/data contexts and the apparent contrast must remain explicit until the source data and varieties are reconciled.
+
+**Editorial status:** high-value primary research for a Course 2 unit on stem-conditioned alignment and agreement, but the article's theoretical proposal must be distinguished from directly observed forms and from dialect-specific descriptive facts. No examples should be converted into Avasin orthography without a separately justified transliteration step.
+
+Public source URLs:
+- Publisher full text: `https://link.springer.com/article/10.1007/s11049-025-09674-4`
+- DOI: `https://doi.org/10.1007/s11049-025-09674-4`
+
+### Course-design consequence
+
+These two sources justify planning two separate research-to-lesson units for Course 2:
+1. Verbal particles and particle-verb constructions, with source/dialect labels and an explicit provisional-data warning.
+2. Stem-conditioned alignment, agreement suffixes, and pronominal clitics, separating descriptive paradigms from the 2025 syntactic account and reconciling its data scope with the Harsini clitic archive before presenting a dialect-specific rule.
+
+Neither source alone establishes the complete inventory of all Laki varieties. No production lesson or website catalog has been created by this source audit.
