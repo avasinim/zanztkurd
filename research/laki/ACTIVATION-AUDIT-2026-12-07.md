@@ -1910,3 +1910,28 @@ Useful sources:
 - Bamberg corpus access hub (metadata-only; do not cite as a dataset record): https://fd-repo.uni-bamberg.de/records/gwpts-v7x40
 
 Next: resolve the new DOI from the migration notice, inspect its current manifest and identify whether Text 2's audio is supplied individually or only in the archive. Match it using the official overview/manifest, not an inferred filename.
+
+
+## Text 2 audio provenance and retrieval lead — 2026-12-07
+
+A fresh full-text search of Belelli (2021) confirmed the dissertation's statement that the corpus sound files were made available online through the former Multi-CAST Kurdish resources page:
+https://multicast.aspra.uni-bamberg.de/resources/kurdish/#laki
+
+The dissertation also states that the recordings were made in linear WAV format at 44 kHz using an Olympus LS-11 recorder with built-in microphones. This describes the recording setup generally; it does not identify the individual WAV filename for Text 2 or prove the archive's current technical properties.
+
+The official old FD-Repo record was opened directly and its file links inspected:
+https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- Link 7: `laki-harsin_audio-files.zip` (514.0 MB), MD5 `04e40f0909c669c787340b944cc41f5c`
+- Link 9: `laki-harsin_corpus-overview.pdf` (132.2 kB), MD5 `509d35231cc04a212007f17972550160`
+- Link 5: `laki-harsin_all-texts.pdf` (1.4 MB), MD5 `c24f6468370b2204cfe4fd5a48f1722b`
+
+The corpus overview PDF preview was opened but did not expose document text or file metadata in the browser session. The direct download URL for the overview PDF was also inaccessible to the available download client. No archive or audio bytes were retrieved.
+
+Important distinction: the dissertation's former Multi-CAST URL is a retrieval lead, not proof that the old URL still serves the audio after the 2026 corpus migration. The current Bamberg hub lists the new DOI 10.48564/unibafd-5ny05-56352 and explicitly describes the corpus as containing sound files and transcriptions, but the new DOI record's file manifest is not yet visible to the current retrieval tools.
+
+Sources:
+- Belelli 2021 full text, research methods and recording setup; Text 2 metadata and Table 15: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
+- FD-Repo old dataset record and exact file links/checksums: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- Current Bamberg access hub, Laki of Harsin DOI and corpus description: https://fd-repo.uni-bamberg.de/records/gwpts-v7x40
+
+Next retrieval attempt should resolve the new DOI's file manifest or obtain the 514 MB archive from the repository. Verify the archive checksum before extraction; then inspect its directory listing and identify the Text 2 WAV using the official overview/transcript metadata. Do not infer the filename from the narrative title.
