@@ -1951,3 +1951,17 @@ Sources checked on 2026-12-07:
 - New record direct URL (not accessible in this retrieval session): https://fd-repo.uni-bamberg.de/records/5ny05-56352
 
 Audit status: current hub rechecked; new DOI destination still inaccessible; old file manifest remains the verifiable reference; no audio bytes obtained and no acoustic analysis performed.
+
+
+## 2026-12-07 — Recheck of the live Bamberg FIS hub identifier
+
+The University of Bamberg Research Information System (FIS) hub was opened directly. Its current page identifies the **hub itself** with DOI `10.48564/unibafd-83ck2-y1379` (lines 54–62), and explicitly says the hub is an access route and should not be cited directly. The Laki entry remains separately listed with DOI `10.48564/unibafd-5ny05-56352` (lines 85–90), describing the same seven Harsin texts and sound files/transcriptions.
+
+This resolves a potential identifier confusion: `83ck2-y1379` is the collection hub DOI, whereas `5ny05-56352` is the Laki corpus DOI. A direct browser open of the Laki corpus record at `https://fd-repo.uni-bamberg.de/records/5ny05-56352` and its DOI resolver still fails in this session. The older dataset-specific record `53x0k-zxv69` remains the only directly inspectable record here with the exact three-file manifest and MD5 values.
+
+Sources checked:
+- Current Bamberg FIS hub, DOI at lines 54–62 and Laki entry at lines 85–90; data as of 2026-12-04: https://extern.fis.uni-bamberg.de/en/entities/researchdata/a32bba66-44ea-4a4b-aaff-92e00d7b32c8/
+- Old dataset-specific record and file manifest: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- Direct new corpus record URL (not accessible in this session): https://fd-repo.uni-bamberg.de/records/5ny05-56352
+
+Audit status: hub-vs-corpus DOI distinction verified; new corpus record manifest still inaccessible; no WAV/archive bytes downloaded and no audio analyzed.
