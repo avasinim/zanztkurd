@@ -124,3 +124,17 @@ Located and read `Avasin_Laki_Appendices_382-387_Archive_v1.6.docx`. This is a s
 - Resolve duplicate/overlapping topics such as 406 and 382 from original records before catalog assignment.
 - Do not infer that every indexed number is a complete lesson, or that appendices 382–387 represent the whole 382–387 lesson sequence.
 - No production catalog, course pages, or live mappings were changed during this recovery.
+
+
+## Search for later numbered archives — 2026-12-07
+
+A Library search for later numbered Laki archives (including lesson/appendix ranges 407–490, 300–329, and original Course 1 lessons 1–25) did not surface a distinct full-text archive for those ranges in the returned results. The search did surface the closeout snapshot, research appendices, and continuation checkpoint, but those sources explicitly describe gaps and continuity indexes rather than complete verbatim lesson sets.
+
+This is a search result, not proof that no such file exists anywhere in the Library or earlier chats. Current recoverable evidence therefore remains:
+- course-level plan and continuity snapshots;
+- lesson topic index 330–406;
+- substantive research appendices including 382–387;
+- lesson audit notes 73–77;
+- a checkpoint indexing recent work through lesson 40 with unresolved numbering conflict.
+
+No lesson 407–490 text has been imported into the site repository, and no claim is made that the previously discussed 487–490 topics have been recovered as full lesson files. Continue searching Library and prior conversation artifacts before writing or publishing those lessons.
