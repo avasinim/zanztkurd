@@ -810,3 +810,73 @@ Web sources inspected:
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=195 (Perfect continuation and usage)
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=196 (Pluperfect and Infinitive)
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=198 (Past Participle)
+
+
+## 2026-12-07 — Primary-source audit of checkpoint lessons 24–34 (Belelli 2021, §§3.13–3.13.7)
+
+Primary source: Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, printed pp.144–172. Full-text indexed passages from the University of Naples repository and the author's accessible book record were reviewed. These findings concern Harsini specifically, not all Laki dialects. This verifies topic/evidence status, not recovery of the original Avasin learner-facing lesson texts.
+
+### Lesson 24 — Verbal system and present/past stems (§§3.13–3.13.1, pp.144–149)
+- The system is based on a binary opposition between Present and Past stems. Present stem forms Present Indicative, Present Subjunctive and Imperative/Prohibitive; Past stem forms Preterite, Imperfect, Past Subjunctive, Perfect and Pluperfect; Infinitive and Past Participle are also based on Past stem.
+- Past stem can be inferred from the Infinitive; Present stem is not generally predictable from either Past stem or Infinitive. Some initial consonants undergo morphophonological changes after modal/negative prefixes: /b,d/ lenition/coalescence, /v/ -> /w/, /h/ deletion.
+- Only few Past stems occur in the corpus; unattested forms inferred from comparison or secondary literature are explicitly marked provisional with an asterisk. Any lesson must distinguish attested from reconstructed forms.
+- Status: strong source framework; individual paradigms still need transcription and attestation labels.
+
+### Lesson 25 — Complex verbs with nominal components (§3.13.2.1, pp.152–155)
+- The source distinguishes complex verbs with nominal components from simple verbs. The verbal component carries inflection; nominal element contributes lexical meaning. The modal prefix on the verbal component may be facultative/omitted in some constructions, as also seen in Present Subjunctive and imperative examples.
+- Do not turn the source's examples into a productive universal template without checking each construction; separate nominal component, verbal component, inflection and source gloss.
+- Status: source section identified; lesson's original examples and full inventory still need line-by-line transcription.
+
+### Lesson 26 — Verbs with verbal particles (§3.13.2.2, pp.155–157)
+- Verbal particles form a separate subsection from nominal-component complex verbs. Particle placement and meaning are construction-specific. The broader literature documents at least four Laki verbal particles, but the Belelli Harsini grammar must be treated separately from mixed Kākāvandi and other dialect data (see prior audit on Belelli 2022).
+- Status: source section identified; do not merge Belelli Harsini examples with the mixed-dialect inventory of Belelli 2022 or call that inventory exhaustive.
+
+### Lesson 27 — Modal prefixes (§3.13.3, pp.157–159)
+- Belelli distinguishes modal prefix `ma-` for Indicative and Imperfective, and `bi-` (realized `b-` before vowels/semivowels) for Subjunctive and Imperative. `bi-` is frequently omitted with complex verbs and is incompatible with `dāštin` ‘to have’ in the regular Present Subjunctive pattern.
+- Prefixes trigger stem-initial morphophonological changes for /b,d,h,w,y/. The source notes these forms and changes should not be confused with underlying unattested stems.
+- Status: clear descriptive source, but preserve allomorphy and restrictions; no simplified “one prefix per tense” rule.
+
+### Lesson 28 — Negative prefixes (§3.13.4, p.159)
+- `ni-` combines with `ma-` to negate Present Indicative and Imperfect: e.g. `ni-ma-ka-m` ‘I don't do’, `ni-ma-kird-im` ‘I wasn't doing/I didn't do’.
+- `na-` (allomorph `n-` before vowels/semivowels) negates other tenses and moods, excluding `bi-`. Prefixes can trigger stem-initial changes. No occurrence of `ma-` as a Prohibitive marker was found in the available Harsini corpus; Belelli says absence cannot be decisively excluded.
+- Status: directly described; avoid presenting `ma-` as a confirmed Harsini Prohibitive marker.
+
+### Lesson 29 — Personal endings (§3.13.5, pp.159–161)
+- Present Indicative and Present Subjunctive endings (Table 12) differ slightly after vowel-final vs consonant-final stems; 2SG/3SG final /t/ realization depends on following clitic context. Imperative/Prohibitive has only 2SG and 2PL (Table 13), with a 2PL variant `-an`.
+- Crucial dialectological warning: Belelli describes Harsini as having straightforward neutral alignment throughout its verbal system and explicitly says it lacks tense/transitivity split in the variety described. Do NOT import Kuhdasht Laki split-ergative paradigms from Taghipour into Harsini. This is a key distinction between Harsini and other Laki varieties.
+- Status: source tables are clear but must be transcribed accurately, with conditioning environments and Harsini scope.
+
+### Lesson 30 — Present Indicative (§3.13.6.1, pp.162–165)
+- Built on Present stem with Indicative modal prefix `ma-` and personal endings; the chapter describes Present/Future uses and stem-conditioned morphophonology. Keep the marker and stem changes separate from the endings.
+- Status: source-backed; original lesson table requires direct transcription and examples should retain their source references.
+
+### Lesson 31 — Present Subjunctive (§3.13.6.2, pp.165–167)
+- Built with `bi-` + Present stem + personal endings; `na-` replaces `bi-` in negative forms. The verb `dāštin` ‘to have’ is irregular: Past stem + Past clitic copula; this form is indistinguishable from Pluperfect.
+- Subjunctive is mainly used in dependent clauses expressing eventuality, potentiality, necessity, obligation, volition or doubt. The source also gives examples with the regular pattern.
+- Status: source-backed; retain irregularity and distinguish the exceptional ‘have’ paradigm.
+
+### Lesson 32 — Imperative and Prohibitive (§3.13.6.3, pp.167–169)
+- Only 2SG and 2PL forms are described. Imperative: `bi-` + Present stem + imperative endings (2SG zero, 2PL `-in/-an`); Prohibitive: `na-` replaces `bi-`. Prefix may be omitted with some complex verbs.
+- Status: source-backed; do not add 1st/3rd person imperative paradigms unsupported by this section.
+
+### Lesson 33 — Preterite (§3.13.7.1, pp.169–170)
+- Built on Past stem with personal endings (Table 14). Preserve distinction between Present and Past ending sets and the stem-initial effects of prefixes. Table must be transcribed directly; do not reuse earlier unsourced lesson tables.
+- Status: source-backed section and paradigm; detailed transcription still required.
+
+### Lesson 34 — Imperfect (§3.13.7.2, pp.170–172)
+- Built from `ma-` + Past stem + infix `-ā-` + personal endings. The source has a clear example `ma-rasy-ā-m` ‘I was arriving/reaching’ (Fattah 2000:378).
+- One Harsini corpus example `ma-wāry-ā-ø` ‘it was hailing’ is explicitly uncertain: /ā/ might be Imperfect infix, postverbal particle `=ā`, or part of the stem; source also notes an alternative exclamatory/repetitive analysis. Do not present this example as unambiguous proof of the infix.
+- Imperfect expresses prolonged, continuous or habitual past events, roughly comparable to English Past Progressive. Belelli notes the Harsini corpus has few occurrences.
+- Status: source-backed construction with low corpus frequency and one explicitly ambiguous example.
+
+### Critical dialect and curriculum decisions
+1. Belelli's Harsini is described as neutral alignment without tense/transitivity split; Taghipour's Kuhdasht Laki work on split ergativity belongs to a different variety and must not be used to fill Harsini tables.
+2. The checkpoint lessons 24–34 are a sensible sequence of topics, but the original Avasin learner-facing texts are not recovered by this audit. Treat as evidence-backed topic records only.
+3. Lesson 25/26 examples, Lesson 29/33 tables, and Lesson 30 full paradigm still require exact transcription and review before teaching publication.
+4. Lessons 35–38 reviewed in the preceding section remain separately qualified; no numbering conflict is resolved by source verification.
+
+Web sources inspected:
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=165 (verb system, stems, Present Subjunctive, Imperfect, Past Subjunctive)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=166 (verbal stems and unpredictable forms)
+- https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon (indexed sections on prefixes, endings, and verbal constructions)
+- https://unora.unior.it/handle/11574/204065 (publisher/institutional record and scope of Harsini monograph)
