@@ -3682,3 +3682,55 @@ Belelli (2021) documents Harsini definite and indefinite markers, demonstratives
 ### Research status and caution
 
 The nominal system cannot be reduced to a single suffix or a universal “Laki definite article” rule. Kuhdasht, Češin and Harsini sources describe overlapping but non-identical patterns. In particular, identical-looking `-a` and `=a` forms can have distinct grammatical functions. The current audit records the Kuhdasht analysis as a variety-specific proposal and the Češin forms as a separate field description; it does not transfer either system to all Laki varieties.
+
+
+## 2026-12-08 — Nominal-system cross-check: indefinite marking, plural position and demonstrative =a
+
+### 1. Kuhdasht: indefinite marking is not the absence of marking
+
+A direct check of Taghipour (2021), §§2 and 5, clarifies a point that should not be simplified in teaching notes:
+
+- The article reports the definite suffix `-a`.
+- Indefinite DPs are marked by a phrase-final suffix `-i`; the absence of the definite markers is not, by itself, the article's diagnostic for an indefinite DP.
+- In modified indefinite DPs, plural `-al` remains on the noun.
+- In modified anaphoric definite DPs, plural marking is realized phrase-finally on the last modifier.
+- Demonstrative DPs must be classified by their interpretation before predicting the position of plural marking.
+
+These are descriptions of the Kuhdasht-city variety investigated by Taghipour, not a pan-Laki paradigm.
+
+### 2. Češin: three separate nominal markers must remain distinct
+
+Rasekh-Mahand (2024), §4.1, pp. 236–240, directly documents the following in the Češin field data:
+
+- Stressed definite suffix `-a` on a noun/NP.
+- Definite plural `-ela` (analysed as PL `-al` + DEF `-a`), with count-noun restrictions.
+- Unstressed demonstrative particle `=a` at the right edge of a demonstrative NP; it follows the modifier in a complex NP.
+- Indefinite marking by `yak`, `ew`, and/or suffix `-ī`, depending on the construction.
+
+The surface resemblance between stressed `-a` and unstressed `=a` does not license treating them as one morpheme. Their prosody, syntactic position and function differ in the source description.
+
+### 3. Comparative correction and teaching control
+
+The previous audit's core contrast remains supported, but every table and lesson must label the variety:
+
+| Topic | Kuhdasht city | Češin | Harsini |
+|---|---|---|---|
+| Definite marking | `-a`; double marking in a restricted anaphoric pattern | stressed `-a` | Belelli's own Harsini paradigm; do not import the Kuhdasht analysis |
+| Indefinite marking | phrase-final `-i` in Taghipour's description | `yak`, `ew`, and suffix `-ī` | Belelli §3.1; check exact form and distribution before comparison |
+| Definite plural | `-al` position depends on DP type | `-ela` | Harsini plural system needs its own source-based comparison |
+| Demonstrative marker | `i` ‘this’, `a` ‘that’; interpretation-sensitive | demonstrative adjective + final unstressed `=a` | Belelli §3.2; distinguish demonstrative and compound uses |
+| Ezafe | Taghipour argues no nominal ezafe linker | no ezafe particle in the reported field data | variable/rare `=i`; juxtaposition dominates |
+
+### 4. Editorial rule for Course 2
+
+Do not teach a single combined “definite/indefinite/ezafe suffix” chart. Teach these as separate grammatical categories, then show how they interact in each documented variety. Keep the Latin source forms, stress marks, clitic boundaries and glosses intact in the research layer. Any conversion into Avasin script requires a separate, explicitly approved orthographic analysis.
+
+### 5. Sources checked
+
+- Taghipour, Sahar (2021), “Definiteness in Laki: Its interaction with demonstratives and number,” *Canadian Journal of Linguistics* 66(4), 548–575, §§2, 5.2–5.3 and 6; DOI: https://doi.org/10.1017/cnj.2021.32. Cambridge Core: https://www.cambridge.org/core/journals/canadian-journal-of-linguistics-revue-canadienne-de-linguistique/article/definiteness-in-laki-its-interaction-with-demonstratives-and-number/3078DAA7002580658D038BA0AC860105
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 236–240; DOI: https://doi.org/10.1515/9783111168852-007. Open PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §§3.1–3.2, pp. 77–95; DOI: https://doi.org/10.20378/irb-51703.
+
+### Research status
+
+This cross-check strengthens the evidence for dialect-specific nominal systems and clarifies the role of indefinite markers and plural placement. It does not establish a unified Laki nominal paradigm. Harsini, Kuhdasht-city and Češin data remain separately labelled; further Kākāvandi comparison is needed for definiteness and demonstratives, beyond the already checked ezafe description.
