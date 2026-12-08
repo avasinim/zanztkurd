@@ -6082,3 +6082,65 @@ Belelli (2022) gives time-coded examples from the Kākāvandi oral corpus, and c
 ### Research status
 
 The Harsini audio dataset and its downloadable WAV archive are verified. The published Kākāvandi Darb-e Gonbad text and recording circumstances are verified, but a direct public WAV download for the exact Kākāvandi recording has not been located in the examined records. No audio has been downloaded, played, or aligned in this step.
+
+
+## 47. Harsini morphophonological processes: coalescence, epenthesis, and deletion
+
+### 1. Vowel coarticulation and coalescence
+
+Belelli (2021), §2.5.1, documents conditioned vowel changes at morpheme boundaries and in verbal forms with modal and negative prefixes. The outcomes depend on the quality of adjacent vowels and on the identity of the attached morpheme.
+
+The documented patterns include:
+- A word-final vowel followed by morpheme-initial /ī/ (e.g. 3SG bound pronoun, copula forms, additive =īš/=īž, relative =ī, indefinite -ī/-īk) may produce a vowel-plus-glide sequence: V (except /ī/) + /ī/ → /Vy/.
+- /ī/ + /ī/ → /ī/, sometimes realized extra-long.
+- /a/ + /e/ → /e/, including when the 3SG clitic =e or indefinite suffix -e follows a noun ending in /a/.
+- /a/ + /a/ → /a/, including before plural -al, demonstrative/directional =a, and definite -a.
+- /a/ + /y/ → /ey/ in relevant environments, including before additive clitics and in certain prefixed verbal forms.
+- Before a stem-initial /w(i)/, the prefixes ma-, na- or bi- can yield /öw/ after /a/ or /i/, and /ow/ after /a/ + /w(u)/.
+- /a/ + /wī/ may be realized as /öü/, with contraction in pronunciation.
+
+The author notes that these processes complicate transcription: the published texts generally prioritize readability and do not analytically mark every deleted vowel or every coalescence. The proposed representations are therefore descriptive and partly provisional, not a fully regular spelling algorithm.
+
+### 2. Epenthesis
+
+Two consonantal insertions are discussed in §2.5.2.
+
+First, a hiatus can arise when a second-person singular imperative ending in /a/ or /ā/ is followed by a bound pronoun or clitic particle. A /t/ may be inserted to break the vowel sequence. The author cautions that this /t/ may be analogical to final /t/ found in some person endings and copula forms, rather than a fully independent and stable epenthetic segment.
+
+Second, /n/ is inserted or retained between vowels in some combinations involving personal pronouns, prepositions and occasionally numerals. Examples include tö-n=īž=a ‘you too’ and va-n=ī ‘to him/her’. The author leaves open whether every such /n/ is epenthetic or whether some instances preserve an older consonant in the pronoun or preposition.
+
+Belelli explicitly contrasts the Harsini /t/ pattern in some imperative forms with /r/ insertion reported for many other Southern Kurdish varieties. This is a dialectal contrast and must not be generalized to all Laki.
+
+### 3. Deletion
+
+The short central vowel /i/ [ɘ] is particularly unstable. It is usually deleted in unstressed position between consonants. This affects:
+- pronominal clitics, e.g. the optional vowel in xwaš=(i)m=a=yān=a ‘I like them’;
+- person markers and copula sequences;
+- verbal stems, e.g. ma-š(i)k-an-in=ī, where the short vowel may be absent in the surface form.
+
+This deletion is conditioned by stress and phonological environment. It does not mean that every written or underlying /i/ should be omitted in a learner's spelling.
+
+### 4. Prefix-triggered alternations
+
+The modal prefixes ma- and bi- and the negative prefix na- can precede stems beginning with /h/, /v/, /b/, /d/, /w/ and /y/. In these contexts, initial /h/ may be deleted and /v/, /b/ or /d/ may undergo lenition in intervocalic position. The resulting glide or vowel sequence can then trigger further coarticulation or coalescence.
+
+The grammar cross-refers these patterns to the verbal stem descriptions. They should therefore be taught as interactions between phonology and morphology, rather than as unrelated lists of spelling exceptions.
+
+### 5. Editorial and teaching cautions
+
+- Distinguish underlying morpheme sequence from surface pronunciation.
+- Do not automatically delete short /i/ in orthographic forms merely because it is often absent in unstressed speech.
+- Do not insert /t/ or /n/ mechanically in every vowel hiatus; the author describes conditioned and partly uncertain patterns.
+- Keep Harsini forms and the comparison with other Southern Kurdish varieties separate.
+- Avasin orthographic rules must be established independently from this scholarly Latin transcription; the latter is evidence for pronunciation and morphology, not a ready-made writing standard.
+- When building course examples, show both the morpheme segmentation and the attested surface form where the source provides them.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §§2.5.1–2.5.3, pp.63–68. DOI: https://doi.org/10.20378/irb-51703
+- Official open PDF, Chapter 2: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- University of Bamberg publication record: https://fis.uni-bamberg.de/handle/uniba/51703
+
+### Research status
+
+This section documents vowel coarticulation/coalescence, /t/ and /n/ insertion, short /i/ deletion, and prefix-triggered consonant alternations in Harsini. Some analyses are explicitly tentative in the source. These findings are not yet converted into Avasin spelling rules and should not be generalized to every Laki variety.
