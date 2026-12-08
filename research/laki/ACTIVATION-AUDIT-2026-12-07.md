@@ -356,3 +356,63 @@ Sources:
 - **Harsini-specific descriptive base:** Belelli (2021) grammar and corpus; Mohammadirad (2020) clitic analysis as recorded in Appendix Archive v1.6. Do not conflate these data with Kuhdasht or with unspecified Laki data.
 
 No production lesson, catalog, or live mapping has been created by this follow-up review.
+
+
+## Full-text review: Mohammadirad (2024), “External possession constructions in Laki” — 2026-12-07
+
+The full 25-page article in *Linguistic Discovery* 18(1), pp. 1–25, was recovered and reviewed through the author's Academia listing and a full-text ResearchGate copy. This supersedes the earlier abstract-only status. The article's full text gives the following source and dialect metadata and analysis.
+
+### Corpus and dialect scope
+
+- The study uses **12 narratives (approximately 70 minutes of speech) collected in 2017–2018**, plus translation tasks (article p. 3).
+- The acknowledgements identify the consultants as **one native speaker of Laki Kakevandi** and **one native speaker of Laki Aleshtar** (p. 4 n.1). The paper therefore covers these two varieties, not a single undifferentiated “Laki” system.
+- The author distinguishes “Proper Laki” (including Kakevandi/Aleshtar in this account) from northern transitional mixed Laki dialects that have lost tense-sensitive alignment and other typical Laki features through contact with Southern Kurdish varieties (p. 4 n.2).
+- Some examples are explicitly sourced to earlier work, including Mohammadirad (2020a: 379–383) and Belelli (2020: 98); they must retain those individual source attributions. The study also cites Harsin material for selected examples, but its own narrative corpus consultants are Kakevandi and Aleshtar. Do not relabel the article's complete data set as Harsini.
+
+### Two constructions must be kept distinct
+
+**Type 1: past-transitive external possession**
+
+- This continues a historical West Iranian pattern and is restricted to past transitive clauses.
+- The possessum (PM) is the direct object; the external possessor (PR) is realized on the verb as a verbal person suffix.
+- The person value of the external possessor is not restricted to third person.
+- The article's Table 1 (p. 6) distinguishes verbal person suffixes from mobile person clitics. For example, forms in the suffix series include `-im`, `-īn`, `-ē(t)`, `-īmin`, `-īnān`, `-in`; the clitic series includes forms such as `=m`, `=t`, `=ē/=ī`, `=mān/=mon`, `=tān/=ton`, `=an/=n`. Preserve the source's dialect and allomorph labels; do not treat this short list as a universal paradigm for every Laki variety.
+- The examples (6)–(8) are attributed to Mohammadirad (2020a: 383). The article explains that the past-transitive subject clitic and the possessor suffix have different functions and positions. This must not be conflated with the separate Harsini finding on A-past clitic indexing.
+
+**Type 2: third-person-singular clitic external possession**
+
+- This is the more distinctive Laki construction. The possessor is a bound 3SG clitic, usually `=ē` or `=y` after vowel-final stems (p. 8 n.8), historically related to Old Iranian genitive/dative clitics.
+- It occurs across tense and transitivity, unlike Type 1. The possessor is realized on the verb, and an internal possessor clitic on the possessum is rejected in the relevant examples (13)–(15).
+- Nominal possessors do not undergo this externalization in the same way; ordinary NP-internal possession remains the norm in the examples discussed.
+- The 3SG clitic also appears in other functions in the article's examples: direct object, past-transitive agent, adpositional complement, and non-canonical subject/experiencer (examples 20–23). The author notes its reduced mobility and default attachment to the verb.
+
+### Distribution and semantic constraints for Type 2
+
+- External possession is reported with unaccusative subjects, selected direct objects, and selected oblique prepositional complements within the verb's argument structure. It is not reported with unergative or transitive subjects in the described patterns (pp. 10–15).
+- Body parts and mental abstractions are especially accessible. Alienable objects, kinship terms, and other non-human possessums generally retain internal possession in the relevant non-copular examples (pp. 12–14).
+- Crucially, copular and other stative predicates (“know”, “remain”, and perception verbs such as “see” and “hear”) also regularly allow Type 2 external possession (pp. 16–19). In these cases, affectedness alone cannot explain the construction. Copular complements may vary in alienability and still permit the pattern.
+- The 3SG possessor restriction is descriptive; the author's explanations for why 3SG is selected are explicitly tentative and require further investigation (pp. 21–23). Do not teach the proposed frequency or grammaticalization explanations as settled facts.
+
+### Editorial and teaching decisions
+
+1. This article now qualifies as **full-text reviewed** and supports a carefully scoped Course 2 research-based unit on external possession.
+2. The unit must teach Type 1 and Type 2 as distinct constructions, not one blended “external possession rule.”
+3. Mark the data as Kakevandi and Aleshtari; identify individual examples borrowed from Belelli (2020) or Mohammadirad (2020a). The paper's own sample is small (12 narratives, two named consultants, plus elicitation/translation tasks), so avoid claiming exhaustive coverage.
+4. Keep source transliteration and glosses intact. Do not rewrite the forms into Avasin orthography without a separately documented conversion rule and review.
+5. Do not transfer these paradigms to Harsini. Compare with Belelli (2021) and the Harsini-specific Mohammadirad (2020) analysis only after matching the relevant dialect, construction type, and source examples.
+6. The article's 3SG clitic `=ē/=y` should not be confused with the Type 1 verbal possessor suffixes or with the A-past subject clitic. Preserve the author's gloss distinctions (`POSS`, `A`, `O`, `R`, `NC`).
+
+### Source and publication metadata
+
+- Mohammadirad, Masoud. “External possession constructions in Laki.” *Linguistic Discovery* 18(1): 1–25. The author's publication record lists 2024; ResearchGate indexes the full-text upload as February 2025. Cite the journal volume/pages and author/year convention used by the journal record, and note the online indexing date only if publication timing is relevant.
+- Full text: https://www.academia.edu/127720284/External_possession_constructions_in_Laki
+- Full-text mirror: https://www.researchgate.net/publication/389065037_External_possession_constructions_in_Laki
+- Author publication record: https://masoudmohammadirad.github.io/publications.html
+
+### Updated source-confidence register
+
+- **Full text reviewed:** Taghipour & Kahnemuyipour (2021), Kuhdasht; Belelli (2022), multi-variety verbal particles; Taghipour & Kahnemuyipour (2025), Laki split alignment/agreement; Mohammadirad (2024), external possession based on Kakevandi/Aleshtar narratives with selected cited examples.
+- **Abstract-level only:** Taghipour (2024) dissertation. The abstract is accessible, but the University of Toronto handle remains inaccessible in this review environment. No chapter-level analysis is claimed.
+- **Harsini-specific descriptive base:** Belelli (2021) grammar and corpus; Mohammadirad (2020) clitic analysis as recorded in Appendix Archive v1.6. Maintain strict dialect and construction distinctions.
+
+No production lesson, catalog, or live mapping has been created by this source review.
