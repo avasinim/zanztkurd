@@ -2127,3 +2127,37 @@ The open full text of Belelli (2021), Chapter 3, §3.1, was checked directly (pr
 Source: Sara Belelli (2021), *The Laki variety of Harsin: Grammar, texts, lexicon*, Chapter 3 §3.1, printed pp.71–88, DOI 10.20378/irb-51703. Open full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
 
 Evidence limit: this module is a source-based course outline, not approved learner-facing lessons. It covers Harsini only; it is not a universal Laki paradigm. No changes to course catalogs, production code, or main branch.
+
+
+## 2026-12-07 — Harsini adjectives and degree comparison (full-text verification)
+
+The open full text of Belelli (2021), Chapter 3 §3.2 and §3.2.1, printed pp.89–93, was checked. This extends the Harsini-specific noun-phrase outline into a cautious adjective module.
+
+### Adjective syntax and class
+- The adjective class is not inflected for grammatical gender or number in Harsini.
+- Attributive adjectives generally follow the head noun and can be linked by simple juxtaposition, Ezāfe `=i`, or the compound/annexation construction involving `=a`.
+- Adjectives can sometimes precede the noun; a linking vowel `-a-` is then realized between adjective and noun.
+- Coordinated adjectives may be juxtaposed or joined by Ezāfe or enclitic conjunction `=ö`.
+- Predicative adjectives precede the relevant copula or conjugated ‘be/become’ form.
+- The boundary between adjective and noun is permeable: adjectives can be substantivized, nouns can function adjectivally, and adjectives can function adverbially. The source gives corpus examples for each; retain IDs when adapting.
+
+### Degree comparison
+1. **Comparative:** stressed suffix `-tir`; regional allomorph `-tirik` is attested in Harsin-region data. Qualifiers such as `fira` ‘very’, `xeylī` ‘very’, and `kamī` ‘a little’ may precede the comparative.
+2. **Standard of comparison:** commonly introduced by `va` or `až` ‘from’; the standard may precede or follow the comparative adjective. Without an explicit standard, the comparative may convey an intensive or attenuating reading.
+3. **Equative:** adjective remains in its basic form; standard is introduced by `jür` (or possibly `čü`) ‘like/as’. The source explicitly marks `čü` as uncertain/possible in this construction.
+4. **Superlative:** stressed suffix `-tirīn`, analyzable as `-tir` + `-īn`. It precedes the nominal head without Ezāfe. The corpus has very few clear superlative examples; `be(h)tarīn` ‘best’ is an irregular/suppletive example and must not be used to imply a regular paradigm is richly attested.
+5. **Absolute superlative/intensification:** basic adjective plus adverbs such as `fira` or `xeylī`; reduplication can also express intensive meaning (e.g. lexicalized examples).
+6. Some comparative/superlative pairs preserve alternative inherited bases (e.g. `xu/xās`, `beh`, `bīš`); teach only with explicit source notes and not as a fully productive pattern without further evidence.
+
+### Lesson design proposal (not learner-facing copy)
+- A1. Adjective position and agreement: no gender/number inflection in Harsini; attributive vs predicative.
+- A2. Noun–adjective linking: juxtaposition, Ezāfe `=i`, compound marker `=a`; distinguish these structures.
+- A3. Comparative `-tir/-tirik`, qualifiers and standard phrases `va/až`.
+- A4. Equative comparison with `jür`; flag `čü` as tentative.
+- A5. Superlative `-tirīn`, adjective placement, irregular `be(h)tarīn`, and scarcity of corpus examples.
+- A6. Category flexibility: adjective-to-noun/adverb uses, with corpus examples and IDs.
+
+### Source and evidence limits
+Sara Belelli (2021), *The Laki variety of Harsin: Grammar, texts, lexicon*, §3.2–3.2.1, printed pp.89–93, DOI 10.20378/irb-51703. Open full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+
+This is evidence for Harsini, not a pan-Laki rule set. The author notes the scarcity of superlative examples; do not fabricate additional examples or generalize the Harsini morphology to Laki proper, Nurabadi, Kuhdasht, or other varieties. Keep source transcription, morpheme glossing, and Avasin orthographic adaptation visibly separate. No audio was downloaded or listened to; no acoustic analysis was performed.
