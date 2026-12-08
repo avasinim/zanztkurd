@@ -480,3 +480,59 @@ The full Cambridge Core article was recovered and reviewed (not merely the abstr
 - **Abstract and institutional record only:** Taghipour (2024) dissertation. University of Toronto alumni listing confirms title/year; the repository handle `https://hdl.handle.net/1807/140070` remains inaccessible in this review environment. The dissertation abstract describes an anterior-aspect-based account across five Kurdish dialects with a Laki-specific clitic-cluster analysis. The 2025 article instead foregrounds present-stem vs past-stem alignment. These formulations may be compatible or represent a development in the analysis; without the dissertation chapters, do not claim a contradiction or resolve it by inference.
 
 No production lessons, catalogue entries, or live mappings were created by this source review.
+
+
+## Primary-source full-text access and cross-dialect verification: Belelli (2021) — 2026-12-07
+
+The complete 538-page open-access PDF of Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, was successfully opened from the University of Bamberg institutional repository and text-searched. This is a material upgrade from the earlier state where the source was bibliographically known but its full text was not yet inspected in the current review. PDF: https://extern.fis.uni-bamberg.de/files/78dfee78-f166-440d-86ca-efb2d0001faa/fisba51703.pdf ; DOI 10.20378/irb-51703. The book is CC BY 4.0 except cover, quotations and images (front matter, printed p. iii / PDF p. 4).
+
+### Verified metadata and transcription cautions
+
+- The book is a revised/updated version of Belelli's 2016 doctoral dissertation, based on research carried out 2013–2015 (acknowledgements, printed pp. i–ii; PDF pp. 7–8).
+- The source explicitly describes Harsini as the variety spoken in Harsin; it provides phonology, morphosyntax, transcribed texts and a lexicon (contents and introduction).
+- Belelli states that the chosen Harsini transcription is **provisional**, with possible inconsistencies; further research is required for a more stable transcription system (printed p. ix; PDF p. 15, lines 270–280). Therefore do not silently relabel its Roman transcription as an established orthography or convert it to Avasin spelling without a documented conversion layer.
+- The seven text corpus and audio files are separately available through Bamberg's dataset repository. The repository confirms seven texts recorded in Harsin between 10 January and 27 February 2014, with PDF transcriptions and WAV recordings; the audio ZIP is 514 MB. This confirms the known seven-text scope but does not expand it into a broad representative corpus.
+
+### Phonology: Harsini vowel inventory directly checked
+
+- Belelli states that Harsini has **nine vowel phonemes** `/ī, ü, u, i, e, ö, o, a, ā/` (printed p. 54; PDF p. 74).
+- Two additional vowel sounds qualitatively close to `/e/` and `/o/` occur as marginal phonemes in less integrated Persian loans. They are not to be added unqualified to the core nine-phoneme inventory.
+- The author explicitly says that more acoustic analysis is needed; vowel length/pitch patterns and variation require further study (printed pp. 54–56; PDF pp. 74–76).
+- This confirms the Harsini-specific nine-phoneme account. It does not erase the previously recorded Kuhdasht or Oxford Handbook inventory differences. Keep inventories labelled by source and variety.
+
+### Nominal morphology: details checked against the source text
+
+- Harsini definite suffix: stressed `-a`, with `-ka` after stems ending in /ā/; optional/omitted in some contexts and subject to stress distinctions (printed pp. 74–77; PDF pp. 94–97). Do not simplify this to an invariant suffix with no conditions.
+- Harsini indefinite suffixes include `-e` and `-ī(k)` (contents and §3.1.3.2, printed pp. 77–80).
+- Harsini plural: stressed `-al`, with allomorph `-l` after /ā/ and /a/; a marginal `-el` is also noted, but the author says the data are too limited to identify its distributional rules (printed pp. 80–83; PDF pp. 100–103).
+- The source has a dedicated nominal Ezāfe particle `=i` (printed p. 83 onward; contents, PDF pp. 10–11 and examples such as `lak=i` on PDF p. 111). This is an important dialect comparison point: Taghipour's 2021 Kuhdasht analysis argues that the relevant DP-internal marker there is not Ezafe, whereas Belelli documents nominal Ezāfe in Harsini. These claims are variety-specific and should not be collapsed into a universal “Laki has/does not have Ezafe” rule.
+
+### Adjective comparison: Appendix 385 confirmed and refined
+
+- Harsini comparative is formed with stressed `-tir`; the allomorph `-tirik` reported for the Harsin region is confirmed from DoBeS corpus material (printed pp. 91–92; PDF pp. 111–112).
+- Comparison standards are commonly introduced by `va` or `až` ‘from’; the comparative may occur before or after the standard. Without an explicit standard, the comparative can have intensive/attenuating value.
+- Equative comparison uses the adjective in basic form with `jür` (possibly `čü`) ‘like/as’ (printed p. 92; PDF p. 112).
+- Superlative is described as stressed `-tirīn`, analyzable as `-tir` + `-īn`; however, examples are explicitly scarce. The only cited occurrence in the available material is irregular/suppletive `be(h)tarīn` ‘best’, and variant `-tarīn` is noted (printed pp. 92–93; PDF p. 112).
+- Therefore Appendix 385's broad source-verification status is upheld, but teaching materials must explicitly distinguish the well-supported comparative pattern from the much weaker superlative evidence. Do not invent a full superlative paradigm.
+
+### Verbal system: high-risk claims independently rechecked
+
+- The Harsini imperfect is described as modal prefix `ma-` + past stem + personal endings; Belelli says this construction is specific to the Laki-Kermanshahi dialect group compared with other Southern Kurdish varieties (printed p. 170; PDF pp. 190–191). This is not a universal Laki rule.
+- The past subjunctive section explicitly says the available material lacks further examples and the information is provisional (printed p. 172; PDF p. 192). Do not publish a complete paradigm or categorical generalization.
+- The Harsini Perfect and Pluperfect are formed periphrastically with present and past clitic copulas respectively; the main verb is generally identical to the past stem in the described Harsini material (printed pp. 173–176; PDF pp. 193–196). Any earlier learner lesson on these forms must be checked against the exact paradigms and examples before approval.
+- The source contents show that Harsini has both nominal Ezāfe (§3.1.5.1) and verbal particles (§3.13.2.2); these are different grammatical phenomena and must not be conflated.
+
+### Consequences for the two courses and existing archive
+
+1. Course 1 phonology can now use a full primary Harsini source, but every inventory statement must identify Harsini and preserve the author's nine core phonemes plus two marginal loan phonemes distinction.
+2. Course 2 can use source-checked Harsini material for definite/indefinite marking, plural allomorphy, Ezāfe, adjective comparison, and selected verbal constructions. Each lesson needs learner-level rewriting and exercises; source review does not itself make it publication-ready.
+3. Cross-reference the Kuhdasht Taghipour (2021) nominal definiteness article carefully: its claim about no Ezafe in the relevant nominal domain is not evidence that Harsini lacks Ezafe. The sources document a real variety-specific difference.
+4. The previously documented warnings for lessons 35–40, 73–77, and appendices 382–387 remain in force. This full-source access strengthens checking but does not recover the original Avasin lesson drafts or resolve their numbering conflicts.
+5. The open corpus repository offers the seven Harsini transcriptions and associated WAVs. Only download/use recordings after selecting a specific text and documenting its metadata; do not imply that all 514 MB of audio has been downloaded or reviewed.
+
+### Updated source-confidence register
+
+- **Full text directly inspected in this review:** Belelli (2021) 538-page Harsini grammar; Taghipour (2021) Kuhdasht definiteness article; Taghipour & Kahnemuyipour (2021) Kuhdasht clitic/agreement paper; Belelli (2022) multi-variety verbal-particle chapter; Mohammadirad (2024) Kakevandi/Aleshtar external-possession article; Taghipour & Kahnemuyipour (2025) Laki agreement paper.
+- **Abstract/metadata only:** Taghipour (2024) dissertation. The institutional handle still could not be opened; the abstract is not a substitute for reading the thesis chapters.
+
+No production course files, lesson pages, catalog data, or main-branch files were changed by this source review.
