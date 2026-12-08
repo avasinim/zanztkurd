@@ -3920,3 +3920,85 @@ In Harsini, the indefinite suffix `-ī` is formally indistinguishable from the r
 ### Research status
 
 Indefinite marking is now directly documented comparatively for Harsini, Češin and Kuhdasht. Harsini and Češin share the broad `-ī` pattern and post-modifier marking; Harsini additionally has a described `-e` variant, clitic-conditioned `-īk`, and a `ye` quasi-article. Kuhdasht uses `-i` in a distinct DP analysis. No unified pan-Laki indefinite paradigm is established by these sources.
+
+
+## 2026-12-08 — Definite suffixes -a/-ka, vocative uses, and homophonous =a particles
+
+### 1. Harsini: definite suffix -a/-ka
+
+Belelli (2021), §3.1.3.1, pp. 74–76, describes stressed `-a` as a definite suffix attached to nouns and noun phrases whose referents are recoverable in discourse or already known to the hearer. Example:
+- `birsāq-á` ‘the fritter’ (Text 2:95).
+
+After stems ending in /a/, the suffix coalesces with the final vowel; definiteness is then recoverable from context, e.g. `kalá` ‘the head’ (Text 2:48). The allomorph `-ka` is used after stems ending in /ā/, e.g. `dā-ka` ‘the mother’ (Text 1:102), `tiɫā-ka` ‘the gold’ (Text 2:71). In one attested form, the final vowel of `čirāwā` is deleted before `-ka`: `čirāw-ka` ‘the horse’ (Text 1:43).
+
+The suffix is often omitted even where semantics might favor definiteness; unmarked nouns can receive definite interpretations under suitable discourse/pragmatic conditions. Thus the marker is not mechanically obligatory in every definite context.
+
+### 2. Vocative use is not identical to ordinary definiteness
+
+Belelli reports that `-a/-ka` is also frequently used as a vocative marker, optionally following a noun used to address someone:
+- `kwiř-a` ‘O son!’ (Texts 1:49, 1:86).
+- `birā-ka=m` ‘My friend!’ (literally ‘my brother’; Text 7:71).
+
+In vocative use, stress may shift from the usual final syllable to the first syllable of the noun. This stress shift helps distinguish address from ordinary definite reference. Belelli also reports Fattah's `-aka` vocative example `gyānakam`, but notes that this is not independently supported by further Harsini corpus examples.
+
+### 3. Češin: -a, conditioned -(a)ka, and vocative -aka
+
+Rasekh-Mahand (2024), §4.1, pp. 236–237, describes stressed `-a` as the definite suffix in Češin:
+- `gerdu-a` ‘the walnut’ (example 1), contrasted with bare `gerdu` ‘walnuts’ (generic; example 2).
+
+The `-(a)ka` variant occurs with nouns ending in /ā/, e.g. `dā-ka` ‘mother-DEF’. The author also records a demarcative/address function for `-(a)ka`, especially with kinship terms:
+- `berā-ka=m` ‘My brother!’ (example 3).
+- `koř-aka=m` ‘My son!’ (example 4).
+
+These are glossed VOC, not DEF. Therefore the same or similar phonological material can have a vocative function in address contexts; do not gloss every `-aka` as definite.
+
+Rasekh-Mahand cites Fattah (2000:246, 259) for broader regional variation: `-aka/-aga` and `-a` occur as variants across Southern Kurdish varieties, with a north–south tendency in their distribution. This is a comparative generalization, not proof of a uniform Laki paradigm.
+
+### 4. Kuhdasht: the -a analysis differs
+
+Taghipour (2021), §§2 and 5–6, analyses the Kuhdasht-city data differently from a simple single-suffix account. In a modified anaphoric definite DP, an unstressed DP-internal `-a` occurs on the noun and a stressed DP-final `-a` occurs on the last modifier. In a bare definite DP, the stressed phrase-final `-a` appears alone. The author argues that the two positions have different grammatical properties, and that double marking is restricted to anaphoric definiteness.
+
+Demonstratives add another contrast:
+- `i` ‘this’ is deictic in the author's analysis.
+- `a` ‘that’ can be deictic or anaphoric.
+- Demonstrative DPs require a phrase-final `-a`, but its stress and the presence/absence of noun-internal marking differ by interpretation.
+
+This is an analysis of Kuhdasht-city data. Do not automatically impose it on Harsini or Češin, where the descriptive sources use their own dialect-specific accounts.
+
+### 5. Homophonous =a elements must be kept separate
+
+Harsini sources distinguish several elements that may look like `=a` or `-a` in transcription:
+- Definite suffix `-a/-ka`: stressed; marks definite reference.
+- Indicative particle `=a`: unstressed; occurs in verbal constructions.
+- Demonstrative particle `=a`: a distinct particle in demonstrative constructions.
+- Compound marker `=a`: links the head noun to a following modifier in an open-compound construction, e.g. `dit=a büčk-aɫ-a` ‘the younger daughter’ (Belelli 2021, §3.1.5.2, p. 85).
+- Vocative use of `-a/-ka`: identified by address context and, in Harsini, often by stress shift.
+
+Do not infer morpheme identity from spelling alone. Stress, syntactic position, dialect, and discourse function are essential diagnostics.
+
+### 6. Comparative summary
+
+| Variety | Definite form | Conditioning / distribution | Vocative or homophonous forms |
+|---|---|---|---|
+| Harsini | stressed `-a`; `-ka` after /ā/ | `-a` coalesces after /a/; marker may be omitted in context | `-a/-ka` also used vocatively; separate unstressed `=a` particles and compound marker |
+| Češin | stressed `-a`; `-(a)ka` after /ā/ | definite reference recoverable in discourse; generic bare nouns unmarked | `-(a)ka` also demarcative/vocative with kinship terms |
+| Kuhdasht city | DP-final `-a`; additional noun-internal `-a` in modified anaphoric DPs | position, stress and demonstrative interpretation determine pattern | demonstrative `i/a` interact with deictic/anaphoric definiteness |
+
+### 7. Course implications
+
+- Course 1 must not convert scholarly Latin `-a/-ka` into Avasin orthography or an orthographic standard.
+- Course 2 should distinguish definite suffix, vocative use, compound marker, indicative particle and demonstrative particle.
+- Teach the Harsini and Češin allomorph patterns with their dialect labels and stem-final vowel conditions.
+- Present Taghipour's DP-internal/DP-final analysis as a specific scholarly analysis of Kuhdasht, not a universal Laki rule.
+- Keep stress notation in the evidence examples; stress is a diagnostic, not decoration.
+- Where the source itself says the suffix is optional or the example is marginal, retain that qualification.
+
+### 8. Sources checked
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.1.3.1, pp. 74–76; §3.1.5.2, p. 85; §3.13.3. Official PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 236–237. DOI: https://doi.org/10.1515/9783111168852-007. PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf
+- Taghipour, Sahar (2021), “Definiteness in Laki: Its interaction with demonstratives and number,” §§2, 5–6, *Canadian Journal of Linguistics* 66(4), 548–575. DOI: https://doi.org/10.1017/cnj.2021.32
+
+### Research status
+
+Definite marking is now documented for Harsini, Češin and Kuhdasht, including conditioned `-ka/-(a)ka`, vocative uses, and homophonous `=a` particles. The sources do not justify collapsing these forms into one morpheme or one pan-Laki rule. The Harsini, Češin and Kuhdasht analyses remain explicitly dialect-labelled.
