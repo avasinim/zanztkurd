@@ -767,3 +767,46 @@ The 2026-11-28 closeout snapshot maps 35–40 to complement clauses, adverbial c
 - Preserve source transcriptions; separate gloss, translation, analysis, variety, page/example and confidence. Keep Sorani research scaffolding separate from actual Laki learner prose.
 
 No production files were changed; audit-only addition.
+
+
+## 2026-12-07 — Primary-source verification: Harsini verbal sequence, pp.172–177
+
+Primary source: Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §§3.13.7.3–3.13.9.2, printed pp.172–177. Full-text search results from the University of Naples repository PDF were inspected. These are source findings for Harsini only; they do not establish universal Laki paradigms.
+
+### Lesson 35 candidate — Past Subjunctive (§3.13.7.3, p.172–173)
+- Belelli reports Fattah (2000:389) for the form: modal prefix `bi-` + Past stem + infix `-ā-` + personal endings.
+- The displayed paradigm includes five verbs (sit, do, give, come, have) and six persons. Complex verbs may optionally omit the modal prefix. Negation uses `na-`, replacing `bi-` when present; morphophonological changes occur before stems beginning /b, d, h, w, y/.
+- Function: past-time counterfactual, mainly in the protasis of conditional sentences expressing past irreality; not for orders, suggestions or prayers.
+- Crucial limitation: Belelli explicitly says the available material lacks further examples and the information must be treated as provisional. Example (348) is cited from Fattah 2000:763, not from the Harsini corpus. Therefore this is a source-reported analysis, not a robustly corpus-confirmed Harsini paradigm. Keep the attribution and limitation visible in any lesson; do not present as fully verified corpus pattern.
+
+### Lesson 36 candidate — Present Perfect (§3.13.8.1, pp.173–175)
+- Harsini forms the Perfect periphrastically from Past stem + personal endings + 3SG present clitic copula. This is explicitly different from a simplistic participle + copula account: Belelli says the main verb is generally identical to the Past stem in Harsini, although historically derived from a resultative participle.
+- The source provides a five-verb paradigm (sit, do, give, come, have). In 3SG, /ī/ appears between a consonant-final Past stem and the present clitic copula; Belelli says the nature of this vowel is debatable and leaves it unanalyzed. Final /s/ of the 3SG clitic copula surfaces only with further suffixation.
+- Example (349): `dī-m=as=e`, glossed `see.PST-1SG=COP.PRS.3SG=BP.3SG`, ‘I have seen her’.
+- Semantics: commonly past events with present consequences; in Harsini this form is normally preferred over the Preterite for past events generally, especially when temporal reference is underspecified.
+- Pedagogical restriction: reproduce the complete paradigm only after direct image/PDF table verification. Preserve the source's `=a`, `=as`, `=e` distinctions and do not conflate clitic copula with Avasin spelling conventions.
+
+### Lesson 37 candidate — Pluperfect (§3.13.8.2, pp.175–176)
+- Formation: Past stem + conjugated Past clitic copula.
+- Source provides a five-verb paradigm (sit, do, give, come, have). Example (351), `kat=ün`, glossed `fall.PST=COP.PST.3PL`, ‘they had fallen’ (Fattah 2000:379); example (352) is from the Harsini corpus at [laki_conv_1, 31:19–31:21].
+- Core function: event preceding the moment in the past expressed by a Preterite reference point.
+- Important overlap: some Harsini Pluperfect forms appear to translate as Past Subjunctives, especially in possible conditional protases or other contexts requiring the Subjunctive with past-time reference (example 353, corpus [6:166]). This interaction must be taught as an analytical note, not flattened into a single tense-equivalence rule.
+- Table needs careful transcription verification before publication.
+
+### Lesson 38 candidate — Infinitive and Past Participle (§3.13.9, pp.176–177)
+- Harsini has two non-finite nominal forms based on the Past stem: Infinitive and Past Participle.
+- Infinitive: Past stem + `-(i)n`; the vowel is realized only after consonant-final stems. It behaves as a verbal noun, can take nominal suffixes and possessive bound pronouns, and can function as subject, direct object or indirect object, with complements. Example (354): `āyl āwird-in za(h)mat=a`, gloss `child bring.PST-INF effort=COP.PRS.3SG`, ‘Delivering a child is hard work’ (Fattah 2000:513). Belelli notes infinitives seem to occur as main verbs in purpose adverbial clauses.
+- Past Participle: Fattah (2000:385ff.) reports suffixes `-ī/-e` after consonant-final stems, `-ā` after stems ending /y/, and zero after vowel-final stems (formally identical to the bare Past stem). Normally adjectival, sometimes nominal; frequency in the available Harsini material is low. Example (355) is one of few occurrences and has a Present Gerund-like epithet function.
+- Keep the participle rule explicitly attributed to Fattah as reported by Belelli; don't imply Belelli's own corpus independently establishes a productive full paradigm.
+
+### Status and editorial decisions
+- These source pages substantially improve the evidence for the 35–38 verbal-topic sequence, but do not recover the original Avasin learner-facing lesson texts.
+- Lesson 35 remains provisional and secondary-source-dependent; Lesson 36 and 37 have direct source descriptions and paradigms but need accurate table transcription; Lesson 38 has a direct source description, while the Past Participle suffix account is explicitly attributed to Fattah and low-frequency in corpus.
+- All evidence is Harsini. Do not generalize to all Laki or transfer Kakavandi/Kuhdasht forms.
+- The numbering conflict with the 2026-11-28 snapshot remains unresolved; these source sections confirm topic content, not canonical course numbering.
+
+Web sources inspected:
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=193 (Past Subjunctive and Perfect)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=195 (Perfect continuation and usage)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=196 (Pluperfect and Infinitive)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=198 (Past Participle)
