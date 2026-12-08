@@ -880,3 +880,71 @@ Web sources inspected:
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=166 (verbal stems and unpredictable forms)
 - https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon (indexed sections on prefixes, endings, and verbal constructions)
 - https://unora.unior.it/handle/11574/204065 (publisher/institutional record and scope of Harsini monograph)
+
+
+## 2026-12-07 — Exact table transcription checkpoint: Harsini personal endings and Preterite (Tables 12–14)
+
+Primary-source search-indexed text was inspected against Belelli (2021), printed pp.160–161 and 169–170. This is a working transcription of the published tables, not yet a visual glyph-by-glyph proof against the PDF page image. Retain the source's consonant/vowel conditioning and variant brackets.
+
+### Table 12 — Present tense endings (Present Indicative and Subjunctive), p.160
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1 | `-im [-m]` | `-īm(in) [-ym(in)]` |
+| 2 | `-ī(t) [-y(t)]` | `-ītin [-ytin]` |
+| 3 | `-e(t)/-ī(t) [-y(t)]` | `-in [-n]` |
+
+- Bracketed suffixes are variants after vowel-final stems; the source says 3SG bracketed form is restricted to stems ending /ā/.
+- With stems ending /a/, the 3SG ending `-e(t)/-ī(t)` replaces the final stem vowel.
+- Final /t/ in 2SG and 3SG endings is normally realized when followed by a clitic, often absent word-finally. Preserve the source's conditional description; do not reduce these to free variants.
+
+### Table 13 — Imperative/Prohibitive endings, p.161
+
+| Person | Singular | Plural |
+|---|---|---|
+| 2 | `-ø` | `-in/-an [-n]` |
+
+- The source explicitly says the variant `-an` is attested for 2PL. With stems ending /ā/ or /a/, the bracketed variant `-n` is used.
+- No 1st- or 3rd-person Imperative/Prohibitive endings are listed in this table.
+
+### Table 14 — Past tense endings, p.161
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1 | `-im [-m]` | `-īm(in) [-ym(in), -min]` |
+| 2 | `-ī(t) [-y(t), -t]` | `-ītin [-ytin, -tin]` |
+| 3 | `-ø` | `-in [-n]` |
+
+- In the Past, 3SG suffix is zero. These endings cross-reference the Subject of an intransitive verb or Agent of a transitive verb without distinction in Harsini.
+- Bracketed forms occur after vowel-final stems; do not mix the Past table with the Present table even where forms look similar.
+
+### Preterite paradigm, §3.13.7.1, p.169
+
+The source's five-verb sample paradigm is reproduced here as a verification aid:
+
+| Person | sit (PST `nīšt-`) | do (PST `kird-`) | give (PST `dā- > yā-`) | come (PST `(h)āt-`) | have (PST `dāšt- > yāšt-`) |
+|---|---|---|---|---|---|
+| 1SG | `ništim` | `kirdim` | `dām` | `hātim` | `dāštim` |
+| 2SG | `nīštī(t)` | `kirdī(t)` | `dāy(t)` | `hātī(t)` | `dāštī(t)` |
+| 3SG | `nīšt` | `kird` | `dā` | `hāt` | `dāšt` |
+| 1PL | `nīštīm(in)` | `kirdīm(in)` | `dāym(in)` | `hātīm(in)` | `dāštīm(in)` |
+| 2PL | `nīštītin` | `kirdītin` | `dāytin` | `hātītin` | `dāštītin` |
+| 3PL | `nīštin` | `kirdin` | `dān` | `hātin` | `dāštin` |
+
+- The Preterite is Past stem + Table 14 endings; negative form uses `na-`, e.g. `na-zānis-im` ‘I did not know’ [4:158].
+- Semantically, it reports completed events; in Harsini, the Present Perfect is generally preferred for past events, especially when the time is unspecified. The Preterite can also be used for events completed at speech time and occasionally for imminent future completion.
+
+### Imperfect table — caution, pp.170–171
+
+- The displayed paradigm uses `ma-` + Past stem + Table 14 endings, with five sample verbs. For ‘give’ and ‘have’, forms include `meyām` and `meyāštim` etc.; the source footnote says Fattah's account of double affixation for Past stems ending /ī/ and /y/ is provisional.
+- Do not silently normalize forms like `meyām` to an invented regular `ma-yā-` sequence; transcribe the published forms and annotate the source's provisional analysis.
+
+### Editorial status
+- Exact endings and Preterite paradigm now captured as a source-based working transcription. Before a learner-facing table is approved, compare the PDF page images for macrons, parentheses, slash-separated variants and allomorph conditions.
+- These are Harsini forms and cannot be substituted into Kuhdasht, Kākāvandi or other Laki varieties without separate evidence.
+
+Web evidence:
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=180 (negative prefixes and personal endings; table context)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=182 (Table 13 and Table 14; imperative/past endings)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=190 (Preterite paradigm and negative example)
+- https://unora.unior.it/handle/11574/204065 (official open-access record; Harsini scope)
