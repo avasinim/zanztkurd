@@ -1317,3 +1317,37 @@ Ahmadi, Sina, Zahra Azin, Sara Belelli & Antonios Anastasopoulos. 2023. “Appro
 - Author-hosted searchable PDF: https://sinaahmadi.github.io/docs/articles/ahmadi2023fieldmatters.pdf
 
 Audit status: full paper checked for the orthography and corpus-methodology claims above. This does not constitute a community-validated orthography or an approved Avasin alphabet.
+
+
+## 2026-12-07 — Comparative vowel evidence gate: Harsin, Kuhdasht and Nurabad
+
+A fresh retrieval attempt was made for the full texts of Geravand et al. (2021) and Mirdehghan, Nuri & Hoseini Kargar (2015). Magiran exposes the abstracts and bibliographic records but requires subscription for the full Geravand paper; the Nurabad article's full text and vowel tables were not exposed by the accessible journal/author pages in this pass. Therefore, the following is a carefully bounded comparison, not a full-text verification of the latter two papers.
+
+### Evidence currently available
+
+| Variety | Reported vowel result | Evidence level | What remains unknown |
+|---|---|---|---|
+| Harsin / Harsini | 9 core vowel phonemes: /ī, ü, u, i, e, ö, o, a, ā/; two additional vowel qualities occur marginally in less integrated Persian loans | Full book text, Belelli 2021, §2.2, pp.54–58 | Some phonetic detail and acoustic contrasts need further study as Belelli herself notes |
+| Kuhdasht | 9 simple vowels + 6 “compound vowels” (the abstract's wording) | Abstract only, Geravand et al. 2021, pp.295–314 | Full vowel chart, IPA values, minimal pairs, and whether “compound” corresponds to diphthong/sequence analysis |
+| Nurabad / Nurabadi | 16 contrastive simple-vowel units grouped as back rounded, front unrounded/spread, front rounded, and central; the abstract emphasizes vowel length | Abstract only, Mirdehghan et al. 2015, pp.147–166 | Full inventory table, acoustic/phonetic criteria, minimal-pair evidence, sample size and length notation |
+
+### Methodological comparison and limits
+- The Harsini count is explicitly a phonemic inventory; its author distinguishes marginal loanword sounds and warns that acoustic analysis is needed.
+- The Kuhdasht abstract reports consonant and vowel inventories based on field recordings from speakers aged 30–70, one author's native-speaker intuition, and written sources. It says IPA was used. It does not expose the full vowel chart in the accessible record.
+- The Nurabadi abstract specifically compares simple vowels with Standard Written Persian and emphasizes distinctive vowel length. Its 16-unit result must not be silently equated with Harsini's nine phonemes: dialect, transcription, phonological analysis, and length contrasts may differ.
+- “Six compound vowels” in the Kuhdasht abstract must not be rewritten as six phonemic diphthongs without the paper's definitions and examples. Belelli's Harsini chapter instead labels the relevant material “diphthong-like sequences”; retain that terminology for Harsini.
+- The reported counts are not directly commensurable until the original charts, examples, minimal pairs, speaker metadata, and analytical criteria are compared.
+
+### Curriculum decision
+1. Do not publish a single pan-Laki vowel chart or teach “Laki has N vowels” as a universal fact.
+2. The first phonology unit should introduce the concept of dialect-specific vowel systems and teach the Harsini inventory only under an explicit Harsini label if that is the selected pilot variety.
+3. Keep Kuhdasht and Nurabadi as comparison notes marked “abstract-level evidence; full tables not yet checked”. Do not create example words or minimal pairs from the abstract.
+4. Avasin orthographic graphemes must not be chosen solely from vowel counts. Each proposed grapheme needs a mapping to documented sound contrasts, source audio, and a decision about whether the course is Harsini-specific or multi-variety.
+5. The next evidence task is to obtain the full Geravand and Mirdehghan papers lawfully, inspect the vowel charts and examples, and then compare with Belelli's Harsini pp.54–60. Until then, the inventory remains open.
+
+### Sources checked
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §2.2, pp.54–60. DOI 10.20378/irb-51703. Full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami & Omid Varzandeh. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2):295–314. Abstract and access conditions: https://www.magiran.com/paper/2292099/phonological-system-of-laki-dialect-in-kouhdasht-a-survey?lang=en
+- Mirdehghan, Mahinnaz, Mohammad Nuri & Niloufar Hoseini Kargar. 2015. “A Comparative Descriptive Analysis of Simple Vowels in Laki Nurabadi and Persian.” *Zabanshenakht* 5(10):147–166. Bibliographic record and abstract: https://www.magiran.com/volume/107319
+
+Audit status: Harsini inventory full-text checked; Kuhdasht and Nurabadi abstract-only; no final Avasin vowel grapheme inventory approved.
