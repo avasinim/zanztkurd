@@ -5690,3 +5690,57 @@ For every verb entry:
 ### Research status
 
 This section records the empirical predictable stem classes and their limitations. It does not yet provide a complete verb inventory; irregular pairs, causatives, passives and individual corpus attestations require separate extraction from the following subsections and lexical appendix.
+
+
+## 39. Harsini unpredictable verbal stems: vowel alternation, contraction and suppletion
+
+### 1. Why these verbs require lexical listing
+
+Belelli (2021) §3.13.1.2, pp.149–150, identifies several Harsini Present–Past stem pairs that cannot be derived by the regular correspondences in §3.13.1.1. The source groups them under vowel variation, contraction of the Past stem and suppletion. Many frequent basic verbs belong here, including ‘be’, ‘see’, ‘give’, ‘have’, ‘leave’, ‘hurt’, ‘want’ and ‘request/propose marriage’.
+
+The forms below preserve the source's scholarly transcription and its distinction between attested forms and reconstructed forms. An asterisk means that a form or intermediate stage is unattested or reconstructed; it must not be presented as an ordinary attested citation form.
+
+### 2. Strongly suppletive or substantially different pairs
+
+| Past stem (PST) | Present stem (PRS) | Meaning | Evidence note |
+|---|---|---|---|
+| bi- (> wɨ-) | bu- (> *ʔwu-) | be, become | Present example mow [1:1]; underlying stages reconstructed |
+| dī- | *bīn- (> *wīn-) | see | Present example mōūnī [1:88]; Present stem reconstructed |
+| dā- (> yā-) | de- (> *ye-) | give | Present example me [2:93]; intermediate stages reconstructed |
+| dāšt (> *yāšt-) | dir- (> *y(i)r-) | have | Present example nerī [1:50]; stages reconstructed |
+| *(h)īšt- | īl- (> yl-) | leave, let | Present example meylīm [1:108]; Past stem reconstructed |
+| *dažī-, dažyā- (?) | īž- (> yž-) | hurt | Present example meyžī [7:81]; Past forms uncertain/reconstructed |
+
+These examples show why the two stems must be stored independently in a Harsini lexical database. In particular, a Present stem may begin with a different consonant from its Past counterpart, and prefix-triggered phonological changes may further obscure the underlying form.
+
+### 3. ‘Want’ and the risk of false equivalence
+
+The source gives a particularly cautious analysis for ‘want’:
+- Present stem: eyt- / e-.
+- A Past stem xāš(t)- is attested only once in the primary Harsini data, and its relationship to the Present stem is described as doubtful.
+- xwāšt- is attested with a different lexical meaning: ‘request/claim as wife; propose marriage; marry (said of men)’.
+- Fattah (2000:363) attributes twāšt- to the Present stem et- in Harsini, while Lazard (1992b:223–224) attributes hēšt- to ey- ‘want’ in the Laki of Aleshtar.
+
+These are not interchangeable forms for a single verified Harsini paradigm. The evidence is dialect-specific and partly conflicting; a learning resource must keep the Harsini attestation, the secondary-source proposals and the Aleshtar comparison separate.
+
+### 4. Lexical consequences
+
+1. Do not generate the Past stem of these verbs mechanically from the Present stem, or the Present stem from the Past stem.
+2. Record both stems as independent lexical facts and attach a source note to each.
+3. Distinguish the attested inflected example from a reconstructed stem listed in the table.
+4. Keep homonymous or historically related forms with different meanings in separate lexical entries unless the source demonstrates a shared paradigm.
+5. Do not treat the Aleshtar and other Southern Kurdish comparisons as Harsini forms.
+6. Do not convert the scholarly Latin forms into Avasin orthography without a separately validated correspondence table.
+
+### 5. Relation to causative and complex verbs
+
+Belelli notes that verbs with unpredictable stems generally lack a corresponding causative counterpart. This is not an absolute ban on causativization across Laki: valency-changing patterns are partly lexical, and complex verbs can express valency differences through the choice of light verb. Thus, causative formation must be checked verb by verb rather than applied as an automatic rule.
+
+### Source
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.13.1.2, pp.149–150; compare §3.13.1.1, pp.145–149, and §3.13.2.1 on complex verbs. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+- Belelli, Sara (2021), *The Laki variety of Harsin: Corpus and sound files*, DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69; seven Harsini texts with audio and transcription PDFs.
+
+### Research status
+
+This is a focused extraction of the principal unpredictable stem pairs in the grammar. The next verification task is to cross-check each listed form against the text examples and lexical appendix, and then separately audit passive and causative stem formation. The evidence remains Harsini-specific.
