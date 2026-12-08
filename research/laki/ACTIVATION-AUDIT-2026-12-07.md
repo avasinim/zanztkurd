@@ -1935,3 +1935,19 @@ Sources:
 - Current Bamberg access hub, Laki of Harsin DOI and corpus description: https://fd-repo.uni-bamberg.de/records/gwpts-v7x40
 
 Next retrieval attempt should resolve the new DOI's file manifest or obtain the 514 MB archive from the repository. Verify the archive checksum before extraction; then inspect its directory listing and identify the Text 2 WAV using the official overview/transcript metadata. Do not infer the filename from the narrative title.
+
+
+## 2026-12-07 — Final recheck of the current Bamberg access hub
+
+The current FD-Repo hub was opened again on 2026-12-07. It is explicitly marked as a **metadata-only access hub** and instructs readers not to cite the hub record directly. Its Laki entry identifies Sara Belelli's 2021 Harsin corpus, repeats the seven-text recording window (10 January–27 February 2014, Harsin), and lists DOI 10.48564/unibafd-5ny05-56352 as the University of Bamberg access identifier.
+
+A direct attempt to open the corresponding FD-Repo record at `https://fd-repo.uni-bamberg.de/records/5ny05-56352`, and the DOI link itself, failed in this retrieval session. Thus the new record's file manifest, version, checksums and download links remain unverified. The older dataset-specific record at DOI 10.48564/unibafd-53x0k-zxv69 remains the only record inspected here that exposes concrete file names, sizes and checksums.
+
+**Citation and retrieval decision:** retain the older dataset-specific record as the verifiable file-manifest reference for now; use the new DOI only as the hub-listed access identifier, not as evidence of a new corpus version or changed payload. Do not cite the metadata-only hub as the dataset itself. No files have been downloaded, extracted or listened to; the Text 2 WAV remains unidentified.
+
+Sources checked on 2026-12-07:
+- Current FD-Repo hub, published 2026-06-07, lines 0–15 and 36–42: https://fd-repo.uni-bamberg.de/records/gwpts-v7x40
+- Old dataset-specific record and visible file manifest: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- New record direct URL (not accessible in this retrieval session): https://fd-repo.uni-bamberg.de/records/5ny05-56352
+
+Audit status: current hub rechecked; new DOI destination still inaccessible; old file manifest remains the verifiable reference; no audio bytes obtained and no acoustic analysis performed.
