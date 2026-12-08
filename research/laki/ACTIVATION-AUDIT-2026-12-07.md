@@ -1983,3 +1983,24 @@ Official sources:
 - Hub JSON: https://extern.fis.uni-bamberg.de/entities/researchdata/a32bba66-44ea-4a4b-aaff-92e00d7b32c8/item.json
 
 Audit status unchanged: no audio bytes obtained, no local checksum, no archive extraction, no playback and no acoustic analysis.
+
+
+## 2026-12-07 — Cross-check of the current FIS corpus entity and JSON
+
+The current read-only FIS entity page for “The Laki variety of Harsin” (handle `uniba/116797`) explicitly displays the **older dataset DOI** `10.48564/unibafd-53x0k-zxv69`, cites Belelli 2021, and describes the seven-text WAV/PDF corpus. Its linked machine-readable JSON independently confirms the same DOI and handle, with `lastModified: 2026-08-13T14:12:09.306+00:00`. Crucially, this FIS JSON has `"files": []`; it is a metadata entity, not the file manifest.
+
+The separate FD-Repo access hub (published June 7, 2026) lists the same corpus under DOI `10.48564/unibafd-5ny05-56352` and explicitly labels the Zenodo destination `TBA`. Its own instructions say not to cite the hub directly. Following the new DOI from the hub was inaccessible through this web retrieval session.
+
+**Interpretation:** official sources currently expose two identifiers in two different records:
+1. the FIS research-data entity / older dataset record: `53x0k-zxv69`;
+2. the newer access-hub listing for the Laki resource: `5ny05-56352`.
+
+The evidence does not establish whether the second DOI redirects to a replacement record, is an alias, or identifies a distinct repository record with identical files. Do not state that the old record was replaced, that the payload is unchanged, or that the new record has the old file manifest. The old FD-Repo record remains the only verified source for the published filenames, sizes and MD5 values.
+
+Sources checked:
+- FIS entity page: https://extern.fis.uni-bamberg.de/entities/researchdata/ec6e0cfa-a5e0-44bc-8172-be38374fd764/
+- FIS entity JSON: https://extern.fis.uni-bamberg.de/entities/researchdata/ec6e0cfa-a5e0-44bc-8172-be38374fd764/item.json
+- FD-Repo hub: https://fd-repo.uni-bamberg.de/records/gwpts-v7x40
+- Old dataset-specific record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+
+No corpus audio bytes were obtained; no archive extraction, checksum verification, playback or acoustic analysis was performed.
