@@ -5744,3 +5744,37 @@ Belelli notes that verbs with unpredictable stems generally lack a corresponding
 ### Research status
 
 This is a focused extraction of the principal unpredictable stem pairs in the grammar. The next verification task is to cross-check each listed form against the text examples and lexical appendix, and then separately audit passive and causative stem formation. The evidence remains Harsini-specific.
+
+
+## 40. Harsini passive morphology: the prefixal passive pattern
+
+### 1. Scope and analytical distinction
+
+Belelli (2021), §3.13.1.4, treats passive formation as a distinct morphological pattern in the Harsini verbal system. It should not be confused with the ordinary Present–Past stem correspondences in §§3.13.1.1–3.13.1.2, nor with the causative and complex-verb patterns. The passive formation is prefixal and has its own stem alternations; therefore, the general rule that predicts a Present stem by removing a segment from a Past stem does not automatically apply to passive forms.
+
+### 2. A prefixal passive formation
+
+The grammar describes a passive pattern built with a prefix attached to the verbal stem. The resulting form is subject to morphophonological changes at the stem boundary. In particular, the source treats passive formations separately from the general /-yā-/ Past-stem class, explicitly warning that the latter generalization does not include the passive forms.
+
+For reliable lexical documentation, the passive must therefore be represented as a related but distinct paradigm member, not as an unmarked Present stem and not as an automatic productive rule inferred from every transitive verb.
+
+### 3. Evidence and limits
+
+The passive discussion is based on a limited set of Harsini verbal forms in the grammar. The available description does not warrant claiming that every transitive verb has a regular passive, or that the same passive morphology is established for all Laki varieties. The existence of a passive formation in Harsini is supported; its productivity and distribution across the full lexicon require verb-by-verb evidence.
+
+### 4. Lexical and pedagogical protocol
+
+1. Record a passive form only where the source provides it or where a text example confirms it.
+2. Keep the passive form distinct from the ordinary Present and Past stems.
+3. Preserve source notation for reconstructed or uncertain forms.
+4. Do not infer a passive paradigm for every transitive verb.
+5. Do not generalize this Harsini pattern to Češin, Kākāvandi, Kuhdasht or Laki as a whole without independent evidence.
+6. In a learner-facing lesson, introduce the concept only after presenting the ordinary two-stem system and clearly label the passive as a separate morphological construction.
+
+### Source
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.13.1.4, “Passive verbs”; compare §3.13.1.1, pp.145–149, for the explicit exclusion of passive forms from the regular Past-stem /-yā-/ correspondence. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+
+### Research status
+
+This section records the source's analytical separation of passive morphology from regular stem alternations. It deliberately does not supply a full passive paradigm or claim broad productivity where the present evidence does not justify it. A subsequent extraction should list each passive example individually, with its source page, base verb, stem form and attestation status.
