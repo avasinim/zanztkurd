@@ -5852,3 +5852,71 @@ For complex verbs, record the nominal/preverb/particle component and the selecte
 ### Research status
 
 This section records the specific Harsini causative/transitivizing and passive patterns, including the limits of corpus evidence. The -in-/-ān- derivation is not an unrestricted factitive rule; passive -ir-/-yā- is sparsely attested; the exceptional -iryā- Past pattern remains tentative. These facts must remain dialect-tagged and must not be presented as a unified paradigm for all Laki.
+
+
+## 42. Harsini complex verbs with nominal components: light-verb inventory and valency
+
+### 1. Structure of the complex verb
+
+Belelli (2021) §3.13.2.1, pp.153–154, distinguishes complex verbs formed from a nominal or otherwise non-verbal component plus a simple light verb. The first component can be:
+- a noun, including an action noun, an abstract noun for a state or quality, or a concrete instrument noun;
+- an adjective;
+- an adverb;
+- a prepositional phrase.
+
+The non-verbal component carries most of the lexical meaning. The light verb contributes the verbal character and grammatical inflection, while often losing much of its independent lexical meaning. This is a highly productive lexical-formation strategy in Harsini; many components are borrowed from Arabic or Persian.
+
+### 2. Main light verbs and their functions
+
+| Past stem / Present stem | Basic meaning | Typical complex-verb function and source examples |
+|---|---|---|
+| kird- / ka- | do, make | kār ‘work’; daŋ ‘call’; šü ‘marry’; eʕlām ‘announce’; azīat ‘disturb’; pāk ‘clean’; āzād ‘free’; tamām ‘complete’; gwim ‘lose’ |
+| bī- / bu- | become | Often intransitive or passive-like counterpart to kird-/ka-: tamām ‘end’; řad ‘pass’; gwim ‘get lost’ |
+| āwird- / ār- | bring | šāns ‘be lucky’; xiř ‘turn around’; va/=a gīr ‘find’ |
+| hāt- / ā(y)- | come | Often intransitive/passive-like counterpart to āwird-/ār-: va/=a gīr ‘be found’ |
+| kat- / kat- | fall | va/=a gīr ‘be found by chance’; va/=a miney ‘follow, go in search of’; va/=a řī ‘start, set out’; etefāq ‘happen’ |
+| dāšt- / dir- | have | dus ‘like’; fāyīda ‘avail, be useful’ |
+| čī- / č- | go | va/=a beyn ‘be destroyed’; va/=a das ‘lose, be lost’ |
+| nyā- / n- | put, place | va/=a dār ‘cook, put on the stove’; va/=a řuwāɫ ‘chase’ |
+| dī- / bīn- | see | xāw ‘dream’ |
+| kišyā- / kīš- | draw | tey ‘mop’ |
+| āyšt- / āž- | throw | řü ‘demand, urge’ |
+
+The source's tilde notation denotes the slot for the complex component; it is not a suffix or an independent verb. In this table the component is written as the lexical element combining with the light verb.
+
+### 3. Valency alternations through light-verb choice
+
+Several light verbs form semantically related pairs:
+- kird-/ka- ‘do, make’ often forms a transitive verb;
+- bī-/bu- ‘become’ often forms an intransitive or passive-like counterpart;
+- āwird-/ār- ‘bring’ and hāt-/ā(y)- ‘come’ can similarly distinguish transitive and intransitive/passive-like meanings.
+
+The same non-verbal component may occur with different light verbs and produce related but distinct lexical verbs. This is a lexical pattern, not a mechanical passive suffix. The grammar also notes that complex verbs otherwise inflect like simple verbs; one peculiarity is that the modal prefix bi-, obligatory with simple verbs in the described construction, can be omitted optionally with complex verbs.
+
+### 4. Distinguishing nominal-component verbs from verbal-particle verbs
+
+A separate class of complex verbs combines a simple verb with a semantically opaque verbal particle. These particles add a spatial or manner-related shade of meaning and are discussed in §3.13.2.2, not §3.13.2.1. A lexical database should therefore keep separate fields for:
+- nominal/adjectival/adverbial/prepositional complex component;
+- light verb;
+- verbal particle, if present;
+- preverb, if present.
+
+Do not treat the component in a nominal-light-verb construction as a verbal particle.
+
+### 5. Implications for the Laki course and lexicon
+
+1. List a complex verb as a lexical unit, while recording its component and light verb separately.
+2. Record transitive, intransitive and passive-like counterparts as distinct attested forms.
+3. Do not infer that every component can combine with every light verb.
+4. Mark borrowed Arabic/Persian components as lexical loans where the source identifies them; their presence does not make the whole construction non-Laki.
+5. Preserve the distinction between Harsini-specific evidence and comparison with other Laki or Southern Kurdish varieties.
+6. Keep the source's Latin transcription separate from Avasin orthographic representation.
+
+### Source
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.13.2.1, pp.153–154. DOI: https://doi.org/10.20378/irb-51703. Official repository record: https://unora.unior.it/handle/11574/204065. Full PDF, especially printed p.153: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+- The same grammar's §3.13.2.2, printed p.155, treats verbal-particle verbs as a distinct second category of complex verbs.
+
+### Research status
+
+The light-verb inventory and its example components are extracted from the Harsini grammar. The table is not a complete dictionary of all complex verbs, and the semantic pairings are tendencies described by the source, not universal equations. Dialect scope remains Harsini unless independently verified elsewhere.
