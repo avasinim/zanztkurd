@@ -1289,3 +1289,31 @@ Source:
 - Ahmadi et al. 2023, orthography discussion, printed p.55: https://aclanthology.org/2023.fieldmatters-1.pdf
 
 Audit status: Harsini writing-practice description now directly verified at book p. xi; a comparative survey of writing practices in other Laki localities remains outstanding.
+
+
+## 2026-12-07 — Ahmadi et al. (2023): corpus methodology and orthography decision boundary
+
+The full ACL Anthology paper (FieldMatters 2023, pp.52–63; DOI 10.18653/v1/2023.fieldmatters-1.7) was checked beyond the abstract, including its Harsin fieldwork description and writing-system discussion (printed pp.54–56).
+
+### Directly supported findings
+- The authors explicitly state that Laki has no standard writing system or orthography. They say using Persian script or Kurdified scripts for Laki remains optional rather than conventionalized.
+- For their Laki corpus, they document oral texts in the variety spoken in Harsin city, identified as Laki-Kermanshahi / Laki-Kirmashani and described as intermediate between Southern Kurdish and Lorestani Laki (following Belelli 2021).
+- The corpus comprises seven traditional narratives (five folktales and two anecdotes), recorded from four speakers native to Harsin or nearby Parive. The texts were manually transcribed in a conventional transcription system based on Iranian linguistics, divided into numbered annotation units and translated into English; one text was additionally interlinearized with morpheme-by-morpheme glosses.
+- The authors say that transliteration of the corpus is possible because the phonetic transcription is consistent. This describes a research-data workflow, not an endorsement of a pan-Laki learner spelling.
+- The paper contrasts this with Southern Kurdish radio scripts: those source scripts were handwritten in Persian orthography and then typed into a Central Kurdish Perso-Arabic script for corpus comparison. That procedure concerns Southern Kurdish radio material, not the Laki Harsin narratives. Do not accidentally attribute the radio-script workflow to Laki.
+- The project dataset is reported as seven Laki documents / 6,340 tokens (project page metadata); this is a small documented corpus, not representative of all Laki varieties.
+
+### Correction and teaching consequences
+1. The three script/transcription layers must be named accurately: (a) occasional community writing in Arabic-based script (Belelli's Harsini observation), (b) researcher-defined Latin/phonetic transcription for linguistic documentation (Belelli/Ahmadi corpus), and (c) any Avasin learner-facing proposal. These are not interchangeable.
+2. Avoid saying that all observed Laki writing uses a single Persian-style script; Belelli reports that as the majority of occasional Harsini cases, alongside a few Kurdish-adapted Arabic-script cases. Ahmadi et al. say neither script choice is conventionalized for Laki generally.
+3. Do not infer the phoneme-to-grapheme mapping of Avasin from the Latin corpus transcription alone. First establish which dialect contrasts the course promises to cover, then test each candidate grapheme against recorded audio and the source's phonological analysis.
+4. The Harsin corpus can supply a controlled pilot dataset, but it is small and dialect-specific. Keep speaker, narrative, annotation-unit and audio references with each example; do not generalize its spelling or vocabulary to Nurabadi, Kuhdashti, Kakavandi, or all Laki.
+5. The Laki corpus is not the same as the paper's Southern Kurdish handwritten-radio corpus. Maintain separate source and script metadata.
+
+### Source
+Ahmadi, Sina, Zahra Azin, Sara Belelli & Antonios Anastasopoulos. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the Second Workshop on NLP Applications to Field Linguistics*, pp.52–63. DOI: 10.18653/v1/2023.fieldmatters-1.7.
+- ACL Anthology full paper: https://aclanthology.org/2023.fieldmatters-1.7/
+- PDF: https://aclanthology.org/2023.fieldmatters-1.7.pdf
+- Author-hosted searchable PDF: https://sinaahmadi.github.io/docs/articles/ahmadi2023fieldmatters.pdf
+
+Audit status: full paper checked for the orthography and corpus-methodology claims above. This does not constitute a community-validated orthography or an approved Avasin alphabet.
