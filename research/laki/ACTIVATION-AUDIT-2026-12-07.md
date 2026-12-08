@@ -5920,3 +5920,69 @@ Do not treat the component in a nominal-light-verb construction as a verbal part
 ### Research status
 
 The light-verb inventory and its example components are extracted from the Harsini grammar. The table is not a complete dictionary of all complex verbs, and the semantic pairings are tendencies described by the source, not universal equations. Dialect scope remains Harsini unless independently verified elsewhere.
+
+
+## 43. Laki verbal particles: form, position and semantic contribution
+
+### 1. Scope and source limitations
+
+Belelli (2022), “Laki Verbal Particles,” identifies at least four verbal particles of common use in the available Laki and Laki-Kermanshahi materials: **ör, ēr, (i)rā, and ā**. The author explicitly describes the evidence as fragmentary and sometimes contradictory. The main basis is a small corpus of Kākāvandi oral materials recorded in 2014, supplemented by Harsin and Sarmāje-Hosseinkhānī examples, Aleshtar texts in Lazard (1992), and lexical sources. This is not a complete inventory for all Laki varieties.
+
+### 2. Position and clitic behaviour
+
+In Kākāvandi and Laki-Kermanshahi data, the particles commonly occur after the conjugated verb and attach prosodically to it; they are therefore described as postverbal particles or postverbs. Preverbal variants also occur, especially in Aleshtar material. Preverbal placement is also common in infinitive citation forms in lexicographical lists. The source distinguishes these verbal particles from formally similar bound postpositions, which attach to noun phrases and participate in circumpositional constructions.
+
+### 3. Particle ör: upward direction and endpoint
+
+The prototypical spatial contribution of **ör** is upward movement or orientation. With motion verbs it can specify a trajectory towards a higher landmark. In some examples the meaning extends beyond literal upward motion to reaching an endpoint, completing a process, or filling something to a limit.
+
+A Harsin example cited from Belelli (2021, Text 5:46) is:
+
+- ma-pař(-ē)=ör — ‘jumps up, onto [the woman’s neck]’.
+
+The particle reinforces the upward trajectory already compatible with the motion verb. Kākāvandi examples also show an endpoint/culmination reading with collecting or filling. These extensions are semantic developments described from the attested examples, not a rule that every occurrence of ör means “complete”.
+
+### 4. Particle ēr: downward direction
+
+**ēr** is described as the polar counterpart of **ör**, with a prototypical downward or lower-directed trajectory. A Kākāvandi example cited by Belelli (2020, §23) is:
+
+- m-āž-in=ī=ēr — ‘they throw it down/in’.
+
+The particle profiles movement from a higher point towards a lower one. Similar-looking forms in preverbal position must be analyzed carefully: the article also discusses preverbal elements such as dir, and these should not automatically be equated with the postverbal particle ēr.
+
+### 5. Particle (i)rā: limited evidence
+
+The particle **(i)rā** is sparsely attested as a verbal-particle component in the textual corpora. Lexicographical sources list it with verbs meaning ‘bring down’ and ‘throw/drop down’, and with some more abstract nuances such as force, abundance or firmness. Belelli stresses that these broader meanings lack sufficient direct primary-text examples. One Laki-Kermanshahi example may suggest an ‘around’ reading, but it is isolated and not supported by a wider set of primary data. Accordingly, the downward meaning is a tentative prototype, not an exhaustive definition.
+
+### 6. Particle ā: return and aspectual development
+
+Belelli’s conclusion characterizes **ā** as ‘back’ and suggests that it has advanced further than ör and ēr along a path from spatial particle to aspectual marker. The author proposes a possible horizontal opposition between (i)rā and ā, if the historical and comparative connection of (i)rā with downward-direction forms can be established. This remains a hypothesis: the paper explicitly notes that the evidence for (i)rā is too limited for a firm conclusion. Do not teach a fully symmetrical four-particle directional paradigm.
+
+### 7. Distinguishing verbal particles from preverbs and postpositions
+
+The article discusses formally similar elements in several grammatical positions. For teaching and lexical documentation, keep separate:
+1. postverbal particles attached to conjugated verbs;
+2. preverbal elements, whose status and relation to postverbs must be checked in context;
+3. bound postpositions attached to noun phrases;
+4. ordinary adpositions and circumpositions;
+5. nominal light-verb components described separately in Belelli (2021, §3.13.2.1).
+
+The position and syntactic host are essential diagnostics. Similar spelling alone does not prove that two elements have the same grammatical function.
+
+### 8. Research and course decisions
+
+- Record each example with its variety, source, text/page and whether it is primary corpus data or lexicographical/secondary evidence.
+- Keep Kākāvandi, Harsin, Sarmāje-Hosseinkhānī and Aleshtar evidence distinguishable.
+- Treat ör/ēr as the clearest directional opposition in the article.
+- Treat the semantic extensions of ör as context-sensitive.
+- Keep (i)rā provisional because its textual attestation is scarce.
+- Describe ā as a likely return/aspectualizing particle, but retain the author's uncertainty about its historical pairing with (i)rā.
+- Do not convert the Latin research transcription into Avasin orthography without a separately verified mapping.
+
+### Source
+
+- Belelli, Sara (2022), “Laki Verbal Particles,” in *Studi di linguistica e filologia iranica / Studies in Iranian Linguistics and Philology*, pp. 43–66, especially §§1.2–4. Official record: https://unora.unior.it/handle/11574/208937. Full text: https://dspace.unitus.it/server/api/core/bitstreams/e8569806-bf1c-46d6-b685-503ee26f1bd5/content.
+
+### Research status
+
+This section records the article's four-particle analysis while preserving its explicit limits. The clearest claims concern the postverbal position and the upward/downward contrast between ör and ēr. The semantic range of (i)rā and the proposed development of ā require further primary-text and dialect-specific verification. The material is a source-linked research appendix, not yet a learner-ready lesson.
