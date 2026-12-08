@@ -2228,3 +2228,57 @@ Sahar Taghipour (2021), “Definiteness in Laki: Its interaction with demonstrat
 - Belelli (2021), demonstrative adjective section: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=109
 - Taghipour (2021), article and DOI: https://doi.org/10.1017/cnj.2021.32
 - Taghipour (2021), open PDF: https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3078DAA7002580658D038BA0AC860105/S0008413121000323a.pdf
+
+
+## 2026-12-08 — Harsini independent and bound personal pronouns
+
+Primary source: Sara Belelli (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §§3.3.1–3.3.2, pp. 95–99. All forms below are the author's Harsini transcription; they are not Avasin orthographic recommendations.
+
+### Independent personal pronouns (Table 7)
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1 | **mi(n), ma** | **īma** |
+| 2 | **tö(n)** | **homa** |
+| 3 | **öw** | **awāna** |
+
+- Independent pronouns can function as subjects, direct objects, complements of adpositions, and the second element in annexation/possessive constructions.
+- A full pronoun subject is often omitted because person agreement is already marked on the verb. When present, it commonly contributes emphasis or contrast.
+- Independent pronouns can co-occur with a pronominal clitic in dislocation/topic constructions.
+- Independent and bound pronouns can alternate in several functions; Belelli describes the choice as pragmatically conditioned, with independent forms favoring stronger contrast or topic switch.
+
+### Bound personal pronouns (Table 8)
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1 | **=im**, after vowels **=m** | **=mān** |
+| 2 | **=it**, after vowels **=t** | **=tān** |
+| 3 | **=ī/=e**, contextually **=y** | **=yān** |
+
+- These are enclitics attached to nouns, reflexive markers, verbs, adpositions, numerals and quantifiers.
+- The 1SG and 2SG short allomorphs **=m** and **=t** occur after vowels.
+- The 3SG form has conditioned variants: after a stem ending in /ā/, it is normally **=y**; after /a/, it replaces the final vowel; after other vowels, **=e** is reported. The author notes some uncertainty in the analysis where another vocalic clitic follows.
+- Functions include adnominal possession, direct object, adpositional complement and certain participant-marking environments. Do not reduce all these functions to “possessive suffixes”.
+- Harsini bound pronouns are not A-past agreement markers. This must remain distinct from Kakavandi Laki, where clitics have different distribution and may mark the A argument in past transitive clauses.
+
+### Dialect comparison and limits
+
+- Rasekh-Mahand's chapter on Češin Laki reports similar-looking bound forms but different distributions and functions; these cannot be merged with Harsini or Kakavandi paradigms.
+- Mirdehghan & Moradkhani (2010) specifically study Kakavandi Laki personal pronouns; their findings are not a substitute for Harsini evidence.
+- The Harsini corpus is limited; paradigm tables should be presented as the documented Harsini system, not a universal Laki paradigm.
+
+### Teaching architecture
+
+1. Independent pronouns: person and number.
+2. Subject omission and verbal agreement.
+3. Bound pronouns: person/number forms and enclitic status.
+4. Allomorphy after vowels, especially 3SG.
+5. Functions of bound pronouns: possession, object, adposition.
+6. Independent/bound alternation and information structure.
+7. Comparative note: Harsini vs Kakavandi vs Češin, with each dialect clearly labeled.
+
+### Sources checked
+
+- Belelli (2021), §§3.3.1–3.3.2: https://unora.unior.it/handle/11574/204065
+- Mirdehghan & Moradkhani (2010), “Personal Pronouns in the Kakavandi Laki Dialect of Harsin”: https://doi.org/10.1080/00210862.2010.495569
+- Rasekh-Mahand, “The Laki of the Ahl-e Haqq community in Češin”: https://uplopen.com/chapters/5960
