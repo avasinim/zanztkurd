@@ -6330,3 +6330,53 @@ Belelli (2021), §2.1.2, lists minimal and near-minimal pairs from the available
 ### Research status
 
 This section records the source's consonant minimal/near-minimal pairs and the qualifications required for uncertain segments. It is suitable as research evidence for later dialect comparison, not as a ready-made pan-Laki phoneme chart.
+## 51. Cross-dialect phonological comparison: Harsin, Kuhdasht, and Kakavandi
+
+### 1. Scope and comparability
+
+This section compares published phonological descriptions of Harsini, Kuhdasht Laki and Kakavandi Laki. The sources use different field methods, transcription conventions and analytical criteria. Counts of phonemes and vowel sequences are therefore not automatically commensurable. A reported difference may reflect dialect variation, analytical segmentation, corpus coverage or the treatment of semivowels and diphthongs.
+
+### 2. Harsini
+
+Belelli (2021), based on recorded Harsin speech and a transcribed corpus, analyzes nine core vowel phonemes and 24 consonants. Three consonants (/ŋ, ɫ, ř/) have uncertain phonemic status; /w, y/ are semivowels; /ʔ, ġ, ʕ/ are marginal and occur mainly in loanwords. The book explicitly notes that its phonetic and transcription analysis remains provisional and would benefit from further acoustic measurement and checks by trained native speakers.
+
+### 3. Kuhdasht
+
+Geravand, Karimi Doostan, Gholami and Varzandeh (2021), in ‘Phonological System of Laki Dialect in Kouhdasht: A Survey’, report 27 consonants, nine simple vowels and six compound vowels. Their analysis gives the syllable template C(C)V(C)(C), with no more than two consonants in onset or coda clusters. They report that /L, ŋ, r/ cannot occur as the single onset consonant, and that when a two-consonant onset occurs, the second consonant is /w/ or /y/ rather than an ordinary consonant.
+
+The study is described as analytic-descriptive and uses field recordings from speakers aged approximately 30–70, the native-speaker intuition of one author, and written sources. The abstract does not provide the full segment-by-segment inventory or the six compound-vowel list; these details must be checked in the complete article before any lesson or orthographic table is prepared.
+
+### 4. Kakavandi
+
+Mirdehghan and Moradkhani (2010), ‘Personal Pronouns in the Kakavandi Laki Dialect of Harsin (Kermanshah, Iran)’, includes limited phonological notes rather than a complete phonological monograph. The authors note an additional semivowel /w/ relative to Persian and list diphthongs /ow, aw, ey, øw, ew/ (the published text's extraction has one damaged symbol in this list). Belelli (2021) also notes that loss of initial /x/ is more prevalent in Kakavandi and other Laki varieties than in Harsini, and that palatalization of /l/ is more sharply audible in Kakavandi.
+
+These are useful comparative observations, but they do not establish a complete Kakavandi vowel or consonant inventory. The dedicated article on personal pronouns should not be misrepresented as a full phonological description.
+
+### 5. Comparison table
+
+| Feature | Harsini | Kuhdasht | Kakavandi |
+|---|---|---|---|
+| Vowel analysis | 9 core vowel phonemes | 9 simple + 6 compound vowels | Limited note: diphthong-like sequences reported; full inventory not established here |
+| Consonant analysis | 24 core consonants; 3 uncertain; 3 marginal | 27 consonants reported | Full inventory not established by the cited pronoun article |
+| Semivowels | /w, y/ | /w, y/ implicated in onset clusters | Additional /w/ noted relative to Persian |
+| Syllable structure | Onset/coda restrictions described separately | C(C)V(C)(C) | Insufficient evidence in cited source for a full template |
+| Dialect-specific observations | Harsini /x/ usually retained initially; /l/ palatalization limited | /L, ŋ, r/ excluded from single-consonant onset per study | Initial /x/ loss and stronger /l/ palatalization noted in comparison |
+
+### 6. Methodological conclusions
+
+- Do not average the consonant counts (24 and 27) or assume one inventory is simply more complete; the analyses may classify marginal segments and semivowels differently.
+- Do not equate ‘nine simple vowels plus six compound vowels’ with a fifteen-phoneme vowel inventory. The Kuhdasht source distinguishes simple and compound sequences; their phonological status needs inspection in the full paper.
+- Keep Harsini /ŋ, ɫ, ř/ uncertain unless evidence establishes their phonemic status in the relevant variety.
+- Treat the Kakavandi /w/ and diphthong note as limited evidence, not a complete inventory.
+- Preserve the reported contrast in initial /x/ retention and /l/ palatalization as a comparative research question; do not encode it as a universal rule.
+- Avasin grapheme decisions must be based on the target Laki variety and the user's orthographic standard, not by importing one dialect's transcription.
+
+### Sources
+
+- Belelli, Sara (2021), The Laki variety of Harsin: grammar, texts, lexicon, §§2.1–2.4. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065
+- Geravand, Ramieh; Gholamhossein Karimi Doostan; Vahid Gholami; Omid Varzandeh (2021), ‘Phonological System of Laki Dialect in Kouhdasht: A Survey’, Journal of Iranian Dialects & Linguistics 5(2), 295–314. Abstract/record: https://www.magiran.com/paper/2292099/phonological-system-of-laki-dialect-in-kouhdasht-a-survey?lang=en
+- Mirdehghan, Mahinnaz and Simin Moradkhani (2010), ‘Personal Pronouns in the Kakavandi Laki Dialect of Harsin (Kermanshah, Iran)’, Iranian Studies 43(4), 513–531. DOI: https://doi.org/10.1080/00210862.2010.495569
+
+### Research status
+
+This section establishes a cautious first comparison across three Laki varieties. The Kuhdasht article's full segment tables and the Kakavandi full phonological inventory remain unverified in the consulted sources. No pan-Laki phoneme inventory or Avasin spelling rules are inferred from these partial comparisons.
