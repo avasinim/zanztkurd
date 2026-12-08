@@ -4002,3 +4002,98 @@ Do not infer morpheme identity from spelling alone. Stress, syntactic position, 
 ### Research status
 
 Definite marking is now documented for Harsini, Češin and Kuhdasht, including conditioned `-ka/-(a)ka`, vocative uses, and homophonous `=a` particles. The sources do not justify collapsing these forms into one morpheme or one pan-Laki rule. The Harsini, Češin and Kuhdasht analyses remain explicitly dialect-labelled.
+
+
+## 2026-12-08 — Bound personal pronouns as possessors: Harsini and Češin, with Kākāvandi contrast
+
+### 1. Harsini bound-pronoun inventory
+
+Belelli (2021), §3.3.2, pp. 96–97, Table 8, lists the following bound personal pronouns:
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1 | `=im` [`=m`] | `=mān` |
+| 2 | `=it` [`=t`] | `=tān` |
+| 3 | `=ī/=e` [`=y`] | `=yān` |
+
+The shorter 1SG `=m` and 2SG `=t` forms occur after vowels. The clitics attach to multiple lexical classes, including nouns, reflexive markers, verbs, adpositions, numerals and quantifiers; they are not exclusively possessive suffixes.
+
+Primary possessive examples:
+- `bowa=m` ‘my father’ (Text 2:104).
+- `dā=t` ‘your mother’ (Text 7:34).
+- `xwišk-il-a=m` ‘my sisters’ (Text 2:104).
+
+The last example has the order noun + plural + definite + possessor clitic. This is a useful direct illustration that the possessor clitic follows nominal number/definiteness morphology in this Harsini form.
+
+Belelli also notes that the vowel /i/ in a bound pronoun may be deleted when another clitic follows, as in `xwaš=(i)m=a=yān=a` (Text 1:120). The sequence demonstrates clitic stacking and morphophonological reduction; it should not be simplified into one undifferentiated suffix.
+
+### 2. Češin bound-pronoun inventory
+
+Rasekh-Mahand (2024), §4.1, pp. 240–242, Table 1, gives the following Češin forms:
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1 | `=m` | `=mān` |
+| 2 | `=it` | `=tān` |
+| 3 | `=ē/=ey` | `=yān` |
+
+Primary possessive examples (example 23):
+- `nana=m` ‘my mother’.
+- `bow=at` ‘your father’.
+- `māl=ey` ‘your room’ (3SG possessor in the source's gloss).
+- `dit=mān` ‘our daughter’.
+- `māl=tān` ‘your (PL) room’.
+- `qāliya=tān` ‘their carpet’.
+
+The paper states that these clitics function as adnominal possessors, object markers, adpositional complements, and, in a small number of clauses, indirect participants. They are not used as A-past markers in the Češin variety described in the chapter.
+
+### 3. Important contrast with Kākāvandi
+
+Rasekh-Mahand (2024:241), citing Mohammadirad (2020:377, 379), notes that Kākāvandi Laki has a 3SG clitic `=ē` (the cited inventory lists only this form for 3SG), and that Kākāvandi clitics also function as A-past markers in a tense-sensitive alignment pattern. This differs from the Harsini and Češin descriptions, where the bound pronouns are not used as A-past markers.
+
+This contrast is especially important: a clitic's form may resemble a possessor marker across varieties, but its syntactic distribution and role in past-tense alignment can differ. Do not infer the Kākāvandi system from Harsini or Češin.
+
+### 4. Independent pronouns versus bound pronouns
+
+Belelli (2021:95–96) explains that independent pronouns can occur as the second element in an annexation construction, commonly expressing possession, affiliation or a partitive relation. In certain functions, independent pronouns alternate with bound pronouns; the choice is pragmatically conditioned, with independent forms available for stronger contrast or topic switch.
+
+Therefore the two strategies should not be treated as freely interchangeable in every context:
+- Bound clitic: compact, enclitic possessor/argument marker.
+- Independent pronoun: full nominal element, with pragmatic and syntactic distribution of its own.
+
+### 5. Possessive clitics are not the same as definite or demonstrative -a
+
+The Češin chapter separately describes demonstrative particle `=a`, which attaches to the right edge of a demonstrative noun phrase and follows plural marking (e.g. `a gol-el=a` ‘those flowers’, example 21; `i kor lař=a` ‘this slim boy’, example 22). This particle is not a possessive clitic and must not be conflated with the definite suffix `-a`.
+
+Similarly, in Harsini, the same-looking sequences can contain a definite suffix, demonstrative particle, indicative particle or personal clitic. Distinguish them by syntactic host, stress, position and function.
+
+### 6. Comparative summary
+
+| Feature | Harsini | Češin | Kākāvandi |
+|---|---|---|---|
+| 1SG possessor | `=im/=m` | `=m` | inventory requires separate source verification |
+| 2SG possessor | `=it/=t` | `=it` | inventory requires separate source verification |
+| 3SG clitic | `=ī/=e/=y` | `=ē/=ey` | `=ē` reported |
+| 1PL / 2PL / 3PL | `=mān/=tān/=yān` | same forms | require separate source verification |
+| Adnominal possession | yes | yes | yes, but not fully tabulated here |
+| A-past clitic function | no in Belelli's Harsini account | no in Rasekh-Mahand's Češin account | yes, reported for Kākāvandi |
+| Other functions | objects, adpositions, verbs and other hosts | objects, adpositions, indirect participants | tense-sensitive alignment also relevant |
+
+### 7. Course implications
+
+- Course 2 should introduce bound pronouns as a broader clitic system, not simply as possessive endings.
+- Teach the Harsini and Češin paradigms separately, preserving their 3SG variants.
+- Include the Harsini allomorphy after vowels and the possibility of vowel deletion in clitic clusters.
+- Preserve the order plural + definite + possessor where attested, as in `xwišk-il-a=m`.
+- Explain that Kākāvandi has a different reported alignment function; never generalize the Harsini/Češin restriction to all Laki.
+- Course 1 should not convert the scholarly Latin clitic notation into Avasin orthographic rules without a separately established orthographic analysis.
+
+### 8. Sources checked
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.3.2, pp. 96–97, Table 8 and examples (101)–(106); §3.3.1, pp. 95–96. DOI: https://doi.org/10.20378/irb-51703. Official PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 240–242, Table 1 and examples (23)–(27). DOI: https://doi.org/10.1515/9783111168852-007. PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf
+- Taghipour, Sahar and Arsalan Kahnemuyipour (2019), “Hybrid Alignment in Laki Agreement,” *Proceedings of the 2019 Annual Conference of the Canadian Linguistic Association*. This paper is based on Kuhdasht-city Laki and is a separate source for possessive and object clitic behaviour: https://cla-acl.ca/pdfs/actes-2019/Taghipour-Kahnemuyipour-CLA-2019.pdf
+
+### Research status
+
+Possessive clitics are directly documented in Harsini and Češin, with broadly similar person/number inventories but distinct 3SG variants. Kākāvandi is reported to differ in its 3SG clitic and in the use of clitics for A-past marking. A complete Kākāvandi possessive paradigm has not been verified in the primary source during this pass. No unified pan-Laki clitic paradigm is established.
