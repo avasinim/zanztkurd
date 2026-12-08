@@ -1603,3 +1603,42 @@ The public record exposes preview/download controls and exact file names. An att
 - Book PDF text search result showing the recording setup, duration and selection procedure: https://fis.uni-bamberg.de/server/api/core/bitstreams/78dfee78-f166-440d-86ca-efb2b0001faa/content
 
 Audit status: corpus metadata and recording method checked against institutional record and dissertation; no corpus files downloaded or audio analyzed yet.
+
+
+## 2026-12-07 — Text-level metadata recovered from Belelli (2021), Table 15
+
+The full text of Belelli (2021) is now searchable at an accessible author-hosted copy. Table 15 (printed p.227; book PDF page around 228) gives the exact seven-text synopsis. This provides a concrete sampling frame for the Harsini pilot.
+
+| Text | Title | Speaker(s) | Sex/age as reported | Genre | Duration |
+|---|---|---|---|---|---|
+| 1 | Nameyna (The felt-made girl) | M.G. / S.S. (version 1) | F/50; F/62 | Tale of magic | 10:00 |
+| 2 | Čuwīna (The wooden girl) | F.P. | F/46 | Tale of magic (version 2) | 10:11 |
+| 3 | Šü kačaɫ (The bald groom) | S.S. | F/62 | Tale of magic | 04:45 |
+| 4 | Mā(h) pīšānī (Moon-forehead) | S.S. | F/62 | Tale of magic | 09:30 |
+| 5 | Mardi xīyāɫpardāz (The daydreamer) | M.J. | M/50 | Anecdote/joke | 04:26 |
+| 6 | Žin līva (The crazy wife) | M.J. | M/50 | Anecdote/joke | 14:17 |
+| 7 | Mīmī nařadö (The demonic aunt) | M.G. | F/50 | Tale of magic | 05:44 |
+| | Total | | | | 58:53 |
+
+### Metadata interpretation and limits
+
+- Table 15 reports four speaker identifiers across the seven texts: M.G. (female, 50), S.S. (female, 62), F.P. (female, 46), and M.J. (male, 50). These are the metadata values as printed in the book; do not infer a larger sample size from the seven texts.
+- Text 1 includes more than one consultant; Belelli says speaker initials are marked per utterance only in this text. Therefore the Text 1 recording must be handled turn-by-turn rather than treated as one speaker's uninterrupted sample.
+- The fieldwork discussion says Texts 1, 3, 4 and 7 were collected during home visits; Texts 5 and 6 were recorded during the second visit at the Jahānbakhshi family home. The book identifies the principal consultant for Text 1 as M.G., originally from the rural village of Parive and resident in Harsin after marriage; Text 2's consultant F.P. is native to Harsin. Texts 1 and 7 therefore should be labelled with speaker origin/residence distinctions where relevant, not simply assumed to represent only city-born Harsin speakers.
+- The seven texts are predominantly traditional narratives and folktales, mostly monologues. Belelli explicitly notes the lack of everyday conversations, broadcasts and descriptions of real-life events/customs/crafts, and warns that this typological uniformity can bias lexical coverage and provide only a partial image of the language.
+- Belelli also explicitly states that the transcription and phonological description relied primarily on her own auditory discrimination, and that adequate acoustic analysis was lacking. Future laboratory measurements and/or checks with trained native speakers were proposed. This independently confirms that our project must not describe the published inventory as acoustically validated.
+- The text units use identifiers such as [1:12] and each has a corresponding audio start-time reference. This gives a traceable route for locating candidate tokens once the relevant WAVs are retrieved. The transcriptions are described as broadly phonemic with some motivated phonetic rendering; unresolved sound issues may remain.
+
+### Controlled token selection plan (updated)
+
+1. Begin with Text 2 (single Harsin-native consultant F.P., 10:11) and Texts 3–4 (same S.S., 62, 14:15 combined) to compare repeated speaker tokens across different narrative contexts.
+2. Use Texts 5–6 (same male speaker M.J., 50, 18:43 combined) as a limited gender/speaker comparison, not as a balanced sociolinguistic sample.
+3. Treat Texts 1 and 7 (M.G., 50, from Parive/resident Harsin) as a separate origin/residence annotation group; Text 1 also has a second consultant S.S.
+4. First verify the overview and audio file naming, then locate forms by text paragraph ID and the printed audio start-time markers. Record a timestamp range for every selected token.
+5. Exclude or separately flag Persian code-switching, unclear speech, overlap, and processed/edited segments. Do not treat narrative tokens as minimal pairs unless the phonological and semantic evidence independently supports that analysis.
+
+### Source
+
+Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Table 15, p.227; §§1.5–1.6, pp.33–37; §5.1, pp.227–228. Accessible text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon. Relevant source lines in web extraction include the table synopsis, annotation/audio timestamp conventions, and explicit discussion of corpus limitations.
+
+Audit status: all seven text titles, speaker labels, reported sex/age, genre and duration transcribed from Table 15; corpus limitations and annotation-time linkage checked in the book text. Actual corpus audio remains not downloaded/listened to in this session.
