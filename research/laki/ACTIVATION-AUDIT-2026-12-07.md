@@ -3853,3 +3853,70 @@ The currently checked Kākāvandi source (Belelli 2020, Darb-e Gonbad text) esta
 ### Research status
 
 A direct source-based comparison now exists for Harsini and Češin plural morphology. Their forms share a related PL/DEF analysis but are not identical in surface realization. Kuhdasht has a distinct phrase-level number-placement pattern in modified anaphoric DPs. Kākāvandi plural morphology remains unverified. No pan-Laki plural rule is justified by the current evidence.
+
+
+## 2026-12-08 — Indefiniteness in Harsini, Češin and Kuhdasht: suffixes and phrasal placement
+
+### 1. Harsini: -e / -ī, conditioned -īk, and ye
+
+Belelli (2021), §3.1.3.2, pp. 77–79, describes two unstressed indefinite suffixes, `-e` and `-ī`. They may mark indefiniteness and, in some contexts, singularity:
+- `put-ī` ‘a bin’ (Text 2:42).
+- `dit-ī` ‘a daughter’ and `kwiř-ī` ‘a son’ (Text 4:112).
+- `mādar-e` ‘a mother’ (Text 1:121).
+
+After a noun ending in /a/, the suffix merges with the final vowel and surfaces as /e/: `parda → parde`, `jaʕba → jaʕbe`, `kala → kale`. In the corpus, `-e` and `-ī` appear to be in free variation; `-ī` is somewhat more frequent, but the author cannot establish precise distributional rules.
+
+Before another suffixing element, the form `-īk` is common; the final /k/ may be absent in some attested combinations, so it is not an exceptionless rule. Compare `dit-īk=a` (Text 1:20) and `dit-ī=a` (Text 1:21), both ‘a daughter’ with following clitic material.
+
+If an indefinite noun is modified, the indefinite suffix follows the modifier and behaves as a phrasal affix:
+- `pišī gwijīn-e` ‘a little kitten’ (Text 2:44).
+- `jawān=i bīkār-ī` ‘an unemployed young man’ (Text 5:6).
+
+The quasi-article `ye`, derived from `yak` ‘one’, may occur before a noun or noun phrase: `ye küza` ‘a jug’. It frequently combines with an indefinite suffix for reinforcement, as in `ye žin-īk` ‘a woman’ and `ye pyā-ī` ‘a man’ (Text 7:1).
+
+Indefinite suffixes can also follow quantifiers and indefinite expressions without necessarily indicating singularity, e.g. `čan midat-ī` ‘some time’ and `har āw-ī` ‘whichever water’. Thus, do not equate every occurrence of the suffix with a single English ‘a/an’.
+
+### 2. Češin: parallel suffixes and post-modifier marking
+
+Rasekh-Mahand (2024), §4.1, pp. 238–239, explicitly states that the indefinite markers in Češin are identical to those described for Harsin by Belelli (2021:77). The article illustrates:
+- `ye det-ī` ‘a daughter’ and `ye koř-ī` ‘a son’ (example 5).
+- `e māł det-ī hāt` ‘a girl came out of a house’ (example 6).
+- `māł xās-ī` ‘a good house’ (example 7), with the indefinite suffix after the modifier.
+
+This is a valuable direct statement of similarity, but the short Češin section does not independently reproduce the full Harsini alternation and clitic-conditioned `-īk` details. Those details should be attributed to Harsini unless additional Češin evidence is found.
+
+### 3. Kuhdasht city: -i and the structure of the DP
+
+Taghipour (2021), §5.2, describes indefinite nouns in the Kuhdasht-city variety as marked by `-i`. In a modified indefinite DP, the indefinite marker occurs only at the phrase-final edge, on the modifier; it does not appear on the noun itself. The paper contrasts this with anaphoric definite DPs, where double definiteness is possible, and with the number-marking alternations described in §5.3.
+
+This resembles the phrasal placement described for Harsini and Češin, but the sources analyze different dialects and provide different levels of morphological detail. Do not treat the Kuhdasht pattern as proof that all varieties share one identical indefinite suffix paradigm.
+
+### 4. Important formal ambiguity
+
+In Harsini, the indefinite suffix `-ī` is formally indistinguishable from the relative particle `=ī` and the 3SG bound pronoun `=ī` in some environments (Belelli 2021, §3.1.6.1, pp. 86–87). Identification therefore depends on syntactic position and function, not merely on the vowel sequence. Keep morpheme boundaries and glosses in the source examples.
+
+### 5. Comparative summary
+
+| Variety | Indefinite marking | Modified indefinite DP | Additional evidence |
+|---|---|---|---|
+| Harsini | `-e / -ī`; conditioned `-īk`; `ye` quasi-article | suffix follows modifier | free variation reported; `-e` after /a/; clitic-conditioned variants |
+| Češin | `-ī`; `ye` + suffix | suffix follows modifier | author says markers identical to Harsin; limited examples |
+| Kuhdasht city | `-i` | suffix appears on modifier, not noun | analyzed within DP structure; keep separate from Harsini allomorphy |
+
+### 6. Course implications and cautions
+
+- Teach the Harsini `-e/-ī/-īk` facts as a Harsini-specific description, not as a universal Laki spelling rule.
+- In Češin, the source explicitly confirms `-ī`, `ye`, and post-modifier placement; do not silently import every Harsini detail.
+- In Kuhdasht, teach the phrase-final distribution and its relation to DP structure separately.
+- Distinguish indefinite suffixes from the formally similar Harsini relative particle and 3SG bound pronoun.
+- Preserve the original Latin transcription in research notes. It is not Avasin orthography.
+
+### 7. Sources checked
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.1.3.2, pp. 77–79; §3.1.6.1, pp. 86–87. DOI: https://doi.org/10.20378/irb-51703. Official PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 238–239, examples (5)–(7). DOI: https://doi.org/10.1515/9783111168852-007. PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf
+- Taghipour, Sahar (2021), “Definiteness in Laki: Its interaction with demonstratives and number,” §§5.2–5.3, *Canadian Journal of Linguistics* 66(4), 548–575. DOI: https://doi.org/10.1017/cnj.2021.32
+
+### Research status
+
+Indefinite marking is now directly documented comparatively for Harsini, Češin and Kuhdasht. Harsini and Češin share the broad `-ī` pattern and post-modifier marking; Harsini additionally has a described `-e` variant, clitic-conditioned `-īk`, and a `ye` quasi-article. Kuhdasht uses `-i` in a distinct DP analysis. No unified pan-Laki indefinite paradigm is established by these sources.
