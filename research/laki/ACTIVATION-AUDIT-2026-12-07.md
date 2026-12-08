@@ -2796,3 +2796,162 @@ For complex verbs, passive/valency changes are often lexical: the speaker select
 - Direct PDF, complex verbs and particles, pp. 152–157: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=173
 - Direct PDF, causative/passive stems, pp. 150–152: same open monograph, §§3.13.1.3–3.13.1.4.
 - University of Bamberg open-access record and CC BY 4.0: https://fis.uni-bamberg.de/handle/uniba/51703
+
+
+## 2026-12-08 — Harsini progressive periphrasis, aspectual expressions and modality
+
+Primary source: Belelli (2021), §§3.13.12–3.13.13, pp. 189–193. This section documents Harsini and must not be generalized to all Laki varieties.
+
+### 1. Progressive periphrasis
+
+Belelli describes two ways of expressing progressive meaning:
+
+- The Harsini Imperfect commonly conveys an event in progress, duration or repetition in the past.
+- Alternatively, a periphrastic construction emphasizes the development of an event in the present or past. It is comparable in broad function to colloquial Persian progressive constructions.
+
+The periphrasis uses the conjugated verb **dāštin** ‘to have’ as an auxiliary, followed by a conjugated form of the lexical verb.
+
+**Present-time progressive:** both auxiliary and lexical verb are in the Present Indicative.
+
+Source-attested examples:
+- **dir-ī m-āy** — ‘(she) is coming’ [6:179].
+- **mi alʔān dir-im movāzibat=yān=a ma-ka-m** — ‘Now I’m taking care of them’ [2:61].
+- **dir-im kār=a ma-ka-m** — ‘I am working’ (Fattah 2000: 505).
+
+**Past-time progressive:** the auxiliary is in the Preterite and the lexical verb is in the Imperfect.
+
+Source-attested example:
+- **dāšt-im kār=a ma-kird-im** — ‘I was working’ (Fattah 2000: 505).
+
+Belelli explicitly states that this progressive periphrasis does **not** permit negation. Do not construct negative examples by mechanically adding a negative prefix.
+
+### 2. Repetition and imminent action
+
+Two further constructions convey aspectual meanings:
+
+- Repetition/continuity can be expressed with the emphatic adverbial particle **har** ‘repeatedly, continuously, again and again’, prefixed to the main verb:
+  - **har=a m-uš-e** — ‘he keeps saying’ [1:119].
+  - **har=a ma-paz-ī** — ‘she cooks and cooks’ [7:17].
+- ‘Be about to do something’ can be expressed by placing the conjugated Present form of ‘want’ before a Subjunctive verb:
+  - **m-e b-āy** — ‘he is about to come back’ [2:13].
+
+The author also notes possible serialization of **āwirdin** ‘bring’ and perhaps **girtin** ‘take’ with inchoative/aspectual nuances, but says these instances have not been investigated in detail. Treat this as an observation requiring further analysis, not a finished productive rule.
+
+### 3. Modal constructions: general rule
+
+Harsini modality is expressed through:
+- fully conjugated modal verbs; and
+- fixed forms of verbal origin that function like modal adverbs/particles.
+
+Belelli states that all the modal constructions described in this section require a Subjunctive verb in the dependent clause. With impersonal modal particles, the agent/subject is identified by the dependent verb's personal ending unless an independent pronoun is present. Negation is marked on the dependent verb.
+
+### 4. Obligation, necessity and possibility
+
+**bāad / bās** express ‘have to’, ‘be necessary’ and ‘must’:
+- **mi tö bāad bi-wāz-im** — ‘I have to marry you’ [2:32].
+- **bās b-e-y=a das ava** — ‘You have to give it to her’ (literally, ‘into her hands’) [1:61].
+
+**šāad** expresses ‘maybe’, ‘perhaps’ or possibility:
+- **šāad qismat=ī va ya bu=a** — ‘Maybe her destiny is (to be) with this one’ [3:41].
+
+The impersonal construction with the 3SG form of **bīn** ‘be/become’, optionally accompanied by a Subjunctive, expresses possibility/capability:
+- **ʕarusān ni-mow nān bi-xw-e** — ‘Dolls cannot eat’ [1:129].
+- Example [1:1] is glossed by Belelli as a question equivalent to ‘is it possible?’; its transcription/gloss should be rechecked before it is adapted for teaching.
+
+For ability/capability, the conjugated verb **tünis(t)-** (Present stem **tün-**) ‘can, be able to’ is used:
+- **ma-tün-ī b-ār-ī** — ‘You can take it’ [2:10].
+- **har ke ma-č-u ni-ma-tün-ī ī eždehā bi-kwiš-e** — ‘Whoever goes cannot kill this dragon’ [3:78].
+
+### 5. Volition and fixed obligation marker
+
+Volition (‘want’) is expressed by Present stems **xā-** and **eyt-/e-**:
+- **xā-** is attested only once in the available corpus and is tentatively considered possibly modelled on colloquial Persian.
+- **eyt-/e-** occurs in the remaining reported examples.
+- **mi das ya ni-ma-xā-m** — ‘I don’t want (anything from) the hands of this one’ [3:66].
+- **mi har a dit=a m-eyt-im** — ‘I want exactly that girl’ [2:88].
+
+Only the Past stem **xās(t)-** is attested for the past:
+- **na-xās(t)-im=a dī edāma b-e-m** — ‘I didn’t want to continue’ [1:99].
+
+The fixed form **me**, corresponding to 3SG Present Indicative of ‘want’, also expresses necessity/obligation; its dependent verb is Subjunctive:
+- **me bi-č-ī=a tamüsī imām_řizā** — ‘You have to go cleaning at the Imam Rezā shrine’ [1:108].
+
+### 6. Letting and permission
+
+**bīlā**, derived from the verb **hīšt-** (Present **īl-**) ‘leave, let’, functions as a fixed particle with hortative/permission meaning. The conjugated forms of the same verb can express the same meaning. The dependent verb is Subjunctive in both cases:
+- **e bīlā va_ʕonwān kolfat-ī era kār bi-k-e** — ‘Let her work here as a servant’ [2:78].
+- **bīlā min=īš bi-č-im=a ʕarusī-a** — ‘Let me go to the wedding too’ [2:81].
+- **ne-yl-ø era bi-xaf-e** — ‘Don’t let him sleep here!’ [5:21].
+
+### 7. Harsini evidence limits and teaching safeguards
+
+1. Keep the Present progressive and Past progressive templates distinct: Present auxiliary + Present Indicative lexical verb; Preterite auxiliary + Imperfect lexical verb.
+2. Do not negate the progressive periphrasis; the source explicitly says it does not permit negation.
+3. Do not confuse the Past Imperfect's progressive/habitual meaning with the auxiliary periphrasis; they are related alternatives, not identical forms.
+4. Preserve **har** as an adverbial particle of repetition/continuity, not a tense prefix.
+5. Keep the ‘about to’ construction separate from ordinary volition: **me + Subjunctive** can signal imminence, while **me** also has a fixed obligation use; context distinguishes them.
+6. All modal constructions in this section select a Subjunctive dependent verb. Do not replace it with an Indicative in invented exercises.
+7. Mark **xā-** as rare in the available corpus and **eyt-/e-** as the more broadly attested Present volition form.
+8. Keep **bāad/bās**, **šāad**, **bīn**, **tün-**, **me**, and **bīlā** functionally distinct; they are not interchangeable equivalents of one generic ‘must/can/want’.
+9. Source transcription is preserved in Latin script. Avasin orthographic adaptation and learner examples require separate editorial/native-speaker review.
+
+### Sources checked
+
+- Belelli (2021), §3.13.12–3.13.13, pp. 189–193; full indexed passage with examples (383)–(403): https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
+- Official open-access monograph record: https://unora.unior.it/handle/11574/204065
+- Direct PDF, monograph pagination around pp. 189–193: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+
+## 2026-12-08 — Harsini expressions of physical, mental and emotional states
+
+Primary source: Belelli (2021), §3.13.14, pp. 193–195. The construction described here is Harsini-specific.
+
+### 1. Construction type
+
+Some expressions of physical, mental and emotional states use a non-canonical argument structure:
+
+- The Experiencer (the person who feels, likes, dislikes, understands, etc.) is represented by a bound personal pronoun attached to another word in the construction.
+- The verb agrees with the state/condition, which behaves as the grammatical Subject.
+- The bound pronoun can co-occur with a coreferential full noun phrase or independent pronoun.
+- The main verb is often a copula or a conjugated form of **bīn** ‘become’.
+
+This means the Experiencer should not automatically be analysed as the ordinary grammatical subject simply because it is the semantic person involved.
+
+### 2. Source-attested meanings and examples
+
+**Dislike:**
+- **awāna bad=yān=a m-āy** — ‘They dislike her’ [4:117].
+- **bowažin=ī bad=ī=an=ī=a m-āy** — ‘Her stepmother dislikes her’ [3:6].
+
+**Like/love:**
+- **xwaš=(i)m=a=yān=a m-āy** — ‘I like them!’ [1:120].
+- **xwaš=(y)ān=a yak hāt-ī=a** — ‘They liked each other’ [laki_conv_1, 15:00–15:01].
+
+**Hunger and thirst:**
+- **gwisna=s=ī tešna=s=ī** — ‘She is hungry and thirsty’ [3:13].
+
+**Pay attention / take care:**
+- **tö hawās=(i)t=a darpeykar-il-a bu** — ‘Pay attention to the house’ [6:168].
+  Belelli analyses the predicate with the Subjunctive of ‘be’.
+
+**Understand:**
+- **lakī hālī=(y)ān=a mow valī ni-ma-tün-in b-uš-in** — ‘They understand Laki but cannot speak it’ [laki_conv_1, 2:39–2:41].
+
+### 3. Teaching and analysis safeguards
+
+1. Teach this as a constructional pattern for particular state predicates, not as a universal rule that all Harsini verbs take Experiencer clitics.
+2. Distinguish the semantic Experiencer from the grammatical Subject controlling verbal agreement.
+3. Preserve bound-pronoun attachment and allomorphy in source examples; do not detach clitics casually in transcription.
+4. Do not infer a productive paradigm from the small list of lexicalized examples.
+5. The examples include both narrative corpus citations and conversational corpus citations; preserve their provenance.
+6. The section provides a set of attested meanings, not a complete dictionary of Harsini psychological predicates.
+7. Keep this Harsini pattern distinct from similar constructions in other Laki varieties until comparative evidence is checked.
+
+### Sources checked
+
+- Belelli (2021), §3.13.14, pp. 193–195; examples (404)–(410): https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
+- Official open-access monograph record: https://unora.unior.it/handle/11574/204065
+- Direct PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+
+### Research status after this addition
+
+The Harsini verbal-system audit now covers the progressive periphrasis, repetition/imminence, modality and state/Experiencer constructions in addition to the previously documented tense, aspect, mood, copula, complex-verb, particle, causative and passive topics. This is still a source-audit document, not a completed Laki learner curriculum. The next useful research step is to check syntax in §3.14—especially complement, relative, adverbial and conditional clauses—while preserving the Harsini scope and the source's confidence qualifications.
