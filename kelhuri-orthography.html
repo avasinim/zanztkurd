@@ -9,32 +9,55 @@
 <link rel="stylesheet" href="style.css?v=20261208-kelhuri-orthography-preview">
 <title>ڕێنووسی باوی کەڵهوڕی — ١٢ وانە | ئەکادێمای ئاڤاشین</title>
 <style>
-.kelhuri-wrap{max-width:1080px;margin:0 auto;padding:42px 20px 80px}
-.kelhuri-hero{padding:34px;border-radius:22px;background:linear-gradient(125deg,#172820,#315344 72%,#455b48);color:#f8f5ed;border:1px solid rgba(179,138,88,.28);box-shadow:0 18px 42px rgba(20,35,27,.14)}
-.kelhuri-kicker{color:#d7c49b;font-weight:800;font-size:.84rem}
-.kelhuri-hero h1{margin:12px 0;font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.55}
-.kelhuri-hero p{max-width:850px;color:#e5e3d9;line-height:2}
-.kelhuri-status{display:inline-block;margin-top:8px;padding:6px 12px;border:1px solid rgba(215,196,155,.45);border-radius:999px;color:#f2dfb8;font-size:.82rem;font-weight:750}
-.kelhuri-notice{margin:22px 0;padding:16px 18px;border-right:4px solid #b38a58;border-radius:12px;background:#f2f0e8;color:#46534a;line-height:2}
-.kelhuri-lesson{margin:14px 0;border:1px solid rgba(49,83,68,.16);border-radius:16px;background:#fff;box-shadow:0 8px 24px rgba(32,37,34,.045);overflow:hidden}
-.kelhuri-lesson summary{cursor:pointer;list-style:none;padding:18px 20px;display:flex;align-items:center;gap:14px;color:#253b30;font-weight:850}
+:root{--av-charcoal:#242923;--av-forest:#294b3b;--av-forest-deep:#1c3429;--av-copper:#b47d49;--av-paper:#f5f2e9;--av-ink:#343b35;--av-muted:#73796f;--av-line:rgba(41,75,59,.16)}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body.content-page{background:var(--av-paper);color:var(--av-ink)}
+.kelhuri-wrap{max-width:1120px;margin:0 auto;padding:38px 22px 84px}
+.kelhuri-hero{position:relative;overflow:hidden;padding:clamp(25px,4vw,48px);border-radius:24px;background:linear-gradient(120deg,var(--av-charcoal) 0%,var(--av-forest-deep) 62%,#3b5b43 100%);color:#faf8f1;border:1px solid rgba(180,125,73,.42);box-shadow:0 20px 48px rgba(27,43,33,.14)}
+.kelhuri-hero:after{content:"";position:absolute;left:-85px;bottom:-165px;width:340px;height:340px;border:1px solid rgba(220,184,139,.24);border-radius:50%;box-shadow:0 0 0 26px rgba(220,184,139,.035),0 0 0 54px rgba(220,184,139,.025);pointer-events:none}
+.kelhuri-kicker{color:#dfbd91;font-weight:850;font-size:.82rem;letter-spacing:.02em}
+.kelhuri-hero h1{position:relative;z-index:1;margin:13px 0;font-size:clamp(1.75rem,4vw,2.8rem);line-height:1.55;color:#fff}
+.kelhuri-hero p{position:relative;z-index:1;max-width:850px;color:#e5e6dc;line-height:2.05;font-size:1rem}
+.kelhuri-status{display:inline-flex;position:relative;z-index:1;margin-top:16px;padding:7px 14px;border:1px solid rgba(223,189,145,.48);border-radius:999px;color:#f0d7b4;background:rgba(255,255,255,.045);font-size:.82rem;font-weight:750}
+.kelhuri-notice{margin:22px 0;padding:16px 19px;border:1px solid rgba(180,125,73,.3);border-right:4px solid var(--av-copper);border-radius:13px;background:#eee9dc;color:#454c43;line-height:2}
+.kelhuri-index{margin:25px 0 28px;padding:20px;border:1px solid var(--av-line);border-radius:19px;background:#ebe9df;box-shadow:0 8px 22px rgba(34,41,35,.035)}
+.kelhuri-index-head{display:grid;grid-template-columns:auto 1fr;align-items:baseline;gap:4px 12px;margin:0 0 15px}
+.kelhuri-index-head span{color:var(--av-copper);font-size:.78rem;font-weight:850}
+.kelhuri-index-head strong{color:var(--av-forest-deep);font-size:1.12rem}
+.kelhuri-index-head small{grid-column:1/-1;color:var(--av-muted);font-size:.83rem}
+.kelhuri-index-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px}
+.kelhuri-index-link{min-width:0;display:grid;grid-template-columns:34px minmax(0,1fr) 16px;align-items:center;gap:9px;padding:11px 12px;border:1px solid rgba(41,75,59,.13);border-radius:12px;background:#fbfaf6;color:var(--av-ink);text-decoration:none;transition:background .18s,border-color .18s,transform .18s}
+.kelhuri-index-link:hover,.kelhuri-index-link:focus-visible{background:#fff;border-color:var(--av-copper);transform:translateY(-2px);outline:2px solid transparent}
+.kelhuri-index-link>span{display:grid;place-items:center;width:32px;height:32px;border-radius:9px;background:var(--av-forest);color:#fff;font:800 .78rem ui-monospace,monospace;direction:ltr}
+.kelhuri-index-link strong{font-size:.83rem;line-height:1.7;font-weight:800}
+.kelhuri-index-link i{font-style:normal;color:var(--av-copper);font-size:1rem}
+.kelhuri-lesson{margin:13px 0;border:1px solid rgba(41,75,59,.15);border-radius:17px;background:#fffefa;box-shadow:0 7px 22px rgba(32,37,34,.04);overflow:hidden;scroll-margin-top:18px}
+.kelhuri-lesson summary{cursor:pointer;list-style:none;padding:18px 21px;display:flex;align-items:center;gap:14px;color:var(--av-forest-deep);font-weight:850;line-height:1.8}
 .kelhuri-lesson summary::-webkit-details-marker{display:none}
-.kelhuri-lesson summary:before{content:"+";display:grid;place-items:center;flex:0 0 30px;width:30px;height:30px;border-radius:9px;background:#e9e7dc;color:#315344;font-size:1.15rem}
-.kelhuri-lesson[open] summary:before{content:"−"}
-.kelhuri-no{font:800 .78rem ui-monospace,monospace;color:#8a6b43;direction:ltr}
-.kelhuri-body{padding:0 22px 22px;line-height:2;color:#3e4942}
-.kelhuri-body h3{margin:18px 0 7px;color:#315344;font-size:1.05rem}
-.kelhuri-body ul{padding-right:22px}
-.kelhuri-body table{width:100%;border-collapse:collapse;margin:14px 0}
-.kelhuri-body th,.kelhuri-body td{border:1px solid rgba(49,83,68,.15);padding:9px;text-align:right;vertical-align:top}
-.kelhuri-body th{background:#f0f1e9;color:#304b3b}
-.kelhuri-source{margin-top:16px;padding:11px 14px;border-radius:10px;background:#f5f3ed;color:#6b6d63;font-size:.88rem}
-.kelhuri-foot{margin-top:26px;padding:22px;border:1px solid rgba(49,83,68,.16);border-radius:16px;background:#fff}
-.kelhuri-foot h2{color:#315344}
-.kelhuri-foot li{line-height:1.9}
+.kelhuri-lesson summary:before{content:"+";display:grid;place-items:center;flex:0 0 31px;width:31px;height:31px;border-radius:10px;background:#e9e9df;color:var(--av-forest);font-size:1.15rem}
+.kelhuri-lesson[open] summary{border-bottom:1px solid rgba(41,75,59,.1);background:#fbfaf5}
+.kelhuri-lesson[open] summary:before{content:"−";background:var(--av-forest);color:#fff}
+.kelhuri-no{font:850 .78rem ui-monospace,monospace;color:var(--av-copper);direction:ltr;min-width:22px}
+.kelhuri-body{padding:7px 24px 23px;line-height:2.05;color:#414940;font-size:.96rem}
+.kelhuri-body h3{margin:21px 0 7px;padding-right:11px;border-right:3px solid var(--av-copper);color:var(--av-forest);font-size:1.06rem}
+.kelhuri-body p{margin:8px 0}
+.kelhuri-body ul,.kelhuri-body ol{padding-right:24px}
+.kelhuri-body li{padding:2px 0}
+.kelhuri-body table{width:100%;border-collapse:separate;border-spacing:0;margin:16px 0;border:1px solid var(--av-line);border-radius:12px;overflow:hidden}
+.kelhuri-body th,.kelhuri-body td{border-left:1px solid var(--av-line);border-bottom:1px solid var(--av-line);padding:10px 12px;text-align:right;vertical-align:top}
+.kelhuri-body th{background:#e9ece3;color:var(--av-forest-deep);font-weight:850}
+.kelhuri-body tr:last-child td{border-bottom:0}
+.kelhuri-body code{display:inline-block;padding:0 5px;border-radius:5px;background:#f0eee6;color:#293d31;font-size:.95em;direction:rtl}
+.kelhuri-source{margin-top:24px;padding:15px 17px;border:1px solid rgba(180,125,73,.32);border-right:4px solid var(--av-copper);border-radius:12px;background:linear-gradient(110deg,#f3efe4,#f8f6ef);color:#555c51;font-size:.88rem;line-height:1.95}
+.kelhuri-source:before{content:"سەرچاوەکان";display:block;margin-bottom:5px;color:var(--av-forest);font-weight:900;font-size:.9rem}
+.kelhuri-foot{margin-top:27px;padding:23px;border:1px solid var(--av-line);border-radius:17px;background:#fffefa}
+.kelhuri-foot h2{color:var(--av-forest)}
+.kelhuri-foot li{line-height:2}
 .kelhuri-nav{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
-.kelhuri-nav a{color:#315344;font-weight:800;text-decoration:none}
-@media(max-width:600px){.kelhuri-wrap{padding:24px 14px 60px}.kelhuri-hero{padding:23px}.kelhuri-lesson summary{padding:15px}.kelhuri-body{padding:0 16px 18px}}
+.kelhuri-nav a{color:var(--av-forest);font-weight:850;text-decoration:none}
+@media(max-width:850px){.kelhuri-index-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.kelhuri-wrap{padding:22px 13px 58px}.kelhuri-hero{padding:24px 20px;border-radius:18px}.kelhuri-index{padding:14px}.kelhuri-index-grid{grid-template-columns:1fr}.kelhuri-index-link{padding:9px 10px}.kelhuri-lesson summary{padding:14px}.kelhuri-body{padding:5px 15px 18px;font-size:.92rem}.kelhuri-body table{display:block;overflow-x:auto;white-space:normal}.kelhuri-body th,.kelhuri-body td{min-width:105px;padding:8px}.kelhuri-source{padding:12px 13px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.kelhuri-index-link{transition:none}}
 </style>
 </head>
 <body class="content-page">
@@ -56,7 +79,25 @@
 <div class="kelhuri-notice"><strong>تێبینیی زانستی:</strong> ئەم پەڕەیە بۆ بینینی ڕێکخستنی کۆرسە. شێوەکانی سەرچاوە و نادڵنیاییەکان دەپارێزرێن؛ هیچ ستانداردێکی فەرمی و یەکگرتووی کەڵهوڕی بانگەشە ناکرێت. پێش بەکارهێنانی فێرکاریی کۆتایی، پشکنینی یەکگرتووی نموونە و سەرچاوەکان پێویستە.
 </div>
 
-<details class="kelhuri-lesson" open><summary><span class="kelhuri-no">01</span> بنەما و چوارچێوەی ڕێنووسی باوی کەڵهوڕی</summary><div class="kelhuri-body">
+<nav class="kelhuri-index" id="kelhuri-lesson-menu" aria-label="مینیۆی وانەکانی کۆرس">
+  <div class="kelhuri-index-head"><span>ڕێنمایی کۆرس</span><strong>ناوەڕۆکی ١٢ وانە</strong><small>وانەی دڵخواز هەڵبژێرە بۆ چوونە ناوەڕۆکەکەی</small></div>
+  <div class="kelhuri-index-grid">
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-01"><span>01</span><strong>بنەما و چوارچێوەی ڕێنووسی باوی کەڵهوڕی</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-02"><span>02</span><strong>ئەلفوبێ و پیتە بەڵگەدارەکانی کەڵهوڕی</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-03"><span>03</span><strong>پیتە تایبەتەکانی نووسینی کەڵهوڕی</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-04"><span>04</span><strong>دەنگەکان و شێوەی نووسینیان</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-05"><span>05</span><strong>جیاوازیی و، وو، ۆ، ۊ</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-06"><span>06</span><strong>جیاوازیی ه، ھ، ە، ی، ێ</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-07"><span>07</span><strong>پیتە عەرەبییە وەرگیراوەکان</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-08"><span>08</span><strong>وشەی وەرگیراو و ناوی تایبەت</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-09"><span>09</span><strong>بۆشایی و پەیوەستکردنی وشەکان</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-10"><span>10</span><strong>خاڵبەندی و ڕێکخستنی دەق</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-11"><span>11</span><strong>جیاوازیی ناوچەیی و شێوەنووسینەکان</strong><i aria-hidden="true">←</i></a>
+    <a class="kelhuri-index-link" href="#kelhuri-lesson-12"><span>12</span><strong>کۆکردنەوە و پاشکۆی سەرچاوەکان</strong><i aria-hidden="true">←</i></a>
+  </div>
+</nav>
+
+<details class="kelhuri-lesson" id="kelhuri-lesson-01" open><summary><span class="kelhuri-no">01</span> بنەما و چوارچێوەی ڕێنووسی باوی کەڵهوڕی</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>ناسینی جیاوازیی نێوان زمان، سیستەمی نووسین و ڕێنووس، و دیاریکردنی سنووری ئەم کۆرسە.</p>
 <h3>چوارچێوە</h3><p>ڕێنووس کۆمەڵە ڕێنمایی و ڕێککەوتنێکە بۆ نووسینی وشەکان و بەکارهێنانی پیت و نیشانەکان. ئەم کۆرسە شێوەی نووسینی کەڵهوڕی بە ئەلفوبێی عەرەبی/کوردی دەکۆڵێتەوە. نابێت شێوەی نووسینی کەڵهوڕی لەگەڵ ڕێنووسی سۆرانی یان نووسینی لاتینی یەکسان بگیرێت.</p>
 <h3>بنەماکانی کار</h3><ul><li>پاراستنی شێوەی چاپکراوی سەرچاوە.</li><li>جیاکردنەوەی پیت، دەنگ، دووپیت و شێوەی پەیوەست.</li><li>جیاکردنەوەی بەڵگەی ڕاستەوخۆ لە تێبینیی ناوچەیی و لێکدانەوە.</li><li>نەگۆڕینی ناو و وشە بەبێ بەڵگە.</li><li>دیاریکردنی نادڵنیایی لە شوێنی پڕکردنەوەی بە گریمانە.</li></ul>
@@ -64,7 +105,7 @@
 <div class="kelhuri-source">سەرچاوەی ماددەی ڕێنووسی: K-01، *آموزش بسیار ساده گویش کُردی کلهوری*. K-02 تەنها بۆ چوارچێوەی دەنگناسییەکەی خۆی بەکاردێت، نە بۆ پێناسە و بنەما گشتییەکانی ڕێنووس.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">02</span> ئەلفوبێ و پیتە بەڵگەدارەکانی کەڵهوڕی</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-02"><summary><span class="kelhuri-no">02</span> ئەلفوبێ و پیتە بەڵگەدارەکانی کەڵهوڕی</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>ناسینی تۆماری پیتەکان لە سەرچاوەکان و جیاکردنەوەی لیستی پیت لە ژمارەی پیتەکان.</p>
 <h3>لیستی تۆمارکراو</h3><p><code>ﺋـ، ا، ب، پ، ت، ج، چ، ح، خ، د، ر، ڕ، ز، ژ، س، ش، ع، غ، ف، ڤ، ق، ك، گ، ل، ڵ، م، ن، و، وو، ۆ، ۊ، ه، ـه، ی، ێ</code></p>
 <h3>تێبینیی هەژمارکردن</h3><p>K-01 و K-12 ژمارەی ٣٥ پیت باس دەکەن، بەڵام هەمان سەرچاوەکان ٢٩ بێدەنگ و ٨ دەنگدار دەهێنن کە کۆیان ٣٧ە. لیستەکەش پیت، دووپیت و شێوەی پەیوەستی تێکەڵ کردووە. بۆیە ژمارەی ٣٥ وەک بانگەشەی سەرچاوە دەمێنێتەوە، نە ژمارەیەکی پشتڕاستکراوی کۆتایی.</p>
@@ -72,63 +113,63 @@
 <div class="kelhuri-source">سەرچاوە: K-01، لاپەڕەی ١؛ K-12، لاپەڕەی ٣؛ K-02 بۆ جیاوازیی دەنگناسی و ئەلفوبێ.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">03</span> پیتە تایبەتەکانی نووسینی کەڵهوڕی</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-03"><summary><span class="kelhuri-no">03</span> پیتە تایبەتەکانی نووسینی کەڵهوڕی</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>ناسینی ئەو شێوە نووسینانەی لە سەرچاوەکاندا وەک تایبەتمەندیی نووسینی کەڵهوڕی تۆمار کراون.</p>
 <h3>نموونە بەڵگەدارەکان</h3><ul><li><code>ڕ</code> و <code>ڵ</code>: لە K-01 و K-12دا بە شێوەی جیاواز لە <code>ر</code> و <code>ل</code> تۆمار کراون.</li><li><code>ڤ</code>: نموونەکانی K-01 و K-12 وەک <code>بڤە</code> و <code>عەڤدال</code> هێناون.</li><li><code>ۆ</code> و <code>ۊ</code>: لە هەردوو سەرچاوەدا هاتوون، بەڵام بەکارهێنان و پەیوەندییان بە شێوەی نووسینی ناوچەیی جیاوازە.</li><li><code>ە</code> و <code>ێ</code>: لە نموونەکانی سەرچاوەدا بە شێوەی جیاواز لە <code>ه</code> و <code>ی</code> تۆمار کراون.</li></ul>
 <h3>سنووری لێکدانەوە</h3><p>هەبوونی پیتێک لە لیستی سەرچاوە بە تەنها مانای ئەوە نییە کە یاسایەکی یەکگرتووی فۆنێتیکی یان ڕێنووسی بۆ هەموو ناوچەکانی کەڵهوڕی سەلمێنراوە. شێوە و نموونەکان وەک خۆیان دەپارێزرێن.</p>
 <div class="kelhuri-source">سەرچاوە: K-01، لاپەڕەکانی ١ و ٤–٩؛ K-12، لاپەڕەکانی ٣ و ٥–٨.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">04</span> دەنگەکان و شێوەی نووسینیان</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-04"><summary><span class="kelhuri-no">04</span> دەنگەکان و شێوەی نووسینیان</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>جیاکردنەوەی دەنگ لە پیت و ناسینی نموونە نووسراوەکانی سەرچاوە.</p>
 <p>یەک پیت لە نووسین دەتوانێت لە وشە جیاوازەکاندا ئەرکی دەنگیی جیاواز هەبێت. بۆ نموونە K-01، <code>و</code> لە <code>واران</code> و <code>ماڵوە</code> وەک شێوەیەکی جیاواز لە نموونەکانی <code>گول</code> و <code>کورمانجی</code> باس دەکات. ئەمە نیشان دەدات نابێت تەنها لەسەر شێوەی نووسراو بڕیار بدرێت.</p>
 <h3>نموونەکانی سەرچاوە</h3><ul><li><code>و</code>: <code>واران</code>، <code>گول</code>.</li><li><code>وو</code>: <code>سوو</code>، <code>دروو</code>، <code>شوون</code>.</li><li><code>ۊ</code>: <code>رۊس</code>، <code>ڕۊن</code>، <code>کۊوه</code>.</li><li><code>ی</code>: <code>یار</code>.</li><li><code>ێ</code>: <code>شێر</code>.</li></ul>
 <div class="kelhuri-source">سەرچاوە: K-01، لاپەڕەکانی ٧–٩؛ K-02 بۆ جیاکردنەوەی ئاستی دەنگناسی لە نووسین.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">05</span> جیاوازیی و، وو، ۆ، ۊ</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-05"><summary><span class="kelhuri-no">05</span> جیاوازیی و، وو، ۆ، ۊ</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>پاراستنی چوار شێوەی نووسین و ڕێگریکردن لە یەکسانکردنیان بەبێ بەڵگە.</p>
 <table><thead><tr><th>شێوە</th><th>نموونەی K-01</th><th>نموونەی K-12</th></tr></thead><tbody><tr><td><code>و</code></td><td><code>واران</code>، <code>گول</code></td><td>بەکارهێنانی وەک پیت لە وشەدا</td></tr><tr><td><code>وو</code></td><td><code>سوو</code>، <code>دروو</code>، <code>شوون</code></td><td><code>سوو</code>، <code>بووک</code>، <code>ھهموو</code></td></tr><tr><td><code>ۆ</code></td><td>بەکارهێنانی کەمتر لە هەندێک شێوە</td><td>پێشنیاری ستانداردی گشتی لە نووسەرەوە</td></tr><tr><td><code>ۊ</code></td><td><code>رۊس</code>، <code>ڕۊن</code>، <code>کۊوه</code></td><td><code>دۊر</code>؛ لە K-12دا شێوەکانی <code>سۈر</code> و <code>شۈ</code> بەو جیاوازیی نووسینەوە تۆمار کراون.</td></tr></tbody></table>
 <p>K-12 پێشنیاری بەکارهێنانی <code>ۆ</code> لە ستانداردێکی گشتیی کوردیدا دەکات؛ ئەمە بەڵگە نییە کە لە ڕێنووسی باوی کەڵهوڕیدا هەموو <code>وو</code> بگۆڕدرێت بۆ <code>ۆ</code>.</p>
 <div class="kelhuri-source">سەرچاوە: K-01، لاپەڕەکانی ٧–٨؛ K-12، لاپەڕەی ٧.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">06</span> جیاوازیی ه، ھ، ە، ی، ێ</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-06"><summary><span class="kelhuri-no">06</span> جیاوازیی ه، ھ، ە، ی، ێ</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>ناسینی پێنج گروپی شێوەی نووسین و پاراستنی جیاوازییان.</p>
 <table><thead><tr><th>شێوە</th><th>نموونە</th></tr></thead><tbody><tr><td><code>ه</code></td><td><code>هاوین</code>، <code>هەست</code>، <code>هەق</code> (K-01)</td></tr><tr><td><code>ھ</code></td><td><code>ھۆزان</code>، <code>ھونەر</code>، <code>ھاوار</code> (K-12)</td></tr><tr><td><code>ە</code></td><td><code>سەر</code>، <code>پەشیمان</code>، <code>وەردەنگ</code></td></tr><tr><td><code>ی</code></td><td><code>یار</code>، <code>یاسا</code>، <code>ویلان</code></td></tr><tr><td><code>ێ</code></td><td><code>رێ</code>، <code>شێر</code>، <code>پارێزگا</code></td></tr></tbody></table>
 <p>K-12 شێوەی پەیوەستی <code>ـه</code> لەگەڵ شێوەکانی تری <code>ه</code> جیا دەکاتەوە و بۆی لێکدانەوەی دەنگیی تایبەت هەیە. ئەو لێکدانەوەیە وەک بۆچوونی سەرچاوە تۆمار دەکرێت، نە یاسایەکی گشتیی سەلمێنراو.</p>
 <div class="kelhuri-source">سەرچاوە: K-01، لاپەڕەکانی ٢–٣، ٥ و ٨–٩؛ K-12، لاپەڕەی ٨.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">07</span> پیتە عەرەبییە وەرگیراوەکان</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-07"><summary><span class="kelhuri-no">07</span> پیتە عەرەبییە وەرگیراوەکان</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>ناسینی شێوازی مامەڵەکردن لەگەڵ هەندێک پیتی عەرەبی لە وشە و ناوە وەرگیراوەکاندا.</p>
 <table><thead><tr><th>پیتی عەرەبی</th><th>سەرچاوە و شێوەی تۆمارکراو</th><th>نموونەی هەمان سەرچاوە</th></tr></thead><tbody><tr><td><code>ح</code></td><td>K-01: <code>ه</code> لە هەندێک وشە؛ <code>ح</code> لە هەندێک ناوی تایبەت</td><td><code>هەق</code>؛ <code>حەسەن</code></td></tr><tr><td><code>ح</code></td><td>K-12: <code>ھ</code> لە هەندێک وشە؛ <code>ح</code> لە هەندێک ناوی تایبەت</td><td><code>ھهق</code>؛ <code>حسهین</code></td></tr><tr><td><code>ذ، ض، ظ</code></td><td>K-01: <code>ز</code></td><td><code>قاگەز</code>، <code>کازم</code></td></tr><tr><td><code>ذ، ض، ظ</code></td><td>K-12: <code>ز</code></td><td><code>ذرت : زڕات</code>، <code>عرض : ئهرز</code>، <code>مظلوم : مهزووم</code></td></tr><tr><td><code>ث، ص</code></td><td>K-01: <code>س</code></td><td><code>سەهرا</code>، <code>سوبح</code></td></tr><tr><td><code>ث، ص</code></td><td>K-12: <code>س</code></td><td><code>ثلاث = سهلاس</code>، <code>صورت = سوورهت</code></td></tr><tr><td><code>ط</code></td><td>K-12: <code>ت</code></td><td><code>طناب : تهناب/تناف</code>، <code>طاووس : تاوس</code></td></tr><tr><td><code>ع</code></td><td>K-01: <code>ئ</code> لە هەندێک وشە؛ پاراستنی <code>ع</code> لە هەندێک ناو</td><td><code>ئشق</code>، <code>سائەت</code>؛ <code>عەلی</code>، <code>عەڤدال</code></td></tr><tr><td><code>ع</code></td><td>K-12: <code>ئـ</code> لە هەندێک وشە؛ پاراستنی <code>ع</code> لە ناوی تایبەت</td><td><code>ئهزاو</code>، <code>ئاشق</code>، <code>ئرز</code>؛ <code>عهلی</code>، <code>عهرهبی</code>، <code>عباس</code></td></tr><tr><td><code>غ</code></td><td>K-01: <code>خ</code> لە نموونەی بەراوردکراو</td><td><code>مەغار</code>، <code>مەخار</code></td></tr><tr><td><code>غ</code></td><td>K-12: <code>خ</code> لە هەندێک شێوەی بەراوردکراودا</td><td><code>مهغار/مهخار</code>، <code>ئووغره/ئووخر</code>، <code>دغا/دخا</code></td></tr></tbody></table>
 <p>ئەم بەراوردانە شێوەی تۆمارکراوی K-01 و K-12ن؛ نابێت وەک یاسایەکی بێ‌جیاوازی بۆ هەموو وشە و ناوەکان بەکاربهێنرێن.</p>
 <div class="kelhuri-source">سەرچاوە: K-01، لاپەڕەکانی ٢–٥؛ K-12، لاپەڕەکانی ٥–٦ و ٩.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">08</span> وشەی وەرگیراو و ناوی تایبەت</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-08"><summary><span class="kelhuri-no">08</span> وشەی وەرگیراو و ناوی تایبەت</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>جیاکردنەوەی وشەی وەرگیراو لە ناوی تایبەت و پاراستنی شێوەی نووسینیان.</p>
 <p><strong>K-01:</strong> لە بابەتی گۆڕانی پیتە عەرەبییەکاندا <code>قاگەز</code>، <code>سەهرا</code>، <code>سوبح</code>، <code>مەخار</code>، <code>ئشق</code> و <code>سائەت</code> تۆمار دەکات؛ لە ناوە تایبەتەکاندا <code>حەسەن</code>، <code>حەمید</code>، <code>عەلی</code> و <code>عەڤدال</code> دەهێنێت.</p><p><strong>K-12:</strong> بۆ نموونەی وشەی وەرگیراو شێوەکانی <code>مهغار/مهخار</code>، <code>ئووغره/ئووخر</code> و <code>دغا/دخا</code> تۆمار دەکات؛ لە بابەتی <code>ع</code>دا <code>ئهزاو</code>، <code>ئاشق</code>، <code>ئرز</code> و ناوەکانی <code>عهلی</code>، <code>عهرهبی</code>، <code>عباس</code> دەهێنێت. ئەم شێوانە تەنها بە K-12 دەبەسترێنەوە و نابێت بە شێوەکانی K-01 یەکسان بکرێن.</p>
 <h3>بنەمای پاراستن</h3><ul><li>ناوی تایبەت بەبێ بەڵگە دەستکاری ناکرێت.</li><li>شێوەی چاپکراوی سەرچاوە دەپارێزرێت.</li><li>شێوەی جیاوازی دوو سەرچاوە بە یەک شێوە ناگۆڕدرێت.</li><li>خوێندنەوەی نادڵنیا بە نادڵنیا تۆمار دەکرێت.</li></ul>
 <div class="kelhuri-source">سەرچاوە: K-01، لاپەڕەکانی ٢–٥؛ K-12، لاپەڕەکانی ٥–٦.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">09</span> بۆشایی و پەیوەستکردنی وشەکان</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-09"><summary><span class="kelhuri-no">09</span> بۆشایی و پەیوەستکردنی وشەکان</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>جیاکردنەوەی بۆشایی نێوان وشەکان لە پەیوەستبوونی گرافیکیی پیتەکان.</p>
 <ul><li>بۆشایی سنووری وشەکان دیاری دەکات.</li><li>شێوەی پەیوەست گۆڕانی شێوەی نووسینی پیتە بە پێی شوێنی لە وشەدا.</li><li><code>ئـ</code> لە K-12دا وەک شێوەی سەرەتایی/پەیوەستی هەمزە لە لاپەڕەکانی ٣–٤دا تۆمار کراوە.</li><li><code>ـه</code> لە K-01دا لە لیستی لاپەڕەی ١دا هاتووە؛ K-12 لە لاپەڕەی ٨دا <code>ه - ـه</code> وەک نیشانەیەکی دەنگیی تایبەت لێک دەداتەوە. بۆیە نابێت بەبێ بەڵگە بە شێوەی کۆتاییی پەیوەستی <code>ه</code> سنووردار بکرێت.</li><li>K-12 لە لاپەڕەی ٨دا <code>ھـ - ـھـ</code> وەک دوو شێوەی نووسینی پیتی <code>ھ</code> تۆمار دەکات؛ ئەمانە لە شێوەکانی <code>ه</code> و <code>ـه</code>ی K-01 جیا دەکرێنەوە.</li><li><code>وو</code> دوو <code>و</code>یە و نابێت لەگەڵ شێوەی پەیوەست تێکەڵ بکرێت.</li></ul>
 <p>ئەم وانەیە تەنها باسی بۆشایی و شێوەی پەیوەستی نووسین دەکات؛ پاشگر و پێشگر و دروستبوونی وشە لە چوارچێوەی کۆرسی ڕێزمان و مۆرفۆلۆژیدان.</p>
 <div class="kelhuri-source">سەرچاوە: K-01، لاپەڕەی ١؛ K-12، لاپەڕەکانی ٣–٤ و ٨.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">10</span> خاڵبەندی و ڕێکخستنی دەق</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-10"><summary><span class="kelhuri-no">10</span> خاڵبەندی و ڕێکخستنی دەق</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>ناسینی ئەرکی خاڵبەندی و جیاکردنەوەی نیشانەکانی لە پیت و دەنگ.</p>
 <table><thead><tr><th>نیشانە</th><th>ئەرک</th></tr></thead><tbody><tr><td><code>،</code></td><td>جیاکردنەوەی بەشەکانی ڕستە</td></tr><tr><td><code>؛</code></td><td>جیاکردنەوەی دوو بەشی پەیوەندیدار</td></tr><tr><td><code>.</code></td><td>کۆتایی ڕستە</td></tr><tr><td><code>؟</code></td><td>نیشانەی پرسیار</td></tr><tr><td><code>!</code></td><td>نیشانەی سەرسوڕمان</td></tr><tr><td><code>:</code></td><td>پێشەکی بۆ ڕوونکردنەوە یان لیست</td></tr></tbody></table>
 <p>ئەمە ڕێنماییی گشتیی ڕێکخستنی دەقە. بەڵگەی تەواو بۆ ستانداردێکی تایبەتی خاڵبەندیی کەڵهوڕی لە سەرچاوە سەرەکییەکاندا پشتڕاست نەکراوەتەوە.</p>
 <div class="kelhuri-source">سەرچاوە: ڕێنماییی گشتیی خاڵبەندی و نووسینی عەرەبی‌بنەما؛ K-01 و K-12 بۆ چوارچێوەی نووسین.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">11</span> جیاوازیی ناوچەیی و شێوەنووسینەکان</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-11"><summary><span class="kelhuri-no">11</span> جیاوازیی ناوچەیی و شێوەنووسینەکان</summary><div class="kelhuri-body">
 <h3>ئامانجی وانە</h3><p>پاراستنی جیاوازییە بەڵگەدارەکان و جیاکردنەوەی جیاوازیی ناوچەیی لە جیاوازیی ڕێنووسی و نادڵنیاییی خوێندنەوە.</p>
 <table><thead><tr><th>بابەت</th><th>شێوە و سەرچاوە</th><th>تێبینیی بەڵگەیی</th></tr></thead><tbody>
 <tr><td>وشە و بنەمای «ڕۆژ»</td><td>K-01: <code>ڕووژنا</code>؛ K-12: <code>رووژ</code> لە بەراوردی <code>ڕۆژ</code>؛ K-07: <code>رووژ</code>/<code>ڕووژ</code></td><td>K-01 شێوەی <code>ڕووژنا</code> تۆمار دەکات، نە وشەی سەربەخۆی <code>ڕووژ</code>. K-12 بەراوردێکی نووسراو دەهێنێت. K-07 گفتوگۆی کۆمەڵایەتییە؛ <code>ڕۊژ</code> وەک شێوەی پەسەندکراو پشتڕاست ناکاتەوە.</td></tr>
@@ -138,7 +179,7 @@
 <div class="kelhuri-source">بەڵگەی ڕاستەوخۆ: K-01، لاپەڕەی ٨؛ K-12، لاپەڕەی ٨؛ K-07، گفتوگۆی کۆمەڵایەتیی Paraw. K-04 و K-05 تەنها بۆ چوارچێوەی ناوچەیی.</div>
 </div></details>
 
-<details class="kelhuri-lesson"><summary><span class="kelhuri-no">12</span> کۆکردنەوە و پاشکۆی سەرچاوەکان</summary><div class="kelhuri-body">
+<details class="kelhuri-lesson" id="kelhuri-lesson-12"><summary><span class="kelhuri-no">12</span> کۆکردنەوە و پاشکۆی سەرچاوەکان</summary><div class="kelhuri-body">
 <h3>پوختەی بنەماکان</h3><ul><li>شێوەی چاپکراوی سەرچاوە بەبێ دەستکاری دەپارێزرێت.</li><li>پیت، دەنگ، دووپیت و شێوەی پەیوەست لێک جیا دەکرێنەوە.</li><li>شێوەکانی <code>و، وو، ۆ، ۊ</code> بەبێ یەکسانکردنی ناڕەوا تۆمار دەکرێن.</li><li><code>ه، ھ، ە</code> و <code>ی، ێ</code> بە پێی بەڵگە جیا دەکرێنەوە.</li><li>ناوی تایبەت و وشەی وەرگیراو بەبێ بەڵگە ناگۆڕدرێن.</li><li>جیاوازیی ناوچەیی لە نادڵنیاییی خوێندنەوە جیا دەکرێتەوە.</li></ul>
 <h3>پاشکۆکان</h3><ul><li>A — ئەلفوبێ و جیاوازیی پیت و دووپیت.</li><li>B — تۆماری نموونەکان و سەرچاوەی هەر نموونە.</li><li>C — گۆڕان و جیاوازیی پیتە عەرەبییە وەرگیراوەکان.</li><li>D — فەرهەنگۆکی زاراوەکان.</li><li>E — پلەبەندیی بەڵگەکان.</li><li>F — لیستی سەرچاوەکان.</li><li>G — تۆماری خوێندنەوەی نادڵنیا و ناکۆکییەکان.</li></ul>
 <h3>سنووری کۆرس</h3><p>ئەم کۆرسە تەنها ڕێنووسی باوی کەڵهوڕی دەگرێتەوە. ڕێزمان و مۆرفۆلۆژی کۆرسێکی سەربەخۆن و دەبێت بە کتێبی سەرچاوەی خۆیان دابڕێژرێن.</p>
