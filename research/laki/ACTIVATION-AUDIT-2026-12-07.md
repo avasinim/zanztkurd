@@ -5525,3 +5525,45 @@ This section completes the Harsini comparison system that was only partly descri
 ### Research status
 
 The Harsini comparative, superlative, equality and absolute/intensive comparison patterns are now documented from the primary grammar. Superlative evidence is explicitly limited; a comparative paradigm for Češin and Kākāvandi remains pending independent source verification.
+
+
+## 36. Harsini stress assignment in suffixation: comparative -tir, superlative -tirīn and nominal -tir
+
+### 1. Stress is morphologically conditioned
+
+Belelli (2021), §2.6, p.69, explains that Harsini lexical stress is largely predictable, but suffixation changes the stress pattern. Several suffixes attract primary stress, including the definite suffix **-a/-ka**, plural **-al**, comparative and superlative **-tir/-tirīn**, and ordinal **-im/-om**. By contrast, the indefinite suffix **-e/-ī(k)** and a range of clitics and particles are unstressed.
+
+The source gives the comparative example **bàdmaza-tír** ‘more disgusting’ and contrasts it with other suffixal forms. When more than one morpheme capable of carrying stress occurs in one phonological word, stress falls on the last available host. Examples include **köwš-il-á** ‘the shoes’ and **maxār-àl-ī-tír** ‘some other caverns’. This is important: stress is not assigned simply to the lexical root, and a course must not mark every suffix as unstressed.
+
+### 2. The vowel /ī/ before -tir is a separate analytical issue
+
+Belelli (2021), §3.6.1, p.120, discusses an /ī/ (or /y/ after /ā/ and /a/) that is often, but not invariably, inserted between the element being determined and **-tir**. Earlier analyses had treated this vowel as ezāfe or as an indefinite marker. Belelli argues that the indefinite-marker analysis fits Harsini better: ezāfe is rarely realized in this variety and, when present, does not have the vowel quality /ī/. The source also points to the interchangeable positions of **-tir** and **-ī** in **yaktirī/yakītir** ‘another one, someone else’ as relevant evidence.
+
+This is a qualified analysis, not a fully settled account of every occurrence. The vowel should be recorded as an observed segment with the author's preferred analysis, not silently deleted or automatically labelled ezāfe.
+
+### 3. Homophonous -tir has two related functions
+
+The form **-tir** is used not only to form comparative adjectives, but also as a nominal/phrasal affix meaning ‘other, another, else’. Examples include:
+- **dit-tir** ‘another daughter’;
+- **maxār-al-ī-tir** ‘some other caverns’;
+- **dö āyl-tirik** ‘two other children’.
+
+Belelli suggests a semantic connection: ‘more X’ may extend to ‘another X’. The nominal element attaches prosodically to the noun or phrase it determines and is treated tentatively as a stressed phrasal affix. The author notes that earlier literature analyses the form differently, so this is not a universally agreed morphological classification.
+
+### 4. Dialect-specific teaching implications
+
+1. Teach stress as morphologically conditioned; explicitly contrast stressed suffixes and unstressed clitics/suffixes.
+2. Show that the last eligible stress-bearing morpheme can attract primary stress when multiple such morphemes occur.
+3. Distinguish adjectival comparative **-tir** from nominal ‘other/another’ **-tir**, even though they are formally homophonous and may be historically/semantically related.
+4. Record the intervening /ī/ or /y/ before nominal **-tir** with its distribution and the source's preferred indefinite-marker analysis; do not identify it as ezāfe by default.
+5. Keep **-tirik** as a regionally documented variant, but do not assume it is freely interchangeable with **-tir** in all environments.
+6. All examples preserve the scholarly Latin transcription and are Harsini-specific, not Avasin orthography or a pan-Laki rule.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §2.6 “Stress patterns”, p.69; §3.2.1 “Degrees of comparison”, pp.91–93; §3.6.1 “Other indefinites”, pp.119–120. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+- Harsini corpus and sound files: Belelli (2021), DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
+
+### Research status
+
+This section integrates stress assignment with the two functions of **-tir** and the intervening /ī/ discussed in the grammar. The phonological and morphological status of every individual token still requires corpus-level checking; no claim is made that the same stress or suffix distribution applies across all Laki varieties.
