@@ -6380,3 +6380,51 @@ These are useful comparative observations, but they do not establish a complete 
 ### Research status
 
 This section establishes a cautious first comparison across three Laki varieties. The Kuhdasht article's full segment tables and the Kakavandi full phonological inventory remain unverified in the consulted sources. No pan-Laki phoneme inventory or Avasin spelling rules are inferred from these partial comparisons.
+## 52. Tarkashvandi Laki phonology: a separate inventory and morphophonological evidence
+
+### 1. Source identification and scope
+
+A repository search result from Virascience lists a thesis titled ‘بررسی نظام آوایی گویش لکی ترکاشوندی در چارچوب واجشناسی زایشی’ (A study of the phonological system of the Tarkashvandi Laki dialect within generative phonology). The retrieved thesis abstract/summary reports a field-based description of the Tarkashvandi variety, but the author name, exact university record and full text have not yet been independently verified. Therefore, the numerical findings below are provisional secondary metadata and must not be treated as a final citation until the thesis itself is located.
+
+### 2. Provisional findings reported in the thesis summary
+
+The summary reports 37 phonemes in total: 25 consonants and 12 vowels. It classifies the vowel system as seven front vowels, four back vowels and one central vowel, and states that the dialect has no diphthongs. It further describes several conditioned allophones and assimilation processes, including vowel nasalization before nasal consonants, place assimilation of /n/, nasal or lateral release of homorganic stops, rounding before rounded vowels, labiodental realization of /m/ before a labiodental fricative, velarization of /n/ before velars, and devoicing of voiced consonants before voiceless consonants.
+
+### 3. Reported morphophonological alternations
+
+The summary also describes alternations associated with inflectional suffixes:
+- A plural morpheme has two forms conditioned by the final segment of the stem; after consonants one form occurs, while after vowels another form may appear with an inserted glide.
+- A copular marker may require an inserted /j/ after most vowel-final stems, but /w/ after back rounded vowels.
+- The definite and indefinite markers show coalescence or glide insertion depending on the final vowel of the stem.
+- Person/number endings on intransitive verbs may trigger /j/ insertion between adjacent vowels; in some transitive forms, an initial vowel of the ending may be deleted.
+
+These details are especially relevant to the spelling course because they illustrate the need to distinguish morphophonological alternation from underlying morpheme identity. However, the exact symbols are partially garbled in the secondary search extraction, so no precise suffix shapes are reproduced here.
+
+### 4. Comparison with Harsini and Kuhdasht
+
+| Variety | Reported consonants | Reported vowels | Key caution |
+|---|---:|---:|---|
+| Harsini | 24 core; 3 uncertain; 3 marginal | 9 core | Primary book-length documentation; author marks several segments provisional |
+| Kuhdasht | 27 | 9 simple + 6 compound | Article abstract available; full segment tables not yet checked |
+| Tarkashvandi | 25 | 12 | Thesis details currently known only through a secondary metadata summary; author/full text need verification |
+
+The contrast between 12 Tarkashvandi vowels with no diphthongs and the Kuhdasht report of nine simple plus six compound vowels is not necessarily contradictory: the sources may use different criteria for vowel phonemes, vowel sequences and semivowels. It must be resolved by reading the primary thesis and article, not by averaging the counts.
+
+### 5. Research requirements before using this material
+
+- Locate the primary thesis record and verify the author's full name, date, university, department and repository URL.
+- Obtain the original vowel and consonant charts and transcribe the IPA carefully; the secondary summary contains corrupted symbols.
+- Determine whether the 12 vowels are phonemic monophthongs, phonetic vowel qualities or a mixture of phonemes and allophones.
+- Check the claim that there are no diphthongs against the author's treatment of /j/ and /w/ sequences.
+- Verify every suffix allomorph from the primary source before using it in teaching material.
+- Keep the Tarkashvandi variety separate from Harsini, Kakavandi and Kuhdasht until a controlled comparison is possible.
+
+### Sources
+
+- Search-indexed thesis record/summary: https://www.virascience.com/thesis/author/125979/ (secondary discovery record; exact thesis metadata not independently confirmed).
+- Geravand et al. (2021), ‘Phonological System of Laki Dialect in Kouhdasht: A Survey’, Journal of Iranian Dialects & Linguistics 5(2), 295–314: https://www.magiran.com/paper/2292099/phonological-system-of-laki-dialect-in-kouhdasht-a-survey?lang=en
+- Belelli, Sara (2021), The Laki variety of Harsin: grammar, texts, lexicon: https://unora.unior.it/handle/11574/204065
+
+### Research status
+
+This is a provisional research lead, not an accepted dialect profile. It is archived to prevent losing a potentially important Tarkashvandi source, but its claims must be checked against the original thesis before being used in a course, a comparative chart or Avasin orthographic decisions.
