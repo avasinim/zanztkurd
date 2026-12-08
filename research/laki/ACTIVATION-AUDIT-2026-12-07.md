@@ -3348,3 +3348,77 @@ This entry cross-checks the 2022 particle analysis against the Harsini grammar's
 ### Status after cross-check
 
 The cross-check supports the existence of the four particles in the studied Laki/Laki-Kermānshāhi materials, but not a uniform four-particle paradigm with identical meanings and positions in every variety. The strongest direct Harsin examples for `ör`, `=(e)r` and `ā` are now tied to the Harsini grammar's text/example references. The `(i)rā` ‘around’ analysis remains explicitly weak. This remains research evidence, not learner-ready standardized orthography.
+
+## 2026-12-08 — Comparative dialectology: Laki verbal particles vs Southern Kurdish preverbs
+
+### 1. Main dialectological claim
+
+Belelli (2022: 44) identifies the use of peculiar postverbal particles, alongside a related set of quasi-homonymous postpositions, as a feature that groups most Laki-Kermānshāhi varieties with Laki and distinguishes them from their closest neighbours: Southern Kurdish (SK), Gorani-Hawrami and Northern Lori. The author explicitly notes a partial exception: the Laki-Kermānshāhi variety of Sahne commonly uses SK-like preverbs.
+
+This is a distributional/dialectological claim, not a claim that the particles have no historical or semantic parallels elsewhere. The same article traces cognate spatial elements across Iranian languages, and notes that related forms can develop along different semantic paths.
+
+### 2. Correspondences documented by Belelli
+
+| Laki particle | Local meaning reported | Comparison in the majority of SK varieties | Caution |
+|---|---|---|---|
+| `=ör` | upward movement; extension to lifting, reaching a limit/goal and idiomatic meanings | `(h)al-` / `(h)at-` (transcription varies by source) | Not a one-to-one lexical equivalent; some combinations differ in meaning |
+| `=(e)r` | outward movement in the Harsini summary; broader article discusses context-sensitive spatial readings | `dar-` | Harsini also has preverbal `dir`, but Belelli says the suggested contrast is not supported by additional examples in her primary data |
+| `=(i)rā/=(a)rā` | usually downward or around in the Harsini grammar's summary | `dā-` | The proposed ‘around’ reading is weakly attested in Laki primary texts |
+| `=ā` | backward movement, repetition, return/change of state | `=aw(a), =awā, =ava, =ow` and variants | Aspectual and lexicalized readings have developed; Harsin also has one `=ow` example with `kird-` |
+
+The correspondences are explicitly presented for comparison with the common SK preverbs; they should not be turned into translation equations or taught as exact equivalents in all dialects.
+
+### 3. Evidence from a broader Laki–SK continuum
+
+Ahmadi, Azin, Belelli and Anastasopoulos (2023), in “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki,” describe a continuum within Laki-Kermānshāhi varieties: Laki-like features become more numerous moving from Sahne toward Harsin, while SK-like traits increase in the opposite direction. They identify Harsin as morphologically and lexically closest to Laki proper, and Sahne as closest to Southern Kurdish.
+
+Among the features they list as Laki-like in Harsini and other Laki-Kermānshāhi varieties are:
+- phonemic /v/ in `vitin` ‘say’, compared with SK `witin`;
+- phonemic /ð/ in `dōm` ‘tail’, compared with SK `dom/dim` variants;
+- second-person plural free pronoun `homa`;
+- discontinuous Indicative marker `=a ma-`, with Sahne noted as an exception having `a-` like some SK varieties;
+- use of postverbal particles such as `ōr` where common SK varieties use a preverb such as `hal-`;
+- different adpositional forms, e.g. Laki `va` ‘to, at’ vs SK `wa`, and Laki `wiž` reflexive vs SK `xwa` and variants.
+
+The same paper documents countervailing SK-like features in Laki-Kermānshāhi:
+- second-person verbal endings `-ī(t)/-ītin` differ from the Laki forms `-ī(n)/-īnān, -īnō(n)`;
+- third-person plural clitic `=yān` differs from Laki `=an, =ō(n)`;
+- Laki-Kermānshāhi varieties share with SK the absence of past-transitive agent-marking forms that characterize Laki proper and Central Kurdish.
+
+This reinforces the need to distinguish Laki proper from the transitional Laki-Kermānshāhi continuum instead of assuming that Harsini grammar represents every Laki dialect.
+
+### 4. Important distinction: verbal particles vs ordinary preverbs
+
+The comparative contrast is primarily about **placement and construction type**:
+- In the varieties described by Belelli, particles generally cliticize to the end of the conjugated verb; Aleshtar data also contain preverbal variants.
+- Common SK varieties more typically use preverbal elements such as `hal-`, `dar-` and `dā-`.
+- With the same lexical verb, a Laki postverbal particle and an SK-like preverb can yield different or only partially overlapping meanings. Belelli gives the contrast between `hiz girtin` ‘rise/wake up’ and `ōr girtin` ‘pick up/put aside’, and between `hiz dā(y)n` ‘pick up/collect’ and `ōr dā(y)n` ‘erect/set up a tent; draw water’.
+
+Thus the course should teach the particle as part of a verb-particle complex predicate, with meaning established from attested combinations, not as a free preposition or a mechanically interchangeable prefix.
+
+### 5. Teaching implications for the two Laki courses
+
+**Course 1 — introductory spelling/phonology:**
+- Do not teach dialectological particle distinctions as spelling rules.
+- Retain the source's Latin scholarly transcription in research notes.
+- Any eventual Avasin-script representation must be based on a separately approved sound-to-grapheme mapping and native-speaker review.
+
+**Course 2 — morphology and grammar:**
+- Include a unit on verbal particles and complex predicates.
+- Introduce the Laki vs Laki-Kermānshāhi vs SK continuum before presenting the four particles.
+- Label each example by dialect and source; distinguish Harsin, Kākāvandi, Aleshtar and Sahne.
+- Explain the broad correspondences with SK preverbs but avoid one-to-one translation claims.
+- Include a caution that the Sahne variety is a partial exception to the usual Laki-Kermānshāhi postverbal pattern.
+- Separate lexicalized combinations from transparent spatial uses and from aspectual uses.
+- Do not teach a universal particle paradigm until more dialect-specific field data are available.
+
+### 6. Sources checked
+
+- Belelli, Sara (2022), “Laki Verbal Particles,” pp. 43–66, especially pp. 44–47, 51–53, 59–60 and §3: https://dspace.unitus.it/server/api/core/bitstreams/e8569806-bf1c-46d6-b685-503ee26f1bd5/content
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.13.2.2, pp. 155–157: https://unora.unior.it/handle/11574/204065
+- Ahmadi, Sina, Zahra Azin, Sara Belelli and Antonios Anastasopoulos (2023), “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki,” *Proceedings of the Second Workshop on NLP Applications to Field Linguistics*, pp. 52–63, especially §2.2 and Table 1: https://aclanthology.org/2023.fieldmatters-1.pdf
+- Belelli, Sara (2024), “Laki Nominal Morphology in Historical and Comparative Perspective,” *Studia Iranica* 53(1), 7–37, DOI 10.2143/SI.53.1.3295459: https://doi.org/10.2143/SI.53.1.3295459 (useful broader comparative framework, not direct evidence for verbal-particle paradigms).
+
+### Research status after this addition
+
+The audit now records the particle system as a dialectological feature within a continuum, rather than a universal marker for every Laki variety. The strongest comparison is between Harsini/Laki-Kermānshāhi postverbal particles and common SK preverbs, with Sahne as a documented exception and Laki proper distinguished by other morphosyntactic features. This evidence supports course planning but does not yet validate a unified Avasin orthographic representation or a full dialect-wide learner paradigm.
