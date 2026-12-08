@@ -1965,3 +1965,21 @@ Sources checked:
 - Direct new corpus record URL (not accessible in this session): https://fd-repo.uni-bamberg.de/records/5ny05-56352
 
 Audit status: hub-vs-corpus DOI distinction verified; new corpus record manifest still inaccessible; no WAV/archive bytes downloaded and no audio analyzed.
+
+
+## 2026-12-07 — Structured metadata recheck of the Bamberg access hub
+
+The official Bamberg FIS page exposes a machine-readable JSON representation of its hub record. That JSON independently confirms:
+- the hub's own DOI is `10.48564/unibafd-83ck2-y1379`;
+- the hub record's lastModified field is `2026-06-26T09:18:01.116+00:00`;
+- the Laki Harsin entry describes seven recorded texts and repeats corpus DOI `10.48564/unibafd-5ny05-56352`;
+- the Zenodo destination is still explicitly shown as `TBA`;
+- the hub JSON contains no attached files (`"files": []`).
+
+This is structured metadata for the **hub**, not the corpus record itself. It therefore does not reveal the corpus's current file manifest, download URLs, version history or checksums. The page itself says not to cite the hub as the resource record. The JSON is useful for auditability and to distinguish the hub's metadata from the linked corpus metadata, but it does not resolve audio access.
+
+Official sources:
+- Hub page: https://extern.fis.uni-bamberg.de/en/entities/researchdata/a32bba66-44ea-4a4b-aaff-92e00d7b32c8/
+- Hub JSON: https://extern.fis.uni-bamberg.de/entities/researchdata/a32bba66-44ea-4a4b-aaff-92e00d7b32c8/item.json
+
+Audit status unchanged: no audio bytes obtained, no local checksum, no archive extraction, no playback and no acoustic analysis.
