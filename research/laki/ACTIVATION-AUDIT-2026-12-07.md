@@ -5038,3 +5038,102 @@ The book explicitly warns that the Past Subjunctive is sparsely attested in Hars
 ### Research status
 
 Clause coordination, complement clauses, relative clauses, adverbial clauses and conditional clauses are documented from Belelli's Harsini grammar. Some constructions are optional, paratactic or sparsely attested. A parallel full comparison with Češin and Kākāvandi remains to be established.
+
+
+## Research section 23 — Harsini word formation: derivation, reduplication and compounding
+
+### Scope and source
+
+Based on Belelli (2021), Chapter 4, §§4.1–4.3, pp.213–226. This chapter documents Harsini lexical formation, including category change, affixation, reduplication and compounding. The author stresses that although many suffixes occur, only a limited subset is productive. Compounding is described as the most productive mechanism of lexical innovation in Harsini. This is a description of Harsini, not a unified Laki word-formation rulebook.
+
+### 1. Derivation: suffixation
+
+**-ī** forms abstract or concrete nouns from nouns and adjectives: **döz** ‘thief’ → **dözī** ‘theft’; **ʕarus** ‘bride’ → **ʕarusī** ‘wedding’; **xwaš** ‘good, happy’ → **xwašī** ‘happiness’; **dirīž** ‘long’ → **dirīžī** ‘length’. It also forms activity nouns after occupation names (e.g. **kwilfatī** ‘housekeeping’) and relational adjectives from place/noun bases (e.g. **harsīnī** ‘pertaining to Harsin’). The relational-adjective use is described as highly productive.
+
+**-ī(n)** forms material or colour adjectives from nouns: **zař** ‘gold’ → **zařī** ‘golden’; **nama(d)** ‘felt’ → **nameyn** ‘felt-made’; **ču** ‘wood’ → **čuwī(n)** ‘wooden’. The nasal is not present in every form. Figurative extensions are possible, e.g. **saŋ** ‘stone’ → **sangīn** ‘made of stone; heavy’.
+
+**-in** forms adjectives from nouns, adjectives or adverbs: **bān** ‘top’ → **bānin** ‘upper’; **čirk** ‘dirt’ → **čirkin** ‘dirty’.
+
+**-a** forms concrete nouns from nouns, adjectives and numerals, and can form action nouns from verbal stems: **sifīd** ‘white’ → **sifīda xā** ‘egg white’; **č(ih)el** ‘forty’ → **čil(l)a** ‘period of forty days’; **xan-** ‘laugh (Present stem)’ → **xana** ‘laughter, smile’. It can follow **-īn** adjectives: **čuwīn** ‘wooden’ → **čuwīna** ‘wooden thing’; **nameyn** ‘felt-made’ → **nameyna** ‘felt-made thing’.
+
+Diminutive, hypocoristic and endearment suffixes include **-aɫa, -üla, -ik/-ka, -ak, -ča, -čik/-čka, -jik**. Examples: **büčik** ‘small’ → **büčkaɫa** ‘tiny’; **mama(d)** → **mamüla** (affectionate form of Mohammad); **qālī** ‘carpet’ → **qālīča** ‘small carpet/rug’. Crucially, some forms with these suffixes are lexicalized and no longer transparently diminutive: **činjik** ‘core/kernel’, **malüčik** ‘sparrow’, **tütik** ‘puppy’, **mamak** ‘breast’. The form should not be mechanically interpreted as “small X”.
+
+Other suffixes in the Harsini lexicon include:
+
+- **-gar, -čī**: occupation/agent nouns, e.g. **zařgar** ‘goldsmith’, **qāčāxčī** ‘smuggler’; some are of Turkic origin.
+- **-(a)vān**: reported by Fattah (2000), nearly unproductive; e.g. **gāvān** ‘cattle breeder’.
+- **-(i)ssān**: place nouns, e.g. **bīmārissān** ‘hospital’, **lakissān** ‘Lakestān’; also season names **zim(is)sān** ‘winter’, **tāw(is)sān** ‘summer’.
+- **-dā(n)**: container nouns, e.g. **āyldān** ‘womb’ from **āyl** ‘child’.
+- **-man**: possession of a quality, e.g. **döwɫaman** ‘rich’.
+- **-sān**: similarity, e.g. **ʕarusān** ‘doll’ (literally ‘bride-like’).
+- **-wāna, -wānik**: limited accessory/jewellery nouns, e.g. **kilkawāna** ‘ring’, **milwānik** ‘necklace’.
+- **-ar, -ān**: agent/action nouns from Present verbal stems, e.g. **-kar** ‘doer’, **-dar** ‘giver’, **-xwar** ‘eater’, **-gīrān** ‘taking’, **-banān** ‘application/blockage’.
+- **-ānī**: nouns from nouns, e.g. **lifānī** ‘twin’.
+- **-(y)atī**: a small number of nouns, e.g. **āzīyatī** ‘mourning’.
+- **-āna**: nouns and adjective-adverbs, e.g. **čaqāna** ‘finger snapping’.
+- **-akī**: adjectives/adverbs from nouns, adjectives or adverbs, e.g. **šöwakī** ‘at night’.
+
+Many other suffixes are rare, unproductive or part of borrowed words. The inventory above must not be presented as a set of equally productive rules.
+
+### 2. Derivation: prefixation
+
+Prefixation is less widespread than suffixation; the number of derivational prefixes is smaller, and derived words generally remain in the same lexical category as their base.
+
+- **hām-** indicates sharing a quality or property, often with a noun base: **sā** ‘shadow’ → **hāmsā** ‘neighbour’ (literally, one sharing the same shadow); **zāmā** ‘groom’ → **hāmzāmā** ‘brother-in-law’. A Persian-like variant **ham-** is also attested in some forms.
+- **nā-** expresses negation or the opposite quality: **xwaš** ‘good/happy’ → **nāxwaš** ‘sick’; **řāhat** ‘comfortable’ → **nāřāhat** ‘uncomfortable/upset’.
+- **lā-**, of Arabic origin, occurs in occasional lexicalized loans, e.g. **lāaqaɫ** ‘at least’; it is not a productive general negative prefix.
+- Prepositional elements **bī-** ‘without’ and **bā-** ‘with’ attach to nominal bases: **bīkār** ‘unemployed’, **bīčāra** ‘hopeless/miserable’, **bāxavar** ‘informed’, **bāhuš** ‘intelligent’. The analysis may overlap with compounding.
+
+### 3. Reduplication
+
+Reduplication forms mostly adjectives and adverbs, but also nouns. It commonly expresses repetition, distribution or intensity.
+
+- Simple juxtaposition: **tön** ‘quick’ → **töntön** ‘very quickly’; **zü/zī** ‘early’ → **zīzī** ‘very early’.
+- Echoic/onomatopoeic forms: **taktak** ‘knock’, **čiřčiř** ‘drip’, **wāpwāp** ‘bow-wow’, **qwitqwit** ‘cluck’, **myowmyow** ‘meow’. Echoic reduplication is described as very productive and a source of playful coinages.
+- Linking material: a vowel **-a-** or conjunction **=ö** may connect the repeated elements: **kiz** ‘burning sensation’ → **kizakiz** ‘continuous/intense burning’; **qwit** ‘cluck’ → **qwitöqāt** ‘continuous/intense clucking’. One form **düredür** ‘afar’ has **-e-**, but the source leaves its analysis uncertain.
+- Changed second element: the second member may show a changed vowel (often /ā/) or initial consonant (often /m/). These forms can express a generic plural sense ‘X and the like’, e.g. **taɫāmaɫā** ‘gold and the like’, **ʕaxdömaxd** ‘marriage contracts and the like’, **qāčāqömāčāq** ‘smuggling and the like’.
+- Distributive repeated expressions with clitic **=a**: **māɫa māɫ** ‘from house to house’, **viɫāta viɫāt** ‘from village to village’, **šara šar** ‘from town to town’, **yaka yak** ‘one by one’. A full **va** may occur between repeated forms in limited examples, e.g. **xana va xana** ‘from smile to smile’.
+
+### 4. Compounding
+
+Belelli identifies compounding as the most productive mechanism of lexical innovation in Harsini and divides compounds into **copulative** and **determinative** types.
+
+**4.1 Copulative compounds**
+
+Two elements (usually nouns or adjectives) are coordinated and both function as semantic heads. The elements are often synonymous or complementary; the resulting binomial can express a whole or totality.
+
+- Noun + noun: **žin** ‘wife’ + **šü** ‘husband’ → **žinšü** ‘married couple’; **das** ‘hand’ + **pā** ‘foot’ → **daspā** ‘hands and feet’; **šöw** ‘night’ + **so** ‘morning’ → **šöso** ‘next morning/tomorrow’.
+- Adjective + adjective: **tak** ‘single’ + **tanyā** ‘alone’ → **taktanyā** ‘all alone’; **kam** ‘little’ + **kwitī** ‘piecemeal’ → **kamkwitī** ‘partially’.
+- The elements may be linked by **=ö**; in some cases the linker is optional and variants occur without meaningful difference, e.g. **damřü ~ damöřü** ‘face’.
+- Prepositional elements may participate in a small number of compounds, e.g. **baraftāw** ‘sunflower’ (with **bar** ‘in front of/towards’ + **aftāw** ‘sun’).
+
+No copulative compounds with verbal stems, infinitives or participles are attested in the material described by Belelli.
+
+**4.2 Determinative compounds**
+
+These have a semantic head and a qualifier. Belelli distinguishes **dependent** and **descriptive** compounds.
+
+- **Dependent determinative compounds** express a case relation, often genitive-like, between the head (noun, adjective or verbal stem) and qualifier (noun, adjective or adverb). The qualifier may precede or follow the head; a linking vowel is rare. Many kinship and anatomical terms belong here. Examples: **šübirā** ‘brother-in-law’ (husband’s brother), **birāžin** ‘sister-in-law’ (brother’s wife), **bowažin** ‘stepmother’, **kafdas** ‘palm’, **mič das** ‘wrist’, **kwinā pit** ‘nostril’, **pišt čam** ‘eyelid’, **sarā** ‘spring/headwater’. Compounds with **gā(h)** ‘place’ and **xāna** ‘house’ as heads include **tafrīgā(h)** ‘place of leisure’ and **mirdašurxāna** ‘mortuary’.
+- Dependent compounds may combine a nominal element with a verbal element: **šīrxwar** ‘newborn/nursling’ (milk + ‘eater’), **fātakar** ‘person who celebrates a funeral’, **xanabanān** ‘henna ceremony’, **ziɫatirik** ‘fear/terror’ (literally ‘gallbladder explosion’). Kinship terms with the Past stem **zā-** ‘give birth’ include **hāɫuzā**, **mīmzā**, **birārzā**, **ditarzā**, **kwiřarzā**.
+- **Descriptive determinative compounds** have a head noun accompanied by an appositional noun or qualifying adjective. The qualifier can precede or follow, and compound marker **-a-** may or may not appear. Examples: **dasabirā** ‘half-brother/best friend’, **māŋašöw** ‘moonlight night’, **kaɫašer** ‘rooster’ (lion-head), **dā kaɫiŋ** ‘grandmother’, **bowa kaɫiŋ** ‘grandfather’, **pīramard** ‘old man’, **pīražin** ‘old woman’, **badbaxt** ‘poor/miserable’, **lampiř** ‘pregnant’ (full belly).
+
+### 5. Analytical cautions and course implications
+
+1. Distinguish derivation (affixation/category change), reduplication and compounding; they are separate word-formation mechanisms.
+2. Do not label every listed suffix productive. Belelli explicitly says only a limited number are productive; some are rare, lexicalized or borrowed.
+3. Teach **-ī** with its distinct nominal and relational-adjective functions; do not collapse them into one meaning.
+4. Distinguish **-ī(n)** material/colour adjectives from **-in** adjectives and from the various nominal **-a** formations.
+5. Diminutive-looking suffixes can be lexicalized without diminutive meaning; lexical items such as **tütik** must not be analyzed mechanically as ‘small puppy’ unless the source supports it.
+6. Prefixation is less widespread; **nā-**, **hām-**, **bī-**, **bā-** and borrowed **lā-** have different meanings and productivity.
+7. Reduplication expresses several semantic patterns: intensity, iteration, sound imitation, generic plurality and distribution. These must be taught as distinct functions.
+8. Compounding is the most productive mechanism in the Harsini description. Separate copulative compounds (two semantic heads) from determinative compounds (head + qualifier).
+9. In determinative compounds, word order can vary and the linking element is often absent; do not force a single fixed order.
+10. Examples and spellings are Belelli's scholarly transcription, not Avasin orthography. No all-Laki generalization is made.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Bamberg Studies in Kurdish Linguistics 2, Chapter 4, §§4.1–4.3, pp.213–226. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+
+### Research status
+
+Derivation, reduplication and both major compound types are documented in Belelli's Harsini grammar. The account explicitly distinguishes productive patterns from rare, lexicalized and borrowed formations. Comparative coverage for Češin and Kākāvandi remains incomplete; no unified Laki word-formation paradigm is claimed.
