@@ -1787,3 +1787,97 @@ A previous working note used [ɪ] as a shorthand for the book's `i`. That is not
 - Verified: Text 2 metadata; printed transcription; paragraph IDs and paragraph-start timestamps through [2:60]; Table 1 transcription-symbol mapping.
 - Not verified: ZIP internal filename corresponding to Text 2; WAV download; playback/listening; exact word onsets/offsets; acoustic formant or duration measurements; speaker-level acoustic claims.
 - Next: obtain the corpus ZIP or individual Text 2 WAV, identify the matching recording from the corpus manifest, listen to the relevant intervals, then annotate word boundaries and confidence. Do not treat paragraph timestamps as word boundaries.
+
+
+## Text 2 (Čuwīna) — complete transcript audit through [2:107], 2026-12-07
+
+### Paragraph-start anchors [2:61]–[2:107]
+
+Checked directly against Belelli (2021), Chapter 5, Text 2, printed pp.263–271. These are paragraph/annotation-unit start times, not word boundaries:
+
+| Unit | Start |
+|---|---:|
+| [2:61] | 04:50 |
+| [2:62] | 04:58 |
+| [2:63] | 05:06 |
+| [2:64] | 05:15 |
+| [2:65] | 05:22 |
+| [2:66] | 05:29 |
+| [2:67] | 05:46 |
+| [2:68] | 05:51 |
+| [2:69] | 05:58 |
+| [2:70] | 06:04 |
+| [2:71] | 06:07 |
+| [2:72] | 06:21 |
+| [2:73] | 06:30 |
+| [2:74] | 06:39 |
+| [2:75] | 06:44 |
+| [2:76] | 06:50 |
+| [2:77] | 06:58 |
+| [2:78] | 07:00 |
+| [2:79] | 07:08 |
+| [2:80] | no separate parenthetical start time visible in the printed extraction |
+| [2:81] | 07:24 |
+| [2:82] | 07:28 |
+| [2:83] | 07:33 |
+| [2:84] | 07:37 |
+| [2:85] | 07:46 |
+| [2:86] | 07:52 |
+| [2:87] | 07:58 |
+| [2:88] | 08:07 |
+| [2:89] | 08:13 |
+| [2:90] | 08:16 |
+| [2:91] | 08:24 |
+| [2:92] | 08:29 |
+| [2:93] | 08:36 |
+| [2:94] | 08:43 |
+| [2:95] | 08:51 |
+| [2:96] | 08:55 |
+| [2:97] | 09:00 |
+| [2:98] | 09:02 |
+| [2:99] | 09:05 |
+| [2:100] | 09:14 |
+| [2:101] | 09:22 |
+| [2:102] | 09:27 |
+| [2:103] | 09:30 |
+| [2:104] | 09:39 |
+| [2:105] | 09:46 |
+| [2:106] | 09:49 |
+| [2:107] | 10:00 |
+
+Source: Belelli 2021, Chapter 5, Text 2, printed pp.263–271, searchable full text:
+https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
+The author states that each annotation unit corresponds to a section of the audio file and gives the start time in minutes and seconds; segmentation is based mainly on semantic cues and speech pauses. This is still paragraph-level alignment, not word-level alignment.
+
+### Candidate tokens from the continuation (transcription-only)
+
+The following tokens are useful for a future listening pass. They are not yet confirmed against audio:
+
+- [2:61]: `nöw(i)tī`, `šīša ʕomrima`, `alʔān`, `movāzibat=yān=a`, `kas`
+- [2:62]–[2:63]: `wižim`, `nīšānī`, `šīša ʕomrim`, `hā`, `fāmīlīš`
+- [2:64]–[2:66]: `yawāšīž`, `kwilyāna`, `tüta`, `āsimān`, `āzāda`
+- [2:67]–[2:70]: `zargara`, `najjāra`, `lebāse`, `taɫā`
+- [2:71]–[2:76]: `čuwīna`, `jaʕba`, `āvi řavāna`, `pādišā`
+- [2:77]–[2:80]: `badbaxtim`, `ismim`, `čuwīnea`
+- [2:81]–[2:88]: `ʕarusīa`, `lebās`, `taɫāʔī`, `maqrib`, `mašriqa`
+- [2:89]–[2:96]: `sardār`, `angoštarīšī`, `birsāq`, `qašaŋ`
+- [2:97]–[2:103]: `bargašta`, `xwiš(h)āɫ`, `čuwīnīka`, `dögila`, `dasea`
+- [2:104]–[2:107]: `dāstān`, `taʕrīfa`, `atrāfīān`, `xwiš(h)āɫī`
+
+These forms should not be used as evidence for vowel contrasts without considering morphology, stress, coarticulation, possible Persian/Arabic loan origin, and the author's transcription notes. The author explicitly marks some passages as unclear/tentative (e.g. [2:64], [2:65], [2:71], [2:85], [2:90], [2:91], [2:96], [2:106]); exclude uncertain material from a clean phonetic sample unless independently resolved.
+
+### End of Text 2 and duration check
+
+The narrative concludes at [2:107], whose start time is 10:00. Table 15 gives Text 2 a duration of 10:11. This is consistent with the final paragraph beginning near the end of the recording; it does not provide a precise end boundary for the final words.
+
+### Evidence correction / scope
+
+- The earlier audit's candidate list through [2:60] is retained as transcription-derived, not audio-confirmed.
+- The printed transcript confirms paragraph anchors from [2:1] through [2:107] with one unmarked individual start time at [2:80] in the extracted text.
+- The source's Table 1 mapping remains the authority for interpreting its romanization: `ī` [i], `i` [ɘ], `e` [e], `a` [a], `ā` [ɑ], `o` [o], `ö` [ø], `u` [u], `ü` [y].
+- The source itself describes its transcription as provisional; some vowel coarticulation/coalescence is not analytically represented. Do not equate every printed vowel letter with a stable phonemic contrast or measured acoustic target.
+- No WAV has been downloaded or listened to in this session. No word-level timestamps, F1/F2 values, vowel durations, or acoustic measurements have been produced.
+
+### Next operational step
+
+Use the corpus access page and manifest to identify the WAV corresponding to Text 2, then listen around the paragraph anchors above. Only after matching the file should word onsets/offsets and acoustic measurements be added. If the archive's naming scheme cannot be resolved from its manifest, do not infer a filename from the story title.
