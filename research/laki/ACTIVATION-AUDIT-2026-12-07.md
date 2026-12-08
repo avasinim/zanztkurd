@@ -2093,3 +2093,37 @@ Sources:
 - 2024 publisher abstract and bibliographic record: https://poj.peeters-leuven.be/content.php?id=3295459&journal_code=SI&url=article
 
 Evidence limit: the 2023 paper was inspected through the open PDF text; the 2024 publisher abstract and record were checked, not the complete article text. No new audio retrieval, playback or acoustic analysis was performed.
+
+
+## 2026-12-07 — Source-verified Harsini noun-phrase module
+
+The open full text of Belelli (2021), Chapter 3, §3.1, was checked directly (printed pp. 71–88; PDF lines around 3735–4535). This supports a provisional sequence for the Harsini-specific part of Course 2.
+
+### Source-attested structural facts
+1. **Gender:** Harsini does not morphologically distinguish grammatical gender. Biological sex/gender can be expressed lexically, including lexical pairs and appositional nouns (§3.1.1, pp.71–72).
+2. **Unmarked nouns:** the bare form is formally singular but can receive definite/indefinite or generic plural interpretations from discourse context (§3.1.2, pp.73–74). Do not teach “bare noun = always singular definite.”
+3. **Definiteness:** stressed suffix `-a` marks a discourse-recoverable/known referent. After a noun ending in /ā/, the allomorph `-ka` is used. After /a/, the suffix can coalesce with the final vowel; the suffix is often omitted where context already identifies the referent. The author also reports a vocative use, and flags some uncertain edge cases (§3.1.3.1, pp.74–77).
+4. **Indefiniteness/singularity:** unstressed `-e` and `-ī` occur, with no fully established distribution rule in the available data. `-īk` (or `-k` after /ī/) is commonly used before further suffixing material, though the author notes variation and exceptions. The quasi-article `ye` ‘one/a’ can occur before a noun phrase, often alongside an indefinite suffix (§3.1.3.2, pp.77–80).
+5. **Plural:** stressed `-al` is the main plural suffix; allomorph `-l` occurs after /ā/ and /a/. A marginal `-el` occurs in limited corpus examples, especially with bound pronouns, but evidence is too small to formulate a reliable rule. Definite plural forms show interaction between plural and definite suffixes (§3.1.4, pp.80–83).
+6. **Ezāfe and compounding:** the contents identify Ezāfe `=i` (§3.1.5.1, p.83) and a separate compound marker `=a` (§3.1.5.2, pp.85–86). The compound marker links a head noun with an attributive modifier; it must not be conflated with definite suffix `-a` or the separate demonstrative particle `=a`.
+7. **Other NP particles:** relative particle `=ī` and demonstrative particle `=a` are treated separately (§3.1.6, pp.86–88).
+
+### Critical distinctions for teaching
+- Keep stress visible in the explanation: stressed definite `-á` versus unstressed indefinite suffixes.
+- Distinguish suffix boundaries (`-`) from enclitic boundaries (`=`) in the scholarly examples; the author explicitly explains this notation in the transcription/glossing notes.
+- Do not turn the author's tentative or low-frequency forms into categorical rules. In particular, the distribution of `-e/-ī`, `-īk`, `-el`, and the exceptional analyses around `-a` require a caution label.
+- Keep the transcription symbols and their IPA values exactly as the book defines them; do not silently normalize them into Avasin orthography.
+- Examples must retain their corpus/example IDs and dialect label Harsini; translations and any Avasin-script renderings must be separately marked as editorial adaptations.
+
+### Proposed lesson architecture (planning only; not learner-facing copy)
+- N1. Bare nouns, grammatical gender, and contextual number/definiteness.
+- N2. Definite suffix `-a/-ka`, stress, vowel interaction, and vocative use.
+- N3. Indefinite suffixes `-e/-ī/-īk` and quasi-article `ye`; documented variation and limits.
+- N4. Plural `-al/-l`, restricted `-el`, and definite plural formation.
+- N5. Ezāfe `=i` versus compound marker `=a`; structural contrast and examples.
+- N6. Relative `=ī` and demonstrative `=a`; avoid homograph conflation.
+- N7. Integrated noun-phrase reading using fully cited Harsini corpus examples.
+
+Source: Sara Belelli (2021), *The Laki variety of Harsin: Grammar, texts, lexicon*, Chapter 3 §3.1, printed pp.71–88, DOI 10.20378/irb-51703. Open full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+
+Evidence limit: this module is a source-based course outline, not approved learner-facing lessons. It covers Harsini only; it is not a universal Laki paradigm. No changes to course catalogs, production code, or main branch.
