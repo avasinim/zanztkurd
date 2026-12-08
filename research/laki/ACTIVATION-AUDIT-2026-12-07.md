@@ -1151,3 +1151,37 @@ Sources inspected:
 - Magiran journal issue record with Persian and English abstracts: https://www.magiran.com/volume/174441
 
 Audit status: abstract verified; full article unreviewed. This does not close the Kuhdasht phonology audit.
+
+
+## 2026-12-07 — Course 1 comparative source check: Nurabadi vowel system (Mirdehghan et al. 2015)
+
+Source: Mahinnaz Mirdehghan, Mohammad Nuri & Niloufar Hoseini Kargar (2015), “A Comparative Descriptive Analysis of Simple Vowels in Laki Nurabadi and Persian,” *Zabanshenakht* 5(10), pp.147–166. Magiran's issue record and abstract were recovered. Full article body and its vowel chart were not available in this pass; treat all following content as abstract-level only.
+
+### Confirmed from abstract
+- The variety under study is explicitly Nurabadi Laki, compared with standard written Persian; this is not Harsini or Kuhdasht data.
+- The study focuses on simple vowels/monophthongs and emphasizes the distinctive role of vowel length.
+- The authors report 16 contrastive simple-vowel units, grouped as:
+  - Back rounded: /u/, /:ɔ/, /ɔ/, /:ɑ/, /ɑ/.
+  - Front unrounded/spread: /i/, /:I/, /I/, /ε/, /a:/, /a/.
+  - Front rounded: /У/, /:ø/, /ø/.
+  - Central: /ә/, /ɜ/.
+- The abstract contrasts this 16-unit analysis with a six-vowel Persian system.
+
+### Comparison and caution
+- This result differs substantially from the nine-core-vowel Harsini account in Belelli (2021), and from the nine-simple-vowel plus six compound-vowel report for Kuhdasht in Geravand et al. (2021).
+- The difference must not be reduced to “one source is wrong”: the studies concern different Laki varieties, and their analytical criteria, acoustic evidence, treatment of length, and phonemic vs phonetic categories may differ.
+- The Nurabadi abstract describes 16 “distinctive” simple vowels and emphasizes length, but without the full article we cannot verify the minimal-pair evidence, speaker sample, exact transcription conventions, acoustic measurements, or whether every listed contrast is phonemic under the same criteria.
+- Do not use this abstract to create a definitive Nurabadi vowel chart or teach a 16-vowel paradigm. It is a high-priority source lead for the comparative phonology unit.
+
+### Editorial decision
+1. Register Nurabadi as a separate documented vowel system, not as an extension of Harsini or Kuhdasht.
+2. In Course 1, teach that published analyses report different inventories across varieties and methods; the correct academic approach is to identify variety, data and analytical criteria before stating a count.
+3. Recover and inspect pp.147–166, especially vowel chart, length contrasts and minimal-pair tables, before adapting any examples.
+4. Keep IPA and source notation unchanged in the research layer; any Avasin-script representation requires a separately justified grapheme-to-phoneme mapping.
+
+Sources inspected:
+- Magiran issue record and bilingual abstract: https://www.magiran.com/volume/107319
+- Magiran keyword index reproducing the article's title and abstract: https://www.magiran.com/keyword/101111/%D9%88%D8%A7%DA%A9%D9%87-%D9%87%D8%A7%DB%8C-%D8%B3%D8%A7%D8%AF%D9%87
+- ResearchGate author/publication listing: https://www.researchgate.net/profile/Mahinnaz-Mirdehghan-Farashah
+
+Audit status: abstract verified; full article unreviewed. This does not close the Nurabadi vowel audit.
