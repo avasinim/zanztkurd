@@ -36,11 +36,37 @@ For Harsini, Belelli (2021, §2.1.4, pp.53–54) reports geminated pronunciation
 
 Do not infer a dialect-wide gemination rule from spelling alone. Record speaker, locality, lexical item, morphological segmentation, speech rate and prosodic context. Test candidate minimal pairs with multiple speakers and compare consonant duration acoustically. Keep transcription conventions separate from Avasin orthography.
 
+## 66. Syllable-onset and coda constraints: Harsini and Kuhdasht
+
+Belelli (2021, §2.4, pp.60–63) describes Harsini syllable patterns including V, VC, VCC, CV, CVC and CVCC, with CV and CVC as the most frequent. More marked patterns are also attested: CCV (`pyā` ‘man’), CCVC (`xwor` ‘down’), CCVCC (`gwirg` ‘wolf’) and a rare CVCCC coda pattern (`deyšt` ‘outside’). The author notes that some apparent initial clusters can result from deletion of unstressed /i/ in rapid speech, and that medial consonant sequences are often divided across syllables.
+
+Geravand et al. (2021) describe Kuhdasht with the template C(C)V(C)(C). Their abstract states that onset and coda clusters do not exceed two consonants. In a two-consonant onset, the second member can only be /w/ or /y/. The abstract also states that /L, ŋ, r/ cannot occur as a single onset consonant in the described variety.
+
+### Comparison
+
+| Constraint | Harsini | Kuhdasht |
+|---|---|---|
+| Basic patterns | V, VC, VCC, CV, CVC, CVCC | C(C)V(C)(C) |
+| Common patterns | CV, CVC | Not specified in abstract |
+| Two-consonant onset | Attested, including semivowel sequences; some clusters may be derived | Second segment restricted to /w/ or /y/ |
+| Coda cluster | Two consonants common; rare three-consonant glide–continuant–stop sequence | Maximum two consonants reported |
+| Initial /L, ŋ, r/ | Not described by the same restriction in the cited Harsini summary | Reported as disallowed in simple onset position |
+
+The comparison is not a direct contradiction: the studies use different datasets and descriptions, and the abstract for Kuhdasht is less detailed than the Harsini monograph. The Harsini three-consonant coda `deyšt` is explicitly rare; Kuhdasht's stated maximum of two should be attributed to that study and variety only.
+
+### Teaching implications
+
+- Teach syllable templates as variety-specific generalizations.
+- Distinguish underlying clusters from surface clusters created by vowel deletion or morpheme boundaries.
+- Do not use a rare Harsini CVCCC form as a productive general pattern.
+- For Kuhdasht, retain the onset restriction /Cw, Cy/ as a published finding, but verify the full article and examples before turning it into a learner rule.
+- Do not infer that every Laki dialect shares the same maximum cluster size.
+
 ### Sources
 
-1. Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §§2.1–2.1.4, pp.39–54. DOI: https://doi.org/10.20378/irb-51703. https://unora.unior.it/handle/11574/204065
+1. Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §§2.1–2.4, pp.39–63. DOI: https://doi.org/10.20378/irb-51703. https://unora.unior.it/handle/11574/204065
 2. Geravand, Ramieh; Gholamhossein Karimi Doostan; Vahid Gholami; Omid Varzandeh (2021), “Phonological System Of Laki Dialect In Kouhdasht: A Survey,” *Journal of Iranian Dialects & Linguistics* 5(2), 295–314. https://www.magiran.com/paper/2292099/phonological-system-of-laki-dialect-in-kouhdasht-a-survey?lang=en
 
 ### Evidence status
 
-The Harsini claims are grounded in the full Belelli description. The Kuhdasht inventory count is reported by the article abstract; its full inventory classification and gemination status remain unverified. Do not interpret missing abstract information as a negative finding.
+Harsini syllable patterns and examples are supported by the full Belelli description. Kuhdasht constraints are supported by the published abstract; exact examples and the complete analysis should be checked against the full article before final course publication.
