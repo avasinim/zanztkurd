@@ -728,3 +728,42 @@ Repository main was read directly for:
 These files confirm that lesson numbers 34–40 are already used by the general Kurdish phonetics/phonology curriculum. They are not evidence of recovered Laki lessons 34–40. Preserve the existing repository curriculum and its numbering; do not overwrite, rename, or repurpose these paths for Laki. The earlier Course 2 sequence 35–40 in the Laki continuity notes is a separate numbering record and remains unresolved until original Laki chat/file evidence is recovered.
 
 No production files or course content were changed. This is an audit-only clarification.
+
+
+## 2026-12-07 — Full continuation checkpoint recovered; numbering conflict clarified, not resolved
+
+The Library file `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx` was retrieved and read in full (4 pages; Library ref `turn10file0`). This provides the clearest available record of the current lesson sequence 20–40 and explicit confidence/status notes.
+
+### Checkpoint lesson map
+- 20: Harsini adverbs (manner, time, place, quantity), Belelli 2021 §3.9, pp.126–128; examples require checking.
+- 21: discourse particles, especially `=īš`; source evidence needed.
+- 22: adpositions/prepositions and constructions, §3.11, pp.131–142; examples/translations need checking.
+- 23: conjunctions/coordination particles (`=ö`, `=īš`, `ham...ham`, `či...či`, `na...na`, `yā`); recorded as drafted.
+- 24: verbal system and present/past stems, §3.13 and §3.13.1; marked forms and irregular stems need checking.
+- 25: complex verbs, nominal component + light verb, §3.13.2.1; examples need checking.
+- 26: verbs with verbal particles, §3.13.2.2; meanings and positions need checking.
+- 27: modal prefixes `-ma` and `-bi`; recorded as drafted.
+- 28: negative prefixes `-ni` and `-na`; recorded as drafted.
+- 29: present and past person endings, §3.13.5, pp.159–161; compare source tables.
+- 30: Present Indicative, §3.13.6.1, pp.162–165; present in earlier record, omitted from current sequence before 32–33.
+- 31: Present Subjunctive, §3.13.6.2, pp.165–166; earlier record, not directly represented in current sequence.
+- 32: Imperative and Prohibitive, §3.13.6.3, pp.167–169; tables require detailed checking.
+- 33: Preterite, §3.13.7.1, pp.169–170; do not reuse old table without source check.
+- 34: Imperfect, §3.13.7.2, pp.170–172; analysis of `-ā-` in one example unclear.
+- 35: Past Subjunctive, §3.13.7.3, p.172 onward; source corpus evidence absent; source attribution includes Fattah (2000); table needs detailed review.
+- 36: Present Perfect, §3.13.8.1, pp.173–175; auxiliary table and analysis must be checked against primary source.
+- 37: Pluperfect, §3.13.8.2, pp.175–176; high risk of form error; not approved.
+- 38: Infinitive and Past Participle, §3.13.9, pp.176–177; suffixes/examples need checking.
+- 39: verbal-system summary, §3.13.10, p.178; summary, not new evidence table.
+- 40: Coordination, §3.14.1, pp.195–196; examples and section references need checking.
+
+### Explicit numbering conflict
+The 2026-11-28 closeout snapshot maps 35–40 to complement clauses, adverbial clauses, conditionals, word formation, conversion and compounds. The 2026-12-06 checkpoint maps 35–40 to the verbal sequence above. The checkpoint explicitly says these records conflict, neither should be deleted automatically, and lesson 41 must not be authored until the numbering is reconciled. It also notes lessons 73–77 from an earlier record contain verbal paradigms, strengthening the possibility that the recent 35–40 are progress labels rather than a final canonical course order. This does not resolve the conflict; it records the exact competing evidence.
+
+### Additional safeguards
+- Checkpoint says lessons 24–39 need line-by-line checking against Belelli 2021, especially Present Perfect and Pluperfect.
+- The 2026-11-28 snapshot says lessons 1–25 were preparatory research notes, not approved learner-facing lessons; lesson 26–34 and other earlier material must still be recovered/audited.
+- The checkpoint's progress table is a continuity record, not the full lesson texts. No new lesson content has been reconstructed from it.
+- Preserve source transcriptions; separate gloss, translation, analysis, variety, page/example and confidence. Keep Sorani research scaffolding separate from actual Laki learner prose.
+
+No production files were changed; audit-only addition.
