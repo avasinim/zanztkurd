@@ -1185,3 +1185,22 @@ Sources inspected:
 - ResearchGate author/publication listing: https://www.researchgate.net/profile/Mahinnaz-Mirdehghan-Farashah
 
 Audit status: abstract verified; full article unreviewed. This does not close the Nurabadi vowel audit.
+
+
+## 2026-12-07 — Recheck of Nurabadi vowel source record and access status
+
+A second retrieval pass located the same 2015 Nurabadi article through the publisher index (Magiran), Elmnet, Virascience, and the corresponding author's ResearchGate publication list. ResearchGate marks the item “Full-text available”, but opening its publication record through the available reader failed; no article PDF or full body was obtained. Magiran's issue index reproduces the abstract and bibliographic record (Zabanshenakht / Zabanshenakht, vol. 5, issue 10, 2015, pp.147–166); Elmnet and Virascience reproduce the same abstract, not the paper body.
+
+### Important transcription/interpretation caution
+- The published abstract classifies 16 contrastive “simple vowels” in Nurabadi and explicitly emphasizes phonemic vowel length. It groups them by back/front/central and rounded/unrounded quality.
+- The abstract's IPA-like text is inconsistently rendered across indexing sites: e.g. colon-length marks, capital/lowercase I, and the rounded front vowel symbol appear differently. This is likely partly a font/encoding extraction issue. Do not normalize these symbols or construct a definitive IPA chart from search-index text.
+- The abstract itself is not enough to determine whether each long/short pair is represented by length contrast, quality contrast, or a combined distinction in every item; the full paper's tables and examples are required.
+- ResearchGate's “full-text available” status is only a platform metadata flag, not proof that this audit retrieved or inspected the text.
+
+### Retrieval log
+- Magiran issue index (abstract and pages): https://www.magiran.com/volume/107319
+- Elmnet bibliographic/abstract mirror: https://elmnet.ir/doc/1539057-71163
+- Virascience abstract and citation record: https://www.virascience.com/en/article/68685/
+- ResearchGate author publication listing: https://www.researchgate.net/profile/Mahinnaz-Mirdehghan-Farashah
+
+Audit status remains: abstract cross-checked across multiple indexes; full text not obtained. No learner-facing chart or exercise authorized from this record alone.
