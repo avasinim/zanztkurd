@@ -1490,3 +1490,50 @@ The strongest teachable point from Tables 9–10 is not a particular Avasin spel
 Mirdehghan, Mahinnaz, Mohammad Nuri & Niloufar Hoseini Kargar. 2015. “A Comparative Descriptive Analysis of Simple Vowels in Laki Nurabadi and Persian.” *Zabanshenakht* 5(10):147–166. Author-uploaded full-text copy (ResearchGate): https://www.researchgate.net/publication/388728773_A_Comparative_descriptive_analysis_of_simple_vowels_in_Laki_Nurabadi_and_Persian. Relevant extracted text: Tables 7–10 and accompanying discussion in the full text.
 
 Audit status: Tables 3–10 text-inspected; exact IPA glyphs/glosses and independent page-image verification remain open. No Avasin vowel graphemes approved.
+
+
+## 2026-12-07 — Page-image audit of Nurabadi vowel system, Tables 7–29 and Appendix note
+
+The publicly available author-uploaded PDF was opened directly and page images were inspected for the abstract/inventory, Tables 7–10, later contrast tables, and the conclusion/appendix note. This supersedes the earlier weaker statement that only extracted text was available for Tables 7–10.
+
+### Directly checked from PDF page images
+
+- The abstract page (internal PDF page 0; journal printed page 163) visibly gives the four groups and 16 contrastive simple-vowel units. The grouped notation is:
+  - back rounded: /u, ɔː, ɔ, ɑː, ɑ/;
+  - front spread: /i, Iː, I, ɛ, aː, a/ (the abstract's exact glyph for the long high/front vowel should be preserved from the PDF; some text layers render it as capital I);
+  - front rounded: /y, øː, ø/;
+  - central: /ə, ɜ/.
+- Tables 7–8 are visibly present on the PDF page corresponding to journal p.171–172: Table 7 repeats the open-syllable four-way contrast set /sɔ, sø, sɛ, sɑ/; Table 8 gives a closed-syllable comparison among /ɑ, a, u/ with forms visually rendered as /qɑp/, /qap/, /qup/.
+- Tables 9–10 are visually verified on the same PDF page: /dɑː/ ‘mother’ versus /dɑ/ ‘gave’; /ʎɑːf/ ‘bedding/bed’ versus /ʎɑf/ ‘flood’. These support the paper's claim that duration can be contrastive.
+- Tables 11–14 are visible in the following pages and compare central vowels /ə/ and /ɜ/ with rounded/back and front vowels.
+- Tables 15–19 are visible on the pages corresponding to printed pp.174–175. Table 17 contrasts a short and long front vowel in /ʧɛn/ versus /ʧɛːn/ (glosses in Persian: ‘row/line’ and ‘going’); the precise vowel glyph differs between the abstract's chart and the body text extraction, so do not silently harmonize the transcription.
+- Tables 20–24 are visible on the pages corresponding to printed pp.176–177, including word-initial /a, ɛ, ɑ/ contrasts; final-vowel contrasts such as /da, dɑː, du, dū, dē, dø, di/; and /tal/ versus /taːl/ and /vaɾ/ versus /vaːɾ/ for length.
+- Tables 25–29 are visible on the pages corresponding to printed pp.178–179, including contrasts among /y, u, ø, ɛ, ɔ, ɑ/ and the long /øː/ contrasts. Table 29 includes /nør/ versus /nøːr/ and further contrasts with /nɛr/ and /naːr/.
+- The article conclusion restates the four groups and explicitly lists long vowels /ɔː, ɛː, øː, ɑː, aː/ as participating in the system's distinctive length contrasts. This list should be checked against the abstract and chart before creating a normalized phoneme table because the abstract/body use inconsistent or unstable symbols for one front-vowel length contrast.
+
+### Important appendix correction: no diphthongs claimed for Nurabadi
+
+The PDF's footnote 3 (printed p.182) explicitly states that the study finds **no compound vowels/diphthongs in the Nurabadi variety**. It discusses forms such as /əw/ (‘he’) as potentially analyzable as two separate phonemes, /ə/ plus consonantal /w/, rather than a diphthong. This is the authors' analysis for the Nurabadi data. Do not attribute Kuhdasht's abstract-level “six compound vowels” or Harsini's “diphthong-like sequences” to Nurabadi.
+
+### Internal source inconsistency and limits
+
+- The abstract, vowel chart, body discussion and conclusion are not perfectly consistent in the exact IPA glyph used for at least one front vowel/length pair. Text extraction further corrupts some glyphs. The 16-unit total and the four broad groups are clear, but a diplomatic transcription of every symbol needs a final specialist review against the original typography and preferably the authors.
+- Some tables reuse earlier word sets (notably Tables 5 and 7); do not count repeated forms as independent new minimal pairs.
+- The Persian glosses in the tables are legible in the page images, but any learner-facing Laki gloss/translation still needs separate native-speaker review. Do not infer a full semantic field from a single Persian gloss.
+- The study's method (printed p.166) says it uses library and field research and the linguistic knowledge of one author, a native Nurabadi speaker, in comparison with Standard Written Persian. It does not report a clear multi-speaker sample size or instrumental acoustic measurement protocol in the method section inspected.
+- Journal citation pagination is pp.147–166; the uploaded PDF's internal printed pagination is pp.163–182. Cite the journal pagination in the bibliography and identify table/section/page with the internal-PDF discrepancy noted.
+
+### Course decision
+
+1. Nurabadi evidence is now **page-image checked for the abstract and Tables 7–29**, including the major length contrasts. It is not merely abstract-level or text-extraction-only.
+2. Keep the 16 as contrastive vowel units in the authors' analysis, not 16 distinct vowel qualities.
+3. Keep the front long-vowel IPA notation flagged for editorial verification; do not normalize it into the Avasin alphabet.
+4. Record the authors' explicit no-diphthong analysis for Nurabadi, while keeping Kuhdasht's six “compound vowels” and Harsini's diphthong-like sequences as separate source-specific descriptions.
+5. The article provides no audio corpus or acoustic dataset in this paper that would let the course independently reproduce the vowel measurements. Do not claim that listening/acoustic validation has been completed.
+
+### Sources checked
+
+- Full-text author-uploaded PDF: https://www.researchgate.net/profile/Mahinnaz-Mirdehghan-Farashah/publication/388728773_A_Comparative_descriptive_analysis_of_simple_vowels_in_Laki_Nurabadi_and_Persian/links/67a3bbf9207c0c20fa79bfae/A-Comparative-descriptive-analysis-of-simple-vowels-in-Laki-Nurabadi-and-Persian.pdf
+- PDF page images inspected: abstract/inventory (internal p.0), Tables 7–10 (internal pp.8–9), Tables 11–29 (internal pp.9–16), conclusion and Appendix note (internal pp.16–18).
+
+Audit status: page-image checked abstract and Tables 7–29; Nurabadi's no-diphthong note verified; exact IPA inconsistency for a front vowel-length symbol remains flagged. No Avasin grapheme inventory approved.
