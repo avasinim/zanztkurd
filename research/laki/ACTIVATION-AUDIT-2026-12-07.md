@@ -261,3 +261,29 @@ Sources:
 ### New priority for Course 2 source review
 
 Before drafting a general lesson on ergativity/agreement, compare Taghipour 2024 dissertation chapters with Taghipour & Kahnemuyipour 2025 article and with dialect-specific descriptions (especially Mohammadirad 2020 and Belelli 2021). For external possession, read Mohammadirad 2024 in full and compare its dialect scope with the Harsini and Češin clitic evidence. Keep bibliographic confirmation, abstract-level evidence, and full-text verified evidence as separate confidence levels.
+
+
+## Correction and detailed extraction from Belelli (2022), pp. 43–60 — 2026-12-07
+
+### Correction to the previous audit entry
+
+The earlier audit paragraph incorrectly transcribed the second particle as `ər`. The primary text on p. 46 reads **`ēr`**. The four forms explicitly identified are `ör`, `ēr`, `(i)rā`, and `ā`. This correction supersedes the earlier spelling in this audit; do not propagate `ər` as Belelli's form. Preserve the author's diacritics in the source record.
+
+### Dialectological distinction that must remain visible
+
+Belelli (2022), p. 44 n.2, explicitly distinguishes “Laki proper” from Laki-Kermanshahi (L-Ker.) varieties: Laki proper has past-transitive agentive/alignment forms akin to Central Kurdish, while L-Ker. varieties show nominative-accusative alignment throughout their verbal system, as in Southern Kurdish. The article's examples deliberately identify individual varieties (Kākāvandi, Aleshtar, Harsin, Sarmāj-e Hosseinkhāni). Do not collapse these into one generic Laki paradigm. This also means a Course 2 unit on particles must mark each example's variety, not only call it “Laki.”
+
+### Four particles: source-supported semantic notes
+
+- **`ör`** (pp. 48–53): most productive in Kiyāni Kulivand's dictionary (nearly 100 verb combinations); prototypically ‘up’, but semantic range includes upward movement, away/aside, setting up a tent, drawing water, filling to a limit, telicity, and idiomatic shifts. Postverbal clitic placement is usual in the described materials; preverbal placement occurs notably in Aleshtar and may have dialectological significance. It can contrast with `hiz`; do not treat them as interchangeable.
+- **`ēr`** (pp. 53–57): broadly ‘down’, but also ‘in(to)/inside’ and, with certain verbs, ‘out(ward)’/extraction; the author calls this unusual double-face orientation. It is attested in Laki and occasionally L-Ker.; Harsin L-Ker. more often uses preverbal `dir` for ‘out’. Do not reduce it to one English gloss.
+- **`(i)rā`** (p. 58): scantily attested in textual corpora; dictionary examples suggest downward direction and abstract nuances such as abundance/firmness, but the article's single L-Ker. example for ‘around’ lacks corroborating primary examples. Confidence is low for broader semantic claims.
+- **`ā`** (pp. 58–60): typically ‘back/return’; can indicate repetition, reiteration, reciprocity, return to a prior state, and ‘become’ with ‘be’. It is more flexible in VP placement and can appear on a preceding predicative complement. A related Harsin L-Ker. form `=ow` is reported with ‘open’ in one construction.
+
+### Corpus and methodological caveats
+
+The article states on p. 46 that the core description relies on a small 2014 Kākāvandi oral corpus; it supplements that with Aleshtar texts (Lazard 1992), dictionary material (Kiyāni Kulivand 2011), and examples from Harsin and Sarmāj-e Hosseinkhāni. The author says the data remain fragmentary and sometimes contradictory, and calls for dedicated field research to check/revise provisional conclusions. The list is “at least” four particles, not an exhaustive inventory. On pp. 60–62, the author further treats etymology and grammaticalization as hypotheses requiring wider lexical documentation and field research.
+
+### Teaching decision
+
+This source supports a **comparative research-based lesson**, not a universal four-item memorization chart. If adapted for learners, separate (a) the four source forms and gloss ranges, (b) variety-specific attestations, (c) postverbal vs preverbal placement, and (d) uncertainty/under-attestation. Retain the source's Latin transcription as evidence; do not automatically respell these items in Avasin orthography. No invented examples or generalized paradigms are permitted.
