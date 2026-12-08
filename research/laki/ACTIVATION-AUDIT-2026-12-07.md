@@ -58,3 +58,22 @@ The Library contains `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx`. It r
 - The checkpoint states that the previous Closeout Pack v2 (2026-12-04) is retained byte-for-byte in the 2026-12-06 archive update.
 
 This checkpoint supersedes any assumption that lesson text 1–490 is already present in the repository. The archive is a continuity and preservation package, not proof that all lessons are complete or publication-ready.
+
+
+## Additional Library recovery — 2026-12-07
+
+The following source-control documents were located and read in the Library:
+
+- `Avasin_Laki_Research_Archive_v1.3.docx` — records appendix topics 77–160, the two-course outline, source boundaries, and a warning that the appendix table is a progress record rather than a complete copy of every original text. It explicitly says the full texts of appendices 77–160 were not all consolidated in that document.
+- `Avasin_Laki_Phonology_Addendum_v0.2.docx` — records a real disagreement in reported vowel inventories: Harsin (Belelli 2021) reports 9 vowel phonemes; Kuhdasht (Geravand et al. 2021) reports 9 simple vowels plus 6 diphthongs; an Oxford Handbook chapter reports 8 vowels. The addendum says the full source PDFs and audio still need inspection. These counts must remain source- and variety-labelled, not collapsed into a single universal Laki inventory.
+- `Avasin_Laki_Research_Log_v0.3.docx` — confirms the Harsin corpus metadata (seven texts recorded in Harsin in 2014) but explicitly records that the corpus PDF/audio had not yet been downloaded and aligned in that research pass. It also distinguishes verified bibliographic metadata from uncompleted source reading.
+- `Avasin_Laki_Appendices_382-387_Archive_v1.6.docx` — latest preserved correction for Harsini clitic/A-past analysis; keep Harsini and Kakavandi evidence separate.
+- `Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx` and `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx` — preserve the numbering conflict and the warning that much lesson work is Sorani-language research scaffolding rather than final Laki-language teaching text.
+
+### Recovery limitation
+
+Library search located the 2026-12-06 README naming `Avasin_Laki_Project_Archive_Update_2026-12-06.zip` and stating that it preserves `Avasin_Laki_Project_Closeout_Pack_v2_2026-12-04.zip` byte-for-byte, but the ZIP archive itself was not returned as a readable/searchable Library item in this recovery pass. Therefore its internal manifest and contents have **not** been independently inspected here. Do not claim the ZIP has been opened or integrity-checked.
+
+### Current inventory conclusion
+
+The recovered DOCX files are valuable research-control and continuity records, not the full original lesson archive. They do not authorize constructing missing lesson text from summaries. Before course activation, the remaining task is to recover the original lesson texts and appendices, then classify each item as verified / needs revision / incomplete evidence / research note only. The Laki site catalog must remain unactivated until this evidence inventory is adequate.
