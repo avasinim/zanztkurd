@@ -1733,3 +1733,57 @@ Sources:
 - Dataset-specific FD-Repo record, lines 11–30: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
 
 Audit status: Text 2 metadata and first 11 paragraph start times verified against book text; exact word boundaries, WAV filename mapping, audio download and listening remain pending.
+
+
+## Text 2 (Čuwīna) — continuation of transcript audit, 2026-12-07
+
+### Newly verified paragraph anchors [2:48]–[2:60]
+
+The full searchable text of Belelli (2021), Chapter 5, Text 2, was reopened and checked at printed pp.260–263. The following are paragraph-start timestamps, not word-level boundaries:
+
+| Unit | Start |
+|---|---:|
+| [2:48] | 03:34 |
+| [2:49] | 03:41 |
+| [2:50] | 03:46 |
+| [2:51] | 03:50 |
+| [2:52] | 03:54 |
+| [2:53] | 04:01 |
+| [2:54] | 04:06 |
+| [2:55] | 04:13 |
+| [2:56] | 04:24 |
+| [2:57] | 04:27 |
+| [2:58] | 04:32 |
+| [2:59] | 04:39 |
+| [2:60] | 04:43 |
+
+These values were checked against the text's parenthetical timestamps and paragraph identifiers. See Belelli 2021, printed pp.260–263, online full text:
+https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
+
+### Candidate lexical forms for later audio verification
+
+The following are transcription-based candidates from [2:48]–[2:60], not yet verified by listening to the WAV:
+
+- [2:48] `pišīe`, `kala`
+- [2:49] `duwāra`, `möwsetea`
+- [2:50] `nāzīlīnāzān`
+- [2:51] `duru`
+- [2:52] `xwiškilam`
+- [2:53] `č(ih)el`
+- [2:56] `ru(ž)`
+- [2:57] `šīša`
+- [2:58] `āxar`
+- [2:59] `hözča`
+- [2:60] `nīya`
+
+Use these only as candidate tokens; do not infer vowel phoneme status from orthographic symbols alone. The transcription table in Belelli's Table 1 maps `ī` to [i], `i` to [ɘ], `e` to [e], `a` to [a], `ā` to [ɑ], `o` to [o], `ö` to [ø], `u` to [u], and `ü` to [y]. The author explicitly describes the transcription as provisional and notes that further research is needed to settle issues. Therefore, preserve this mapping when citing the book, but label it as Belelli's Harsini transcription convention, not as an Avasin orthographic standard.
+
+### Correction to earlier candidate notes
+
+A previous working note used [ɪ] as a shorthand for the book's `i`. That is not the mapping in Belelli's Table 1. The book maps `i` to [ɘ]. Replace any such [ɪ] shorthand in this Text 2 audit with [ɘ] when referring to Belelli's convention. This correction is limited to the transcription key; it does not assert an acoustic realization independently measured from the recording.
+
+### Evidence boundary and remaining tasks
+
+- Verified: Text 2 metadata; printed transcription; paragraph IDs and paragraph-start timestamps through [2:60]; Table 1 transcription-symbol mapping.
+- Not verified: ZIP internal filename corresponding to Text 2; WAV download; playback/listening; exact word onsets/offsets; acoustic formant or duration measurements; speaker-level acoustic claims.
+- Next: obtain the corpus ZIP or individual Text 2 WAV, identify the matching recording from the corpus manifest, listen to the relevant intervals, then annotate word boundaries and confidence. Do not treat paragraph timestamps as word boundaries.
