@@ -1881,3 +1881,32 @@ The narrative concludes at [2:107], whose start time is 10:00. Table 15 gives Te
 ### Next operational step
 
 Use the corpus access page and manifest to identify the WAV corresponding to Text 2, then listen around the paragraph anchors above. Only after matching the file should word onsets/offsets and acoustic measurements be added. If the archive's naming scheme cannot be resolved from its manifest, do not infer a filename from the story title.
+
+
+## Corpus access migration check — 2026-12-07
+
+A fresh check of the University of Bamberg's former Multi-CAST resource location found an explicit migration notice: “THE BAMBERG LANGUAGE CORPORA HAVE MOVED!” The notice lists the Laki of Harsin corpus (Belelli 2021) under the new University of Bamberg DOI:
+
+- New access identifier: https://doi.org/10.48564/unibafd-5ny05-56352
+- The migration notice lists no Zenodo DOI yet (shown as TBA).
+- The same notice is served from the former Multi-CAST host and states that corpus resources have moved.
+
+The old dataset-specific record remains accessible:
+https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+It still lists:
+- `laki-harsin_all-texts.pdf` (1.4 MB; MD5 c24f6468370b2204cfe4fd5a48f1722b)
+- `laki-harsin_audio-files.zip` (514.0 MB; MD5 04e40f0909c669c787340b944cc41f5c)
+- `laki-harsin_corpus-overview.pdf` (132.2 kB; MD5 509d35231cc04a212007f17972550160)
+
+However, the old record's download endpoint and PDF preview did not yield file bytes in this session, and the new DOI destination was not retrievable through the available browser. Therefore:
+- The migration to the new DOI is confirmed by the University of Bamberg migration notice.
+- The new record's current file manifest, version, checksums and direct download links remain unverified.
+- Do not assume the old record is deleted or that its file payload has changed.
+- Do not claim that the 514 MB archive has been downloaded or inspected.
+
+Useful sources:
+- Old dataset-specific FD-Repo record and file manifest: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- Migration notice on the former Multi-CAST host: https://multicast.aspra.uni-bamberg.de/data/docs/corpora/translated-texts/jinghpaw/mc_jinghpaw_translated-texts.pdf
+- Bamberg corpus access hub (metadata-only; do not cite as a dataset record): https://fd-repo.uni-bamberg.de/records/gwpts-v7x40
+
+Next: resolve the new DOI from the migration notice, inspect its current manifest and identify whether Text 2's audio is supplied individually or only in the archive. Match it using the official overview/manifest, not an inferred filename.
