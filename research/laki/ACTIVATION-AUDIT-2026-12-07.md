@@ -948,3 +948,52 @@ Web evidence:
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=182 (Table 13 and Table 14; imperative/past endings)
 - https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=190 (Preterite paradigm and negative example)
 - https://unora.unior.it/handle/11574/204065 (official open-access record; Harsini scope)
+
+
+## 2026-12-07 — Paradigm transcription: Present Indicative and Present Subjunctive (lessons 30–31)
+
+Working transcription of Belelli (2021), §3.13.6.1–3.13.6.2, printed pp.162–166. Source text indexed at the publisher repository/accessible full text. Preserve long vowels, parentheses and stem labels; compare page images before final learner publication.
+
+### Present Indicative, §3.13.6.1, p.163
+Formation: `(=a) ma-` + Present stem + Table 12 endings. The source gives the following paradigm:
+
+| Person | sit (PRS `nīš-`) | do (PRS `ka-`) | give (PRS `de- > e-`) | come (PRS `ā(y)-`) | have (PRS `dir-`) |
+|---|---|---|---|---|---|
+| 1SG | `manīšim` | `makam` | `mem` | `mām` | `dirim` |
+| 2SG | `manīšī(t)` | `makey(t)` | `mey(t)` | `māy(t)` | `dirī(t)` |
+| 3SG | `manīše(t)/manīšī(t)` | `make(t)` | `me(t)` | `māy(t)` | `dirī(t)` |
+| 1PL | `manīšīm(in)` | `makeym(in)` | `meymin` | `māym(in)` | `dirīm(in)` |
+| 2PL | `manīšītin` | `makeytin` | `meytin` | `māytin` | `dirītin` |
+| 3PL | `manīšin` | `makan` | `men` | `mān` | `dirin` |
+
+- The modal prefix does not apply to the Present Indicative of `dāštin` ‘to have’; its Present stem is irregular `dir-` (historically > `*yir-`), with negative forms `nerim, nerī(t), nerī(t), nerīm(in), nerītin, nerin` formed with `na-` rather than the regular `ni-ma-` pattern.
+- The verb ‘to go’ is irregular in 3SG: `maču`; other persons follow the listed pattern `mačim, mačī(t), mačīm(in), mačītin, mačin`.
+- Complex verbs: verbal component conjugates regularly; `=a` normally attaches to nominal component, except when it ends in /a/ or /ā/; optional after other vowel-final nominal components. Postverbs normally follow personal endings.
+- Main uses: ongoing/habitual events, events occurring at speech time, and generic truths.
+
+### Present Subjunctive, §3.13.6.2, pp.165–166
+Formation: `bi-` + Present stem + Table 12 endings. Source paradigm:
+
+| Person | sit (PRS `nīš-`) | do (PRS `ka-`) | give (PRS `de- > e-`) | come (PRS `ā(y)-`) |
+|---|---|---|---|---|
+| 1SG | `binīšim` | `bikam` | `bem` | `bām` |
+| 2SG | `binīšī(t)` | `bikey(t)` | `bey(t)` | `bāy(t)` |
+| 3SG | `binīše(t)/binīšī(t)` | `bike(t)` | `be(t)` | `bāy(t)` |
+| 1PL | `binīšīm(in)` | `bikeym(in)` | `beym(in)` | `bāym(in)` |
+| 2PL | `binīšītin` | `bikeytin` | `beytin` | `bāytin` |
+| 3PL | `binīšin` | `bikan` | `ben` | `bān` |
+
+- Negative Subjunctive uses `na-` in place of `bi-`, e.g. `na-řas-e` ‘would not reach’ [1:132].
+- In complex verbs with nominal components, `bi-` on the verbal component is optional and often omitted.
+- The Subjunctive of ‘to have’ is irregular and uses Past stem + Past clitic copula; source notes this is indistinguishable from Pluperfect. Preserve this cross-reference; do not make a regular Present-stem paradigm for ‘have’.
+- Functional domain: dependent clauses of eventuality, potentiality, necessity, obligation, volition and doubt.
+
+### Pedagogical quality gate
+- Do not use the tables as an unlabelled “Laki universal” paradigm. These are Harsini forms.
+- Keep source transcription separate from Avasin orthographic adaptation. Do not transliterate long vowels or suffix boundaries into a new orthography until conversion rules have been reviewed.
+- Paradigms are now available as source-based working transcriptions; visual verification against original PDF table images remains outstanding.
+
+Web evidence:
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=184 (Present Indicative)
+- https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf#page=187 (Present Subjunctive)
+- https://unora.unior.it/handle/11574/204065 (official Harsini book record)
