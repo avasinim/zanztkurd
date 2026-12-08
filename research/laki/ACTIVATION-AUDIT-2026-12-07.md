@@ -3591,3 +3591,94 @@ Belelli, Sara (2020), “Una leggenda in laki da Darb-e Gonbad (Lorestān, Iran)
 ### Research status
 
 Kākāvandi is no longer an evidence gap for ezafe: the primary description directly records `=i`, exceptionally realized in careful speech, while juxtaposition is more common. The four-variety comparison is supported by direct descriptions but remains dialect-bounded; it does not establish a uniform rule for all Laki.
+
+## 2026-12-08 — Definiteness, demonstratives and number: separating three nominal systems
+
+### 1. Kuhdasht Laki: two types of definite DP
+
+Taghipour (2021), based on the Laki variety spoken in Kuhdasht city, distinguishes **anaphoric** and **deictic** definite noun phrases.
+
+- Anaphoric definiteness identifies a referent already familiar in the discourse or known to the speaker and hearer.
+- Deictic definiteness identifies a referent by pointing to it in the speech situation (for example, an entity physically present and visible).
+
+The author argues that the two types have different syntactic and prosodic behaviour. In the analysis, the double marking found in modified anaphoric definite DPs is not simply two interchangeable definite suffixes: the DP-final marker realizes D, while the DP-internal marker is analysed as a reflex of agreement between D and N. This is the author's formal syntactic account, not an uncontested description of every Laki dialect.
+
+### 2. Double definiteness is restricted, not universal
+
+In the Kuhdasht data:
+- A bare definite noun phrase has one DP-final definite marker.
+- A modified anaphoric definite DP can show a DP-internal marker on the noun and a DP-final marker on the last modifier.
+- With multiple modifiers, the DP-final marker occurs on the last modifier, not on every modifier.
+- The two markers have different stress and host-sensitivity properties.
+- The author argues that the double-marking pattern is restricted to anaphoric definite DPs; it is not the general pattern for all definite or demonstrative phrases.
+
+The paper explicitly warns against treating the Laki pattern as identical to Scandinavian double definiteness despite the surface similarity.
+
+### 3. Demonstratives in the Kuhdasht data
+
+Taghipour identifies two DP-initial demonstratives:
+- `i` ‘this’: deictic only in the analysis.
+- `a` ‘that’: can have a deictic or an anaphoric interpretation.
+
+The distinction is semantic and syntactic:
+- Deictic ‘that’ points to an entity in the immediate context; the DP-final marker is not stressed in the same way, and the DP-internal agreement marker is absent.
+- Anaphoric ‘that’ refers to an entity already familiar from prior discourse or shared knowledge; it patterns with anaphoric definite DPs and can show double marking.
+- ‘This’ is analysed as deictic only.
+
+Thus demonstrative identity alone is not enough to determine the structure; the intended reading matters.
+
+### 4. Number marking interacts with definiteness
+
+Taghipour reports that Laki has singular and plural; singular is unmarked. In modified indefinite DPs, the plural marker `-al` appears on the noun. In modified definite DPs of the anaphoric type, the plural marker appears phrase-finally on the last modifier. In demonstrative DPs, the position depends on the reading: deictic demonstratives pattern with indefinite DPs (plural on the noun), while anaphoric `a` ‘that’ patterns with anaphoric definite DPs (plural phrase-finally).
+
+This is a central morphosyntactic interaction, not merely a phonological alternation of a plural suffix.
+
+### 5. Češin: definite suffix -a, plural -ela, demonstrative particle =a
+
+Rasekh-Mahand (2024), §4.1, pp. 236–240, documents a related but distinct system in Češin:
+- Stressed suffix `-a` marks definite nouns/NPs whose referents are recoverable in discourse or identifiable to the hearer; generic nouns lack it.
+- Definite plural is `-ela`, analysed as plural `-al` plus definite `-a`; it is used with count nouns and not mass nouns.
+- A separate unstressed demonstrative particle `=a` attaches at the end of a noun or whole NP determined by a demonstrative adjective.
+- In complex NPs, the demonstrative particle occurs at the very end, after the dependent modifier.
+- The article's examples include `a boy=a` ‘that bride’, `i daftar=a` ‘this notebook’, and `a gol-el=a` ‘those flowers’.
+
+Crucial editorial distinction: the stressed definite suffix `-a` and the unstressed demonstrative particle `=a` are described in separate subsections and have different functions. Do not merge them into one morpheme because their written forms resemble one another.
+
+### 6. Harsini: keep Belelli's analysis separate
+
+Belelli (2021) documents Harsini definite and indefinite markers, demonstratives and an open-compound construction. Harsini also has a demonstrative-related `=a` construction and a separate compound linker `=a` discussed in the nominal chapter. Similar surface notation does not establish that the Harsini, Češin and Kuhdasht markers are all the same morpheme. Their position, stress, host, syntactic environment and interpretation must be compared separately.
+
+### 7. Comparative status matrix
+
+| Feature | Kuhdasht city (Taghipour 2021) | Češin (Rasekh-Mahand 2024) | Harsini (Belelli 2021) |
+|---|---|---|---|
+| Definite singular | `-a` in the article's analysis | stressed `-a` | definite markers described in §3.1 |
+| Definite plural | `-al` distribution depends on DP type; phrase-final in anaphoric modified DPs | `-ela` (< PL `-al` + DEF `-a`) | plural and definiteness described separately |
+| Demonstratives | `i` ‘this’; `a` ‘that’, deictic/anaphoric distinction | demonstrative adjective plus final `=a` particle | demonstrative system in §3.2 |
+| Double definiteness | restricted to anaphoric definite DPs in the author's analysis | not established by the cited chapter | do not infer Taghipour's analysis for Harsini |
+| Ezafe | no nominal ezafe in the variety described by Taghipour | no ezafe particle in the reported field data; juxtaposition | variable `=i`, juxtaposition dominant |
+| Plural location | noun in indefinite/deictic; phrase-final in anaphoric definite | suffix `-ela` on count nouns | separate Harsini pattern; compare directly before generalizing |
+
+### 8. Course implications
+
+**Course 1 — introductory writing/phonology**
+- Do not represent the various scholarly `-a`, `=a`, `-al` and `-ela` forms as one simple spelling rule.
+- Keep stress and clitic/suffix status visible in research documentation.
+- Avasin orthographic forms require a separate approved phoneme-to-grapheme mapping; the scholarly Latin notation is not itself an Avasin spelling standard.
+
+**Course 2 — morphology and grammar**
+- Separate nominal definiteness, demonstrative deixis, anaphoric reference, plural marking and ezafe into distinct but interacting topics.
+- Teach the Taghipour double-definiteness account as Kuhdasht-specific and explicitly attribute the formal analysis to the author.
+- Contrast the Češin stressed definite `-a` with its unstressed demonstrative particle `=a`.
+- Do not assume that Harsini or Kākāvandi has the same demonstrative and number system as Kuhdasht.
+- Add a dedicated lesson subsection on how plurality is realized in definite vs indefinite NPs, only after each variety's examples have been checked.
+
+### 9. Sources
+
+- Taghipour, Sahar (2021), “Definiteness in Laki: Its interaction with demonstratives and number,” *Canadian Journal of Linguistics* 66(4), 548–575, especially §§2, 5.3, 6 and 6.2. DOI: https://doi.org/10.1017/cnj.2021.32
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 236–240. DOI: https://doi.org/10.1515/9783111168852-007
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §§3.1–3.2, pp. 77–95. DOI: https://doi.org/10.20378/irb-51703
+
+### Research status and caution
+
+The nominal system cannot be reduced to a single suffix or a universal “Laki definite article” rule. Kuhdasht, Češin and Harsini sources describe overlapping but non-identical patterns. In particular, identical-looking `-a` and `=a` forms can have distinct grammatical functions. The current audit records the Kuhdasht analysis as a variety-specific proposal and the Češin forms as a separate field description; it does not transfer either system to all Laki varieties.
