@@ -321,3 +321,38 @@ Source: https://www.lingref.com/cpp/wccfl/38/paper3586.pdf (no DOI is assigned i
 - **Harsini-specific source material:** Belelli (2021) grammar and recovered appendices; Mohammadirad (2020) clitic analysis as recorded in v1.6. Keep these dialect labels explicit and do not conflate them with Kuhdasht.
 
 No production lesson or site catalog has been created by this source review.
+
+
+## Follow-up verification: Taghipour (2024) and Mohammadirad (2024) — 2026-12-07
+
+### Taghipour (2024) dissertation: abstract rechecked, full text still inaccessible
+
+The dissertation record and University of Toronto PhD alumni listing independently confirm Sahar Taghipour's 2024 PhD, *Case and Phi-agreement in Laki: Parametrizing split-ergativity in Kurdish*. The abstract record was reopened and checked directly. It describes five Kurdish dialects and an aspect-based analysis in which ergative alignment is associated with an anterior aspect head; it further proposes a non-thematic ErgP and explains deficient-object raising in Laki through a Clitic Cluster Restriction. It explicitly emphasizes dialect-specific parameters and variation.
+
+The linked handle `http://hdl.handle.net/1807/140070` was followed but the endpoint was inaccessible in this review environment. Therefore, no dissertation chapter, example table, or detailed argument has been verified. The 2024 dissertation remains **abstract-level evidence only**. Its aspect-based proposal should be compared with the stem-conditioned account in the 2021 Kuhdasht paper and the 2025 journal article, but no conclusion about theoretical revision or contradiction is justified until the dissertation's full text is read.
+
+Sources:
+- Abstract record: https://dissertation.com/abstract/2322421
+- University of Toronto PhD alumni listing: https://www.linguistics.utoronto.ca/graduate-programs/phd-alumni
+- Full-text handle (not accessible in this review): http://hdl.handle.net/1807/140070
+
+### Mohammadirad (2024): abstract and conference evidence, journal full text not yet retrieved
+
+The author's publications page confirms the article as Masoud Mohammadirad, “External possession constructions in Laki,” *Linguistic Discovery* 18(1), pp. 1–25 (2024). The abstract reports a Laki external-possession construction represented by a 3SG bound possessor on the verb, historically related to genitive/dative clitics. It states that this construction is restricted to third person, occurs regularly with stative predicates including copula constructions, and is especially accessible in the body domain; affectedness alone does not explain its distribution.
+
+A publicly indexed *Book of Abstracts* for the 5th International Conference on Kurdish Linguistics contains an earlier conference abstract by Mohammadirad, “External possession in Laki,” with interlinear examples. It illustrates the bound possessor with possessed nouns functioning as subject, direct object, and indirect object, and reports a strong tendency for external realization with copula subjects and complements. This is useful corroborating conference material, but it is not the 2024 journal article's full text and must not be substituted for it. The journal full text, full example inventory, source-speaker/dialect metadata, and exact analysis remain outstanding.
+
+Sources:
+- Author's publications page: https://masoudmohammadirad.github.io/publications.html
+- Author's paper listing: https://cambridge.academia.edu/MasoudMohammadirad/Papers
+- Conference book of abstracts, “External possession in Laki”: https://static.uni-graz.at/fileadmin/veranstaltungen/kurdishlinguistics2021/PDFs/ICKL-5_Book-of-Abstracts.pdf (conference abstract, not journal article)
+
+**Editorial status:** retain as an important candidate research unit on external possession and bound possessors, but do not yet draft a complete learner lesson from the abstract alone. Keep it separate from ordinary noun-phrase possession, direct-object clitics, and the Harsini-specific clitic description unless the article's own variety metadata supports comparison.
+
+### Updated source-confidence register
+
+- **Full text reviewed:** Taghipour & Kahnemuyipour (2021), Kuhdasht data; Belelli (2022), multi-variety verbal-particle study; Taghipour & Kahnemuyipour (2025), publisher full text.
+- **Abstract / conference-abstract evidence only:** Taghipour (2024) dissertation; Mohammadirad (2024) external-possession article. The conference abstract provides example material but is not the journal article.
+- **Harsini-specific descriptive base:** Belelli (2021) grammar and corpus; Mohammadirad (2020) clitic analysis as recorded in Appendix Archive v1.6. Do not conflate these data with Kuhdasht or with unspecified Laki data.
+
+No production lesson, catalog, or live mapping has been created by this follow-up review.
