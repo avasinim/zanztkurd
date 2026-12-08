@@ -2282,3 +2282,63 @@ Primary source: Sara Belelli (2021), *The Laki variety of Harsin: grammar, texts
 - Belelli (2021), §§3.3.1–3.3.2: https://unora.unior.it/handle/11574/204065
 - Mirdehghan & Moradkhani (2010), “Personal Pronouns in the Kakavandi Laki Dialect of Harsin”: https://doi.org/10.1080/00210862.2010.495569
 - Rasekh-Mahand, “The Laki of the Ahl-e Haqq community in Češin”: https://uplopen.com/chapters/5960
+
+
+## 2026-12-08 — Harsini verbal system: stem architecture and finite/non-finite forms
+
+Primary source: Sara Belelli (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.13, especially §§3.13.3–3.13.10, pp. 157–178. The description is specifically Harsini.
+
+### Two-stem architecture
+
+The Harsini verbal system is organized around a Present stem and a Past stem.
+
+- Present stem: Present Indicative, Present Subjunctive, Imperative and Prohibitive.
+- Past stem: Preterite (Simple Past), Imperfect, Past Subjunctive, Present Perfect, Pluperfect, Infinitive and Past Participle.
+- The system combines tense, mood and aspect with modal prefixes, negative prefixes and personal endings. Do not treat all these as interchangeable “tense suffixes”.
+
+### Source-attested examples in Belelli's summary (§3.13.10)
+
+For the verb ‘sell’:
+- Present Indicative 1SG: **mafirušim** ‘I sell’.
+- Present Subjunctive 1SG: **bifirušim** ‘I would sell’.
+- Imperative 2SG: **bifiruš** ‘Sell!’
+- Imperative 2PL: **bifirušin/bifirušan** ‘Sell!’
+- Preterite 1SG: **firutim** ‘I sold’.
+- Past Subjunctive 1SG: **bifirutām** ‘I would have sold’.
+- Imperfect 1SG: **mafirutim** ‘I was selling’.
+- Present Perfect 1SG: **firutima(s)** ‘I (have) sold’.
+- Pluperfect 1SG: **firutüm** ‘I had sold’.
+- Infinitive: **firutin** ‘to sell’.
+- Past Participle: **firute/firutī** ‘sold’.
+
+These are the author's Harsini forms and glosses. Preserve the source transcription in research records; any Avasin-script version is an editorial adaptation and must be identified as such.
+
+### Important limitations and distinctions
+
+- The source reports a low frequency of Past Participles in the available corpus; do not overstate their productivity from this sample.
+- The book distinguishes simple and complex verbs, modal and negative prefixes, personal endings, and compound verbal constructions. Course materials should keep these separate.
+- The two-stem summary is a useful Harsini teaching framework, not evidence that every Laki variety has identical paradigms.
+- Harsini should not be assigned the Kakavandi-style past-transitive A-clitic system. Rasekh-Mahand's comparative chapter notes that Harsini and related northern transitional varieties have lost tense-sensitive alignment in contrast to Kakavandi/Aleshtari patterns; the specific Harsini bound-pronoun inventory is documented separately by Belelli.
+- Separate studies of Laki split agreement and deficient pronouns use different dialect datasets and theoretical analyses. They are comparative research, not a replacement for the Harsini descriptive paradigm.
+
+### Suggested lesson sequence
+
+1. Verb stems: Present vs Past.
+2. Personal endings and person agreement.
+3. Present Indicative.
+4. Present Subjunctive.
+5. Imperative and Prohibitive.
+6. Preterite.
+7. Imperfect and Past Subjunctive.
+8. Present Perfect and Pluperfect.
+9. Infinitive and Past Participle.
+10. Simple vs complex verbs; modal and negative prefixes.
+11. Harsini vs Kakavandi alignment: a clearly separated comparative lesson.
+
+### Sources checked
+
+- Belelli (2021), §3.13: https://unora.unior.it/handle/11574/204065
+- Official open-access record and CC BY 4.0 licence: https://fis.uni-bamberg.de/handle/uniba/51703
+- Rasekh-Mahand, “The Laki of the Ahl-e Haqq community in Češin,” comparative discussion of Harsini and Kakavandi: https://uplopen.com/chapters/5960
+- Taghipour & Kahnemuyipour, “Agreement with Deficient Pronouns in Laki”: https://www.lingref.com/cpp/wccfl/38/paper3586.pdf
+- Mohammadirad (2020), *Laki Verbal Morphosyntax*: https://www.kurdipedia.org/files/books/2024/607385.PDF
