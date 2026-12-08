@@ -663,3 +663,53 @@ Before publishing any Laki source material, the rendering layer must introduce a
 ### Current decision
 
 **No production UI changes yet.** The blocker is not the South Ring selector (it exists); the blockers are the missing original lesson texts, the unresolved lesson numbering, the lack of approved Laki course manifests, and the need for a source-transcription preservation boundary. This audit is grounded in the current `main` file contents and Library search; it does not claim the files do not exist anywhere outside the searched Library results.
+
+
+## Archive recovery pass 2: Library folder and ZIP inventory — 2026-12-08
+
+A second recovery pass inspected the actual Library folder tree and the raw bytes of the latest archive ZIP, rather than relying only on ranked search snippets.
+
+### Folder inventory
+
+- `/Avasin Laki Research Archive/` contains only `Avasin_Laki_Research_Archive_v1.3.docx`.
+- `/Avasin/` contains the Laki Research and Laki Research Archive folders, with the Phonology Addendum v0.2, Research Appendix v0.1 and Research Log v0.3; no numbered original lesson sequence is present in that folder tree.
+- `/Avasin Standard/Laki Research/` contains the v1.4–v1.6 appendix archives, the 2026-12-06 continuation checkpoint, the 2026-11-28 closeout files and their ZIPs. Its nested checkpoint/closeout folders contain the same checkpoint and archive package files; no individual numbered lesson files were listed.
+- This is a bounded inventory of the inspected folders, not a claim that no lesson drafts exist elsewhere in all Library folders or earlier conversations.
+
+### Latest ZIP manifest inspection
+
+The raw `Avasin_Laki_Project_Archive_Update_2026-12-06.zip` was materialized and its ZIP directory was read successfully. It contains exactly 12 entries:
+
+1. `Avasin_Laki_Project_Closeout_Audit_v2_2026-12-04.docx`
+2. `Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx`
+3. `README_Avasin_Laki_Closeout_v2.txt`
+4. `Avasin_Laki_Research_Archive_v1.3.docx`
+5. `Avasin_Laki_Research_Archive_v1.0.docx`
+6. `Avasin_Laki_Research_Appendix_v0.1.docx`
+7. `Avasin_Laki_Research_Appendix_v1.2.docx`
+8. `Avasin_Laki_Phonology_Addendum_v0.2.docx`
+9. `Avasin_Laki_Research_Log_v0.3.docx`
+10. `Avasin_Laki_Appendices_382-387_Archive_v1.6.docx`
+11. `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx`
+12. `README_Avasin_Laki_Update_2026-12-06.txt`
+
+No original Course 1 lesson 1–34 text files or complete numbered lesson documents are included in this ZIP. This confirms the ZIP's manifest only; it is not a full integrity test of every embedded document's content.
+
+### Important recovered Lesson 1 planning note
+
+`Avasin_Laki_Research_Log_v0.3.docx` is now read in full. It includes a **plan**, not a finished learner lesson, titled “وانەی یەکەم: زمان، شێوەزار و شێوازی توێژینەوە” (language, dialect, and research method). Its proposed sections are:
+
+- Define language/dialect concepts using an explicitly identified general-linguistics source.
+- Introduce Harsini and locate Harsin using Belelli (2021), Part I.
+- Contrast Harsin and Kuhdasht data using separate locality-specific sources.
+- Explain corpus, transcription and sound files.
+- Have learners identify a source example and record its locality, page/file and data type.
+
+The same file explicitly says full PDF reading, audio/transcript alignment, and full reading of Moradi (2015) and Taghipour (2017) were not yet done in that research pass. The plan therefore cannot be treated as an approved finished lesson, nor as proof of the original Lesson 1 text. It also signals a curriculum decision to resolve: whether this research-method orientation is an introductory unit before orthography/phonology, or a separate orientation appendix. Do not silently substitute it for the user's agreed course scope.
+
+### Recovery decision
+
+- The latest ZIP is a continuity/research package, not a verbatim lesson archive.
+- The original Course 1 lesson sequence 1–34 remains unrecovered from the inspected Library folders and package.
+- The Research Log v0.3 Lesson 1 outline is preserved as a provisional planning note only.
+- No lesson has been reconstructed or renumbered, and no catalog or production code has been changed.
