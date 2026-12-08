@@ -1642,3 +1642,22 @@ The full text of Belelli (2021) is now searchable at an accessible author-hosted
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Table 15, p.227; §§1.5–1.6, pp.33–37; §5.1, pp.227–228. Accessible text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon. Relevant source lines in web extraction include the table synopsis, annotation/audio timestamp conventions, and explicit discussion of corpus limitations.
 
 Audit status: all seven text titles, speaker labels, reported sex/age, genre and duration transcribed from Table 15; corpus limitations and annotation-time linkage checked in the book text. Actual corpus audio remains not downloaded/listened to in this session.
+
+
+## 2026-12-07 — Bamberg corpus DOI cross-reference and current access hub
+
+A further source check found that the University of Bamberg's 2026 language/corpus hub lists the Harsin Laki corpus under DOI 10.48564/unibafd-5ny05-56352. The same hub explicitly says it is an access hub and should not itself be cited; it directs users to the resource DOI. The previously documented FD-Repo record remains accessible under DOI 10.48564/unibafd-53x0k-zxv69 and still exposes the actual files and their checksums/sizes.
+
+This should be recorded as a DOI/access-route cross-reference, not as evidence that the underlying corpus has been expanded or replaced:
+- Hub page, data as of 2026-12-04: lists “The Laki variety of Harsin (2021)” and DOI 10.48564/unibafd-5ny05-56352.
+- Existing dataset record: DOI 10.48564/unibafd-53x0k-zxv69, Published 2021, Version v1; seven Harsin texts; files listed as laki-harsin_all-texts.pdf (1.4 MB), laki-harsin_audio-files.zip (514.0 MB), and laki-harsin_corpus-overview.pdf (132.2 kB).
+- The old dataset record reports creation/modification on 2025-07-25. Its current file list and checksums remain visible.
+- Direct resolution of the 5ny05 DOI could not be independently inspected in this session. Therefore do not assume it is a new corpus version, nor assume the old file URLs are obsolete. Verify the destination before changing citation practice or download links.
+
+Preferred workflow: cite Belelli (2021) and the dataset-specific record that exposes the files; optionally include the hub as a discovery route, not as the primary dataset citation. Do not cite the hub record directly, in accordance with its own instruction.
+
+Sources checked:
+- Bamberg corpus hub, “Language and corpus resources of the Dept. of General Linguistics,” lines 54–62 and 85–90, data as of 2026-12-04: https://extern.fis.uni-bamberg.de/en/entities/researchdata/a32bba66-44ea-4a4b-aaff-92e00d7b32c8/
+- Dataset-specific FD-Repo record, DOI 10.48564/unibafd-53x0k-zxv69, lines 0–30 and 58–108: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+
+Audit status: DOI cross-reference documented; direct destination of the 5ny05 DOI not verified; no corpus files downloaded and no audio analyzed.
