@@ -5778,3 +5778,77 @@ The passive discussion is based on a limited set of Harsini verbal forms in the 
 ### Research status
 
 This section records the source's analytical separation of passive morphology from regular stem alternations. It deliberately does not supply a full passive paradigm or claim broad productivity where the present evidence does not justify it. A subsequent extraction should list each passive example individually, with its source page, base verb, stem form and attestation status.
+
+
+## 41. Harsini causative/transitivizing morphology and passive formation: verified paradigms
+
+### 1. Simple-verb causatives: a secondary conjugation
+
+Belelli (2021) §3.13.1.3, p.150, describes a secondary conjugation for simple-verb causatives. The causative Present stem is formed from the original Present stem by adding the formative **-in-**; the corresponding Past stem ends in **-ān-**. The resulting verbs conjugate regularly and are transitive.
+
+The source's illustrative pair is:
+- Non-causative: PST ***girdī-**, PRS **gird-**, ‘go round, search’.
+- Causative/transitivized: PST ***girdān-**, PRS **girdin-**, example **magirdine** [1:17], ‘bring around, turn’.
+
+The asterisks on the Past stems are retained from the source: these forms are reconstructed rather than directly attested in the cited primary data. The Present example forms are corpus-attested.
+
+### 2. Semantic caution: not every -in- form is strictly factitive
+
+Belelli explicitly cautions that not every verb with this so-called causative formation has a properly factitive meaning (‘make someone do/be X’). Many are simply transitive counterparts of intransitive verbs whose meaning is inherently passive or reflexive. The author therefore argues that **-n- is primarily a transitivizing formative**, even though the traditional label ‘causative’ is retained.
+
+This distinction is important for teaching: the morphology marks a valency change, but the exact semantic relation between the base and derived verb must be checked lexically.
+
+### 3. Productivity is constrained
+
+Not all verbs participate in this derivation. Valency-changing strategies operate between morphology and lexicon. In complex verbs, a change in valency can instead be conveyed by selecting a different light verb. The source does not license a rule that mechanically derives an -in- causative for every intransitive verb.
+
+### 4. Passive of simple transitive verbs
+
+The passive forms are scantily attested in the Harsini corpus, but Belelli identifies a secondary conjugation:
+- Passive Present stem: active Present stem + **-ir-**.
+- Corresponding passive Past stem: ends in **-yā-**.
+- Passive verbs otherwise conjugate regularly.
+
+The documented example is:
+- Active ‘cut’: PST **biřī-**, PRS ***biř-**; corpus example **möwřī** [1:102].
+- Passive ‘be cut’: PST **biřyā-**, PRS ***biřir-**; corpus example **böwřire** [1:90].
+
+The source explains that the underlying forms in parentheses/with asterisks reflect phonological processes (including onset changes) and reconstruction. The passive Present formant **-ir-** is specifically characteristic of the Laki-Kermanshahi dialect group; Fattah reports **-ya-** in many other Southern Kurdish varieties. Do not treat these as interchangeable pan-Laki variants.
+
+### 5. A proposed exceptional passive Past stem in -iryā-
+
+Fattah (2000:491ff.) proposes that a small number of basic verbs may include the passive formant **-ir-** in the Past stem as well, producing a Past stem in **-iryā-**. Belelli cannot confirm this generalization with additional primary data. One Harsini occurrence may fit the proposal:
+- Active ‘put, place’: PST **nyā-**, PRS **n-**, example **mane** [1:93].
+- Possible passive ‘be put, appear’: PST ***niryā-**, PRS **nir-**, example **manire** [4:30].
+
+This should be recorded as a tentative analysis, not a fully established productive rule.
+
+Fattah also reports occasional extension of passive Past **-iryā-** to verbs that otherwise have passive Past stems in **-yā-** in Laki-Kermanshahi and some Southern Kurdish varieties. Belelli states that the observation cannot be validated from the primary Harsini data.
+
+### 6. Passive of complex verbs is lexical, not morphological
+
+For complex verbs, the passive counterpart is not formed by mechanically attaching the simple-verb passive morphology. Instead, the language can select an appropriate light verb to express the passive or intransitive counterpart. This is a lexical strategy and must be documented as part of each complex verb's lexical entry.
+
+### 7. Recommended lexical database fields
+
+For each simple verb, record:
+1. Active Past stem.
+2. Active Present stem.
+3. Derived -in- Present stem, if attested.
+4. Corresponding -ān- Past stem, marking reconstructions.
+5. Passive Present stem in -ir-, if attested.
+6. Passive Past stem in -yā-, if attested.
+7. Corpus citation, page, text number and example number.
+8. Semantic note: strictly causative, transitivizing, passive, reflexive-like or uncertain.
+9. Dialect label and evidence status.
+
+For complex verbs, record the nominal/preverb/particle component and the selected light verb, including any attested intransitive or passive counterpart.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.13.1.3 “Causatives” and §3.13.1.4 “Passives”, pp.150–152; §3.13.2.1 “Verbs with nominal components”, p.153 onward. DOI: https://doi.org/10.20378/irb-51703. Official repository record: https://unora.unior.it/handle/11574/204065. Full PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+- Fattah (2000), pp.491–502, as discussed and critically evaluated by Belelli (2021). The cited extensions are secondary-source claims and are not all independently confirmed by the Harsini primary corpus.
+
+### Research status
+
+This section records the specific Harsini causative/transitivizing and passive patterns, including the limits of corpus evidence. The -in-/-ān- derivation is not an unrestricted factitive rule; passive -ir-/-yā- is sparsely attested; the exceptional -iryā- Past pattern remains tentative. These facts must remain dialect-tagged and must not be presented as a unified paradigm for all Laki.
