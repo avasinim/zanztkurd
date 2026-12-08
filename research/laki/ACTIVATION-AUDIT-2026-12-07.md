@@ -92,3 +92,35 @@ The Library also contains `Avasin_Laki_Lessons_73-77_Audit_Addendum_v0.1.docx`. 
 The addendum explicitly requires comparing the original lessons with source pages/tables and recording dialect, page, example number, gloss, and confidence. It does not replace the original lesson text and contains no newly invented Laki examples.
 
 **Implication for course recovery:** these lesson numbers are a separate audit trail and must not be confused with the unresolved 35–40 numbering conflict. Preserve both records until original lesson files/chat text establish the canonical sequence.
+
+
+## Newly recovered archive inventory — 2026-12-07
+
+### Appendices 330–406
+
+Located and read `Avasin_Laki_Appendices_330-406_Archive_v1.0.docx` (4 pages). This is a continuity/index archive: it explicitly states that it is **not** a verbatim copy of all lesson texts and that the full lesson texts must be recovered separately from earlier conversations. It indexes topics 330–406, including:
+
+- 330–341: Harsini prosody, morphophonology, syllables/phonotactics, phonemes/allophones, vowel system and sequences, stress and morphology.
+- 342–356: noun phrase, Ezafe, adjectives/comparison, pronouns, demonstratives/interrogatives/indefinites, numerals/classifiers, adverbs, discourse particles, adpositions and conjunctions.
+- 357–381: verbal stems and inflection, causative/passive, complex verbs, modal/negative prefixes, personal endings, tense/mood forms, copula/progressive/modality, coordination and subordination.
+- 382–406: relative/adverbial/conditional clauses, derivation, reduplication, compounding, morphology in texts, clitics, clitic placement/functions, reflexives, demonstratives, interrogatives and indefinites.
+
+The archive itself flags several controls: Harsini must not be generalized to all Laki; Belelli's transcription is research transcription, not the Avasin orthographic standard; the seven-text Harsin corpus is limited; several examples and paradigms need direct PDF/source checks; lessons 394 and 395–399 need further review; lesson 406 is only a draft and overlaps the older appendix 382 topic. The duplicate 406/382 record must be reconciled, not silently deleted or renumbered.
+
+### Appendices 382–387
+
+Located and read `Avasin_Laki_Appendices_382-387_Archive_v1.6.docx`. This is a substantive source-linked appendix archive for Harsini, including detailed work on adjective comparison, degree/quantity adverbs, and discourse particles (among other entries in the range). It cites Belelli (2021) with section/page references and preserves the earlier clitic/A-past correction. These appendices are research analyses with source transcriptions; they are not automatically finished learner lessons in Laki. Retain v1.6 unchanged as the latest preserved version.
+
+### Current recovered material classes
+
+1. **Continuity indexes / snapshots:** course plans and topic-number registers, including the 2026-11-28 snapshot and 330–406 archive.
+2. **Source-audit addenda:** lesson 73–77 audit and clitic/phonology research appendices.
+3. **Substantive source-linked research appendices:** notably 382–387 v1.6 and earlier numbered research appendices.
+4. **Original full lesson texts:** still not recovered as a complete, verified set. No basis yet to generate a complete production catalog or declare a lesson count.
+
+### Numbering and editorial controls
+
+- Preserve the distinct lesson progress registers (20–40, 35–40, 73–77, 330–406) as independent records until original lesson text establishes canonical numbering.
+- Resolve duplicate/overlapping topics such as 406 and 382 from original records before catalog assignment.
+- Do not infer that every indexed number is a complete lesson, or that appendices 382–387 represent the whole 382–387 lesson sequence.
+- No production catalog, course pages, or live mappings were changed during this recovery.
