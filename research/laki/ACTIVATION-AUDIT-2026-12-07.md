@@ -4236,3 +4236,76 @@ A systematic Laki-specific cluster study would need controlled examples with two
 ### Research status
 
 Harsini host diversity, allomorphy, clitic stacking and unresolved object-host /a/ are directly checked in Belelli. Kākāvandi VP-based placement, verbal grammaticalization of 3SG `=ē`, and the NP endoclitic example are directly checked in Mohammadirad. Češin functions and host types are directly described, but its full clitic placement restrictions remain a research gap. A universal Laki clitic-order rule is not established.
+
+
+## 2026-12-08 — Reflexive and reciprocal expressions: Harsini evidence and dialect limits
+
+### 1. Harsini reflexive form and person marking
+
+Belelli (2021), §3.3.2, pp. 100–103, documents the reflexive marker `wiž`. It is generally followed by a bound personal pronoun specifying person and number:
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1 | `wiž=im` | `wiž=mān` |
+| 2 | `wiž=it` | `wiž=tān` |
+| 3 | `wiž(=ī)` | `wiž=yān` |
+
+The personal clitic is optional only in 3SG in the paradigm described. This reflexive marker is distinct from the ordinary free personal pronouns and from the bound pronoun paradigm considered separately above.
+
+### 2. Coreference: the normal pattern and documented extensions
+
+The general rule in the Harsini description is that a reflexive is coreferential with the syntactic subject (or subjects) of its clause. Its functions include:
+- direct object of a transitive verb with reflexive interpretation;
+- complement of an adposition;
+- possessor in an annexation construction, with or without an overt linking particle.
+
+Examples in Belelli:
+- `lebās čuwīn-al var wiž=ī=a m-ār-e=r` — ‘she takes off the wooden clothes’ (Text 2:82): reflexive in an adpositional phrase.
+- `öw=š dāstān wiž=ī kwil taʕrīf=a ma-k-e` — ‘she, then, tells her whole story’ (Text 2:104): reflexive possessor in the noun phrase.
+- `bi-č-in ařā ābādī=a wiž=yān` — ‘to go back to their own village’ (Text 7:55): reflexive possessor linked by the compound marker `=a`.
+
+The author notes that in the two corpus cases with an overt linking morpheme, `=a` is used instead of the ezafe particle `=i`; the acceptability of ezafe in this construction requires checking against a larger dataset. This should not be turned into an exceptionless rule.
+
+### 3. Reflexives as emphatic subjects
+
+The corpus also contains counterexamples to the basic subject-coreference generalization: reflexive forms can themselves occur as subjects, with emphatic meaning. Example (124) has `wiž=yān=a` as the subject of ‘come back home’, translated ‘they themselves come back home’. The reflexive may also co-occur with a coreferential noun or independent pronoun, as in example (125), ‘you yourself do not know’.
+
+This is a distinct emphatic use. It should not be confused with ordinary reflexive object marking, nor used to claim that the coreference generalization is absent.
+
+### 4. Topic-oriented reference
+
+Belelli reports a tendency for `wiž` to extend beyond strict syntactic-subject coreference to reference associated with a discourse topic. Example (126) uses `wiž=im` in a phrase translated ‘my own weight’; example (127) contrasts ‘for me’ and ‘for yourself’. The source describes this as a marked tendency, not a fully generalized rule.
+
+### 5. Reciprocal meanings: two different strategies
+
+Two forms must be kept separate:
+
+1. Fattah (2000: 292), as cited by Belelli, records an invariant reciprocal pronoun `yaktir(ik)ī`. Belelli explicitly says that it is not attested in the Harsini corpus available for the 2021 grammar. It is therefore a reported form from an earlier source, not a verified productive form in Belelli's Harsini dataset.
+2. Belelli does attest a reciprocal use of the numeral `yak` ‘one’ in the Harsini textual and recorded conversational material. Example (128) describes Shirin and Farhad as two people who loved `yak` ‘one another’, with a following clause about not reaching one another. The reciprocal interpretation comes from the construction and context, not from treating `yak` as a dedicated invariant reciprocal pronoun.
+
+A second example (129) uses `yak=arā` in a repeated-action construction translated ‘again and again / one after another’; it should not automatically be classified as the same syntactic reciprocal construction as example (128).
+
+### 6. Dialect comparison and limits
+
+The source notes that other Southern Kurdish varieties may use `xwa/xo` as a reflexive form, while Gorani varieties in Zarda and Gawrajuyi have forms such as `wē` and `īštan`. These comparisons are useful for historical and areal context, but they are not evidence that these forms belong to Harsini Laki or to all Laki varieties.
+
+The checked Češin chapter documents personal clitics and their functions but does not, in the relevant section, establish a comparable full reflexive paradigm. No reflexive form for Češin should be supplied by analogy from Harsini without additional direct evidence. Likewise, the Kakavandi pronoun studies should be consulted independently before assigning `wiž` or another form to that variety.
+
+### 7. Course implications
+
+- Introduce `wiž` as the reflexive marker documented in Harsini, with the six person-number combinations above.
+- Teach subject coreference as the normal pattern, then separately introduce emphatic-subject and topic-oriented extensions as advanced observations.
+- Distinguish reflexive uses in object, adpositional and possessive positions.
+- Keep the reciprocal numeral construction with `yak` separate from the reported but unattested-in-this-corpus `yaktir(ik)ī`.
+- Do not teach Harsini `wiž` as a universal Laki reflexive form until parallel dialect-specific evidence is collected.
+- Preserve the source's Latin transcription in research notes; do not mechanically convert it into Avasin orthography without a documented phonological and orthographic mapping.
+
+### 8. Sources checked
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.3.2, pp. 100–103, Table 9 and examples (121)–(129). DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065. PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+- Fattah, Ismaïl Kamandâr (2000), as cited by Belelli (2021: 101–103), for the reported variant `vij` and invariant reciprocal `yaktir(ik)ī`. These forms are not independently re-evaluated here.
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” §4.1, pp. 240–243, consulted for the scope of its pronoun and clitic description. DOI: https://doi.org/10.1515/9783111168852-007.
+
+### Research status
+
+The Harsini `wiž` paradigm, its syntactic functions, emphatic-subject use, topic-oriented extension, and the reciprocal use of `yak` are directly documented in Belelli (2021). The invariant `yaktir(ik)ī` and variant `vij` are reported secondarily from Fattah (2000), not attested in the corpus described by Belelli. A comparable Češin or Kakavandi reflexive paradigm remains unverified in the sources checked for this section.
