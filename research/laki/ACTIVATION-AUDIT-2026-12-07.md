@@ -3191,3 +3191,72 @@ The paper does, however, refer to Belelli's observation of an “open compound c
 ### Research status after this addition
 
 The Harsini word-formation chapter has now been audited at the level of derivation, reduplication and compounding, and a separate Češin source has been checked for what it does—and does not—corroborate. The research record remains a source-linked audit, not a completed learner-facing Laki lesson or a validated unified Laki standard. A next useful block is to inspect the separate literature on Laki verbal particles and open/complex predicates, keeping it distinct from lexical word formation.
+
+## 2026-12-08 — Laki verbal particles: separate audit of complex predicates
+
+Primary source: Sara Belelli (2022), “Laki Verbal Particles,” in *Studies in Iranian Linguistics and Philology*, pp. 43–66. This article is a separate study of verbal particles and complex predicates; it should not be collapsed into Chapter 4 lexical word formation.
+
+### 1. Corpus and evidence limits
+
+Belelli states that the description is based primarily on a small corpus of Kākāvandi Laki oral materials collected in Lorestān and Kermānshāh in 2014. It is supplemented with Aleshtar materials from Lazard (1992), lexicographic entries (especially Kiyāni Kulivand 2011), and examples from Laki-Kermānshāhi varieties of Harsin and Sarmāje-Hosseinkhāni. The author explicitly says that the available data are fragmentary and sometimes contradictory, and that further dedicated fieldwork is needed.
+
+Accordingly, the four particles below are a documented frequent set in the varieties covered by this study, not a fully established universal inventory for every Laki-speaking community.
+
+### 2. Morphosyntactic behaviour
+
+The four particles identified are **ör, ēr, (i)rā and ā**. In Kākāvandi and Laki-Kermānshāhi data, they commonly attach as clitics to the end of a conjugated verb and are glossed `=PSTV`. Preverbal variants also occur, especially in the Aleshtar materials. Infinitives in lexicographic citation forms tend to show preverbal placement.
+
+The article distinguishes these verbal particles from formally similar bound postpositions. The postpositions do not normally occur independently; they combine with prepositions to form circumpositional constructions and attach to the end of a modified nominal. Formal similarity does not mean that the verbal and nominal functions are identical.
+
+### 3. Individual particles
+
+**ör — upward direction, extension and telicity**
+- Its prototypical spatial meaning is ‘up/upwards’, especially with motion verbs.
+- It can express upward movement, lifting or moving something aside, reaching a limit/goal, and in some combinations a telic or idiomatic meaning.
+- Example from Harsin: `ma-paṛ(-ē)=ör` in a sentence translated ‘This one jumps up, onto the woman’s neck.’
+- Example from Kākāvandi: `dā=y-ōr` in a context translated ‘We would set up/pitch a tent.’
+- The author notes that the spatial contribution can become weak or opaque in many complex predicates. Some combinations with light verbs such as ‘do’ have more idiomatic meanings.
+- Aleshtar examples show preverbal `ōwr`; this positional difference may have dialectological significance but requires further investigation.
+
+**ēr — downward, inward and outward readings**
+- Its basic value contrasts with `ör`: movement down from a higher place.
+- It also has inward/into and inside readings, depending on the verb and the container-like landmark.
+- With verbs expressing extraction, it can indicate movement outward from a container; some figurative extensions are also recorded.
+- Example from Kākāvandi: `m-āž-in=ī=ēr` ‘they throw it down/in.’
+- Example from Harsin: `ōwird-im=as=ēr` is used figuratively for ‘I cursed her father’ (literally analysed by the author as bringing him out).
+- The article notes that Harsin/Laki-Kermānshāhi can more often use a preverbal `dir` for ‘out’, so the distribution is not uniform.
+
+**(i)rā — limited attestation**
+- This particle has sparse attestation in the textual corpora, even though lexicographic lists report it with a broader set of verbs.
+- Lexicographic descriptions associate it with downward direction, abundance, firmness or force, but the article emphasizes that primary-text evidence is scarce.
+- One Harsin example from Fattah is `gird-im=ē=rā`, translated ‘I besieged/surrounded the house.’
+- The author mentions a possible ‘around’ reading in this example but explicitly notes the lack of further primary-data examples. Do not teach a broad productive ‘around’ rule from this single token.
+
+**ā — return and aspectual development**
+- Its basic spatial value is ‘back’, especially with a limited set of motion verbs.
+- Example from Harsin: `hāt-im=as=ā` ‘I have come back.’
+- It can also contribute repetition, reiteration, reciprocity or return to a previous state.
+- With ‘be’, it can express becoming or returning to a state: a Kākāvandi example is translated ‘He came back to life.’
+- In one Harsin complex with `kird` ‘do’, the particle contributes the meaning ‘open’ (e.g. `dar qār kird=ow`, ‘he opened the entrance of the cave’). This is a lexicalized/semantically specialized combination, not a general translation rule for the particle.
+- Belelli regards `ā` as the most advanced in grammaticalization among the four particles, with a stronger aspectual function and more flexible placement in the verb phrase.
+
+### 4. Editorial distinctions for the Laki courses
+
+1. Teach verbal particles as a distinct topic in the morphology/grammar course, not as ordinary derivational suffixes.
+2. Keep the four forms' source-specific spellings and attachment positions intact in research records.
+3. Distinguish the verbal-particle complex predicate from noun/adjective compounds and from nominal-plus-light-verb complex predicates.
+4. Label each example by variety and source: Kākāvandi, Aleshtar, Harsin/Laki-Kermānshāhi, or Sarmāje-Hosseinkhāni.
+5. Mark `(i)rā` as low-confidence/low-attestation in corpus data; do not generate exercises implying a complete productive paradigm.
+6. Do not infer that every postverbal particle has one fixed English equivalent. Spatial meaning, aspectual extension and lexicalized meaning depend on the verb and context.
+7. Do not assume that postverbal placement is universal: Aleshtar sources include preverbal examples.
+8. Preserve the distinction between verbal particles and formally similar bound postpositions used in circumpositions.
+
+### Sources checked
+
+- Belelli, Sara (2022), “Laki Verbal Particles,” in *Studi di Linguistica e Filologia Iranica / Studies in Iranian Linguistics and Philology*, pp. 43–66. PDF: https://dspace.unitus.it/server/api/core/bitstreams/e8569806-bf1c-46d6-b685-503ee26f1bd5/content
+- Belelli (2021), *The Laki variety of Harsin*, especially §3.13 and the Harsin examples cited in the 2022 article: https://unora.unior.it/handle/11574/204065
+- Kiyāni Kulivand (2011), cited by Belelli (2022) for lexical combinations of particles and verbs; the lexicon should be consulted directly before treating its lists as attested conversational usage.
+
+### Research status after this addition
+
+The audit now separates three related but non-identical domains: (a) lexical derivation/reduplication/compounding in Belelli (2021), Chapter 4; (b) complex predicates involving verbal particles and light verbs; and (c) nominal compounds and bound postpositions. The verbal-particle article itself warns that its corpus evidence is fragmentary. A next research step is to cross-check the 2022 article's four-particle analysis against the original Harsin and Kākāvandi source passages and then compare it with the relevant Laki-Kermānshāhi dialect descriptions, without treating dictionary lists as equivalent to corpus evidence.
