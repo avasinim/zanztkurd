@@ -2161,3 +2161,34 @@ The open full text of Belelli (2021), Chapter 3 §3.2 and §3.2.1, printed pp.89
 Sara Belelli (2021), *The Laki variety of Harsin: Grammar, texts, lexicon*, §3.2–3.2.1, printed pp.89–93, DOI 10.20378/irb-51703. Open full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
 
 This is evidence for Harsini, not a pan-Laki rule set. The author notes the scarcity of superlative examples; do not fabricate additional examples or generalize the Harsini morphology to Laki proper, Nurabadi, Kuhdasht, or other varieties. Keep source transcription, morpheme glossing, and Avasin orthographic adaptation visibly separate. No audio was downloaded or listened to; no acoustic analysis was performed.
+
+
+## 2026-12-07 — Harsini plural morphology and numeral agreement
+
+Primary source: Sara Belelli (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Chapter 3, §§3.1.4 and 3.8, pp. 80–82 and the numeral discussion around p. 122. The work documents Harsini specifically; do not generalize its patterns to every Laki variety.
+
+### Plural marking in Harsini
+
+- The regular plural suffix is stressed **-al**; its allomorph is **-l** after stems ending in /ā/ and /a/. Examples in the source: *āyl-al* ‘children’ and *čirāwā-l* ‘horses’.
+- A marginal **-el** variant occurs in Texts 2 and 4, apparently only with bound pronouns in the available data. Belelli explicitly says the evidence is too limited to establish its distribution.
+- Definite plurals combine the plural suffix with definite **-a**; because the definite suffix attracts stress, the plural vowel /a/ is reduced, yielding a form such as *āyl-il-á*.
+- The plural marker may surface on the noun or, in some modified definite noun phrases, on the final modifier. The book notes conflicting evidence about its distribution; teach this as a phrase-level pattern with carefully sourced examples, not as an unconditional rule.
+- Persian/Arabic plural endings such as **-ān, -āt, -jāt, -hā** are attested in limited lexical or semantic environments. Do not present them as the productive native Harsini plural marker.
+
+### Numerals and counted nouns
+
+Belelli's numeral discussion reports that cardinal numerals precede the counted noun and the counted noun normally remains singular: *haštād ruž* ‘eighty days’, *čihel šöw* ‘forty nights’, *haf(t) kwinā* ‘seven holes’. A classifier/enumerative word may intervene. Approximation can be expressed with **ye** before a numeral phrase, with successive numerals (e.g. ‘two or three’), and distributive expressions can repeat the numeral with **=a**. The numeral ‘two’ can also take Persian-like **-ān** with a partitive sense. Keep these constructions distinct from noun plural suffixation.
+
+### Editorial and teaching decisions
+
+1. Label all these rules **Harsini (Harsin)** and cite Belelli (2021), §§3.1.4 and 3.8.
+2. Keep the productive Harsini plural **-al/-l** separate from marginal **-el** and borrowed/lexical plural endings.
+3. Teach numeral + singular noun as a separate construction; do not mechanically add the plural suffix after a cardinal numeral.
+4. Preserve source transcription and glosses in research notes. Any Avasin-script rendering must be marked as editorial normalization, not as the source's orthography.
+5. The evidence supports a draft lesson architecture only; it does not yet authorize a pan-Laki learner rule.
+
+### Sources checked
+
+- Belelli (2021), open full text: https://unora.unior.it/handle/11574/204065
+- Harsin corpus metadata: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- Taghipour (2021), *Definiteness in Laki: Its interaction with demonstratives and number*, Cambridge Journal of Linguistics. This is separate comparative evidence and must not be conflated with Harsini: https://www.cambridge.org/core/journals/canadian-journal-of-linguistics-revue-canadienne-de-linguistique/article/definiteness-in-laki-its-interaction-with-demonstratives-and-number/3078DAA7002580658D038BA0AC860105
