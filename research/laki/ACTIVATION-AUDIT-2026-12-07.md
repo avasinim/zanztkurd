@@ -77,3 +77,18 @@ Library search located the 2026-12-06 README naming `Avasin_Laki_Project_Archive
 ### Current inventory conclusion
 
 The recovered DOCX files are valuable research-control and continuity records, not the full original lesson archive. They do not authorize constructing missing lesson text from summaries. Before course activation, the remaining task is to recover the original lesson texts and appendices, then classify each item as verified / needs revision / incomplete evidence / research note only. The Laki site catalog must remain unactivated until this evidence inventory is adequate.
+
+
+## Lesson-level evidence recovered — Lessons 73–77
+
+The Library also contains `Avasin_Laki_Lessons_73-77_Audit_Addendum_v0.1.docx`. It is a source-audit note, not the original lesson texts. It records the following Harsini-specific checks against Belelli (2021), especially §§3.13.1–3.13.10, pp. 144–178:
+
+- **73 — Verb stems:** present and past stems are distinct; present stems are not generally predictable from the past stem. Starred/unattested forms must not be presented as verified.
+- **74 — Present indicative and preterite:** preserve the difference between present and past stems and their personal endings; the Harsini present can also express future meaning. Do not mix the third-person singular zero ending in the preterite with present endings.
+- **75 — Imperfect:** the recorded `ma-` construction is described as a feature of Kermanshah Laki dialects in the source; do not generalize it to all Laki or Kurdish.
+- **76 — Present subjunctive, imperative and prohibitive:** preserve the distinction between `bi-` and `na-` constructions and the person restrictions; irregular verbs such as ‘be/have’ need separate treatment.
+- **77 — Past subjunctive:** the source evidence is explicitly provisional and limited, particularly for counterfactual conditions. Do not publish a complete paradigm or universal rule from this note.
+
+The addendum explicitly requires comparing the original lessons with source pages/tables and recording dialect, page, example number, gloss, and confidence. It does not replace the original lesson text and contains no newly invented Laki examples.
+
+**Implication for course recovery:** these lesson numbers are a separate audit trail and must not be confused with the unresolved 35–40 numbering conflict. Preserve both records until original lesson files/chat text establish the canonical sequence.
