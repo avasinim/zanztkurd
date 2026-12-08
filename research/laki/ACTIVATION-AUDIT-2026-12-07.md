@@ -713,3 +713,18 @@ The same file explicitly says full PDF reading, audio/transcript alignment, and 
 - The original Course 1 lesson sequence 1–34 remains unrecovered from the inspected Library folders and package.
 - The Research Log v0.3 Lesson 1 outline is preserved as a provisional planning note only.
 - No lesson has been reconstructed or renumbered, and no catalog or production code has been changed.
+
+
+## 2026-12-07 — Recovery check: lesson 17–40 repository snapshot is not the Laki course
+
+A Library search surfaced `Pasted text(3).txt`, a PowerShell audit transcript containing a `lessons/index.json` catalog with course id `phonetics-phonology-kurdik`, title `فۆنێتیک و فۆنۆلۆجی کوردیک`, author `سابیر ژاکاو`, and language `ckb`. Its listed lessons 17–40 belong to the general Kurdish phonetics/phonology course, not to the two planned Laki courses. This is a useful recovery lead for resolving a numbering collision, but it must not be imported into the Laki catalog.
+
+Repository main was read directly for:
+- `lessons/section-07/lesson-017.md` (writing systems; explicitly discusses Kurdish writing, not Laki-specific orthography)
+- `lessons/section-07/lesson-032.md` (syllable structure)
+- `lessons/section-10/lesson-034.md` (historical phonetics/phonology)
+- `lessons/section-10/lesson-035.md` (vowels)
+
+These files confirm that lesson numbers 34–40 are already used by the general Kurdish phonetics/phonology curriculum. They are not evidence of recovered Laki lessons 34–40. Preserve the existing repository curriculum and its numbering; do not overwrite, rename, or repurpose these paths for Laki. The earlier Course 2 sequence 35–40 in the Laki continuity notes is a separate numbering record and remains unresolved until original Laki chat/file evidence is recovered.
+
+No production files or course content were changed. This is an audit-only clarification.
