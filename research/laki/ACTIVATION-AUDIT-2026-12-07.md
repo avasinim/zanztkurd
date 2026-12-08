@@ -575,3 +575,20 @@ The full text of Belelli (2021), Chapter 5 and Chapter 6, was inspected through 
 - The searchable book full text also exposes Chapter 5 narrative metadata and Chapter 6 glossed examples; cite Belelli (2021), Chapter 5 pp.227–374 and Chapter 6 pp.343–374, with exact page references for each eventual example.
 
 No production catalog, lesson content, or main-branch file was changed.
+
+
+### Small source-example matrix from Chapter 6 (not yet audio-verified)
+
+These examples were inspected in the full-text rendering of Belelli (2021), Chapter 6, printed pp.343–355. They are retained here as source-layer evidence only; they are not yet approved Avasin learner examples.
+
+| Text ID / source form | Source segmentation and gloss | Source translation / teaching relevance |
+|---|---|---|
+| [1:1] `dāstān badbaxtī wiž=im b-uš-im` | `story misfortune RFLX=BP.1SG SBJV-say.PRS-1SG` | “I shall tell the story of my own misfortune.” Candidate for a guided demonstration of bound pronoun + subjunctive morphology. |
+| [1:13–14] `ya žin-īk=ö pyā-y / žinšü=an` | `PROX woman-INDF1=CONJ man-INDF1 / wife.husband=COP.PRS.3PL` | “This, a woman and a man / are wife and husband.” Candidate for nominal indefinite marking and copula, but source syntax and discourse context need review before teaching. |
+| [1:15] `köwš-al=t=a` | `shoe-PL=BP.2SG=DEM` | Occurs in the clause about “these shoes of yours”; candidate to demonstrate plural suffix, bound second-person possessor and demonstrative particle as separate morphemes. Do not conflate `=a` here with the definite suffix `-a`. |
+| [1:29] `nameyn-ī` | `of.felt-INDF1` | In the request to make a felt covering; useful as an attested noun + indefinite suffix example. |
+| [1:38] `šöw=an=ī=a` | `night=DRCT=BP.3SG=IND` | A layered clitic sequence in a narrative clause; advanced analysis only, and the function of each segment must be retained exactly as the author glosses it. |
+
+**Important source distinction:** the source marks enclitics with `=` and suffixes with `-`. The teaching material must preserve this contrast in its research transcription layer. The source transcription's `-a` definite marker, `=a` indicative/directional particles, and `=a` demonstrative particle are not interchangeable merely because their written forms resemble one another; each example must be parsed from its own grammatical context and source gloss.
+
+**Audio alignment status:** the source book states that each Chapter 5 annotation unit corresponds to an audio segment and gives the beginning timestamp; Chapter 6 reuses the same Text 1 but provides interlinear glosses. Before marking any Chapter 6 example “audio-verified”, locate the matching Chapter 5 annotation ID and compare the actual WAV interval. No such audio comparison has yet been performed.
