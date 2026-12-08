@@ -5986,3 +5986,59 @@ The position and syntactic host are essential diagnostics. Similar spelling alon
 ### Research status
 
 This section records the article's four-particle analysis while preserving its explicit limits. The clearest claims concern the postverbal position and the upward/downward contrast between ör and ēr. The semantic range of (i)rā and the proposed development of ā require further primary-text and dialect-specific verification. The material is a source-linked research appendix, not yet a learner-ready lesson.
+
+
+## 45. Audio and corpus provenance: Kākāvandi, Harsini, and DoBeS recordings
+
+### 1. Distinguish the recordings before attempting audio alignment
+
+Belelli (2022), §1.2, states that the analysis of verbal particles is essentially based on a small corpus of Kākāvandi Laki oral materials collected during fieldwork in 2014 in Lorestān and Kermānshāh. These data are supplemented by Aleshtar texts in Lazard (1992), lexicographical sources, and examples from the Laki-Kermanshahi varieties of Harsin and Sarmāje-Hosseinkhāni. The author explicitly says that the available data remain fragmentary and sometimes contradictory.
+
+The article's footnote identifies a DoBeS recording called Laki_conv_1 as a source for the Sarmāje-Hosseinkhāni variety. It must not be labelled as a Kākāvandi recording.
+
+### 2. What Laki_conv_1 and Laki_conv_2 contain
+
+Belelli (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, describes the two DoBeS recordings:
+- **laki_conv_1**: a 21-minute, 18-second interview/conversation with a 36-year-old woman born and raised in Sarmāj-e Hosseinkhāni; her variety is close to Harsini.
+- **laki_conv_2**: a 45-minute, 50-second conversation with a male speaker from the region north and east of Kermānshāh city, associated with Pāyravand vernaculars.
+
+The dissertation says that these recordings were collected earlier by Parvin Mahmoudveysi as part of the documentation project “Gorani, an endangered language of West Iran.” The author later accessed them and used selected excerpts after summary transcription and translation. These recordings are therefore useful comparative evidence for Laki-Kermanshahi varieties, but they are not interchangeable with the Kākāvandi corpus.
+
+DoBeS archive object:
+https://archive.mpi.nl/islandora/object/tla%3A1839_00_0000_0000_0018_03DC_B
+
+### 3. Kākāvandi Darb-e Gonbad source
+
+Belelli (2020), “Una leggenda in laki da Darb-e Gonbad (Lorestān, Iran),” presents a Kākāvandi Laki oral legend selected from field research conducted in winter 2013–2014. The speaker is identified as Seyyede Valiye Musavi, a native Laki speaker from the Darb-e Gonbad area; the recording was made while the family was residing in Kermānshāh. This is a separate Kākāvandi source and must not be conflated with the DoBeS interview Laki_conv_1.
+
+The verbal-particle article gives time-aligned examples from Darb-e Gonbad recordings, for example Darb-e Gonbad 1, 00:19–00:21 and Darb-e Gonbad 1, 00:41–00:47. These timestamps are primary evidence references in the article. They do not, by themselves, establish that a freely downloadable audio file for every cited recording is currently accessible.
+
+### 4. Corpus and evidence hierarchy
+
+| Source | Variety | Medium/evidence | Appropriate use |
+|---|---|---|---|
+| Belelli 2022 Kākāvandi field corpus | Kākāvandi | Oral recordings, selected time-coded examples in article | Primary evidence for particle use where the recording can be accessed |
+| Belelli 2020 Darb-e Gonbad legend | Kākāvandi | Recorded oral legend and published transcription/translation | Textual and dialectal cross-check; do not assume its recording is identical to DoBeS Laki_conv_1 |
+| DoBeS Laki_conv_1 | Sarmāje-Hosseinkhāni / Laki-Kermanshahi | Conversation, 21:18 | Comparative evidence; not Kākāvandi |
+| DoBeS Laki_conv_2 | Pāyravand area | Conversation, 45:50 | Comparative evidence; separate variety |
+| Belelli 2021 Harsin corpus | Harsini | Seven WAV recordings and PDF transcriptions | Harsini comparison, not Kākāvandi |
+
+### 5. Safe next steps for audio-aligned research
+
+1. Obtain the actual audio objects and metadata for the exact Kākāvandi recordings cited as Darb-e Gonbad 1, 2 and 3; do not infer their identity from the DoBeS Laki_conv_1 link.
+2. Confirm whether each audio file is publicly accessible and what its reuse/licensing conditions are before copying or redistributing it.
+3. Match only the cited time intervals to the published interlinear examples; retain the article's speaker/variety labels.
+4. Record the particle token, conjugated verb, host clitics, syntactic context, time interval, and confidence of segmentation.
+5. Where the recording cannot be accessed, preserve the published transcription as a secondary text citation and mark audio verification as pending.
+6. Do not claim that a sound file has been listened to or aligned unless that operation has actually been completed.
+
+### Sources
+
+- Belelli, Sara (2022), “Laki Verbal Particles,” §1.2 and footnote 7; examples with Darb-e Gonbad time intervals. https://dspace.unitus.it/server/api/core/bitstreams/e8569806-bf1c-46d6-b685-503ee26f1bd5/content
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, discussion of DoBeS recordings laki_conv_1 and laki_conv_2, pp.34–35. https://doi.org/10.20378/irb-51703
+- Belelli, Sara (2020), “Una leggenda in laki da Darb-e Gonbad (Lorestān, Iran),” *Annali Sezione Orientale* 80(1–2), 80–109. DOI: https://doi.org/10.1163/24685631-12340094
+- DoBeS archive object: https://archive.mpi.nl/islandora/object/tla%3A1839_00_0000_0000_0018_03DC_B
+
+### Research status
+
+This section corrects a potential source-provenance confusion: laki_conv_1 is Sarmāje-Hosseinkhāni, not Kākāvandi. The Kākāvandi Darb-e Gonbad material is a separate oral corpus. The article provides timestamps for selected examples, but no claim is made here that the underlying recordings have been downloaded, listened to, or aligned. Audio access and rights must be verified before an audio annotation project begins.
