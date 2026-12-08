@@ -5137,3 +5137,80 @@ These have a semantic head and a qualifier. Belelli distinguishes **dependent** 
 ### Research status
 
 Derivation, reduplication and both major compound types are documented in Belelli's Harsini grammar. The account explicitly distinguishes productive patterns from rare, lexicalized and borrowed formations. Comparative coverage for Češin and Kākāvandi remains incomplete; no unified Laki word-formation paradigm is claimed.
+
+
+## Research section 24 — Comparative framework: Harsini, Češin, Kakavandi and the Laki–Southern Kurdish continuum
+
+### Purpose and methodological caution
+
+This section establishes a cautious comparative baseline for future course writing. It does not claim that the three documented varieties exhaust Laki variation or that their features define a single uniform system. The sources differ in scope and method: Belelli (2021) is a broad grammar, text corpus and lexicon of Harsini; Rasekh-Mahand (2024) is a fieldwork-based sketch of selected nominal and alignment features in Češin; Mirdehghan and Moradkhani (2010) focus specifically on personal pronouns in Kakavandi. A feature absent from a short article or limited corpus must be recorded as “not documented here”, not “absent from the dialect”.
+
+### 1. Geographic and classificatory context
+
+Harsini is the variety spoken in Harsin, in south-east Kermānshāh Province. Belelli places it within the Laki-Kermānshāhi group but argues that it is transitional between Southern Kurdish and Laki “proper”, with many traits closer to Laki “proper” than to geographically more distant Southern Kurdish varieties. The book describes Harsini as a specific local variety, not as the entirety of Laki.
+
+The 2023 corpus-creation study by Ahmadi, Azin, Belelli and Anastasopoulos describes Laki-Kermanshahi varieties as an intermediate continuum: Laki-like traits increase from Sahne toward Harsin, while Southern-Kurdish-like traits increase in the opposite direction. It identifies Harsin as showing the highest morphological and lexical similarity to Laki “proper” and Sahne as closest to Southern Kurdish. This is a continuum hypothesis based on the literature and data reviewed, not a complete survey of every village.
+
+Češin is a Laki-speaking village near Hamedān, surrounded by Persian- and Turkish-speaking communities. Rasekh-Mahand's fieldwork began in 2021 and included 89 minutes of audio/video recordings plus elicitation with native consultants. The paper compares selected Češin features with Harsini, Kakavandi and Southern Kurdish; it does not offer a full grammar of Češin.
+
+### 2. Initial comparative matrix: nominal morphology
+
+| Feature | Harsini (Belelli 2021) | Češin (Rasekh-Mahand 2024) | Kakavandi | Status |
+|---|---|---|---|---|
+| Definite marker | stressed **-a**, **-ka** after /ā/; optional in some contexts | stressed **-a**, **-(a)ka** after /ā/; also vocative/demarcative uses | not fully surveyed in the sources used here | Similar broad pattern in Harsin and Češin; distribution and discourse use need separate treatment |
+| Indefinite marking | unstressed **-e**, **-ī**; **ye** as quasi-article; detailed alternations | **-ī**, **ye**, and reported **ew** as an additional indefinite determiner | not fully surveyed here | Shared **-ī/ye** evidence; do not assume identical full system |
+| Definite plural | **-al + -a**, realized **-il-á** in stress context; corpus allomorphy | **-ela**, reduced **-la** after /a, ā/ | not established by this comparison | Harsin and Češin both show PL+DEF structure, but surface allomorphs differ |
+| Ezafe | juxtaposition dominant; some traces of Ezafe particle | article reports no Ezafe particle in its Češin data; head and dependent juxtaposed | not surveyed here | Similar juxtaposition tendency, but corpus and author descriptions differ |
+| Demonstrative particle | unstressed **=a** after demonstrative-marked NP | unstressed **=a** at the right edge of demonstrative NP | not surveyed here | Similar construction documented in Harsin and Češin |
+
+### 3. Initial comparative matrix: personal clitics and alignment
+
+| Feature | Harsini | Češin | Kakavandi | Analytical implication |
+|---|---|---|---|---|
+| Independent pronouns | full paradigm documented | full paradigm documented | specific pronoun study exists | compare forms only with equivalent paradigms and transcription conventions |
+| Bound pronouns: possessor | yes | yes | yes | shared function, with variant forms |
+| Direct object clitics | documented | documented; not obligatory, not fully grammaticalized object agreement | documented | function and host placement differ |
+| Adpositional complement | documented | documented | documented | broad shared function, but individual prepositions and forms vary |
+| A-past marking | not in Belelli's Harsini analysis | not in Rasekh-Mahand's Češin analysis | reported as an A-past function; obligatory in Mohammadirad's analysis | a significant contrast; do not merge clitic systems into one pan-Laki paradigm |
+| Alignment | Harsini has ergative patterns in past transitive clauses | predominantly accusative, with some possible remnants of tense-sensitive alignment, especially 3rd person | tense-sensitive alignment described | the alignment contrast requires a dedicated verb/clitic comparison, not inference from pronoun forms alone |
+
+### 4. Selected comparative facts with source support
+
+**Definiteness and vocative.** Češin uses stressed **-a** for definite nominals and **-(a)ka** after /ā/. The latter also occurs in kinship terms of address, e.g. **berā-ka=m** ‘my brother!’ and **koř-aka=m** ‘my son!’. This resembles Harsini **-a/-ka**, but the vocative/demarcative distribution should be recorded independently.
+
+**Indefiniteness.** Rasekh-Mahand describes Češin **ye** and **-ī**, and reports **ew** as a second indefinite determiner type in the variety. The article says the indefinite markers **-ī** and **ye** are identical to Harsini; this does not establish that all Harsini allomorphy and distribution occur in Češin.
+
+**Plural.** Češin **-ela** is analyzed as PL **-al** + DEF **-a**, with reduction to **-la** after final /a/ and /ā/. Harsini also has PL **-al** and definite suffix **-a**, but its stress-conditioned surface forms and corpus distribution are described separately. The shared morphological analysis should not erase the difference in surface realization.
+
+**Ezafe.** Belelli reports that Harsini often juxtaposes head and dependent elements, with traces of an Ezafe particle. Rasekh-Mahand reports simple juxtaposition without an Ezafe particle in the Češin data. This is a potentially shared tendency, but the evidential statements are not identical.
+
+**Personal clitics.** Rasekh-Mahand explicitly contrasts Češin and Harsini with Kakavandi: in Harsini and Češin the clitics are not A-past markers, while in Kakavandi they can mark the A argument in past transitive clauses. The Češin article describes its alignment as accusative overall, with possible remnants of tense-sensitive alignment particularly in the third person. The Harsini grammar describes ergative patterns in past transitive clauses. These statements are variety-specific and should be retained as separate analyses.
+
+### 5. Classification and comparison principles
+
+The literature does not offer a universally agreed genetic classification of Laki. Belelli's 2024 historical-comparative study argues that classification based only on phonological features is insufficient and evaluates nominal morphosyntax in terms of shared retention, areal convergence and contact-induced change, including comparison with Southern Kurdish, Gorani-Hawrami and Northern Lori. Accordingly:
+
+1. A shared suffix does not by itself prove a shared recent innovation; it may be inherited, retained or contact-induced.
+2. A feature shared by Harsini and Češin must not automatically be assigned to all Laki dialects.
+3. A feature reported for Laki-Kermanshahi varieties should not automatically be attributed to Laki “proper”.
+4. A single missing example in a limited corpus is not evidence that a construction is impossible.
+5. Keep phonological, morphological, syntactic, lexical and sociolinguistic evidence distinct before drawing classification conclusions.
+6. Record the source, dialect label, sample size/corpus scope, transcription and confidence for every comparative feature.
+
+### 6. Implications for the two Laki courses
+
+For the introductory orthography/phonology course, use a selected variety or explicitly label dialect variants before proposing grapheme correspondences. The Harsini scholarly transcription cannot be converted mechanically into a unified Avasin spelling without a separate phonological and orthographic decision process.
+
+For the morphology/grammar course, present core structures with variety labels (e.g. Harsini, Češin, Kakavandi), followed by comparison notes. Avoid a synthetic “average Laki” paradigm that combines Harsini definite plurals, Češin clitic behavior and Kakavandi A-past marking into a form attested in no single variety.
+
+### Sources
+
+- Belelli, Sara (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Bamberg Studies in Kurdish Linguistics 2. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065.
+- Rasekh-Mahand, Mohammad (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” DOI: https://doi.org/10.1515/9783111168852-007. Open chapter PDF: https://uplopen.com/chapters/5960/files/5d24b8b4-9693-4c2d-96c9-e00bf9e0fbae.pdf.
+- Belelli, Sara (2024), “Laki Nominal Morphology in Historical and Comparative Perspective,” *Studia Iranica* 53(1), 7–37. DOI: https://doi.org/10.2143/SI.53.1.3295459.
+- Ahmadi, Sina, Zahra Azin, Sara Belelli and Antonios Anastasopoulos (2023), “Approaches to Corpus Creation for Low-Resource Language Technology: The Case of Southern Kurdish and Laki.” PDF: https://sinaahmadi.github.io/docs/articles/ahmadi2023fieldmatters.pdf.
+- Mirdehghan, Mahinnaz and Simin Moradkhani (2010), “Personal Pronouns in the Kakavandi Laki Dialect of Harsin (Kermanshah, Iran),” *Iranian Studies* 43(4), 513–531. DOI: https://doi.org/10.1080/00210862.2010.495569.
+
+### Research status
+
+A preliminary, source-attributed comparison of Harsini and Češin nominal morphology and personal clitics is established, with a narrower Kakavandi comparison for pronominal clitics and alignment. The next step is a feature-by-feature evidence table with page/section references and a separate list of unresolved questions; no unified orthography or grammar is derived from this comparison yet.
