@@ -592,3 +592,43 @@ These examples were inspected in the full-text rendering of Belelli (2021), Chap
 **Important source distinction:** the source marks enclitics with `=` and suffixes with `-`. The teaching material must preserve this contrast in its research transcription layer. The source transcription's `-a` definite marker, `=a` indicative/directional particles, and `=a` demonstrative particle are not interchangeable merely because their written forms resemble one another; each example must be parsed from its own grammatical context and source gloss.
 
 **Audio alignment status:** the source book states that each Chapter 5 annotation unit corresponds to an audio segment and gives the beginning timestamp; Chapter 6 reuses the same Text 1 but provides interlinear glosses. Before marking any Chapter 6 example “audio-verified”, locate the matching Chapter 5 annotation ID and compare the actual WAV interval. No such audio comparison has yet been performed.
+
+
+## Dataset inventory, audio segmentation and access status — 2026-12-07
+
+The official Bamberg dataset record was opened directly and the file inventory was checked. The corpus contains a PDF transcription (1.4 MB) and a ZIP archive of seven separate WAV recordings (514.0 MB total). The preview of the ZIP exposes individual filenames and file sizes:
+
+| Text | Title | Narrator(s) listed in book synopsis | Duration | WAV file size |
+|---|---|---|---:|---:|
+| 1 | Nameyna (The felt-made girl) | M.G. / S.S. | 10:00 | 105.9 MB |
+| 2 | Čuwīna (The wooden girl) | F.P. | 10:11 | 107.8 MB |
+| 3 | Šü kačaɫ (The bald groom) | S.S. | 4:45 | 50.4 MB |
+| 4 | Mā(h) pīšānī (Moon-forehead) | S.S. | 9:30 | 100.7 MB |
+| 5 | Mardi xīyāɫpardāz (The daydreamer) | M.J. | 4:26 | 47.1 MB |
+| 6 | Žin līva (The crazy wife) | M.J. | 14:17 | 151.2 MB |
+| 7 | Mīmī nařadö (The demonic aunt) | M.G. | 5:44 | 60.7 MB |
+| | **Total** | | **58:53** | **620? MB nominal listed values; ZIP compressed archive is 514.0 MB** |
+
+The nominal per-WAV sizes add to about 620 MB; the ZIP archive is 514.0 MB because it is compressed. Do not confuse the archive size with the uncompressed total.
+
+### Audio access test
+
+- The official record and preview page were accessible; the ZIP preview confirms that the first audio file is `laki-harsin_text-1.wav` (105.9 MB).
+- The direct file-download endpoint for the full text PDF and the 514 MB audio ZIP was not accessible through the available download runtime during this pass. The preview lists the seven WAV names and sizes but does not expose a playable stream or direct per-file download.
+- The old Multi-CAST resource URL is referenced by the book's institutional record, but was not accessible through the current web reader.
+- Therefore **no WAV was downloaded or listened to**, and no audio-to-transcript alignment is complete. Do not label the Nameyna examples audio-verified.
+
+### Practical pilot order
+
+1. Keep Text 1 / Nameyna as the linguistic pilot because it is the only one with a fully glossed companion text in Chapter 6 (printed p.343 onward).
+2. For the first actual listening test, Text 3 / Šü kačaɫ is the smallest WAV (50.4 MB; 4:45), making it the most efficient technical test of download, playback, and transcription workflow. It is not the first fully glossed example set, so use it only to test audio handling and basic transcription alignment, not to replace Nameyna as the morphology pilot.
+3. If Text 3 download/playback works, then retrieve Text 1 and align the Chapter 5 annotation units `[1:n]` and timestamps against `laki-harsin_text-1.wav`.
+4. Keep separate speaker turns, Persian code-switching, hesitations, unclear forms, and editorial uncertainty markers. Never silently normalize them into a single speaker's Laki text.
+
+### Source citation and licence
+
+The corpus record is a separate dataset from the book. Its own record identifies it as an open dataset and lists the PDF and WAV archive. The book record identifies CC BY 4.0 for the book. Do not assume the book's licence automatically governs every separate corpus asset; inspect the dataset's own rights/terms before republication or embedding recordings on the Avasin site.
+
+Source record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+Audio ZIP preview: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69/preview/laki-harsin_audio-files.zip?include_deleted=0
+Text PDF preview: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69/preview/laki-harsin_all-texts.pdf?include_deleted=0
