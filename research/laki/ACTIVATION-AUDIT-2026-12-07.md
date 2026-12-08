@@ -168,3 +168,30 @@ The archive's first two pages preserve a critical correction: **Harsini lacks A-
 ### Practical course-planning consequence
 
 For Course 2, appendix 385 can be considered a candidate for a carefully scoped Harsini pilot lesson after learner-level adaptation and quality review. Appendices 382–384 require source checking first; 386–387 require contextual examples and scope review. None should be counted as production-ready solely because an appendix file exists.
+
+
+## Additional research appendices reviewed — 2026-12-07
+
+### Research Appendix v0.5 (2 pages)
+
+This is explicitly a source register and preliminary audit, not a finished lesson. It records four useful source leads:
+
+1. Belelli (2022), “Laki Verbal Particles,” pp. 43–66: particles `ör`, `ər`, `(i)rā`, `ā`; the underlying spoken corpus is small and primarily Kakevandi (fieldwork 2014), with examples also from Harsin and Sarmaja-Hossein. The source warns that data are fragmentary and sometimes conflicting. Do not teach the four particles as a complete Laki-wide inventory.
+2. Taghipour & Kahnemuyipour (2025), “Agreeing against the odds: When clitic clusters trigger agreement,” *Natural Language & Linguistic Theory* 43: 3027–3068, DOI 10.1007/s11049-025-09674-4. This is a new important source lead for split ergativity/agreement, but dialect/data and methodology must be read directly before deriving lesson rules.
+3. Rasekh-Mahand (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” DOI 10.1515/9783111168852-007. Treat Češin nominal morphology, Ezafe, definiteness, plural and clitic data as a distinct variety; do not merge it with Harsini/Kakevandi.
+4. Mirdehghan & Moradkhani (2010), “Personal Pronouns in the Kakavandi Laki Dialect of Harsin,” *Iranian Studies* 43(4): 513–531, DOI 10.1080/00210862.2010.495569. The appendix notes that only an abstract-level summary was used in that research pass; do not rely on details until the full article is read.
+
+The appendix explicitly instructs that source transcription and Avasin teaching orthography remain separate, every example must carry dialect/source/page and original transcription, and no fabricated examples or universal rules be added.
+
+### Research Appendix v1.4 (2 pages)
+
+This is a focused Harsini clitic research note based on Mohammadirad (2020), §8.3.1.7, pp. 384–387. It documents independent and bound clitic forms, functions (adnominal possessor, object, prepositional complement, non-canonical subject), attachment positions, restrictions, and the distinction between subject verbal suffixes and object clitics. It reinforces the v1.3 correction that Harsini has no A-past clitic indexing and that Kakevandi patterns must remain separate. The appendix itself preserves source forms and labels the data as Harsini. It is a useful source-linked research note, but still requires learner-text adaptation and direct review of examples before being called a completed lesson.
+
+### Updated evidence map
+
+- **Strongest source-verified candidate:** Appendix 385 (Harsini adjective comparison), explicitly checked against Belelli (2021), §3.2.1, pp. 91–93.
+- **Substantive, source-linked but still audit/adaptation required:** Appendix 386 (Harsini quantity/degree adverbs), 387 (Harsini discourse particles), Research Appendix v1.4 (Harsini clitics).
+- **Drafts requiring direct example/context verification:** Appendices 382–384.
+- **Source leads requiring full reading before lesson design:** Belelli 2022 verbal particles; Taghipour & Kahnemuyipour 2025 split ergativity/agreement; Rasekh-Mahand 2024 Češin; Mirdehghan & Moradkhani 2010 Kakevandi pronouns.
+
+These appendices are evidence inputs for Course 2. They do not establish that the full original lesson sequence has been recovered, and none of these research notes should be counted as a production-ready course lesson without learner-facing text, exercises, references, language review, and explicit variety labels.
