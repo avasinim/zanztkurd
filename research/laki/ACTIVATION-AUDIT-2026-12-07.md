@@ -2025,3 +2025,17 @@ https://fd-repo.uni-bamberg.de/records/53x0k-zxv69/preview/laki-harsin_audio-fil
 Source page: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
 
 **Status update:** exact Text 2 filename is now verified from the official ZIP preview. Audio retrieval, local checksum validation, playback, acoustic measurements and word-level alignment remain outstanding.
+
+
+## 2026-12-07 — Fresh main-branch activation baseline and corpus hosting status
+
+A fresh read-only fetch of `main` reconfirmed the implementation boundary:
+- `lessons/catalog.html` already contains the South Ring Laki choice (`data-language="laki"`) and the Laki label.
+- `applyLanguageView(language)` still sets `showCatalog` only for `central-course` or `phonetics`. Therefore selecting Laki does not load a Laki lesson catalog; it falls through to the generic coming-soon message.
+- `lessons/index.json` has no Laki catalog entry.
+- `COURSE-REGISTRY.md` and `PROJECT-CONTINUITY.md` have no Laki course definitions.
+- No production code was changed by this read-only audit.
+
+A fresh search of the official Bamberg access-hub page again shows the Laki resource under DOI `10.48564/unibafd-5ny05-56352`, with the Zenodo field still `TBA`. This does not provide a second download mirror. The older dataset-specific record remains the only verified manifest source; the exact Text 2 archive member name was established from its ZIP preview, but the WAV bytes remain unavailable to this session.
+
+**Next implementation gate:** do not activate the existing Laki selector until lesson text, dialect scope, source citations, and the two-course catalog structure are verified. The current state is research-only; no course page or lesson JSON was created from incomplete evidence.
