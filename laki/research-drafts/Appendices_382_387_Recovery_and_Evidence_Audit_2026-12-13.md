@@ -74,3 +74,25 @@ No missing appendix wording has been reconstructed.
 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. DOI: 10.20378/irb-51703. Relevant sections: §§3.2.1, 3.6, 3.9.1–3.9.4, 3.10–3.10.1, 3.11.
 - Mohammadirad, Masoud. 2020. *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*. §§8.3.1.6–8.3.1.7, pp.377–387.
+
+
+## 8. Additional recovered archive: Research Archive v1.3
+
+A second Library document, `Avasin_Laki_Research_Archive_v1.3.docx` (7 pages), was recovered and read in full. It is an archive register, not a verbatim collection of all appendices 77–160. Its page 1–3 explicitly says appendices 77–160 are recorded by topic and summary, while their complete texts are not consolidated in this file.
+
+### 8.1 What it actually preserves
+
+- Appendices 77–160: topic/progress register only, grouped as phonology (77–84), nominal morphology (85–101), verbal system and syntax (102–128), word formation (129–132), and further verbal, modality, state, coordination and subordination notes (133–160). It explicitly marks numerous tables/examples as requiring source-PDF verification.
+- Appendix 163: initial dialect-comparison framework for Harsin, Kakavandi and Kuhdasht. It is a bounded comparative note, not a complete comparative grammar.
+- Appendix 164: Kakavandi pronoun-system source audit. The file explicitly states that the full article and pronoun tables were not available; no full pronoun paradigm was invented.
+- Appendix 165: comparative clitic/alignment note for Kakavandi, Harsin and Češin, with the Češin pronoun table explicitly labelled Češin-only. The note says full Kakavandi and Harsin pronoun tables still require their primary sources.
+
+### 8.2 Newly confirmed recovery boundaries
+
+The recovered v1.3 archive does **not** contain the complete texts of appendices 77–160; it contains their index and research-status summaries. It does not contain appendices 161–162 in the extracted file. Appendices 163–165 are present as actual short research notes. It does not contain the original full Course 1 lesson texts 1–25 or Course 2 lesson texts 1–34.
+
+### 8.3 Do not treat archive indexes as course material
+
+The 77–160 table is a continuity register, not evidence that each appendix exists as a recoverable full text. The 163–165 items are research notes with explicit source limitations; they are not learner-facing Laki lessons. The recovered document itself requires dialect labels, page/source locators, and explicit uncertainty, and prohibits fabricated examples.
+
+This update does not resolve the historical 35–40 numbering conflict.
