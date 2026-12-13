@@ -56,9 +56,9 @@ The first-pass inventory is now checked against the full-text PDF for §3.9.1–
 
 ## Appendix 385 — comparison of adjectives/adverbs
 
-Belelli §3.2.1, printed pp.91–93, supports comparative `-tir`, the Harsin-area allomorph `-tirik`, and superlative `-tirīn`. The available superlative data are sparse. Do not construct a complete productive paradigm from the limited examples.
+Belelli §3.2.1, printed pp.91–93, supports stressed comparative `-tir`, the Harsin-area allomorph `-tirik`, and superlative `-tirīn`. The standard of comparison is introduced by `va` or `až` (not the archive's `az`); the adjective remains in basic form for equality comparison with `jür` (possibly `čü`, marked uncertain). Degree qualifiers `fira`, `xeylī`, `kamī` are separate from suffixation. The corpus has sparse superlative evidence: `nizīktirīn` and `dürtirīn` are lexical illustrations, while the only corpus occurrence reported in the section is irregular `be(h)tarīn řī`. Preserve the alternative inherited-base forms, absolute-superlative construction, and source examples of reduplication without inferring a complete productive paradigm.
 
-**Disposition:** section and page range checked; retain the sparse-data caveat.
+**Disposition:** direct source-delta audit completed; correction layer: `Belelli_2021_Appendix_385_Source_Delta_Audit_2026-12-13.md`. Not learner-ready.
 
 ## Appendix 386 — adverbs of quantity and degree
 
