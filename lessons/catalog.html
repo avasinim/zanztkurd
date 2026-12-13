@@ -2,7 +2,7 @@
 <html lang="ckb" dir="rtl">
 <head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="کاتەلۆگی پێنج کۆرسی ئەکادێمیک؛ ٥٨ وانەی زوانی کوردیک و ٣٨ وانەی کورمانجی لە ئاڤاشین.">
+<meta name="description" content="کاتەلۆگی پێنج کۆرسی ئەکادێمیک؛ ٥٨ وانەی زوانی کوردیک و ٦٥ وانەی کورمانجی لە ئاڤاشین.">
 <meta name="robots" content="index,follow">
 <link rel="canonical" href="https://avasinim.github.io/zanztkurd/lessons/catalog.html">
 <title>کاتەلۆگی وانەکان | زانستی کورد · ئاڤاشین</title>
@@ -10,11 +10,11 @@
 <meta property="og:locale" content="ckb_IQ">
 <meta property="og:site_name" content="ئەکادێمیای ئاڤاشین">
 <meta property="og:title" content="کاتەلۆگی وانەکان | زانستی کورد · ئاڤاشین">
-<meta property="og:description" content="کاتەلۆگی پێنج کۆرسی ئەکادێمیک؛ ٥٨ وانەی زوانی کوردیک و ٣٨ وانەی کورمانجی لە ئاڤاشین.">
+<meta property="og:description" content="کاتەلۆگی پێنج کۆرسی ئەکادێمیک؛ ٥٨ وانەی زوانی کوردیک و ٦٥ وانەی کورمانجی لە ئاڤاشین.">
 <meta property="og:url" content="https://avasinim.github.io/zanztkurd/lessons/catalog.html">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="کاتەلۆگی وانەکان | زانستی کورد · ئاڤاشین">
-<meta name="twitter:description" content="کاتەلۆگی پێنج کۆرسی ئەکادێمیک؛ ٥٨ وانەی زوانی کوردیک و ٣٨ وانەی کورمانجی لە ئاڤاشین.">
+<meta name="twitter:description" content="کاتەلۆگی پێنج کۆرسی ئەکادێمیک؛ ٥٨ وانەی زوانی کوردیک و ٦٥ وانەی کورمانجی لە ئاڤاشین.">
 <link rel="stylesheet" href="../style.css?v=20261015-social-compact-final">
 <style>
 .lesson-catalog{padding:54px 0 92px;background:#f3f1ea;color:#202522;position:relative}
@@ -197,7 +197,7 @@ const data=await res.json(),course=data.course||{};progression={...progression,.
 const course2={id:"course-2",number:2,title:"کۆرسی ئەکادێمیک و زانستی فۆنێتیک و فۆنۆلۆجی زوانی کوردیک"};
 if(!courses.some(c=>c.id===course2.id))courses.push(course2);
 document.getElementById("courseTitle").textContent="کاتەلۆگی وانەکان";
-document.getElementById("courseMeta").textContent="٤ کۆرسی ئەکادێمیک · ٩٦ وانە · ٥٨ وانەی زوانی کوردیک و ٣٨ وانەی کورمانجی";
+document.getElementById("courseMeta").textContent="٤ کۆرسی ئەکادێمیک · ٩٦ وانە · ٥٨ وانەی زوانی کوردیک و ٦٥ وانەی کورمانجی";
 courses.forEach(c=>{const o=document.createElement("option");o.value=c.id;o.textContent=c.title;courseFilter.appendChild(o)});
 lessons=(data.sections||[]).flatMap(s=>(s.lessons||[]).map(l=>({...l,sectionTitle:s.title,sectionNumber:s.number,sectionId:s.id,courseId:l.courseId||s.courseId||null,originalNumber:l.number,courseLessonNumber:l.courseLessonNumber||null})));
 
