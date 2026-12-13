@@ -96,3 +96,15 @@ Belelli §3.2.1 (printed pp. 91–93) supports comparative `-tir`, the Harsin-ar
 - Appendix 385 is checked against §3.2.1; retain the sparse-data caveat.
 - This is Harsini evidence, not a universal Laki inventory.
 - None of these research appendices is automatically learner-ready. Convert to Laki learner prose only after the terminology, examples, dialect labels and source transcription have been reviewed.
+
+
+## Appendix 384 supplement — quantity and degree adverbs
+
+Belelli §3.9.4 (printed p. 128) describes quantity adverbs that can precede adjectives to form absolute superlatives (§3.2.1). The attested forms include:
+- Demonstrative-based `eqira` ‘this much’ [6:151] and `aqira` ‘that much’ [6:85].
+- Indefinite-based `har čī` ‘however much’ [6:136].
+- `qirī` ‘a bit’ [2:85]; `ye zaře` ‘a bit’ [3:66]; `fira` ‘much’ [2:100].
+- Arabic-origin `lāaqaɫ` ‘at least’ [6:166] and `faqat` ‘only’ [6:54].
+
+QA note: distinguish amount/degree from manner and time. `har čī` is constructionally related to the indefinite material in §3.6 but its adverbial quantity use belongs here; do not merge the two descriptions.
+
