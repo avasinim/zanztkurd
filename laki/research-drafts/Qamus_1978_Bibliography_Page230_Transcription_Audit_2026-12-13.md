@@ -47,3 +47,18 @@ These independent records corroborate some author/title pairings, but they do no
 ## 6. Next step
 
 Inspect a higher-resolution crop of the fourth and fifth entries and compare the title-page/catalogue records for the exact editions. Then transcribe the p.230 acknowledgement separately only if its contributors are relevant to the source history.
+
+
+## 7. Correction after enlarged crop reinspection
+
+The enlarged crop of the actual p.230 bibliography has now been re-read. The fourth printed line reads **«فەرهەنگی کشتوکاڵ — شێخ مارفی قەرداغی»** (transliteration: *Farhangî Kishtukal — Sheikh Marifi Qardaghî*). The earlier provisional identification as «مەعروف قەرداغی» was too strong and is withdrawn as a direct transcription of this line.
+
+An independent modern Kurdish-language bibliography also lists «فەرهەنگی کشتوکال — شێخ مارفی قەرەداغی», while another secondary source attributes a *Farhang-i Kishtu-kal* to مەعروف قەرەداغی and gives publication years 1971–1972. These records may reflect variant names, a distinct author, or a bibliographic inconsistency; the identity is unresolved and must not be collapsed without primary evidence.
+
+The fifth line is read from the scan as «دەستور و فەرهەنگی زمانی کوردی عەرەبی فارسی — مەلا عەلاالدین». A separate historical source confirms that عەڵائەدین سەجادی published a Kurdish-Arabic-Persian dictionary in 1962, making him a plausible identification, but the surname is not fully legible in the crop and the exact title form remains provisional.
+
+Additional independent references:
+- Ferheng.info lists «فەرهەنگی کشتوکال — شێخ مارفی قەرەداغی» among Kurdish-Kurdish dictionaries: https://ferheng.info/سه‌رچاوه‌ی-داڕشتنی-فەرهەنگی-ئەناهیتا-فەرهەنگی-زمانی-یەکگرتووی-کوردی-هاوچەرخ/
+- Kurdipedia-hosted historical overview records عەڵادین سەجادی's Kurdish-Arabic-Persian dictionary in 1962: https://www.kurdipedia.org/files/books/2022/403112.PDF
+- Ferheng.info separately attributes «فەرهەنگی کشوکال» to مەعروف قەرەداغی, volumes 1–2, 1971 and 1972. This is recorded as a conflicting secondary attribution, not proof that the printed p.230 author is the same person.
+
