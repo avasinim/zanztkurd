@@ -19,10 +19,14 @@
 - **Runtime/browser test: NOT RUN** — this review inspected repository source files; it did not execute a browser session or GitHub Actions workflow.
 - **Main branch: unchanged by this checkpoint** — this note is committed only to the feature branch.
 
-## Existing catalog metadata issue — follow-up required
+## Catalog metadata reconciliation — resolved
 
-The catalog page's description metadata contains differing course/lesson totals across its description and Open Graph/Twitter descriptions. This appears outside the single-line Laki routing change in this PR. Do not silently rewrite the totals as part of this pathway checkpoint; reconcile the authoritative catalog counts in a separate scoped change.
+- The page description already reported **58 Kurdish-language lessons and 65 Kurmanji lessons**; Open Graph and Twitter descriptions incorrectly reported 38 Kurmanji lessons.
+- The 58 Kurdish-language lessons are represented by the two registered course groups (26 + 32) in `lessons/index.json`.
+- The 65 Kurmanji lessons are represented by the three course pages (26 + 12 + 27) and the learning-path summary in `learning.html`.
+- Updated the Open Graph and Twitter descriptions to match the verified 65-lesson Kurmanji total. The three description fields now consistently report 58 and 65.
+- The course-count wording was not changed; this correction was limited to the conflicting lesson totals.
 
 ## Disposition
 
-The Laki selector-to-landing-page integration is source-level verified. The pathway remains draft-only and is not approved for public course release.
+The Laki selector-to-landing-page integration is source-level verified. The catalog lesson totals now agree across description, Open Graph and Twitter metadata. The pathway remains draft-only and is not approved for public course release.
