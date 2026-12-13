@@ -62,3 +62,23 @@ Additional independent references:
 - Kurdipedia-hosted historical overview records عەڵادین سەجادی's Kurdish-Arabic-Persian dictionary in 1962: https://www.kurdipedia.org/files/books/2022/403112.PDF
 - Ferheng.info separately attributes «فەرهەنگی کشوکال» to مەعروف قەرەداغی, volumes 1–2, 1971 and 1972. This is recorded as a conflicting secondary attribution, not proof that the printed p.230 author is the same person.
 
+
+
+## 8. Further catalogue cross-check (2026-12-13)
+
+A stronger catalogue record is now available for entry 5:
+- Zheen Library OPAC record 46552 gives the title «دەستور وە فەرهەنگی زمانی کوردی-عەرەبی-فارسی», author عەلائەدین سەجادی, Baghdad: Ma'arif, 1962, 240 pages.
+- Kurdipedia's book record independently gives the same title, author, place, publisher, and year.
+- The 1978 p.230 bibliography line can therefore be identified with high confidence as the Sajadi work. The exact printed wording should still be transcribed as it appears on the scan, but the author and work identity are no longer merely a guess.
+
+For entry 4, Ferheng.info's article provides two distinct references in the same source:
+- In its bibliography of Kurdish-Kurdish dictionaries it lists «فەرهەنگی كشتوکال – شێخ مارفی قەرەداغی».
+- In its historical chronology it separately lists «فەرهەنگی کشوکال – مەعروف قەرەداغی», volumes 1–2, published in Baghdad in 1971 and 1972.
+A separate historical discussion likewise mentions Maaruf Qardaghi's agricultural dictionary in 1972/1973. This means the two names should not be casually normalized into one author. The 1978 p.230 line appears to cite Sheikh Marifi Qardaghî, while the distinct Maaruf Qardaghi publication may be another work/record or a bibliographic variant requiring primary-copy comparison. For the 1978 bibliography transcription, retain the printed form «شێخ مارفی قەرداغی» and keep the Maaruf record separate pending a title-page comparison.
+
+Additional catalogue evidence:
+- Zheen Library OPAC, record 46552: https://www.zheenlibrary.com/opac/index.php?id=46552&lvl=record_display
+- Kurdipedia, Sajadi book record: https://www.kurdipedia.org/Default.aspx?q=2017020517422099440
+- Ferheng.info, historical dictionary bibliography and chronology: https://ferheng.info/سه‌رچاوه‌ی-داڕشتنی-فەرهەنگی-ئەناهیتا-فەرهەنگی-زمانی-یەکگرتووی-کوردی-هاوچەرخ/
+- Kurdish-language historical discussion of Maaruf Qardaghi's dictionary: https://kurdishlo.org/pdf/books/بۆ_ئەمیرى_حەسەن_پوور_مەسعوود_محەمەد.pdf
+
