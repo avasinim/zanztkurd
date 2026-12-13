@@ -31,3 +31,7 @@ Inspect PDF pp.150–161 to locate the end marker of ک and the next section hea
 ## Source
 
 - User-supplied scan: *Qāmūs (Lak) wa (Lor)*, PDF pp.138–149 / printed pp.137–148.
+
+
+## Page-folio correction — direct verification
+A later direct check of the printed folios at the foot of PDF pp.138–149 confirms that the printed page numbers are 138–149, matching the physical PDF page numbers in this range. This supersedes the one-page-earlier printed-page values in the table and source line above. The headings and end-divider observations are unchanged.
