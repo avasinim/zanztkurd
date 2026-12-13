@@ -35,3 +35,11 @@ The two incoming `main` commits were reviewed. Their substantive changes add `ke
 ## Disposition
 
 The Laki selector-to-landing-page integration is source-level verified for both South Ring entry points. The catalog lesson totals agree across description, Open Graph and Twitter metadata. Incoming `main` source changes are carried into the feature branch, and the `sitemap.xml.gz` blob is identical on `main` and the feature branch. Internal relative links referenced by `laki.html` and `kelhuri-grammar-research.html` were checked against files on the feature branch and resolve at source level. Browser/runtime testing remains not run. The pathway remains draft-only and is not approved for public course release.
+
+## Laki pathway validator and sitemap correction — 2026-12-13
+
+- Added `scripts/validate_laki_pathway.py` and `.github/workflows/validate-laki-pathway.yml`. The source-level validator checks both Laki entry routes, landing-page metadata, local assets, sitemap inclusion, valid draft curriculum JSON, and separation from the live lesson index.
+- The first CI attempt correctly identified that `laki.html` was missing from `sitemap.xml`. Added the canonical landing-page URL and regenerated `sitemap.xml.gz` deterministically (`gzip.compress(..., mtime=0)`).
+- The regenerated gzip was independently decompressed and verified against the updated XML: 8,854 source bytes and 602 compressed bytes; the gzip CRC and payload passed decompression.
+- The corrected validator's CI run is pending. Browser/runtime testing has not been performed.
+- The Laki learner courses remain unpublished. No merge to `main`, deployment, or change to the `main` ref was performed.
