@@ -200,12 +200,16 @@
     "liveLessonIndex": "lessons/index.json",
     "currentState": "Laki landing page and catalog route are on the feature branch. Historical progress and source boundaries are recorded here. No Laki lessons have yet been registered in the live lessons/index.json because the learner-facing Laki texts and audited page assets are not ready.",
     "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete.",
-    "nextGate": "Preserve and source-audit the recovered v4.9 word-formation draft as an editorial reference, recover original lesson texts and source evidence, reconcile numbering, write and review learner-facing lessons in Laki, then create lesson pages and integrate them into the catalog/progression system.",
+    "nextGate": "Recover original Course 1 lesson texts 1–25 and the missing Course 2 texts 1–19 and 26–34; reconcile conflicting numbering 35–40 against original conversation records; then perform source/page/example audits before creating learner-facing Laki pages.",
     "migratedResearchDrafts": [
       "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md",
       "laki/research-drafts/Harsini_Word_Formation_V4_9_Compound_Gloss_QA_2026-12-09.md",
       "laki/research-drafts/Avasin_Laki_Research_Log_v0.3.md",
       "laki/research-drafts/Avasin_Laki_Phonology_Addendum_v0.2.md"
+    ],
+    "migratedArchiveSnapshots": [
+      "laki/archive/Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.md",
+      "laki/archive/Avasin_Laki_Continuation_Checkpoint_2026-12-06.md"
     ]
   },
   "projectPrinciples": [
@@ -229,7 +233,29 @@
         "writing systems and dialect comparison",
         "Avasin orthographic proposal"
       ],
-      "caveat": "The exact lesson-level texts and sequence require recovery and source audit. The 8/9-vowel counts and Kuhdasht diphthong analysis must remain dialect/source-specific."
+      "caveat": "The exact lesson-level texts and sequence require recovery and source audit. The 8/9-vowel counts and Kuhdasht diphthong analysis must remain dialect/source-specific.",
+      "lessonTopicsRecovered": {
+        "range": "1–25",
+        "granularity": "topic-family inventory only; exact lesson-by-lesson mapping and verbatim lesson texts not present in the recovered snapshot",
+        "topics": [
+          "phonetics and phonology",
+          "sound inventories",
+          "consonants",
+          "vowels",
+          "diphthongs and glides",
+          "syllable structure",
+          "consonant clusters",
+          "stress and vowel length",
+          "phonological processes and sound changes",
+          "phoneme–grapheme distinctions",
+          "word boundaries",
+          "writing systems",
+          "dialect comparison",
+          "morphophonology",
+          "Avasin orthographic proposal and standardization"
+        ],
+        "audit": "not source-audited; do not generate numbered learner pages from this broad topic list"
+      }
     },
     "course2": {
       "recentConversationSequence": "35–77",
@@ -245,7 +271,140 @@
       },
       "additionalResearchRegister": "330–406",
       "additionalResearchRegisterStatus": "topic-register-only; not full lesson texts",
-      "note": "Do not merge the 330–406 archive numbering with the 35–77 conversation numbering or the 671–695 nominal-derivation sequence until the project's canonical curriculum numbering is reconciled."
+      "note": "Do not merge the 330–406 archive numbering with the 35–77 conversation numbering or the 671–695 nominal-derivation sequence until the project's canonical curriculum numbering is reconciled.",
+      "checkpoint2026_12_06": {
+        "range": "20–40",
+        "status": "research/teaching drafts indexed in checkpoint; not final learner text",
+        "lessonTopics": [
+          {
+            "number": 20,
+            "topic": "Harsini adverbs: manner, time, place and degree",
+            "source": "Belelli 2021 §3.9, pp.126–128",
+            "status": "drafted; examples require checking"
+          },
+          {
+            "number": 21,
+            "topic": "Discourse particles, especially =īš and variants",
+            "status": "drafted; source evidence needed"
+          },
+          {
+            "number": 22,
+            "topic": "Adpositions and adpositional constructions",
+            "source": "Belelli 2021 §3.11, pp.131–142",
+            "status": "drafted; examples and translations require checking"
+          },
+          {
+            "number": 23,
+            "topic": "Conjunctions",
+            "status": "drafted"
+          },
+          {
+            "number": 24,
+            "topic": "Verbal system and present/past stems",
+            "source": "Belelli 2021 §§3.13–3.13.1",
+            "status": "drafted; marked stems and irregular bases require checking"
+          },
+          {
+            "number": 25,
+            "topic": "Complex predicates: nominal element + light verb",
+            "source": "Belelli 2021 §3.13.2.1",
+            "status": "drafted; examples require checking"
+          },
+          {
+            "number": 26,
+            "topic": "Verbs with verbal particles",
+            "source": "Belelli 2021 §3.13.2.2",
+            "status": "drafted; particle meaning and position require checking"
+          },
+          {
+            "number": 27,
+            "topic": "Modal prefixes -ma and -bi",
+            "status": "drafted"
+          },
+          {
+            "number": 28,
+            "topic": "Negative prefixes -ni and -na",
+            "status": "drafted"
+          },
+          {
+            "number": 29,
+            "topic": "Person endings in present and past",
+            "source": "Belelli 2021 §3.13.5, pp.159–161",
+            "status": "drafted; compare source tables"
+          },
+          {
+            "number": 30,
+            "topic": "Present indicative",
+            "source": "Belelli 2021 §3.13.6.1, pp.162–165",
+            "status": "listed in earlier record; sequence discontinuity"
+          },
+          {
+            "number": 31,
+            "topic": "Present subjunctive",
+            "source": "Belelli 2021 §3.13.6.2, pp.165–166",
+            "status": "listed in earlier record; sequence discontinuity"
+          },
+          {
+            "number": 32,
+            "topic": "Imperative and prohibitive",
+            "source": "Belelli 2021 §3.13.6.3, pp.167–169",
+            "status": "drafted; tables require detailed checking"
+          },
+          {
+            "number": 33,
+            "topic": "Preterite/simple past",
+            "source": "Belelli 2021 §3.13.7.1, pp.169–170",
+            "status": "drafted; old tables must be rechecked"
+          },
+          {
+            "number": 34,
+            "topic": "Imperfect",
+            "source": "Belelli 2021 §3.13.7.2, pp.170–172",
+            "status": "drafted; analysis of -ā- is unresolved"
+          },
+          {
+            "number": 35,
+            "topic": "Past subjunctive",
+            "source": "Belelli 2021 §3.13.7.3, p.172 onward; checkpoint notes Fattah 2000",
+            "status": "drafted; source/corpus scope and paradigm require close verification"
+          },
+          {
+            "number": 36,
+            "topic": "Present perfect",
+            "source": "Belelli 2021 §3.13.8.1, pp.173–175",
+            "status": "drafted; auxiliary table must be compared with original source"
+          },
+          {
+            "number": 37,
+            "topic": "Pluperfect",
+            "source": "Belelli 2021 §3.13.8.2, pp.175–176",
+            "status": "drafted; high risk of form errors; not approved"
+          },
+          {
+            "number": 38,
+            "topic": "Infinitive and past participle",
+            "source": "Belelli 2021 §3.13.9, pp.176–177",
+            "status": "drafted; suffixes and examples require checking"
+          },
+          {
+            "number": 39,
+            "topic": "Summary of verbal system",
+            "source": "Belelli 2021 §3.13.10, p.178",
+            "status": "teaching summary, not new evidence"
+          },
+          {
+            "number": 40,
+            "topic": "Coordination",
+            "source": "Belelli 2021 §3.14.1, pp.195–196",
+            "status": "drafted; examples and section references require checking"
+          }
+        ],
+        "numberingConflict": {
+          "conflictingRecord": "Closeout snapshot 2026-11-28 lists 35–40 as complement/adverbial/conditional clauses and word formation/conversion/compounds.",
+          "checkpointRecord": "Continuation checkpoint 2026-12-06 lists 35–40 as past subjunctive, present perfect, pluperfect, non-finite forms, verbal-system summary, and coordination.",
+          "resolution": "Unresolved. Keep both records; do not assign canonical lesson IDs or continue from 41 until original chat/source documents reconcile the sequence."
+        }
+      }
     },
     "nominalMorphologyContinuation": {
       "lessons": "671–695",
