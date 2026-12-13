@@ -12,9 +12,9 @@ This matrix checks that the preserved Appendix v1.6 extraction, first-pass QA fi
 
 | Appendix | Source section and printed pages | Current review status | Publication constraint |
 |---|---|---|---|
-| 382 — indefinites | §3.6, pp.111–118; §3.6.1, pp.118–119 | Dedicated inventory and construction-delta audit completed; not every archived sentence rechecked | Polarity, construction, category, and person/thing distinctions must remain explicit |
-| 383 — place/direction adverbs | §3.9.3, p.128; contextual cross-references in §§3.11 and 3.13 | Dedicated inventory/gloss correction completed; sentence-level contextual review remains | Do not assign category from an isolated headword; preserve directional/source readings |
-| 384 — manner/time adverbs | §§3.9.1–3.9.2, pp.126–128 | Dedicated inventory and source-provenance audit completed; full learner adaptation still pending | Keep conversational-corpus forms and Fattah-attributed form separate from seven-text corpus |
+| 382 — indefinites | §3.6, pp.111–118; §3.6.1, pp.118–119 | Dedicated inventory audit plus three archived example cross-checks completed; full sentence/context audit remains open | Polarity, construction, category, and person/thing distinctions must remain explicit |
+| 383 — place/direction adverbs | §3.9.3, p.128; contextual cross-references in §§3.11 and 3.13 | Every archived lexical row compared with source gloss; contextual QA completed; no full corpus syntax audit | Do not assign category from an isolated headword; preserve directional/source readings |
+| 384 — manner/time adverbs | §§3.9.1–3.9.2, pp.126–128 | Every archived lexical row compared with source gloss; provenance and omissions audited; learner adaptation still pending | Keep conversational-corpus forms and Fattah-attributed form separate from seven-text corpus |
 | 385 — comparison | §3.2.1, pp.91–93 | Dedicated construction, example, transcription and evidence-limit audit completed | Sparse superlative corpus evidence; no complete productive paradigm may be inferred |
 | 386 — quantity/degree | §3.9.4, p.128; cross-reference §3.2.1, pp.91–93 | Dedicated inventory and interpretation audit completed | Distinguish amount, restrictive ‘only’, lower-bound ‘at least’, and context-sensitive har čī |
 | 387 — discourse particles/additive clitic | §§3.10–3.10.1, pp.129–130 | Dedicated inventory, examples and allomorphy audit completed | Preserve pragmatic context, exact segmentation, allomorphy and tentative analyses |
@@ -54,6 +54,11 @@ For Appendix 384, retain provenance distinctions: kwil(l)an and hödudan are fro
 
 ## Final disposition
 
-The six appendices now have dedicated source-delta correction notes. This does **not** mean all examples in the historical extraction have undergone line-by-line syntactic and discourse review. Appendices 382–384 still require sentence-by-sentence contextual checks; Appendix 385 has sparse superlative evidence; Appendices 386–387 are source-checked at their inventory/section levels but still need learner-facing editorial review. No appendix is authorized for publication as a universal Laki lesson.
+The six appendices now have dedicated source-delta correction notes. This does **not** mean all examples in the historical extraction have undergone line-by-line syntactic and discourse review. Appendix 382's three archived examples and the Appendix 383–384 inventory rows have now been checked against source lines; this is not a full syntactic review of all narrative corpus occurrences. Appendix 385 has sparse superlative evidence; Appendices 386–387 still need learner-facing editorial review. No appendix is authorized for publication as a universal Laki lesson.
 
 The v1.6 archive is preserved as historical source material. Any clean edition must be assembled from the original source plus these correction layers, with source transcription, gloss, context translation, dialect, provenance, Avasin teaching form, and confidence kept in separate fields.
+
+
+## Contextual QA supplement — 2026-12-13
+
+A row-by-row contextual QA pass for Appendices 382–384 is now recorded in `Belelli_2021_Appendices_382-384_Contextual_QA_2026-12-13.md`. The three archived Appendix 382 example sentences match Belelli examples (171)–(173); every archived lexical row in Appendices 383 and 384 was compared with the source gloss, and missing entries, over-broad glosses, the provenance of `zim(is)sānal`, and the three distinct functions of `har` were documented. This is inventory/example-level QA, not full syntactic annotation of the entire seven-text corpus.
