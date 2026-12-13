@@ -166,3 +166,17 @@ The 2025 *Dawāt* article's footnotes independently give vol.3 no.1, p.705 and p
 The 2000 thesis's own bibliography (entry 138) separately identifies another article by Abd al-Rahman Maaruf, «اوربيلي والدراسات الكردية», in vol.3, section 1 (1975), entry 137. This nearby listing may help locate the journal issue but does not prove that the dictionary-history article is in the same issue. Relevant online thesis source: https://www.kurdipedia.org/files/books/2022/445655.PDF ; inspected lines 484, 695, 3824–3828 (search refs turn511869view0 and turn511869view1).
 
 **Current source status:** no primary scan of the 1975 article or original journal contents page has yet been found. Keep volume/issue and page range explicitly disputed. Do not silently treat 708, 705, or 728 as a corrected page number; they may refer to different portions of the same article, but that cannot be confirmed without the original.
+
+
+## 15. Further bibliographic cross-check: issue chronology and page citations (2026-12-13)
+
+Additional records strengthen the case for preserving, rather than silently resolving, the conflicting volume data:
+
+1. The Iraqi National Library and Archives catalogue record no. 564606 describes a 1973 offprint printed by the Kurdish Scientific Academy Press and says it is taken from the first issue of *مجلة المجمع العلمي الكردي*. This supports the existence of an inaugural journal issue in 1973, but the catalogue record is for a different article («حركة الشيخ محمود والعلاقات الدولية», pp.730–741), not for Maaruf's dictionary-history article.
+2. The 2000 Salahaddin University MA thesis by Tariq Muhammad Urheim cites Maaruf's article in footnote 4 as vol.1, section 1 (1975), p.708; its bibliography entry 138 instead lists vol.3, section 1 (1975). In the body, another note cites Maaruf's work at pp.72–74 without full journal details. Its bibliography also lists a separate 1975 Maaruf translation «اوربيلي والدراسات الكردية» under vol.3, section 1, pp.113–142.
+3. A separate 2022 thesis PDF search result cites Maaruf's dictionary-history article at p.706 (without a visible volume/issue in the returned snippet). This is another secondary page citation, not a primary scan.
+4. The 2025 *Dawāt* article cites the same work at pp.705, 710–720, 720–726, and 728 in its footnotes, while its bibliography gives vol.1 no.1. These page references suggest the article may span a substantial range around pp.705–728, but the exact start/end and pagination cannot be established from secondary citations alone.
+
+**Careful inference:** the National Library record that the journal's first issue appeared in 1973 and the 2000 thesis's own bibliography placing two Maaruf-related articles in vol.3, section 1 (1975) make the vol.3/1975 record plausible. This is not sufficient to declare it definitive: the same thesis footnote gives vol.1, section 1, and the 2025 *Dawāt* bibliography repeats vol.1. No original 1975 journal contents page, cover, or p.705–728 scan has been inspected. Keep the bibliographic status as unresolved; record the exact variant per source.
+
+Sources inspected: Iraqi National Library catalogue record 564606 (https://www.iraqnla.gov.iq/opac/fullrecr.php?hl=ara&nid=342172); Urheim MA thesis (https://www.kurdipedia.org/files/books/2022/445655.PDF), especially lines 679, 695, 3824–3828; 2022 thesis citation search result p.706 (turn744524search17); 2025 *Dawāt* article (https://iasj.rdd.edu.iq/journals/uploads/2025/04/08/99bdd896659b6c6a455ec861facb0ea3.pdf), especially p.189 and footnotes 60, 65–67.
