@@ -17,7 +17,7 @@ The archived v1.6 text remains an immutable historical extraction. This register
 ## Appendix 382 — indefinites
 
 1. **`kas(ī)`:** preserve both ‘one/somebody/someone’ and the negative-sentence reading ‘nobody/no one’; do not reduce it to a positive indefinite only.
-2. **`hin(ī)` / `(ye) hin(ī)`:** the archive's single gloss ‘something’ is incomplete. Include the contextual ‘this and that’ value only where supported, and record the possessive construction (‘that/those of; belonging to’) separately with its own examples (Belelli, printed pp.133–134).
+2. **`hin(ī)` / `(ye) hin(ī)`:** the archive's single gloss ‘something’ is incomplete. Include the contextual ‘this and that’ value only where supported, and record the possessive construction (‘that/those of; belonging to’) separately with its own examples (Belelli, printed pp.113–114).
 3. **`har čī / har če` and `har kī / har ke`:** retain the distinction between things (‘whatever/anything/whichever’) and persons (‘whoever/anybody’).
 4. **`yak(ī), yek(ī)`:** add the distributive ‘each (one)’ use for `yak` where the source context supports it.
 5. **`fiɫān` vs. `fiɫānī`:** preserve the source's category distinction: `fiɫān` is pronominal and adjectival; `fiɫānī` is pronominal.
@@ -30,13 +30,14 @@ The archived v1.6 text remains an immutable historical extraction. This register
 ## Appendix 383 — place and direction adverbs
 
 Correct the archive's glosses as follows:
-- `ařetā`: ‘back’; do not infer ‘returning’ as a verbal noun.
-- `ařer`: ‘(to) here’.
-- `vera`: ‘(to/from) here’; the direction/source reading depends on context.
-- `va/=a nwā`: ‘before, over’; do not reduce it to ‘front/up’.
-- `va/=a sar`: ‘up(wards)’; keep it distinct from `va/=a nwā`.
+- `ařyā/ařya`: ‘back’ [4:137], [1:79]; `ařer`: ‘(to) here’ [4:151]; `ařetā`: ‘back’ [4:150].
+- `dīm`: ‘behind’ [1:126]; `era`: ‘here’ [2:78]; `vera`: ‘(to/from) here’ [7:7]; `wira`: ‘there’ [1:49].
+- `va/=a deyšt`: ‘outside’ [2:42]; `va/=a dimā`: ‘back’ [1:73]; `va/=a sar`: ‘up(wards)’ [2:99]; `va/=a nām`: ‘inside’ [1:131]; `va/=a nwā`: ‘before, over’ [6:184]; `va/=a xwor`: ‘down(wards)’ [1:44]; `maqrib`: ‘west(wards)’ [2:86].
+- `har je`: ‘wherever’ [2:8]. The plural marker `-al` can form approximate place adverbs, e.g. `wirala` ‘thereabout’ [1:115]; reduplication occurs in `va/=a düredür` ‘from afar’ [1:124].
 
-Some items can also act as prepositions or parts of complex predicates. Their syntactic category must be assigned from a sentence, not from an isolated headword.
+Editorial cautions: `ařetā` is glossed ‘back’, not ‘returning’; `vera` permits ‘to/from here’; do not flatten the context-sensitive direction/source distinction. The forms `va/=a nwā` and `va/=a sar` have distinct source glosses.
+
+Some items can also act as prepositions or parts of complex predicates. Their syntactic category must be assigned from a sentence, not from an isolated headword. The class also includes noun-adverbs and forms with demonstrative or indefinite material.
 
 **Disposition:** list retained as a research draft; contextual examples and several forms still require direct page review.
 
@@ -49,7 +50,7 @@ Required corrections:
 - `har`: separate its repeated/continuous adverbial function from its indefinite-adjective and discourse-particle functions.
 - `zim(is)sānal`: identify its evidence as Fattah (2000:654), not as an independently attested Belelli Harsini corpus example.
 
-The remaining forms, source contexts and example numbering are not fully audited.
+The first-pass inventory is now checked against the full-text PDF for §3.9.1–3.9.3. Preserve the source's separate corpus citations: `kwil(l)an` and `hödudan` are from the conversational corpus; `zim(is)sānal` is attributed to Fattah (2000:654), not independently attested in Belelli's seven-text corpus.
 
 **Disposition:** partially checked; not ready for learner adaptation.
 
@@ -126,3 +127,15 @@ Do not reuse the previous v1.6 allomorphy paragraph; its environment-to-form map
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: 10.20378/irb-51703.
 
 Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Leuven: Peeters. (Cited here only for the `zim(is)sānal` source attribution recorded in the audit.)
+
+
+## Full-text source recheck — 2026-12-13
+
+The University of Bamberg repository PDF was located and checked directly. The printed page numbers are those printed in the book; PDF page indices are not printed page numbers.
+
+- §3.6, printed pp.111–118: the possessive construction with `hin` is example (184), printed p.114. The earlier note “pp.133–134” mistakenly used PDF page labels / extraction line labels as if they were printed page numbers. Correct all references to **printed p.114** (within §3.6, pp.111–118).
+- §3.9.1–3.9.3, printed pp.126–128: the adverb inventory and contextual categories have been checked against the full text. See the expanded inventory above.
+- §3.10–3.10.1, printed pp.129–130: the discourse-particle and additive-clitic account, including allomorphy, has been checked against the full text. See Appendix 387 above.
+
+Primary PDF record: University of Bamberg FIS, `fisba51703.pdf`, DOI 10.20378/irb-51703. The book is CC BY 4.0, excluding cover, quotations and figures. The source itself describes Harsini as a specific variety documented in Harsin; do not generalize its forms to all Laki varieties.
+
