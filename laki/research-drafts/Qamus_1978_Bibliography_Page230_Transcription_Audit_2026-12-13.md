@@ -1,0 +1,49 @@
+# Qāmūs (Lak) wa (Lor) (1978) — Bibliography on p.230: Transcription and Verification Audit
+
+Date: 2026-12-13  
+Primary source: user-supplied scan, physical PDF p.230 (printed folio 230).  
+Method: 3× enlarged page rendering, cropped visual inspection, and comparison with independently indexed bibliographic references.
+
+## 1. What the page contains
+
+The upper block is headed «فەرهەنگەکان» and introduces five dictionaries/works used by the compiler. A separate lower block is headed «سوپاس و نواڕشت» and is an acknowledgements/note section, not part of the bibliography.
+
+## 2. Provisional reading of the five entries
+
+The following is a conservative reading of the printed lines. Titles and names are retained in a normalized Kurdish-script transcription only where the scan is sufficiently legible; uncertain details are marked.
+
+| No. | Provisional transcription from p.230 | Verification status |
+|---|---|---|
+| 1 | فەرهەنگی عەمید — فارسی — حەسەن عەمید | The title/author pairing is independently corroborated as Farhang-e Amid by Hassan Amid. The scan's exact edition, volume, and publication year are not supplied in this line. |
+| 2 | فەرهەنگی خاڵ — [٣ بەرگ؟] — شێخ محەمەدی خاڵ | The title and author are independently corroborated. The small numeral/volume wording in the scan needs a separate close crop before being treated as an exact volume statement. |
+| 3 | فەرهەنگی مەهاباد — گیوی موکریانی | Title and author are independently corroborated. The line itself does not give a publication year or edition. |
+| 4 | فەرهەنگی کشتوکاڵ — [ناوی نووسەر بە خوێندنەوەی سکان نادڵنیا] | The scan's name is not transcribed definitively. Independent Kurdish bibliographic discussion attributes a work titled «فەرهەنگی کشتوکاڵ» to مەعروف قەرداغی and dates a second volume to 1972. This is a plausible identification, not yet a proven match to every character in this line. |
+| 5 | دەستور و فەرهەنگی زمانی کوردی — عەرەبی، فارسی — مەلا عەڵائەدین سەجادی | The scan appears to name a Kurdish-Arabic-Persian work associated with Alaaddin Sajadi. Independent sources confirm a Kurdish-Arabic-Persian dictionary by Alaaddin Sajadi published in 1962; exact title wording on this line needs further comparison. |
+
+## 3. Separate acknowledgement block
+
+The lower heading reads «سوپاس و نواڕشت» (reading of the second word is provisional). It contains a prose acknowledgement naming individuals and describing help received during preparation of the dictionary. This paragraph is not a bibliographic entry. Exact personal-name transcription is deferred because the scan's small type and image quality do not support a reliable normalized reading.
+
+## 4. Independent evidence consulted
+
+- VejinLex's entry for «فەرهەنگی خاڵ» identifies Sheikh Muhammad Khal as author and gives the publication range 1960–1976: https://lex.vejin.net/fa/dict/xall
+- Open Library records *Farhang e Amid* by Hassan Amid, including a 2003 edition: https://openlibrary.org/books/OL15561895M/Farhang_e_Amid
+- A Kurdish book catalogue identifies *فەرهەنگی مەهاباد* by Givî Mukriyani and lists a 2012 second edition: https://www.ahmadekhani.com/book/item-1785741564/
+- A Kurdish historical discussion identifies *فەرهەنگی کشتوکاڵ* with مەعروف قەرداغی and refers to its second volume (1972): https://www.kurdipedia.org/files/books/2022/416572.PDF
+- A separate Kurdish discussion records a Kurdish-Arabic-Persian dictionary by عەڵادین سەجادی in 1962: https://www.kurdipedia.org/files/books/2022/403112.PDF
+
+These independent records corroborate some author/title pairings, but they do not prove that the edition details in those records are the same editions consulted by the 1978 compiler.
+
+## 5. Bibliographic conclusions and cautions
+
+1. The bibliography page is a list of five dictionaries/works, not a full formal bibliography: publication place, publisher, and year are not consistently provided.
+2. Entries 1–3 can be identified with reasonable confidence at the title/author level.
+3. Entry 4 is likely the *Farhang-i Kishtu-kal* associated with مەعروف قەرداغی, but the scan reading must remain provisional until checked against a sharper crop or another edition.
+4. Entry 5 likely refers to the Kurdish-Arabic-Persian dictionary associated with عەڵائەدین سەجادی, but exact title wording is unresolved.
+5. The acknowledgement paragraph must not be mixed into the source list.
+6. None of these five sources is automatically a Laki-language source. Their dialect/language coverage must be assessed individually before use in the Laki curriculum.
+7. No lexical data is extracted or promoted by this audit.
+
+## 6. Next step
+
+Inspect a higher-resolution crop of the fourth and fifth entries and compare the title-page/catalogue records for the exact editions. Then transcribe the p.230 acknowledgement separately only if its contributors are relevant to the source history.
