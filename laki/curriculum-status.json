@@ -200,7 +200,7 @@
     "liveLessonIndex": "lessons/index.json",
     "currentState": "Laki landing page and catalog route are on the feature branch. Historical progress and source boundaries are recorded here. No Laki lessons have yet been registered in the live lessons/index.json because the learner-facing Laki texts and audited page assets are not ready.",
     "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete.",
-    "nextGate": "Recover original lesson text and source evidence, reconcile numbering, write and review learner-facing lessons in Laki, then create lesson pages and integrate them into the catalog/progression system."
+    "nextGate": "Preserve and source-audit the recovered v4.9 word-formation draft as an editorial reference, recover original lesson texts and source evidence, reconcile numbering, write and review learner-facing lessons in Laki, then create lesson pages and integrate them into the catalog/progression system."
   },
   "projectPrinciples": [
     "The final learner-facing course lessons must be written in Laki, based on verified Laki data. Sorani may be used for research notes and editorial explanations, not as a substitute for Laki lesson prose.",
@@ -288,5 +288,26 @@
       "source": "Taghipour & Kahnemuyipour 2025, Agreeing against the odds: When clitic clusters trigger agreement",
       "scope": "Split ergativity and agreement; verify underlying dialect data and methodology before teaching."
     }
+  ],
+  "recoveredDrafts": [
+    {
+      "file": "Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md",
+      "status": "editorial-research-draft",
+      "scope": "Derivation, reduplication and compounding in Harsini Laki",
+      "source": "Belelli 2021, Chapter 4, pp. 213–225; §3.1.5.2 for compound marker =a",
+      "qaFile": "Harsini_Word_Formation_V4_9_Compound_Gloss_QA_2026-12-09.md",
+      "caveats": [
+        "This is a Sorani-language research/teaching draft, not final Laki-language learner prose.",
+        "Its Harsini examples must remain labelled Harsini.",
+        "Gloss QA corrections are recorded; each example still needs line-by-line comparison with the cited source pages.",
+        "Keep -a- (morphological linker), =a (clitic), and -a/-ka (definiteness marking) distinct."
+      ]
+    }
+  ],
+  "researchArchiveFindings": [
+    "Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx records Course 1 preparatory notes 1–25 and Course 2 sequence 35–77, with unresolved numbering conflicts for 35–40 and source-audit needs.",
+    "Avasin_Laki_Appendices_330-406_Archive_v1.0.docx is a topic register, not a verbatim archive of the full lesson texts.",
+    "Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx states final learner-facing course lessons must be written in Laki; Sorani notes are research scaffolding only.",
+    "Avasin_Laki_Research_Appendix_v0.5.docx adds recent research sources on verbal particles, split ergativity, Češin nominal morphology, and Kakavandi pronouns; variety and methodological scope must be kept explicit."
   ]
 }
