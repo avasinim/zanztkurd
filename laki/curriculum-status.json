@@ -232,9 +232,9 @@
     "landingPage": "laki.html",
     "catalogRoute": "lessons/catalog.html → ../laki.html",
     "liveLessonIndex": "lessons/index.json",
-    "currentState": "The Laki landing page, both South Ring entry routes, and sitemap inclusion are on the feature branch. Course inventory has been clarified: Course 1 has a 25-topic preparatory record but original learner texts are unrecovered; Course 2 has a 24-theme proposed outline and conflicting historical lesson numbering, while lessons 671–695 are a separate nominal-derivation strand. No Laki learner lessons are registered in the live lessons/index.json because audited Laki-language lesson texts are not ready. Live GitHub Pages deployment has not been updated.",
+    "currentState": "The Laki landing page, both South Ring entry routes, and sitemap inclusion are on the feature branch. Course inventory has been clarified: Course 1 has a 25-topic preparatory record but original learner texts are unrecovered; Course 2 has a 24-theme proposed outline and conflicting historical lesson numbering, while lessons 671–695 are a separate nominal-derivation strand. No Laki learner lessons are registered in the live lessons/index.json because audited Laki-language lesson texts are not ready. Live GitHub Pages deployment has not been updated. Course 2 Harsini numeral and classifier audit added for Belelli 2021 §§3.7–3.8 pp.121–125; corpus-attested gila is distinguished from classifier forms reported secondarily but unattested in the sampled corpus. This remains research documentation, not learner-facing Laki prose.",
     "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete.",
-    "nextGate": "Course 2 source audits now cover noun morphology, adjectives/comparison, personal pronouns/clitics/reflexives, demonstratives, interrogatives and indefinites. Next source audit: numerals and classifiers/measure words (§§3.7–3.8), then adverbs and discourse particles (§§3.9–3.10). Keep Harsini-only scope and distinguish well-attested forms from single-occurrence evidence.",
+    "nextGate": "Course 2 source audits cover noun morphology, adjectives/comparison, personal pronouns/clitics/reflexives, demonstratives, interrogatives/indefinites, and numerals/classifiers/measure words (§§3.7–3.8). Next audit adverbs and discourse particles (§§3.9–3.10). Keep Harsini-only scope and distinguish corpus-attested forms from elicitation, DoBeS and secondary literature.",
     "migratedResearchDrafts": [
       "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md",
       "laki/research-drafts/Harsini_Word_Formation_V4_9_Compound_Gloss_QA_2026-12-09.md",
@@ -262,7 +262,8 @@
       "laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_343-348_Audit_2026-12-13.md",
       "laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_349-354_Audit_2026-12-13.md",
       "laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_355-360_Audit_2026-12-13.md",
-      "laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_361-366_Audit_2026-12-13.md"
+      "laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_361-366_Audit_2026-12-13.md",
+      "laki/research-drafts/Course2_Harsini_Numerals_Classifiers_SourceAudit_2026-12-13.md"
     ],
     "migratedArchiveSnapshots": [
       "laki/archive/Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.md",
@@ -331,13 +332,13 @@
       }
     },
     "course2": {
-      "recentConversationSequence": "35–77",
+      "recentConversationSequence": "35–77; canonical numbering unresolved",
       "status": "mixed-draft-and-research-notes",
       "recordedRanges": {
         "35–40": "complement/adverbial/conditional clauses; word formation; conversion; compounds (numbering conflict with earlier closeout record; resolve before assigning official IDs)",
         "41–46": "noun number, definiteness, grammatical gender, unmarked nouns, plural markers, Ezafe and nominal relations",
         "47–54": "adjectives, comparison, independent/bound pronouns, possession, reflexives/reciprocals, demonstratives, interrogatives",
-        "55–60": "indefinites, -tir, numerals, classifiers, adverbs, discourse particles",
+        "55–60": "indefinites, -tir, numerals, classifiers, adverbs, discourse particles; source audits now cover numerals/classifiers separately",
         "61–65": "adpositions, conjunctions, main/subordinate clauses, adverbial and conditional clauses",
         "66–72": "word formation, nouns and noun phrases, Ezafe, reduplication, compounding, derivational affixes, complex words",
         "73–77": "verbal stems, present indicative, simple past, imperfect, present subjunctive, imperative/prohibitive, past subjunctive"
@@ -477,7 +478,8 @@
           "checkpointRecord": "Continuation checkpoint 2026-12-06 lists 35–40 as past subjunctive, present perfect, pluperfect, non-finite forms, verbal-system summary, and coordination.",
           "resolution": "Unresolved. Keep both records; do not assign canonical lesson IDs or continue from 41 until original chat/source documents reconcile the sequence."
         }
-      }
+      },
+      "sourceAuditProgress": "Harsini source audits through §§3.7–3.8 (numerals, classifiers and measure words) recorded; §§3.9–3.10 next. These are source notes, not completed learner lessons."
     },
     "nominalMorphologyContinuation": {
       "lessons": "671–695",
@@ -791,5 +793,8 @@
     "Course 2 Harsini personal pronouns and clitics source audit 2026-12-13: documented independent pronoun paradigm, bound clitic paradigm and allomorphy, syntactic functions, reflexive wiž paradigm and reciprocal evidence from Belelli 2021 §3.3 pp.93-102. Explicitly separates Harsin from Kakavandi and Češin; reciprocal yaktir(ik)ī is reported by Fattah but absent from Belelli's Harsini corpus. Page-image and direct corpus cross-check pending.",
     "Course 2 Harsini demonstratives source audit 2026-12-13: documented proximal/distal demonstrative adjectives (ī/e, a), demonstrative particle =a, singular/plural demonstrative pronouns (ya/ava, yāna/yānala, awāna/awānala), and overlap with third-person pronouns from Belelli 2021 §3.4 pp.103-106. Explicitly records =a homophony and category-boundary uncertainty; Harsini-only, page-image and corpus cross-check pending.",
     "Course 2 Harsini interrogatives and indefinites source audit 2026-12-13: documented interrogative forms and category distinctions (§3.5), animacy-sensitive indefinite sets and quantifiers (§3.6), and tir/tirik ‘other’ suffix (§3.6.1), pp.107–119 of Belelli 2021. Rare forms kām/mar and sparse attestations are explicitly flagged; Harsini-only, corpus audio/page-image verification pending."
+  ],
+  "findings": [
+    "Course 2 Harsini numerals/classifiers audit 2026-12-13: documented cardinal and ordinal numeral systems, compound numerals, approximation, distributive repetition, singular counted nouns, classifier and measure-word syntax from Belelli 2021 §§3.7–3.8 pp.121–125. Explicitly separates corpus-attested gila from secondary classifier lists unattested in Belelli's sample, and flags OCR/page-image checks for ordinals. Harsini-only; not learner-facing prose."
   ]
 }
