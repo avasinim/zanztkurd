@@ -124,3 +124,12 @@ Although both studies report nine simple/core vowel categories, their symbols, p
 Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami, and Omid Varzandeh. 2021. “بررسی دستگاه واجی گویش لکی کوهدشت” [Phonological System of Laki Dialect in Kouhdasht: A Survey]. *Journal of Iranian Dialects & Linguistics* 5(2): 295–314. DOI: https://doi.org/10.22099/jill.2021.39390.1229. Official open-access PDF: https://jlil.shirazu.ac.ir/article_6134_932ba7f28e94fbb1525f5d7941aeee27.pdf.
 
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703.
+
+
+## 9. Page-image cross-check of key tables (2026-12-13)
+
+The page images were inspected for:
+- Table 3 and Table 4 on printed p.305 (PDF page index 9): the nine-vowel chart visibly places /i, e, ê, æ/ in the front unrounded column, /ü/ as front rounded, and /u, o, ô, ɑ:/ in the back rounded column. The table image prints the low back vowel with a length mark (/ɑ:/), whereas Table 3 and the conclusion generally transcribe it as /ɑ/. Record this as a source-internal notation inconsistency; do not silently choose one.
+- The onset/coda discussion on printed p.310 (PDF page index 15): the prose explicitly states that /L, ŋ, r/ occur only in coda position and that the onset clusters are built from a voiceless stop plus /w/ or /y/. The table of examples on the following page (Table 11, extracted text p.311) includes /jy/, /hy/ and /by/, which do not satisfy that description under the article's own inventory. The inconsistency remains unresolved; the screenshot of Table 11 was not successfully retrieved in this session, so its example strings are retained from text extraction only.
+
+These checks increase confidence in the chart's layout and the wording on p.310, but they do not resolve the source's /ɑ/~/ɑ:/ notation or onset-cluster contradiction. Persian gloss alignment in Table 3 should still be treated cautiously.
