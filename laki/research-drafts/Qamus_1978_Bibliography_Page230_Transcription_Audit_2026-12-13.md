@@ -113,3 +113,25 @@ The 1978 source's p.230 line is visually read as «فەرهەنگی کشتوکا
 - Ferheng.info, «سه‌رچاوه‌ی داڕشتنی فەرهەنگی ئەناهیتا», chronological list item 36 and Kurdish-Kurdish dictionary list item 2: https://ferheng.info/سه‌رچاوه‌ی-داڕشتنی-فەرهەنگی-ئەناهیتا-فەرهەنگی-زمانی-یەکگرتووی-کوردی-هاوچەرخ/
 - Abd al-Rahman Muhammad Amin Zabihi, *Qāmūs-i Zamānī Kurdī: Sەرەتایەکی مێژوویی زمانی کوردی*, Baghdad: Kurdish Knowledge Society Press, 1977, printed pp.56–57, footnote 95: https://www.komak.nu/Kurdi/Kteebkhane/KteebiKOMAK_PDF/Seretay_Qamusi_Zebihi.pdf
 - Hamid Nasir Al-Dhalimy, «قراءة في بحوث الدكتور حسن كامل البصير القرآنية والبالغية واللغوية», *Dawāt*, p.189: https://iasj.rdd.edu.iq/journals/uploads/2025/04/08/99bdd896659b6c6a455ec861facb0ea3.pdf
+
+
+## 11. Correction: identify the actual cited secondary source (2026-12-13)
+
+A closer inspection of the 2025 *Dawāt* article's printed p.189 and its footnotes corrects the source chain recorded in §10. The article's line «السيد معروف قرداغي (القاموس الزراعي)» is tied by footnote 66 to:
+
+**عبدالرحمن معروف، «موجز تأريخ وضع القواميس الكردية»، مجلة المجمع العلمي الكردي، بغداد، المجلد ٣، العدد ١، ١٩٧٥، ص. ٧٢٨.**
+
+The 2025 article's bibliography repeats this title and publication data. Thus the directly identified historical bibliography source is Abd al-Rahman Maaruf's 1975 article, not Zabihi's 1977 *Qāmūs-i Zamānī Kurdī*. The previous §10 wording that described Zabihi 1977 as independently naming the agricultural dictionary is withdrawn: inspection of the accessible 1977 PDF did not establish that claim. The 2025 *Dawāt* article is not an independent primary catalogue record; it is a later citation of Maaruf's 1975 historical survey.
+
+### Corrected evidence assessment
+
+- Ferheng.info independently lists «فەرهەنگی كشتوکال – شێخ مارفی قەرەداغی» and, separately, «فەرهەنگی کشوکال – مەعروف قەرەداغی», vols. 1–2, Baghdad 1971–72.
+- Maaruf's 1975 survey, as quoted/cited in the 2025 *Dawāt* article, attributes an agricultural dictionary to «السيد معروف قرداغي».
+- The 1978 scan itself still reads «فەرهەنگی کشتوکاڵ — شێخ مارفی قەرداغی».
+
+These records justify keeping the two catalogue attributions separate in the research register, but they do not prove that the two names refer to different people. They also do not identify the individual Sheikh Marifi Qardaghî or establish a title-page match for his dictionary. Do not conflate him with the better-known Sheikh Marifi Nodi/Sheikh Marifi Nawdahi without evidence: the epithet and historical identity differ, and no source located so far links that religious figure to this agricultural dictionary.
+
+### Verified citation path
+
+- 2025 *Dawāt* article, printed p.189, footnote 66, and bibliography printed p.195–196: https://iasj.rdd.edu.iq/journals/uploads/2025/04/08/99bdd896659b6c6a455ec861facb0ea3.pdf
+- The footnote identifies Maaruf's 1975 article at p.728. The 1975 original article itself has not yet been located and inspected.
