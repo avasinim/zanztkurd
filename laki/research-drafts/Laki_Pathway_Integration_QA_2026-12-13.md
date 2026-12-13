@@ -28,10 +28,10 @@
 - Updated the Open Graph and Twitter descriptions to match the verified 65-lesson Kurmanji total. The three description fields now consistently report 58 and 65.
 - The course-count wording was not changed; this correction was limited to the conflicting lesson totals.
 
-## Incoming `main` changes — reconciliation required
+## Incoming `main` changes — source-level reconciliation
 
-Compared with the feature branch merge base, `main` contains two commits. The substantive commit adds `kelhuri-grammar-research.html`, a dashboard card linking to it, a link in `learning.html`, and its sitemap entry; the second commit updates the compressed sitemap. These files are not yet present on this feature branch. `learning.html` is changed on both sides: the feature branch has the Laki route correction and existing course selector, while `main` adds the Kelhuri research entry and other learning-page changes. Preserve both sets of changes during a future reconciliation. No merge, rebase, or cherry-pick was performed.
+The two incoming `main` commits were reviewed. Their substantive changes add `kelhuri-grammar-research.html`, a dashboard card, a research-register link in `learning.html`, and a sitemap entry. Those text/source changes have now been carried into this feature branch without removing the Laki route correction. The existing `sitemap.xml.gz` remains owned by `main`; it is not recreated or replaced on this branch, so it remains intact when the branch is later merged. No merge, rebase, or cherry-pick was performed; this is a targeted source-level reconciliation.
 
 ## Disposition
 
-The Laki selector-to-landing-page integration is source-level verified for both South Ring entry points. The catalog lesson totals agree across description, Open Graph and Twitter metadata. Incoming `main` changes are documented for a later non-destructive reconciliation. The pathway remains draft-only and is not approved for public course release.
+The Laki selector-to-landing-page integration is source-level verified for both South Ring entry points. The catalog lesson totals agree across description, Open Graph and Twitter metadata. Incoming `main` source changes are carried into the feature branch; the compressed sitemap remains preserved on `main` for a later merge. The pathway remains draft-only and is not approved for public course release.
