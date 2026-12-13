@@ -401,3 +401,16 @@ The 2025 Zanco Journal bibliography entry attributes «موجز تاريخ وض�
 
 Primary 1985 scan: https://www.hewalname.com/ku/wp-content/uploads/2019/09/%D8%A8%DB%95%D8%B1%DA%AF%DB%8C-%D9%A1%D9%A3%DB%8C-%D8%B3%D8%A7%DA%B5%DB%8C-%D9%A1%D9%A9%D٨٥.pdf
 
+
+
+## 32. Hewalname archive index and additional page-image sampling of 1985 volume 13 (2026-12-13)
+
+The Hewalname journal archive index was opened directly. It lists separate download entries for volume 12 (1985) and volume 13 (1985), and says volumes 1–13 were located, scanned and prepared with assistance from the Vejin Cultural Centre. The dedicated volume-13 link resolves to a 393-page PDF. Archive index lines 120–146 (web view turn195886view0); direct PDF turn338619view0. The scanned title page identifies *The Journal of the Iraqi Academy (Kurdish Corporation)*, volume 13, 1985 (screenshot turn458085view3; front cover turn585523view0).
+
+Additional direct screenshots of the PDF's later Arabic-section pages 378–380 (zero-indexed PDF pages 380–382) were examined (turn458085view0–turn458085view2). These show a continuing Arabic scholarly article and its references, but the sampled pages do not show the title «موجز تاريخ وضع القواميس الكردية» or a verifiable attribution of that title to Maarof. The sample is not exhaustive and cannot establish absence from the volume.
+
+The earlier direct check remains: printed pp.156–157 contain a different article by عبدالرحمن معروف, «كشف بالمقالات المنشورة في المجلات الكردية باللغة الكردية وحول هذه اللغة خلال الأعوام 1970–1979» (turn694094view1–turn694094view2). Thus the volume demonstrably contains at least one Maarof article, but the Zanco 2025 bibliography's separate citation «موجز تاريخ وضع القواميس الكردية», vol.13 (1985), is still not verified in the primary scan. It may be a conflated bibliographic record; do not mark it definitively erroneous until contents and the full volume are checked page by page.
+
+Important adjacent control: Hewalname's archive index lists *Govarî Korî Zanyarî Kurd* vol.3 part 2 under 1976, whereas the scanned cover of the primary source containing Maarof's «موجز...» says 1975. Record the cover date and archive-index discrepancy separately; do not silently harmonize them (audit §30).
+
+Sources: Hewalname archive index https://www.hewalname.com/ku/?p=1378 ; volume-13 scan https://www.hewalname.com/ku/wp-content/uploads/2019/09/%D8%A8%DB%95%D8%B1%DA%AF%DB%8C-%D9%A1%D9%A3%DB%8C-%D8%B3%D8%A7%DA%B5%DB%8C-%D9%A1%D9%A9%D9%A8%D5.pdf
