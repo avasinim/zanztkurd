@@ -548,6 +548,19 @@
         "Records source examples and retains uncertainty in the analysis of düredür."
       ],
       "caveat": "Harsini-specific research/editorial material; not final learner-facing Laki prose. Preserve source transcription and do not generalize to all Laki."
+    },
+    {
+      "file": "Harsini_Compounding_Source_Verification_2026-12-09.md",
+      "status": "source-verified-correction-note",
+      "repositoryPath": "laki/research-drafts/Harsini_Compounding_Source_Verification_2026-12-09.md",
+      "source": "Belelli 2021 §4.3, pp.220–225",
+      "scope": "Harsini copulative, dependent determinative and descriptive determinative compounds",
+      "findings": [
+        "Records source classification and attested compound examples with exact scientific transcription.",
+        "Preserves uncertainty for daspā and distinguishes -a- from =a and =ö.",
+        "Corrects kinship compounds, zā- formations, and descriptive-compound classifications; separates pīražin, bīvažin and pīramard."
+      ],
+      "caveat": "Harsini-specific research correction note; preserve source uncertainty and do not generalize to all Laki. Not final learner-facing Laki prose."
     }
   ],
   "researchArchiveFindings": [
@@ -556,6 +569,7 @@
     "Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx states final learner-facing course lessons must be written in Laki; Sorani notes are research scaffolding only.",
     "Avasin_Laki_Research_Appendix_v0.5.docx adds recent research sources on verbal particles, split ergativity, Češin nominal morphology, and Kakavandi pronouns; variety and methodological scope must be kept explicit.",
     "Recovery audit 2026-12-12: Research Archive v1.3 records appendices 77–160 as topic summaries, not full verbatim texts; Course 1 lessons 1–25 remain topic-family inventory only; Course 2 original texts 1–19 and 26–34 were not found in the inspected Library records; the 35–40 conflict remains unresolved. See laki/research-drafts/Recovery_Audit_Original_Lesson_Texts_2026-12-12.md.",
-    "Additional source-correction addendum recovered 2026-12-12 and committed to feature branch: Harsini_Word_Formation_Additional_Corrections_2026-12-09.md. It corrects prefix glosses and distinguishes reduplication from distributive clitic constructions; Harsini-specific only."
+    "Additional source-correction addendum recovered 2026-12-12 and committed to feature branch: Harsini_Word_Formation_Additional_Corrections_2026-12-09.md. It corrects prefix glosses and distinguishes reduplication from distributive clitic constructions; Harsini-specific only.",
+    "Harsini compounding source-verification note recovered from Library and committed to feature branch: Harsini_Compounding_Source_Verification_2026-12-09.md. It records §4.3 pp.220–225 corrections and maintains the Harsini-only evidence boundary."
   ]
 }
