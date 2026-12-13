@@ -230,3 +230,26 @@ This section extracts a compact teaching set from Belelli (2021), §2.2.2, pp.58
 5. These examples are book-located, not independently cross-checked against the seven-text corpus. Do not label them corpus-verified.
 
 **Source locator:** Belelli 2021, §2.2.2, printed pp.58–59 (PDF page corresponding to printed page 58).
+
+
+## 17. Recheck of §2.2.2 against an independently accessible full-text copy
+
+A second accessible copy of Belelli (2021) was located at the Kurdipedia-hosted PDF (book printed p.58; PDF page 79). The extracted page text was opened and checked against the selected lesson examples. The official UNORA repository remains the bibliographic source of record; the alternate copy was used only to recheck the printed page's contents.
+
+### Confirmed corrections and additions
+
+- The source's /i/ : /ī/ subsection contains both `dir` ‘out’ : `dīr` ‘late’ and `si` ‘three’ : `sī` ‘thirty’ (also ‘black’). The second item must not be silently reduced to only ‘black’.
+- The /ü/ : /u/ backness section includes two pairs: `čü` ‘how?’ : `ču` ‘wood’, and `kü` ‘mountain’ : `ku` ‘where?’.
+- The /ī/ : /ü/ roundness section includes both `dīr` ‘late’ : `dür` ‘far’ and `kī` ‘who?’ : `kü` ‘mountain’.
+- The /ö/ : /o/ pair is `böwī` ‘bride’ : `bowe` ‘his/her father’.
+- The source explicitly groups the contrasts as height, backness, roundness, and other contrasts, and calls the entire set “minimal or near-minimal pairs.” Keep that qualification.
+
+### Page and transcription safeguards
+
+The book's printed p.58 corresponds to PDF page 79 in the accessible copy. The text was checked against the extracted page transcription; no screenshot/page-image visual verification was performed in this pass. The book's “Notes on transcription” (printed pp.ix–x) state that its transcription is provisional and minor inconsistencies may remain. Therefore retain Belelli's scientific forms exactly and do not silently normalize them into Avasin spelling.
+
+### Effect on Lesson 01
+
+The six selected examples in the pilot remain present in §2.2.2. The pilot is not exhaustive; future revision may add the two omitted contrast pairs above. The pilot's current six examples should not be described as the complete vowel contrast inventory. Corpus verification and speaker review remain outstanding.
+
+**Sources:** Belelli 2021, §2.2.2, printed p.58 (accessible PDF p.79); “Notes on transcription,” printed pp.ix–x.
