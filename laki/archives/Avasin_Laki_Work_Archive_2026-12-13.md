@@ -1,0 +1,162 @@
+# Avasin Laki Project — Consolidated Work Archive
+
+**Snapshot date:** 2026-12-13  
+**Repository:** `avasinim/zanztkurd`  
+**Working branch:** `feat/avasin-laki-pathway-activation-2026-12-12`  
+**Project status:** research and pathway draft; no learner-facing Laki lesson is approved for publication.
+
+## 1. Purpose and preservation rules
+
+This archive consolidates the work registered in `laki/curriculum-status.json`, the Course 1 research audits and teacher-facing pilots, and the Course 2 Harsini source audits. It is a continuity record, not a claim that the two courses are finished.
+
+- Keep all work on the feature branch. Do not edit `main`, merge PR #144, or publish the draft pathway without explicit approval.
+- Do not add a Laki lesson to `lessons/index.json` until it has a complete learner-facing Laki text, source references, qualified speaker review, a learner page, and tested progression metadata.
+- Harsini evidence is not automatically evidence for Kuhdasht, Kakavandi, Češin or every Laki variety. Keep variety labels attached to every claim.
+- Preserve scientific source transcription, glosses, locators, asterisks, parentheses and uncertainty. Do not silently normalize source data into Avasin spelling.
+- Treat Avasin orthography as an educational proposal, not a universally accepted Laki standard.
+- Preserve the user's spelling requirements: no triple ی; retain specified forms such as فێرکاریی، کوردیی، لەکیی; preserve نیم‌مەودا (U+200C); do not mechanically duplicate و; and retain the requested spellings فێربون، ڕێنوسی، تەنیا، جودا، لێکچوون، لە سەر، دەست‌کاری.
+
+## 2. Course and pathway state
+
+### Course 1 — ڕێنووسی سەرەتاییی لەکی
+
+- The recovered project record lists 25 preparatory topics, but the original verbatim learner-facing lesson texts and a fully audited topic-to-lesson mapping have not been recovered.
+- Eight Harsini-specific teacher-facing pilot scaffolds are recorded (see Section 3).
+- These pilots are research/teaching scaffolds, not student-ready Laki prose, not corpus-verified, and not publishable.
+- Course 1's canonical lesson count and final sequence remain unresolved.
+
+### Course 2 — ڕێزمان و مۆرفۆلۆژیی لەکی
+
+- The working outline contains 24 proposed themes; it is not an approved canonical syllabus.
+- Historical records disagree about the sequence for lessons 35–40. Both versions must be retained until the original conversation/export is recovered; do not silently renumber.
+- Lessons 671–695 are a separate supplementary nominal-derivation strand, not canonical website lesson IDs and not the full Course 2 sequence.
+- Extensive Harsini source audits have been made from Belelli (2021), Chapter 3 and related sections (see Section 4). They remain research notes, not learner-facing Laki lessons.
+
+### Website integration
+
+- The Laki landing page, South Ring entry routes and sitemap inclusion are recorded on the feature branch.
+- The landing page identifies the two proposed courses and states that learner-facing pages are not yet published.
+- No Laki learner lessons are registered in the live `lessons/index.json`.
+- The live GitHub Pages deployment has not been updated by this draft work.
+- Draft PR #144 remains unmerged.
+
+## 3. Course 1 — Harsini phonology and orthography work
+
+### Source base
+
+Primary reference:
+
+Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703. Official repository record: https://unora.unior.it/handle/11574/204065.
+
+The accessible full-text PDF extraction has been used for the documented book-page audits. This does not mean that the separate Bamberg corpus audio/transcription files have been downloaded, listened to or checksum-verified.
+
+### Eight teacher-facing pilots
+
+| Pilot | Topic | Evidence and limits |
+|---|---|---|
+| 01 | Phone, phoneme and Harsini vowel contrasts | Selected minimal/near-minimal pairs from §2.2.2, pp.58–59; includes teacher plan and formative check. Six examples in the pilot are not exhaustive. |
+| 02 | Harsini vowel inventory | Nine core vowel phonemes /ī, ü, u, i, e, ö, o, a, ā/; distinguishes marginal sounds in less integrated loans and preserves source caveats. |
+| 03 | Harsini consonant system | 24 listed consonants, two semivowels and three marginal phonemes; uncertain phonemic status of /ŋ, ɫ, ř/ retained. |
+| 04 | Harsini syllable structure | Frequent V, VC, VCC, CV, CVC, CVCC patterns; marginal semivowel-related patterns and cluster-analysis caveats retained. |
+| 05 | Short /i/ deletion | Short central /i/ usually deleted in unstressed position between consonants; optional (i), translations and source corpus locators retained in four examples. |
+| 06 | Vowel coarticulation/coalescence | Conditioned patterns from §2.5.1, pp.63–67; reconstructed forms, phonetic forms, asterisks and uncertain transcription kept distinct. |
+| 07 | /n/ epenthesis/retention | Source discusses /n/ in some vowel sequences with pronouns, prepositions and occasionally numerals; exact examples/environments remain a verification gate. |
+| 08 | Lexical and morphological stress | General stress patterns and stress-attracting suffixes/clitics summarized from §2.6, pp.69–70; exact stress-marked examples and distinctive pairs still require page-level transcription. |
+
+### Additional Course 1 source audits
+
+- Consonant inventory and conditioned realizations; consonant contrasts; comparative developments; gemination.
+- Nine-vowel inventory and phonetic realizations; minimal/near-minimal vowel contrasts.
+- Vowel sequences and syllable structure, including the unresolved analysis of some semivowel sequences.
+- Morphophonology: coarticulation/coalescence, /t/ and /n/ epenthesis/retention, short /i/ deletion and stress.
+- Kuhdasht phonology is kept separate. The available abstract reports 27 consonants, nine simple vowels and six compound sequences, but the full article's tables have not been independently inspected in the latest access check. Do not build a learner IPA chart from the abstract alone.
+- Comparative Harsini/Kakavandi/other variety remarks are labelled by variety and source; no pan-Laki rule is inferred from one variety.
+
+### Important source examples and qualifications
+
+- Belelli's vowel pairs are described as minimal **or near-minimal**; retain this qualification.
+- Harsini short /i/ deletion is described as occurring in unstressed position **between consonants**, not between vowels.
+- The source's /t/ example `bi-ka-t=ā!` is attributed to Fattah (2000:460); Belelli discusses more than one possible analysis. Do not present the /t/ as a settled independent imperative suffix.
+- The source's `<öü>` sequence and some reconstructed forms remain provisional.
+- The phonological status of /ŋ, ɫ, ř/ is treated cautiously by the source.
+- Book-located examples are not to be called independently corpus-verified.
+
+## 4. Course 2 — Harsini grammar and morphology source audits
+
+The following research areas are recorded in the branch manifest and source notes. They are Harsini-specific unless an explicitly separate comparative source is named.
+
+### Nominal and non-verbal categories
+
+- Numerals and classifiers (§§3.7–3.8, pp.121–125), distinguishing corpus-attested `gila` from forms mentioned secondarily but not attested in the sampled corpus.
+- Adverbs and discourse particles (§§3.9–3.10.1, pp.126–130), including flexible adverb categories, discourse functions and =īš allomorphy.
+- Adpositions (§§3.11–3.11.3, pp.131–142): primary/secondary prepositions, circumpositions and qualified analysis of possible postpositions.
+- Conjunctions (§3.12, pp.143–144): clitic =ö, paired conjunctions, yā, valī and discourse particles.
+
+### Verbal morphology and constructions
+
+- Present/Past stem architecture (§§3.13–3.13.1.4, pp.144–152), predictable and unpredictable stem pairs, prefix-conditioned morphophonology, causative/transitivizing -in-/-ān-, and sparsely attested passive -ir-/-yā-.
+- Complex verbs (§§3.13.2–3.13.2.2, pp.152–157): nominal components with light verbs, inflection, optional bi-, and postverbal particles. Corpus examples are distinguished from Fattah secondary citations and other Southern Kurdish comparisons.
+- Modal and negative prefixes (§§3.13.3–3.13.4, pp.157–159): ma-/m-, bi-/b-, ni-ma-, na-/n-, and the distribution of =a; unsupported forms are excluded.
+- Personal endings (§3.13.5, pp.159–162): neutral alignment, Present, Imperative/Prohibitive and Past ending sets, allomorphy and clitic-conditioned final -t.
+- Present-stem finite constructions (§§3.13.6.1–3.13.6.3, pp.162–168): Present Indicative, Present Subjunctive, Imperative and Prohibitive, irregular 'go'/'have', negation and intervening clitics.
+- Past-stem finite constructions (§3.13.7, pp.169–173): Preterite and na- negation; Laki–Kermanshahi ma-Imperfect; Past Subjunctive evidence limits preserved.
+- Present Perfect and Pluperfect (§§3.13.8.1–3.13.8.2, pp.173–176): source paradigms and uncertainties in clitic copula forms retained.
+- Infinitive and Past Participle (§3.13.9, pp.176–177): -(i)n formation, nominal behaviour, secondary-source suffix patterns and low-attestation cautions.
+- Verbal-system summary, copula and existential constructions (§§3.13.10–3.13.11.3, pp.178–188): Present/Past clitic copula, negative copula, qualified bīn forms and hā- locative-existential patterns.
+- Progressive/periphrastic constructions (§3.13.12, pp.189–190): Imperfect functions, present/past auxiliary combinations, har and other qualified constructions.
+- Modality (§3.13.13, pp.190–193): possibility, ability, volition, obligation and letting/hortative constructions, with source limits retained.
+- Physical, mental and emotional states (§3.13.14, pp.193–195; §3.3.2 p.100): Experiencer clitics and state predicates; comparative Češin evidence is not imported into Harsini.
+- Syntax (§3.14, pp.195–212): coordination, parataxis, complementizer ki and variants, complement/relative/adverbial/conditional clauses; ambiguous examples and secondary citations remain qualified.
+- Argument structure, alignment and information structure (§§2.2–2.3, 3.3.2, 3.4 and relevant verbal sections): agreement, optional overt pronouns, dislocation, object/oblique pronouns, Experiencer clitics and tense-sensitive alignment. No blanket SOV claim is asserted.
+
+### Nominal derivation supplementary strand
+
+The separate lesson-theme records 671–695 cover suffixes/prefixes and nominal derivation, including -dā(n), -(i)ssān, hām-, -gar, -čī, -(a)vān, -ar/-ān, -(y)atī, -āna, -akī, -man, -sān, -ānī, -wāna/-wānik, plus review, productivity, semantic grouping, derivation vs. inflection, noun structure, base+suffix analysis, category change and synchronic/diachronic distinctions. These are supplementary teaching/research IDs only; do not treat them as the approved Course 2 sequence.
+
+### Course 2 sequence reconciliation
+
+Two recovered historical records conflict for lessons 35–40:
+- The 2026-11-28 closeout snapshot records complement/adverbial/conditional clauses, word formation, conversion and compounds.
+- The 2026-12-06 continuation checkpoint records Past Subjunctive, Present Perfect, Pluperfect, Infinitive/Past Participle, verbal-system summary and coordination.
+
+Both are preserved in the project register. The 24-theme syllabus-to-evidence map is a proposal, not approved numbering or proof of completed learner lessons.
+
+## 5. Corpus access and evidence limitations
+
+- The Bamberg metadata record lists seven Harsini recordings/texts associated with Harsin (2014); the legacy record and replacement DOI metadata have been located.
+- The legacy PDF preview did not load document content (0%); direct download failed in the recorded retrieval attempts.
+- The replacement DOI metadata hub was identified but the corpus files were not retrieved.
+- No corpus audio has been listened to, no local checksums verified, and no new word-order counts or corpus annotation performed.
+- The University of Bamberg support contact `fdm@uni-bamberg.de` was identified; no email has been sent.
+- Therefore, source-book examples may be book-verified but must not be labelled corpus-verified unless a future independent check is completed.
+
+## 6. Core bibliography and source links
+
+1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065.
+2. Geravand, Karimi Doostan, Gholami & Varzandeh. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2):295–314. Current full text access is not confirmed; abstract-only claims must remain provisional.
+3. Fattah. 2000. Cited secondarily by Belelli for selected Harsini grammatical/phonological examples. Do not imply direct inspection of Fattah unless a separate copy is consulted.
+4. Bamberg Harsini corpus metadata: https://fd-repo.uni-bamberg.de/records/gwpts-v7x40. Replacement DOI: https://doi.org/10.48564/unibafd-5ny05-56352. File access remains unverified.
+
+## 7. Repository safety and publication checklist
+
+- [x] Archive the research and progress state in a dated repository document.
+- [x] Keep changes on the feature branch.
+- [x] Preserve the no-publication rule for incomplete lessons.
+- [ ] Recover original Course 1 learner-facing Laki lesson texts and reconcile the 25-topic preparatory record.
+- [ ] Resolve Course 2 lessons 35–40 numbering only after original source recovery.
+- [ ] Inspect source page images for exact stress-marked examples and distinctive stress pairs.
+- [ ] Retrieve and inspect Bamberg corpus PDF/audio; verify checksums and corpus locators before claiming corpus verification.
+- [ ] Complete qualified Harsini speaker review.
+- [ ] Draft learner-facing lesson texts in Laki (not Sorani research prose).
+- [ ] Build/test learner pages and progression metadata only after the above gates.
+- [ ] Obtain explicit user approval before merging PR #144 or publishing to `main`.
+
+## 8. Next recommended work
+
+1. Inspect Belelli (2021) printed pp.69–70 and transcribe exact stress-marked examples and distinctive pairs with locators/glosses.
+2. Complete source-backed exercises for Course 1 pilots 07–08 only after exact examples are verified.
+3. Continue the Course 1 evidence map without treating the pilots as finished learner lessons.
+4. Keep Course 2 Harsini research audits organized by source section, and only then turn reviewed material into Laki-language teaching text.
+
+---
+**Archive integrity note:** This file is a consolidated human-readable snapshot. The authoritative evolving register remains `laki/curriculum-status.json`; individual research files remain the detailed source records. This archive does not replace them.
