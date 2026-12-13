@@ -69,3 +69,20 @@ That audit already records book-located examples of subject agreement, optional 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69 (original record).
 - University of Bamberg, *Language and corpus resources of the Dept. of General Linguistics* (2026 hub), listing the replacement Laki corpus DOI 10.48564/unibafd-5ny05-56352.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. DOI: 10.20378/irb-51703.
+
+
+## 7. Retrieval recheck — official hub and legacy record (2026-12-13)
+
+A second web check established the following distinction:
+
+- The University of Bamberg hub record `gwpts-v7x40` is explicitly **Collection Metadata-only**. It lists the Laki corpus and points to replacement DOI `10.48564/unibafd-5ny05-56352`, but the DOI target could not be opened by the retrieval service in this session. The hub itself reports zero bytes of data and says to follow the DOI to the resource.
+- The legacy record `53x0k-zxv69` remains publicly indexed and still displays the three downloadable files, including `laki-harsin_all-texts.pdf` (1.4 MB) and its MD5. Its record page and PDF.js preview route open, but the preview remains at 0% and the direct file endpoint returns an inaccessible response. A direct container download of that exact endpoint also failed.
+- Therefore, the newer DOI is a verified **catalogue route**, not verified file access. The legacy record is a verified **file listing and preview route**, not successful retrieval of the PDF bytes.
+
+Verified public pages:
+- Hub: https://fd-repo.uni-bamberg.de/records/gwpts-v7x40
+- Legacy corpus record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- Legacy PDF preview: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69/preview/laki-harsin_all-texts.pdf?include_deleted=0
+- Replacement DOI: https://doi.org/10.48564/unibafd-5ny05-56352
+
+No local checksum verification, transcription inspection, locator cross-check or audio listening has occurred. The access status remains **metadata and endpoint verified; file bytes unavailable**.
