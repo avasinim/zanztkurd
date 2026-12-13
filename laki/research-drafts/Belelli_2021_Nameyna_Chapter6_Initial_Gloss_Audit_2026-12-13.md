@@ -89,3 +89,46 @@ The next extracted block (printed pp.349–356, 358–362) provides a continuous
 - Unit 54 explicitly names Parive. This is a narrative location mention; speaker provenance is independently given in the Text 1 introduction. Do not treat the mention itself as dialect evidence.
 - The indexed extraction contains editorial notes and uncertain/transcription markers (e.g. `{xxx}`, braces, question marks). They are part of the scholarly record and must not be deleted during transcription cleanup.
 - This is still a partial audit of selected units, not a complete gloss alignment or a phonetic verification.
+
+
+## 8. Sequential continuation: units 96–138 (printed pp.362–373)
+
+The full indexed Chapter 6 extraction is now available through the end of Text 1. This closes the earlier access gap at unit 99: the chapter continues through unit 138 and ends with the narrator's explicit closure formula. The following is a selective audit of the newly exposed final section; it is not a full line-by-line re-edition.
+
+| Unit(s) | Source forms / segmentation worth retaining | Gloss/translation facts visible in the source | Audit note |
+|---|---|---|---|
+| 96–97 | `xwidā jift-e=a m-e=a bin=e`; `bowa ma-kat-e=a miney dit-a` | God gives her a couple of sons; the father sets out after the girl. | Unit 96 includes a broken, uncertain clause about where the father goes; preserve editorial markers and do not reconstruct missing material. |
+| 98 | `dit-e=yš yak e dinān-al=ī=a se=a` | “The girl, one of these teeth of hers is black.” | The extracted interlinear line has an apparent transcription/gloss mismatch around `dit-e=yš`; check the page image before parsing `-e` or `=yš` in detail. |
+| 99–100 | `hā-y xana va xana`; `šar=a šar`; `viɫāt=a viɫāt`; `har_čī` | “Are you there?”; “from smile to smile, from town to town, from region to region”; he searches for her. | Cross-check with §3.11.1: `va` may be full preposition; `=a` marks the directional clitic. The source separately cites `xana va xana` in §4.2 as a reduplicated expression retaining full `va`. |
+| 101 | `kwiř=a ma-č-u m-ār-et=e ařā māɫ`; `badbaxt-īk=a` | The boy brings him home; calls him “this miserable one”. | Preserve indefinite marker and the story's shift in participant reference; the English pronoun “him” needs the full narrative context. |
+| 102–103 | `dit=a mö-ün-ī`; `wiž=ī=as=e`; `har_dö kwiř=a mö-w(i)ř-ī`; `āyl-al hardik mird-in=a` | He recognizes her; at night kills both sons; next morning she sees both children dead. | Unit 102 has footnote 162: two 3SG clitic pronouns appear in `wižīase`, one possibly redundant. Keep this as a source observation, not a regular pattern. |
+| 104 | `yak-ī m-e=a ī bāɫ=īš`; `yak-ī a bāɫ=īš=e` | She puts one child under one arm and the other under the other arm; husband runs after her. | Important additive clitic example `=īš` on `bāɫ`; preserve exact host forms. |
+| 105–106 | `har dā-k=yān bī=a`; `ařā pā a dār=a`; `iske=yš` | Father blames the mother; the girl goes to the foot of the tree and prays for redemption. | `iske=yš` is an additive clitic example in a time adverbial context. Unit 106 contains `{xxx}`; do not fill it from conjecture. |
+| 107–108 | `si kamutar`; `bībī_hur`, `bībī_nur`, `bībī_sešame=ymin`; `si gila pař=a` | Three doves appear, identify themselves as Lady Houri, Lady Light, Lady Tuesday, and leave three feathers with instructions to crush/rub the tree leaves. | Preserve source underscores and unusual names. The exact interpretation of `kamutar` is lexical/contextual; do not silently replace the source form. |
+| 109–112 | `m-e bi-č-ī=a`; `imām_řizā`; `kamutar-al`; `ma-č-u gaɫā dār-a`; `hardik āyl-a` | The girl must go to the Imam Reza shrine; doves fly away; she crushes leaves and rubs them under the children's necks; both children sit up again. | Unit 112's final element is rendered `qiŋ=ava` and glossed with a question mark (POST?); translation says “on (their) rears”. Treat gloss as uncertain. |
+| 113–118 | `ařā mašad`; `qwirānxwan`; `bi-č-īm=a`; `pyā-ke=yž` | She carries the children to Mashhad; they grow strong and become Quran readers; the father/husband proposes pilgrimage; they go to Mashhad. | `pyā-ke=yž` is another additive clitic example. Some intervening words are marked `{xxx}`; no reconstruction. |
+| 119–123 | `har=a m-uš-e`; `xwidā xwaš=(i)m=a=yān=a`; `ime=yš=a`; `yahāna` | Repeated discourse marker “keeps saying”; the man asks them to read Quran; they explain their mother's cleaning work at the shrine and ask for permission to visit. | Dense sequence of discourse and clitic forms; compare `=īš` only with the full §3.10.1 allomorphy discussion. |
+| 124–126 | `dā=yš=a va düre_dür`; `ʕarusān-ī`; `pɫāsīkī-e`; `m-āž-in=ö` | The mother goes from afar and sees the father and her husband; asks for a plastic doll; they prepare a table and curtain. | `va düre_dür` is explicitly an ‘from afar’ expression, consistent with the Appendix 383 source delta audit; retain underscore. |
+| 127–130 | `b-uš-ø=a dā=t`; `ʕarusān=a`; `ni-mow nān bi-xw(a)-e`; `dā čü sar āyl wiž=a ...` | They tell the mother/doll to come eat; the narrator asks how a doll could eat; the mother challenges how a mother could kill her own children. | Imperative forms and negative ability construction should be read with the gloss line, not inferred from free translation alone. |
+| 131–135 | `ya bowa=m=a ʕāšiq mi bī=a`; `min ī nama diris kird-im=a`; `hāt-im=a`; `sar āyl-il-a biřī=a`; `kwiř_pādišā` | The girl explains she made and wore the felt to protect herself from her father's advances; says he found her and killed the children. The prince orders preparations for the father's execution. | These are emotionally and narratively significant lines. Keep source wording and the author's gloss separate from any modern editorial interpretation. Units 135–137 contain unclear lexical items and marked gaps. |
+| 136–138 | `haft küra`; `naft=a`; `āgir=ī=a`; `tamām bī-ø` | Seven braziers are brought, the father is placed on them and burned; the father takes the children by the hand; they return home; “This was the end.” | The source text ends at unit 138. Do not remove the narrative's explicit ending or convert this folktale action into a grammatical generalization. |
+
+## 9. Cross-reference corrections and source integrity
+
+1. The source's Chapter 6 actually continues to unit 138 (printed pp.343–373). Earlier retrieval ending around unit 99 was only a truncation of the search display, not the end of the glossed text.
+2. The same forms recur in different analytical contexts: `xana va xana` is discussed in §4.2 as a reduplicated expression with full preposition `va`; `šar=a šar` and `viɫāt=a viɫāt` show the directional clitic `=a`. They must not be collapsed into a single universal reduplication template.
+3. Additive `=īš/=īž` examples now visible in Chapter 6 include `bāɫ=īš` [1:104], `iske=yš` [1:106], `pyā-ke=yž` [1:116], `dā=yš` [1:124], and `ime=yš` [1:121]. These host-conditioned forms are useful corpus evidence for §3.10.1, but do not by themselves establish the entire allomorphy rule.
+4. Unit 112's postposition-like `=ava` remains glossed with uncertainty in the indexed extraction; do not normalize it to a known postposition without page-image inspection.
+5. The ending (units 131–138) explicitly narrates the girl's explanation, the father's punishment and the return home. It contains multiple `{xxx}` or editorially uncertain spans; retain them.
+6. The extracted text is sufficiently continuous to audit the sequence, but its source page images have not yet been inspected. This remains text-extraction QA, not an audio-verified transcript.
+
+## 10. Chapter 6 completion status
+
+- Indexed interlinear text available through unit 138: yes.
+- Selected units 1–138 audited in more than one pass: yes, with gaps and selected focus areas.
+- Full token-by-token alignment against printed page images: no.
+- Chapter 5 vs Chapter 6 systematic collation: no.
+- WAV playback and timestamp verification: no.
+- Learner-facing lesson drafted: no.
+
+The next research pass should be a systematic collation of all 138 units against printed pp.343–373 and the Chapter 5 transcription, with page images and audio consulted where available. No teaching text should be generated until this source audit is complete.
