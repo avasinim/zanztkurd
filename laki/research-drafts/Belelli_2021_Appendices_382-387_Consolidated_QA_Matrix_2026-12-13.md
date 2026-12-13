@@ -67,3 +67,8 @@ A row-by-row contextual QA pass for Appendices 382–384 is now recorded in `Bel
 ## Appendix 385 contextual example QA — 2026-12-13
 
 Added `Belelli_2021_Appendix_385_Contextual_QA_2026-12-13.md`. Examples (85)–(88) were checked against §3.2.1, pp.91–93; the -tirik token in example (84) was restored to full conversational context [laki_conv_1, 1:54–2:08]. The printed form is `qöl-tirik`, not the archive's `qōl-tirik`. The only corpus occurrence of a superlative reported by Belelli is irregular `be(h)tarīn řī`; `nizīktirīn` and `dürtirīn` are lexical illustrations. The evidence remains Harsini-specific.
+
+
+## Contextual QA supplement — Appendices 386–387 — 2026-12-13
+
+Added `Belelli_2021_Appendices_386-387_Contextual_QA_2026-12-13.md`. Appendix 386's full archived inventory was checked against §3.9.4 (printed p.128); source glosses for eqira, aqira, har čī, qirī, ye zaře, fira, lāaqaɫ and faqat are recorded, as are the distinction between restrictive faqat and lower-bound lāaqaɫ, the misplaced xeylī entry, and the p.128/p.129 boundary. Appendix 387 was checked against §§3.10–3.10.1: discourse inventory glosses, God-invoking expressions, examples (223)–(228), and the complete additive-clitic allomorphy. The archive's valā gloss is corrected; examples (225)–(228) are identified as omitted from the extraction; allomorphy and the tentative analysis of yöwš/öwš are restored. Harsini-specific, research only.
