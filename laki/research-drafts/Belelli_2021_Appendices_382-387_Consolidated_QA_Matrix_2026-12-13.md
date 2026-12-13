@@ -91,3 +91,10 @@ Updated the Harsini corpus provenance protocol after discovering the University 
 - Unit 66 is explicitly a cross-page unit; its continuation on p.355 must not be treated as a new utterance.
 - Evidence remains Harsini/Parive narrative data. No audio was listened to; do not generalize to all Laki varieties.
 - The earlier page-image audit for pp.343–348 remains separate and covers units 1–37.
+
+
+## Nameyna Chapter 6 page-image audit — 2026-12-13 (printed pp.355–360)
+- New file: `laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_355-360_Audit_2026-12-13.md`.
+- Direct page-image inspection covers printed pp.355–360, units 66 continuation through 90. The continuation of unit 66 at the top of p.355 is attached to unit 66, not counted as a new unit; unit 78 is also preserved across the p.357–358 page break.
+- Recorded transcription, aligned morpheme gloss, free translation and uncertainty markers. Notable details: `INDF2` in units 67–68; causative frying gloss in 68; editorial uncertainty in 71 and 78; noodle-soup request in 79–80; nominalization and metalinguistic discussion in 80–81; `hur-ī` glossed `angel-INDF1` in unit 88; units 90 continues beyond p.360.
+- Direct page-image coverage of Chapter 6 now extends across printed pp.343–360, units 1–90. Printed pp.361–373 remain unaudited; audio has not been listened to. Do not generalize this Harsini/Parive narrative data to all Laki varieties.
