@@ -19,7 +19,7 @@
 - The dictionary's alphabetical material is visible from PDF page 24 onward (printed page 23).
 - PDF page 24 has three parallel columns headed **Lori**, **Kermanshahi**, and **Persian**. Preserve these as three distinct source columns; do not silently relabel Kermanshahi as Laki or treat all Lori entries as Laki.
 - Pages 24–32 were visually inspected as a preliminary sample. The pages are scanned images; the Files text extractor returned no searchable text. The entries require manual transcription and checking against high-resolution page images.
-- Page numbering discrepancy: Files page reader reports 150 pages, while the mounted PDF's metadata reports 232 pages. This must be reconciled before making any claim about complete coverage or page ranges. Until resolved, cite both the PDF page index and the printed page number visible on the scan.
+- Pagination discrepancy resolved by direct inspection of the user-supplied Library PDF: the PDF opens successfully and its actual structure/metadata report 232 pages. The earlier Files page renderer count of 150 is a renderer/indexing discrepancy, not the physical page count. Continue citing both PDF page index and printed page number; in the inspected dictionary range, PDF page index = printed page + 1.
 
 ## 3. How this source can contribute to the Avasin Laki project
 
@@ -57,7 +57,7 @@ Each transcribed entry must have separate fields:
 
 ## 6. Next controlled tasks
 
-- Reconcile the 150/232 page-count discrepancy.
+- Page-count discrepancy resolved: direct PDF inspection confirms 232 pages; the 150-page Files renderer count is not the physical PDF page count.
 - Produce a high-resolution page inventory and identify the complete lexical section.
 - Transcribe a small pilot set from clearly legible entries, retaining all three columns.
 - Have the pilot checked independently before scaling extraction.
