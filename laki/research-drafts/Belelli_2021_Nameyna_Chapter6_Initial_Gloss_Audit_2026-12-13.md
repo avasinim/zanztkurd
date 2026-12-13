@@ -61,3 +61,31 @@ Academia indexed full-text copy: https://www.academia.edu/72528583/The_Laki_vari
 Book contents and publication metadata: Google Books, https://books.google.com/books?id=4sVdEAAAQBAJ.
 
 Official corpus record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69.
+
+
+## 7. Sequential continuation: units 38–54, 63–70, 88–99
+
+The next extracted block (printed pp.349–356, 358–362) provides a continuous run of further interlinear material. The following observations are selected and source-bound:
+
+| Unit | Source form / segmentation | Source gloss | Source translation / note |
+|---|---|---|---|
+| 38 | `nām ye dögalān dār-ī ka šöw=an=ī=a m-āy ma-č-u=a nām dār-a` | `inside INDF crotch tree-INDF1 COMPL night=DRCT=BP.3SG=IND IND-come.PRS.3SG IND-go.PRS-3SG=DRCT inside tree-DEF` | “Inside the crotch of a tree, when the night falls, she goes into (the crown of) the tree.” |
+| 40–41 | `šöw=a ma-xaf-e`; `ma-xaf-e šöso kwiř_pādišā m-āy ki čirāwā āw d-e` | `night=IND IND-sleep.PRS-3SG`; `morning king’s_son IND-come.PRS.3SG COMPL horse water give.PRS-3SG` | “She sleeps (there) for the night. The next morning, the king’s son comes to give water to the horse.” |
+| 43 | `har_čī ma-k-e čirāw-ka siɫm=a ma-k-e sā ha-ø nām mil āw-a` | `whatever IND-do.PRS-3SG horse-DEF fear=IND IND-do.PRS-3SG shadow be.there.PRS-3SG inside on water-DEF` | The horse gets scared; there is a shadow on the water surface. Preserve source underscore in `har_čī`. |
+| 44–46 | `m-uš-e birā jin=ī parī ādimīzād=ī b-ā-ø=a xwor`; `öw=š m-uš-e valā na jin=am na āyimīzā-īk=am` | Includes `sprite=COP.PRS.2SG fairy.COP.PRS.2SG human.being=COP.PRS.2SG`; answer has `3SG=ADD`, `neither`, and 1SG copulas | “Are you a sprite, a fairy, a human being? Come down”; “I’m neither a sprite, nor a human being.” |
+| 49–50 | `m-ar-et=e ařā māɫ dā=y=a m-uš-e kwiř-a ya čī=a ... nameyn-a alājü=a āwird-ī=a` | Includes `IND-bring.PRS-3SG=BP.3SG to house mother=BP.3SG=IND`; `of.felt-NMLZ strange=DEM bring.PST-2SG=COP.PRS.3SG` | “He brings her home”; mother asks why he brought this strange felt-made thing. |
+| 52–54 | `dī dit har nameyn-a hā-ø māɫ=ö ...`; `ma-č-u ařā parīva` | `then girl just of.felt-NMLZ exist.PRS-3SG house=CONJ`; `IND-go.PRS-3SG to Parive` | Girl remains at the house doing housework; the text explicitly mentions going from Harsin to Parive as an illustrative comparison. |
+| 63 | `y-öw=š=a zü m-āy duwāra nameyn-a ma-k-e=a kuɫ=ö dar=a ...` | Includes `PROX-BP.3SG=ADD=NA early IND-come.PRS.3SG again`, `of.felt-NMLZ`, `back=CONJ door=IND` | She returns early, puts the felt on again, enters the house and sits down combing. |
+| 65–66 | `xwidā ča bi-ke-ym ava hā-ø ku`; `m-uš-e hin ařā=m bi-ka-n birsāq ařā=m b-ār-an ...` | `God what SBJV-do.PRS-1PL DIST exist.PRS-3SG where`; imperative plural forms `SBJV-do.PRS-IMP.2PL`, `SBJV-bring.PRS-IMP.2PL` | “God, what shall we do? Where is she?”; request to prepare fritters and two saddlebags. |
+| 68 | `kam-ī xamīr=a bin=ī=a ma-sīn-ī ... kilkawāna ...` | `little-INDF1 dough=DRCT from=BP.3SG=IND IND-get.PRS-3SG` | She gets a little dough, puts the ring in it, fries it, and puts it in a packet in the saddlebag. |
+| 70 | `anü ča har dit-a nameyn-a` | `then what just girl-DEF of.felt-NMLZ` | “Just so, exactly the felt-made girl!” The source lexicon also cites this discourse use at [1:70]. |
+| 88–91 | `hin=a ... čaqu=a m-āž-e=a nameyn-a ... mö-ün-ī hur-ī kat-ø=a deyšt va žīr nama`; `ham dit ham kwiř` | Knife thrown at felt-made girl; `angel-INDF1 fall.PST-3SG`; `both girl and boy` | A knife is thrown; a houri emerges from under the felt; both girl and boy fall. The source gives the interlinear sequence and free translation. |
+| 93–95 | `haft sāz=ö haft řuž sür ař=e=a ma-n-e`; `čan midat-ī ma-kat-ī=a nām xwidā jift-ī kwiř=a m-e=a bin=e doqolu` | `seven instrument=CONJ seven day wedding for=BP.3SG=IND IND-put.PRS-3SG`; `some moment-INDF1 ... God couple-INDF2 ... twin` | Seven days of wedding; later God gives her twin sons. |
+
+### Additional audit cautions
+- The book explicitly glosses `öw=š` / `y-öw=š` with ADD in several units. Compare the exact host and phonological environment with §3.10.1; do not normalize the clitic into a single invariant spelling.
+- The source uses underscores for multiword units in glossing, e.g. `har_čī`, `hüč_kas`, `kwiř_pādišā`, and `sā_māɫ`. Preserve these in the source layer.
+- Unit 49's `nameyn-a` is glossed `of.felt-NMLZ`; the lexical derivation discussion of `nameyn/nameyna` should be kept separate from this token-level gloss rather than forcing one segmentation across contexts.
+- Unit 54 explicitly names Parive. This is a narrative location mention; speaker provenance is independently given in the Text 1 introduction. Do not treat the mention itself as dialect evidence.
+- The indexed extraction contains editorial notes and uncertain/transcription markers (e.g. `{xxx}`, braces, question marks). They are part of the scholarly record and must not be deleted during transcription cleanup.
+- This is still a partial audit of selected units, not a complete gloss alignment or a phonetic verification.
