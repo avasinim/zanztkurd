@@ -221,11 +221,13 @@
       "findings": [
         "South Ring Laki selector routes to the root laki.html landing page.",
         "Laki lessons remain absent from the live lessons/index.json pending complete learner-facing texts and audits.",
-        "Browser/runtime testing was not run; this is a repository source review only.",
         "Catalog SEO/Open Graph/Twitter descriptions now consistently report 58 Kurdish-language lessons and 65 Kurmanji lessons, based on the registered 26+32 and 26+12+27 course structures.",
         "The South Ring Laki choice in learning.html now navigates directly to laki.html; the previous generic catalog fallback was removed. A pre-change excerpt and original blob SHA are archived.",
-        "Two commits on main add the Kelhuri grammar research page, dashboard and learning-page links, and sitemap updates. learning.html is modified on both branches; preserve the Laki route and the incoming Kelhuri research entry during later reconciliation. No merge/rebase/cherry-pick performed.",
-        "Carried the incoming main source changes into the feature branch: kelhuri-grammar-research.html, dashboard research card, learning.html research link, and sitemap.xml entry. The compressed sitemap blob from main was copied unchanged into the feature branch after verifying that sitemap.xml is byte-identical; both sitemap.xml.gz blob SHAs now match (44ea8c6d3e947e91340bf944721030978a548844)."
+        "The Laki landing-page canonical URL is present in sitemap.xml; sitemap.xml.gz was regenerated deterministically after the XML change and verified by decompression.",
+        "Added scripts/validate_laki_pathway.py and .github/workflows/validate-laki-pathway.yml to validate both entry routes, landing metadata, local assets, sitemap, draft curriculum register, and live-index separation.",
+        "Playwright/Chromium tests cover both South Ring Laki routes and responsive layout at 390px mobile and 1280px desktop; all six North Circle browser regression tests pass.",
+        "All four GitHub Actions workflows pass on feature commit b8cdfe7e6306bf823e554de5d199ef8ab9eb8fca: Laki pathway integration, lesson navigation, academic lesson catalog, and Kurmanji course package.",
+        "The current feature branch includes the current main commit as an ancestor. main remains unchanged at 703ffa3b1647b5ba71f053f2330d92645236755f."
       ],
       "followUp": "Keep PR #144 as Draft. Continue recovering and auditing original Laki lesson texts and source materials; do not invent or publish learner lessons. Do not merge or deploy without explicit approval."
     }
