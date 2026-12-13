@@ -191,3 +191,42 @@ The article's abstract describes recorded speech from speakers aged 30–70, IPA
 | Harsini corpus audio/transcription | Bamberg dataset record lists files | Files not downloaded/listened to or checksum-verified |
 
 This map updates the evidence status only; it does not mark Course 1 lessons complete.
+
+
+## 16. Teaching evidence: Harsini vowel contrasts with source examples
+
+This section extracts a compact teaching set from Belelli (2021), §2.2.2, pp.58–59. The source calls these minimal or near-minimal pairs; retain that qualification rather than presenting every pair as equally strong minimal-pair evidence.
+
+| Contrast | Harsini form A | Source gloss A | Harsini form B | Source gloss B |
+|---|---|---|---|---|
+| /ī/ : /e/ | šīr | milk | šer | lion |
+| /ü/ : /ö/ | dü | smoke | dö | two |
+| /ī/ : /a/ | līvī | colostrum milk cheese | līva | crazy |
+| /e/ : /a/ | vere | towards | vera | (to/from) here |
+| /u/ : /o/ | guɫ | trick, deceit | goɫkārī | flower-growing |
+| /ü/ : /u/ | čü | how? | ču | wood |
+| /ö/ : /o/ | böwī | bride | bowe | his/her father |
+| /a/ : /ā/ | jamʕ | assembly, together | jām | goblet |
+| /ī/ : /ü/ | dīr | late | dür | far |
+| /e/ : /ö/ | de | he/she/it may give | dö | two |
+| /i/ : /ī/ | dir | out | dīr | late |
+| /i/ : /e/ | si | three | se | black |
+| /i/ : /o/ | si | three | so | morning |
+| /i/ : /a/ | piř | full | pař | feather |
+| /ü/ : /a/ | sür | marriage | sar | head |
+| /ö/ : /a/ | döm | tail | dam | mouth |
+| /o/ : /a/ | koɫiŋ | pickaxe | kaɫiŋ | big, elder |
+| /ī/ : /ā/ | žīr | under | žār | poor |
+| /ü/ : /ā/ | dür | far | dār | tree |
+| /ö/ : /ā/ | lö | (river)bank | lā | side |
+| /o/ : /ā/ | so | morning | sā | shadow |
+
+### Instructional cautions
+
+1. Keep the forms in Belelli's scientific transcription; do not silently convert them into Avasin orthography.
+2. Keep the source glosses separate from any later Laki learner-language explanation.
+3. The pair list demonstrates contrasts in the author's Harsini analysis; it is not evidence that the same contrasts, lexical items or phonetic values apply identically in Kuhdasht, Kakavandi or every Laki variety.
+4. A future learner lesson should group examples by contrast type (height, backness, roundness and other contrasts) and include audio only after the actual Harsini recordings or a qualified speaker recording have been checked.
+5. These examples are book-located, not independently cross-checked against the seven-text corpus. Do not label them corpus-verified.
+
+**Source locator:** Belelli 2021, §2.2.2, printed pp.58–59 (PDF page corresponding to printed page 58).
