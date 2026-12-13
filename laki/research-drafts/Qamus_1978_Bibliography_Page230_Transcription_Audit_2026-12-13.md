@@ -135,3 +135,12 @@ These records justify keeping the two catalogue attributions separate in the res
 
 - 2025 *Dawāt* article, printed p.189, footnote 66, and bibliography printed p.195–196: https://iasj.rdd.edu.iq/journals/uploads/2025/04/08/99bdd896659b6c6a455ec861facb0ea3.pdf
 - The footnote identifies Maaruf's 1975 article at p.728. The 1975 original article itself has not yet been located and inspected.
+
+
+## 12. Page-level verification of the 1975 citation (2026-12-13)
+
+The full-text PDF of Hamid Nasir Al-Dhalimy's article in *Dawāt* was opened and searched directly. On its printed p.189 (PDF text lines 1143–1162), the author writes that in 1972 «نشر السيد معروف قرداغي (القاموس الزراعي)» and then discusses later dictionary publications. The footnote attached to this statement is no.67, which cites Abd al-Rahman Maaruf's «موجز تأريخ وضع القواميس الكردية», *مجلة المجمع العلمي الكردي*, Baghdad, vol.3, no.1, 1975, p.728. The same article's footnote no.60 cites the same 1975 article at p.705 as a general source; this is a different page reference and should not be confused with the specific Qardaghî statement on p.728.
+
+This confirms the citation chain precisely: 2025 *Dawāt* article, printed p.189 → footnote 67 → Maaruf 1975 article, p.728. The original 1975 journal page 728 itself has still not been located and inspected. Therefore, the wording «in 1972 Mr Maaruf Qardaghî published (the agricultural dictionary)» is currently verified as a statement made by the 2025 author citing Maaruf's 1975 survey; it is not yet a direct transcription from the 1975 page.
+
+The searchable PDF result also exposes the complete 2025 article text and page locator: https://iasj.rdd.edu.iq/journals/uploads/2025/04/08/99bdd896659b6c6a455ec861facb0ea3.pdf#page=31 (printed p.189). Search/open references used during this check: turn105151view0 and turn969654view0. The earlier conclusion remains unchanged: preserve «شێخ مارفی قەرداغی» as the 1978 scan's reading; retain the Maaruf record separately; identity equivalence or distinction remains unproven.
