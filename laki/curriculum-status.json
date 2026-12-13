@@ -198,7 +198,95 @@
     "landingPage": "laki.html",
     "catalogRoute": "lessons/catalog.html → ../laki.html",
     "liveLessonIndex": "lessons/index.json",
-    "currentState": "Laki landing page and catalog route are on the feature branch; lesson records have not yet been added to the live lesson index.",
-    "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete."
-  }
+    "currentState": "Laki landing page and catalog route are on the feature branch. Historical progress and source boundaries are recorded here. No Laki lessons have yet been registered in the live lessons/index.json because the learner-facing Laki texts and audited page assets are not ready.",
+    "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete.",
+    "nextGate": "Recover original lesson text and source evidence, reconcile numbering, write and review learner-facing lessons in Laki, then create lesson pages and integrate them into the catalog/progression system."
+  },
+  "projectPrinciples": [
+    "The final learner-facing course lessons must be written in Laki, based on verified Laki data. Sorani may be used for research notes and editorial explanations, not as a substitute for Laki lesson prose.",
+    "Present the Avasin orthography as an Avasin educational proposal; do not claim a universally accepted Laki orthographic standard without evidence.",
+    "Keep Harsini, Kuhdasht, Kakavandi, Češin and other documented varieties separate. Never generalize Harsini evidence to all Laki.",
+    "Preserve source transcription exactly and separately record dialect, source, page/table/example number, literal gloss, translation, analysis and confidence.",
+    "Do not invent Laki words, paradigms, example sentences, dialect facts, or references."
+  ],
+  "historicalProgress": {
+    "course1": {
+      "lessons": "1–25",
+      "status": "preparatory-research-notes",
+      "scope": [
+        "phonetics and phonology",
+        "vowel and consonant inventories",
+        "syllable structure and clusters",
+        "sound changes and phonological processes",
+        "phoneme/grapheme distinctions",
+        "stress and vowel length",
+        "writing systems and dialect comparison",
+        "Avasin orthographic proposal"
+      ],
+      "caveat": "The exact lesson-level texts and sequence require recovery and source audit. The 8/9-vowel counts and Kuhdasht diphthong analysis must remain dialect/source-specific."
+    },
+    "course2": {
+      "recentConversationSequence": "35–77",
+      "status": "mixed-draft-and-research-notes",
+      "recordedRanges": {
+        "35–40": "complement/adverbial/conditional clauses; word formation; conversion; compounds (numbering conflict with earlier closeout record; resolve before assigning official IDs)",
+        "41–46": "noun number, definiteness, grammatical gender, unmarked nouns, plural markers, Ezafe and nominal relations",
+        "47–54": "adjectives, comparison, independent/bound pronouns, possession, reflexives/reciprocals, demonstratives, interrogatives",
+        "55–60": "indefinites, -tir, numerals, classifiers, adverbs, discourse particles",
+        "61–65": "adpositions, conjunctions, main/subordinate clauses, adverbial and conditional clauses",
+        "66–72": "word formation, nouns and noun phrases, Ezafe, reduplication, compounding, derivational affixes, complex words",
+        "73–77": "verbal stems, present indicative, simple past, imperfect, present subjunctive, imperative/prohibitive, past subjunctive"
+      },
+      "additionalResearchRegister": "330–406",
+      "additionalResearchRegisterStatus": "topic-register-only; not full lesson texts",
+      "note": "Do not merge the 330–406 archive numbering with the 35–77 conversation numbering or the 671–695 nominal-derivation sequence until the project's canonical curriculum numbering is reconciled."
+    },
+    "nominalMorphologyContinuation": {
+      "lessons": "671–695",
+      "status": "drafted-in-conversation",
+      "note": "A later sequence focused on nominal derivation and morphology. Preserve as a separate draft strand pending consolidation; do not treat these as published course lesson numbers."
+    }
+  },
+  "sourceScope": [
+    {
+      "source": "Belelli 2021, The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+      "scope": "Primary descriptive evidence for Harsini; not all Laki."
+    },
+    {
+      "source": "Belelli 2021, Corpus and Sound Files",
+      "scope": "Seven recorded Harsini texts/audio; limited corpus."
+    },
+    {
+      "source": "Moradi 2015, Laki Verbal Morphosyntax",
+      "scope": "Supplementary verbal morphosyntax; verify variety and transcription."
+    },
+    {
+      "source": "Taghipour 2017, Laki Verbal Inflection",
+      "scope": "Supplementary verbal inflection; verify variety and transcription."
+    },
+    {
+      "source": "Belelli 2024, Laki Nominal Morphology in Historical and Comparative Perspective",
+      "scope": "Comparative nominal morphology; do not substitute for dialect-specific description."
+    },
+    {
+      "source": "Geravand et al. 2021, Phonological System of Laki Dialect in Kouhdasht: A Survey",
+      "scope": "Kuhdasht phonology; keep distinct from Harsini."
+    },
+    {
+      "source": "Mohammadirad 2020, Pronominal clitics in Western Iranian languages",
+      "scope": "Harsini section §8.3.1.7, pp. 384–387; Harsini lacks A-past indexing; do not transfer Kakavandi patterns."
+    },
+    {
+      "source": "Belelli 2022, Laki Verbal Particles",
+      "scope": "Data mainly small Kakavandi corpus with some Harsin and Sarmaj-e Hosseini examples; not a Laki-wide inventory."
+    },
+    {
+      "source": "Rasekh-Mahand 2024, The Laki of the Ahl-e Haqq community in Češin",
+      "scope": "Češin nominal/morphosyntactic evidence; keep dialect-specific."
+    },
+    {
+      "source": "Taghipour & Kahnemuyipour 2025, Agreeing against the odds: When clitic clusters trigger agreement",
+      "scope": "Split ergativity and agreement; verify underlying dialect data and methodology before teaching."
+    }
+  ]
 }
