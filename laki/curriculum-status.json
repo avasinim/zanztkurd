@@ -217,13 +217,14 @@
     ],
     "integrationQa": {
       "file": "laki/research-drafts/Laki_Pathway_Integration_QA_2026-12-13.md",
-      "status": "source-level-route-review-pass",
+      "status": "source-level-route-review-pass-metadata-reconciled",
       "findings": [
         "South Ring Laki selector routes to the root laki.html landing page.",
         "Laki lessons remain absent from the live lessons/index.json pending complete learner-facing texts and audits.",
-        "Browser/runtime testing was not run; this is a repository source review only."
+        "Browser/runtime testing was not run; this is a repository source review only.",
+        "Catalog SEO/Open Graph/Twitter descriptions now consistently report 58 Kurdish-language lessons and 65 Kurmanji lessons, based on the registered 26+32 and 26+12+27 course structures."
       ],
-      "followUp": "Reconcile inconsistent catalog description/Open Graph/Twitter course totals in a separate scoped change."
+      "followUp": "Browser/runtime testing remains outstanding; no public course release is approved."
     }
   },
   "projectPrinciples": [
