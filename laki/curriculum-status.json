@@ -206,7 +206,8 @@
       "laki/research-drafts/Harsini_Word_Formation_V4_9_Compound_Gloss_QA_2026-12-09.md",
       "laki/research-drafts/Avasin_Laki_Research_Log_v0.3.md",
       "laki/research-drafts/Avasin_Laki_Phonology_Addendum_v0.2.md",
-      "laki/research-drafts/Avasin_Laki_Appendices_382-387_Archive_v1.6_extracted.md"
+      "laki/research-drafts/Avasin_Laki_Appendices_382-387_Archive_v1.6_extracted.md",
+      "laki/research-drafts/QA_Appendices_382-385_Belelli2021_first_pass.md"
     ],
     "migratedArchiveSnapshots": [
       "laki/archive/Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.md",
@@ -506,6 +507,19 @@
         "appendix-386-387": "preserve as archive material; do not infer beyond extracted text"
       },
       "caveat": "Harsini-specific evidence only. Keep the A-past clitic absence distinct from Kakavandi data. Latin source transcription is preserved; Avasin orthography is separate and must not replace scientific transcription."
+    },
+    {
+      "file": "QA_Appendices_382-385_Belelli2021_first_pass.md",
+      "status": "first-pass-source-audit",
+      "repositoryPath": "laki/research-drafts/QA_Appendices_382-385_Belelli2021_first_pass.md",
+      "source": "Belelli 2021 §§3.6, 3.9, 3.2.1; printed pp.91–93, 111–118, 126–129",
+      "findings": [
+        "Checked Harsini indefinite forms and polarity-sensitive readings against §3.6.",
+        "Checked place-adverb list and contextual overlap with prepositions/complex predicates against §3.9.3.",
+        "Checked manner/time adverbs and corrected glosses including amānatī, nāxwidāgā(h), ye dafʕa, har, and zim(is)sānal against §§3.9.1–3.9.2.",
+        "Confirmed -tir, -tirik, and -tirīn description and scarcity of superlative examples against §3.2.1."
+      ],
+      "limitations": "First-pass only; appendices 382–384 still require line-by-line checks of every listed form and text reference. This is not a learner-facing lesson."
     }
   ],
   "researchArchiveFindings": [
