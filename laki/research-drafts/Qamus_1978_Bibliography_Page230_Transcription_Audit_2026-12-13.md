@@ -423,3 +423,12 @@ The Institut Kurde / Bibliothèque Kurde catalogue record for *Govarî korî zan
 This discrepancy matters for the search for Maarof's alleged 1985 «موجز تاريخ وضع القواميس الكردية»: all future page references must state both the PDF zero-based/physical page index and the printed folio when visible. The 383-page catalogue extent is not an article index and does not establish whether the article occurs in the volume.
 
 Sources: Institut Kurde catalogue https://pmb.institutkurde.org/opac_css/index.php?id=2371&lvl=author_see ; Hewalname index https://www.hewalname.com/ku/?p=1378 ; PDF https://www.hewalname.com/ku/wp-content/uploads/2019/09/%D8%A8%DB%95%D8%B1%DA%AF%DB%8C-%D9%A1%D9%A3%DB%8C-%D8%B3%D8%A7%DA%B5%DB%8C-%D9%A1%D9%A9%D9%A8%D5.pdf
+
+
+## 34. Independent archive listing for volume 13 and alternate scan (2026-12-13)
+
+A second digital archive, Kurdishlo's magazine index, independently lists «گۆڤاری کۆڕی زانیاری _ بەرگی ١٣» as a separate item (index lines 14–20; web ref turn287922view1). Following its volume-13 link resolves to a PDF path named for the 13th volume (turn224193view0), but the retrieval endpoint presents a verification interstitial and did not expose the PDF contents in this session. Therefore this is evidence of a second archive copy/listing, not a second visual verification of the scan or the alleged article.
+
+The Institut Kurde catalogue search listing separately records volume 13 (1985) alongside volume 12 (1985) and volume 14 (1986) (turn852722search2). The Hewalname index also lists volumes 12 and 13 as distinct 1985 entries (turn852722search0). These independent catalogue/archive listings strengthen identification of volume 13 as a discrete issue, but none of the listing records alone provides an article-level table of contents or proves that «موجز تاريخ وضع القواميس الكردية» appears in it.
+
+**Next verification route:** obtain the Kurdishlo PDF through a browser/session that can pass its verification step, then compare its physical pagination and printed folios against the Hewalname 393-page scan. Until then, keep it marked as an alternate archive lead only; do not count it as a second inspected primary witness.
