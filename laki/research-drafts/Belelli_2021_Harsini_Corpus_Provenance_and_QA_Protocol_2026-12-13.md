@@ -123,3 +123,15 @@ The accessible text extraction of the monograph used in this pass also ends arou
 - Audio: not downloaded or listened to; no phonetic/transcription comparison performed.
 
 Next evidence-gated action: obtain the actual `laki-harsin_all-texts.pdf` and corresponding WAV archive from the new Bamberg record (or user upload). Only then begin a line-by-line and time-aligned audit of *Nameyna*.
+
+## 9. Clarification of the migration DOI — 2026-12-13
+
+A re-check of the University of Bamberg's current corpus hub clarifies the status of the newer DOI. The hub lists `10.48564/unibafd-5ny05-56352` as the current University repository DOI for “The Laki variety of Harsin (Belelli 2021)”, but its Zenodo destination is still marked “TBA”. This is a migration/discovery pointer; it is not evidence that a replacement Zenodo record or downloadable files were successfully retrieved.
+
+Keep the identifiers distinct:
+- Original FD-Repo dataset record: `10.48564/unibafd-53x0k-zxv69`; its page still exposes the PDF and WAV ZIP inventory.
+- New Bamberg hub DOI: `10.48564/unibafd-5ny05-56352`; listed by the current hub, with Zenodo destination still TBA.
+
+The original record remains the only directly inspected item-level file inventory in this audit. No successful download, checksum recomputation, transcript extraction from the standalone corpus PDF, or listening to the WAV archive is claimed. Text 1 *Nameyna* therefore remains unaudited at line level. This clarification supersedes any wording that could imply the new DOI itself is a successfully retrieved dataset record.
+
+Source: University of Bamberg, “Language and corpus resources of the Dept. of General Linguistics” hub, https://extern.fis.uni-bamberg.de/en/entities/researchdata/a32bba66-44ea-4a4b-aaff-92e00d7b32c8/ (accessed 2026-12-13).
