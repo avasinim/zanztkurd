@@ -73,3 +73,74 @@ Word-initial consonant clusters are in principle disallowed, except where an uns
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. Chapter 2, §§2.1–2.4, pp.39–62; §2.2, pp.54–58. DOI: https://doi.org/10.20378/irb-51703. Open full-text record: https://unora.unior.it/handle/11574/204065.
 
 Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami, and Omid Varzandeh. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2): 295–314. (Kuhdasht-specific comparison; not interchangeable with Harsini.)
+
+
+## 8. Directly checked consonant realization and contrastive evidence (§§2.1.1–2.1.2, pp.40–50)
+
+The accessible full-text extraction was checked at the consonant-realization and minimal-pair sections. The following are the source's observations, not rules to generalize beyond Harsini.
+
+### 8.1 Conditioned consonant realization
+
+- Marginal /ġ/ is usually [ɣ] but variably produced; in many Harsini words corresponding to Persian /ġ/, the usual Harsini outcome is /q/. Its occurrence depends partly on register and the speaker's Persian literacy.
+- /ʕ/ is marginal, occurs word-initially in a small set of mostly Arabo-Persian items, and is usually dropped medially; loss may lengthen the preceding vowel. The symbol <ʕ> in transcription does not always mean a spoken [ʕ].
+- /ʔ/ occurs only in limited contexts, especially careful pronunciation of loans; integrated loans may omit it or replace it with a glide.
+- /p, t, k/ can be slightly aspirated in syllable-initial position before vowels.
+- Historical /b/ and /d/ show variable lenition in intervocalic/postvocalic positions; outcomes range from retained stop to approximant or zero. The source gives both retained and lenited forms, so this is not a categorical replacement rule.
+- /g/ can be slightly palatalized before front unrounded vowels or word-finally; historical /g/ may lenite, but the conditions are not fully established.
+- /q/ is normally a voiceless uvular stop initially, but can become more sonorous or fricative-like in intervocalic/postvocalic-final environments, approaching [x].
+- /h/ is generally stable initially and intervocalically, but often deleted medially or finally, with compensatory vowel lengthening or glottal-stop intervention.
+- /n/ is realized [ŋ] before /g/; /ng/ is often reduced to [ŋ] word-finally. In some numerals, /n/ in /ānz/ is realized mainly as nasalization of the preceding vowel.
+- /l/ may have a palatalized realization [ʎ] in some words and especially in plural -al; /ɫ/ is a dark lateral and does not occur word-initially.
+- /r/ is a voiced alveolar flap and does not occur word-initially in the described system; initial trill [r] is represented by /ř/. The phonemic status of /ř/ in other positions is supported by minimal/near-minimal pairs.
+- /w/ and /y/ are approximants; the source notes that some occurrences may result from lenition of historical /b/ and /d/.
+
+### 8.2 Minimal-pair evidence
+
+The author presents minimal or near-minimal pairs from the available material, explicitly qualifying the strength of the evidence. Examples include:
+- voicing: `pül` ‘money’ : `bül` ‘ash’; `tīr` ‘arrow’ : `dīr` ‘late’; `kuɫ` ‘back’ : `guɫ` ‘trick’;
+- place: `kār` ‘work’ : `qār` ‘cave’; `čam` ‘eye’ : `kam` ‘little’; `xar` ‘donkey’ : `har` ‘each’;
+- manner: `tā` ‘until’ : `sā` ‘shadow’; `čü` ‘how?’ : `šü` ‘husband’;
+- nasals and laterals: `mān` ‘they come’ : `māŋ` ‘moon’; `pař` ‘feather’ : `pal` ‘leaf’; `bār` ‘load’ : `bāɫ` ‘wing’;
+- vibrants: `parī` ‘fairy’ : `pařī` ‘he/she/it jumped’.
+
+Some pairs are near-minimal, and several contrasts have only isolated evidence. The source specifically treats /ŋ/, /ɫ/ and /ř/ cautiously. Do not turn the table into a claim that every contrast has been equally established.
+
+## 9. Consonant gemination (§2.1.4, p.53)
+
+Geminated pronunciations occur in Harsini material but do not appear to have a straightforward distinctive function in the system. The possible exception is the contrast between flap /r/ and trill /ř/. Gemination is frequent in some Arabic-origin or Persian-geminated loans, but simplification is common in integrated forms. Identical consonants may also meet at morpheme boundaries (the source calls these “fake gemination”), and emphasis can produce pragmatic lengthening. The author does not mark every doubled consonant: transcription reflects what was heard in most/all recorded occurrences or resulted from assimilation. A spelling with a doubled consonant does not guarantee every utterance is geminated.
+
+## 10. Vowel realization and minimal pairs (§§2.2.1–2.2.2, pp.54–59)
+
+The core phonetic descriptions and source examples include:
+- /ī/ [i], typically long, but shorter in open unstressed syllables and word-finally; the source warns that it may be difficult to distinguish from some realizations of /e/.
+- /ü/ [y], close front rounded; absent word-initially; often long in closed stressed syllables. Some lexical items show apparent free variation with /ī/.
+- /u/ [u], close back rounded; usually long, shorter in open unstressed syllables and word-finally; very rare or absent word-initially.
+- /i/ [ɘ], central unrounded and unstable, with realizations [ɪ̈, ɘ, ə]; may be very short and is often deleted in unstressed syllables bordering a stressed syllable.
+- /e/ [e], close-mid front unrounded; typically long but shorter in open unstressed syllables and word-finally. A slightly diphthongized [ej] is attested, but its status is unresolved; the author keeps it under /e/ due to lack of clear contrasting pairs.
+- /ö/ [ø], close-mid front rounded; usually half-long or short and restricted to a small set of monosyllables.
+- /o/ [o], close-mid back rounded; the author discusses conditioned realization and notes that its phonetic field can vary in words containing semivowels.
+- /a/ [a], open front unrounded, usually short; can be longer in closed stressed syllables and weakens in unstressed position before a stressed syllable.
+- /ā/ [ɑ], open back unrounded, usually long; can be shorter in specified unstressed/open contexts and may be rounded/raised toward [ɒ]/[ɔ] near semivowels or nasals.
+
+The source's minimal/near-minimal pairs include:
+- height: `šīr` ‘milk’ : `šer` ‘lion’; `dü` ‘smoke’ : `dö` ‘two’; `vere` ‘towards’ : `vera` ‘(to/from) here’;
+- backness: `čü` ‘how?’ : `ču` ‘wood’; `böwī` ‘bride’ : `bowe` ‘his/her father’; `jamʕ` ‘assembly’ : `jām` ‘goblet’;
+- roundness: `dīr` ‘late’ : `dür` ‘far’; `de` ‘he/she/it may give’ : `dö` ‘two’;
+- other contrasts: `dir` ‘out’ : `dīr` ‘late’; `si` ‘three’ : `se` ‘black’; `piř` ‘full’ : `pař` ‘feather’; `sür` ‘marriage’ : `sar` ‘head’; `döm` ‘tail’ : `dam` ‘mouth’.
+
+These are the author's Harsini forms and glosses. Do not transliterate them into an Avasin alphabet and present the result as an independently verified pronunciation guide.
+
+## 11. Source-text caution
+
+The extracted text at p.46 labels /m/ as “Voiceless bilabial nasal”. This is an apparent typographical or extraction error: nasal /m/ is normally voiced, and the same book's phonetic examples show [m]. Preserve the published wording in any exact quotation, but flag the likely error in editorial notes rather than silently propagating it as a phonetic fact.
+
+## 12. Additional source locator
+
+Belelli 2021, Chapter 2:
+- §2.1.1, pp.40–48 (conditioned consonant realizations);
+- §2.1.2, pp.48–50 (minimal/near-minimal pairs);
+- §2.1.4, p.53 (gemination);
+- §2.2.1, pp.54–58 (vowel realization);
+- §2.2.2, pp.58–59 (vowel contrasts).
+
+The full-text PDF is openly available through the University of Naples repository record. The accessible text extraction was used for this audit; the Bamberg corpus PDF and WAV files have still not been downloaded or independently checked.
