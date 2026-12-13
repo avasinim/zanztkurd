@@ -301,7 +301,15 @@
         "Its Harsini examples must remain labelled Harsini.",
         "Gloss QA corrections are recorded; each example still needs line-by-line comparison with the cited source pages.",
         "Keep -a- (morphological linker), =a (clitic), and -a/-ka (definiteness marking) distinct."
-      ]
+      ],
+      "migration": {
+        "branch": "feat/avasin-laki-pathway-activation-2026-12-12",
+        "repositoryPaths": [
+          "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md",
+          "laki/research-drafts/Harsini_Word_Formation_V4_9_Compound_Gloss_QA_2026-12-09.md"
+        ],
+        "status": "copied-to-feature-branch-for-review-not-published"
+      }
     }
   ],
   "researchArchiveFindings": [
