@@ -9,15 +9,15 @@
       "id": "laki-orthography",
       "number": 1,
       "title": "ڕێنووسی سەرەتاییی لەکی",
-      "status": "content-migration-pending",
+      "status": "original-lesson-text-recovery-required",
       "lessonCount": null,
-      "notes": "Prior lesson text and exact sequence must be retrieved from the user's earlier Avasin work; do not infer a syllabus or invent lesson pages."
+      "notes": "The 2026-11-28 closeout snapshot records 25 preparatory lesson topics, but not the verbatim learner-facing texts or a fully audited lesson-by-lesson mapping. The final course texts must be in Laki; Sorani research scaffolding is not a completed lesson. Preserve the Avasin orthography as an educational proposal, not a universal standard."
     },
     {
       "id": "laki-morphology",
       "number": 2,
       "title": "ڕێزمان و مۆرفۆلۆژیی لەکی",
-      "status": "draft-sequence-available",
+      "status": "proposed-syllabus-and-research-strands; canonical-sequence-unresolved",
       "lessonCount": 25,
       "lessons": [
         {
@@ -172,10 +172,44 @@
         }
       ],
       "notes": [
-        "Lesson numbers 671–695 are a drafted teaching sequence, not live website lesson IDs.",
-        "Do not infer unattested Laki compounds; the cited source section does not provide a verified compound inventory.",
-        "Distinguish attested forms from the assistant's morphological interpretation."
-      ]
+        "The 2026-11-28 closeout snapshot proposes 24 course themes and records a continuity sequence for lessons 35–77; this is not a verified final syllabus or proof of completion.",
+        "The 2026-12-06 continuation checkpoint records a conflicting sequence for lessons 35–40. Do not resolve the conflict without the original conversation/export.",
+        "Lessons 671–695 are a supplementary nominal-derivation research/teaching strand, not canonical website lesson IDs and not the full Course 2 sequence.",
+        "Course 2 learner-facing content must be written in Laki and supported by variety-labelled evidence; Sorani research notes are not completed learner lessons."
+      ],
+      "proposedThemes": [
+        "مۆرفیم و پێکهاتەی وشە",
+        "ناو، ژمارە، ڕەگەزی ڕێزمانی و ناسراوی",
+        "پاشگر و پێشگری ناوی",
+        "هاوەڵناو و پلەبەندی",
+        "جێناوی سەربەخۆ و کلیتیک",
+        "ژمارە و پۆلێنکەر",
+        "بنە و ڕەگی کردار",
+        "کەس و ژمارە لە کرداردا",
+        "کات و ڕوو",
+        "شێوازی کردار",
+        "نەرێکردن",
+        "کرداری ئاڵۆز و یاریدەدەر",
+        "پێکهاتەی ڕستە",
+        "ڕیزبەندیی وشە",
+        "جۆرەکانی ڕستە و لکاندن",
+        "هاوئاهەنگی و لکاندنی ڕستە",
+        "وشەسازی",
+        "دووبارەکردنەوە",
+        "لێکدانی وشە",
+        "پێشگر و پاشگرە بەرهەمدارەکان",
+        "ناو و دەستەواژەی ناوی",
+        "پەیوەندیی ئیزافە",
+        "بەراوردی شێوەزارەکان",
+        "ڕاهێنان و پێداچوونەوەی یەکگرتوو"
+      ],
+      "sequenceEvidence": {
+        "closeoutSnapshot": "Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx",
+        "continuationCheckpoint": "Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx",
+        "conflict": "Lessons 35–40 differ between the two snapshots. Preserve both records until original conversation/export recovery.",
+        "canonicalLessonIds": "not assigned",
+        "supplementaryStrand": "Lessons 671–695 are retained as a separate draft strand and must not be counted as canonical Course 2 lessons."
+      }
     }
   ],
   "orthographyRules": [
@@ -198,9 +232,9 @@
     "landingPage": "laki.html",
     "catalogRoute": "lessons/catalog.html → ../laki.html",
     "liveLessonIndex": "lessons/index.json",
-    "currentState": "The Laki landing page, both South Ring entry routes, and sitemap inclusion are on the feature branch. Source-level checks and Playwright/Chromium browser regression tests pass. No Laki learner lessons are registered in the live lessons/index.json because complete, audited Laki-language lesson texts are not ready. The live GitHub Pages deployment has not been updated.",
+    "currentState": "The Laki landing page, both South Ring entry routes, and sitemap inclusion are on the feature branch. Course inventory has been clarified: Course 1 has a 25-topic preparatory record but original learner texts are unrecovered; Course 2 has a 24-theme proposed outline and conflicting historical lesson numbering, while lessons 671–695 are a separate nominal-derivation strand. No Laki learner lessons are registered in the live lessons/index.json because audited Laki-language lesson texts are not ready. Live GitHub Pages deployment has not been updated.",
     "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete.",
-    "nextGate": "Recover original conversation exports or exact lesson documents for Course 1 lessons 1–25 and Course 2 lessons 1–34; the Library audit found only topic-family/appendix summaries, not the verbatim lesson texts. Keep the 35–40 numbering conflict unresolved until the original records are recovered; then audit sources and prepare Laki-language learner pages.",
+    "nextGate": "Prioritize recovering original lesson texts and resolving the Course 2 lesson 35–40 conflict from source conversation exports. In parallel, prepare one source-backed Laki-language pilot lesson only after its dialect-specific data and learner-language quality can be verified. Do not count Sorani scaffolding or the 671–695 supplementary strand as completed canonical lessons.",
     "migratedResearchDrafts": [
       "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md",
       "laki/research-drafts/Harsini_Word_Formation_V4_9_Compound_Gloss_QA_2026-12-09.md",
