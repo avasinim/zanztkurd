@@ -37,5 +37,5 @@ The corpus is officially described as seven Harsini texts with PDF transcription
 ## Source references
 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. §2.2.2, printed p.59; §3.5, printed pp.108–111; Nameyna Chapter 5 [1:135] and footnote 169; Chapter 6, printed p.372.
-- Karimpur, Karim. 1382/2003. *Xiver helat. Farhang-e guyeš-e kordi-e kalhori (kermānšāhi) kordi-fārsi*. Kermānšāh. p.687 as cited by Belelli; the original page has not been independently consulted.
+- Karimpur, Karim. 1382/2003. Title romanization varies: *Khovar Halat* in Belelli (2021) and related bibliographies; *Xiver helat* in Encyclopaedia Iranica and Glottolog. The original title page and p.687 have not been independently consulted.
 - Official corpus record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69 (DOI 10.48564/unibafd-53x0k-zxv69).
