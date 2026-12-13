@@ -34,4 +34,4 @@ The two incoming `main` commits were reviewed. Their substantive changes add `ke
 
 ## Disposition
 
-The Laki selector-to-landing-page integration is source-level verified for both South Ring entry points. The catalog lesson totals agree across description, Open Graph and Twitter metadata. Incoming `main` source changes are carried into the feature branch; the compressed sitemap remains preserved on `main` for a later merge. The pathway remains draft-only and is not approved for public course release.
+The Laki selector-to-landing-page integration is source-level verified for both South Ring entry points. The catalog lesson totals agree across description, Open Graph and Twitter metadata. Incoming `main` source changes are carried into the feature branch, and the `sitemap.xml.gz` blob is identical on `main` and the feature branch. Internal relative links referenced by `laki.html` and `kelhuri-grammar-research.html` were checked against files on the feature branch and resolve at source level. Browser/runtime testing remains not run. The pathway remains draft-only and is not approved for public course release.
