@@ -207,7 +207,8 @@
       "laki/research-drafts/Avasin_Laki_Research_Log_v0.3.md",
       "laki/research-drafts/Avasin_Laki_Phonology_Addendum_v0.2.md",
       "laki/research-drafts/Avasin_Laki_Appendices_382-387_Archive_v1.6_extracted.md",
-      "laki/research-drafts/QA_Appendices_382-385_Belelli2021_first_pass.md"
+      "laki/research-drafts/QA_Appendices_382-385_Belelli2021_first_pass.md",
+      "laki/research-drafts/QA_Appendices_386-387_Belelli2021_first_pass.md"
     ],
     "migratedArchiveSnapshots": [
       "laki/archive/Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.md",
@@ -520,6 +521,19 @@
         "Confirmed -tir, -tirik, and -tirīn description and scarcity of superlative examples against §3.2.1."
       ],
       "limitations": "First-pass only; appendices 382–384 still require line-by-line checks of every listed form and text reference. This is not a learner-facing lesson."
+    },
+    {
+      "file": "QA_Appendices_386-387_Belelli2021_first_pass.md",
+      "status": "first-pass-source-audit",
+      "repositoryPath": "laki/research-drafts/QA_Appendices_386-387_Belelli2021_first_pass.md",
+      "source": "Belelli 2021 §§3.9.4 and 3.10–3.10.1, printed pp.128–131",
+      "findings": [
+        "Checked quantity/degree adverbs eqira, aqira, har čī, qirī, ye zaře, fira, lāaqaɫ and faqat against §3.9.4 and preserved text references.",
+        "Checked discourse-particle inventory and context-sensitive glosses against §3.10.",
+        "Checked additive clitic =īš/=īž, examples (223)–(225), Persian (h)am comparison, and tentative öwš/yöwš analysis against §3.10.1.",
+        "Identified and documented a material error in the archive's =īš allomorphy summary; replaced it in the QA record with the source distribution."
+      ],
+      "limitations": "First-pass source audit; Harsini-specific only. Does not authorize generalization to all Laki or conversion to learner-facing Laki prose."
     }
   ],
   "researchArchiveFindings": [
