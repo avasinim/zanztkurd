@@ -97,3 +97,20 @@ The legacy record was opened again and the exact `Download` link for `laki-harsi
 The web retrieval service explicitly reports that this URL is not accessible. This confirms that the failure is at the file endpoint, not merely a failure to discover the download link. The record itself still labels the dataset Open and lists the PDF with MD5 `c24f6468370b2204cfe4fd5a48f1722b`.
 
 No bytes were retrieved and no checksum was locally computed. The next practical action is a request to the repository support address `fdm@uni-bamberg.de` asking for a working access route or confirmation of the current DOI/endpoint. This is a proposed request only; no email has been sent.
+
+
+## 9. Repository support routing clarified (2026-12-13)
+
+A fresh check of the University of Bamberg's official IT-Service page identifies a more specific technical contact for the FD-Repo platform: `fdm.its@uni-bamberg.de`. The central Research Data Management (FDM) service remains `fdm@uni-bamberg.de` and is the appropriate general contact for access, data-management and repository guidance. The IT-Service page explicitly associates `fdm.its@uni-bamberg.de` with technical support for `fd-repo.uni-bamberg.de`.
+
+Official contact pages:
+- Central FDM service: https://www.uni-bamberg.de/ub/forschen-und-publizieren/forschungsdatenmanagement/
+- FD-Repo technical support listing: https://www.uni-bamberg.de/its/wir/struktur/it-forschungs-und-projektunterstuetzung/
+
+Recommended escalation, not yet performed:
+1. Send the access/availability question to `fdm@uni-bamberg.de`.
+2. If the problem is a broken download or repository endpoint, copy `fdm.its@uni-bamberg.de` or send a separate technical support request with the exact failing URL.
+3. Include the legacy record DOI `10.48564/unibafd-53x0k-zxv69`, replacement hub DOI `10.48564/unibafd-5ny05-56352`, filename and published MD5.
+4. Ask whether the replacement DOI points to a new record containing the files or is only a catalogue-level redirect.
+
+The seven-text Harsini corpus description and file listing remain visible on the legacy public record. No PDF/audio bytes have been retrieved; no local checksum or content verification has been performed. No email has been sent.
