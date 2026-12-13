@@ -1,3 +1,5 @@
+> **SOURCE-ATTRIBUTION CORRECTION — 2026-12-13:** This file's earlier selected-unit tables were assembled from the Academia indexed text of Chapter 5 (printed pp.233–253), which provides transcription, timestamps, speaker initials and free English translation. They are **not verified Chapter 6 morpheme-by-morpheme glosses**. The actual Chapter 6 begins at printed p.343; its gloss has not been retrieved in this pass. Do not use the earlier segmentation/gloss columns as Chapter 6 evidence or as teaching material. See `laki/research-drafts/Belelli_2021_Nameyna_Chapter5_vs_Chapter6_Source_Correction_2026-12-13.md`.
+
 # Belelli (2021), Nameyna — Chapter 6 initial gloss audit
 Date: 2026-12-13
 Status: partial source-text audit; page-image verification still required
@@ -132,3 +134,7 @@ The full indexed Chapter 6 extraction is now available through the end of Text 1
 - Learner-facing lesson drafted: no.
 
 The next research pass should be a systematic collation of all 138 units against printed pp.343–373 and the Chapter 5 transcription, with page images and audio consulted where available. No teaching text should be generated until this source audit is complete.
+
+
+## 11. Source attribution correction
+The indexed sequence [1:1]–[1:138] referenced in this file was exposed in Academia's Chapter 5 “Transcription and Translation” section, not the Chapter 6 “A fully glossed text” section. The preceding gloss/segmentation table is therefore withdrawn as a verified Chapter 6 audit. Its contents must be rechecked from printed pp.343–373. The reliable material from Chapter 5 is the transcription, timestamp, speaker and free translation, with source footnotes. See the dedicated correction register for details.
