@@ -530,24 +530,26 @@
       "file": "QA_Appendices_382-385_Belelli2021_first_pass.md",
       "status": "corrected-expanded-first-pass-source-audit",
       "repositoryPath": "laki/research-drafts/QA_Appendices_382-385_Belelli2021_first_pass.md",
-      "source": "Belelli 2021 §§3.6, 3.9, 3.2.1; printed pp.91–93, 111–118, 126–129",
+      "source": "Belelli 2021 §§3.6, 3.9.1–3.9.4, 3.2.1; printed pp.91–93, 111–118, 126–128",
       "findings": [
         "Corrected printed-page references in §3.6: the section is printed pp.111–118; possessive hin example (184) is printed p.114. Earlier pp.133–136 references confused PDF page labels with printed pagination.",
         "Expanded the Harsini indefinite inventory to distinguish har constructions, person/thing animacy, negative forms, totality forms and quantity expressions.",
-        "Retained the Harsini-only evidence boundary and the requirement for item-by-item verification of archive examples."
+        "Retained the Harsini-only evidence boundary and the requirement for item-by-item verification of archive examples.",
+        "Added §3.9.4 quantity/degree adverbs: eqira, aqira, har čī, qirī, ye zaře, fira, lāaqaɫ and faqat, retaining source example references and distinction from manner/time adverbs."
       ],
       "limitations": "Still a first-pass audit, not a complete line-by-line verification of every archive example and reference; not learner-facing lesson text."
     },
     {
       "file": "QA_Appendices_386-387_Belelli2021_first_pass.md",
-      "status": "first-pass-source-audit",
+      "status": "first-pass-source-audit-checked",
       "repositoryPath": "laki/research-drafts/QA_Appendices_386-387_Belelli2021_first_pass.md",
       "source": "Belelli 2021 §§3.9.4 and 3.10–3.10.1, printed pp.128–131",
       "findings": [
         "Checked quantity/degree adverbs eqira, aqira, har čī, qirī, ye zaře, fira, lāaqaɫ and faqat against §3.9.4 and preserved text references.",
         "Checked discourse-particle inventory and context-sensitive glosses against §3.10.",
         "Checked additive clitic =īš/=īž, examples (223)–(225), Persian (h)am comparison, and tentative öwš/yöwš analysis against §3.10.1.",
-        "Identified and documented a material error in the archive's =īš allomorphy summary; replaced it in the QA record with the source distribution."
+        "Identified and documented a material error in the archive's =īš allomorphy summary; replaced it in the QA record with the source distribution.",
+        "Reconfirmed the complete §3.10 discourse-particle list and the allomorphy environments for =īš/=īž from the University of Bamberg PDF; allomorphy correction remains separate from Avasin orthography."
       ],
       "limitations": "First-pass source audit; Harsini-specific only. Does not authorize generalization to all Laki or conversion to learner-facing Laki prose."
     },
@@ -626,6 +628,7 @@
     "User supplied scanned dictionary Qāmūs (Lak) wa (Lor), compiled by Hamid Izadpanah, research/comparison credited to Mahmoud Zamar(dar), Baghdad 1978. Preliminary visual inspection shows separate Lori, Kermanshahi and Persian columns beginning at PDF page 24 (printed p.23). Do not merge dialect columns. Files page reader reports 150 pages while PDF metadata reports 232; reconcile before complete extraction.",
     "Belelli (2021) appendices 382–387 correction register added 2026-12-13: laki/research-drafts/Belelli_2021_Appendices_382-387_Correction_Register_v1_0_2026-12-13.md. Consolidates source-audit corrections for indefinites, place/direction adverbs, manner/time adverbs, comparison, quantity/degree adverbs, discourse particles and the additive clitic =īš/=īž. The v1.6 archive remains unchanged; the register is a correction layer only. All evidence is Harsini-specific, and appendices 382–384 remain partial.",
     "Full-text recheck of Belelli (2021) completed 2026-12-13 using the University of Bamberg FIS PDF (fisba51703.pdf; DOI 10.20378/irb-51703). Updated laki/research-drafts/Belelli_2021_Appendices_382-387_Correction_Register_v1_0_2026-12-13.md: corrected the hin possessive-construction reference to printed p.114 (within §3.6, pp.111–118; earlier pp.133–134 confused PDF page labels with printed pagination), expanded §3.9.3 place-adverb inventory, and checked §§3.9.1–3.9.3 and §§3.10–3.10.1 against full text. Evidence remains Harsini-specific; no learner lessons published.",
-    "Pagination and inventory correction 2026-12-13: corrected laki/research-drafts/QA_Appendices_382-385_Belelli2021_first_pass.md and Belelli_2021_Appendices_382-387_Correction_Register_v1_0_2026-12-13.md. Belelli §3.6 is printed pp.111–118; the hin possessive construction example (184) is printed p.114. Earlier references to printed pp.133–136 were PDF page indices. The QA audit now distinguishes the additional har-based, negative, totality and quantity forms. Harsini-specific evidence only; appendices 382–384 remain first-pass and not learner-ready."
+    "Pagination and inventory correction 2026-12-13: corrected laki/research-drafts/QA_Appendices_382-385_Belelli2021_first_pass.md and Belelli_2021_Appendices_382-387_Correction_Register_v1_0_2026-12-13.md. Belelli §3.6 is printed pp.111–118; the hin possessive construction example (184) is printed p.114. Earlier references to printed pp.133–136 were PDF page indices. The QA audit now distinguishes the additional har-based, negative, totality and quantity forms. Harsini-specific evidence only; appendices 382–384 remain first-pass and not learner-ready.",
+    "Quantity/degree supplement 2026-12-13: appended Belelli §3.9.4 (printed p.128) to QA_Appendices_382-385_Belelli2021_first_pass.md, recording the eight attested forms and example IDs. QA_Appendices_386-387_Belelli2021_first_pass.md records the §3.10 discourse inventory and §3.10.1 additive clitic, with the source's phonological allomorphy and tentative status of öwš/yöwš analysis. All evidence is Harsini-specific and remains research QA, not learner-facing Laki prose."
   ]
 }
