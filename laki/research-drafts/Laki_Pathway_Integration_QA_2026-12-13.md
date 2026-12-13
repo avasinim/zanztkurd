@@ -30,7 +30,7 @@
 
 ## Incoming `main` changes — source-level reconciliation
 
-The two incoming `main` commits were reviewed. Their substantive changes add `kelhuri-grammar-research.html`, a dashboard card, a research-register link in `learning.html`, and a sitemap entry. Those text/source changes have now been carried into this feature branch without removing the Laki route correction. The existing `sitemap.xml.gz` remains owned by `main`; it is not recreated or replaced on this branch, so it remains intact when the branch is later merged. No merge, rebase, or cherry-pick was performed; this is a targeted source-level reconciliation.
+The two incoming `main` commits were reviewed. Their substantive changes add `kelhuri-grammar-research.html`, a dashboard card, a research-register link in `learning.html`, and a sitemap entry. Those text/source changes have now been carried into this feature branch without removing the Laki route correction. The `sitemap.xml.gz` blob from `main` was copied unchanged into the feature branch after confirming that `sitemap.xml` is byte-identical on both refs. Both compressed-sitemap blob SHAs now match (`44ea8c6d3e947e91340bf944721030978a548844`). No merge, rebase, or cherry-pick was performed; this is a targeted source-level reconciliation.
 
 ## Disposition
 
