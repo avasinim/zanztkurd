@@ -11,11 +11,7 @@ This is a controlled page-inspection checkpoint for the user-supplied scan:
 The PDF is a scan, not a reliably searchable text PDF. Do not treat OCR output as a verified transcription.
 
 ## Page-count and pagination audit
-Two page counts are currently visible and must not be silently reconciled:
-* The mounted PDF's own metadata reports **232 pages**.
-* The Files page renderer reports **150 pages** for this same uploaded file.
-
-This discrepancy remains unresolved. In the rendered sequence, PDF pages 24–31 correspond to printed pages 23–30 (the printed page numbers are visible at the foot of the scans). Record both PDF page and printed page for every extracted item.
+The earlier apparent discrepancy is now resolved by direct inspection of the original Library PDF: its PDF structure and metadata report **232 pages**. The Files page renderer's count of 150 is a renderer/indexing discrepancy, not the physical page count. In the inspected sequence, PDF pages 24–31 correspond to printed pages 23–30. Continue recording both PDF page and printed page for every extracted item.
 
 ## Column structure
 The top of PDF page 24 (printed p.23) visibly labels three columns:
@@ -45,4 +41,4 @@ For every candidate entry, record:
 Only high-confidence, manually checked rows may enter a verified working lexicon. Medium-confidence readings remain marked for a second review; unresolved readings are excluded. Do not normalize spellings, infer pronunciation, assign grammatical category, or create example sentences unless another source independently supports those analyses.
 
 ## Current outcome
-No lexical item from this checkpoint has been promoted to verified data. This is intentional: the scan quality and column layout do not yet support safe transcription. The next valid step is manual, row-by-row extraction from high-resolution crops, beginning with a page whose entries and column alignment can be read unambiguously.
+No lexical item from this checkpoint has been promoted to verified data. The physical page count is confirmed as 232 by direct PDF inspection; the earlier 150-page Files renderer count is treated as a rendering/indexing limitation. This is intentional: the scan quality and column layout do not yet support safe transcription. The next valid step is manual, row-by-row extraction from high-resolution crops, beginning with a page whose entries and column alignment can be read unambiguously.
