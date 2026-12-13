@@ -205,7 +205,8 @@
       "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md",
       "laki/research-drafts/Harsini_Word_Formation_V4_9_Compound_Gloss_QA_2026-12-09.md",
       "laki/research-drafts/Avasin_Laki_Research_Log_v0.3.md",
-      "laki/research-drafts/Avasin_Laki_Phonology_Addendum_v0.2.md"
+      "laki/research-drafts/Avasin_Laki_Phonology_Addendum_v0.2.md",
+      "laki/research-drafts/Avasin_Laki_Appendices_382-387_Archive_v1.6_extracted.md"
     ],
     "migratedArchiveSnapshots": [
       "laki/archive/Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.md",
@@ -489,6 +490,22 @@
       "repositoryPath": "laki/research-drafts/Avasin_Laki_Phonology_Addendum_v0.2.md",
       "scope": "Reported vowel inventory differences: Harsini 9 phonemic vowels, Kuhdasht 9 simple vowels plus 6 diphthongs, and an 8-vowel report in Oxford Handbook.",
       "caveat": "Keep these counts tied to their sources and dialect/methodology; do not combine them into one Laki-wide inventory."
+    },
+    {
+      "file": "Avasin_Laki_Appendices_382-387_Archive_v1.6.docx",
+      "status": "preserved-as-markdown-extraction",
+      "repositoryPath": "laki/research-drafts/Avasin_Laki_Appendices_382-387_Archive_v1.6_extracted.md",
+      "scope": "Harsini pronouns/indefinites, spatial/directional adverbs, manner/time adverbs, adjective/adverb comparison, and corrected Harsini clitic analysis.",
+      "evidenceStatus": {
+        "A-past-clitic-Harsini": "verified-against-Mohammadirad-2020 §8.3.1.7.2 and §8.3.1.7.4, pp.385–387; Harsini does not have A-past clitic indexing.",
+        "Harsini-clitic-functions": "source examples recorded for adnominal possessor, object, and prepositional complement; retain original transcription.",
+        "appendix-382": "draft; source-page/example review required",
+        "appendix-383": "draft; meanings and contextual uses require PDF review",
+        "appendix-384": "draft; some forms require direct source verification",
+        "appendix-385": "verified against Belelli 2021 §3.2.1, pp.91–93",
+        "appendix-386-387": "preserve as archive material; do not infer beyond extracted text"
+      },
+      "caveat": "Harsini-specific evidence only. Keep the A-past clitic absence distinct from Kakavandi data. Latin source transcription is preserved; Avasin orthography is separate and must not replace scientific transcription."
     }
   ],
   "researchArchiveFindings": [
