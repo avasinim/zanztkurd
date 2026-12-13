@@ -86,3 +86,14 @@ Verified public pages:
 - Replacement DOI: https://doi.org/10.48564/unibafd-5ny05-56352
 
 No local checksum verification, transcription inspection, locator cross-check or audio listening has occurred. The access status remains **metadata and endpoint verified; file bytes unavailable**.
+
+
+## 8. Exact legacy PDF link test (2026-12-13)
+
+The legacy record was opened again and the exact `Download` link for `laki-harsin_all-texts.pdf` was followed. The repository page resolves the file link to:
+
+`https://fd-repo.uni-bamberg.de/records/53x0k-zxv69/files/laki-harsin_all-texts.pdf?download=1`
+
+The web retrieval service explicitly reports that this URL is not accessible. This confirms that the failure is at the file endpoint, not merely a failure to discover the download link. The record itself still labels the dataset Open and lists the PDF with MD5 `c24f6468370b2204cfe4fd5a48f1722b`.
+
+No bytes were retrieved and no checksum was locally computed. The next practical action is a request to the repository support address `fdm@uni-bamberg.de` asking for a working access route or confirmation of the current DOI/endpoint. This is a proposed request only; no email has been sent.
