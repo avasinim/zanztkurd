@@ -108,3 +108,19 @@ Belelli §3.9.4 (printed p. 128) describes quantity adverbs that can precede adj
 
 QA note: distinguish amount/degree from manner and time. `har čī` is constructionally related to the indefinite material in §3.6 but its adverbial quantity use belongs here; do not merge the two descriptions.
 
+
+
+## Appendix 385 supplement — detailed source-delta review
+
+A dedicated direct comparison of the archived Appendix 385 with Belelli §3.2.1 (printed pp.91–93) has now been recorded in `Belelli_2021_Appendix_385_Source_Delta_Audit_2026-12-13.md`.
+
+Corrections and distinctions:
+- The source writes the standard-of-comparison prepositions as `va` or `až`; the archive's `az` must be corrected to `až`.
+- Comparative `-tir` is stressed; `-tirik` is the Harsin-area allomorph reported from Fattah and confirmed by DoBeS. Do not treat it as unrestricted variation for all speakers.
+- `fira`, `xeylī`, and `kamī` are degree qualifiers that may precede a comparative adjective, not part of its suffix.
+- Equality comparison retains the adjective's basic form; the standard is introduced by `jür`, or possibly `čü` (the source explicitly marks the latter as uncertain).
+- The regular superlative suffix is `-tirīn`; `nizīktirīn` and `dürtirīn` are source illustrations. The only superlative occurrence reported in the corpus is irregular/suppletive `be(h)tarīn řī` [6:137].
+- Preserve alternative inherited-base forms (`be(h)tir`, `bīštir`, etc.) as lexical/historical patterns, not proof of a fully productive paradigm.
+- Keep absolute superlative (`fira/xeylī` + basic adjective) separate from suffixal `-tirīn`; retain the source's reduplication examples without generalizing them into a universal adjective rule.
+
+Disposition remains research QA, Harsini-specific, and not learner-ready.
