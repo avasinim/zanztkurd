@@ -379,3 +379,25 @@ The sampled folios show the volume is a miscellany of Kurdish-language scholarly
 Secondary citations that describe Maarof's article as volume 3, no.1, 1975, p.705 (turn641527search27, turn641527search28, turn641527search32) have the part/issue designation wrong relative to the primary cover: the article is in volume 3, part 2. The 2000 thesis's separate attribution of a same-titled item to Nasser Abd al-Razzaq al-Mulla Jasim in volume 3, section 1 remains a distinct unresolved bibliographic record; it should not be used to overwrite the directly verified Maarof article in part 2. The 1985 vol.13 record remains separate and is not the location of this 1975 article.
 
 **Recommended citation based on primary evidence:** معروف، عبدالرحمن. «موجز تاريخ وضع القواميس الكردية». *گۆڤاری کۆڕی زانیاری کورد*، بەرگی ٣، بەشی ٢، ١٩٧٥، ل. ٧٠٥–٧٢٨. [Primary scan: Hewalname PDF, vol.3 part2.] Note the Hewalname catalog metadata currently labels the PDF as 1976, while the scanned cover itself states 1975; retain a note on this discrepancy when citing.
+
+
+## 31. Direct page-image check of the 1985 volume-13 Maarof citation (2026-12-13)
+
+The 393-page primary scan of *گۆڤاری کۆڕی زانیاری عێراق، دەستەی کورد* (vol.13, 1985) was re-opened at the relevant printed folios. The scanned cover identifies the publication as the Kurdish Section of the Iraqi Academy, vol.13, 1985 (PDF zero-indexed p.0; screenshot turn916268view0; title-page image turn916268view1). The PDF's printed p.156 (zero-indexed PDF p.158) contains an article by «الدكتور عبدالرحمن معروف» titled:
+
+**«كشف بالمقالات المنشورة في المجلات الكردية باللغة الكردية وحول هذه اللغة خلال الأعوام 1970–1979»**
+
+The article states that it surveys 328 articles and approximately 5,200 pages, then lists authors and publications. The following printed p.157 continues the list and closes the discussion (screenshots turn694094view1–turn694094view2). This is direct primary evidence that Abd al-Rahman Maarof contributed an article to the 1985 volume 13, but its title is **not** «موجز تاريخ وضع القواميس الكردية».
+
+### Consequence for the 2025 Zanco bibliography
+
+The 2025 Zanco Journal bibliography entry attributes «موجز تاريخ وضع القواميس الكردية» to Maarof in the 1985 *گۆڤاری كۆڕى زانيارى عێراق* Kurdish Section, issue 13 (turn537941search5–turn537941search6). The direct scan now confirms a different Maarof article at printed pp.156–157. This raises a concrete possibility of title/record conflation in the later bibliography, but it does not prove that the claimed «موجز...» item is absent from every other page of the volume. A full table-of-contents/page-by-page audit is still needed before declaring the 1985 citation erroneous.
+
+### Current evidence separation
+
+1. **1975 primary article located:** Maarof, «موجز تاريخ وضع القواميس الكردية», *گۆڤاری کۆڕی زانیاری کورد*, vol.3, part 2, 1975, printed pp.705–728. The scanned cover says 1975 even though Hewalname's archive index labels the PDF as 1976 (audit §30).
+2. **1985 primary article located:** Maarof, «كشف بالمقالات المنشورة في المجلات الكردية باللغة الكردية وحول هذه اللغة خلال الأعوام 1970–1979», *گۆڤاری کۆڕی زانیاری عێراق، دەستەی کورد*, vol.13, printed pp.156–157.
+3. **1985 «موجز...» citation:** still only supported by the 2025 secondary bibliography; exact article presence and pages remain unverified. Do not treat it as a confirmed reprint or silently substitute the 1975 title.
+
+Primary 1985 scan: https://www.hewalname.com/ku/wp-content/uploads/2019/09/%D8%A8%DB%95%D8%B1%DA%AF%DB%8C-%D9%A1%D9%A3%DB%8C-%D8%B3%D8%A7%DA%B5%DB%8C-%D9%A1%D9%A9%D٨٥.pdf
+
