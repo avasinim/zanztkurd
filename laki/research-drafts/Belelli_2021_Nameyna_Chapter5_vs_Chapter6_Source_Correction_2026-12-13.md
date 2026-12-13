@@ -51,3 +51,9 @@ Acquire or inspect the actual Chapter 6 pages (printed pp.343–373) as PDF page
 - University of Naples indexed PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
 - Academia indexed text, Chapter 5 transcription/translation: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
 - Official corpus record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+
+
+## 6. Update after direct page-image inspection — 2026-12-13
+The actual Chapter 6 is now directly visible in PDF page images for printed pp.343–348 (PDF zero-indexed pages 363–368), covering units 1–37. A separate verified audit has been added:
+`laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_343-348_Audit_2026-12-13.md`.
+This does not validate the earlier extraction-based purported Chapter 6 tables; those remain withdrawn. The new page-image audit is the valid Chapter 6 evidence for pp.343–348 only. Printed pp.349–373 (units 38–138) still require page-image inspection.
