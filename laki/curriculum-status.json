@@ -214,7 +214,17 @@
     "migratedArchiveSnapshots": [
       "laki/archive/Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.md",
       "laki/archive/Avasin_Laki_Continuation_Checkpoint_2026-12-06.md"
-    ]
+    ],
+    "integrationQa": {
+      "file": "laki/research-drafts/Laki_Pathway_Integration_QA_2026-12-13.md",
+      "status": "source-level-route-review-pass",
+      "findings": [
+        "South Ring Laki selector routes to the root laki.html landing page.",
+        "Laki lessons remain absent from the live lessons/index.json pending complete learner-facing texts and audits.",
+        "Browser/runtime testing was not run; this is a repository source review only."
+      ],
+      "followUp": "Reconcile inconsistent catalog description/Open Graph/Twitter course totals in a separate scoped change."
+    }
   },
   "projectPrinciples": [
     "The final learner-facing course lessons must be written in Laki, based on verified Laki data. Sorani may be used for research notes and editorial explanations, not as a substitute for Laki lesson prose.",
