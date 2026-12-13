@@ -314,3 +314,16 @@ A useful distinction has now been established by comparing two online PDF copies
 **C. What this resolves and what it does not.** The detailed article-body citation and endnote support vol.3 no.1, p.705 onward more strongly than the bibliography's isolated vol.1 no.1 entry in the Imam Hussain-hosted copy. However, the 2000 Salahaddin thesis still has its own footnote citing Maarof/title/vol.1/section1/p.708, while its bibliography separately lists the vol.3/section1 title under Nasser Abd al-Razzaq al-Mulla Jasim. That independent conflict remains unresolved. It is still possible that there were two same-title papers, or that one or more secondary sources contain author/volume errors. The primary 1975 issue pages are needed to decide.
 
 **Working rule:** cite the Dawāt article's explicit body/endnote as a secondary witness for Maarof, vol.3 no.1, p.705 onward; annotate the contradictory bibliography item 10 (vol.1 no.1) as an error/variant in one digital copy, not as confirmation of a second Maarof article. Do not claim the original issue has been inspected. Audit section24.
+
+
+## 25. Search-indexed collation confirms vol.3 vs vol.1 discrepancy inside secondary article copies (2026-12-13)
+
+Search-indexed page extracts from two hosted PDFs of Hamid Nasir al-Dhalimy's article provide a directly inspectable comparison:
+
+- The bibliography.mk.iq copy's endnote page 195 identifies Maarof's «موجز تاريخ وضع القواميس الكردية» as *مجلة المجمع العلمي الكردي*, Baghdad, vol.3, no.1, 1975, p.705 (turn163253search28).
+- The publication.imamhussain.org copy's endnote page 195 also identifies vol.3, no.1, 1975, p.705 (turn163253search29), while its bibliography page 196 lists the same title/author/journal/year as vol.1, no.1 (turn163253search30).
+- The bibliography.mk.iq PDF bibliography page 196 lists vol.3, no.1 (turn163253search27).
+
+These are digital copies of the same later scholarly article, not independent evidence about the original journal. The contrast is specific: one hosted copy's bibliography entry is inconsistent with its own endnote, while the other copy's bibliography agrees with the vol.3 endnote. This increases confidence that the vol.1 listing is a secondary bibliography error or copy-level variant, but it does not eliminate the separate 2000 Salahaddin thesis conflict, which lists the vol.3 title under Nasser Abd al-Razzaq al-Mulla Jasim and cites a Maarof/vol.1/p.708 item in a footnote.
+
+**Current evidence-weighted position:** the later article's detailed note and the matching bibliography.mk.iq record support Maarof / vol.3 / no.1 / 1975 / p.705 onward. Still, no original 1975 journal page has been verified, and the 2000 thesis author collision remains open. Do not treat secondary repetition as independent confirmation, and do not claim a primary source check. Audit section25.
