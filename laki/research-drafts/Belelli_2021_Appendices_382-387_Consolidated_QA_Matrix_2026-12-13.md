@@ -77,3 +77,8 @@ Added `Belelli_2021_Appendices_386-387_Contextual_QA_2026-12-13.md`. Appendix 38
 ## Harsini corpus provenance and QA protocol — 2026-12-13
 
 Added `Belelli_2021_Harsini_Corpus_Provenance_and_QA_Protocol_2026-12-13.md`. Verified the official University of Bamberg dataset record, its three files and listed MD5 checksums, the seven text titles/pages in the monograph contents, fieldwork sampling and duration (58:53), the Parive attribution for Texts 1 and 7, and the author's transcription and corpus limitations (§1.5; transcription notes). This is a provenance/method protocol only: standalone corpus PDF download failed in this session and the WAV archive was not downloaded or listened to; no new transcript tokens or phonetic claims were made.
+
+
+## Corpus access/migration check — 2026-12-13
+
+Updated the Harsini corpus provenance protocol after discovering the University of Bamberg migration pointer DOI `10.48564/unibafd-5ny05-56352`. The current Multi-CAST archive (version 2608, August 2026) does not list Laki among its 21 listed corpora; do not assume the Laki corpus is in `multicast_2608.zip`. The new individual record could not be retrieved via the available route, and the original FD-Repo file download still failed. The accessible monograph text extraction ends around printed pp.176–178, so it does not expose Chapter 5 Text 1 (pp.231–252) or Chapter 6 fully glossed Text 1 (from p.343). No Nameyna text or audio audit has been claimed. See `Belelli_2021_Harsini_Corpus_Provenance_and_QA_Protocol_2026-12-13.md` §8.
