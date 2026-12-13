@@ -35,7 +35,7 @@ Important qualification: this is a composite inventory. Only some forms are acco
 
 ## 2. Ordinal numerals (§3.7.2, pp. 123–124)
 - The productive pattern described is suffix -im, sometimes -om, attached to the numeral; in compound numerals it attaches to the final element.
-- Examples: dit döwim ‘second daughter’; yakim/yakom or borrowed avaɫ ‘first’; siwim ‘third’; čārdahim/čārdahom ‘fourteenth’; panjāhim/panjāhom ‘fiftieth’; döwim/d öwom (source spelling: döwim/d öwom should be checked against the printed page image; extracted text gives döwim/d öwom as döwim/d öwom variants); sīyim/sīyom ‘thirtieth’.
+- Examples: dit döwim ‘second daughter’; yakim/yakom or borrowed avaɫ ‘first’; siwim ‘third’; čārdahim/čārdahom ‘fourteenth’; panjāhim/panjāhom ‘fiftieth’; döwim/döwom ‘second’; sīyim/sīyom ‘thirtieth’.
 - Phonological transitions are noted: a glottal fricative after numerals ending in /a/ or /ā/, and a homorganic glide after /ö/ and /ī/.
 - Ordinals function adjectivally or adverbially. In adjectival use they follow the noun, with or without ezafe.
 - Fattah’s additional -im/-om + -īn series (e.g. haftimīn/haftomīn ‘seventh’) is reported by Belelli but none of those forms is attested in the available material. Keep it explicitly secondary/unattested in this corpus.
