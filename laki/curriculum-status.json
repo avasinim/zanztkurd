@@ -200,7 +200,7 @@
     "liveLessonIndex": "lessons/index.json",
     "currentState": "Laki landing page and catalog route are on the feature branch. Historical progress and source boundaries are recorded here. No Laki lessons have yet been registered in the live lessons/index.json because the learner-facing Laki texts and audited page assets are not ready.",
     "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete.",
-    "nextGate": "Recover original Course 1 lesson texts 1–25 and the missing Course 2 texts 1–19 and 26–34; reconcile conflicting numbering 35–40 against original conversation records; then perform source/page/example audits before creating learner-facing Laki pages.",
+    "nextGate": "Recover original conversation exports or exact lesson documents for Course 1 lessons 1–25 and Course 2 lessons 1–34; the Library audit found only topic-family/appendix summaries, not the verbatim lesson texts. Keep the 35–40 numbering conflict unresolved until the original records are recovered; then audit sources and prepare Laki-language learner pages.",
     "migratedResearchDrafts": [
       "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md",
       "laki/research-drafts/Harsini_Word_Formation_V4_9_Compound_Gloss_QA_2026-12-09.md",
@@ -208,7 +208,8 @@
       "laki/research-drafts/Avasin_Laki_Phonology_Addendum_v0.2.md",
       "laki/research-drafts/Avasin_Laki_Appendices_382-387_Archive_v1.6_extracted.md",
       "laki/research-drafts/QA_Appendices_382-385_Belelli2021_first_pass.md",
-      "laki/research-drafts/QA_Appendices_386-387_Belelli2021_first_pass.md"
+      "laki/research-drafts/QA_Appendices_386-387_Belelli2021_first_pass.md",
+      "laki/research-drafts/Recovery_Audit_Original_Lesson_Texts_2026-12-12.md"
     ],
     "migratedArchiveSnapshots": [
       "laki/archive/Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.md",
@@ -540,6 +541,7 @@
     "Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx records Course 1 preparatory notes 1–25 and Course 2 sequence 35–77, with unresolved numbering conflicts for 35–40 and source-audit needs.",
     "Avasin_Laki_Appendices_330-406_Archive_v1.0.docx is a topic register, not a verbatim archive of the full lesson texts.",
     "Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx states final learner-facing course lessons must be written in Laki; Sorani notes are research scaffolding only.",
-    "Avasin_Laki_Research_Appendix_v0.5.docx adds recent research sources on verbal particles, split ergativity, Češin nominal morphology, and Kakavandi pronouns; variety and methodological scope must be kept explicit."
+    "Avasin_Laki_Research_Appendix_v0.5.docx adds recent research sources on verbal particles, split ergativity, Češin nominal morphology, and Kakavandi pronouns; variety and methodological scope must be kept explicit.",
+    "Recovery audit 2026-12-12: Research Archive v1.3 records appendices 77–160 as topic summaries, not full verbatim texts; Course 1 lessons 1–25 remain topic-family inventory only; Course 2 original texts 1–19 and 26–34 were not found in the inspected Library records; the 35–40 conflict remains unresolved. See laki/research-drafts/Recovery_Audit_Original_Lesson_Texts_2026-12-12.md."
   ]
 }
