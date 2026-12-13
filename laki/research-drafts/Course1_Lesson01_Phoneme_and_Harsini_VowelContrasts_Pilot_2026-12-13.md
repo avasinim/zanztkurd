@@ -81,3 +81,10 @@ This prototype does not establish a pan-Laki vowel inventory, settle a universal
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703. See Chapter 2, especially §§2.2–2.2.2, printed pp.54–59.
 
 Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami, and Omid Varzandeh. 2021. “بررسی دستگاه واجی گویش لکی کوهدشت” [Phonological System of Laki Dialect in Kouhdasht: A Survey]. *Journal of Iranian Dialects & Linguistics* 5(2):295–314. DOI: https://doi.org/10.22099/jill.2021.39390.1229. Kuhdasht evidence is deliberately not mixed into this Harsini teaching sample.
+
+
+## 9. Source-page recheck note
+
+The six examples selected above were rechecked against Belelli (2021), §2.2.2, printed p.58 (PDF p.79 in an accessible copy). They are valid examples from the author's Harsini contrast set, but are only a teaching selection, not the complete set. The source also gives `kü` ‘mountain’ : `ku` ‘where?’ for /ü/ : /u/, and `kī` ‘who?’ : `kü` ‘mountain’ for /ī/ : /ü/. It also lists `sī` ‘thirty’ (also ‘black’) alongside `si` ‘three’. These have not yet been added to the learner exercise set.
+
+The source calls the examples “minimal or near-minimal pairs.” Keep this wording. The page text was rechecked, but screenshot-level visual verification, corpus cross-check, and qualified speaker review remain outstanding. The book's transcription notes describe its transcription as provisional; do not convert the scientific forms directly into Avasin spelling.
