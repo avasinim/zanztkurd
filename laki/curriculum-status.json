@@ -591,6 +591,12 @@
       "status": "cross-artifact-review-hold",
       "repositoryPath": "laki/research-drafts/QA_Harsini_Word_Formation_Cross_Artifact_Review_v4_11_v1_5_2026-12-12.md",
       "scope": "Read-back comparison of V4.11, V1.5, teacher assessment 1.0 and student copy 1.0; identifies assessment coverage, version metadata and two source-check items."
+    },
+    {
+      "file": "Source_Intake_Qamus_Lak_wa_Lor_1978_2026-12-12.md",
+      "status": "source-intake-preliminary",
+      "repositoryPath": "laki/research-drafts/Source_Intake_Qamus_Lak_wa_Lor_1978_2026-12-12.md",
+      "scope": "User-supplied 1978 Lak–Lor dictionary; preliminary scan inspection; lexical extraction and bibliography verification pending."
     }
   ],
   "researchArchiveFindings": [
@@ -601,6 +607,7 @@
     "Recovery audit 2026-12-12: Research Archive v1.3 records appendices 77–160 as topic summaries, not full verbatim texts; Course 1 lessons 1–25 remain topic-family inventory only; Course 2 original texts 1–19 and 26–34 were not found in the inspected Library records; the 35–40 conflict remains unresolved. See laki/research-drafts/Recovery_Audit_Original_Lesson_Texts_2026-12-12.md.",
     "Additional source-correction addendum recovered 2026-12-12 and committed to feature branch: Harsini_Word_Formation_Additional_Corrections_2026-12-09.md. It corrects prefix glosses and distinguishes reduplication from distributive clitic constructions; Harsini-specific only.",
     "Harsini compounding source-verification note recovered from Library and committed to feature branch: Harsini_Compounding_Source_Verification_2026-12-09.md. It records §4.3 pp.220–225 corrections and maintains the Harsini-only evidence boundary.",
-    "On 2026-12-12, recovered and preserved V4.11 lesson, V1.5 glossary, teacher assessment 1.0 and student copy 1.0 in laki/research-drafts; added a cross-artifact review. Release remains HOLD because =ö is not directly assessed, V4.11 metadata points to V1.4 rather than latest V1.5, and -dā(n)/döwɫaman require source review."
+    "On 2026-12-12, recovered and preserved V4.11 lesson, V1.5 glossary, teacher assessment 1.0 and student copy 1.0 in laki/research-drafts; added a cross-artifact review. Release remains HOLD because =ö is not directly assessed, V4.11 metadata points to V1.4 rather than latest V1.5, and -dā(n)/döwɫaman require source review.",
+    "User supplied scanned dictionary Qāmūs (Lak) wa (Lor), compiled by Hamid Izadpanah, research/comparison credited to Mahmoud Zamar(dar), Baghdad 1978. Preliminary visual inspection shows separate Lori, Kermanshahi and Persian columns beginning at PDF page 24 (printed p.23). Do not merge dialect columns. Files page reader reports 150 pages while PDF metadata reports 232; reconcile before complete extraction."
   ]
 }
