@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "project": "Avasin Laki academic pathway",
+  "language": "lki",
+  "status": "draft-content-register",
+  "publicationPolicy": "Do not add entries to the live lessons/index.json until each lesson has a reviewed full text, source references, learner page, and tested progression metadata.",
+  "courses": [
+    {
+      "id": "laki-orthography",
+      "number": 1,
+      "title": "ڕێنووسی سەرەتاییی لەکی",
+      "status": "content-migration-pending",
+      "lessonCount": null,
+      "notes": "Prior lesson text and exact sequence must be retrieved from the user's earlier Avasin work; do not infer a syllabus or invent lesson pages."
+    },
+    {
+      "id": "laki-morphology",
+      "number": 2,
+      "title": "ڕێزمان و مۆرفۆلۆژیی لەکی",
+      "status": "draft-sequence-available",
+      "lessonCount": 25,
+      "lessons": [
+        {
+          "number": 671,
+          "title": "پاشگری -dā(n)؛ āyl → āyldā(n)",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 672,
+          "title": "پاشگری -(i)ssān؛ ناوی شوێن و وەرز",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 673,
+          "title": "پێشگری hām-؛ هەمسایەتی و پەیوەندیی خێزانی",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 674,
+          "title": "پاشگری -gar؛ zař → zargar",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 675,
+          "title": "پاشگری -čī؛ qāčāq → qāčāxčī",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 676,
+          "title": "پاشگری -(a)vān؛ gā → gāvān و bāq → bāqavān",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 677,
+          "title": "پاشگرەکانی -ar و -ān؛ ناوی کردار و ئەنجامدەر",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 678,
+          "title": "پاشگری -(y)atī؛ āzīyatī",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 679,
+          "title": "پاشگری -āna؛ čaq → čaqāna",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 680,
+          "title": "پاشگری -akī؛ šöw → šöwakī",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 681,
+          "title": "پاشگری -man؛ döwla(t) → döwlaman",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 682,
+          "title": "پاشگری -sān؛ ʕarus → ʕarusān",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 683,
+          "title": "پاشگری -ānī؛ lif → lifānī",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 684,
+          "title": "پاشگرەکانی -wāna و -wānik؛ kilik → kilkawāna، mil → milwānik",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 685,
+          "title": "پێداچوونەوەی -dā(n) و سنووری بەڵگە",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 686,
+          "title": "بەراوردی -(i)ssān لە ناوی شوێن و وەرز",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 687,
+          "title": "پۆلێنکردنی پاشگرە ناویەکان بەپێی واتا و بەرهەمهێنان",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 688,
+          "title": "پێشگری hām- و پێکهاتەی وشە",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 689,
+          "title": "جیاوازیی وشەسازی و گۆڕانی ڕێزمانی؛ derivation و inflection",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 690,
+          "title": "پۆلێنکردنی ناوەکان بەپێی پێکهاتە",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 691,
+          "title": "شیکردنەوەی بنەڕەت + پاشگر + واتا",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 692,
+          "title": "گۆڕانی پۆلی ڕێزمانی لە دروستکردنی ناو و هاوەڵناو",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 693,
+          "title": "ئاستی بەرهەمهێنانی پاشگرەکان",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 694,
+          "title": "شیکردنەوەی هاوکات و مێژوویی؛ synchronic و diachronic",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        },
+        {
+          "number": 695,
+          "title": "جیاوازیی ناوی مشتەق و ناوی لێکدراو",
+          "status": "drafted-in-conversation",
+          "pagePath": null
+        }
+      ],
+      "notes": [
+        "Lesson numbers 671–695 are a drafted teaching sequence, not live website lesson IDs.",
+        "Do not infer unattested Laki compounds; the cited source section does not provide a verified compound inventory.",
+        "Distinguish attested forms from the assistant's morphological interpretation."
+      ]
+    }
+  ],
+  "orthographyRules": [
+    "Do not produce triple ی; use یی where the user's rule requires it.",
+    "Preserve the user's specified forms such as فێرکاریی، کوردیی، لەکیی.",
+    "Preserve نیم‌مەودا (U+200C) in compounds.",
+    "Preserve the user's instruction for the relevant و forms; do not mechanically duplicate و.",
+    "Use the user's Avasin spelling preferences: فێربون، ڕێنوسی، تەنیا، جودا، لێکچوون، لە سەر، دەست‌کاری."
+  ],
+  "primaryMorphologySource": {
+    "author": "Sara Belelli",
+    "year": 2021,
+    "title": "The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "series": "Bamberg Studies in Kurdish Linguistics",
+    "volume": 2,
+    "section": "4.1 nominal derivation",
+    "caution": "Use the source's exact transliteration and glosses; do not extend productivity claims beyond the evidence."
+  },
+  "integration": {
+    "landingPage": "laki.html",
+    "catalogRoute": "lessons/catalog.html → ../laki.html",
+    "liveLessonIndex": "lessons/index.json",
+    "currentState": "Laki landing page and catalog route are on the feature branch; lesson records have not yet been added to the live lesson index.",
+    "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete."
+  }
+}
