@@ -273,3 +273,16 @@ Further source checks add two useful distinctions:
 - This confirms Maarof contributed to the 1985 volume 13, but the inspected p.156 is **not** «موجز تاريخ وضع القواميس الكردية». It does not rule out a second item elsewhere in the same volume, but no primary evidence for the 2024 Zanco bibliography's issue-13 attribution has been located. Treat the alleged 1985 republication as unverified, not as confirmed.
 
 **C. Primary scan still not located.** Searches for the 1975 vol.3 no.1 scan did not yield a verified copy of pp.705–728. A separate 1975 scan previously reviewed is a different/concatenated volume and its contents must not be used as if it were the original page run for this article. The best-supported provisional citation remains: Abd al-Rahman Maarof, «موجز تأريخ وضع القواميس الكردية», *مجلة المجمع العلمي الكردي*, Baghdad, vol.3, no.1, 1975, p.705 onward. Exact page sequence and original typography await the primary issue.
+
+
+## 22. Additional independent 2022 citation and source-witness hierarchy (2026-12-13)
+
+A further academic citation was located in a 2022 Bingöl University master's thesis by Muhammed Şafi Derşevî. Its note cites Abd al-Rahman Maarof, «موجز تاريخ وضع القواميس الكردية», *مجلة المجمع العلمي الكردي*, Baghdad, 1975, p.706 (web result turn242161search37). This is an additional later bibliographic witness for the title, author, journal, city, year, and a page within the article. The snippet does not state volume/issue, so it cannot independently decide between the conflicting vol.1 and vol.3 records.
+
+**Witness hierarchy / avoid double-counting:**
+- The Dawāt article by Hamid Nasir al-Dhalimy gives the most detailed recoverable witness: it identifies Maarof, vol.3 no.1 (1975), p.705, quotes the opening and later passages, and cites pp.710–720, 720–726, and 728. Its online copies at Dawāt and bibliography.mk.iq are copies of the same article, not two independent scholarly witnesses.
+- The 2022 Bingöl thesis is a separate later citation and independently supports the 1975 article and p.706, but omits volume/issue in the visible citation.
+- The 2000 Salahaddin thesis remains internally inconsistent: its footnote attributes the title to Maarof, vol.1/part1, p.708, while bibliography entry 138 places the title under Nasser Abd al-Razzaq al-Mulla Jasim, vol.3/part1.
+- The 2024 Zanco bibliography's 1985 issue-13 record remains unverified against the primary scan. The inspected 1985 p.156 contains a different Maarof article, not this dictionary-history title.
+
+**Provisional conclusion:** the best-supported working citation remains Maarof, «موجز تأريخ وضع القواميس الكردية», *مجلة المجمع العلمي الكردي*, Baghdad, vol.3, no.1, 1975, beginning p.705. The 2022 thesis corroborates 1975 and p.706 but does not resolve the volume conflict. No original 1975 page image for pp.705–728 has yet been verified; the quoted text remains a secondary transcription/witness. Do not promote it as a primary transcription or treat the 1985 entry as a confirmed reprint.
