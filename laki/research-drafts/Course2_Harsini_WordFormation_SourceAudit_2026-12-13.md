@@ -70,3 +70,44 @@
 Belelli, Sara. 2021. The Laki Variety of Harsin: Grammar, Texts, Lexicon. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703. Chapter 4, §§4.1–4.3, pp. 213–225.
 Official repository: https://unora.unior.it/handle/11574/204065
 Full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+## 7. پشکنینی وردیی پێکهاتەکان و چاکسازیی پۆلێنکردن — 2026-12-13
+
+بە بەراوردی دەقی بەشی 4.3 لە وەشانی دەقیی کتێبدا، ئەم وردەکارییانە زیاد و ڕوون کرانەوە:
+
+### 7.1 پێکهاتە هاوبەشەکان (§4.3.1، ل. 220–222)
+نووسەر پێکهاتەی هاوبەش بە دوو توخم پێناسە دەکات (زۆرجار ناو یان هاوەڵناو) کە بە هاوئاهەنگی پێکەوە دەبن؛ هەردوو توخمەکە سەری واتایی پێکهاتەکەن. زۆرجار هاوواتا یان تەواوکەری یەکترن و واتای یەکگرتوویی/کۆیی دەدەن. جۆری باو بریتییە لە دانانی دوو وشە بەبێ نیشانەی پەیوەستکەر:
+- dam ‘mouth’ + řü ‘face’ → damřü ‘face’
+- žin ‘wife’ + šü ‘husband’ → žinšü ‘wife and husband, married couple’
+- dar ‘door’ + peykar ‘shape, frame’ → darpeykar ‘whole door, whole house’
+- šöw ‘night’ + so ‘morning’ → šöso ‘(early) morning, the next day/morning, tomorrow’
+- das ‘hand, arm’ + pā ‘foot, leg’ → daspā ‘arms and legs, hands and feet’ (واتای چاپکراو بە نیشانەی پرسیارەوە هاتووە؛ ئەو نیشانەیە دەبێت بپارێزرێت).
+
+### 7.2 پێکهاتە دیاریکەرەکان (§4.3.2، ل. 222–225)
+لە پێکهاتە دیاریکەرەکاندا یەک توخم وەسفی توخمێکی دیکە دەکات. کتێب بە پێی جۆری توخم و ڕیزبەندییان ئەم نموونانە دەهێنێتەوە:
+- ناو + ناو، وەسفکەر + سەرەکی: das ‘hand’ + birā ‘brother’ → dasabirā ‘half-brother, best friend’; māŋ ‘moon’ + šöw ‘night’ → māŋašöw ‘moonlight night’.
+- ناو + ناو، وەسفکەر + سەرەکی: kala ‘head’ + šer ‘lion’ → kaɫašer ‘rooster [lit. lion-head]’.
+- ناو + هاوەڵناو، وەسفکەر + سەرەکی: dā ‘mother’ + kaɫiŋ ‘big’ → dā kaɫiŋ ‘grandmother’; bowa ‘father’ + kaɫiŋ ‘big’ → bowa kaɫiŋ ‘grandfather’.
+- ناو + هاوەڵناو، سەرەکی + وەسفکەر: zuwān ‘tongue’ + gwijar ‘small, little’ + -a → zuwān gwij(i)ra ‘uvula [lit. small tongue]’.
+- هاوەڵناو + ناو، وەسفکەر + سەرەکی: kal ‘old, ruined’ + āsyāw ‘mill’ → kalāsyāw ‘old mill’; bīva ‘widowed’ + žin ‘woman’ → bīvažin ‘widow’; pīr ‘old’ + mard ‘man’ → pīramard ‘old man’; pīr + žin → pīražin ‘old woman, old lady’.
+- هاوەڵناو + ناو: kam ‘bit, little’ + das ‘hand’ → kamdas ‘poor’; xwaš ‘good, happy’ + hāɫ ‘state’ → xwiš(h)āɫ ‘happy’; bad ‘bad’ + baxt ‘luck’ → badbaxt ‘poor, miserable’; řīš ‘beard’ + čarmī ‘white’ → řīčarmī ‘old man’; lam ‘belly, stomach’ + piř ‘full’ → lampiř ‘pregnant’.
+
+**چاکسازیی پۆلێنکردن:** dasabirā، māŋašöw، kaɫašer، dā kaɫiŋ، bowa kaɫiŋ، bīvažin، pīramard و هاوشێوەکانیان نموونەی پێکهاتە دیاریکەرەکانن، نەک پێکهاتە هاوبەشەکان. پێکهاتە هاوبەشەکان لە §4.3.1دا بە نموونەی žinšü، šöso، daspā و damřü دەردەکەون.
+
+### 7.3 جیاوازیی نیشانەکان
+نابێت ئەم سێ شێوەیە تێکەڵ بکرێن:
+- -a-: بزوێنی بەستەری نێوان دوو بنە لە هەندێک پێکهاتەی وشەدروستکردندا؛
+- =a: کلیتیکێک کە لە هەندێک پێکهاتەی ناوی کراوە و دووبارەکراودا بەکاردێت؛
+- =ö: کلیتیکی هاوبەندی «و» کە لە پێکهاتە و لیستکردندا دەردەکەوێت.
+کتێب māŋašöw و pīražin وەک پێکهاتەی وشەیی بە linker ـی -a- بەراورد دەکات بە پێکهاتەی ناوی کراوەی =a. هەروەها لە دووبارەکردنەوەدا =a لە نموونەکانی وەک māɫa māɫ ‘from house to house’ و viɫāta viɫāt ‘from village to village’ واتای دابەشکردن دەدات.
+
+### 7.4 زیادەی گرنگ بۆ دووبارەکردنەوە (§4.2)
+پشکنینی دەقیی ورد نیشانی دا کە تۆماری پێشوو هەموو جۆرەکانی دووبارەکردنەوەی نەگرتبوو:
+- گۆڕینی دەنگی سەرەتایی بۆ /m/ زۆرجار واتای گشتی/کۆیی دەدات: taɫāmaɫā، zařömař، ʕaxdömaxd، qāčāqömāčāq، jaŋimaŋ؛ بە واتای «X و شتی هاوشێوەی X».
+- دووبارەکردنەوەی دەنگ‌وەک بەرهەمهێنەرە و دەتوانێت وشەی نوێ و یاریی وشەیی دروست بکات؛ کتێب xiftilīxiftān و nāzīlīnāzān لە دەقەکانی هەرسین دەهێنێتەوە.
+- پێکهاتەی دوو وشەی دووبارەکراو بە =a واتای دابەشکردن دەدات: māɫa māɫ، viɫāta viɫāt، šara šar، sarbāna sarbān، yaka yak.
+- نموونەی xana va xana ‘from smile to smile’ لە کۆرپەسی هەرسین هاتووە؛ نووسەر دەڵێت ڕۆڵی va لەم نموونەیەدا لەوانەیە بە کۆتایی -aی وشەکەوە پەیوەست بێت.
+
+### 7.5 ئاگاداریی سەرچاوە
+لە بەشی پێشوو، شیکردنەوەی bī- و bā- وەک پێشگرەکان ڕاستە؛ بەڵام نووسەر لە هەمان کاتدا دەڵێت ئەم وشە ئاڵۆزانە لەوانەیە وەک پێکهاتەی هاوبەشیش شیکرابنەوە. هەروەها لە دەقی سەرچاوەدا ئاماژەیەک بە §4.2.1 بۆ پێکهاتە هاوبەشەکان هەیە، لە کاتێکدا ناونیشانی ڕاستی ئەم بەشە §4.3.1 ـە؛ ئەم ناهاوتاییەی ئاماژەکردن دەبێت لە تۆماری QA ـدا تۆمار بکرێت و بە بێ بەڵگە دەستکاری نەکرێت.
+
+**بەڵگەی دەقی:** سەرچاوەی دەقیی کتێب، بەشی 4.2 و 4.3، لاپەڕەکانی 218–225؛ هەروەها §3.1.5 و §3.1.6 بۆ جیاوازیی -a- و =a.
