@@ -94,3 +94,22 @@ A further catalogue check sharpens, but does not finally settle, the name distin
 Sources consulted:
 - Ferheng.info, «سه‌رچاوه‌ی داڕشتنی فەرهەنگی ئەناهیتا», especially its chronological list and Kurdish-Kurdish bibliography: https://ferheng.info/سه‌رچاوه‌ی-داڕشتنی-فەرهەنگی-ئەناهیتا-فەرهەنگی-زمانی-یەکگرتووی-کوردی-هاوچەرخ/
 - Bibliothèque Kurde de Paris, author catalogue for Ala'addin Secadî, showing the 1959 *Barzan we nihêniyekanî* record and Maaruf Qardaghi as translator: https://pmb.institutkurde.org/opac_css/index.php?id=1629&lvl=author_see
+
+
+## 10. Cross-check against independent historical bibliography (2026-12-13)
+
+The comparison now has three useful independent witnesses:
+
+1. Ferheng.info's historical chronology lists «فەرهەنگی کشوکال – مەعروف قەرەداغی», volumes 1–2, Baghdad, 1971 and 1972. In the same article's separate bibliography of Kurdish-Kurdish dictionaries, it lists «فەرهەنگی كشتوکال – شێخ مارفی قەرەداغی». These are two separate catalogue statements within one secondary source, not a proof that the names designate the same or different people.
+2. Abd al-Rahman Muhammad Amin Zabihi's *Qāmūs-i Zamānī Kurdī* (Baghdad, 1977), in its historical discussion of dictionary publishing, independently names «مامۆستا مەعروف قەرەداغی» and «فەرهەنگی کشتوکاڵ» with the date range 1972–1973 (printed pp.56–57 in the online scan; footnote 95). This supports the Maaruf attribution and its date range, not a reading of the Sheikh Marifi line in the 1978 source.
+3. A 2025 peer-reviewed article in the Iraqi journal *Dawāt* (Hamid Nasir Al-Dhalimy, reviewing Hassan Kamel Al-Basir's linguistic articles) likewise mentions «السيد معروف قرداغي (القاموس الزراعي)» in its historical overview (journal p.189). This is another secondary confirmation of the Maaruf record.
+
+### Updated conclusion for entry 4
+
+The 1978 source's p.230 line is visually read as «فەرهەنگی کشتوکاڵ — شێخ مارفی قەرداغی». The wider bibliography confirms a Maaruf Qardaghi agricultural dictionary (1971–73), while Ferheng.info separately records a Sheikh Marifi Qardaghî Kurdish-Kurdish dictionary entry. The evidence therefore supports retaining two separate catalogue records in this audit. It does **not** yet establish whether Marifi and Maaruf are distinct individuals, spelling variants, or an inconsistency in secondary bibliography. No authority merge is justified without a primary title page, a library authority record linking the names, or other direct evidence.
+
+### Sources added
+
+- Ferheng.info, «سه‌رچاوه‌ی داڕشتنی فەرهەنگی ئەناهیتا», chronological list item 36 and Kurdish-Kurdish dictionary list item 2: https://ferheng.info/سه‌رچاوه‌ی-داڕشتنی-فەرهەنگی-ئەناهیتا-فەرهەنگی-زمانی-یەکگرتووی-کوردی-هاوچەرخ/
+- Abd al-Rahman Muhammad Amin Zabihi, *Qāmūs-i Zamānī Kurdī: Sەرەتایەکی مێژوویی زمانی کوردی*, Baghdad: Kurdish Knowledge Society Press, 1977, printed pp.56–57, footnote 95: https://www.komak.nu/Kurdi/Kteebkhane/KteebiKOMAK_PDF/Seretay_Qamusi_Zebihi.pdf
+- Hamid Nasir Al-Dhalimy, «قراءة في بحوث الدكتور حسن كامل البصير القرآنية والبالغية واللغوية», *Dawāt*, p.189: https://iasj.rdd.edu.iq/journals/uploads/2025/04/08/99bdd896659b6c6a455ec861facb0ea3.pdf
