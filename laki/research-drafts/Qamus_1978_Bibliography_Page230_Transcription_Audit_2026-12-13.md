@@ -82,3 +82,15 @@ Additional catalogue evidence:
 - Ferheng.info, historical dictionary bibliography and chronology: https://ferheng.info/سه‌رچاوه‌ی-داڕشتنی-فەرهەنگی-ئەناهیتا-فەرهەنگی-زمانی-یەکگرتووی-کوردی-هاوچەرخ/
 - Kurdish-language historical discussion of Maaruf Qardaghi's dictionary: https://kurdishlo.org/pdf/books/بۆ_ئەمیرى_حەسەن_پوور_مەسعوود_محەمەد.pdf
 
+
+
+## 9. Additional catalogue distinction: Marifi / Maaruf (2026-12-13)
+
+A further catalogue check sharpens, but does not finally settle, the name distinction:
+- Ferheng.info explicitly lists «فەرهەنگی كشتوکال – شێخ مارفی قەرەداغی» in its Kurdish-Kurdish dictionary bibliography (page lines 136–143), while its chronological list separately records «فەرهەنگی کشوکال – مەعروف قەرەداغی», volumes 1–2, Baghdad, 1971–72 (lines 105–108).
+- The Bibliothèque Kurde de Paris / Institut Kurde catalogue identifies «معروف قەرەداغی» as translator of Ismaïl Ardalan's *Barzan we nihêniyekanî*, published in Baghdad by Ma'arif in 1959. This establishes Maaruf Qardaghi as a separately catalogued bibliographic contributor before the agricultural dictionary dates; it does not prove whether he is or is not the same individual as the «Sheikh Marifi Qardaghî» named in the 1978 bibliography.
+- Consequently retain the 1978 scan's legible printed attribution «شێخ مارفی قەرداغی» verbatim. Keep the 1971–72 «مەعروف قەرەداغی» dictionary record separate. Do not infer identity or non-identity without a title page, authority record linking the names, or another primary source.
+
+Sources consulted:
+- Ferheng.info, «سه‌رچاوه‌ی داڕشتنی فەرهەنگی ئەناهیتا», especially its chronological list and Kurdish-Kurdish bibliography: https://ferheng.info/سه‌رچاوه‌ی-داڕشتنی-فەرهەنگی-ئەناهیتا-فەرهەنگی-زمانی-یەکگرتووی-کوردی-هاوچەرخ/
+- Bibliothèque Kurde de Paris, author catalogue for Ala'addin Secadî, showing the 1959 *Barzan we nihêniyekanî* record and Maaruf Qardaghi as translator: https://pmb.institutkurde.org/opac_css/index.php?id=1629&lvl=author_see
