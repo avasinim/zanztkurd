@@ -98,3 +98,6 @@ Belelli لە §2.5.3 دەڵێت بزوێنی ناوەندیی کورت /i/ لە 
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703. Chapter 2, §2.5.1–2.5.3, pp. 63–68. The epenthesis example (14) translation is preserved as printed (‘défais!, ouvre! [unpack!, open!]’, Fattah 2000:460); the deletion examples (20)–(23) are included from p. 68.
 
 Full text: https://unora.unior.it/handle/11574/204065
+
+
+**پشکنینی سەرچاوەی کتێب:** لە وەشانی تەواوی کتێبدا، نموونەی (14) بە gloss ـی `SBJV-do.PRS.IMP.2SG-EU?=PART` و وەرگێڕانی چاپکراوی ‘défais!, ouvre! [unpack!, open!]’ هاتووە. نووسەر لە §2.5.2دا /t/ وەک پڕۆسەیەکی دەنگی لە پەیوەندی بە suffixation و کۆتایی فەرماندا باس دەکات و ئەگەری ڕەگ‌گرتنی بە analogy دەهێنێتەڕوو. لە §3.11.3دا هەمان `=ā` وەک particle ـی کردار دووبارە دەردەکەوێت. بۆیە لە وانەدا نابێت نموونەکە بە سادەیی وەک «زیادکردنی تێپەڕی جێناوی» پێناسە بکرێت.
