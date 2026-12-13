@@ -198,7 +198,7 @@
     "landingPage": "laki.html",
     "catalogRoute": "lessons/catalog.html → ../laki.html",
     "liveLessonIndex": "lessons/index.json",
-    "currentState": "Laki landing page and catalog route are on the feature branch. Historical progress and source boundaries are recorded here. No Laki lessons have yet been registered in the live lessons/index.json because the learner-facing Laki texts and audited page assets are not ready.",
+    "currentState": "The Laki landing page, both South Ring entry routes, and sitemap inclusion are on the feature branch. Source-level checks and Playwright/Chromium browser regression tests pass. No Laki learner lessons are registered in the live lessons/index.json because complete, audited Laki-language lesson texts are not ready. The live GitHub Pages deployment has not been updated.",
     "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete.",
     "nextGate": "Recover original conversation exports or exact lesson documents for Course 1 lessons 1–25 and Course 2 lessons 1–34; the Library audit found only topic-family/appendix summaries, not the verbatim lesson texts. Keep the 35–40 numbering conflict unresolved until the original records are recovered; then audit sources and prepare Laki-language learner pages.",
     "migratedResearchDrafts": [
@@ -217,7 +217,7 @@
     ],
     "integrationQa": {
       "file": "laki/research-drafts/Laki_Pathway_Integration_QA_2026-12-13.md",
-      "status": "source-level-both-routes-and-sitemap-pass",
+      "status": "browser-tested-both-routes-and-responsive-layout;all-ci-passing",
       "findings": [
         "South Ring Laki selector routes to the root laki.html landing page.",
         "Laki lessons remain absent from the live lessons/index.json pending complete learner-facing texts and audits.",
@@ -227,7 +227,7 @@
         "Two commits on main add the Kelhuri grammar research page, dashboard and learning-page links, and sitemap updates. learning.html is modified on both branches; preserve the Laki route and the incoming Kelhuri research entry during later reconciliation. No merge/rebase/cherry-pick performed.",
         "Carried the incoming main source changes into the feature branch: kelhuri-grammar-research.html, dashboard research card, learning.html research link, and sitemap.xml entry. The compressed sitemap blob from main was copied unchanged into the feature branch after verifying that sitemap.xml is byte-identical; both sitemap.xml.gz blob SHAs now match (44ea8c6d3e947e91340bf944721030978a548844)."
       ],
-      "followUp": "Run final CI after source reconciliation, then review the remaining two-commit ancestry divergence and PR state. Browser/runtime testing and explicit release approval remain outstanding."
+      "followUp": "Keep PR #144 as Draft. Continue recovering and auditing original Laki lesson texts and source materials; do not invent or publish learner lessons. Do not merge or deploy without explicit approval."
     }
   },
   "projectPrinciples": [
