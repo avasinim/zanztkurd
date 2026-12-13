@@ -858,5 +858,15 @@
     "laki/research-drafts/Course1_Lesson07_Harsini_N_Epenthesis_Retention_Pilot_2026-12-13.md",
     "laki/research-drafts/Course1_Lesson08_Harsini_Lexical_and_Morphological_Stress_Pilot_2026-12-13.md"
   ],
-  "nextGate": "Next: inspect Belelli 2021 printed pp.69–70 and transcribe the stress-marked examples, distinctive-stress pairs and their locators/glosses. Then complete source-verified exercises for Lessons 07–08. Continue Course 1 only with directly supported Harsini evidence; no learner lessons in live index before qualified Harsini speaker review."
+  "nextGate": "Next: inspect Belelli 2021 printed pp.69–70 and transcribe the stress-marked examples, distinctive-stress pairs and their locators/glosses. Then complete source-verified exercises for Lessons 07–08. Continue Course 1 only with directly supported Harsini evidence; no learner lessons in live index before qualified Harsini speaker review.",
+  "archiveSnapshots": [
+    {
+      "date": "2026-12-13",
+      "path": "laki/archives/Avasin_Laki_Work_Archive_2026-12-13.md",
+      "status": "created-and-committed",
+      "commit": "602c689bbf3cc6405b04db7072a0ae281d4d10ad",
+      "scope": "Consolidated snapshot of pathway state, Course 1 Harsini pilots and source audits, Course 2 Harsini grammar/morphology audits, corpus access limits, publication gates and next steps.",
+      "caveat": "Archive is a progress record, not proof that learner-facing Laki lessons are complete or approved."
+    }
+  ]
 }
