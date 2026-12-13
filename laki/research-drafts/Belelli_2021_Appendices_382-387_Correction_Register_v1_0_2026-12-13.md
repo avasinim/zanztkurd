@@ -17,13 +17,13 @@ The archived v1.6 text remains an immutable historical extraction. This register
 ## Appendix 382 — indefinites
 
 1. **`kas(ī)`:** preserve both ‘one/somebody/someone’ and the negative-sentence reading ‘nobody/no one’; do not reduce it to a positive indefinite only.
-2. **`hin(ī)` / `(ye) hin(ī)`:** the archive's single gloss ‘something’ is incomplete. Include the contextual ‘this and that’ value only where supported, and record the possessive construction (‘that/those of; belonging to’) separately with its own examples (Belelli, printed pp.113–114).
+2. **`hin(ī)` / `(ye) hin(ī)`:** the archive's single gloss ‘something’ is incomplete. Include the contextual ‘this and that’ value only where supported, and record the possessive construction (‘that/those of; belonging to’) separately with its own examples. The specific possessive example (184) is on **printed p.114**; the wider indefinite discussion is §3.6, printed pp.111–118. Do not confuse PDF page indices with printed pagination.
 3. **`har čī / har če` and `har kī / har ke`:** retain the distinction between things (‘whatever/anything/whichever’) and persons (‘whoever/anybody’).
 4. **`yak(ī), yek(ī)`:** add the distributive ‘each (one)’ use for `yak` where the source context supports it.
 5. **`fiɫān` vs. `fiɫānī`:** preserve the source's category distinction: `fiɫān` is pronominal and adjectival; `fiɫānī` is pronominal.
 6. **`yāru`:** narrow the gloss to the source's ‘one; such-and-such person; fellow’. Do not add ‘friend’ as if it were the cited gloss.
 7. **`hüč / hīč` and complex forms:** retain polarity and construction-sensitive glosses; do not collapse all uses into a single context-free ‘nothing’.
-8. Existing archive examples still require item-by-item comparison with the cited printed pages and discourse context.
+8. The §3.6 inventory also includes the distinct `har`-based forms `har kām`, `hardik`, `har dö`; negative/indefinite `hüč`, `hīčka`, `hüč kas`, `hīč ahad(ī)`; totality forms `(h)ame`, `tamām`, `kwil`, `kwil čī`; and quantity forms `čan(ī)`, `zīyād`, `kam(ī)`. Preserve the source's construction-sensitive glosses and do not collapse these into one class. See the expanded QA file for the distinctions.\n9. The earlier printed-page references 131–136 for forms in §3.6 were PDF page indices, not printed pages. Use §3.6, printed pp.111–118 where exact pagination has not been checked; `hin` possessive example (184) is printed p.114.\n10. Existing archive examples still require item-by-item comparison with the cited printed pages and discourse context.
 
 **Disposition:** partially checked; not ready for learner adaptation.
 
@@ -139,3 +139,8 @@ The University of Bamberg repository PDF was located and checked directly. The p
 
 Primary PDF record: University of Bamberg FIS, `fisba51703.pdf`, DOI 10.20378/irb-51703. The book is CC BY 4.0, excluding cover, quotations and figures. The source itself describes Harsini as a specific variety documented in Harsin; do not generalize its forms to all Laki varieties.
 
+
+
+## Pagination and inventory correction — 2026-12-13
+
+The first-pass QA file `QA_Appendices_382-385_Belelli2021_first_pass.md` was corrected after a direct check of the University of Bamberg PDF. Its earlier references to printed pp.133–136 for §3.6 had confused PDF page labels with the printed pagination. Section §3.6 is printed pp.111–118; example (184), the possessive construction with `hin`, is printed p.114. The QA file now uses the correct section range where an exact printed page has not been independently confirmed and adds the previously underrepresented `har`-based, negative, totality and quantity forms. This remains a Harsini-specific research audit, not a learner-facing lesson.
