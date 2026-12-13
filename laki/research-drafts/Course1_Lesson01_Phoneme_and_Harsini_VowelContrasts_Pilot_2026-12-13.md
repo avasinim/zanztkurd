@@ -88,3 +88,66 @@ Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami, and Omid Varzande
 The six examples selected above were rechecked against Belelli (2021), §2.2.2, printed p.58 (PDF p.79 in an accessible copy). They are valid examples from the author's Harsini contrast set, but are only a teaching selection, not the complete set. The source also gives `kü` ‘mountain’ : `ku` ‘where?’ for /ü/ : /u/, and `kī` ‘who?’ : `kü` ‘mountain’ for /ī/ : /ü/. It also lists `sī` ‘thirty’ (also ‘black’) alongside `si` ‘three’. These have not yet been added to the learner exercise set.
 
 The source calls the examples “minimal or near-minimal pairs.” Keep this wording. The page text was rechecked, but screenshot-level visual verification, corpus cross-check, and qualified speaker review remain outstanding. The book's transcription notes describe its transcription as provisional; do not convert the scientific forms directly into Avasin spelling.
+
+## 10. Core concept sequence for the instructor
+
+This is a teacher-facing explanation plan. It is not yet translated into Laki.
+
+### 10.1 Phone, phoneme, and allophone
+
+- **Phone:** a concrete speech sound as pronounced in an utterance; phonetic descriptions commonly place it in square brackets, e.g. [e].
+- **Phoneme:** an abstract contrastive unit in a particular language variety; phonological representations commonly place it between slashes, e.g. /e/.
+- **Allophone:** a contextually or freely varying phonetic realization of a phoneme that does not itself create a lexical contrast in that variety.
+
+Do not teach these as “letter versus sound.” A letter is a writing-system unit; a phoneme is a unit in the sound system. The two can be related by an orthographic convention, but they are not the same kind of object.
+
+### 10.2 How a minimal-pair test works
+
+1. Select two lexical items in the same variety.
+2. Check that their forms are identical except for one sound in the same position.
+3. Confirm that their meanings differ.
+4. If all three conditions hold, the contrast is evidence that the two sounds represent different phonemes in that variety.
+
+A **near-minimal pair** is similar evidence but includes an additional difference that may be relevant or may be judged not to undermine the comparison. Because Belelli labels the Harsini list “minimal or near-minimal pairs,” the teacher must preserve that qualification and must not relabel every row a strict minimal pair.
+
+### 10.3 Applying the test to Harsini
+
+Use only the six pairs in §3.2 for the first guided activity. Ask the learner to locate the differing vowel symbol; state the source glosses; identify whether the changed symbol appears in the same position; and explain why the evidence is about Harsini, rather than all Laki varieties.
+
+The teacher should not infer phonetic quality from the spelling-like symbol alone. The detailed phonetic realization is described separately in Belelli §2.2.1, and actual listening practice requires verified audio.
+
+## 11. Suggested 45-minute teacher plan
+
+| Stage | Time | Teacher action | Evidence of learning |
+|---|---:|---|---|
+| Prior knowledge | 5 min | Ask how a change in one sound might distinguish two words; do not introduce invented Laki words. | Learner recognizes sound difference can matter. |
+| Key terms | 8 min | Explain phone, phoneme, allophone, and letter using §10.1. | Learner distinguishes sound-system units from written symbols. |
+| Source demonstration | 10 min | Model one Harsini pair from §3.2 and walk through the minimal-pair test. | Learner identifies the changed vowel and different glosses. |
+| Guided practice | 12 min | Learners work through the remaining five pairs; teacher records uncertain responses rather than guessing. | Pair worksheet completed with uncertainty marked. |
+| Dialect and orthography | 5 min | Explain Harsini-only scope and separate scientific transcription from Avasin educational spelling. | Learner does not generalize the examples to all Laki. |
+| Exit check | 5 min | Use the four checks in §12. | Teacher identifies concepts needing review. |
+
+Timing is provisional and should be adapted after a learner-level pilot.
+
+## 12. Formative check and answer key (teacher copy)
+
+1. **What is the contrast in dü : dö?** Answer: the vowel symbol changes from /ü/ to /ö/; source glosses: ‘smoke’ and ‘two’.
+2. **What is the contrast in čü : ču?** Answer: /ü/ versus /u/; source glosses: ‘how?’ and ‘wood’.
+3. **What is the contrast in dir : dīr?** Answer: /i/ versus /ī/; source glosses: ‘out’ and ‘late’.
+4. **Why should these examples not be called a universal Laki rule?** Answer: they are documented for Harsini in this source; other Laki varieties require their own evidence.
+5. **Does a phoneme equal a written letter?** Answer: no. A phoneme belongs to the sound system; a letter belongs to a writing system.
+
+These are teacher-copy prompts only. Translate and validate them with a qualified speaker before they become student questions.
+
+## 13. Added methodological references
+
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Chapter 2, §§2.2–2.2.2, printed pp.54–59. The full-text page extract for printed p.58 confirms the source categories and example list. The source calls them “minimal or near-minimal pairs.”
+- Cambridge University Press. *Introducing Linguistics*, Chapter 3 “Phonology,” overview of phonetics, phonology, phonemes, allophones and minimal pairs. Used only for general introductory terminology, not for Harsini facts.
+
+## 14. Remaining quality gates
+
+- This instructor plan still requires Laki-language drafting and qualified speaker review.
+- No audio was listened to or generated for this lesson.
+- No corpus transcription was checked against these six pairs.
+- No screenshot-level page-image verification was performed in this pass.
+- Do not mark the lesson complete, register it in the live lesson index, or publish it until all review gates in §6 are passed.
