@@ -138,3 +138,7 @@ The next research pass should be a systematic collation of all 138 units against
 
 ## 11. Source attribution correction
 The indexed sequence [1:1]–[1:138] referenced in this file was exposed in Academia's Chapter 5 “Transcription and Translation” section, not the Chapter 6 “A fully glossed text” section. The preceding gloss/segmentation table is therefore withdrawn as a verified Chapter 6 audit. Its contents must be rechecked from printed pp.343–373. The reliable material from Chapter 5 is the transcription, timestamp, speaker and free translation, with source footnotes. See the dedicated correction register for details.
+
+
+## 12. New verified source layer
+A new direct page-image audit of actual Chapter 6 printed pp.343–348 (units 1–37) is available at `laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_343-348_Audit_2026-12-13.md`. This is independent of, and supersedes, the earlier extracted tables in this file. The earlier tables remain withdrawn; use the page-image audit for verified Chapter 6 data. Pages 349–373 remain to be inspected.
