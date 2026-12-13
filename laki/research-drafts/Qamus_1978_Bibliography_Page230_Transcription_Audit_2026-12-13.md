@@ -144,3 +144,14 @@ The full-text PDF of Hamid Nasir Al-Dhalimy's article in *Dawāt* was opened and
 This confirms the citation chain precisely: 2025 *Dawāt* article, printed p.189 → footnote 67 → Maaruf 1975 article, p.728. The original 1975 journal page 728 itself has still not been located and inspected. Therefore, the wording «in 1972 Mr Maaruf Qardaghî published (the agricultural dictionary)» is currently verified as a statement made by the 2025 author citing Maaruf's 1975 survey; it is not yet a direct transcription from the 1975 page.
 
 The searchable PDF result also exposes the complete 2025 article text and page locator: https://iasj.rdd.edu.iq/journals/uploads/2025/04/08/99bdd896659b6c6a455ec861facb0ea3.pdf#page=31 (printed p.189). Search/open references used during this check: turn105151view0 and turn969654view0. The earlier conclusion remains unchanged: preserve «شێخ مارفی قەرداغی» as the 1978 scan's reading; retain the Maaruf record separately; identity equivalence or distinction remains unproven.
+
+
+## 13. Bibliographic inconsistency in the 2025 secondary citation (2026-12-13)
+
+A direct text-level comparison of the footnotes and bibliography in Hamid Nasir Al-Dhalimy's *Dawāt* article reveals an internal inconsistency for Abd al-Rahman Maaruf's «موجز تاريخ وضع القواميس الكردية» (also rendered «موجز تأريخ وضع القواميس الكردية»):
+
+- Footnote 60 identifies the source as *مجلة المجمع العلمي الكردي*, Baghdad, vol. 3, no. 1, 1975, p.705.
+- Footnotes 65–67 cite pages 71–720, 726–727, and 728 respectively; footnote 67 is attached to the statement about «معروف قره داغي (القاموس الزراعي)».
+- The bibliography at the end of the same article instead records the journal as vol. 1, no. 1, 1975.
+
+These are conflicting volume numbers within one secondary article, not two independent confirmations. The page 728 citation chain remains visible in the secondary article, but until the original journal issue is inspected, the correct volume number and the exact wording on p.728 remain unverified. Do not silently normalize vol.1 to vol.3 or vice versa. Record the bibliographic field as disputed: vol.1 no.1 (bibliography) / vol.3 no.1 (footnotes), 1975. Source PDF: https://publication.imamhussain.org/uploads/pdf/16075915026.pdf ; searchable mirror: https://bibliography.mk.iq/files/9a9f2aac1ed34f6b.pdf . Relevant inspected text: turn410234view0, turn410234view1.
