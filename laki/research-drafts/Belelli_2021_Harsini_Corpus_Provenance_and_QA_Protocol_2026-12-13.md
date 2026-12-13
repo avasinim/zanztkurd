@@ -104,3 +104,22 @@ Do not upload the corpus PDF or audio archive into the public repository. Store 
 Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. Bamberg: University of Bamberg. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69. Official record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
 
 Belelli, Sara. 2021. *The Laki variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §1.5, printed pp.33–37; “Notes on transcription”, printed p.ix; Part III, Chapter 5, printed pp.227–342; Chapter 6, printed pp.343 ff. DOI: https://doi.org/10.20378/irb-51703. Full text: https://fis.uni-bamberg.de/server/api/core/bitstreams/78dfee78-f166-440d-86ca-efb2d0001faa/content
+
+
+## 8. Repository migration and access check — 2026-12-13
+
+A later University of Bamberg hub page states that the Bamberg language corpora have moved and lists a new University repository DOI for “Laki of Harsin (Belelli 2021)”: `10.48564/unibafd-5ny05-56352`. The hub page is therefore a newer discovery route than the original Multi-CAST URL cited in the monograph. The DOI is recorded here as a migration pointer, not as proof that the files were successfully retrieved in this session.
+
+The current Multi-CAST collection record (version 2608, published August 2026) describes 21 language corpora and links separate audio archives for its listed corpora; the Laki corpus is not among the 21 entries shown on that collection page. Do not assume that the Laki materials are bundled in `multicast_2608.zip`. The hub page and the individual Laki dataset DOI should be treated as the authoritative routes to resolve the current repository location.
+
+The accessible text extraction of the monograph used in this pass also ends around the printed pp.176–178 range. It provides the contents entry for Text 1 but not the complete Chapter 5 text beginning at printed p.231 or the fully glossed Chapter 6 text beginning at p.343. The alternate public PDF mirror exposed the same early-book range only. Thus the contents and metadata were verifiable, but the Nameyna narrative itself could not be source-audited from the retrieved text.
+
+### Updated access status
+
+- Original FD-Repo item `10.48564/unibafd-53x0k-zxv69`: record and file inventory visible; direct file download failed in this environment.
+- New Bamberg migration pointer `10.48564/unibafd-5ny05-56352`: discovered on the university's corpus hub; target record not retrievable through the available web route in this pass.
+- Multi-CAST archive version 2608: inspected; Laki is not one of its listed 21 corpora.
+- Monograph Chapter 5 / Chapter 6: not present in the accessible extracted page range in this pass.
+- Audio: not downloaded or listened to; no phonetic/transcription comparison performed.
+
+Next evidence-gated action: obtain the actual `laki-harsin_all-texts.pdf` and corresponding WAV archive from the new Bamberg record (or user upload). Only then begin a line-by-line and time-aligned audit of *Nameyna*.
