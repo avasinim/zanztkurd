@@ -414,3 +414,12 @@ The earlier direct check remains: printed pp.156–157 contain a different artic
 Important adjacent control: Hewalname's archive index lists *Govarî Korî Zanyarî Kurd* vol.3 part 2 under 1976, whereas the scanned cover of the primary source containing Maarof's «موجز...» says 1975. Record the cover date and archive-index discrepancy separately; do not silently harmonize them (audit §30).
 
 Sources: Hewalname archive index https://www.hewalname.com/ku/?p=1378 ; volume-13 scan https://www.hewalname.com/ku/wp-content/uploads/2019/09/%D8%A8%DB%95%D8%B1%DA%AF%DB%8C-%D9%A1%D9%A3%DB%8C-%D8%B3%D8%A7%DA%B5%DB%8C-%D9%A1%D9%A9%D9%A8%D5.pdf
+
+
+## 33. Bibliographic page-count discrepancy for 1985 volume 13 (2026-12-13)
+
+The Institut Kurde / Bibliothèque Kurde catalogue record for *Govarî korî zanyarî kurd*, vol.13 (1985), describes the printed item as 383 pages and identifies Kurdish Central (Sorani) and Arabic as languages (search record turn321745search1; catalogue listing turn321745search2). The Hewalname archive index links the same volume to a scanned PDF with 393 physical PDF pages (archive page turn757674view1, lines 120–146; direct PDF turn265076view0). This is a ten-page discrepancy between the catalogue's extent and the scan's PDF page count. The scan's cover confirms volume 13 and 1985 (turn429135view0), and a late scanned page displays printed folio 380 (turn429135view1). The difference may reflect covers, unnumbered preliminaries, or scanning conventions, but the exact reconciliation has not been established. Do not subtract ten pages mechanically or treat PDF page indices as printed folios.
+
+This discrepancy matters for the search for Maarof's alleged 1985 «موجز تاريخ وضع القواميس الكردية»: all future page references must state both the PDF zero-based/physical page index and the printed folio when visible. The 383-page catalogue extent is not an article index and does not establish whether the article occurs in the volume.
+
+Sources: Institut Kurde catalogue https://pmb.institutkurde.org/opac_css/index.php?id=2371&lvl=author_see ; Hewalname index https://www.hewalname.com/ku/?p=1378 ; PDF https://www.hewalname.com/ku/wp-content/uploads/2019/09/%D8%A8%DB%95%D8%B1%DA%AF%DB%8C-%D9%A1%D9%A3%DB%8C-%D8%B3%D8%A7%DA%B5%DB%8C-%D9%A1%D9%A9%D9%A8%D5.pdf
