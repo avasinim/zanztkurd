@@ -62,3 +62,8 @@ The v1.6 archive is preserved as historical source material. Any clean edition m
 ## Contextual QA supplement — 2026-12-13
 
 A row-by-row contextual QA pass for Appendices 382–384 is now recorded in `Belelli_2021_Appendices_382-384_Contextual_QA_2026-12-13.md`. The three archived Appendix 382 example sentences match Belelli examples (171)–(173); every archived lexical row in Appendices 383 and 384 was compared with the source gloss, and missing entries, over-broad glosses, the provenance of `zim(is)sānal`, and the three distinct functions of `har` were documented. This is inventory/example-level QA, not full syntactic annotation of the entire seven-text corpus.
+
+
+## Appendix 385 contextual example QA — 2026-12-13
+
+Added `Belelli_2021_Appendix_385_Contextual_QA_2026-12-13.md`. Examples (85)–(88) were checked against §3.2.1, pp.91–93; the -tirik token in example (84) was restored to full conversational context [laki_conv_1, 1:54–2:08]. The printed form is `qöl-tirik`, not the archive's `qōl-tirik`. The only corpus occurrence of a superlative reported by Belelli is irregular `be(h)tarīn řī`; `nizīktirīn` and `dürtirīn` are lexical illustrations. The evidence remains Harsini-specific.
