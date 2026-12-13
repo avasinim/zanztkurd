@@ -114,5 +114,41 @@ class NorthCircleBrowserTests(unittest.TestCase):
         self.assertLessEqual(sizes["scroll"], sizes["width"] + 1, f"mobile horizontal overflow: {sizes}")
 
 
+    def test_south_circle_laki_route_from_catalog(self):
+        page = self.page
+        page.goto(f"{BASE_URL}/lessons/catalog.html", wait_until="domcontentloaded")
+        page.locator('[data-region="south"]').click()
+        self.assertFalse(page.locator("#southChoices").is_hidden())
+        page.locator('[data-language="laki"]').click()
+        self.assertTrue(page.url.endswith("/laki.html"))
+        self.assertTrue(page.get_by_role("heading", name="ڕێڕەوی ئەکادێمیکی زمانی لەکی").is_visible())
+        self.assertIn("هێشتا وانەکان", page.locator(".laki-note").inner_text())
+
+    def test_south_circle_laki_route_from_learning(self):
+        page = self.page
+        page.goto(f"{BASE_URL}/learning.html", wait_until="domcontentloaded")
+        page.locator('[data-learning-region="south"]').click()
+        self.assertFalse(page.locator("#learningSouthChoices").is_hidden())
+        page.locator('[data-learning-choice="laki"]').click()
+        self.assertTrue(page.url.endswith("/laki.html"))
+        self.assertTrue(page.get_by_role("heading", name="ڕێڕەوی ئەکادێمیکی زمانی لەکی").is_visible())
+
+    def test_laki_landing_page_responsive_layout(self):
+        page = self.page
+        page.set_viewport_size({"width": 390, "height": 844})
+        page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
+        mobile = page.evaluate(
+            "() => ({width: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth, columns: getComputedStyle(document.querySelector('.laki-courses')).gridTemplateColumns.split(' ').length})"
+        )
+        self.assertLessEqual(mobile["scroll"], mobile["width"] + 1, f"Laki mobile horizontal overflow: {mobile}")
+        self.assertEqual(mobile["columns"], 1, f"Laki courses should stack on mobile: {mobile}")
+
+        page.set_viewport_size({"width": 1280, "height": 900})
+        desktop = page.evaluate(
+            "() => getComputedStyle(document.querySelector('.laki-courses')).gridTemplateColumns.split(' ').length"
+        )
+        self.assertEqual(desktop, 2, "Laki courses should use two columns on desktop")
+
+
 if __name__ == "__main__":
     unittest.main(verbosity=2)
