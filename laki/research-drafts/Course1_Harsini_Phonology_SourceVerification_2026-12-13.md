@@ -144,3 +144,50 @@ Belelli 2021, Chapter 2:
 - §2.2.2, pp.58–59 (vowel contrasts).
 
 The full-text PDF is openly available through the University of Naples repository record. The accessible text extraction was used for this audit; the Bamberg corpus PDF and WAV files have still not been downloaded or independently checked.
+
+
+## 13. Comparative phonology: keep dialect evidence separate (§2.1.3, pp.50–53)
+
+Belelli's comparative remarks do not license a single pan-Laki consonant system. They explicitly compare Harsini with other Laki and Southern Kurdish varieties and repeatedly qualify the evidence.
+
+### 13.1 Initial /x/ and /h/
+
+Fattah (2000:125ff.) reports initial /x/ > /h/ in Harsini, Bisotun and Kordali varieties, while Sahne, Chehr and Pāyravand preserve /x/. Belelli checks this against the Harsini primary data and finds the shift **much less developed than expected**. Words such as `xamīr`, `xasüra`, `xwirī`, `xwordin`, and `xwandin` are not attested with initial [h] in her Harsini material. Rare exceptions include `hāɫu` ‘maternal uncle’ and possibly a form related to the present stem of `xwāstin`, where /x/ is dropped rather than simply weakened. The loss of friction is more prevalent in Kakavandi and other Laki varieties, but those forms must remain labelled by variety.
+
+### 13.2 Palatalization of /l/
+
+Palatal features in the realization of /l/ occur in a limited series of Harsini words, but are more sharply audible in Kakavandi and other Laki varieties. Belelli also notes comparable palatalized laterals in some Gorani varieties and possible areal/contact explanations. Therefore, a learner text must not present [ʎ] as an obligatory realization of every Harsini /l/ or as a unique Laki-wide rule.
+
+### 13.3 Historical development and contact
+
+The comparative section emphasizes multiple, overlapping historical and contact-induced developments involving Kurdish, Lori, Laki, Gorani and Persian. It cautions that similar surface outcomes do not by themselves establish a simple genetic classification or a uniform sound law. Comparative forms should be tagged with their source variety and cited author.
+
+**Source locator:** Belelli 2021, §2.1.3, pp.50–53; comparison also draws on Fattah (2000), Anonby (2004–2005), Lazard (1992b), and Mahmoudveysi & Bailey (2013).
+
+## 14. Kuhdasht comparison — evidence boundary
+
+Geravand, Karimi Doostan, Gholami & Varzandeh (2021), “Phonological System of Laki Dialect in Kouhdasht: A Survey,” *Journal of Iranian Dialects & Linguistics* 5(2):295–314, is a separate field study of Kuhdashti Laki. Its accessible abstract reports 27 consonants, nine simple vowels and six compound vowels, and syllable template C(C)V(C)(C). The study reports that /L, ŋ, r/ cannot occur in a simple onset and that in two-consonant onsets the second consonant can only be /w/ or /y/.
+
+The article's abstract describes recorded speech from speakers aged 30–70, IPA transcription, field data and one author's native-speaker intuition. The full article/PDF and its IPA tables have **not** been independently inspected in this audit. Consequently:
+- use the abstract only for a provisional bibliographic comparison;
+- do not create a Kuhdashti IPA chart or teach its six compound vowels from the abstract alone;
+- do not compare raw consonant counts without reconciling the authors' inventory criteria and treatment of marginal/uncertain sounds;
+- keep the Kuhdasht and Harsin syllable analyses separate until their definitions and data tables have been checked.
+
+**Source locator:** Geravand et al. 2021, pp.295–314; accessible abstract record: Magiran article record and journal volume 5(2).
+
+## 15. Updated Course 1 evidence map
+
+| Topic | Evidence available | Status |
+|---|---|---|
+| Harsini consonant inventory and allophones | Belelli §§2.1–2.1.1 | Textually checked; acoustic/corpus verification pending |
+| Harsini consonant contrasts | Belelli §2.1.2 | Textually checked; some pairs near-minimal and uncertain |
+| Comparative consonant developments | Belelli §2.1.3 | Textually checked; variety-specific |
+| Gemination | Belelli §2.1.4 | Textually checked; limited distinctive evidence |
+| Harsini vowel inventory and realization | Belelli §§2.2–2.2.1 | Textually checked; acoustic analysis explicitly needed |
+| Vowel contrasts | Belelli §2.2.2 | Textually checked |
+| Diphthong-like sequences | Belelli §2.3 | Textually checked; analysis provisional |
+| Kuhdashti inventory | Geravand et al. abstract only | Not enough for learner-facing inventory/chart |
+| Harsini corpus audio/transcription | Bamberg dataset record lists files | Files not downloaded/listened to or checksum-verified |
+
+This map updates the evidence status only; it does not mark Course 1 lessons complete.
