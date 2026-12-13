@@ -200,7 +200,13 @@
     "liveLessonIndex": "lessons/index.json",
     "currentState": "Laki landing page and catalog route are on the feature branch. Historical progress and source boundaries are recorded here. No Laki lessons have yet been registered in the live lessons/index.json because the learner-facing Laki texts and audited page assets are not ready.",
     "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete.",
-    "nextGate": "Preserve and source-audit the recovered v4.9 word-formation draft as an editorial reference, recover original lesson texts and source evidence, reconcile numbering, write and review learner-facing lessons in Laki, then create lesson pages and integrate them into the catalog/progression system."
+    "nextGate": "Preserve and source-audit the recovered v4.9 word-formation draft as an editorial reference, recover original lesson texts and source evidence, reconcile numbering, write and review learner-facing lessons in Laki, then create lesson pages and integrate them into the catalog/progression system.",
+    "migratedResearchDrafts": [
+      "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md",
+      "laki/research-drafts/Harsini_Word_Formation_V4_9_Compound_Gloss_QA_2026-12-09.md",
+      "laki/research-drafts/Avasin_Laki_Research_Log_v0.3.md",
+      "laki/research-drafts/Avasin_Laki_Phonology_Addendum_v0.2.md"
+    ]
   },
   "projectPrinciples": [
     "The final learner-facing course lessons must be written in Laki, based on verified Laki data. Sorani may be used for research notes and editorial explanations, not as a substitute for Laki lesson prose.",
@@ -310,6 +316,20 @@
         ],
         "status": "copied-to-feature-branch-for-review-not-published"
       }
+    },
+    {
+      "file": "Avasin_Laki_Research_Log_v0.3.docx",
+      "status": "research-log-preserved-as-markdown-extraction",
+      "repositoryPath": "laki/research-drafts/Avasin_Laki_Research_Log_v0.3.md",
+      "scope": "Course 1 research log, primary source verification, Harsini corpus scope, first lesson plan, and audit status.",
+      "caveat": "This is research planning, not the complete set of Course 1 lesson texts. The corpus metadata was checked but corpus audio/transcriptions were not fully inspected in that log."
+    },
+    {
+      "file": "Avasin_Laki_Phonology_Addendum_v0.2.docx",
+      "status": "research-note-preserved-as-markdown-extraction",
+      "repositoryPath": "laki/research-drafts/Avasin_Laki_Phonology_Addendum_v0.2.md",
+      "scope": "Reported vowel inventory differences: Harsini 9 phonemic vowels, Kuhdasht 9 simple vowels plus 6 diphthongs, and an 8-vowel report in Oxford Handbook.",
+      "caveat": "Keep these counts tied to their sources and dialect/methodology; do not combine them into one Laki-wide inventory."
     }
   ],
   "researchArchiveFindings": [
