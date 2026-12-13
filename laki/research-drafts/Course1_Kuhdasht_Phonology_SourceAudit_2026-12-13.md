@@ -133,3 +133,18 @@ The page images were inspected for:
 - The onset/coda discussion on printed p.310 (PDF page index 15): the prose explicitly states that /L, ŋ, r/ occur only in coda position and that the onset clusters are built from a voiceless stop plus /w/ or /y/. The table of examples on the following page (Table 11, extracted text p.311) includes /jy/, /hy/ and /by/, which do not satisfy that description under the article's own inventory. The inconsistency remains unresolved; the screenshot of Table 11 was not successfully retrieved in this session, so its example strings are retained from text extraction only.
 
 These checks increase confidence in the chart's layout and the wording on p.310, but they do not resolve the source's /ɑ/~/ɑ:/ notation or onset-cluster contradiction. Persian gloss alignment in Table 3 should still be treated cautiously.
+
+
+## 10. Access-route recheck (2026-12-13)
+
+A fresh access check was made after the full-text audit above had been prepared:
+
+- The journal-hosted PDF URL recorded in §8 is still the cited publisher-side file route, but the current retrieval attempt through the available web reader returned an access/internal error. This failed re-fetch does not erase the earlier text and page-image checks recorded in §§1–9; it does mean those checks could not all be repeated in this access session.
+- The Magiran article record exposes the abstract and bibliographic metadata, but its full-text page states that a personal or institutional subscription is required to read/download the article (checked 2026-12-13).
+- The volume index independently confirms the article title, authors, issue, and printed pages 295–314.
+- Therefore retain the detailed audit in §§1–9 as the previously inspected source record, but do not claim a fresh successful download in this recheck. Any new transcription of table examples, especially Persian glosses and right-to-left layouts, still requires a successful PDF/page-image retrieval.
+
+Access references checked in this recheck:
+- Magiran article record: https://www.magiran.com/paper/2292099/بررسی-دستگاه-واجی-گویش-لکی-کوهدشت
+- Magiran volume index: https://www.magiran.com/volume/174441
+- Publisher PDF URL listed in the audit bibliography: https://jlil.shirazu.ac.ir/article_6134_932ba7f28e94fbb1525f5d7941aeee27.pdf
