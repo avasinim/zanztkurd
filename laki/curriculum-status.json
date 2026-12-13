@@ -232,9 +232,9 @@
     "landingPage": "laki.html",
     "catalogRoute": "lessons/catalog.html → ../laki.html",
     "liveLessonIndex": "lessons/index.json",
-    "currentState": "The Laki landing page, both South Ring entry routes, and sitemap inclusion are on the feature branch. Course inventory has been clarified: Course 1 has a 25-topic preparatory record but original learner texts are unrecovered; Course 2 has a 24-theme proposed outline and conflicting historical lesson numbering, while lessons 671–695 are a separate nominal-derivation strand. No Laki learner lessons are registered in the live lessons/index.json because audited Laki-language lesson texts are not ready. Live GitHub Pages deployment has not been updated. Course 2 Harsini numeral and classifier audit added for Belelli 2021 §§3.7–3.8 pp.121–125; corpus-attested gila is distinguished from classifier forms reported secondarily but unattested in the sampled corpus. This remains research documentation, not learner-facing Laki prose.",
+    "currentState": "The Laki landing page, both South Ring entry routes, and sitemap inclusion are on the feature branch. Course inventory has been clarified: Course 1 has a 25-topic preparatory record but original learner texts are unrecovered; Course 2 has a 24-theme proposed outline and conflicting historical lesson numbering, while lessons 671–695 are a separate nominal-derivation strand. No Laki learner lessons are registered in the live lessons/index.json because audited Laki-language lesson texts are not ready. Live GitHub Pages deployment has not been updated. Course 2 Harsini numeral and classifier audit added for Belelli 2021 §§3.7–3.8 pp.121–125; corpus-attested gila is distinguished from classifier forms reported secondarily but unattested in the sampled corpus. This remains research documentation, not learner-facing Laki prose. Course 2 Harsini adverb and discourse-particle audit added for Belelli 2021 §§3.9–3.10.1 pp.126–130, including flexible adverb categories, corpus-located examples, discourse functions and =īš allomorphy. Research note only; not learner-facing Laki prose.",
     "safety": "Keep main unchanged until lesson content migration, page integration, and tests are complete.",
-    "nextGate": "Course 2 source audits cover noun morphology, adjectives/comparison, personal pronouns/clitics/reflexives, demonstratives, interrogatives/indefinites, and numerals/classifiers/measure words (§§3.7–3.8). Next audit adverbs and discourse particles (§§3.9–3.10). Keep Harsini-only scope and distinguish corpus-attested forms from elicitation, DoBeS and secondary literature.",
+    "nextGate": "Course 2 Harsini source audits now cover §§3.1–3.10.1: nouns, adjectives/comparison, pronouns/clitics/reflexives, demonstratives, interrogatives/indefinites, numerals/classifiers/measure words, adverbs and discourse particles. Next audit adpositions (§§3.11–3.11.3), keeping primary/secondary prepositions and circumpositions distinct. Preserve Harsini-only scope and source-specific confidence.",
     "migratedResearchDrafts": [
       "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md",
       "laki/research-drafts/Harsini_Word_Formation_V4_9_Compound_Gloss_QA_2026-12-09.md",
@@ -263,7 +263,8 @@
       "laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_349-354_Audit_2026-12-13.md",
       "laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_355-360_Audit_2026-12-13.md",
       "laki/research-drafts/Belelli_2021_Nameyna_Chapter6_PageImages_361-366_Audit_2026-12-13.md",
-      "laki/research-drafts/Course2_Harsini_Numerals_Classifiers_SourceAudit_2026-12-13.md"
+      "laki/research-drafts/Course2_Harsini_Numerals_Classifiers_SourceAudit_2026-12-13.md",
+      "laki/research-drafts/Course2_Harsini_Adverbs_DiscourseParticles_SourceAudit_2026-12-13.md"
     ],
     "migratedArchiveSnapshots": [
       "laki/archive/Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.md",
@@ -479,7 +480,7 @@
           "resolution": "Unresolved. Keep both records; do not assign canonical lesson IDs or continue from 41 until original chat/source documents reconcile the sequence."
         }
       },
-      "sourceAuditProgress": "Harsini source audits through §§3.7–3.8 (numerals, classifiers and measure words) recorded; §§3.9–3.10 next. These are source notes, not completed learner lessons."
+      "sourceAuditProgress": "Harsini source audits through §§3.9–3.10.1 (adverbs and discourse particles) recorded. Next: adpositions §§3.11–3.11.3. All remain research notes, not completed learner lessons."
     },
     "nominalMorphologyContinuation": {
       "lessons": "671–695",
@@ -795,6 +796,7 @@
     "Course 2 Harsini interrogatives and indefinites source audit 2026-12-13: documented interrogative forms and category distinctions (§3.5), animacy-sensitive indefinite sets and quantifiers (§3.6), and tir/tirik ‘other’ suffix (§3.6.1), pp.107–119 of Belelli 2021. Rare forms kām/mar and sparse attestations are explicitly flagged; Harsini-only, corpus audio/page-image verification pending."
   ],
   "findings": [
-    "Course 2 Harsini numerals/classifiers audit 2026-12-13: documented cardinal and ordinal numeral systems, compound numerals, approximation, distributive repetition, singular counted nouns, classifier and measure-word syntax from Belelli 2021 §§3.7–3.8 pp.121–125. Explicitly separates corpus-attested gila from secondary classifier lists unattested in Belelli's sample, and flags OCR/page-image checks for ordinals. Harsini-only; not learner-facing prose."
+    "Course 2 Harsini numerals/classifiers audit 2026-12-13: documented cardinal and ordinal numeral systems, compound numerals, approximation, distributive repetition, singular counted nouns, classifier and measure-word syntax from Belelli 2021 §§3.7–3.8 pp.121–125. Explicitly separates corpus-attested gila from secondary classifier lists unattested in Belelli's sample, and flags OCR/page-image checks for ordinals. Harsini-only; not learner-facing prose.",
+    "Course 2 Harsini adverbs/discourse particles audit 2026-12-13: documented manner, time, place, quantity/degree adverbs, flexible adjective-/noun-adverb categories, discourse particles and additive clitic =īš with conditioned allomorphy from Belelli 2021 §§3.9–3.10.1 pp.126–130. Tentative analyses and secondary-source items are explicitly qualified; Harsini-only, not learner-facing prose."
   ]
 }
