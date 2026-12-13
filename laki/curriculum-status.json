@@ -217,7 +217,7 @@
     ],
     "integrationQa": {
       "file": "laki/research-drafts/Laki_Pathway_Integration_QA_2026-12-13.md",
-      "status": "source-level-both-routes-pass-main-source-reconciled",
+      "status": "source-level-both-routes-and-sitemap-pass",
       "findings": [
         "South Ring Laki selector routes to the root laki.html landing page.",
         "Laki lessons remain absent from the live lessons/index.json pending complete learner-facing texts and audits.",
@@ -225,7 +225,7 @@
         "Catalog SEO/Open Graph/Twitter descriptions now consistently report 58 Kurdish-language lessons and 65 Kurmanji lessons, based on the registered 26+32 and 26+12+27 course structures.",
         "The South Ring Laki choice in learning.html now navigates directly to laki.html; the previous generic catalog fallback was removed. A pre-change excerpt and original blob SHA are archived.",
         "Two commits on main add the Kelhuri grammar research page, dashboard and learning-page links, and sitemap updates. learning.html is modified on both branches; preserve the Laki route and the incoming Kelhuri research entry during later reconciliation. No merge/rebase/cherry-pick performed.",
-        "Carried the incoming main source changes into the feature branch: kelhuri-grammar-research.html, dashboard research card, learning.html research link, and sitemap.xml entry. The existing compressed sitemap remains on main and will be preserved by a later merge; no binary replacement was attempted."
+        "Carried the incoming main source changes into the feature branch: kelhuri-grammar-research.html, dashboard research card, learning.html research link, and sitemap.xml entry. The compressed sitemap blob from main was copied unchanged into the feature branch after verifying that sitemap.xml is byte-identical; both sitemap.xml.gz blob SHAs now match (44ea8c6d3e947e91340bf944721030978a548844)."
       ],
       "followUp": "Run final CI after source reconciliation, then review the remaining two-commit ancestry divergence and PR state. Browser/runtime testing and explicit release approval remain outstanding."
     }
