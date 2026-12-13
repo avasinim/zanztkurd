@@ -96,3 +96,55 @@ The recovered v1.3 archive does **not** contain the complete texts of appendices
 The 77–160 table is a continuity register, not evidence that each appendix exists as a recoverable full text. The 163–165 items are research notes with explicit source limitations; they are not learner-facing Laki lessons. The recovered document itself requires dialect labels, page/source locators, and explicit uncertainty, and prohibits fabricated examples.
 
 This update does not resolve the historical 35–40 numbering conflict.
+
+
+## 9. Closeout ZIP and earlier source-document recovery (2026-12-13)
+
+Two Library ZIP files were materialized and inspected:
+- `Avasin_Laki_Project_Closeout_Pack_v2_2026-12-04.zip` (349,952 bytes; 10 entries).
+- `Avasin_Laki_Project_Archive_Update_2026-12-06.zip` (390,784 bytes; 12 entries).
+
+A byte-level SHA-256 comparison of all entries common to both ZIP files found:
+- all 10 original entries are present in the 12-entry update;
+- all 10 common entries are byte-identical;
+- the update adds exactly `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx` and `README_Avasin_Laki_Update_2026-12-06.txt`;
+- no pre-existing closeout file was changed in the update package.
+
+The ZIP inventory contains archive registers, closeout documents, appendices, the phonology addendum and research log. It does **not** contain the verbatim original learner lesson texts 1–34 or complete appendix texts 77–381. The ZIP package therefore preserves the prior archive; it does not fill the missing lesson-text gap.
+
+### 9.1 Additional recovered documents read
+
+**Closeout Audit v2.1 (2026-12-04):**
+- explicitly says the document is a preparation audit, not a project completion report;
+- says v1.3 records appendices 77–160 as summaries/topics, not full texts;
+- says available evidence does not establish a unified archive containing complete appendices 77–381;
+- requires recovery of actual appendix texts, verification of Lessons 73–77, corpus alignment, and separation of learner lessons from Sorani research notes.
+
+**Research Archive v1.0 (2026-11-26):**
+- confirms the archive is a continuity register, not learner-ready content;
+- repeats that appendix range 77–160 is represented by topic/status summaries rather than full text;
+- lists the historical plan and required source checks.
+
+**Research Appendix v0.1 (2026-11-25):**
+- records academic sources, dialect boundaries, evidence policy, and a proposed Course 1 Lesson 1 plan;
+- the Lesson 1 plan is a research/teaching outline (language vs dialect, Harsin, Kuhdasht, corpus/transcription), not a finished Laki-language lesson;
+- it does not provide the missing 25 full learner lessons.
+
+**Research Log v0.3 (2026-11-25):**
+- confirms Belelli (2021) is Harsini-specific;
+- confirms the seven-text Harsin corpus metadata and records that corpus download/audio alignment had not yet succeeded at the time;
+- lists Moradi (2015) and Taghipour (2017) as relevant verbal-morphosyntax sources, while noting full-text review was still outstanding;
+- gives an initial Course 1 lesson plan and explicit verification requirements.
+
+**Phonology Addendum v0.2 (2026-11-26):**
+- preserves the reported difference between nine Harsini vowel phonemes (Belelli 2021), nine simple plus six compound vowels in the Kuhdasht study (Geravand et al. 2021), and eight vowels in the cited Oxford Handbook chapter;
+- explicitly says these counts must not be collapsed into a single Laki-wide inventory;
+- requires IPA charts to be built only after direct source and audio checks.
+
+### 9.2 Historical A-past discrepancy retained
+
+Research Appendix v1.2 contains an unresolved disagreement between how Belelli (2021) lists Harsini clitic functions and how Mohammadirad (2020) classifies Harsini in an A-past alignment typology. The later v1.6 archive records a correction that Harsini lacks dedicated A-past clitic indexing in Mohammadirad's Harsini section (§8.3.1.7, pp.384–387). Therefore v1.2 is preserved as historical evidence only; use the v1.6 correction where they conflict, while still distinguishing grammatical clitic functions from alignment labels.
+
+### 9.3 Current recovery conclusion
+
+The ZIP package and its documents are now verified as a preservation archive, but they do not contain the missing original learner lesson texts. No verbatim wording has been reconstructed from the topic indexes. The original Course 1 lessons 1–25 and Course 2 lessons 1–34 remain unrecovered from the files inspected. Continue looking for distinct conversation exports or separately stored lesson files; do not infer them from archive summaries.
