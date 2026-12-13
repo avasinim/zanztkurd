@@ -11,7 +11,7 @@ Compared Appendix 385 in the preserved archive v1.6 against Belelli §3.2.1 in t
 ## 1. Comparative degree
 
 - The comparative is formed with the **stressed suffix -tir**.
-- Belelli reports the regional allomorph -tirik in the Harsin area, citing Fattah (2000:271–343), and says it is confirmed by DoBeS data. The cited conversational example is kam-ī qōl-tirik=a ‘a bit coarser’ [laki_conv_1, 1:54–2:08], printed p.91.
+- Belelli reports the regional allomorph -tirik in the Harsin area, citing Fattah (2000:271–343), and says it is confirmed by DoBeS data. The cited conversational example is kam-ī qöl-tirik=a ‘a bit coarser’ [laki_conv_1, 1:54–2:08], printed p.91.
 - Comparative adjectives may be preceded by degree qualifiers fira ‘very’, xeylī ‘very’, and kamī ‘a little’. Do not describe these as a suffixal part of the comparative.
 - The standard of comparison is commonly introduced by **va or až** (‘from’), and may precede or follow the comparative adjective. The archive's az is not the source transcription; preserve až.
 - When no standard is expressed, the comparative may have an intensive or attenuating value. Example (85), wiž=ī badmaza-tir nīya, is translated ‘(The water) itself does not taste that bad’ [4:63], printed p.91.
@@ -70,3 +70,8 @@ Appendix 385 is now checked against §3.2.1 at the construction, example, transc
 ## Source
 
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.2.1, printed pp.91–93. DOI: https://doi.org/10.20378/irb-51703. Full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+
+
+## Contextual example supplement — 2026-12-13
+
+A row-by-row contextual example QA note is recorded in `Belelli_2021_Appendix_385_Contextual_QA_2026-12-13.md`. It verifies examples (85)–(88), restores the conversational context of example (84), and records that the printed source form is `qöl-tirik` (not the archive's `qōl-tirik`). The source's only reported corpus occurrence of a superlative remains irregular `be(h)tarīn řī`; `nizīktirīn` and `dürtirīn` are lexical illustrations.
