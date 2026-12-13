@@ -34,3 +34,7 @@ Inspect PDF pp.138–149 to identify the next section heading(s), their end divi
 ## Source
 
 - User-supplied scan: *Qāmūs (Lak) wa (Lor)*, PDF pp.126–137 / printed pp.125–136.
+
+
+## Page-folio correction — direct verification
+A later direct check of the printed folios at the foot of PDF pp.126–137 confirms that the printed page numbers are 126–137, matching the physical PDF page numbers in this range. This supersedes the one-page-earlier printed-page values in the table and source line above. The headings and end-divider observations are unchanged.
