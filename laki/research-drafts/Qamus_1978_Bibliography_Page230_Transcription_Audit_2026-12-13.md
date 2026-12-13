@@ -448,3 +448,10 @@ A third catalogue/listing was found at Zansty Zman. Its catalogue page explicitl
 Kurdishlo separately lists volume 13 (turn359475view1, lines 14–20), and Hewalname's archive index lists volume 13 as a 1985 issue, with a dedicated scan link (turn359475view2, lines 120–146). The three catalogues establish that volume 13 is separately catalogued and discoverable through multiple archives. They do not provide article-level contents. The alleged 1985 «موجز تاريخ وضع القواميس الكردية» remains unverified in volume 13. By contrast, the 1975 Maarof article remains directly verified in volume 3, part 2, printed pp.705–728 (audit §30); do not conflate the two citations.
 
 **Access outcome:** Zansty Zman PDF URL discovered, but inaccessible; no page count, printed folio, article title, or author has been inferred from that URL.
+
+
+## 37. Rafiq Salih's retrospective index of the journal (2026-12-13)
+
+A particularly useful secondary bibliographic tool was located on Hewalname's page «پێڕستی گۆڤاری ژین ژمارە ١ تا ١١». The page identifies an index titled «پێڕستی “گۆڤاری کۆڕی زانیاری کورد” “کۆڕی زانیاری عێراق- دەستەی کورد”», compiled by Rafiq Salih and published in *Zhin*, no.2 (2010), pp.349–382 (turn659350view0, lines 306–310). The page links to a Google Drive PDF (link id 180; resolved ref turn544138view0), but the browser view only displays a loading/sign-in screen and the PDF contents were not retrievable in this session. Search-indexed text from the same Hewalname page confirms the bibliographic citation but does not expose the index's full entries.
+
+This index is likely the best next tool for identifying articles across the journal's complete run, including volume 13, without relying solely on image OCR. It is not yet inspected, so no article presence/absence conclusion is drawn from it. Next step: obtain the PDF via a working Drive download/session or locate the original *Zhin* no.2 (2010) scan, then inspect pp.349–382 and extract the volume-13 entries with their exact author/title/page citations. Keep the 1985 alleged Maarof «موجز...» entry unverified until the index or the primary volume directly confirms it.
