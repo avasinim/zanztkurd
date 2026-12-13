@@ -72,3 +72,8 @@ Added `Belelli_2021_Appendix_385_Contextual_QA_2026-12-13.md`. Examples (85)–(
 ## Contextual QA supplement — Appendices 386–387 — 2026-12-13
 
 Added `Belelli_2021_Appendices_386-387_Contextual_QA_2026-12-13.md`. Appendix 386's full archived inventory was checked against §3.9.4 (printed p.128); source glosses for eqira, aqira, har čī, qirī, ye zaře, fira, lāaqaɫ and faqat are recorded, as are the distinction between restrictive faqat and lower-bound lāaqaɫ, the misplaced xeylī entry, and the p.128/p.129 boundary. Appendix 387 was checked against §§3.10–3.10.1: discourse inventory glosses, God-invoking expressions, examples (223)–(228), and the complete additive-clitic allomorphy. The archive's valā gloss is corrected; examples (225)–(228) are identified as omitted from the extraction; allomorphy and the tentative analysis of yöwš/öwš are restored. Harsini-specific, research only.
+
+
+## Harsini corpus provenance and QA protocol — 2026-12-13
+
+Added `Belelli_2021_Harsini_Corpus_Provenance_and_QA_Protocol_2026-12-13.md`. Verified the official University of Bamberg dataset record, its three files and listed MD5 checksums, the seven text titles/pages in the monograph contents, fieldwork sampling and duration (58:53), the Parive attribution for Texts 1 and 7, and the author's transcription and corpus limitations (§1.5; transcription notes). This is a provenance/method protocol only: standalone corpus PDF download failed in this session and the WAV archive was not downloaded or listened to; no new transcript tokens or phonetic claims were made.
