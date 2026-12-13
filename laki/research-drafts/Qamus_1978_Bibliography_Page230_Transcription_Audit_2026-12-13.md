@@ -225,3 +225,17 @@ A new set of academic citations materially strengthens the attribution of «مو
 **Current best-supported provisional citation:** Maarof, Abd al-Rahman. «موجز تاريخ وضع القواميس الكردية». *مجلة المجمع العلمي الكردي*, Baghdad, vol. 3, part 1, 1975, beginning at p.705; cited span at least pp.706–723 and later references to pp.726–728. Mark the volume/part as strongly supported but not fully primary-verified until the original journal pages 705–728 are inspected. The competing vol.1/part1/p.708 citation and the Nasser al-Mulla Jasim author-line in the 2000 thesis remain explicitly recorded as contradictions, not accepted corrections.
 
 **Important distinction:** This article is separate from Maarof's other article «علم المفردات القاموسية للغة الكردية» listed at p.207 in the separate contents material previously examined. Do not conflate their titles or pagination.
+
+
+## 19. Recoverable excerpts and bibliographic cross-check from a later scholarly quotation (2026-12-13)
+
+The full text of a later scholarly article by Prof. Hamid Nasir al-Dhalimy, «قراءة في بحوث الدكتور حسن كامل البصير القرآنية والبلاغية واللغوية», is available in *Dawāt*. At lines 371–380 it explicitly states that Dr Abd al-Rahman Maarof's article appeared in *مجلة المجمع العلمي الكردي*, vol.3 no.1, 1975, and introduces a direct quotation from Maarof's article (turn603504view0). This independently reproduces part of the original text, including:
+
+- the opening sentence: «بدأ العمل في حقل وضع القواميس الكردية منذ أمد طويل...»;
+- a historical account of Kurdish dictionaries, beginning with Ahmad Khani's «نوبهار»;
+- references to Sheikh Maaruf al-Nudahi's «أحمدي», von Hammer, Peter Lerch, Jaba, Yusuf Ziyauddin Pasha al-Khalidi, Major Soane, F. Nückstein, and L. W. Wassom;
+- a conclusion attributed to Maarof that the published Kurdish dictionaries exceeded forty, while many lacked scientific method in compilation and arrangement and Kurdish-language work on lexicography remained absent (turn603504view1).
+
+The later article's footnote 60 explicitly gives Maarof's article as vol.3 no.1 (1975), p.705; footnotes 65–67 cite further pages 710–720, 726–728. Its reference list repeats the same vol.3 no.1 (1975) citation (turn890008view0 lines 569–582 and 609–610). This substantially corroborates the provisional citation in section 18 and provides a recoverable partial textual witness, but it is still a secondary quotation. It does not replace checking the original 1975 journal pages.
+
+**Textual caution:** The excerpt is transcribed from the later article, not directly from Maarof's 1975 printed pages. Preserve the quotation marks and source chain in any reuse; do not silently present it as a fresh transcription from the primary issue. Historical dates and dictionary descriptions in Maarof's text remain his reported claims and have not yet been independently verified here.
