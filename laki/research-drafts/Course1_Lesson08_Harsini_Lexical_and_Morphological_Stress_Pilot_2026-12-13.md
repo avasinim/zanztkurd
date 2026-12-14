@@ -94,3 +94,54 @@ No example words or answer key are invented in this draft.
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §2.6, pp.69–70. DOI: https://doi.org/10.20378/irb-51703. Official full-text record: https://unora.unior.it/handle/11574/204065.
 
 Internal evidence register: `laki/research-drafts/Course1_Harsini_Morphophonology_Stress_SourceVerification_2026-12-13.md`.
+
+
+## 11. Verified source examples and stress contrasts — page-level text cross-check (2026-12-13)
+
+The relevant printed pages 69–70 of Belelli (2021), §2.6, have now been retrieved as full-text page extracts. This addendum supersedes the earlier statement that exact stress-marked examples and distinctive pairs were unavailable. Acute accents below reproduce the source's primary-stress marking; grave accents reproduce secondary stress where shown.
+
+### Lexical stress (printed p.69)
+
+- Final stress in multisyllabic monomorphemic words/proper names: `nizī́k` ‘near’; `bowá` ‘father’; `mamá` ‘Mohammad’.
+- Initial-stressed adverbs/function words: `yáʕnī` ‘that is to say’; `válī` ‘but’; `báɫe` ‘yes’.
+- Vocatives: `bā́bā` ‘Dad!’ [5:21]; `ā́qā` ‘Mister!, Sir!’ [6:147].
+- Compound secondary stress: `qwirā̀n.xwán` ‘reader of the Quran’.
+
+### Stress-attracting morphology (printed pp.69–70)
+
+- Definite suffix `-a/-ka`: `kwiř-á` ‘the boy’.
+- Plural `-al`: `dit-ál` ‘the girls’.
+- Comparative/superlative `-tir/-tirīn`: `bàdmaza-tír` ‘more disgusting’.
+- Nominal `tir` ‘another’: `dit-tír` ‘another daughter’.
+- Ordinal `-im/-om`: `döwím` ‘second’.
+- When multiple stress-attracting morphemes occur, stress falls on the last available host: `köwš-il-á` ‘the shoes’; `maxār-àl-ī-tír` ‘some other caverns’.
+
+### Unstressed morphology and clitics (printed p.70)
+
+The source lists indefinite `-e/-ī(k)), indicative/demonstrative `=a`, cliticized prepositions, bound personal pronouns, enclitic copula, additive `=īš/=īž`, conjunction `=ö`, ezafe `=i`, and compounding `=a` as unstressed. Examples include `žín-ī` ‘a woman’, `dirìs=a makám` ‘I prepare’, `a kás=a` ‘that person’, `mā̀n=a mā́ɫ` ‘they come home’, `sár=mān` ‘our head’, `badbáxt=im` ‘I am miserable’, `dít=īš` ‘the girl, too’, `mìn=ö tö́` ‘me and you’, `àšk=i mirwārī́` ‘pearly tear’, and `dìt=a büčkaɫá` ‘the younger girl’.
+
+### Verbal stress (printed p.70)
+
+- Infinitive: final stress, `kirdín` ‘to do’.
+- Indicative `ma-` is normally unstressed. Stress falls on a syllabic personal ending or on the root when the agreement ending is non-syllabic: `magīrdī́` ‘he/she/it turns’; `makirdím` ‘I was doing’; `maxwám` ‘I eat’; `makírd` ‘he/she/it was doing’.
+- Negative `ni-` usually attracts primary stress: `ním akirdīm` is not the source form; preserve the source's continuous form `ním akirdīm` only if verified. The source extraction prints `ním akirdìm` inconsistently across copies; therefore use the unambiguous generalization only until the accent/spacing is visually checked. **Do not teach a normalized spelling of this token yet.**
+- Subjunctive `bi-` is usually unstressed: `bikám` ‘I would do’; `bixwē` ‘he/she/it would eat’.
+- Negative `na-` does not appear to attract stress in subjunctive forms; in Imperatives, both `bi-` and `na-` may be stressed: `bíka!` ‘do!’; `náka!` ‘don’t do!’.
+- Preterite stress normally falls on the stem: `kírdin` ‘they did’.
+- Perfect stress generally falls before the Present clitic copula: `kird-ím=a`; Pluperfect stress falls on the Past clitic copula: `xaft=ū́` ‘he had slept’.
+
+### Distinctive stress contrasts (printed p.70)
+
+| Form A | Meaning | Form B | Meaning |
+|---|---|---|---|
+| `kirdín` | ‘to do’ | `kírdin` | ‘they did’ |
+| `badbaxtī́` | ‘misfortune’ | `badbáxtī` | ‘you are miserable’ |
+| `kārī́` | ‘hard-working’ | `kā́rī` | ‘a job’ |
+
+**Critical correction:** The earlier pilot's simplified verbal-prefix note is incomplete. In Harsini, stress is construction-sensitive: `ma-`, `bi-`, `na-`, `ni-`, Imperative, Preterite, Perfect and Pluperfect patterns differ. Teach the exact qualified patterns above, not a blanket claim that prefixes are always unstressed or stressed.
+
+## 12. Exercise readiness and safeguards
+
+Source-identification and contrast-recognition exercises can now be designed from the listed book examples. Do not convert these forms into Avasin orthography or record learner audio until a qualified Harsini speaker has reviewed pronunciation, transcription and glosses. The book's page text is checked; the separate corpus audio is not.
+
+**Source:** Belelli 2021, §2.6, printed pp.69–70.
