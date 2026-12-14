@@ -527,3 +527,10 @@ A cross-check of `laki/curriculum-status.json` found that the top-level `nextGat
 Updated `nextGate` to prioritize the user-supplied recording workflow: active-session file access, timestamped segmentation, verbatim hearing with uncertainty retained, and separate IPA/morphological/translation layers. Speaker recruitment is explicitly not required. The Bamberg Harsini corpus is now optional, variety-specific corroboration—not a prerequisite—and may only be used after access, checksum and permission checks. The gate preserves the distinction between performance-register audio evidence, learner-facing Laki prose, and original lesson-sequence recovery.
 
 No new audio token was transcribed in this correction. The first supplied MP3 remains unverified at the linguistic level because its bytes were not available in the active runtime for listening/segmentation. No public audio or transcript was uploaded; no learner-facing lesson was published; `main` and PR merge state were not changed.
+
+
+## 36. Harsini lesson evidence-audit gate aligned with supplied audio (2026-12-13)
+
+The Course 1 Lessons 01–09 evidence audit still listed recruiting a self-identified Harsini speaker as a mandatory next verification step. This contradicted the user's stated available evidence (songs and recitations) and the user-supplied audio protocol. The audit was revised: timestamped supplied-audio analysis now takes the next place in the workflow; speaker review is optional corroboration where feasible, with separate consent. The audit explicitly retains performance-register limitations and prohibits variety-wide conclusions from a single performance or filename/artist attribution.
+
+No new audio token, IPA form or dialect fact was added. The first supplied MP3 remains metadata-only pending actual audio access and listening. This is a workflow correction, not an evidence upgrade or lesson publication.
