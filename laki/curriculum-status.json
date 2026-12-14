@@ -1054,5 +1054,16 @@
       "Lesson 03 consonant categories and conditioned realization prompts"
     ],
     "note": "Keep Harsini evidence separate from all other Laki varieties; do not infer orthography from pronunciation alone."
+  },
+  "speakerElicitationSheetLessons04to06": {
+    "file": "laki/research-drafts/Course1_Lessons04-06_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md",
+    "status": "created; blank worksheet; no speaker responses",
+    "commit": "c1f7d0ca4e606b9302bd696053c25fa2132b6736",
+    "covers": [
+      "Lesson 04 six basic and four marginal syllable patterns",
+      "Lesson 05 four complete source examples of short /i/ deletion",
+      "Lesson 06 source example map (1)–(13) for conditioned vowel coalescence"
+    ],
+    "note": "Book-based worksheet only; no independent corpus verification, speaker review, or orthography decision."
   }
 }
