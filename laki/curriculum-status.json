@@ -1004,5 +1004,35 @@
       "Learner-facing Laki prose and educational orthography review"
     ],
     "publication": "Not approved; do not add research pilots to lessons/index.json"
+  },
+  "corpusAccessAudit": {
+    "date": "2026-12-13",
+    "officialHubDoi": "10.48564/unibafd-5ny05-56352",
+    "legacyRecord": "https://fd-repo.uni-bamberg.de/records/53x0k-zxv69",
+    "metadataVerified": true,
+    "listedFiles": [
+      {
+        "name": "laki-harsin_all-texts.pdf",
+        "size": "1.4 MB",
+        "publishedMd5": "c24f6468370b2204cfe4fd5a48f1722b",
+        "downloaded": false
+      },
+      {
+        "name": "laki-harsin_audio-files.zip",
+        "size": "514.0 MB",
+        "publishedMd5": "04e40f0909c669c787340b944cc41f5c",
+        "downloaded": false
+      },
+      {
+        "name": "laki-harsin_corpus-overview.pdf",
+        "size": "132.2 kB",
+        "publishedMd5": "509d35231cc04a212007f17972550160",
+        "downloaded": false
+      }
+    ],
+    "recordDescription": "Seven Harsini texts recorded in Harsin in 2014.",
+    "sessionOutcome": "Transcription PDF download attempt failed; no local files, no independent checksums, and no audio inspection.",
+    "nextAction": "Try current DOI in a browser session or request access/help from fdm@uni-bamberg.de; no email sent.",
+    "status": "metadata-confirmed; corpus-content-unverified"
   }
 }
