@@ -112,7 +112,7 @@ The source's reconstructed forms, asterisks, parentheses, question mark, phoneti
 | Reconstructed source form | Phonetic source form | Source translation | Speaker's spontaneous form / interpretation |
 |---|---|---|---|
 | `*ma-wīn-in` | [`møɥ'nɘn`] | ‘They see’ | |
-| `*na-wīn-ītin` | [`'nøɥniːtɘn`] | ‘Don't you see?’ | |
+| `*na-wīn-ītin?` | [`'nøɥniːtɘn`] | ‘Don't you see?’ | |
 
 Ask whether the meaning and forms are familiar. Do not ask the speaker to pronounce the reconstructed form as if it were an ordinary spoken word.
 
