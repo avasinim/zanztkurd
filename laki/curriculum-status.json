@@ -1242,5 +1242,26 @@
       "Do not infer Harsini or another variety from the project's source focus or filename.",
       "Do not publish private audio or transcripts without the relevant permission."
     ]
+  },
+  "audioTranscriptionAnnotationStandard": {
+    "date": "2026-12-13",
+    "file": "laki/research-drafts/Avasin_Laki_Audio_Transcription_Annotation_Standard_2026-12-13.md",
+    "status": "draft-standard-added",
+    "layers": [
+      "audio locator and raw hearing",
+      "source transcription",
+      "IPA",
+      "morphological segmentation and gloss",
+      "literal and idiomatic translation",
+      "separate Avasin educational spelling",
+      "performance and analyst notes"
+    ],
+    "safeguards": [
+      "retain timestamps and competing hearings",
+      "do not infer phonemic length from sung duration",
+      "do not assign variety from filename or performer name alone",
+      "track analysis, storage, quotation, teaching and redistribution permissions separately",
+      "first sample remains metadata-only; no transcript or linguistic claims verified"
+    ]
   }
 }
