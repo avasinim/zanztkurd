@@ -317,3 +317,27 @@ Printed pp.41–50 of Belelli (2021), §§2.1.1–2.1.3, were inspected as page 
 Lesson 03 page-image audit commit: `2e81e119a20803f1c217ed9601e3df3ee03c4b9a`.
 
 This completes the page-image check of the cited Chapter 2 consonant section pp.39–50 for the Lesson 03 pilot. It does not complete speaker review, corpus/audio validation, or learner-facing Laki drafting.
+
+ 
+## 17. Course 1 Lessons 01–09 evidence matrix and record reconciliation (2026-12-13)
+
+Created `laki/research-drafts/Course1_Lessons01-09_SourceEvidence_Matrix_2026-12-13.md` (commit `3df3b1d5622b3ffdb5d2a4b11f5c021be4564100`). The matrix explicitly separates book-text verification, page-image inspection, independent corpus/audio verification and qualified speaker review. It records lesson-by-lesson source sections/pages and does not infer completion of one verification type from another.
+
+### Corrections to superseded notes
+
+- Lesson 01: removed an outdated sentence saying screenshot-level page-image verification remained outstanding; selected contrast examples on printed p.58 were already image-checked. Corpus and speaker review remain pending.
+- Lesson 04: marked the Table 6 / pp.60–62 image-check gate complete, matching the prior verified work and archive record.
+- Lesson 07: clarified that the original evidence-gate/no-examples statements were superseded by the full searchable-book transcription in §§9–12. The examples and teacher tasks are book-text checked, not independently corpus/audio or page-image checked.
+- Lesson 09: clarified that pp.67–68 searchable text is checked, but page images are still pending; the imperative example remains a secondary citation to Fattah (2000:460) as reported by Belelli, not a corpus-verified token.
+
+### Matrix snapshot
+
+- Lessons 01–05: source text and relevant page-image checks complete, with scope limited to the pages/examples specified in the matrix.
+- Lesson 06: source text complete; page-image check partial (pp.63–66 recorded; p.67 image check not recorded).
+- Lesson 07: source text complete; page-image, corpus/audio and speaker checks pending.
+- Lesson 08: source text complete; page images inspected for context, but small acute-accent glyphs remain ambiguous; searchable text controls exact accent marks.
+- Lesson 09: source text complete; page-image, corpus/audio and speaker checks pending.
+- Independent corpus/audio verification and qualified Harsini speaker review remain pending across all nine pilots.
+
+All nine pilots remain teacher-facing research scaffolds. No learner-facing Laki prose has been approved; no pilot was added to the live lesson index; no change to `main`, production data or PR merge.
+
