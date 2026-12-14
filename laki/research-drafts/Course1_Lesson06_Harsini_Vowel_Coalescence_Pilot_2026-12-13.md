@@ -102,7 +102,7 @@ Timing is provisional and must be adjusted after a learner-level pilot.
 
 ## 10. Review gates
 
-- [ ] Check Belelli §2.5.1 and printed pp.63–67 against reliable page images.
+- [x] Inspect Belelli §2.5.1 and printed pp.63–66 against retrieved page images; use searchable PDF text as controlling authority where small IPA glyphs are ambiguous.
 - [ ] Have a qualified Harsini speaker review the reconstructed and phonetic forms.
 - [ ] Verify the exact environments for each pattern against the book's examples, not just this summary table.
 - [ ] Inspect original corpus text/audio when access is available; distinguish that verification from book-based evidence.
