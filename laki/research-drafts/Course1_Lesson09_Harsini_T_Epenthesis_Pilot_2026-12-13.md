@@ -68,3 +68,26 @@ This sequence is a planning outline, not a ready-to-use learner lesson.
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §2.5.2, pp.67–68. DOI: https://doi.org/10.20378/irb-51703. Official full-text record: https://unora.unior.it/handle/11574/204065.
 
 **Evidence note:** The general discussion and cited example are recorded in the existing morphophonology source audit. The original printed page image has not been independently checked in this continuation pass.
+
+
+## 8. Additional source-attested examples — page-level text cross-check (2026-12-13)
+
+The full text of printed pp.67–68 has now been retrieved. This addendum supersedes the earlier statement that the pilot contains only one cited /t/ example. Belelli's discussion provides two further forms illustrating final /t/ realized in verbal agreement/copula contexts under further suffixation:
+
+- `bi-xw-et=e` — `SBJV-eat.PRS-3SG=BP.3SG`.
+- `bi-kwiš-et=e` — `SBJV-kill.PRS-3SG=BP.3SG`.
+  The two forms occur in the sentence context introduced by `m-e ye_dafʕa` ‘(he) is on the point of’, with the source translation ‘(he) is on the point of eating him, killing him’ [2:15].
+- `na-firut=üt=e` — `NEG-sell.PST=COP.PST.3SG=BP.3SG`, ‘He had not sold/he would not have sold’ [laki_conv_1, 31:24–31:25].
+
+These are not further examples of the exact 2SG imperative hiatus environment in `bi-ka-t=ā!`; rather, Belelli cites them to motivate the alternative analogical explanation for the /t/ in the imperative form. Preserve this distinction. The author says final /t/ is often realized in 2SG verbal agreement, especially with further suffixation, and proposes analogy to reappearance of final /t/ in 2SG/3SG verbal endings and copula forms in similar contexts.
+
+## 9. Corrected teaching scope
+
+A sound teacher-facing discussion should contrast:
+
+1. the 2SG Imperative example `bi-ka-t=ā!`, attributed to Fattah (2000:460), where /t/ is discussed as potentially epenthetic; and
+2. the verbal agreement/copula forms `bi-xw-et=e`, `bi-kwiš-et=e`, `na-firut=üt=e`, which support Belelli's possible analogical account.
+
+Do not present all four as one uniform /t/-epenthesis paradigm. The alternative explanation remains an analysis, not a proven historical derivation.
+
+**Source:** Belelli 2021, §2.5.2, printed pp.67–68, examples (14)–(16).
