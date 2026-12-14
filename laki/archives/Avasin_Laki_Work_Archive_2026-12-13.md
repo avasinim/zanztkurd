@@ -421,3 +421,8 @@ Created `laki/research-drafts/Bamberg_Harsini_Corpus_Access_Request_Draft_2026-1
 ## 20. Harsini speaker review protocol for Course 1 (2026-12-13)
 
 Created `laki/research-drafts/Course1_Harsini_Speaker_Review_Protocol_2026-12-13.md`. This is a review instrument, not evidence that a speaker has reviewed the material. It defines a five-outcome rating scale (confirmed / variation / uncertain / disagreement / not applicable), a per-example record, and separate review tasks for Lessons 01–09. It requires preserving Belelli's source form, source IPA, speaker's own form and proposed Avasin educational spelling as distinct layers; keeping Harsini separate from other Laki varieties; recording uncertainty; and obtaining informed permission before recording or quoting a reviewer. No reviewer has been recruited or contacted, and no review has been performed.
+
+
+## 21. Itemized Harsini speaker elicitation sheet — Lessons 01–03 (2026-12-13)
+
+Created `laki/research-drafts/Course1_Lessons01-03_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md`. The worksheet itemizes the six selected Lesson 01 vowel contrasts and two additional source contrasts, notes the additional `sī` source entry, provides a blank nine-vowel elicitation table for Lesson 02, and separates Lesson 03's 24 consonants, two semivowels, three marginal phonemes and three uncertain-status consonants. It also gives contextual pronunciation prompts and a per-item response log. It contains no fabricated speaker responses and does not claim that a speaker has been contacted or that corpus audio has been checked.
