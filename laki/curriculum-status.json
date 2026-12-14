@@ -1043,5 +1043,16 @@
     "status": "protocol-created; no reviewer recruited or review completed",
     "scope": "Course 1 Lessons 01–09; Harsini only; dialect comparison kept separate",
     "releaseGate": "Do not draft/publish learner-facing Laki prose as approved until speaker review and second editorial check are completed."
+  },
+  "speakerElicitationSheet": {
+    "file": "laki/research-drafts/Course1_Lessons01-03_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md",
+    "status": "created; blank worksheet; no speaker responses",
+    "commit": "dc11f8bd6058496ea6c05a73b164b9bac0411dec",
+    "covers": [
+      "Lesson 01 selected vowel contrasts",
+      "Lesson 02 nine-vowel inventory",
+      "Lesson 03 consonant categories and conditioned realization prompts"
+    ],
+    "note": "Keep Harsini evidence separate from all other Laki varieties; do not infer orthography from pronunciation alone."
   }
 }
