@@ -559,3 +559,15 @@ Located and read the full seven-page Library copy of `Avasin_Laki_Research_Archi
 Located and inspected `Avasin_Laki_Research_Log_v0.3.docx`, section 6. It preserves an early “Plan of Lesson One” titled “Language, dialect and research method,” with four parts: general linguistic definitions; introduction to Harsini/Harsin using Belelli (2021); distinction between Harsin and Kuhdasht data using separate local studies; and data recording, corpus, transcription and sound files. This is a genuine recovered early lesson plan, but not verbatim learner-facing prose and not proven to be the definitive Lesson 1 in every later revision.
 
 Updated the Course 1 historical sequence recovery audit and curriculum manifest. Current research pilots 01–09 remain a separate later research track. Explicitly keep distinct: Course 1 lesson numbers 1–25, appendix numbers 77–84, Course 2 appendix numbers 85–160, and current pilot numbers 01–09. The complete historical 25-lesson sequence remains unrecovered.
+
+
+## 40. Earlier Library versions v1.0 and Appendix v0.1 inspected (2026-12-13)
+
+Read the full Library copies of `Avasin_Laki_Research_Archive_v1.0.docx` (3 pages) and `Avasin_Laki_Research_Appendix_v0.1.docx` (4 pages), and rechecked `Avasin_Laki_Research_Log_v0.3.docx`.
+
+- Archive v1.0 (26 Nov 2026), section 4, proposes Course 1 as `ڕێنووسی و فۆنۆلۆژیی لەکی`; it lists broad themes (phonetics/phonology, sound inventory, vowels/consonants, syllables/clusters, stress, sound-writing relation and Avasin orthographic proposal), not 25 numbered lessons.
+- Appendix v0.1 (25 Nov 2026), section 5, records preliminary `CUR-LAK-001` as `ڕێنووسی سەرەتاییی لەکی` and explicitly says lesson numbers and titles still require source verification. No 25-item list is present.
+- Research Log v0.3 (25 Nov 2026), section 6, gives the detailed early Lesson 1 plan: “Language, dialect and research method,” four parts, source-location exercise and assessment constrained to taught content. It remains a plan, not full learner-facing prose.
+- These two early Course 1 title formulations are retained as dated variants, not silently harmonized. The complete historical 25-lesson sequence and the mapping of current Harsini pilots 01–09 to historical lesson numbers remain unrecovered.
+
+Updated the historical sequence recovery audit and curriculum manifest. No learner-facing lesson was published; no change to `main`, production data or `lessons/index.json`.
