@@ -125,3 +125,27 @@ The Closeout Pack v2 contains nine documents plus its README: Closeout Audit v2;
 Both ZIPs were unpacked for inventory and all included DOCX files were text-extracted for a targeted check. Neither package contains separate Course 1 Lesson 1–25 files or a complete numbered 1–25 lesson-title list. The Snapshot itself confirms that Lessons 1–25 had existed as preparatory research notes and gives only a thematic summary; it does not preserve their individual titles or verbatim texts. The v2 audit also identifies missing appendices 77–381 as a recovery task, not as materials present in the package.
 
 This is a bounded negative finding: it applies to these two ZIP packages and their included documents, not to every prior chat or every possible Library item. The complete historical 1–25 sequence therefore remains unrecovered. Do not reconstruct or number the themes speculatively.
+
+
+## 10. Research Archive v1.1/v1.2 — exact appendix range map and scope separation
+
+Full text of both five-/six-page archive versions was inspected. They provide a more precise index for appendix records 77–160:
+
+| Appendix range | Recorded topic | Course relevance |
+|---|---|---|
+| 77–84 | Phonology: sounds, vowels/consonants, sound-letter relations, syllables, clusters, stress | Course 1 |
+| 85–101 | Nominal morphology: number, definiteness, Ezafe, pronouns, demonstratives, adjectives, questions, indefinites, adverbs, adpositions/conjunctions | Course 2 |
+| 102–128 | Verbal system: present/past stems, mood, negation, person endings, tenses, copula, syntax | Course 2 |
+| 129–132 | Word formation, reduplication and compounding | Course 2 |
+| 133–155 | Further phonology/stress, copula, irregular verbs, mood, tense, perfect/pluperfect, infinitive, participles and progressive structures | Course 2 |
+| 156 | Modality: ability, necessity, desire and permission | Course 2 |
+| 157 | Physical, psychological and experiential states | Course 2 |
+| 158–160 | Coordination, subordination, complement/adverbial/conditional clauses and synthesis | Course 2 |
+
+Important distinction: the archive says these are topic summaries of appendix work recorded in earlier project conversations, not full text copies of those appendices. It explicitly says the full texts for 77–160 were not consolidated into the archive and must be recovered. The range map therefore does not reconstruct the missing appendix wording.
+
+The archive also adds Appendix 163, “Comparative basis of Laki varieties” (Harsin, Kakavandi, Kuhdasht), and Appendix 164, “Kakavandi pronoun system — source audit.” These are later comparative/morphosyntactic research appendices, not Course 1 Lessons 1–25 and not evidence for the missing early lesson sequence.
+
+### Recovery conclusion refined
+
+The old archive now supports a distinction between (a) the historical Course 1 thematic scope, (b) the appendix register 77–84 for phonology, and (c) Course 2 appendix ranges 85–160. It still does not provide the individual titles/order or verbatim texts of Course 1 preparatory Lessons 1–25. Do not map the current Harsini pilots 01–09 onto those historical 25 lesson numbers without direct evidence.
