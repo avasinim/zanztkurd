@@ -67,7 +67,7 @@ This sequence is a planning outline, not a ready-to-use learner lesson.
 
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §2.5.2, pp.67–68. DOI: https://doi.org/10.20378/irb-51703. Official full-text record: https://unora.unior.it/handle/11574/204065.
 
-**Evidence note:** The general discussion and cited example are recorded in the existing morphophonology source audit. The original printed page image has not been independently checked in this continuation pass.
+**Evidence note:** The searchable text of printed pp.67–68 has been checked and the related examples (14)–(16) are reproduced below. The printed page images for pp.67–68 have not yet been independently checked in this project; the example `bi-ka-t=ā!` is attributed by Belelli to Fattah (2000:460), not independently corpus-verified.
 
 
 ## 8. Additional source-attested examples — page-level text cross-check (2026-12-13)
