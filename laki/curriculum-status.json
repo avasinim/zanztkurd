@@ -1183,5 +1183,28 @@
     ],
     "next": "Recruit and obtain informed consent from a qualified Harsini speaker; then complete one form per source item.",
     "release": "No learner-facing drafting or publication authorized by this form."
+  },
+  "course1HarsiniCrossSpeakerComparisonMatrix": {
+    "date": "2026-12-13",
+    "status": "created; blank comparison template; no speaker data collected",
+    "file": "laki/research-drafts/Course1_Harsini_CrossSpeaker_Comparison_Matrix_2026-12-13.md",
+    "commit": "56577c53fa9b7ca3330f19a08322468c5d69653a",
+    "purpose": "Compare item-level judgements across coded Harsini speakers without majority-vote or universal-standard assumptions.",
+    "includes": [
+      "speaker code key and privacy rules",
+      "item-level comparison table",
+      "detailed multi-speaker record for one source item",
+      "nine-lesson risk register",
+      "evidence-gap tracking and editorial decision record",
+      "release gates and data-handling rules"
+    ],
+    "safeguards": [
+      "A–E outcomes are categorical, not numerical",
+      "Do not infer dialect from identity or origin",
+      "Do not merge Harsini with other Laki varieties",
+      "Do not store direct identifiers or private audio in public repository"
+    ],
+    "next": "Populate only after individual speaker item forms are completed with consent; retain disagreements and uncertainty.",
+    "release": "No learner-facing drafting or publication authorized by this template."
   }
 }
