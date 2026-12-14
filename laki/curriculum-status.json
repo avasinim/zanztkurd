@@ -1206,5 +1206,22 @@
     ],
     "next": "Populate only after individual speaker item forms are completed with consent; retain disagreements and uncertainty.",
     "release": "No learner-facing drafting or publication authorized by this template."
+  },
+  "course1HarsiniFieldworkConsentConsistencyAudit": {
+    "date": "2026-12-13",
+    "status": "completed; documentation harmonized",
+    "documentsCompared": [
+      "Course1_Harsini_Fieldwork_Master_Pack_2026-12-13.md",
+      "Course1_Harsini_Speaker_Review_Protocol_2026-12-13.md",
+      "Course1_Harsini_Speaker_Item_Response_Form_2026-12-13.md",
+      "Course1_Harsini_CrossSpeaker_Comparison_Matrix_2026-12-13.md",
+      "three lesson elicitation sheets for Lessons 01–09"
+    ],
+    "finding": "The form separated five permission scopes but the master pack/protocol did not enumerate all five consistently.",
+    "correction": "Updated protocol and master pack to distinguish participation, audio recording, secure coded-audio storage, anonymized research-note quotation, and anonymized teaching use. Permission for one does not imply permission for another.",
+    "protocolCommit": "8fa85d02b2817d5178b18028366dfa44b480a0b8",
+    "masterPackCommit": "12a8dcfadf3e705de30f30d5631deb46308b5ae0",
+    "evidenceBoundary": "No reviewer recruited/contacted; no consent, responses or recordings collected.",
+    "release": "No learner-facing drafting or publication authorized."
   }
 }
