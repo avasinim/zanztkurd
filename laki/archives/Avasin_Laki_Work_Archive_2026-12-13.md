@@ -431,3 +431,8 @@ Created `laki/research-drafts/Course1_Lessons01-03_Harsini_Speaker_Elicitation_S
 ## 22. Itemized Harsini speaker elicitation sheet — Lessons 04–06 (2026-12-13)
 
 Created `laki/research-drafts/Course1_Lessons04-06_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md`. The worksheet captures all six basic syllable patterns and four marginal semivowel-related patterns from Lesson 04, the four complete short-/i/-deletion examples and contextual prompts from Lesson 05, and the source example map (1)–(13) for vowel coalescence from Lesson 06. It explicitly preserves source notation, reconstructed-form asterisks, optional segments, phonetic brackets, question marks, and the distinction between source forms and spontaneous speaker forms. It contains no speaker responses; no speaker has been recruited or contacted and corpus audio remains unverified.
+
+
+## 23. Itemized Harsini speaker elicitation sheet — Lessons 07–09 (2026-12-13)
+
+Created `laki/research-drafts/Course1_Lessons07-09_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md`. The worksheet captures the three /n/ examples and the optional-pronoun cross-reference (preserving `tön=īž=a` in §3.3.1 versus `tö-n=īž=a` in §2.5.2), the lexical/morphological/clitic/verbal stress examples and three distinctive stress pairs, and the /t/ imperative example plus separate analogical-support forms. The /t/ item is clearly attributed secondarily to Fattah (2000:460); the other forms are not misrepresented as more imperative tokens. No speaker responses are present; no speaker has been contacted; corpus text/audio verification remains outstanding.
