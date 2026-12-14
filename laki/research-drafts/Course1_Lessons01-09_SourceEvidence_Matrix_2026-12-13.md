@@ -68,3 +68,10 @@ A fresh visual inspection of the PDF page images confirms the existing Lesson 07
 - **Lesson 06:** its coalescence evidence is in §2.5.1, pp.63–66 (examples 1–13). Printed p.67 begins §2.5.2 *Epenthesis*; it is not an outstanding page-image requirement for Lesson 06. Keep its exact IPA caveat and the existing p.63–66 audit.
 
 This inspection confirms page-image evidence only. It does not independently validate corpus audio/transcriptions or replace qualified Harsini speaker review. The corpus/audio and speaker-review columns remain pending.
+
+
+## Corpus access follow-up — official record reconciliation (2026-12-13)
+
+The University of Bamberg's current language-resource hub lists the Harsini corpus under DOI `10.48564/unibafd-5ny05-56352`. The legacy FD-Repo record remains publicly indexed at `https://fd-repo.uni-bamberg.de/records/53x0k-zxv69` and exposes three files: `laki-harsin_all-texts.pdf` (1.4 MB; MD5 `c24f6468370b2204cfe4fd5a48f1722b`), `laki-harsin_audio-files.zip` (514.0 MB; MD5 `04e40f0909c669c787340b944cc41f5c`), and `laki-harsin_corpus-overview.pdf` (132.2 kB; MD5 `509d35231cc04a212007f17972550160`). The old record identifies seven Harsini texts recorded in Harsin in 2014.
+
+Access status for this project session: metadata and filenames were verified from the official FD-Repo page, but the file download attempt for the transcription PDF failed. No files were saved locally, no MD5 was independently calculated, and no audio was listened to. The new DOI is listed by the official hub but its landing page was not accessible through the available retrieval path in this check. Therefore corpus/audio validation remains **Pending**; do not mark any lesson corpus-verified.
