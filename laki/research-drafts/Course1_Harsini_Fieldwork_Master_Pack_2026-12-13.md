@@ -52,8 +52,11 @@ Use a reviewer code in working files; keep identifying details and consent recor
 | Experience with Harsini Laki (self-described) | |
 | Review date(s) | |
 | Review mode (in person / remote / audio) | |
-| Audio recording consent (yes/no; scope) | |
-| Consent to quote anonymized judgements (yes/no; scope) | |
+| Consent to participate (yes/no; scope) | |
+| Consent to record audio (yes/no; scope) | |
+| Consent to store coded audio securely (yes/no; scope) | |
+| Consent to quote anonymized judgements in research notes (yes/no; scope) | |
+| Consent to use anonymized examples in teaching materials (yes/no; scope) | |
 | Reviewer restrictions / withdrawal conditions | |
 
 Do not infer dialect from surname, birthplace or family origin. Ask the reviewer how they describe their own speech.
@@ -74,7 +77,7 @@ For every item, record exact source page/form, spontaneous form, interpretation,
 
 ### Session 0 — consent and orientation
 - Explain that the task is review, not a test of the speaker.
-- Obtain consent separately for participation, audio recording and anonymized quotation.
+- Obtain and document separate consent for participation, audio recording, secure storage of coded audio, quotation of anonymized judgements in research notes, and use of anonymized examples in teaching materials. A yes to one does not imply a yes to another.
 - Ask the speaker to describe their own variety and locality.
 - Explain that the source form, speaker form and proposed spelling are kept separate.
 
