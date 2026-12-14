@@ -1076,5 +1076,18 @@
       "Lesson 09 secondary-source /t/ imperative example and separate analogical-support forms"
     ],
     "note": "Book-based worksheet; no reviewer recruited, no completed speaker review, no independent corpus transcription/audio verification."
+  },
+  "harsiniFieldworkMasterPack": {
+    "file": "laki/research-drafts/Course1_Harsini_Fieldwork_Master_Pack_2026-12-13.md",
+    "status": "created; coordination document; fieldwork not started",
+    "commit": "ad49ef1f6c2f0175455bc616aa0dd9671a265b9f",
+    "covers": [
+      "Lessons 01–09 review coverage",
+      "reviewer intake and consent",
+      "A–E rating scale",
+      "session order",
+      "per-item master log",
+      "release gates and outstanding evidence"
+    ]
   }
 }
