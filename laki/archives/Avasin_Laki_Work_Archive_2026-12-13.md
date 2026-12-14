@@ -261,3 +261,20 @@ A final line-level check of printed p.70 corrects the negative Imperfect example
 Lesson 05 and Lesson 06 were updated with page-level example maps and source-grounded teacher tasks. Lesson 08 was corrected to the exact negative Imperfect token. All drafts remain teacher-facing and are not learner-ready Laki prose. The book's searchable text has been checked; the separate corpus PDF/audio and speaker pronunciation have not been independently checked.
 
 **Source:** Belelli 2021, §2.5.1 pp.63–67; §2.5.3 p.68; §2.6 p.70. Searchable PDF: https://www.kurdipedia.org/files/books/2024/607287.PDF.
+
+
+## 13. Source-transcription reconciliation after page-image review (2026-12-13)
+
+Printed page images for Belelli 2021 pp.63–70 were inspected. The images confirm layout, example order and surrounding text, but several small IPA and acute-accent glyphs are not reliably distinguishable at the rendered resolution. Therefore, the searchable full-PDF text is retained as the controlling exact transcription wherever image glyphs are ambiguous.
+
+### Lesson 06 correction
+
+Exact IPA for examples (8)–(13) was reconciled with the PDF text extraction: `[møwˈriː]`, `[ˈbøwrɘɾeː]`, `[ˈnøwti]`, `[now]`, `[møɥ'nɘn]`, and `['nøɥniːtɘn]`. The prior visually inferred alternatives were discarded. Asterisks, parentheses and the question mark in example (13) remain unchanged.
+
+### Lesson 08 correction
+
+The exact stress-marked forms are retained as in the searchable PDF: `bowá`, `báɫe`, `bíka!`, `badbaxtī́`, and `kārī́`. The source says both `bi-` and `na-` may carry stress in Imperative forms. A prior attempt to infer different accent positions from the low-resolution screenshot was unreliable and has been withdrawn. The Lesson 08 teacher key continues to classify the source's `bíka!` and `náka!` examples as the two imperative prefix-stress possibilities.
+
+This correction supersedes the earlier visual-reading interpretation in the continuation notes. No change was made to the primary source forms in Lessons 05, 07 or 09. The full searchable PDF text remains the exact transcription authority when the rendered page image is ambiguous.
+
+**Source:** Belelli 2021, printed pp.63–70; full searchable PDF https://www.kurdipedia.org/files/books/2024/607287.PDF.
