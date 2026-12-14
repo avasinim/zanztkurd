@@ -114,3 +114,43 @@ Timing is provisional and must be adjusted after a learner-level pilot.
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. Chapter 2, §2.5.1, printed pp.63–67. DOI: https://doi.org/10.20378/irb-51703. Official repository record: https://unora.unior.it/handle/11574/204065.
 
 The worked forms and phonetic realizations are reproduced from the project's earlier source-backed pilot and must receive page-image and speaker verification before publication. This lesson is a teacher-facing scaffold, not learner-facing Laki course text.
+
+
+## 12. Page-level source example map (2026-12-13)
+
+The full searchable PDF text was checked at printed pp.63–67. The following example map ties each summarized pattern to the source's actual examples and preserves its qualifications:
+
+| Pattern in the source | Example(s) | Evidence note |
+|---|---|---|
+| V (except /ī/) + /ī/ → /Vy/ | (1) `dā=yš=ī=a m-uš-e` | Additive, bound-pronoun and indicative material follows a vowel-final word. |
+| /ī/ + /ī/ → /ī/ (possibly extra-long) | (2) `b-ün-im tö kī=(ī)t` [`kiːːt`] | The source explicitly notes possible extra-long realization. |
+| /a/ + /e/ → /e/ | (3) `bowe=yš=ī haɫqe ař=e san-ī=a` | Example contains the relevant /a/-final item and following /e/ form. |
+| /a/ + /a/ → /a/ | (4) `ī haɫqa` | Demonstrative context; one surface vowel. |
+| /a/ + /y/ → /ey/ | (5) `pyā-ke=yš=a m-uš-e`; (6) `me-yl-īm=e`; (7) `ne-yl-ø` | The source relates this to /ī/ becoming a semivowel under the preceding rule. |
+| /a, i/ + /w(i)/ → /öw/; /a/ + /w(u)/ → /ow/ | (8) `*ma-w(i)ř-ī`; (9) `*bi-w(i)ř-ir-e`; (10) `*na-w(i)t-ī`; (11) `*na-wu` | Prefixes ma-, bi-, na- precede /w/-initial stems; the author connects this with lenition of initial /b, v/. |
+| /a/ + /wī/ → /öü/ | (12) `*ma-wīn-in`; (13) `*na-wīn-ītin?` | Specific prefix + /wī/-initial stem context; the question mark on (13) is preserved. |
+
+The source notes that many coarticulation/coalescence processes are not represented analytically in the readable transcription and that further research is needed for a more consistent graphic representation. Asterisks, optional vowels, question marks and phonetic brackets must remain intact.
+
+## 13. Source-grounded formative tasks (teacher key included)
+
+**Task A — match pattern and example.** Match each pattern to the source example number:
+- /ī/ + /ī/ → /ī/ (possibly extra-long)
+- /a/ + /a/ → /a/
+- /a/ + /wī/ → /öü/
+
+**Teacher key:** (2), (4), and (12)–(13), respectively.
+
+**Task B — distinguish reconstructed and phonetic forms.** What does the asterisk before `*ma-wīn-in` mark, and what do square brackets in `[møɥ'nɘn]` mark?
+
+**Teacher key:** the asterisk marks a reconstructed/underlying form in the source's notation; square brackets mark phonetic realization.
+
+**Task C — reject overgeneralization.** Does the source authorize replacing every sequence /a+wī/ with /öü/?
+
+**Teacher key:** No. It specifies the prefix-plus-stem environment described in point vii, and explicitly says the transcriptional analysis remains unsettled.
+
+**Task D — identify evidence limits.** Why should a teacher not treat the table as an orthographic conversion chart?
+
+**Teacher key:** because the patterns are conditioned by morpheme identity and phonological environment; the source itself says many processes are not transcribed analytically and further research is needed.
+
+**Source:** Belelli 2021 §2.5.1, printed pp.63–67, examples (1)–(13).
