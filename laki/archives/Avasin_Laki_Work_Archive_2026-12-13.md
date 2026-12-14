@@ -441,3 +441,8 @@ Created `laki/research-drafts/Course1_Lessons07-09_Harsini_Speaker_Elicitation_S
 ## 24. Course 1 Harsini fieldwork master pack (2026-12-13)
 
 Created `laki/research-drafts/Course1_Harsini_Fieldwork_Master_Pack_2026-12-13.md`. This is a coordination document linking the review protocol and all three detailed elicitation sheets for Lessons 01–09. It adds a lesson coverage checklist, reviewer intake/consent record, unchanged A–E rating scale, suggested session sequence, per-item master log, release gates, and explicit outstanding-evidence statements. It does not claim that a reviewer has been recruited, that fieldwork has occurred, or that corpus audio has been checked.
+
+
+## 25. Harsini corpus and speaker outreach pack (2026-12-13)
+
+Created `laki/research-drafts/Harsini_Corpus_and_Speaker_Outreach_Pack_2026-12-13.md`. It contains two repository email drafts using the previously recorded Bamberg support contacts, a voluntary Harsini speaker recruitment notice, a short direct invitation, first-contact safeguards and an empty contact log. It explicitly states that no message has been sent, no speaker contacted or recruited, no consent obtained, and no corpus files verified. The pack does not invent an author email or promise compensation.
