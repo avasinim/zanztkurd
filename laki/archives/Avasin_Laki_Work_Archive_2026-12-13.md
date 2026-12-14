@@ -289,3 +289,15 @@ Latest checklist commits:
 - Lesson 06: `f609f638a229b46da170e892cd6333227868bc9e`
 
 No learner-facing lesson was published; no change to `main` or the live lesson index.
+
+
+## 15. Course 1 Lessons 01–04 printed-page image review (2026-12-13)
+
+The following source pages were inspected as PDF page images and compared with the research pilots:
+
+- **Lesson 01:** Belelli §2.2.2, printed p.58. The page confirms the “minimal or near-minimal pairs” wording and the selected vowel contrast examples. Do not upgrade the source's wording to claim every pair is strictly minimal. Commit: `8df940901f3563a34d19583fdf5bbc9770a98fc3`.
+- **Lesson 02:** Table 5 and vowel descriptions on printed pp.54–57. The images confirm the nine-member core inventory, two marginal loanword vowel sounds, and the author's cautions about vowel length/timbre, /ī/ and /e/, /ü/ distribution, and /i/ instability. Commit: `a739af9dabb37c90d9b93ed92760f2d8e8a6407d`.
+- **Lesson 03:** Table 4 and printed pp.39–40. The images confirm the 24-item consonant list, two semivowels, three marginal items and the uncertain phonemic status of /ŋ, ɫ, ř/. The detailed allophone review on pp.41–50 remains open. Commit: `89914140285e8cae4460df6c2c72eb8838dfd0ae`.
+- **Lesson 04:** Table 6 and printed pp.60–62. The page images confirm the six basic templates, frequency of CV/CVC, and marginal examples: `deyšt` ‘outside’ (CVCCC), `pyā` ‘man’ (CCV), `xwor` ‘down’ (CCVC), and `gwirg` ‘wolf’ (CCVCC). These examples have been added to the pilot. Commit: `9b054a0c4da74a956f6b631fcf8d854e4a5227b6`.
+
+These are source-page checks only. They do not replace qualified Harsini speaker review, audio/corpus verification, or final Laki-language drafting. Lesson 03's pp.41–50 detailed realizations are not marked complete. No pilot was added to the live lesson index; no change to `main` or publication.
