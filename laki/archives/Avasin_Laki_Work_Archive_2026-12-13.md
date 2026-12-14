@@ -582,3 +582,23 @@ Materialized and inspected both preserved Library ZIP packages and text-extracte
 Neither package includes separate Course 1 Lesson 1–25 files or a complete numbered list of their titles. The 2026-11-28 Snapshot confirms that preparatory notes for Lessons 1–25 existed but preserves only a thematic summary. Closeout Audit v2 explicitly lists appendices 77–381 as material still needing recovery.
 
 This negative result is bounded to the two packages and their included documents. It does not establish that no earlier conversation or other Library file contains additional material. No lesson title was invented or assigned a speculative number. The audit and manifest were updated. No changes to `main`, production data or live lesson index.
+
+
+## 42. Research Archive v1.1/v1.2 — recovered appendix register map (2026-12-13)
+
+Full text of both Library archive versions was inspected. They provide the following appendix register:
+
+- 77–84: Course 1 phonology (sounds, vowels/consonants, sound-letter relations, syllables, clusters, stress).
+- 85–101: Course 2 nominal morphology.
+- 102–128: Course 2 verbal system and syntax.
+- 129–132: Course 2 word formation, reduplication and compounds.
+- 133–155: Course 2 further morphology/verb forms, with phonology/stress review notes.
+- 156: modality (ability, necessity, desire, permission).
+- 157: physical, psychological and experiential states.
+- 158–160: coordination, subordination, complement/adverbial/conditional clauses and synthesis.
+
+Crucial caveat in v1.1/v1.2: appendix contents 77–160 were recorded by topic/summary from prior project conversations; the complete texts were not consolidated into those archive files. The register is a recovery index, not the missing appendix texts.
+
+The same archives add Appendix 163 (comparative basis of Harsin, Kakavandi and Kuhdasht) and Appendix 164 (Kakavandi pronoun-system source audit). These are later comparative/morphosyntactic research appendices, not Course 1 Lessons 1–25.
+
+The Course 1 recovery audit and curriculum manifest now preserve this range map and the course boundary. The full numbered Course 1 Lessons 1–25 sequence and verbatim appendix texts remain unrecovered. No lesson numbers have been inferred from appendix numbers.
