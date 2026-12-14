@@ -1268,7 +1268,7 @@
   },
   "course1Historical25TopicRecovery": {
     "file": "laki/research-drafts/Course1_Historical_25_Topic_Sequence_Recovery_Audit_2026-12-13.md",
-    "status": "partial-recovery; two dated early course-title formulations, one detailed early Lesson 1 plan, and thematic outlines recovered; two archive ZIPs inspected and contain no complete numbered 1-25 sequence; full sequence remains unrecovered",
+    "status": "partial-recovery; two dated early course-title formulations, one detailed early Lesson 1 plan, and thematic outlines recovered; Archive v1.1/v1.2 provides appendix range map 77-160 (77-84 Course 1 phonology, 85-160 primarily Course 2); full numbered Course 1 Lessons 1-25 sequence and verbatim appendix texts remain unrecovered",
     "primaryRecord": "Avasin Laki Project — Closeout Snapshot, 2026-11-28, section 3",
     "verified": "The snapshot says Lessons 1–25 had preparatory research notes and gives a broad thematic summary, but does not preserve all 25 numbered titles or their exact order.",
     "currentResearchTrack": "Nine newer Harsini-focused teacher-facing pilots are documented separately; they are not assumed to be the original historical Lessons 1–9.",
@@ -1376,6 +1376,61 @@
       "verification": "Both ZIPs unpacked; all included DOCX files text-extracted and checked for Course 1 lesson-title sequence. Snapshot confirms only thematic summary for Lessons 1-25; Closeout Audit identifies appendices 77-381 as missing recovery work.",
       "limitation": "Negative finding is bounded to these two ZIP packages and included documents; it does not prove absence from every past conversation or Library item.",
       "decision": "Do not reconstruct the 25 titles from thematic summaries."
-    }
+    },
+    "archiveV1_1V1_2RangeMap": [
+      {
+        "range": "77-84",
+        "topic": "Phonology: sounds, vowels/consonants, sound-letter relations, syllables, clusters, stress",
+        "course": "Course 1"
+      },
+      {
+        "range": "85-101",
+        "topic": "Nominal morphology: number, definiteness, Ezafe, pronouns, demonstratives, adjectives, questions, indefinites, adverbs, adpositions/conjunctions",
+        "course": "Course 2"
+      },
+      {
+        "range": "102-128",
+        "topic": "Verbal system: stems, mood, negation, person endings, tenses, copula, syntax",
+        "course": "Course 2"
+      },
+      {
+        "range": "129-132",
+        "topic": "Word formation, reduplication, compounding",
+        "course": "Course 2"
+      },
+      {
+        "range": "133-155",
+        "topic": "Further phonology/stress, copula, irregular verbs, mood, tense, perfect/pluperfect, infinitive, participles, progressive structures",
+        "course": "Course 2"
+      },
+      {
+        "range": "156",
+        "topic": "Modality: ability, necessity, desire, permission",
+        "course": "Course 2"
+      },
+      {
+        "range": "157",
+        "topic": "Physical, psychological and experiential states",
+        "course": "Course 2"
+      },
+      {
+        "range": "158-160",
+        "topic": "Coordination, subordination, complement/adverbial/conditional clauses and synthesis",
+        "course": "Course 2"
+      }
+    ],
+    "laterAppendices": [
+      {
+        "number": 163,
+        "title": "Comparative basis of Laki varieties (Harsin, Kakavandi, Kuhdasht)",
+        "scope": "comparative research; not Course 1 Lesson 1-25"
+      },
+      {
+        "number": 164,
+        "title": "Kakavandi pronoun system — source audit",
+        "scope": "Course 2 / morphosyntax; not Course 1 Lesson 1-25"
+      }
+    ],
+    "note": "Archive v1.1/v1.2 explicitly state that appendix contents 77-160 were registered by topic/summary, not consolidated as complete texts. Appendix 163/164 are later comparative/morphosyntactic research records and must not be conflated with Course 1 Lessons 1-25."
   }
 }
