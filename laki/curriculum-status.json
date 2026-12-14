@@ -872,6 +872,14 @@
       "commit": "602c689bbf3cc6405b04db7072a0ae281d4d10ad",
       "scope": "Consolidated snapshot of pathway state, Course 1 Harsini pilots and source audits, Course 2 Harsini grammar/morphology audits, corpus access limits, publication gates and next steps.",
       "caveat": "Archive is a progress record, not proof that learner-facing Laki lessons are complete or approved."
+    },
+    {
+      "date": "2026-12-13",
+      "path": "laki/archives/Avasin_Laki_Work_Archive_2026-12-13.md",
+      "status": "updated-and-verified",
+      "commit": "d59d16e7955310ac0062885b79d91b64889c690d",
+      "scope": "Added page-text verified examples (17)-(19) for Lesson 07 /n/, examples (14)-(16) for Lesson 09 /t/, and stress examples/contrasts for Lesson 08 from Belelli 2021 pp.67-70.",
+      "caveat": "Book text checked; corpus audio not independently checked. One negative Imperfect stress token remains unresolved pending page-image verification. Drafts remain teacher-facing."
     }
   ]
 }
