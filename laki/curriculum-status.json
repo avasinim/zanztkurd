@@ -1036,5 +1036,12 @@
     "status": "metadata-confirmed; corpus-content-unverified",
     "contactDraft": "laki/research-drafts/Bamberg_Harsini_Corpus_Access_Request_Draft_2026-12-13.md",
     "contactStatus": "draft-created; not sent"
+  },
+  "speakerReviewProtocol": {
+    "file": "laki/research-drafts/Course1_Harsini_Speaker_Review_Protocol_2026-12-13.md",
+    "commit": "8c7574c63faba53ffbf1857d13423444464893e0",
+    "status": "protocol-created; no reviewer recruited or review completed",
+    "scope": "Course 1 Lessons 01–09; Harsini only; dialect comparison kept separate",
+    "releaseGate": "Do not draft/publish learner-facing Laki prose as approved until speaker review and second editorial check are completed."
   }
 }
