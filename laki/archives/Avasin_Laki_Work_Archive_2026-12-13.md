@@ -388,3 +388,15 @@ The record describes a selection of seven Harsini texts recorded in Harsin in Ja
 
 The newer University of Bamberg data hub also lists the Laki resource under replacement DOI 10.48564/unibafd-5ny05-56352; preserve the legacy record DOI above as the currently inspected file-manifest reference until the new record is successfully resolved.
 
+
+
+## 17. Printed-page image audit — pp.67–68 (2026-12-13)
+
+A fresh visual inspection of the primary-source PDF page images was completed for printed pp.67–68 (Belelli 2021). The existing Lesson 07 and Lesson 09 image-check statuses are confirmed:
+
+- **Lesson 09 / p.67 / example (14):** `bi-ka-t=ā!` and its gloss are visible; the example is attributed to Fattah (2000:460). Belelli leaves open an epenthetic vs. analogical account of /t/. Examples (15)–(16) are contextual analogy evidence, not further instances of the exact 2SG imperative pattern.
+- **Lesson 07 / pp.67–68 / examples (17)–(19):** forms, glosses and printed corpus locators are visible. The source explicitly qualifies the analysis as /n/ insertion, or perhaps retention in personal pronouns, after certain suffixation contexts. Footnote 99 contrasts Harsini /t/ with /r/ in many Southern Kurdish varieties; do not generalize this as a pan-Laki rule.
+- **Lesson 05 / p.68 / examples (20)–(23):** the short /i/ deletion examples are also visible and consistent with the separate Lesson 05 audit.
+- **Lesson 06 correction:** §2.5.1 vowel coalescence is documented on pp.63–66. Printed p.67 starts §2.5.2 *Epenthesis*, so p.67 is not a pending image-check for Lesson 06.
+
+This is page-image verification, not independent corpus/audio validation. No corpus file was downloaded or listened to in this audit, and qualified Harsini speaker review remains pending. The Course 1 evidence matrix was updated to remove the obsolete Lesson 06 p.67 gate.
