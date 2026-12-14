@@ -91,3 +91,21 @@ A sound teacher-facing discussion should contrast:
 Do not present all four as one uniform /t/-epenthesis paradigm. The alternative explanation remains an analysis, not a proven historical derivation.
 
 **Source:** Belelli 2021, §2.5.2, printed pp.67–68, examples (14)–(16).
+
+
+## 10. Source-grounded formative task (teacher key included)
+
+**Task — separate the observed form from the proposed explanation.** Classify each item as (A) the 2SG Imperative hiatus example, or (B) an example cited to motivate the possible analogical account:
+
+1. `bi-ka-t=ā!`
+2. `bi-xw-et=e`
+3. `bi-kwiš-et=e`
+4. `na-firut=üt=e`
+
+**Teacher key:** 1 = A; 2–4 = B. The last three are not additional tokens of the exact 2SG Imperative environment. They show final /t/ in verbal agreement/copula contexts that Belelli discusses as a possible source of analogy.
+
+**Follow-up question:** Does the source prove that the /t/ in item 1 is definitely an epenthetic imperative suffix?
+
+**Teacher key:** No. Belelli explicitly leaves open an epenthetic analysis versus an analogical explanation connected with final /t/ in agreement/copula forms.
+
+**Source:** Belelli 2021 §2.5.2, printed pp.67–68, examples (14)–(16).
