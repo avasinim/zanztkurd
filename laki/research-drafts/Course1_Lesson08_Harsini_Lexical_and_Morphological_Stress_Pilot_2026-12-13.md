@@ -102,8 +102,8 @@ The relevant printed pages 69–70 of Belelli (2021), §2.6, have now been retri
 
 ### Lexical stress (printed p.69)
 
-- Final stress in multisyllabic monomorphemic words/proper names: `nizī́k` ‘near’; `bowá` ‘father’; `mamá` ‘Mohammad’.
-- Initial-stressed adverbs/function words: `yáʕnī` ‘that is to say’; `válī` ‘but’; `báɫe` ‘yes’.
+- Final stress in multisyllabic monomorphemic words/proper names: `nizī́k` ‘near’; `bowú` ‘father’; `mamá` ‘Mohammad’.
+- Initial-stressed adverbs/function words: `yáʕnī` ‘that is to say’; `válī` ‘but’; `bále` ‘yes’.
 - Vocatives: `bā́bā` ‘Dad!’ [5:21]; `ā́qā` ‘Mister!, Sir!’ [6:147].
 - Compound secondary stress: `qwirā̀n.xwán` ‘reader of the Quran’.
 
@@ -124,19 +124,19 @@ The source lists indefinite `-e/-ī(k)`, indicative/demonstrative `=a`, cliticiz
 
 - Infinitive: final stress, `kirdín` ‘to do’.
 - Indicative `ma-` is normally unstressed. Stress falls on a syllabic personal ending or on the root when the agreement ending is non-syllabic: `magīrdī́` ‘he/she/it turns’; `makirdím` ‘I was doing’; `maxwám` ‘I eat’; `makírd` ‘he/she/it was doing’.
-- Negative `ni-` usually attracts primary stress. Belelli gives a negative Imperfect example meaning ‘I wasn’t doing’, but searchable text copies disagree in the precise accent placement and line segmentation. The token is omitted from the example list until the printed page image is checked. **Do not normalize or teach a stress-marked form from text extraction alone.**
-- Subjunctive `bi-` is usually unstressed: `bikám` ‘I would do’; `bixwē` ‘he/she/it would eat’.
-- Negative `na-` does not appear to attract stress in subjunctive forms; in Imperatives, both `bi-` and `na-` may be stressed: `bíka!` ‘do!’; `náka!` ‘don’t do!’.
+- Negative `ni-` usually attracts primary stress: `nímakirdìm` ‘I wasn’t doing’ (printed p.70). The page image confirms the acute accent on the initial `í`; preserve the continuous source form.
+- Subjunctive `bi-` is usually unstressed: `bikám` ‘I would do’; `bixwé` ‘he/she/it would eat’.
+- Negative `na-` does not appear to attract stress in subjunctive forms; in Imperatives, both `bi-` and `na-` may be stressed: `biká!` ‘do!’; `náka!` ‘don’t do!’.
 - Preterite stress normally falls on the stem: `kírdin` ‘they did’.
-- Perfect stress generally falls before the Present clitic copula: `kird-ím=a`; Pluperfect stress falls on the Past clitic copula: `xaft=ū́` ‘he had slept’.
+- Perfect stress generally falls before the Present clitic copula: `kird-ím=a`; Pluperfect stress falls on the Past clitic copula: `xaft=ǘ` ‘he had slept’.
 
 ### Distinctive stress contrasts (printed p.70)
 
 | Form A | Meaning | Form B | Meaning |
 |---|---|---|---|
 | `kirdín` | ‘to do’ | `kírdin` | ‘they did’ |
-| `badbaxtī́` | ‘misfortune’ | `badbáxtī` | ‘you are miserable’ |
-| `kārī́` | ‘hard-working’ | `kā́rī` | ‘a job’ |
+| `badbaxtí` | ‘misfortune’ | `badbáxtī` | ‘you are miserable’ |
+| `kārí` | ‘hard-working’ | `kā́rī` | ‘a job’ |
 
 **Critical correction:** The earlier pilot's simplified verbal-prefix note is incomplete. In Harsini, stress is construction-sensitive: `ma-`, `bi-`, `na-`, `ni-`, Imperative, Preterite, Perfect and Pluperfect patterns differ. Teach the exact qualified patterns above, not a blanket claim that prefixes are always unstressed or stressed.
 
@@ -149,11 +149,11 @@ Source-identification and contrast-recognition exercises can now be designed fro
 
 ## 13. Exact transcription corrections from full PDF text (2026-12-13)
 
-The complete PDF text has now been checked at printed pp.69–70. Apply the following corrections to the earlier addendum wherever they differ:
+The complete PDF text and page images have now been checked at printed pp.69–70. The source forms are:
 
 - Negative Imperfect example: source form is `nímakirdìm` ‘I wasn’t doing’ (not the earlier uncertain spacing/accent variants). This is the book's searchable text transcription; visual inspection of the printed glyphs is still recommended before typesetting.
-- Subjunctive example: `bixwé` ‘he/she/it would eat’ (not `bixwē`).
-- Pluperfect example: `xaft=ǘ` ‘he had slept’ (not `xaft=ū́`).
+- Subjunctive example: `bixwé` ‘he/she/it would eat’ (not `bixwé`).
+- Pluperfect example: `xaft=ǘ` ‘he had slept’ (not `xaft=ǘ`).
 - Ordinal example is printed `döwím` in the retrieved text; retain the exact vowel quality as given by the source.
 
 The source directly states that the negative prefix `ni-` usually attracts primary stress. It also distinguishes this from the generally unstressed indicative `ma-`, usually unstressed subjunctive `bi-`, subjunctive `na-` which does not appear to attract stress, and imperative forms where either `bi-` or `na-` may carry stress. Verbal stress must therefore be taught by construction, not as a single prefix rule.
@@ -165,24 +165,31 @@ These tasks use only the source's printed examples and stress contrasts; they re
 **Task A — distinguish lexical/grammatical meaning by stress.** Match each form with its meaning:
 - `kirdín`
 - `kírdin`
-- `badbaxtī́`
+- `badbaxtí`
 - `badbáxtī`
-- `kārī́`
+- `kārí`
 - `kā́rī`
 
 **Teacher key:** ‘to do’; ‘they did’; ‘misfortune’; ‘you are miserable’; ‘hard-working’; ‘a job’, respectively.
 
 **Task B — classify the stress-bearing element.** For each source form, identify whether stress falls on a stem, suffix, prefix or clitic/copula:
 - `dit-ál`
-- `bíka!`
+- `biká!`
 - `náka!`
 - `kird-ím=a`
 - `xaft=ǘ`
 
-**Teacher key:** plural suffix; imperative prefix; imperative negative prefix; syllable before Present clitic copula; Past clitic copula, respectively.
+**Teacher key:** stress-attracting plural suffix; verbal stem (final syllable) in `biká!`; negative prefix `na-` in `náka!`; personal ending before the Present clitic copula; Past clitic copula, respectively.
 
 **Task C — correct the overgeneralization.** Is it accurate to say that all Harsini verbal prefixes are unstressed?
 
 **Teacher key:** No. `ma-` and `bi-` are generally unstressed in the described constructions; `ni-` usually attracts stress; `na-` does not appear to attract stress in subjunctive forms but may be stressed in Imperatives.
 
 **Source locations:** Belelli 2021 §2.6, printed pp.69–70, especially stress contrasts and verbal stress paragraph.
+
+
+## 15. Printed-page image verification (2026-12-13)
+
+The page images for printed pp.69–70 were inspected directly. They confirm the source's lexical forms `bowú` ‘father’ and `bále` ‘yes’; verbal examples `bixwé`, `biká!`, `náka!`, `nímakirdìm`, and `xaft=ǘ`; and distinctive contrasts `badbaxtí` vs. `badbáxtī`, `kārí` vs. `kā́rī`. The previous draft's `bíka!` and its answer key saying the positive imperative stress fell on the prefix were incorrect; they are corrected here. In `biká!`, stress falls on the final syllable of the verb form; in `náka!`, stress is on the negative prefix. This distinction must be retained in any teaching explanation.
+
+**Image evidence:** Belelli 2021, printed p.69 (lexical and suffixal stress); p.70 (verbal stress and distinctive pairs). Page images retrieved from the full PDF.
