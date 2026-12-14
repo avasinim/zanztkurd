@@ -1159,5 +1159,29 @@
       "Course1_Lessons01-09_Evidence_Status_Audit_2026-12-13.md"
     ],
     "remaining": "Worksheets remain blank; no speaker review, audio/corpus verification, or learner-facing drafting has occurred."
+  },
+  "course1HarsiniSpeakerItemResponseForm": {
+    "date": "2026-12-13",
+    "status": "created; blank reusable print-ready instrument; no responses or consent collected",
+    "file": "laki/research-drafts/Course1_Harsini_Speaker_Item_Response_Form_2026-12-13.md",
+    "commit": "5671cce098efe4bbefa5af3ef42808f2a539b878",
+    "includes": [
+      "coded reviewer/session metadata",
+      "separate participation, audio, quotation and teaching-use consent",
+      "verbatim source form, IPA, gloss and translation",
+      "separate speaker production and interpretation",
+      "A–E outcome and confidence",
+      "consented audio filename/timecode traceability",
+      "editorial disposition and completion checks",
+      "lesson-specific prompts for Lessons 01–09"
+    ],
+    "safeguards": [
+      "No recording without explicit audio consent",
+      "No dialect inference from surname or origin",
+      "Do not normalize source notation",
+      "One speaker is not universal authority"
+    ],
+    "next": "Recruit and obtain informed consent from a qualified Harsini speaker; then complete one form per source item.",
+    "release": "No learner-facing drafting or publication authorized by this form."
   }
 }
