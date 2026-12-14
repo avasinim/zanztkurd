@@ -16,7 +16,7 @@ The source-verification audit records the following:
 - The process is conditioned; it is not a general rule that /n/ is inserted between every pair of vowels.
 - The exact environments must be taught only alongside the source's own examples and qualifications.
 
-The current audit extract does **not** preserve the exact example forms, their corpus locators, or the full conditioning environments. Therefore this pilot deliberately supplies no reconstructed forms, paradigms, or invented examples.
+This was true of the initial pilot, but is superseded by §9 (verified source examples), §11 (gloss clarification and cross-reference), and §12 (source-grounded formative tasks) below. Exact source forms and locators are now preserved from the searchable book text; they have not been independently checked against the corpus transcription/audio or page images.
 
 ## 3. Provisional teaching sequence
 
