@@ -99,7 +99,7 @@ Timing is provisional and must be adjusted after a learner-level pilot.
 ## 9. Review gates
 
 - [x] Table 4 and printed pp.39–40 checked against retrieved page images. The 24-item consonant list, two semivowels, three marginal items and uncertain status of /ŋ, ɫ, ř/ are confirmed. Detailed allophone review on pp.41–50 remains open.
-- [ ] Review the detailed realizations and contrast examples on pp.40–50 against page images.
+- [x] Review the detailed realizations and contrast examples on pp.40–50 against retrieved page images; see the verified page map below.
 - [ ] Obtain qualified Harsini speaker review of every symbol, pronunciation and learner-language explanation.
 - [ ] Check examples against the seven-text Harsini corpus when access is available.
 - [ ] Keep source symbols, source glosses, dialect label, and proposed Avasin spelling in separate fields.
@@ -112,3 +112,40 @@ Timing is provisional and must be adjusted after a learner-level pilot.
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. Chapter 2, §2.1 and §§2.1.1–2.1.2, printed pp.39–50; Table 4, pp.39–40. DOI: https://doi.org/10.20378/irb-51703. Official repository record: https://unora.unior.it/handle/11574/204065.
 
 Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami, and Omid Varzandeh. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2):295–314. DOI: https://doi.org/10.22099/jill.2021.39390.1229. This separate Kuhdasht study is cited only to reinforce dialect separation; its inventory is not merged with Harsini.
+
+
+## 11. Printed-page image map and evidence qualifications (2026-12-13)
+
+The page images for printed pp.41–50 were inspected. The following map records the scope and the qualifications that must remain visible in teaching:
+
+| Printed page | Source content verified | Teaching safeguard |
+|---|---|---|
+| 41 | Marginal /ʔ/ and the beginning of the stop/affricate descriptions; /p/ aspiration; variable /b/ lenition. | The written /ʔ/ does not guarantee a pronounced [ʔ] in every loan; /b/ may be retained or lenited. |
+| 42 | /t, d, k/: aspiration, weakening and conditioned palatal realization. | Do not teach one categorical output for /d/ or /k/; the author notes variation and unresolved conditioning. |
+| 43 | /g, q/: palatalization/lenition variation; /q/ may approach fricative realizations in specified positions. | Keep positional and lexical conditioning; do not merge /q/ and /x/ as one phoneme. |
+| 44 | /č, j/ and fricatives /f, v, s, z, š, ž/. The additive clitic is transcribed =īš/=īž in conditioned contexts. | /v/ has near-minimal-pair support but can also result from /b/ lenition; retain both analyses. |
+| 45 | /x, h/ and the beginning of nasal descriptions. | /h/ may delete medially/finally with compensatory effects; /x/ weakening is limited in the primary Harsini data. |
+| 46 | /n, ŋ/ and the beginning of lateral description. | /ŋ/ is uncertain: it may be a predictable realization of /n/ before homorganic velars and in /ng/ sequences; do not call it an unqualified independent phoneme. |
+| 47 | /l, ɫ, r, ř/ and semivowels /y, w/. | /ɫ/ and /ř/ retain the author's uncertainty; /ɫ/ is unstable and absent word-initially in the described data. |
+| 48–49 | Consonant minimal or near-minimal pairs by voicing, place, manner and other contrasts. | The source itself qualifies the set as “minimal or near-minimal” and limits conclusions to the available data. |
+| 50 | Comparative remarks on Harsini and other Laki/Southern Kurdish varieties. | Do not import cross-variety patterns as Harsini rules; the author notes that some proposed initial /x/ to /h/ shifts are much less developed in the primary Harsini data than earlier descriptions suggested. |
+
+### Added source-grounded formative tasks
+
+**Task A — distinguish phoneme from predictable realization.** Why does the source treat /ŋ/ cautiously?
+
+**Teacher key:** it occurs in restricted environments, including before homorganic velars and in /ng/ sequences; the author says it may be analysed as a predictable allophone of /n/, despite isolated contrastive evidence.
+
+**Task B — distinguish marginal status from uncertainty.** Are /ʔ, ġ, ʕ/ and /ŋ, ɫ, ř/ assigned the same status?
+
+**Teacher key:** no. /ʔ, ġ, ʕ/ are labelled marginal phonemes; /ŋ, ɫ, ř/ have uncertain phonemic status.
+
+**Task C — identify a conditioned alternation.** What does the source say about =īš/=īž?
+
+**Teacher key:** the additive enclitic has a voiced variant in certain sonority environments; do not treat the two written variants as separate consonant phonemes.
+
+**Task D — avoid dialect transfer.** Can the comparative remarks on p.50 be used to claim that all Laki varieties weaken initial /x/ to /h/?
+
+**Teacher key:** no. The author explicitly qualifies the pattern in Harsini and contrasts it with other varieties.
+
+**Source:** Belelli 2021, §§2.1.1–2.1.3, printed pp.41–50. Page-image inspection supplements, but does not replace, qualified Harsini speaker review and corpus/audio checks.
