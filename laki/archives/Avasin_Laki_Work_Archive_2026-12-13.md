@@ -550,3 +550,12 @@ Inspected the full 2026-11-28 Closeout Snapshot from the Library. It confirms th
 Created `laki/research-drafts/Course1_Historical_25_Topic_Sequence_Recovery_Audit_2026-12-13.md` and registered it in `laki/curriculum-status.json`. The audit records recoverable themes, current pilot coverage, unknown historical mappings, and safeguards against invented lesson titles or silent renumbering. Next recovery targets are the older research archive, phonology addendum, research log, and original conversation/file records.
 
 This is a partial recovery, not a recovered 25-lesson syllabus. No learner-facing lesson was published; `main`, production data and `lessons/index.json` remain unchanged.
+
+
+## 39. Primary Library archive recovery — Research Archive v1.3 and early Lesson 1 plan (2026-12-13)
+
+Located and read the full seven-page Library copy of `Avasin_Laki_Research_Archive_v1.3.docx`. It confirms that appendices 77–84 are a phonology research block (sound system, vowels/consonants, sound–letter relation, syllables, clusters and stress), but does not enumerate Course 1 Lessons 1–25. It explicitly describes the appendix register as topic summaries rather than complete texts. The related `Avasin_Laki_Phonology_Addendum_v0.2.docx` is a vowel-count reconciliation/design note, not a numbered 25-lesson list.
+
+Located and inspected `Avasin_Laki_Research_Log_v0.3.docx`, section 6. It preserves an early “Plan of Lesson One” titled “Language, dialect and research method,” with four parts: general linguistic definitions; introduction to Harsini/Harsin using Belelli (2021); distinction between Harsin and Kuhdasht data using separate local studies; and data recording, corpus, transcription and sound files. This is a genuine recovered early lesson plan, but not verbatim learner-facing prose and not proven to be the definitive Lesson 1 in every later revision.
+
+Updated the Course 1 historical sequence recovery audit and curriculum manifest. Current research pilots 01–09 remain a separate later research track. Explicitly keep distinct: Course 1 lesson numbers 1–25, appendix numbers 77–84, Course 2 appendix numbers 85–160, and current pilot numbers 01–09. The complete historical 25-lesson sequence remains unrecovered.
