@@ -875,7 +875,11 @@
     "Reconciled Lesson 04 review gate: Table 6 and printed pp.60–62 page-image check is complete.",
     "Reconciled Lesson 07: source examples and teacher tasks in §§9–12 supersede the initial no-examples gate; book text checked, but page-image, corpus/audio and speaker checks remain pending.",
     "Lesson 09: searchable source text pp.67–68 checked; page images pending. bi-ka-t=ā! remains attributed to Fattah (2000:460) as cited by Belelli, not independently corpus-verified.",
-    "Course 1 matrix status: Lesson 06 page-image check partial (pp.63–66 recorded; p.67 not recorded); Lesson 08 images contextual only due small ambiguous acute accents; independent corpus/audio and Harsini speaker review pending across all nine pilots."
+    "Course 1 matrix status: Lesson 06 page-image check partial (pp.63–66 recorded; p.67 not recorded); Lesson 08 images contextual only due small ambiguous acute accents; independent corpus/audio and Harsini speaker review pending across all nine pilots.",
+    "Printed pp.66–68 image audit completed: Lesson 06 final vowel-coalescence examples (9)–(13) checked on p.66; p.67 starts §2.5.2 Epenthesis, so Lesson 06 image coverage is pp.63–66.",
+    "Lesson 07 printed pp.67–68 page images checked; examples (17)–(19) and insertion-vs-retention qualification visually confirmed. Corpus/audio and Harsini speaker review pending.",
+    "Lesson 09 printed p.67 page image checked; example (14), gloss, Fattah (2000:460) secondary attribution and alternative analogy explanation visually confirmed. It is not independently corpus-verified.",
+    "Course 1 evidence matrix updated at commit 93c89dd52d54ea9ac59a1dc6b19673b2cdf0edfd; page-image checks for Lessons 06, 07 and 09 reconciled."
   ],
   "migratedResearchDrafts": [
     "laki/research-drafts/Course2_Harsini_Corpus_WordOrder_Access_Audit_2026-12-13.md",
@@ -883,7 +887,7 @@
     "laki/research-drafts/Course1_Lesson08_Harsini_Lexical_and_Morphological_Stress_Pilot_2026-12-13.md",
     "laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md"
   ],
-  "nextGate": "Next: inspect printed pp.67–68 page images for Lessons 07 and 09 and p.67 for Lesson 06; then seek access to the original seven-text Harsini corpus and audio for independent locator checks. Arrange qualified Harsini speaker review before drafting learner-facing Laki prose. Keep all nine research pilots out of lessons/index.json until approval.",
+  "nextGate": "Next: obtain and independently inspect the original seven-text Harsini corpus transcripts and audio, verify all cited locators and pronunciation evidence, then arrange qualified Harsini speaker review. Do not publish learner-facing Laki lessons or add research pilots to lessons/index.json before these gates.",
   "archiveSnapshots": [
     {
       "date": "2026-12-13",
@@ -956,6 +960,14 @@
       "commit": "d81d1d718e2425108d247272d0b33d8204beb64b",
       "scope": "Recorded Course 1 Lessons 01–09 evidence matrix and reconciled contradictory/superseded notes in Lessons 01, 04, 07 and 09.",
       "caveat": "No independent corpus/audio or qualified Harsini speaker review completed; learner-facing Laki prose and publication remain blocked."
+    },
+    {
+      "date": "2026-12-13",
+      "path": "laki/archives/Avasin_Laki_Work_Archive_2026-12-13.md",
+      "status": "updated-and-verified",
+      "commit": "dbe6845f75dc4509e07f4964a4de1e4476fbebe9",
+      "scope": "Printed page image audit pp.66–68; Lesson 06 pp.63–66 image status clarified; Lessons 07 and 09 image checks completed; matrix updated.",
+      "caveat": "No independent corpus/audio validation or qualified Harsini speaker review completed. Learner-facing Laki prose and publication remain blocked."
     }
   ]
 }
