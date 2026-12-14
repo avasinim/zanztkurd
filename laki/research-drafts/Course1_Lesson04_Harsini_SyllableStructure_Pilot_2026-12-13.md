@@ -39,6 +39,8 @@ The source additionally discusses these marginal patterns involving semivowels:
 
 **CVCCC, CCV, CCVC, CCVCC**
 
+The source's marginal examples are: `deyšt` ‘outside’ (CVCCC), `pyā` ‘man’ (CCV), `xwor` ‘down’ (CCVC), and `gwirg` ‘wolf’ (CCVCC). These are semivowel-related marginal patterns, not four equally frequent core templates.
+
 These are not to be presented as equally common core patterns. The source's discussion involves ambiguities about whether some sequences should be analysed as consonant clusters or as combinations involving /w/ or /y/. Preserve that uncertainty rather than imposing a simplified universal analysis.
 
 ## 5. Consonant clusters: qualified observations
