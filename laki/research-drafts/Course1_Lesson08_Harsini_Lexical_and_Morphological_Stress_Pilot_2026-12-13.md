@@ -145,3 +145,44 @@ The source lists indefinite `-e/-ī(k)`, indicative/demonstrative `=a`, cliticiz
 Source-identification and contrast-recognition exercises can now be designed from the listed book examples. Do not convert these forms into Avasin orthography or record learner audio until a qualified Harsini speaker has reviewed pronunciation, transcription and glosses. The book's page text is checked; the separate corpus audio is not.
 
 **Source:** Belelli 2021, §2.6, printed pp.69–70.
+
+
+## 13. Exact transcription corrections from full PDF text (2026-12-13)
+
+The complete PDF text has now been checked at printed pp.69–70. Apply the following corrections to the earlier addendum wherever they differ:
+
+- Negative Imperfect example: source form is `nīmakirdìm` ‘I wasn’t doing’ (not the earlier uncertain spacing/accent variants). This is the book's searchable text transcription; visual inspection of the printed glyphs is still recommended before typesetting.
+- Subjunctive example: `bixwé` ‘he/she/it would eat’ (not `bixwē`).
+- Pluperfect example: `xaft=ǘ` ‘he had slept’ (not `xaft=ū́`).
+- Ordinal example is printed `döwím` in the retrieved text; retain the exact vowel quality as given by the source.
+
+The source directly states that the negative prefix `ni-` usually attracts primary stress. It also distinguishes this from the generally unstressed indicative `ma-`, usually unstressed subjunctive `bi-`, subjunctive `na-` which does not appear to attract stress, and imperative forms where either `bi-` or `na-` may carry stress. Verbal stress must therefore be taught by construction, not as a single prefix rule.
+
+## 14. Source-grounded formative tasks (teacher key included)
+
+These tasks use only the source's printed examples and stress contrasts; they remain teacher-facing until Harsini speaker review.
+
+**Task A — distinguish lexical/grammatical meaning by stress.** Match each form with its meaning:
+- `kirdín`
+- `kírdin`
+- `badbaxtī́`
+- `badbáxtī`
+- `kārī́`
+- `kā́rī`
+
+**Teacher key:** ‘to do’; ‘they did’; ‘misfortune’; ‘you are miserable’; ‘hard-working’; ‘a job’, respectively.
+
+**Task B — classify the stress-bearing element.** For each source form, identify whether stress falls on a stem, suffix, prefix or clitic/copula:
+- `dit-ál`
+- `bíka!`
+- `náka!`
+- `kird-ím=a`
+- `xaft=ǘ`
+
+**Teacher key:** plural suffix; imperative prefix; imperative negative prefix; syllable before Present clitic copula; Past clitic copula, respectively.
+
+**Task C — correct the overgeneralization.** Is it accurate to say that all Harsini verbal prefixes are unstressed?
+
+**Teacher key:** No. `ma-` and `bi-` are generally unstressed in the described constructions; `ni-` usually attracts stress; `na-` does not appear to attract stress in subjunctive forms but may be stressed in Imperatives.
+
+**Source locations:** Belelli 2021 §2.6, printed pp.69–70, especially stress contrasts and verbal stress paragraph.
