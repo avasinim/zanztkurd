@@ -73,3 +73,21 @@ The next safe recovery path is to inspect the older research archive, phonology 
 ## Source
 
 Avasin Laki Project — Closeout Snapshot, 2026-11-28, section 3 (Course 1 scope and Lessons 1–25 summary), and section 8 (snapshot limitations). This source preserves a thematic summary, not the full numbered list.
+
+
+## 7. Additional primary archive inspection — Research Archive v1.3 and Research Log v0.3
+
+The Library copy of `Avasin_Laki_Research_Archive_v1.3.docx` was located and read in full (7 pages). It confirms that appendices 77–84 form a phonology research block covering sounds, vowels/consonants, sound–letter relations, syllables, clusters and stress. It does **not** enumerate Course 1 Lessons 1–25 or supply their individual titles. The archive itself explicitly says appendices 77–160 are recorded by topic/summary and that their complete texts were not collated into the file. Its Course 1 description gives only a broad course scope: phonetics/phonology, sound system, vowels/consonants, syllables/clusters, stress, sound-writing relation and the Avasin orthographic proposal.
+
+The Library copy of `Avasin_Laki_Research_Log_v0.3.docx` contains one explicit **“Plan of Lesson One”**: “Language, dialect and research method.” Its planned parts are (1) general linguistic definitions, (2) introduction to Harsini and Harsin using Belelli (2021), (3) distinction between Harsin and Kuhdasht data using separate local studies, and (4) data recording, corpus, transcription and sound files. This is a genuine recovered Lesson 1 plan, but it is a research-log plan rather than a verbatim learner-facing lesson, and the available records do not prove that it remained Lesson 1 in every later revision. Preserve it as a recovered early plan, not as the definitive current Lesson 1.
+
+The phonology addendum v0.2 is a lesson-design note about reconciling the separate Harsini, Kuhdasht and Oxford vowel-count reports; it contains no numbered 25-lesson list. The appendices 382–387 archive is a later grammar/clitic archive and is not evidence for the original Course 1 numbering.
+
+### Updated recovery result
+
+- **Recovered exactly as a planned topic:** an early Lesson 1 plan, “Language, dialect and research method” (Research Log v0.3, section 6).
+- **Recovered as topic blocks, not numbered lessons:** appendices 77–84 phonology block and the broad Course 1 scope (Research Archive v1.3).
+- **Still not recovered:** exact titles and order for all 25 historical Course 1 lessons; full verbatim lesson texts; mapping of the current Harsini pilots 01–09 to the earlier lesson numbering.
+- **Do not conflate:** appendix numbers 77–84, Course 1 lesson numbers 1–25, Course 2 appendix numbers 85–160, or current pilot numbers 01–09.
+
+This finding refines, but does not reverse, the partial-recovery decision in sections 1–6.
