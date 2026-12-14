@@ -489,3 +489,14 @@ No speaker data, consent, recordings or review results were added. This is a bla
 A cross-document audit compared the master pack, speaker review protocol, individual response form, three lesson elicitation sheets and cross-speaker matrix. It found that the response form separated five permission scopes (participation, audio recording, secure coded-audio storage, anonymized research-note quotation and anonymized teaching use), while the protocol and master intake/session instructions did not yet enumerate all five consistently. Updated the protocol and master pack to match the response form. The revised wording makes clear that permission for one purpose does not imply permission for another, and that direct contact details, if genuinely required, stay separately stored with restricted access.
 
 This is a documentation consistency correction, not evidence that consent has been obtained. No reviewer has been recruited or contacted; no consent, response or recording exists. The forms remain blank. No learner-facing lesson text was drafted or published.
+
+
+## 32. User-supplied Laki audio corpus pathway (2026-12-13)
+
+Created `laki/research-drafts/User_Supplied_Laki_Audio_Corpus_Protocol_2026-12-13.md`. This establishes a research route for user-supplied songs, recitations, declamations and narration without making recruitment of a speaker a mandatory prerequisite. It defines evidence labels (direct audio observation, supplied transcript, published source, IPA analysis, morphological analysis, performance effect and unknown), metadata and consent handling, timestamped verbatim transcription, confidence ratings, genre/dialect safeguards, and privacy rules.
+
+The first user-supplied MP3 was received in the conversation. Its previously reported technical properties are retained only as file metadata. No transcript, timestamped lexical token, IPA, dialect attribution, or linguistic rule has been verified from the recording. The audio binary, private path and identifying metadata were not added to the public repository. No permission for public redistribution is assumed.
+
+Updated `laki/curriculum-status.json` with the audio-evidence policy and current sample status. Speaker recruitment is no longer a blanket blocker for supplied-audio research; however, no lesson is marked audio-verified until its actual tokens are checked against the recording. Song/recitation performance effects and the absence of spontaneous conversational data remain explicit limitations.
+
+No learner-facing Laki lesson was published or added to the live lesson index. No changes to `main`, production data, or PR merge/publish state were made.
