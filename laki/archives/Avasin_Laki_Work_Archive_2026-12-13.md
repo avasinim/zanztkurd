@@ -160,3 +160,10 @@ Both are preserved in the project register. The 24-theme syllabus-to-evidence ma
 
 ---
 **Archive integrity note:** This file is a consolidated human-readable snapshot. The authoritative evolving register remains `laki/curriculum-status.json`; individual research files remain the detailed source records. This archive does not replace them.
+
+
+## 9. Continuation addendum — Lesson 09 (2026-12-13)
+
+A teacher-facing Course 1 Lesson 09 pilot was added: `laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md`. It documents the Harsini /t/ segment described in Belelli (2021) §2.5.2, pp.67–68, in the environment of a 2SG imperative ending in /a, ā/ plus a bound pronoun/clitic. It preserves the sole cited example `bi-ka-t=ā!`, the gloss ‘défais!, ouvre! [unpack!, open!]’, and the attribution to Fattah (2000:460) as a secondary citation. Belelli's competing epenthesis and analogy explanations are both retained. No further examples, paradigm, corpus-attestation claim or learner-facing exercise was invented. The printed page image and qualified Harsini speaker review remain pending. The manifest now registers this ninth teacher-facing pilot; none is a completed learner-facing Laki lesson.
+
+**Lesson 09 commit:** `bb7cfe4d73eb152a8aac572d238043529c6b5423`.
