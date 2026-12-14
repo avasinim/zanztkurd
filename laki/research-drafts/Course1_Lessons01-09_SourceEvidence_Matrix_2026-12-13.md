@@ -27,7 +27,7 @@ Status: **Complete** = explicitly checked; **Partial** = only specified pages or
 | 06 | Conditioned vowel coalescence / vowel-sequence outcomes | §2.5.1, printed pp.63–66, examples (1)–(13); §2.5.2 begins on p.67 | Complete | Complete for pp.63–66; p.66 image confirms examples (9)–(13) and the author's transcription caveat. Printed p.67 begins the next section (Epenthesis), not Lesson 06 coalescence evidence. | Pending | Pending |
 | 07 | /n/ insertion or retention with certain pronouns, prepositions and numerals | §2.5.2, printed pp.67–68, examples (17)–(19); cross-reference §3.3.1 p.94 and abbreviation table p.xiv | Complete | Complete: pp.67–68 images checked; example (17) and examples (18)–(19) visually confirmed. | Pending; book locators [4:151], [2:58], [laki_conv_1, 3:20] not independently checked | Pending |
 | 08 | Lexical, morphological and verbal stress | §2.6, printed pp.69–70 | Complete | Partial: pp.69–70 inspected for layout/context; small acute-accent glyphs ambiguous, exact marks retained from searchable text | Pending | Pending |
-| 09 | /t/ in a 2SG imperative clitic environment; epenthesis vs analogy | §2.5.2, printed pp.67–68, examples (14)–(16) | Complete | Pending for pp.67–68 | Pending; bi-ka-t=ā! is attributed to Fattah (2000:460) as cited by Belelli; not independently corpus-verified | Pending |
+| 09 | /t/ in a 2SG imperative clitic environment; epenthesis vs analogy | §2.5.2, printed p.67, examples (14)–(16) | Complete | Complete for p.67; example (14), gloss, secondary attribution and the alternative analogical explanation visually checked. | Pending; bi-ka-t=ā! is attributed to Fattah (2000:460) as cited by Belelli; not independently corpus-verified | Pending |
 
 ## Critical source and dialect controls
 
