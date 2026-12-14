@@ -68,6 +68,6 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 The separate Kuhdasht study by Geravand et al. (2021) is relevant only for a separately labelled dialect comparison and is not evidence that resolves Harsini questions.
 
 
-## 6. Gate clarification (2026-12-13)
+## 7. Gate clarification (2026-12-13)
 
 The absence of a recruited speaker is a documented limitation, not a stop condition. The user can supply Laki songs, recitations, declamations or narration for cautious, timestamped analysis. These genres do not substitute for spontaneous conversation and cannot by themselves establish a variety-wide rule. Speaker review remains optional corroboration; it is not required before processing supplied audio. The first supplied MP3 is still metadata-only until its audio bytes are available for actual listening and segmentation.
