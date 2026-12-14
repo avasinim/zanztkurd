@@ -868,7 +868,8 @@
     "Lesson 01 printed p.58 image checked: source wording is 'minimal or near-minimal pairs'; selected vowel examples retained without upgrading every pair to a strict minimal pair.",
     "Lesson 02 Table 5 and printed pp.54–57 image-checked: nine core Harsini vowels, two marginal loanword sounds, and source qualifications confirmed.",
     "Lesson 03 Table 4 and printed pp.39–40 image-checked: 24 consonant list, two semivowels, three marginal items, and uncertain phonemic status of /ŋ, ɫ, ř/ confirmed. Detailed allophone pages pp.41–50 remain unreviewed.",
-    "Lesson 04 Table 6 and printed pp.60–62 image-checked. Marginal semivowel-related examples added: deyšt ‘outside’ CVCCC, pyā ‘man’ CCV, xwor ‘down’ CCVC, gwirg ‘wolf’ CCVCC."
+    "Lesson 04 Table 6 and printed pp.60–62 image-checked. Marginal semivowel-related examples added: deyšt ‘outside’ CVCCC, pyā ‘man’ CCV, xwor ‘down’ CCVC, gwirg ‘wolf’ CCVCC.",
+    "Lesson 03 detailed consonant section pp.41–50 page-image audited. Pilot now maps each page and preserves the uncertain status of /ŋ, ɫ, ř/, marginal /ʔ, ġ, ʕ/, conditioned /b/ lenition, =īš/=īž alternation, and qualified Harsini-vs-other-variety comparison."
   ],
   "migratedResearchDrafts": [
     "laki/research-drafts/Course2_Harsini_Corpus_WordOrder_Access_Audit_2026-12-13.md",
@@ -876,7 +877,7 @@
     "laki/research-drafts/Course1_Lesson08_Harsini_Lexical_and_Morphological_Stress_Pilot_2026-12-13.md",
     "laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md"
   ],
-  "nextGate": "Next: continue page-image audit of Lesson 03 detailed consonant realizations (printed pp.41–50), then complete source-evidence matrix for Lessons 01–09. After that, obtain qualified Harsini speaker review before drafting learner-facing Laki prose. Do not publish research pilots or add them to lessons/index.json before approval.",
+  "nextGate": "Next: assemble and validate the Course 1 Lessons 01–09 source-evidence matrix, then arrange qualified Harsini speaker review of the source transcriptions, examples, IPA and teacher answer keys. Learner-facing Laki prose and publication remain blocked until speaker review; do not add research pilots to lessons/index.json.",
   "archiveSnapshots": [
     {
       "date": "2026-12-13",
@@ -933,6 +934,14 @@
       "commit": "8f7cfbff0b67eb84b23865e73428fcbb04421885",
       "scope": "Recorded printed-page image checks for Course 1 Lessons 01–04 and added the four source marginal syllable examples to Lesson 04.",
       "caveat": "Speaker review, corpus/audio checks and learner-facing Laki prose remain pending; Lesson 03 detailed allophone pp.41–50 remain unreviewed."
+    },
+    {
+      "date": "2026-12-13",
+      "path": "laki/archives/Avasin_Laki_Work_Archive_2026-12-13.md",
+      "status": "updated-and-verified",
+      "commit": "9e5775cfb6a9e85861cefe2b2019338144657094",
+      "scope": "Recorded completion of Lesson 03 printed pp.41–50 image audit and its evidence map.",
+      "caveat": "Speaker review, corpus/audio validation and learner-facing Laki prose remain pending."
     }
   ]
 }
