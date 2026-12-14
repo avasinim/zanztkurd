@@ -93,6 +93,12 @@ Do not present all four as one uniform /t/-epenthesis paradigm. The alternative 
 **Source:** Belelli 2021, §2.5.2, printed pp.67–68, examples (14)–(16).
 
 
+## 11. Printed-page image verification (2026-12-13)
+
+Printed p.67 was visually inspected from the book PDF (PDF page 87). The image confirms the section's stated environment (2SG Imperative ending in /a, ā/ plus a bound pronoun or clitic particle), example (14) `bi-ka-t=ā!`, its gloss and the attribution to Fattah (2000:460). It also visibly preserves Belelli's qualified alternative: the /t/ may be epenthetic, or its appearance may be analogical to final /t/ in verbal agreement and copula forms under further suffixation. Examples (15)–(16) are shown in the same discussion as support for the analogy possibility, not as further examples of the exact 2SG imperative environment.
+
+**Verification status:** printed p.67 image checked; searchable book text checked; the imperative example remains a secondary citation via Belelli, not an independently corpus-verified token; corpus/audio and qualified Harsini speaker review pending.
+
 ## 10. Source-grounded formative task (teacher key included)
 
 **Task — separate the observed form from the proposed explanation.** Classify each item as (A) the 2SG Imperative hiatus example, or (B) an example cited to motivate the possible analogical account:
