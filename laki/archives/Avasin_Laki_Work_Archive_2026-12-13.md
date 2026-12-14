@@ -167,3 +167,41 @@ Both are preserved in the project register. The 24-theme syllabus-to-evidence ma
 A teacher-facing Course 1 Lesson 09 pilot was added: `laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md`. It documents the Harsini /t/ segment described in Belelli (2021) §2.5.2, pp.67–68, in the environment of a 2SG imperative ending in /a, ā/ plus a bound pronoun/clitic. It preserves the sole cited example `bi-ka-t=ā!`, the gloss ‘défais!, ouvre! [unpack!, open!]’, and the attribution to Fattah (2000:460) as a secondary citation. Belelli's competing epenthesis and analogy explanations are both retained. No further examples, paradigm, corpus-attestation claim or learner-facing exercise was invented. The printed page image and qualified Harsini speaker review remain pending. The manifest now registers this ninth teacher-facing pilot; none is a completed learner-facing Laki lesson.
 
 **Lesson 09 commit:** `bb7cfe4d73eb152a8aac572d238043529c6b5423`.
+
+
+## 10. Continuation addendum — source examples verified for Lessons 07–09 (2026-12-13)
+
+An alternate indexed full-text copy of Belelli (2021) made printed pp.67–70 accessible after the official repository PDF endpoint failed in this session. The source text was cross-checked against the book's page numbers and section numbering. This is a book-text verification; it is **not** an independent check of the separate Bamberg corpus audio or PDF transcripts.
+
+### Lesson 07 — /n/ insertion or retention
+
+Belelli §2.5.2, pp.67–68, examples (17)–(19):
+- `tö-n=īž=a ma-xw-e` ‘He’s going to eat you as well’ [4:151].
+- `mi va-n=ī movāzibat bi-ka-m` ‘I would take care of it’ [2:58].
+- `har si-n=īš kwiř=in` ‘all three, well, are boys’ [laki_conv_1, 3:20].
+
+The author says /n/ is inserted (or perhaps retained in the case of personal pronouns) to break a vowel sequence after suffixation of certain personal pronouns, prepositions and occasionally numerals. The source gloss label `EU?` is retained; its expansion must be checked against the abbreviation list before teaching. This supersedes the earlier archive statement that the examples were not transcribed.
+
+### Lesson 08 — lexical, morphological and verbal stress
+
+Belelli §2.6, pp.69–70, examples now recorded in the Lesson 08 addendum:
+- lexical examples: `nizī́k`, `bowá`, `mamá`; initial-stressed `yáʕnī`, `válī`, `báɫe`; vocatives `bā́bā`, `ā́qā`; compound `qwirā̀n.xwán`.
+- stress-attracting suffixes: `-a/-ka`, `-al`, `-tir/-tirīn`, nominal `tir`, and ordinal `-im/-om`; examples include `kwiř-á`, `dit-ál`, `bàdmaza-tír`, `dit-tír`, `döwím`.
+- distinctive stress pairs: `kirdín` ‘to do’ vs. `kírdin` ‘they did’; `badbaxtī́` ‘misfortune’ vs. `badbáxtī` ‘you are miserable’; `kārī́` ‘hard-working’ vs. `kā́rī` ‘a job’.
+- verbal stress is construction-sensitive: `ma-` and `bi-` are generally unstressed in their described uses; `ni-` usually attracts stress; `na-` is not reported to attract stress in subjunctive forms; `bi-` and `na-` may be stressed in imperatives; Preterite, Perfect and Pluperfect have distinct patterns.
+
+**Unresolved transcription:** searchable text copies disagree on the exact accent/segmentation of the negative Imperfect example for ‘I wasn’t doing’. The Lesson 08 file deliberately omits a normalized token pending printed-page image verification. Do not copy a guessed form into learner material.
+
+### Lesson 09 — /t/ and the competing analogical account
+
+Belelli §2.5.2, pp.67–68, examples (14)–(16):
+- 2SG Imperative: `bi-ka-t=ā!`, attributed to Fattah (2000:460), ‘défais!, ouvre! [unpack!, open!]’.
+- Further verbal forms cited in support of a possible analogy: `bi-xw-et=e`, `bi-kwiš-et=e` in [2:15]; and `na-firut=üt=e` [laki_conv_1, 31:24–31:25].
+
+These latter forms illustrate final /t/ in verbal agreement/copula contexts; they are not further tokens of the exact 2SG imperative hiatus environment. The author leaves open whether the /t/ in `bi-ka-t=ā!` is epenthetic or analogical. Do not collapse these into one uniform /t/-insertion paradigm.
+
+### Repository updates and evidence boundary
+
+The three lesson pilots and the curriculum manifest have been updated with the examples and qualifications above. All remain teacher-facing research scaffolds. No new learner-facing Laki prose, corpus audio claim, or publication was created. The feature branch remains the only target; `main`, the live lesson index and PR #144 were not changed or merged.
+
+**Key sources:** Belelli 2021, §2.5.2, pp.67–68; §2.6, pp.69–70. Official record: https://unora.unior.it/handle/11574/204065. Alternate indexed text used for retrieval: https://www.kurdipedia.org/files/books/2024/607287.PDF#page=90.
