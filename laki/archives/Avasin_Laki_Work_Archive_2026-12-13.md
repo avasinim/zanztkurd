@@ -416,3 +416,8 @@ The record describes seven Harsini texts recorded in Harsin during 2014. The cur
 ## 19. Corpus access correspondence draft (2026-12-13)
 
 Created `laki/research-drafts/Bamberg_Harsini_Corpus_Access_Request_Draft_2026-12-13.md`, an English draft to `fdm@uni-bamberg.de`. It asks the repository team to confirm the canonical DOI, current download location/access conditions for the transcription PDF and WAV archive, and preferred corpus citation. **The message is a draft only and has not been sent.** No contact with the university has been made.
+
+
+## 20. Harsini speaker review protocol for Course 1 (2026-12-13)
+
+Created `laki/research-drafts/Course1_Harsini_Speaker_Review_Protocol_2026-12-13.md`. This is a review instrument, not evidence that a speaker has reviewed the material. It defines a five-outcome rating scale (confirmed / variation / uncertain / disagreement / not applicable), a per-example record, and separate review tasks for Lessons 01–09. It requires preserving Belelli's source form, source IPA, speaker's own form and proposed Avasin educational spelling as distinct layers; keeping Harsini separate from other Laki varieties; recording uncertainty; and obtaining informed permission before recording or quoting a reviewer. No reviewer has been recruited or contacted, and no review has been performed.
