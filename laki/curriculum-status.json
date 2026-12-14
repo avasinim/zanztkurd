@@ -1089,5 +1089,18 @@
       "per-item master log",
       "release gates and outstanding evidence"
     ]
+  },
+  "harsiniOutreachPack": {
+    "file": "laki/research-drafts/Harsini_Corpus_and_Speaker_Outreach_Pack_2026-12-13.md",
+    "status": "drafts prepared; nothing sent; no speaker contacted",
+    "commit": "976f66aee55a98bc5124d5fb1c25d7e98158294a",
+    "contents": [
+      "Bamberg repository access and citation email draft",
+      "technical access support email draft",
+      "voluntary Harsini speaker recruitment notice",
+      "short direct invitation",
+      "first-contact checklist and empty contact log"
+    ],
+    "note": "No author email guessed; no compensation promised; corpus not downloaded or verified; no fieldwork or consent."
   }
 }
