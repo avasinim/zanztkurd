@@ -101,7 +101,7 @@ Timing is provisional and must be adjusted after a learner-level pilot.
 
 ## 10. Review gates
 
-- [ ] Check Table 6 and printed pp.60–62 against a reliable page image.
+- [x] Check Table 6 and printed pp.60–62 against retrieved page images; the basic and marginal patterns are documented above. Corpus and speaker review remain pending.
 - [ ] Obtain qualified Harsini speaker review of the source examples, syllable parsing and learner-language explanation.
 - [ ] Cross-check the examples against the seven-text Harsini corpus when access is available.
 - [ ] Keep frequent patterns, marginal patterns and analytical ambiguities visibly separate.
