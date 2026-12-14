@@ -151,9 +151,8 @@ Source-identification and contrast-recognition exercises can now be designed fro
 
 The complete PDF text has been checked at printed pp.69–70, and page images inspected for layout and context. Where accent glyphs are ambiguous in the images, the searchable full-PDF transcription is retained.
 
-- Negative Imperfect example: source form is `nímakirdìm` ‘I wasn’t doing’ (not the earlier uncertain spacing/accent variants). This is the book's searchable text transcription; visual inspection of the printed glyphs is still recommended before typesetting.
-- Subjunctive example: `bixwé` ‘he/she/it would eat’ (not `bixwé`).
-- Pluperfect example: `xaft=ǘ` ‘he had slept’ (not `xaft=ǘ`).
+- Negative Imperfect example: retain the searchable source transcription `nímakirdìm` ‘I wasn’t doing’. The printed-page image was inspected, but the acute-accent glyph is not sufficiently clear at the available rendering resolution; the searchable full-PDF text controls the exact mark.
+- Subjunctive and Pluperfect forms remain `bixwé` ‘he/she/it would eat’ and `xaft=ǘ` ‘he had slept’. Earlier “not …” comparisons that repeated the same strings were editorial errors, not genuine alternative readings; they are withdrawn.
 - Ordinal example is printed `döwím` in the retrieved text; retain the exact vowel quality as given by the source.
 
 The source directly states that the negative prefix `ni-` usually attracts primary stress. It also distinguishes this from the generally unstressed indicative `ma-`, usually unstressed subjunctive `bi-`, subjunctive `na-` which does not appear to attract stress, and imperative forms where either `bi-` or `na-` may carry stress. Verbal stress must therefore be taught by construction, not as a single prefix rule.
@@ -190,4 +189,4 @@ These tasks use only the source's printed examples and stress contrasts; they re
 
 ## 15. Printed-page image verification (2026-12-13)
 
-The page images for printed pp.69–70 were inspected directly for layout and context. However, several acute-accent glyphs are too small to distinguish reliably in the rendered images. The searchable full-PDF text is therefore the controlling source for exact stress marks: retain `bowá`, `báɫe`, `bíka!`, `badbaxtī́`, and `kārī́`. The source text states that both `bi-` and `na-` may carry stress in Imperative forms; do not infer a different accent location from the low-resolution image. The earlier attempt to read these accents visually was unreliable and has been withdrawn.
+The page images for printed pp.69–70 were inspected for layout and context. Several acute-accent glyphs are too small to distinguish reliably in the rendered images, so the searchable full-PDF text controls exact stress marks. Retain the source forms `bowá`, `báɫe`, `bíka!`, `badbaxtī́`, and `kārī́`. The source states that both `bi-` and `na-` may carry stress in Imperative forms. No visual accent reading should override the searchable text where the image is ambiguous.
