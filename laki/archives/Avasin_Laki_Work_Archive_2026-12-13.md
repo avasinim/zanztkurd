@@ -500,3 +500,12 @@ The first user-supplied MP3 was received in the conversation. Its previously rep
 Updated `laki/curriculum-status.json` with the audio-evidence policy and current sample status. Speaker recruitment is no longer a blanket blocker for supplied-audio research; however, no lesson is marked audio-verified until its actual tokens are checked against the recording. Song/recitation performance effects and the absence of spontaneous conversational data remain explicit limitations.
 
 No learner-facing Laki lesson was published or added to the live lesson index. No changes to `main`, production data, or PR merge/publish state were made.
+
+
+## 33. Audio segment ledger and release-gate consistency (2026-12-13)
+
+Created `laki/research-drafts/User_Supplied_Laki_Audio_Segment_Ledger_Template_2026-12-13.md`, a blank timestamped evidence ledger for supplied songs, recitations, declamations and narration. It separates raw heard form, alternative hearing, IPA, segmentation, gloss, translation, phonological/morphological observation, performance caveat and confidence. It also separates permissions for analysis, secure storage, anonymous research quotation, teaching examples and public redistribution. No transcript or linguistic claim is pre-filled.
+
+Audited the pathway rule against the Course 1 status note and archive publication gate. Removed the blanket requirement to recruit or obtain review from a speaker as a universal release prerequisite. Replaced it with evidence-specific review: source/page-image accuracy; direct supplied-audio token checks where usable; genre/performance qualification; variety attribution only where supported; learner-facing Laki editorial review; and reconciliation with the original lesson sequence. A lesson must still not be called audio-verified unless its relevant tokens were checked against the actual recording.
+
+The first MP3 remains registered as received only. No verbatim transcript, IPA, lexical token, dialect attribution, or linguistic rule has been verified from it. The audio binary and private path remain outside the public repository. No learner-facing lesson was published; no change to `main`, production data, or PR merge state was made.
