@@ -84,6 +84,14 @@ Belelli states that /n/ is inserted (or perhaps retained, in the case of persona
 
 **Interpretive limits:** Belelli explicitly leaves open insertion versus retention for personal pronouns. The notation `EU?` is the source's gloss label and must not be silently expanded or replaced without checking the book's abbreviation list. The three tokens show the /n/ pattern in different morphosyntactic environments, but they do not establish an unrestricted rule for all pronouns, prepositions or numerals. Preserve the source's equals signs, hyphens, macrons and locators.
 
+## 13. Printed-page image verification (2026-12-13)
+
+Printed pp.67–68 were visually inspected from the book PDF (PDF pages 87–88). The page images confirm the section heading and the two distinct processes on p.67, the exact displayed form `tö-n=īž=a` for example (17), and examples (18)–(19) on p.68. The visual check confirms the printed page layout and the placement of the examples; the searchable text remains the controlling source for exact small diacritics and transcription characters.
+
+The image check also confirms that the author's sentence explicitly keeps the analysis open between /n/ being inserted and, for personal pronouns, perhaps retained. The three examples are grouped under the qualified description; they are not a blanket hiatus-repair rule.
+
+**Verification status:** printed pp.67–68 image checked; searchable book text checked; independent corpus/audio verification pending; qualified Harsini speaker review pending.
+
 ## 10. Updated exercise readiness
 
 A source-identification exercise can now be designed around these three tokens, asking learners to locate /n/, identify the adjacent morphological material and match each source locator. However, a scored learner-facing exercise and Laki-language explanatory prose remain blocked pending qualified Harsini speaker review. Do not invent additional paradigms or generalize the rule beyond Belelli's wording.
