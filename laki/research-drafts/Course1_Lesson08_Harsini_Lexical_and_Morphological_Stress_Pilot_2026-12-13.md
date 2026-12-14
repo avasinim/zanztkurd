@@ -118,13 +118,13 @@ The relevant printed pages 69–70 of Belelli (2021), §2.6, have now been retri
 
 ### Unstressed morphology and clitics (printed p.70)
 
-The source lists indefinite `-e/-ī(k)), indicative/demonstrative `=a`, cliticized prepositions, bound personal pronouns, enclitic copula, additive `=īš/=īž`, conjunction `=ö`, ezafe `=i`, and compounding `=a` as unstressed. Examples include `žín-ī` ‘a woman’, `dirìs=a makám` ‘I prepare’, `a kás=a` ‘that person’, `mā̀n=a mā́ɫ` ‘they come home’, `sár=mān` ‘our head’, `badbáxt=im` ‘I am miserable’, `dít=īš` ‘the girl, too’, `mìn=ö tö́` ‘me and you’, `àšk=i mirwārī́` ‘pearly tear’, and `dìt=a büčkaɫá` ‘the younger girl’.
+The source lists indefinite `-e/-ī(k)`, indicative/demonstrative `=a`, cliticized prepositions, bound personal pronouns, enclitic copula, additive `=īš/=īž`, conjunction `=ö`, ezafe `=i`, and compounding `=a` as unstressed. Examples include `žín-ī` ‘a woman’, `dirìs=a makám` ‘I prepare’, `a kás=a` ‘that person’, `mā̀n=a mā́ɫ` ‘they come home’, `sár=mān` ‘our head’, `badbáxt=im` ‘I am miserable’, `dít=īš` ‘the girl, too’, `mìn=ö tö́` ‘me and you’, `àšk=i mirwārī́` ‘pearly tear’, and `dìt=a büčkaɫá` ‘the younger girl’.
 
 ### Verbal stress (printed p.70)
 
 - Infinitive: final stress, `kirdín` ‘to do’.
 - Indicative `ma-` is normally unstressed. Stress falls on a syllabic personal ending or on the root when the agreement ending is non-syllabic: `magīrdī́` ‘he/she/it turns’; `makirdím` ‘I was doing’; `maxwám` ‘I eat’; `makírd` ‘he/she/it was doing’.
-- Negative `ni-` usually attracts primary stress: `ním akirdīm` is not the source form; preserve the source's continuous form `ním akirdīm` only if verified. The source extraction prints `ním akirdìm` inconsistently across copies; therefore use the unambiguous generalization only until the accent/spacing is visually checked. **Do not teach a normalized spelling of this token yet.**
+- Negative `ni-` usually attracts primary stress. Belelli gives a negative Imperfect example meaning ‘I wasn’t doing’, but searchable text copies disagree in the precise accent placement and line segmentation. The token is omitted from the example list until the printed page image is checked. **Do not normalize or teach a stress-marked form from text extraction alone.**
 - Subjunctive `bi-` is usually unstressed: `bikám` ‘I would do’; `bixwē` ‘he/she/it would eat’.
 - Negative `na-` does not appear to attract stress in subjunctive forms; in Imperatives, both `bi-` and `na-` may be stressed: `bíka!` ‘do!’; `náka!` ‘don’t do!’.
 - Preterite stress normally falls on the stem: `kírdin` ‘they did’.
