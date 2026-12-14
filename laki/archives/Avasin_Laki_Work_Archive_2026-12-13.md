@@ -518,3 +518,12 @@ Added `laki/research-drafts/Avasin_Laki_Audio_Transcription_Annotation_Standard_
 The standard explicitly prohibits inferring phonemic vowel length from sung duration, deriving a dialect label from a filename or performer name alone, and treating one artistic token as a dialect-wide rule. It records the first MP3 as metadata-only: no verified transcript, IPA, lexical token, variety attribution or linguistic rule is asserted. The binary and private path remain outside the public repository.
 
 Registered the standard in `laki/curriculum-status.json`. This is a research-process improvement only; it does not constitute audio transcription, lesson completion, learner-facing publication, or authorization to merge or publish the branch.
+
+
+## 35. Next-gate contradiction correction (2026-12-13)
+
+A cross-check of `laki/curriculum-status.json` found that the top-level `nextGate` still said speaker review remained required, despite the newer audio-evidence policy and the user's explicit statement that no speaker is available and that songs/recitations can be supplied. This was an inconsistent legacy instruction.
+
+Updated `nextGate` to prioritize the user-supplied recording workflow: active-session file access, timestamped segmentation, verbatim hearing with uncertainty retained, and separate IPA/morphological/translation layers. Speaker recruitment is explicitly not required. The Bamberg Harsini corpus is now optional, variety-specific corroboration—not a prerequisite—and may only be used after access, checksum and permission checks. The gate preserves the distinction between performance-register audio evidence, learner-facing Laki prose, and original lesson-sequence recovery.
+
+No new audio token was transcribed in this correction. The first supplied MP3 remains unverified at the linguistic level because its bytes were not available in the active runtime for listening/segmentation. No public audio or transcript was uploaded; no learner-facing lesson was published; `main` and PR merge state were not changed.
