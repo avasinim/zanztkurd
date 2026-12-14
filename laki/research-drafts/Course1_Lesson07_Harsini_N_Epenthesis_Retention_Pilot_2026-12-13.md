@@ -45,7 +45,7 @@ The learner-facing check, once evidence is complete, should test whether learner
 - locate /n/ in the source-attested form;
 - explain why the pattern is conditioned rather than universal.
 
-No answer key is supplied at this stage because the exact source examples have not yet been transcribed into this file.
+The original no-answer-key note is superseded by the source-grounded teacher tasks and keys in §12. These remain teacher-facing and require qualified Harsini speaker review.
 
 ## 6. 45-minute lesson plan (teacher-facing)
 
