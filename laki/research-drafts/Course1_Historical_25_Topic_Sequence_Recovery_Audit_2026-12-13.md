@@ -91,3 +91,24 @@ The phonology addendum v0.2 is a lesson-design note about reconciling the separa
 - **Do not conflate:** appendix numbers 77–84, Course 1 lesson numbers 1–25, Course 2 appendix numbers 85–160, or current pilot numbers 01–09.
 
 This finding refines, but does not reverse, the partial-recovery decision in sections 1–6.
+
+
+## 8. Earlier Library versions v1.0 and Appendix v0.1 — direct inspection
+
+The Library contains `Avasin_Laki_Research_Archive_v1.0.docx` (3 pages) and `Avasin_Laki_Research_Appendix_v0.1.docx` (4 pages). Both were read in full.
+
+### Research Archive v1.0 (26 November 2026)
+
+Section 4 explicitly proposes two courses. Course 1 is titled `ڕێنووسی و فۆنۆلۆژیی لەکی` and its broad topics are: phonetics/phonology distinction; sound system; vowels and consonants; syllables and clusters; stress; sound–writing relation; and the Avasin orthographic proposal. This is a thematic outline, not 25 numbered lessons. The archive's appendices register covers 77–160 in topic ranges, and explicitly says full appendix texts were not collated into this file.
+
+### Research Appendix v0.1 (25 November 2026)
+
+Section 5 records `CUR-LAK-001` as the preliminary Course 1 plan, titled `ڕێنووسی سەرەتاییی لەکی`. It explicitly warns that the lesson numbers and titles still require source verification. It gives no numbered 25-lesson list. Its source policy requires each Laki example to carry variety, source, page/corpus locator and transcription method; it keeps Harsin and Kuhdasht separate and treats Avasin spelling as a pedagogical proposal, not a general Laki standard.
+
+### Research Log v0.3 (25 November 2026)
+
+Section 6 preserves the early Lesson 1 plan in more detail: title “Language, dialect and research method”; learning aim to distinguish language, dialect and research-data location; four parts (general linguistic concepts; Harsini/Harsin based on Belelli 2021; Harsin vs Kuhdasht based on separate regional studies; data recording/corpus/transcription/sound files); one source-location exercise; and an assessment limited to material actually taught. This is the strongest recovered early Lesson 1 plan so far, but remains a plan rather than a full learner-facing lesson.
+
+### Consolidated historical finding
+
+There are now two securely recoverable Course 1 naming formulations from different early records: the broad course title in Archive v1.0 (`ڕێنووسی و فۆنۆلۆژیی لەکی`) and the preliminary course plan in Appendix v0.1 (`ڕێنووسی سەرەتاییی لەکی`). Preserve them as dated variants, not silently harmonized titles. The 25-lesson numbered sequence remains unrecovered. No evidence currently maps the current Harsini pilots 01–09 onto the historical lesson numbers.
