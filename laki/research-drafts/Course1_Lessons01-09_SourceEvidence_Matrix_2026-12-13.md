@@ -41,7 +41,6 @@ Status: **Complete** = explicitly checked; **Partial** = only specified pages or
 ## Outstanding gates before learner-facing publication
 
 - [ ] Retrieve and inspect printed pp.67–68 as page images for Lessons 07 and 09.
-- [ ] Inspect printed p.67 image for Lesson 06 if the exact page-level visual audit is required; retain searchable PDF transcription where IPA glyphs remain ambiguous.
 - [ ] Obtain the original seven-text Harsini corpus transcription and audio, then independently verify every cited corpus locator used in Lessons 05–09 and any selected lexical item in Lessons 01–04.
 - [ ] Arrange qualified Harsini speaker review of every pronunciation, source transcription, gloss, morphological segmentation and teacher answer key.
 - [ ] Decide whether the website should teach Harsini as a named variety or provide a separately evidenced dialect-neutral introduction.
@@ -57,3 +56,15 @@ Status: **Complete** = explicitly checked; **Partial** = only specified pages or
 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. https://doi.org/10.20378/irb-51703. Official repository: https://unora.unior.it/handle/11574/204065.
 - Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami, and Omid Varzandeh. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2):295–314. https://doi.org/10.22099/jill.2021.39390.1229. Used only as a separate Kuhdasht comparison, not as evidence for Harsini.
+
+
+## Follow-up page-image audit — printed pp.67–68 (2026-12-13)
+
+A fresh visual inspection of the PDF page images confirms the existing Lesson 07 and Lesson 09 page-image statuses:
+
+- **Lesson 09, p.67, example (14):** `bi-ka-t=ā!` and its gloss `SBJV-do.PRS.IMP.2SG-EU?=PART` are visible. Belelli attributes the example to Fattah (2000:460). The paragraph explicitly leaves open whether the /t/ is epenthetic or reflects analogy with final /t/ in verbal agreement/copula contexts. Examples (15)–(16) are contextual analogies, not additional tokens of the exact 2SG imperative environment.
+- **Lesson 07, pp.67–68, examples (17)–(19):** all three forms, glosses and corpus locators are visible. The prose states that /n/ is inserted (or perhaps retained with personal pronouns) to break a vowel sequence after suffixation of certain pronouns, prepositions and occasionally numerals. Footnote 99 contrasts Harsini /t/ with /r/ in many Southern Kurdish varieties; this is a source comparison, not a pan-Laki rule.
+- **Lesson 05:** p.68 also contains examples (20)–(23) on short /i/ deletion, consistent with the separate Lesson 05 audit.
+- **Lesson 06:** its coalescence evidence is in §2.5.1, pp.63–66 (examples 1–13). Printed p.67 begins §2.5.2 *Epenthesis*; it is not an outstanding page-image requirement for Lesson 06. Keep its exact IPA caveat and the existing p.63–66 audit.
+
+This inspection confirms page-image evidence only. It does not independently validate corpus audio/transcriptions or replace qualified Harsini speaker review. The corpus/audio and speaker-review columns remain pending.
