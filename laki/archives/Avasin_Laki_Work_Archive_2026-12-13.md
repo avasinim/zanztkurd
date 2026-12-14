@@ -475,3 +475,10 @@ The other reviewed high-risk distinctions remain intact: Lesson 07 retains `tö-
 Created `laki/research-drafts/Course1_Harsini_Speaker_Item_Response_Form_2026-12-13.md`, a reusable print-ready form intended to be copied once per source item. It includes coded reviewer/session metadata, a consent matrix separating participation/audio storage/anonymized quotation/teaching use, verbatim source transcription fields, separate speaker production and interpretation fields, A–E outcome and confidence, recording/timecode traceability only when consented, editorial disposition and completion checks. It explicitly prohibits dialect inference from surname/origin, normalizing source notation, treating one speaker as a universal authority, or recording without consent. It cross-references the nine lesson-specific elicitation prompts and the review protocol.
 
 The form is a blank instrument only. No reviewer has been recruited, no response or consent has been collected, and no recording has been made. No learner-facing Laki prose was created; no lesson release status changed. Work remains on the feature branch; main and merge/publish state remain untouched.
+
+
+## 30. Cross-speaker comparison matrix (2026-12-13)
+
+Created `laki/research-drafts/Course1_Harsini_CrossSpeaker_Comparison_Matrix_2026-12-13.md`. This blank analysis template links the individual response form to item-level comparison across coded speakers. It separates source forms/IPA from speaker productions and interpretations; defines non-numeric A–E comparison rules; provides a detailed per-item speaker table; tracks nine lesson-specific risk areas; records evidence gaps and editorial decisions; and includes release gates and privacy/data-handling safeguards. It explicitly prohibits majority-vote reasoning, treating one speaker as universal authority, mixing Harsini with other Laki varieties, or placing direct identifiers/private audio in the public repository.
+
+No speaker data, consent, recordings or review results were added. This is a blank instrument only. No learner-facing lesson text was drafted or published. Feature branch only; main and merge state untouched.
