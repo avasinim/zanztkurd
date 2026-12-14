@@ -890,7 +890,7 @@
     "laki/research-drafts/Course1_Lesson08_Harsini_Lexical_and_Morphological_Stress_Pilot_2026-12-13.md",
     "laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md"
   ],
-  "nextGate": "Acquire the 1.4 MB official corpus transcript PDF and, if feasible, the 514 MB WAV archive from the Bamberg FD-Repo record; verify the downloaded PDF/ZIP against the listed MD5 values, then check corpus locators and audio examples. If direct download remains blocked, ask the user to upload the transcript PDF or arrange access through fdm@uni-bamberg.de. Speaker review remains required.",
+  "nextGate": "Continue with the user's supplied Laki recordings: establish file access in the active work session; create timestamped segments; transcribe only audible tokens; retain unclear spans; then annotate IPA, morphology and translation in separate layers under the Audio Transcription and Annotation Standard. Do not require the user to recruit or provide a speaker. Treat songs/recitations as performance-register evidence and do not infer a variety from filename or performer name. The Bamberg Harsini corpus transcript/audio may be pursued as optional, variety-specific corroboration if access is available; verify checksums and permissions before use. Do not mark any lesson audio-verified until its relevant tokens are actually checked against audio. Learner-facing Laki prose and original lesson-sequence recovery remain separate publication gates.",
   "archiveSnapshots": [
     {
       "date": "2026-12-13",
