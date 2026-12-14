@@ -446,3 +446,8 @@ Created `laki/research-drafts/Course1_Harsini_Fieldwork_Master_Pack_2026-12-13.m
 ## 25. Harsini corpus and speaker outreach pack (2026-12-13)
 
 Created `laki/research-drafts/Harsini_Corpus_and_Speaker_Outreach_Pack_2026-12-13.md`. It contains two repository email drafts using the previously recorded Bamberg support contacts, a voluntary Harsini speaker recruitment notice, a short direct invitation, first-contact safeguards and an empty contact log. It explicitly states that no message has been sent, no speaker contacted or recruited, no consent obtained, and no corpus files verified. The pack does not invent an author email or promise compensation.
+
+
+## 26. Course 1 Lessons 01–09 evidence status audit (2026-12-13)
+
+Created `laki/research-drafts/Course1_Lessons01-09_Evidence_Status_Audit_2026-12-13.md`. The audit maps all nine Harsini pilots to Belelli (2021) sections/pages and records which book-text/page-image checks are already documented, what each source supports, and what remains unverified. It explicitly separates book evidence, page-image inspection, speaker review, corpus/audio verification and editorial proposals. It preserves critical distinctions for Lessons 01, 02–03, 04–09, including minimal/near-minimal wording, Harsini/Kuhdasht separation, uncertain phonemic status, marginal syllable patterns, non-categorical /i/ deletion, provisional coalescence notation, the two distinct /n/ forms, stress transcription limits, and the secondary Fattah citation for the /t/ imperative. It does not claim speaker review, corpus access, corpus timecodes, Fattah consultation or learner-facing approval.
