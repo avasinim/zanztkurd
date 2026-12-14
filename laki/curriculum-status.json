@@ -988,5 +988,21 @@
       "scope": "Recorded official Bamberg Harsini corpus record, file sizes and manifest checksums; acquisition status explicitly remains pending.",
       "caveat": "No transcript or audio file downloaded, checksum-verified or inspected."
     }
-  ]
+  ],
+  "latestEvidenceAudit": {
+    "date": "2026-12-13",
+    "source": "Belelli 2021, printed pp.67–68, visually inspected PDF page images",
+    "lessons": {
+      "05": "p.68 examples (20)–(23) visually confirmed; no independent corpus/audio validation",
+      "07": "pp.67–68 examples (17)–(19), glosses, locators and footnote 99 visually confirmed; analysis remains insertion-or-retention",
+      "09": "p.67 example (14), gloss, Fattah (2000:460) attribution and alternative epenthesis/analogy explanation visually confirmed"
+    },
+    "correction": "Lesson 06 coalescence evidence is pp.63–66; p.67 begins §2.5.2 Epenthesis and is not a pending image-check for Lesson 06.",
+    "remainingGates": [
+      "Independent corpus transcription/audio validation",
+      "Qualified Harsini speaker review",
+      "Learner-facing Laki prose and educational orthography review"
+    ],
+    "publication": "Not approved; do not add research pilots to lessons/index.json"
+  }
 }
