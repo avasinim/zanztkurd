@@ -190,6 +190,4 @@ These tasks use only the source's printed examples and stress contrasts; they re
 
 ## 15. Printed-page image verification (2026-12-13)
 
-The page images for printed pp.69–70 were inspected directly. They confirm the source's lexical forms `bowá` ‘father’ and `báɫe` ‘yes’; verbal examples `bixwé`, `bíka!`, `náka!`, `nímakirdìm`, and `xaft=ǘ`; and distinctive contrasts `badbaxtī́` vs. `badbáxtī`, `kārī́` vs. `kā́rī`. The previous draft's `bíka!` and its answer key saying the positive imperative stress fell on the prefix were incorrect; they are corrected here. In `bíka!`, stress falls on the final syllable of the verb form; in `náka!`, stress is on the negative prefix. This distinction must be retained in any teaching explanation.
-
-**Image evidence:** Belelli 2021, printed p.69 (lexical and suffixal stress); p.70 (verbal stress and distinctive pairs). Page images retrieved from the full PDF.
+The page images for printed pp.69–70 were inspected directly for layout and context. However, several acute-accent glyphs are too small to distinguish reliably in the rendered images. The searchable full-PDF text is therefore the controlling source for exact stress marks: retain `bowá`, `báɫe`, `bíka!`, `badbaxtī́`, and `kārī́`. The source text states that both `bi-` and `na-` may carry stress in Imperative forms; do not infer a different accent location from the low-resolution image. The earlier attempt to read these accents visually was unreliable and has been withdrawn.
