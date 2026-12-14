@@ -112,3 +112,16 @@ Section 6 preserves the early Lesson 1 plan in more detail: title “Language, d
 ### Consolidated historical finding
 
 There are now two securely recoverable Course 1 naming formulations from different early records: the broad course title in Archive v1.0 (`ڕێنووسی و فۆنۆلۆژیی لەکی`) and the preliminary course plan in Appendix v0.1 (`ڕێنووسی سەرەتاییی لەکی`). Preserve them as dated variants, not silently harmonized titles. The 25-lesson numbered sequence remains unrecovered. No evidence currently maps the current Harsini pilots 01–09 onto the historical lesson numbers.
+
+
+## 9. Direct inventory of the two preserved ZIP packages (2026-12-13)
+
+Materialized and inspected the file lists of both Library ZIPs:
+- `Avasin_Laki_Project_Closeout_Pack_v2_2026-12-04.zip` (349,952 bytes)
+- `Avasin_Laki_Project_Archive_2026-11-28.zip` (237,129 bytes)
+
+The Closeout Pack v2 contains nine documents plus its README: Closeout Audit v2; Closeout Snapshot 2026-11-28; Research Archive v1.3; Research Archive v1.0; Research Appendix v0.1; Research Appendix v1.2; Phonology Addendum v0.2; Research Log v0.3; and Appendices 382–387 Archive v1.6. The 2026-11-28 ZIP contains the snapshot, Research Archive v1.3, Research Appendix v1.2, Phonology Addendum v0.2, Research Log v0.3, Appendices 382–387 Archive v1.6, and README.
+
+Both ZIPs were unpacked for inventory and all included DOCX files were text-extracted for a targeted check. Neither package contains separate Course 1 Lesson 1–25 files or a complete numbered 1–25 lesson-title list. The Snapshot itself confirms that Lessons 1–25 had existed as preparatory research notes and gives only a thematic summary; it does not preserve their individual titles or verbatim texts. The v2 audit also identifies missing appendices 77–381 as a recovery task, not as materials present in the package.
+
+This is a bounded negative finding: it applies to these two ZIP packages and their included documents, not to every prior chat or every possible Library item. The complete historical 1–25 sequence therefore remains unrecovered. Do not reconstruct or number the themes speculatively.
