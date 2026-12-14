@@ -461,3 +461,10 @@ Re-fetched the nine Lesson 01–09 pilot files and the existing evidence audit f
 - Lesson 09: an early evidence note still said the printed p.67 image had not been checked, contradicting the later verification section. The stale note is reconciled: searchable pp.67–68 text checked; printed p.67 image checked; `bi-ka-t=ā!` remains a secondary citation via Belelli to Fattah (2000:460), not an independently corpus-verified token.
 
 The Lesson 07 distinction remains unchanged: `tön=īž=a` in §3.3.1 and `tö-n=īž=a` in §2.5.2 are retained in their respective source contexts. No learner-facing Laki text was created. No speaker review or independent corpus/audio verification was performed. Changes are confined to the active feature branch; main and PR merge/publish state were not changed.
+
+
+## 28. Cross-sheet source-notation consistency — Lessons 04–06 (2026-12-13)
+
+Re-fetched the three detailed speaker elicitation sheets, master fieldwork pack, review protocol and nine-lesson evidence audit. A focused comparison found one source-notation omission in the Lessons 04–06 worksheet: the focused row for reconstructed form `*na-wīn-ītin?` had dropped the source's question mark, although the full pattern-map row retained it and the worksheet instructions explicitly require preserving question marks. The focused row has now been corrected to `*na-wīn-ītin?`.
+
+The other reviewed high-risk distinctions remain intact: Lesson 07 retains `tö-n=īž=a` and `tön=īž=a` in their respective source contexts; Lesson 08 retains searchable-text stress forms including `nímakirdìm`, `bixwé`, and `xaft=ǘ`; Lesson 09 keeps `bi-ka-t=ā!` as a secondary citation via Belelli to Fattah (2000:460). The three sheets remain blank; no speaker responses or consent records exist. No learner-facing Laki prose was created and no release status was advanced.
