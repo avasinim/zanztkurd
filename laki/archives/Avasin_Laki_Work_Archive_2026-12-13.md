@@ -426,3 +426,8 @@ Created `laki/research-drafts/Course1_Harsini_Speaker_Review_Protocol_2026-12-13
 ## 21. Itemized Harsini speaker elicitation sheet — Lessons 01–03 (2026-12-13)
 
 Created `laki/research-drafts/Course1_Lessons01-03_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md`. The worksheet itemizes the six selected Lesson 01 vowel contrasts and two additional source contrasts, notes the additional `sī` source entry, provides a blank nine-vowel elicitation table for Lesson 02, and separates Lesson 03's 24 consonants, two semivowels, three marginal phonemes and three uncertain-status consonants. It also gives contextual pronunciation prompts and a per-item response log. It contains no fabricated speaker responses and does not claim that a speaker has been contacted or that corpus audio has been checked.
+
+
+## 22. Itemized Harsini speaker elicitation sheet — Lessons 04–06 (2026-12-13)
+
+Created `laki/research-drafts/Course1_Lessons04-06_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md`. The worksheet captures all six basic syllable patterns and four marginal semivowel-related patterns from Lesson 04, the four complete short-/i/-deletion examples and contextual prompts from Lesson 05, and the source example map (1)–(13) for vowel coalescence from Lesson 06. It explicitly preserves source notation, reconstructed-form asterisks, optional segments, phonetic brackets, question marks, and the distinction between source forms and spontaneous speaker forms. It contains no speaker responses; no speaker has been recruited or contacted and corpus audio remains unverified.
