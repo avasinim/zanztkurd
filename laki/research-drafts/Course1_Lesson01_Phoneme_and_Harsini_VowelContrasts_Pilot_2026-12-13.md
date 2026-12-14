@@ -87,7 +87,7 @@ Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami, and Omid Varzande
 
 The six examples selected above were rechecked against Belelli (2021), §2.2.2, printed p.58 (PDF p.79 in an accessible copy). They are valid examples from the author's Harsini contrast set, but are only a teaching selection, not the complete set. The source also gives `kü` ‘mountain’ : `ku` ‘where?’ for /ü/ : /u/, and `kī` ‘who?’ : `kü` ‘mountain’ for /ī/ : /ü/. It also lists `sī` ‘thirty’ (also ‘black’) alongside `si` ‘three’. These have not yet been added to the learner exercise set.
 
-The source calls the examples “minimal or near-minimal pairs.” Keep this wording. The page text was rechecked, but screenshot-level visual verification, corpus cross-check, and qualified speaker review remain outstanding. The book's transcription notes describe its transcription as provisional; do not convert the scientific forms directly into Avasin spelling.
+The source calls the examples “minimal or near-minimal pairs.” Keep this wording. Printed p.58 was checked against a retrieved page image for the selected contrast examples. Corpus cross-check and qualified speaker review remain outstanding. The book's transcription notes describe its transcription as provisional; do not convert the scientific forms directly into Avasin spelling.
 
 ## 10. Core concept sequence for the instructor
 
