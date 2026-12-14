@@ -869,7 +869,13 @@
     "Lesson 02 Table 5 and printed pp.54–57 image-checked: nine core Harsini vowels, two marginal loanword sounds, and source qualifications confirmed.",
     "Lesson 03 Table 4 and printed pp.39–40 image-checked: 24 consonant list, two semivowels, three marginal items, and uncertain phonemic status of /ŋ, ɫ, ř/ confirmed. Detailed allophone pages pp.41–50 remain unreviewed.",
     "Lesson 04 Table 6 and printed pp.60–62 image-checked. Marginal semivowel-related examples added: deyšt ‘outside’ CVCCC, pyā ‘man’ CCV, xwor ‘down’ CCVC, gwirg ‘wolf’ CCVCC.",
-    "Lesson 03 detailed consonant section pp.41–50 page-image audited. Pilot now maps each page and preserves the uncertain status of /ŋ, ɫ, ř/, marginal /ʔ, ġ, ʕ/, conditioned /b/ lenition, =īš/=īž alternation, and qualified Harsini-vs-other-variety comparison."
+    "Lesson 03 detailed consonant section pp.41–50 page-image audited. Pilot now maps each page and preserves the uncertain status of /ŋ, ɫ, ř/, marginal /ʔ, ġ, ʕ/, conditioned /b/ lenition, =īš/=īž alternation, and qualified Harsini-vs-other-variety comparison.",
+    "Created Course1_Lessons01-09_SourceEvidence_Matrix_2026-12-13.md. Separates book-text, page-image, independent corpus/audio, and qualified speaker verification for each pilot.",
+    "Reconciled Lesson 01 outdated screenshot-pending note: selected contrasts on printed p.58 were page-image checked; corpus and speaker checks remain pending.",
+    "Reconciled Lesson 04 review gate: Table 6 and printed pp.60–62 page-image check is complete.",
+    "Reconciled Lesson 07: source examples and teacher tasks in §§9–12 supersede the initial no-examples gate; book text checked, but page-image, corpus/audio and speaker checks remain pending.",
+    "Lesson 09: searchable source text pp.67–68 checked; page images pending. bi-ka-t=ā! remains attributed to Fattah (2000:460) as cited by Belelli, not independently corpus-verified.",
+    "Course 1 matrix status: Lesson 06 page-image check partial (pp.63–66 recorded; p.67 not recorded); Lesson 08 images contextual only due small ambiguous acute accents; independent corpus/audio and Harsini speaker review pending across all nine pilots."
   ],
   "migratedResearchDrafts": [
     "laki/research-drafts/Course2_Harsini_Corpus_WordOrder_Access_Audit_2026-12-13.md",
@@ -877,7 +883,7 @@
     "laki/research-drafts/Course1_Lesson08_Harsini_Lexical_and_Morphological_Stress_Pilot_2026-12-13.md",
     "laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md"
   ],
-  "nextGate": "Next: assemble and validate the Course 1 Lessons 01–09 source-evidence matrix, then arrange qualified Harsini speaker review of the source transcriptions, examples, IPA and teacher answer keys. Learner-facing Laki prose and publication remain blocked until speaker review; do not add research pilots to lessons/index.json.",
+  "nextGate": "Next: inspect printed pp.67–68 page images for Lessons 07 and 09 and p.67 for Lesson 06; then seek access to the original seven-text Harsini corpus and audio for independent locator checks. Arrange qualified Harsini speaker review before drafting learner-facing Laki prose. Keep all nine research pilots out of lessons/index.json until approval.",
   "archiveSnapshots": [
     {
       "date": "2026-12-13",
@@ -942,6 +948,14 @@
       "commit": "9e5775cfb6a9e85861cefe2b2019338144657094",
       "scope": "Recorded completion of Lesson 03 printed pp.41–50 image audit and its evidence map.",
       "caveat": "Speaker review, corpus/audio validation and learner-facing Laki prose remain pending."
+    },
+    {
+      "date": "2026-12-13",
+      "path": "laki/archives/Avasin_Laki_Work_Archive_2026-12-13.md",
+      "status": "updated-and-verified",
+      "commit": "d81d1d718e2425108d247272d0b33d8204beb64b",
+      "scope": "Recorded Course 1 Lessons 01–09 evidence matrix and reconciled contradictory/superseded notes in Lessons 01, 04, 07 and 09.",
+      "caveat": "No independent corpus/audio or qualified Harsini speaker review completed; learner-facing Laki prose and publication remain blocked."
     }
   ]
 }
