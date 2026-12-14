@@ -100,7 +100,7 @@ Timing is provisional and must be adjusted after a learner-level pilot.
 
 ## 10. Review gates
 
-- [ ] Check §2.5.3 and printed p.68 against a reliable page image.
+- [x] Check §2.5.3 and printed p.68 against the retrieved page image; exact source forms and glosses cross-checked against searchable PDF text.
 - [ ] Obtain qualified Harsini speaker review of the four examples and the optionality represented by `(i)`.
 - [ ] Check the corpus text lines [1:120], [6:168], [2:24], [2:76] against the original transcription PDF when accessible.
 - [ ] Record any difference between source transcription, actual speaker realization and proposed educational spelling as separate fields.
