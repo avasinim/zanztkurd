@@ -28,7 +28,7 @@ Belelli (§2.5.2, pp.67–68) describes /n/ as inserted, or possibly retained in
 
 ### A2. Cross-reference on the pronoun
 
-In §3.3.1, p.94, Belelli notes that 1SG and 2SG independent pronouns may have optional final /n/, most often absent except before another morphological element. The example is printed as tö n=īž=a there (without a hyphen in the source form tön=īž=a), whereas example (17) in §2.5.2 is printed tö-n=īž=a. Keep both source spellings in their respective contexts; do not normalize them.
+In §3.3.1, p.94, Belelli notes that 1SG and 2SG independent pronouns may have optional final /n/, most often absent except before another morphological element. The example is printed as tön=īž=a there (without a hyphen), whereas example (17) in §2.5.2 is printed tö-n=īž=a. Keep both source spellings in their respective contexts; do not normalize them.
 
 ### A3. Speaker prompts
 
