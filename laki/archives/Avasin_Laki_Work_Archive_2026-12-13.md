@@ -372,3 +372,6 @@ Updated laki/research-drafts/Course1_Lessons01-09_SourceEvidence_Matrix_2026-12-
 
 Independent corpus/audio verification and qualified Harsini speaker review remain pending across all nine pilots. Learner-facing Laki prose and publication remain blocked. No pilot was added to lessons/index.json; main, production data and PR merge remain untouched.
 
+
+
+**Matrix row correction:** The Lesson 09 row was subsequently corrected in commit `17f0d25dba0b57dfd103a123a4fd977d16d873e4` to mark the printed p.67 image check complete. The Lesson 09 page image verifies the source's presentation but does not convert the Fattah-cited example into an independently corpus-attested token.
