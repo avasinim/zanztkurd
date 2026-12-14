@@ -1102,5 +1102,19 @@
       "first-contact checklist and empty contact log"
     ],
     "note": "No author email guessed; no compensation promised; corpus not downloaded or verified; no fieldwork or consent."
+  },
+  "course1EvidenceStatusAudit": {
+    "file": "laki/research-drafts/Course1_Lessons01-09_Evidence_Status_Audit_2026-12-13.md",
+    "status": "created; internal source-evidence register; no speaker or corpus audio verification",
+    "commit": "3a2ea2be40808ab6850cb06ba8148da3655e25ec",
+    "scope": "Lessons 01–09",
+    "records": [
+      "book/page evidence checked",
+      "source-supported claims",
+      "speaker review outstanding",
+      "corpus/audio verification outstanding",
+      "cross-sheet consistency controls",
+      "next verification sequence"
+    ]
   }
 }
