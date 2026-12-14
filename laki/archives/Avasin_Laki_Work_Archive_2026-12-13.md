@@ -375,3 +375,16 @@ Independent corpus/audio verification and qualified Harsini speaker review remai
 
 
 **Matrix row correction:** The Lesson 09 row was subsequently corrected in commit `17f0d25dba0b57dfd103a123a4fd977d16d873e4` to mark the printed p.67 image check complete. The Lesson 09 page image verifies the source's presentation but does not convert the Fattah-cited example into an independently corpus-attested token.
+
+
+## 19. Official Harsini corpus access route identified (2026-12-13)
+
+The University of Bamberg FD-Repo record for “The Laki variety of Harsin” was reopened and its file manifest inspected: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69 (DOI 10.48564/unibafd-53x0k-zxv69). It explicitly lists:
+- laki-harsin_all-texts.pdf — 1.4 MB, transcription PDF; listed MD5 c24f6468370b2204cfe4fd5a48f1722b.
+- laki-harsin_audio-files.zip — 514.0 MB, WAV audio archive; listed MD5 04e40f0909c669c787340b944cc41f5c.
+- laki-harsin_corpus-overview.pdf — 132.2 kB; listed MD5 509d35231cc04a212007f17972550160.
+
+The record describes a selection of seven Harsini texts recorded in Harsin in January–February 2014. This corrects the earlier operational note that the files could not be located: the official repository manifest and download controls are present. However, the PDF and audio ZIP have **not** yet been successfully downloaded into the project workspace or independently inspected in this work session. Therefore no corpus locator, transcription or audio has been marked verified. The direct repository file download endpoint was not retrievable through the current tools; the official record page remains the reliable acquisition route. Do not claim MD5 verification.
+
+The newer University of Bamberg data hub also lists the Laki resource under replacement DOI 10.48564/unibafd-5ny05-56352; preserve the legacy record DOI above as the currently inspected file-manifest reference until the new record is successfully resolved.
+
