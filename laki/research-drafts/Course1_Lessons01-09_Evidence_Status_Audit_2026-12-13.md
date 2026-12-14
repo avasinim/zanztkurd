@@ -1,14 +1,14 @@
 # Course 1, Lessons 01–09 — Evidence Status Audit
 
 **Audit date:** 2026-12-13  
-**Status:** Internal research audit; not a speaker review and not a publication approval.  
+**Status:** Internal research audit; not a speaker review and not a publication approval. Speaker review is optional corroboration, not a blanket prerequisite for continuing research.  
 **Scope:** Nine Harsini teacher-facing pilot scaffolds, the three speaker elicitation sheets and the Harsini review protocol.
 
 ## 1. Evidence categories used
 
 - **Book text checked:** The relevant claim/example is located in Belelli (2021) and reconciled with searchable text and/or printed-page image as noted below.
 - **Page image checked:** A page image was inspected to check layout, tables, example numbering or printed notation. This does not constitute audio verification.
-- **Speaker review:** Independent judgement from a self-identified Harsini speaker. None has been obtained.
+- **Speaker review:** Independent judgement from a self-identified Harsini speaker. None has been obtained; it may add useful corroboration where available, but is not a prerequisite for analyzing user-supplied recordings.
 - **Corpus/audio verification:** The relevant token is matched to a corpus text/audio file and checked with a lawful recording/timecode. None has been completed in this workstream.
 - **Editorial/teaching proposal:** A proposed explanation or Avasin educational spelling. It must not be presented as a source fact or universal Laki norm.
 
@@ -56,9 +56,9 @@ This audit is a consistency register, not a substitute for re-reading the comple
 1. Obtain repository confirmation and lawful current file access for the Bamberg corpus; preserve the repository's licence and citation requirements.
 2. Verify file identity and published checksums before using downloaded files.
 3. Map each corpus text to its corresponding audio using repository identifiers; log token timecodes only where a match is actually found.
-4. Recruit a self-identified Harsini speaker and obtain separate consent for participation, audio recording and anonymized quotation.
-5. Complete item-level review records for all examples; use C/D/E where uncertainty, disagreement or non-applicability applies.
-6. Seek a second independent Harsini reviewer for disputed or variable items.
+4. Process user-supplied songs, recitations or narration under the audio protocol: verify file access, segment with timestamps, record only audible forms, retain uncertainty, and keep source transcription, IPA, morphology, gloss and translation in separate layers. Mark performance effects and do not infer dialect from filename or artist name.
+5. Complete item-level evidence records; use uncertainty/disagreement/non-applicability labels where appropriate. A self-identified Harsini reviewer may be invited for additional corroboration if available, with separate consent for each use; do not make recruitment a prerequisite.
+6. Seek a second independent Harsini reviewer only for disputed or variable items where such review is feasible; otherwise preserve the unresolved status explicitly.
 7. Have a second researcher/editor check the final analysis before drafting learner-facing Laki prose.
 
 ## 6. Source
@@ -66,3 +66,8 @@ This audit is a consistency register, not a substitute for re-reading the comple
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703.
 
 The separate Kuhdasht study by Geravand et al. (2021) is relevant only for a separately labelled dialect comparison and is not evidence that resolves Harsini questions.
+
+
+## 6. Gate clarification (2026-12-13)
+
+The absence of a recruited speaker is a documented limitation, not a stop condition. The user can supply Laki songs, recitations, declamations or narration for cautious, timestamped analysis. These genres do not substitute for spontaneous conversation and cannot by themselves establish a variety-wide rule. Speaker review remains optional corroboration; it is not required before processing supplied audio. The first supplied MP3 is still metadata-only until its audio bytes are available for actual listening and segmentation.
