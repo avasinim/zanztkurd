@@ -28,7 +28,7 @@ This was true of the initial pilot, but is superseded by §9 (verified source ex
 
 ## 4. Evidence gate before exercises
 
-The following must be transcribed directly from Belelli's printed pages 67–68 before a learner exercise can be authored:
+The following remain required before learner-facing exercises can be approved (the source forms have since been transcribed from the searchable book text in §9):
 - each exact underlying sequence and surface form;
 - the identity of the attached pronoun, preposition, or numeral;
 - the corpus/text locator and page reference, if supplied;
