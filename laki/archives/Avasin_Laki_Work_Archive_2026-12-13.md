@@ -232,3 +232,32 @@ A classification task now distinguishes the 2SG Imperative example `bi-ka-t=ā!`
 All three research-draft files were updated and fetched back for verification. The curriculum manifest and this archive are to be updated in the same continuation pass. These are source-based teacher exercises, not learner-facing Laki prose. No audio or independent corpus recording has been checked; no draft has been published or added to the live lesson index.
 
 **Source:** Belelli 2021, §2.5.2 pp.67–68; §2.6 pp.69–70; §3.3.1 p.94; abbreviation table p.xiv. Searchable PDF: https://www.kurdipedia.org/files/books/2024/607287.PDF.
+
+
+## 12. Continuation addendum — page-level work on Lessons 05–08 (2026-12-13)
+
+### Lesson 05 — short central /i/ deletion
+
+The full searchable PDF text confirms §2.5.3, printed p.68, examples (20)–(23). The complete example (21) includes `tö hawās=(i)t=a` [`haˈwɑːsta`] followed by `darpeykar-il-a bu`; the earlier summary table had abbreviated the sentence. The four complete examples, glosses, phonetic transcriptions and locators are now recorded in the Lesson 05 file. Teacher-copy tasks test the optional vowel notation, the unstressed interconsonantal environment, and the need to preserve the full example context. The source says the short central /i/ is usually deleted, not invariably deleted.
+
+### Lesson 06 — conditioned vowel coarticulation/coalescence
+
+The full searchable PDF text confirms §2.5.1, printed pp.63–67, examples (1)–(13). A page-level map now connects each of the summarized environments to source examples, including:
+- V (except /ī/) + /ī/ → /Vy/;
+- /ī/ + /ī/ → /ī/, with possible extra-long realization;
+- /a/ + /e/ → /e/ and /a/ + /a/ → /a/;
+- /a/ + /y/ → /ey/;
+- /a, i/ + /w(i)/ → /öw/ and /a/ + /w(u)/ → /ow/ in specified prefix/stem environments;
+- /a/ + /wī/ → /öü/ in the specified prefix/stem environment.
+
+Examples, reconstructed-form asterisks, phonetic brackets and the source's question mark in example (13) are retained. Teacher-copy exercises match pattern to example, distinguish reconstructed from phonetic notation and prevent use of the table as an orthographic conversion chart.
+
+### Correction to Lesson 08 stress token
+
+A final line-level check of printed p.70 corrects the negative Imperfect example to `nímakirdìm` ‘I wasn’t doing’ (not `nīmakirdìm`). The source's stress mark is on the initial `í`; retain the continuous source token. The same page confirms `bixwé` and `xaft=ǘ`.
+
+### Repository state and limitations
+
+Lesson 05 and Lesson 06 were updated with page-level example maps and source-grounded teacher tasks. Lesson 08 was corrected to the exact negative Imperfect token. All drafts remain teacher-facing and are not learner-ready Laki prose. The book's searchable text has been checked; the separate corpus PDF/audio and speaker pronunciation have not been independently checked.
+
+**Source:** Belelli 2021, §2.5.1 pp.63–67; §2.5.3 p.68; §2.6 p.70. Searchable PDF: https://www.kurdipedia.org/files/books/2024/607287.PDF.
