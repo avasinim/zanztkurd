@@ -482,3 +482,10 @@ The form is a blank instrument only. No reviewer has been recruited, no response
 Created `laki/research-drafts/Course1_Harsini_CrossSpeaker_Comparison_Matrix_2026-12-13.md`. This blank analysis template links the individual response form to item-level comparison across coded speakers. It separates source forms/IPA from speaker productions and interpretations; defines non-numeric A–E comparison rules; provides a detailed per-item speaker table; tracks nine lesson-specific risk areas; records evidence gaps and editorial decisions; and includes release gates and privacy/data-handling safeguards. It explicitly prohibits majority-vote reasoning, treating one speaker as universal authority, mixing Harsini with other Laki varieties, or placing direct identifiers/private audio in the public repository.
 
 No speaker data, consent, recordings or review results were added. This is a blank instrument only. No learner-facing lesson text was drafted or published. Feature branch only; main and merge state untouched.
+
+
+## 31. Fieldwork consent-scope consistency audit (2026-12-13)
+
+A cross-document audit compared the master pack, speaker review protocol, individual response form, three lesson elicitation sheets and cross-speaker matrix. It found that the response form separated five permission scopes (participation, audio recording, secure coded-audio storage, anonymized research-note quotation and anonymized teaching use), while the protocol and master intake/session instructions did not yet enumerate all five consistently. Updated the protocol and master pack to match the response form. The revised wording makes clear that permission for one purpose does not imply permission for another, and that direct contact details, if genuinely required, stay separately stored with restricted access.
+
+This is a documentation consistency correction, not evidence that consent has been obtained. No reviewer has been recruited or contacted; no consent, response or recording exists. The forms remain blank. No learner-facing lesson text was drafted or published.
