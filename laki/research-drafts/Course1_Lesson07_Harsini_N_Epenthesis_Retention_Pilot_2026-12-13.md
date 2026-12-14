@@ -89,3 +89,32 @@ Belelli states that /n/ is inserted (or perhaps retained, in the case of persona
 A source-identification exercise can now be designed around these three tokens, asking learners to locate /n/, identify the adjacent morphological material and match each source locator. However, a scored learner-facing exercise and Laki-language explanatory prose remain blocked pending qualified Harsini speaker review. Do not invent additional paradigms or generalize the rule beyond Belelli's wording.
 
 **Source:** Belelli 2021, §2.5.2, printed pp.67–68, examples (17)–(19).
+
+
+## 11. Gloss clarification and source cross-reference (verified 2026-12-13)
+
+The book's abbreviation table (printed p.xiv) defines `EU` as **euphonic**; the question mark in `EU?` marks the author's uncertainty about that analysis. It is not an unknown abbreviation. In §3.3.1, printed p.94, Belelli separately explains that the 1SG and 2SG independent pronouns may have an optional final /n/, most often absent except before another morphological element (including the enclitic copula, additive particle or conjunction). The example there is `tön=īž=a` (without a hyphen), corresponding to the earlier example (17) `tö-n=īž=a` in the epenthesis discussion. Keep both source spellings in their respective contexts; do not normalize them into one form.
+
+This cross-reference refines the earlier description: example (17) can be understood in relation to optional final /n/ on the 2SG pronoun, while examples (18) and (19) illustrate the source's broader statement about /n/ with a preposition and a numeral. The author still leaves the exact analysis qualified.
+
+## 12. Source-grounded formative tasks (teacher key included)
+
+These are research exercises using Belelli's scientific transcription, not learner-facing Laki prose.
+
+**Task A — identify the host category.** Match each form to the category immediately associated with /n/ in the author's discussion:
+
+1. `tö-n=īž=a`
+2. `va-n=ī`
+3. `si-n=īš`
+
+**Teacher key:** 1 = 2SG independent pronoun; 2 = preposition; 3 = numeral. The labels identify the categories in the examples, not a universal rule.
+
+**Task B — interpret the notation.** What does `EU?` stand for in the gloss?
+
+**Teacher key:** `EU` = euphonic; `?` signals that the analysis is uncertain/qualified.
+
+**Task C — state the evidence limit.** Does this passage prove that /n/ must occur between every pair of vowels?
+
+**Teacher key:** No. Belelli restricts the description to certain personal pronouns, prepositions and occasionally numerals; the pronoun case may involve retention/optional final /n/ rather than straightforward insertion.
+
+**Source locations:** Belelli 2021 §2.5.2, pp.67–68, examples (17)–(19); §3.3.1, p.94, example (93); abbreviation table, p.xiv.
