@@ -1033,6 +1033,8 @@
     "recordDescription": "Seven Harsini texts recorded in Harsin in 2014.",
     "sessionOutcome": "Transcription PDF download attempt failed; no local files, no independent checksums, and no audio inspection.",
     "nextAction": "Try current DOI in a browser session or request access/help from fdm@uni-bamberg.de; no email sent.",
-    "status": "metadata-confirmed; corpus-content-unverified"
+    "status": "metadata-confirmed; corpus-content-unverified",
+    "contactDraft": "laki/research-drafts/Bamberg_Harsini_Corpus_Access_Request_Draft_2026-12-13.md",
+    "contactStatus": "draft-created; not sent"
   }
 }
