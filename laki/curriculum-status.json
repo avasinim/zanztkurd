@@ -913,6 +913,14 @@
       "commit": "76d73cbcffa055f8907a9af7a8205b8ea8122160",
       "scope": "Recorded printed-page image review and reconciliation of ambiguous IPA/stress glyphs against the searchable full PDF; corrected Lesson 06 IPA and withdrew unreliable visual accent interpretations in Lesson 08.",
       "caveat": "Images checked; searchable PDF text controls ambiguous glyphs. Qualified Harsini speaker review remains pending; drafts are teacher-facing."
+    },
+    {
+      "date": "2026-12-13",
+      "path": "laki/archives/Avasin_Laki_Work_Archive_2026-12-13.md",
+      "status": "updated-and-verified",
+      "commit": "6fcd2cd1847b7a7984e16f78ffcae7b58a556734",
+      "scope": "Recorded completion of printed-page image check gates for Lesson 05 p.68 and Lesson 06 pp.63–66, including exact checklist commits.",
+      "caveat": "Speaker review, independent corpus cross-check and learner-facing Laki prose remain pending."
     }
   ]
 }
