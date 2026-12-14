@@ -879,7 +879,8 @@
     "Printed pp.66–68 image audit completed: Lesson 06 final vowel-coalescence examples (9)–(13) checked on p.66; p.67 starts §2.5.2 Epenthesis, so Lesson 06 image coverage is pp.63–66.",
     "Lesson 07 printed pp.67–68 page images checked; examples (17)–(19) and insertion-vs-retention qualification visually confirmed. Corpus/audio and Harsini speaker review pending.",
     "Lesson 09 printed p.67 page image checked; example (14), gloss, Fattah (2000:460) secondary attribution and alternative analogy explanation visually confirmed. It is not independently corpus-verified.",
-    "Course 1 evidence matrix updated at commit 93c89dd52d54ea9ac59a1dc6b19673b2cdf0edfd; page-image checks for Lessons 06, 07 and 09 reconciled."
+    "Course 1 evidence matrix updated at commit 93c89dd52d54ea9ac59a1dc6b19673b2cdf0edfd; page-image checks for Lessons 06, 07 and 09 reconciled.",
+    "Lesson 09 evidence matrix row corrected in commit 17f0d25dba0b57dfd103a123a4fd977d16d873e4: printed p.67 image check complete; secondary Fattah attribution remains distinct from corpus verification."
   ],
   "migratedResearchDrafts": [
     "laki/research-drafts/Course2_Harsini_Corpus_WordOrder_Access_Audit_2026-12-13.md",
@@ -968,6 +969,14 @@
       "commit": "dbe6845f75dc4509e07f4964a4de1e4476fbebe9",
       "scope": "Printed page image audit pp.66–68; Lesson 06 pp.63–66 image status clarified; Lessons 07 and 09 image checks completed; matrix updated.",
       "caveat": "No independent corpus/audio validation or qualified Harsini speaker review completed. Learner-facing Laki prose and publication remain blocked."
+    },
+    {
+      "date": "2026-12-13",
+      "path": "laki/archives/Avasin_Laki_Work_Archive_2026-12-13.md",
+      "status": "updated-and-verified",
+      "commit": "ca065d617ab17b9cd1b89309d4c14593b6d5347d",
+      "scope": "Recorded final correction to Lesson 09 matrix page-image status.",
+      "caveat": "Corpus/audio verification and qualified Harsini speaker review remain pending."
     }
   ]
 }
