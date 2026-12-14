@@ -98,7 +98,7 @@ Timing is provisional and must be adjusted after a learner-level pilot.
 
 ## 9. Review gates
 
-- [ ] Check Table 4 and printed pp.39–40 against a reliable page image.
+- [x] Table 4 and printed pp.39–40 checked against retrieved page images. The 24-item consonant list, two semivowels, three marginal items and uncertain status of /ŋ, ɫ, ř/ are confirmed. Detailed allophone review on pp.41–50 remains open.
 - [ ] Review the detailed realizations and contrast examples on pp.40–50 against page images.
 - [ ] Obtain qualified Harsini speaker review of every symbol, pronunciation and learner-language explanation.
 - [ ] Check examples against the seven-text Harsini corpus when access is available.
