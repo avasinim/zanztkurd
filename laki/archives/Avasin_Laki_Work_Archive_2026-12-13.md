@@ -341,3 +341,34 @@ Created `laki/research-drafts/Course1_Lessons01-09_SourceEvidence_Matrix_2026-12
 
 All nine pilots remain teacher-facing research scaffolds. No learner-facing Laki prose has been approved; no pilot was added to the live lesson index; no change to `main`, production data or PR merge.
 
+
+
+## 18. Printed-page image audit — Lessons 06, 07 and 09 (2026-12-13)
+
+Reopened the complete Belelli (2021) PDF and inspected the printed page images for pp.66–68 (PDF pages 86–88).
+
+### Lesson 06 — vowel coalescence
+- Printed p.66 image checked. It displays the final examples (9)–(13), the /a/ + /wī/ → /öü/ discussion, and the author's explicit caution that some vowel coarticulation/coalescence phenomena complicate transcription and require further research.
+- The printed p.67 image begins §2.5.2 Epenthesis; it is not additional Lesson 06 vowel-coalescence evidence. Therefore the matrix now records Lesson 06 page-image coverage as pp.63–66, not pp.63–67.
+
+### Lesson 07 — /n/ insertion or retention
+- Printed pp.67–68 images checked.
+- Page 67 visually confirms the /n/ discussion and example (17), “tö-n=īž=a ma-xw-e”.
+- Page 68 visually confirms examples (18) “mi va-n=ī movāzibat bi-ka-m” and (19) “har si-n=īš kwiř=in”.
+- The source explicitly leaves open insertion vs possible retention for personal pronouns. Do not turn this into a universal hiatus rule.
+- The pilot now records the image check in §13. Independent corpus/audio and speaker review remain pending.
+
+### Lesson 09 — /t/ in the 2SG imperative environment
+- Printed p.67 image checked.
+- Image confirms the stated environment, example (14) “bi-ka-t=ā!”, its gloss and the attribution to Fattah (2000:460).
+- The same page visually confirms that Belelli presents both a possible epenthesis analysis and a possible analogy to final /t/ in agreement/copula forms. Examples (15)–(16) support the analogical possibility; they are not more tokens of the exact 2SG imperative environment.
+- The pilot now records the image check in §11. The imperative form remains secondary-source evidence, not an independently corpus-verified token.
+
+### Matrix update and remaining gates
+Updated laki/research-drafts/Course1_Lessons01-09_SourceEvidence_Matrix_2026-12-13.md (commit 93c89dd52d54ea9ac59a1dc6b19673b2cdf0edfd) to record:
+- Lesson 06 page-image check complete for pp.63–66; p.67 starts the next section.
+- Lesson 07 page-image check complete for pp.67–68.
+- Lesson 09 page-image check complete for p.67.
+
+Independent corpus/audio verification and qualified Harsini speaker review remain pending across all nine pilots. Learner-facing Laki prose and publication remain blocked. No pilot was added to lessons/index.json; main, production data and PR merge remain untouched.
+
