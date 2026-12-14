@@ -400,3 +400,14 @@ A fresh visual inspection of the primary-source PDF page images was completed fo
 - **Lesson 06 correction:** §2.5.1 vowel coalescence is documented on pp.63–66. Printed p.67 starts §2.5.2 *Epenthesis*, so p.67 is not a pending image-check for Lesson 06.
 
 This is page-image verification, not independent corpus/audio validation. No corpus file was downloaded or listened to in this audit, and qualified Harsini speaker review remains pending. The Course 1 evidence matrix was updated to remove the obsolete Lesson 06 p.67 gate.
+
+
+## 18. Harsini corpus repository access reconciliation (2026-12-13)
+
+The University of Bamberg's current language-resource hub lists the Harsini corpus under DOI `10.48564/unibafd-5ny05-56352`. The legacy FD-Repo item remains indexed at `https://fd-repo.uni-bamberg.de/records/53x0k-zxv69` and visibly lists:
+
+- `laki-harsin_all-texts.pdf` — 1.4 MB; published MD5 `c24f6468370b2204cfe4fd5a48f1722b`.
+- `laki-harsin_audio-files.zip` — 514.0 MB; published MD5 `04e40f0909c669c787340b944cc41f5c`.
+- `laki-harsin_corpus-overview.pdf` — 132.2 kB; published MD5 `509d35231cc04a212007f17972550160`.
+
+The record describes seven Harsini texts recorded in Harsin during 2014. The current hub lists the new DOI, while the accessible legacy page still exposes the files and old DOI. In this session, the transcription-PDF download attempt failed. No corpus file was saved, no checksum independently verified, and no audio listened to. The corpus/audio gate therefore remains pending. Next access route: contact the repository support at `fdm@uni-bamberg.de` or use the official hub DOI from a browser session that can resolve the current repository record. No email has been sent.
