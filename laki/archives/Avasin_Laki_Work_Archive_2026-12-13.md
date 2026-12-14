@@ -571,3 +571,14 @@ Read the full Library copies of `Avasin_Laki_Research_Archive_v1.0.docx` (3 page
 - These two early Course 1 title formulations are retained as dated variants, not silently harmonized. The complete historical 25-lesson sequence and the mapping of current Harsini pilots 01–09 to historical lesson numbers remain unrecovered.
 
 Updated the historical sequence recovery audit and curriculum manifest. No learner-facing lesson was published; no change to `main`, production data or `lessons/index.json`.
+
+
+## 41. Direct inventory of Closeout Pack v2 and 2026-11-28 ZIP (2026-12-13)
+
+Materialized and inspected both preserved Library ZIP packages and text-extracted every included DOCX:
+- `Avasin_Laki_Project_Closeout_Pack_v2_2026-12-04.zip` (349,952 bytes): Closeout Audit v2, Snapshot, Research Archive v1.3 and v1.0, Research Appendix v0.1 and v1.2, Phonology Addendum v0.2, Research Log v0.3, Appendices 382–387 Archive v1.6, README.
+- `Avasin_Laki_Project_Archive_2026-11-28.zip` (237,129 bytes): Snapshot, Research Archive v1.3, Research Appendix v1.2, Phonology Addendum v0.2, Research Log v0.3, Appendices 382–387 Archive v1.6, README.
+
+Neither package includes separate Course 1 Lesson 1–25 files or a complete numbered list of their titles. The 2026-11-28 Snapshot confirms that preparatory notes for Lessons 1–25 existed but preserves only a thematic summary. Closeout Audit v2 explicitly lists appendices 77–381 as material still needing recovery.
+
+This negative result is bounded to the two packages and their included documents. It does not establish that no earlier conversation or other Library file contains additional material. No lesson title was invented or assigned a speculative number. The audit and manifest were updated. No changes to `main`, production data or live lesson index.
