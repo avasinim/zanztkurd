@@ -436,3 +436,8 @@ Created `laki/research-drafts/Course1_Lessons04-06_Harsini_Speaker_Elicitation_S
 ## 23. Itemized Harsini speaker elicitation sheet — Lessons 07–09 (2026-12-13)
 
 Created `laki/research-drafts/Course1_Lessons07-09_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md`. The worksheet captures the three /n/ examples and the optional-pronoun cross-reference (preserving `tön=īž=a` in §3.3.1 versus `tö-n=īž=a` in §2.5.2), the lexical/morphological/clitic/verbal stress examples and three distinctive stress pairs, and the /t/ imperative example plus separate analogical-support forms. The /t/ item is clearly attributed secondarily to Fattah (2000:460); the other forms are not misrepresented as more imperative tokens. No speaker responses are present; no speaker has been contacted; corpus text/audio verification remains outstanding.
+
+
+## 24. Course 1 Harsini fieldwork master pack (2026-12-13)
+
+Created `laki/research-drafts/Course1_Harsini_Fieldwork_Master_Pack_2026-12-13.md`. This is a coordination document linking the review protocol and all three detailed elicitation sheets for Lessons 01–09. It adds a lesson coverage checklist, reviewer intake/consent record, unchanged A–E rating scale, suggested session sequence, per-item master log, release gates, and explicit outstanding-evidence statements. It does not claim that a reviewer has been recruited, that fieldwork has occurred, or that corpus audio has been checked.
