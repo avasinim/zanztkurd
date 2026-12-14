@@ -127,8 +127,8 @@ The full searchable PDF text was checked at printed pp.63–67. The following ex
 | /a/ + /e/ → /e/ | (3) `bowe=yš=ī haɫqe ař=e san-ī=a` | Example contains the relevant /a/-final item and following /e/ form. |
 | /a/ + /a/ → /a/ | (4) `ī haɫqa` | Demonstrative context; one surface vowel. |
 | /a/ + /y/ → /ey/ | (5) `pyā-ke=yš=a m-uš-e`; (6) `me-yl-īm=e`; (7) `ne-yl-ø` | The source relates this to /ī/ becoming a semivowel under the preceding rule. |
-| /a, i/ + /w(i)/ → /öw/; /a/ + /w(u)/ → /ow/ | (8) `*ma-w(i)ř-ī` [`møwˈriː`]; (9) `*bi-w(i)ř-ir-e` [`ˈbøwrəreː`]; (10) `*na-w(i)t-ī` [`ˈnɔwti`]; (11) `*na-wu` [`now`] | Prefixes ma-, bi-, na- precede /w/-initial stems; the author connects this with lenition of initial /b, v/. |
-| /a/ + /wī/ → /öü/ | (12) `*ma-wīn-in` [`møɥˈnən`]; (13) `*na-wīn-ītin?` [`ˈnøɥniːtən`] | Specific prefix + /wī/-initial stem context; the question mark on (13) is preserved. |
+| /a, i/ + /w(i)/ → /öw/; /a/ + /w(u)/ → /ow/ | (8) `*ma-w(i)ř-ī` [`møwˈriː`]; (9) `*bi-w(i)ř-ir-e` [`ˈbøwrɘɾeː`]; (10) `*na-w(i)t-ī` [`ˈnøwti`]; (11) `*na-wu` [`now`] | Prefixes ma-, bi-, na- precede /w/-initial stems; the author connects this with lenition of initial /b, v/. |
+| /a/ + /wī/ → /öü/ | (12) `*ma-wīn-in` [`møɥ'nɘn`]; (13) `*na-wīn-ītin?` [`'nøɥniːtɘn`] | Specific prefix + /wī/-initial stem context; the question mark on (13) is preserved. |
 
 The source notes that many coarticulation/coalescence processes are not represented analytically in the readable transcription and that further research is needed for a more consistent graphic representation. Asterisks, optional vowels, question marks and phonetic brackets must remain intact.
 
@@ -141,7 +141,7 @@ The source notes that many coarticulation/coalescence processes are not represen
 
 **Teacher key:** (2), (4), and (12)–(13), respectively.
 
-**Task B — distinguish reconstructed and phonetic forms.** What does the asterisk before `*ma-wīn-in` mark, and what do square brackets in `[møɥˈnən]` mark?
+**Task B — distinguish reconstructed and phonetic forms.** What does the asterisk before `*ma-wīn-in` mark, and what do square brackets in `[møɥ'nɘn]` mark?
 
 **Teacher key:** the asterisk marks a reconstructed/underlying form in the source's notation; square brackets mark phonetic realization.
 
@@ -158,6 +158,6 @@ The source notes that many coarticulation/coalescence processes are not represen
 
 ## 14. Printed-page image verification (2026-12-13)
 
-Printed pp.64–68 were inspected as page images. For §2.5.1, the examples (8)–(13) and their phonetic realizations are now aligned with the printed page images: `*ma-w(i)ř-ī` [`møwˈriː`], `*bi-w(i)ř-ir-e` [`ˈbøwrəreː`], `*na-w(i)t-ī` [`ˈnɔwti`], `*na-wu` [`now`], `*ma-wīn-in` [`møɥˈnən`], and `*na-wīn-ītin?` [`ˈnøɥniːtən`]. The question mark on example (13), reconstructed-form asterisks and phonetic brackets are retained. The source explicitly cautions that these conditioned processes complicate transcription and require further research before a consistent graphic representation is possible.
+Printed pp.64–68 were inspected as page images. Some IPA glyphs are too small to distinguish reliably in the rendered images, so the searchable full-PDF transcription controls the exact phonetic strings. Examples (8)–(13) are: `*ma-w(i)ř-ī` [`møwˈriː`], `*bi-w(i)ř-ir-e` [`ˈbøwrɘɾeː`], `*na-w(i)t-ī` [`ˈnøwti`], `*na-wu` [`now`], `*ma-wīn-in` [`møɥ'nɘn`], and `*na-wīn-ītin?` [`'nøɥniːtɘn`]. The question mark on example (13), reconstructed-form asterisks and phonetic brackets are retained. The source explicitly cautions that these conditioned processes complicate transcription and require further research before a consistent graphic representation is possible.
 
 **Image evidence:** Belelli 2021, printed pp.64–66, §2.5.1. The beginning of the section on p.63 was also inspected.
