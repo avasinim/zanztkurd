@@ -541,3 +541,12 @@ No new audio token, IPA form or dialect fact was added. The first supplied MP3 r
 A broader recursive review of `laki/curriculum-status.json` found legacy active fields that still contradicted the supplied-audio policy even after the top-level `nextGate` correction. Updated the current `latestEvidenceAudit.remainingGates`, `integration.nextGate`, speaker protocol release wording, item-response form's next step, and active Lesson 08/09 consistency/evidence-status notes. Qualified Harsini review is now consistently described as optional corroboration. The active workflow prioritizes user-supplied audio when bytes are available, while preserving source checks, learner-facing Laki prose, orthography review and original-sequence recovery as separate gates.
 
 Historical archive snapshots and old findings were not rewritten; they remain dated records of earlier project states. No new audio was processed and no linguistic claim was added. The MP3 remains metadata-only pending actual audio access.
+
+
+## 38. Historical Course 1 25-topic sequence recovery audit (2026-12-13)
+
+Inspected the full 2026-11-28 Closeout Snapshot from the Library. It confirms that Course 1 Lessons 1–25 had previously been drafted as preparatory research notes, but it does not preserve the verbatim titles or a numbered list of all 25 topics. It provides only a broad thematic summary. The nine newer Harsini-focused teacher-facing pilots were crosswalked to that broad summary but deliberately kept as a separate research track; no claim was made that they reproduce the historical lesson numbers or order.
+
+Created `laki/research-drafts/Course1_Historical_25_Topic_Sequence_Recovery_Audit_2026-12-13.md` and registered it in `laki/curriculum-status.json`. The audit records recoverable themes, current pilot coverage, unknown historical mappings, and safeguards against invented lesson titles or silent renumbering. Next recovery targets are the older research archive, phonology addendum, research log, and original conversation/file records.
+
+This is a partial recovery, not a recovered 25-lesson syllabus. No learner-facing lesson was published; `main`, production data and `lessons/index.json` remain unchanged.
