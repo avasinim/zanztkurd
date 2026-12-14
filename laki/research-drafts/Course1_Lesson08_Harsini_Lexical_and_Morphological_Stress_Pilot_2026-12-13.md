@@ -151,7 +151,7 @@ Source-identification and contrast-recognition exercises can now be designed fro
 
 The complete PDF text has now been checked at printed pp.69–70. Apply the following corrections to the earlier addendum wherever they differ:
 
-- Negative Imperfect example: source form is `nīmakirdìm` ‘I wasn’t doing’ (not the earlier uncertain spacing/accent variants). This is the book's searchable text transcription; visual inspection of the printed glyphs is still recommended before typesetting.
+- Negative Imperfect example: source form is `nímakirdìm` ‘I wasn’t doing’ (not the earlier uncertain spacing/accent variants). This is the book's searchable text transcription; visual inspection of the printed glyphs is still recommended before typesetting.
 - Subjunctive example: `bixwé` ‘he/she/it would eat’ (not `bixwē`).
 - Pluperfect example: `xaft=ǘ` ‘he had slept’ (not `xaft=ū́`).
 - Ordinal example is printed `döwím` in the retrieved text; retain the exact vowel quality as given by the source.
