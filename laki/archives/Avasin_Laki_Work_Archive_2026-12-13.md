@@ -451,3 +451,13 @@ Created `laki/research-drafts/Harsini_Corpus_and_Speaker_Outreach_Pack_2026-12-1
 ## 26. Course 1 Lessons 01–09 evidence status audit (2026-12-13)
 
 Created `laki/research-drafts/Course1_Lessons01-09_Evidence_Status_Audit_2026-12-13.md`. The audit maps all nine Harsini pilots to Belelli (2021) sections/pages and records which book-text/page-image checks are already documented, what each source supports, and what remains unverified. It explicitly separates book evidence, page-image inspection, speaker review, corpus/audio verification and editorial proposals. It preserves critical distinctions for Lessons 01, 02–03, 04–09, including minimal/near-minimal wording, Harsini/Kuhdasht separation, uncertain phonemic status, marginal syllable patterns, non-categorical /i/ deletion, provisional coalescence notation, the two distinct /n/ forms, stress transcription limits, and the secondary Fattah citation for the /t/ imperative. It does not claim speaker review, corpus access, corpus timecodes, Fattah consultation or learner-facing approval.
+
+
+## 27. Cross-file transcription and evidence-note reconciliation — Lessons 08–09 (2026-12-13)
+
+Re-fetched the nine Lesson 01–09 pilot files and the existing evidence audit from the active feature branch. A targeted consistency pass found two stale editorial notes and corrected them:
+
+- Lesson 08: the earlier “not …” comparisons for `bixwé` and `xaft=ǘ` repeated the same strings and were not real alternative readings. Those misleading comparisons are withdrawn. The note now states the source forms directly. The `nímakirdìm` acute-accent mark remains controlled by searchable PDF text because the page-image glyph is too small to distinguish reliably; page-image inspection is not falsely described as a definitive accent reading.
+- Lesson 09: an early evidence note still said the printed p.67 image had not been checked, contradicting the later verification section. The stale note is reconciled: searchable pp.67–68 text checked; printed p.67 image checked; `bi-ka-t=ā!` remains a secondary citation via Belelli to Fattah (2000:460), not an independently corpus-verified token.
+
+The Lesson 07 distinction remains unchanged: `tön=īž=a` in §3.3.1 and `tö-n=īž=a` in §2.5.2 are retained in their respective source contexts. No learner-facing Laki text was created. No speaker review or independent corpus/audio verification was performed. Changes are confined to the active feature branch; main and PR merge/publish state were not changed.
