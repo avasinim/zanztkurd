@@ -1116,5 +1116,32 @@
       "cross-sheet consistency controls",
       "next verification sequence"
     ]
+  },
+  "course1Lesson08Lesson09ConsistencyAudit": {
+    "date": "2026-12-13",
+    "status": "two stale editorial notes reconciled; files re-fetched",
+    "lesson08": {
+      "file": "laki/research-drafts/Course1_Lesson08_Harsini_Lexical_and_Morphological_Stress_Pilot_2026-12-13.md",
+      "commit": "b0bdd8d5739ed75922d9f64490f48b97e771aa3e",
+      "corrections": [
+        "Removed two false 'not ...' comparisons that repeated the same source forms bixwé and xaft=ǘ.",
+        "Clarified that searchable full-PDF text controls ambiguous acute-accent glyphs; page-image review was contextual, not a definitive accent reading."
+      ]
+    },
+    "lesson09": {
+      "file": "laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md",
+      "commit": "c8ab12e8109ffcbd8f3bb186ffed7a083fcc1f62",
+      "corrections": [
+        "Reconciled stale note claiming printed p.67 image had not been checked; p.67 image check is complete.",
+        "Kept bi-ka-t=ā! identified as a secondary citation via Belelli to Fattah (2000:460), not independently corpus-verified."
+      ]
+    },
+    "lesson07Control": "Preserve tön=īž=a in §3.3.1 and tö-n=īž=a in §2.5.2 as separate source spellings.",
+    "outstanding": [
+      "Qualified Harsini speaker review",
+      "Independent corpus transcription/audio verification",
+      "Learner-facing Laki drafting and educational orthography review"
+    ],
+    "publication": "Not approved; research pilots remain outside lessons/index.json"
   }
 }
