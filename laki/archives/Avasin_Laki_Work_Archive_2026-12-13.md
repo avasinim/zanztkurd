@@ -534,3 +534,10 @@ No new audio token was transcribed in this correction. The first supplied MP3 re
 The Course 1 Lessons 01–09 evidence audit still listed recruiting a self-identified Harsini speaker as a mandatory next verification step. This contradicted the user's stated available evidence (songs and recitations) and the user-supplied audio protocol. The audit was revised: timestamped supplied-audio analysis now takes the next place in the workflow; speaker review is optional corroboration where feasible, with separate consent. The audit explicitly retains performance-register limitations and prohibits variety-wide conclusions from a single performance or filename/artist attribution.
 
 No new audio token, IPA form or dialect fact was added. The first supplied MP3 remains metadata-only pending actual audio access and listening. This is a workflow correction, not an evidence upgrade or lesson publication.
+
+
+## 37. Manifest-wide active speaker-gate reconciliation (2026-12-13)
+
+A broader recursive review of `laki/curriculum-status.json` found legacy active fields that still contradicted the supplied-audio policy even after the top-level `nextGate` correction. Updated the current `latestEvidenceAudit.remainingGates`, `integration.nextGate`, speaker protocol release wording, item-response form's next step, and active Lesson 08/09 consistency/evidence-status notes. Qualified Harsini review is now consistently described as optional corroboration. The active workflow prioritizes user-supplied audio when bytes are available, while preserving source checks, learner-facing Laki prose, orthography review and original-sequence recovery as separate gates.
+
+Historical archive snapshots and old findings were not rewritten; they remain dated records of earlier project states. No new audio was processed and no linguistic claim was added. The MP3 remains metadata-only pending actual audio access.
