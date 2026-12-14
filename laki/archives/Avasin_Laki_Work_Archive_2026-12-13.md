@@ -205,3 +205,30 @@ These latter forms illustrate final /t/ in verbal agreement/copula contexts; the
 The three lesson pilots and the curriculum manifest have been updated with the examples and qualifications above. All remain teacher-facing research scaffolds. No new learner-facing Laki prose, corpus audio claim, or publication was created. The feature branch remains the only target; `main`, the live lesson index and PR #144 were not changed or merged.
 
 **Key sources:** Belelli 2021, §2.5.2, pp.67–68; §2.6, pp.69–70. Official record: https://unora.unior.it/handle/11574/204065. Alternate indexed text used for retrieval: https://www.kurdipedia.org/files/books/2024/607287.PDF#page=90.
+
+
+## 11. Continuation addendum — gloss clarification and formative tasks (2026-12-13)
+
+The full book PDF is now accessible as a 538-page searchable document. Relevant sections were checked at printed pp.67–70 and p.94, and the abbreviation table at p.xiv.
+
+### New clarification for Lesson 07
+
+The abbreviation table defines `EU` as “euphonic”; `EU?` marks the author's uncertainty about that gloss/analysis. Section 3.3.1 p.94 explains that 1SG and 2SG independent pronouns may have optional final /n/, most frequently realized without it except before another morphological element. The source gives `tön=īž=a` there, corresponding to example (17) `tö-n=īž=a` in §2.5.2. The two notations must remain source-specific and must not be normalized into one form. This refines the earlier lesson note: example (17) relates to optional final /n/ on the 2SG pronoun; examples (18) and (19) show /n/ in a preposition and numeral environment.
+
+Source-grounded teacher tasks were added: identify the host category in examples (17)–(19), interpret `EU?`, and explain why the pattern is not a universal hiatus rule.
+
+### New clarification for Lesson 08
+
+The full PDF text resolves the negative Imperfect example as `nīmakirdìm` ‘I wasn’t doing’; the earlier searchable copies were incomplete/inconsistent. It also confirms `bixwé` ‘he/she/it would eat’ and `xaft=ǘ` ‘he had slept’. The source distinguishes stress patterns by construction: indicative `ma-`, subjunctive `bi-`, negative `ni-`, subjunctive negative `na-`, Imperative, Preterite, Perfect and Pluperfect. A blanket rule about verbal prefixes would be inaccurate.
+
+Source-grounded teacher tasks now cover distinctive stress pairs, stress-bearing suffix/prefix/clitic positions and correction of the overgeneralization that all prefixes are unstressed.
+
+### New clarification for Lesson 09
+
+A classification task now distinguishes the 2SG Imperative example `bi-ka-t=ā!` from the agreement/copula forms `bi-xw-et=e`, `bi-kwiš-et=e` and `na-firut=üt=e`, which motivate the possible analogical account but are not tokens of the same imperative environment.
+
+### Repository state
+
+All three research-draft files were updated and fetched back for verification. The curriculum manifest and this archive are to be updated in the same continuation pass. These are source-based teacher exercises, not learner-facing Laki prose. No audio or independent corpus recording has been checked; no draft has been published or added to the live lesson index.
+
+**Source:** Belelli 2021, §2.5.2 pp.67–68; §2.6 pp.69–70; §3.3.1 p.94; abbreviation table p.xiv. Searchable PDF: https://www.kurdipedia.org/files/books/2024/607287.PDF.
