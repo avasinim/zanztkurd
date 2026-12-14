@@ -411,3 +411,8 @@ The University of Bamberg's current language-resource hub lists the Harsini corp
 - `laki-harsin_corpus-overview.pdf` — 132.2 kB; published MD5 `509d35231cc04a212007f17972550160`.
 
 The record describes seven Harsini texts recorded in Harsin during 2014. The current hub lists the new DOI, while the accessible legacy page still exposes the files and old DOI. In this session, the transcription-PDF download attempt failed. No corpus file was saved, no checksum independently verified, and no audio listened to. The corpus/audio gate therefore remains pending. Next access route: contact the repository support at `fdm@uni-bamberg.de` or use the official hub DOI from a browser session that can resolve the current repository record. No email has been sent.
+
+
+## 19. Corpus access correspondence draft (2026-12-13)
+
+Created `laki/research-drafts/Bamberg_Harsini_Corpus_Access_Request_Draft_2026-12-13.md`, an English draft to `fdm@uni-bamberg.de`. It asks the repository team to confirm the canonical DOI, current download location/access conditions for the transcription PDF and WAV archive, and preferred corpus citation. **The message is a draft only and has not been sent.** No contact with the university has been made.
