@@ -855,7 +855,10 @@
     "Course 1 Lesson 09 teacher-facing Harsini /t/ epenthesis pilot added from Belelli 2021 §2.5.2 pp.67–68. Preserves the single example bi-ka-t=ā! as cited secondarily from Fattah (2000:460), its gloss, and Belelli's competing epenthesis/analogy analyses. No paradigm, invented forms, corpus claim or learner-facing exercises added. Printed page-image check and qualified speaker review remain pending.",
     "Course 1 Lesson 07 evidence addendum: Belelli 2021 §2.5.2 pp.67–68 examples (17)–(19) directly transcribed: tö-n=īž=a ma-xw-e [4:151]; mi va-n=ī movāzibat bi-ka-m [2:58]; har si-n=īš kwiř=in [laki_conv_1, 3:20]. The source says /n/ is inserted (or perhaps retained with personal pronouns); gloss label EU? preserved. Book text checked; corpus audio not independently checked.",
     "Course 1 Lesson 08 evidence addendum: Belelli 2021 §2.6 pp.69–70 examples and stress contrasts transcribed, including kirdín vs kírdin; badbaxtī́ vs badbáxtī; kārī́ vs kā́rī. Lexical, morphological, clitic and verbal stress patterns now specified with source qualifications. Searchable text copies differ in the stress marking of the ni- example; do not normalize that token until page image verification. Book text checked; corpus audio not independently checked.",
-    "Course 1 Lesson 09 evidence addendum: Belelli 2021 §2.5.2 pp.67–68 examples (15)–(16) transcribed: bi-xw-et=e, bi-kwiš-et=e [2:15] and na-firut=üt=e [laki_conv_1, 31:24–31:25]. They illustrate final /t/ in verbal agreement/copula contexts supporting a possible analogical account; they are not more instances of the exact 2SG imperative environment bi-ka-t=ā!."
+    "Course 1 Lesson 09 evidence addendum: Belelli 2021 §2.5.2 pp.67–68 examples (15)–(16) transcribed: bi-xw-et=e, bi-kwiš-et=e [2:15] and na-firut=üt=e [laki_conv_1, 31:24–31:25]. They illustrate final /t/ in verbal agreement/copula contexts supporting a possible analogical account; they are not more instances of the exact 2SG imperative environment bi-ka-t=ā!.",
+    "Course 1 Lesson 07 source cross-check: Belelli 2021 abbreviation table p.xiv defines EU as euphonic; EU? marks uncertainty. §3.3.1 p.94 says 1SG/2SG pronouns may have optional final /n/, usually absent except before another morphological element; example tön=īž=a corresponds to §2.5.2 example (17) tö-n=īž=a. Examples (18) and (19) show preposition and numeral environments. Added teacher tasks; not a universal hiatus rule.",
+    "Course 1 Lesson 08 full-PDF text correction: negative Imperfect example is nīmakirdìm ‘I wasn’t doing’; subjunctive bixwé; Pluperfect xaft=ǘ. Stress patterns differ by construction; prefix generalizations must remain qualified. Added source-grounded formative tasks for distinctive pairs, stress-bearing morphology and verbal constructions.",
+    "Course 1 Lesson 09 source-grounded task added: distinguishes bi-ka-t=ā! as the 2SG Imperative hiatus example from bi-xw-et=e, bi-kwiš-et=e and na-firut=üt=e, which support a possible analogical account but are not the same imperative environment."
   ],
   "migratedResearchDrafts": [
     "laki/research-drafts/Course2_Harsini_Corpus_WordOrder_Access_Audit_2026-12-13.md",
@@ -863,7 +866,7 @@
     "laki/research-drafts/Course1_Lesson08_Harsini_Lexical_and_Morphological_Stress_Pilot_2026-12-13.md",
     "laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md"
   ],
-  "nextGate": "Next: visually inspect printed Belelli 2021 pp.67–70 to resolve stress-mark transcription variants (especially the ni- example) and confirm diacritics; then create source-based formative exercises for Lessons 07–09 from examples (14)–(19) and the stress contrasts. Keep the three pilots teacher-facing; no learner-facing Laki prose until qualified Harsini speaker review. Continue the course evidence map and recover the original 25-topic learner sequence.",
+  "nextGate": "Next: verify the corrected stress diacritics (especially nīmakirdìm, bixwé, xaft=ǘ) against a page image or print copy; request qualified Harsini speaker review of the scientific transcriptions and the teacher-task answer keys. Then prepare the learner-facing explanations in the target Laki variety only after the speaker confirms natural forms. Do not publish these research pilots or register them in lessons/index.json yet.",
   "archiveSnapshots": [
     {
       "date": "2026-12-13",
@@ -880,6 +883,14 @@
       "commit": "d59d16e7955310ac0062885b79d91b64889c690d",
       "scope": "Added page-text verified examples (17)-(19) for Lesson 07 /n/, examples (14)-(16) for Lesson 09 /t/, and stress examples/contrasts for Lesson 08 from Belelli 2021 pp.67-70.",
       "caveat": "Book text checked; corpus audio not independently checked. One negative Imperfect stress token remains unresolved pending page-image verification. Drafts remain teacher-facing."
+    },
+    {
+      "date": "2026-12-13",
+      "path": "laki/archives/Avasin_Laki_Work_Archive_2026-12-13.md",
+      "status": "updated-and-verified",
+      "commit": "0061a1070cd3fbe69e0abf880130fae524c3f59a",
+      "scope": "Recorded EU? gloss clarification, optional pronoun-final /n/ cross-reference, corrected stress examples and source-grounded teacher formative tasks for Lessons 07–09.",
+      "caveat": "Book text checked; corpus audio not independently checked. Tasks remain teacher-facing and require Harsini speaker review."
     }
   ]
 }
