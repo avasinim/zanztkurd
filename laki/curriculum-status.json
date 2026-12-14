@@ -1065,5 +1065,16 @@
       "Lesson 06 source example map (1)–(13) for conditioned vowel coalescence"
     ],
     "note": "Book-based worksheet only; no independent corpus verification, speaker review, or orthography decision."
+  },
+  "speakerElicitationSheetLessons07to09": {
+    "file": "laki/research-drafts/Course1_Lessons07-09_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md",
+    "status": "created; blank worksheet; no speaker responses",
+    "commit": "01914284b86b2bffa0990d36b76ff10018133f29",
+    "covers": [
+      "Lesson 07 /n/ examples and optional-pronoun cross-reference",
+      "Lesson 08 lexical, morphological, clitic and construction-sensitive verbal stress",
+      "Lesson 09 secondary-source /t/ imperative example and separate analogical-support forms"
+    ],
+    "note": "Book-based worksheet; no reviewer recruited, no completed speaker review, no independent corpus transcription/audio verification."
   }
 }
