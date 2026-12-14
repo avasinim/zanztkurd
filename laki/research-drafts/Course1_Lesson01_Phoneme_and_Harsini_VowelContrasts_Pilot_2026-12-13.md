@@ -149,5 +149,5 @@ These are teacher-copy prompts only. Translate and validate them with a qualifie
 - This instructor plan still requires Laki-language drafting and qualified speaker review.
 - No audio was listened to or generated for this lesson.
 - No corpus transcription was checked against these six pairs.
-- No screenshot-level page-image verification was performed in this pass.
+- [x] Printed p.58 (PDF page image) checked against the selected contrast examples. The source labels the set “minimal or near-minimal pairs”; retain this qualification. Corpus cross-check and speaker review remain pending.
 - Do not mark the lesson complete, register it in the live lesson index, or publish it until all review gates in §6 are passed.
