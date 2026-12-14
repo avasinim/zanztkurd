@@ -68,3 +68,24 @@ No answer key is supplied at this stage because the exact source examples have n
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §2.5.2, pp.67–68. DOI: https://doi.org/10.20378/irb-51703. Official full-text record: https://unora.unior.it/handle/11574/204065.
 
 Internal evidence register: `laki/research-drafts/Course1_Harsini_Morphophonology_Stress_SourceVerification_2026-12-13.md`.
+
+
+## 9. Verified source examples — page-level text cross-check (2026-12-13)
+
+The full-text book extraction is now accessible through an alternate indexed copy of Belelli (2021), and the relevant printed pages 67–68 were directly retrieved as text. This addendum supersedes the earlier statement that the exact examples were unavailable. The book text has been checked; this is not an independent audio check.
+
+Belelli states that /n/ is inserted (or perhaps retained, in the case of personal pronouns) to break a vowel sequence resulting from suffixation of certain personal pronouns, prepositions and occasionally numerals. The source examples are:
+
+| No. | Source form | Source gloss | Translation / locator |
+|---|---|---|---|
+| (17) | `tö-n=īž=a ma-xw-e` | `2SG-EU?=ADD=IND IND-eat.PRS-3SG` | ‘He’s going to eat you as well’ [4:151] |
+| (18) | `mi va-n=ī movāzibat bi-ka-m` | `1SG to-EU?=BP.3SG care SBJV-do.PRS-1SG` | ‘I would take care of it’ [2:58] |
+| (19) | `har si-n=īš kwiř=in` | `each/every three-EU?=ADD boy=COP.PRS.3PL` | ‘all three, well, are boys’ [laki_conv_1, 3:20] |
+
+**Interpretive limits:** Belelli explicitly leaves open insertion versus retention for personal pronouns. The notation `EU?` is the source's gloss label and must not be silently expanded or replaced without checking the book's abbreviation list. The three tokens show the /n/ pattern in different morphosyntactic environments, but they do not establish an unrestricted rule for all pronouns, prepositions or numerals. Preserve the source's equals signs, hyphens, macrons and locators.
+
+## 10. Updated exercise readiness
+
+A source-identification exercise can now be designed around these three tokens, asking learners to locate /n/, identify the adjacent morphological material and match each source locator. However, a scored learner-facing exercise and Laki-language explanatory prose remain blocked pending qualified Harsini speaker review. Do not invent additional paradigms or generalize the rule beyond Belelli's wording.
+
+**Source:** Belelli 2021, §2.5.2, printed pp.67–68, examples (17)–(19).
