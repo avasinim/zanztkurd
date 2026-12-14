@@ -509,3 +509,12 @@ Created `laki/research-drafts/User_Supplied_Laki_Audio_Segment_Ledger_Template_2
 Audited the pathway rule against the Course 1 status note and archive publication gate. Removed the blanket requirement to recruit or obtain review from a speaker as a universal release prerequisite. Replaced it with evidence-specific review: source/page-image accuracy; direct supplied-audio token checks where usable; genre/performance qualification; variety attribution only where supported; learner-facing Laki editorial review; and reconciliation with the original lesson sequence. A lesson must still not be called audio-verified unless its relevant tokens were checked against the actual recording.
 
 The first MP3 remains registered as received only. No verbatim transcript, IPA, lexical token, dialect attribution, or linguistic rule has been verified from it. The audio binary and private path remain outside the public repository. No learner-facing lesson was published; no change to `main`, production data, or PR merge state was made.
+
+
+## 34. Audio transcription and annotation standard (2026-12-13)
+
+Added `laki/research-drafts/Avasin_Laki_Audio_Transcription_Annotation_Standard_2026-12-13.md`. The standard requires parallel, non-collapsed layers for audio locator, raw hearing, published source transcription, IPA, morphological segmentation, gloss, literal translation, idiomatic translation, Avasin educational spelling and analyst notes. It defines uncertainty notation, performance-register observations, scoped variety attribution, independent confidence ratings, minimum token review and separate permissions for analysis, storage, quotation, teaching and redistribution.
+
+The standard explicitly prohibits inferring phonemic vowel length from sung duration, deriving a dialect label from a filename or performer name alone, and treating one artistic token as a dialect-wide rule. It records the first MP3 as metadata-only: no verified transcript, IPA, lexical token, variety attribution or linguistic rule is asserted. The binary and private path remain outside the public repository.
+
+Registered the standard in `laki/curriculum-status.json`. This is a research-process improvement only; it does not constitute audio transcription, lesson completion, learner-facing publication, or authorization to merge or publish the branch.
