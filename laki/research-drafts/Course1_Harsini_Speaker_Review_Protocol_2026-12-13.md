@@ -10,7 +10,7 @@
 3. Do not rewrite Belelli's source examples to match a speaker's preferred spelling. Record differences as variants or disagreements.
 4. A speaker's judgement is evidence about their own competence, experience and variety; it is not automatically proof of a universal Harsini rule.
 5. Mark uncertainty explicitly. Do not force agreement on unclear recordings, stress, vowel quality, morphology or dialect provenance.
-6. Do not publish reviewer recordings or personal details without explicit informed permission. Store only the minimum reviewer information needed for attribution and consent.
+6. Separate consent for (a) participation, (b) audio recording, (c) secure storage of coded audio, (d) quotation of anonymized judgements in research notes, and (e) use of anonymized examples in teaching materials. A yes to one does not imply a yes to another. Do not record, retain, quote or reuse material beyond the permission explicitly given. Store only the minimum reviewer information needed for attribution and consent.
 7. Do not mark any lesson approved merely because the reviewer can read the printed transcription. Ask for spontaneous pronunciation/interpretation where appropriate and possible.
 
 ## 2. Reviewer profile and scope record
@@ -20,11 +20,14 @@
 - Experience with Harsini Laki (self-described):
 - Familiarity with Harsin locality and any sub-variety distinctions:
 - Review date and mode (in person / remote / audio):
+- Consent to participate: Yes / No.
 - Consent to record audio: Yes / No.
-- Consent to quote anonymized judgements in teaching/research notes: Yes / No.
-- Limits requested by reviewer:
+- Consent to store coded audio securely: Yes / No.
+- Consent to quote anonymized judgements in research notes: Yes / No.
+- Consent to use anonymized examples in teaching materials: Yes / No.
+- Limits, withdrawal conditions and requested restrictions:
 
-Do not infer the reviewer's exact dialect from birthplace, surname or family origin. Use their own description.
+Do not infer the reviewer's exact dialect from birthplace, surname or family origin. Use their own description. Keep direct contact details, if genuinely required, separately from coded review records with restricted access.
 
 ## 3. Rating scale
 - **A — Confirmed:** reviewer recognizes the form and independently produces/hears a compatible Harsini form.
