@@ -1143,5 +1143,21 @@
       "Learner-facing Laki drafting and educational orthography review"
     ],
     "publication": "Not approved; research pilots remain outside lessons/index.json"
+  },
+  "course1ElicitationSheetsConsistencyAudit": {
+    "date": "2026-12-13",
+    "status": "one source uncertainty marker restored; cross-sheet checks completed",
+    "correctedFile": "laki/research-drafts/Course1_Lessons04-06_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md",
+    "correction": "Restored the source question mark in reconstructed form *na-wīn-ītin? in the focused review table; the full pattern map already retained it.",
+    "commit": "27bae18bd633be2a7aa601e2b0d76c6fdadf5bb3",
+    "checkedFiles": [
+      "Course1_Lessons01-03_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md",
+      "Course1_Lessons04-06_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md",
+      "Course1_Lessons07-09_Harsini_Speaker_Elicitation_Sheet_2026-12-13.md",
+      "Course1_Harsini_Speaker_Review_Protocol_2026-12-13.md",
+      "Course1_Harsini_Fieldwork_Master_Pack_2026-12-13.md",
+      "Course1_Lessons01-09_Evidence_Status_Audit_2026-12-13.md"
+    ],
+    "remaining": "Worksheets remain blank; no speaker review, audio/corpus verification, or learner-facing drafting has occurred."
   }
 }
