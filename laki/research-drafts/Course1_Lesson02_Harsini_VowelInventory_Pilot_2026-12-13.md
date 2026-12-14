@@ -84,7 +84,7 @@ Timing is provisional and must be adjusted after a learner-level pilot.
 
 ## 8. Review gates
 
-- [ ] Check Table 5 and the relevant printed pages 54–58 against a reliable page image; current source audit is based on accessible full-text extraction.
+- [x] Table 5 and printed pp.54–57 checked against retrieved page images. Nine core phonemes, marginal loanword vowels, timbre/length qualification, /ī/~/e/ overlap, /ü/ distribution and /i/ instability were confirmed. Printed p.58 contrast list is separately documented in Lesson 01.
 - [ ] Obtain qualified Harsini speaker review of every symbol's pronunciation and learner-language explanation.
 - [ ] Check the relevant examples against the seven-text Harsini corpus when access is available.
 - [ ] Decide how to explain the provisional transcription without making it look like the Avasin orthography.
