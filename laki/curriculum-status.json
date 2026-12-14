@@ -880,7 +880,9 @@
     "Lesson 07 printed pp.67–68 page images checked; examples (17)–(19) and insertion-vs-retention qualification visually confirmed. Corpus/audio and Harsini speaker review pending.",
     "Lesson 09 printed p.67 page image checked; example (14), gloss, Fattah (2000:460) secondary attribution and alternative analogy explanation visually confirmed. It is not independently corpus-verified.",
     "Course 1 evidence matrix updated at commit 93c89dd52d54ea9ac59a1dc6b19673b2cdf0edfd; page-image checks for Lessons 06, 07 and 09 reconciled.",
-    "Lesson 09 evidence matrix row corrected in commit 17f0d25dba0b57dfd103a123a4fd977d16d873e4: printed p.67 image check complete; secondary Fattah attribution remains distinct from corpus verification."
+    "Lesson 09 evidence matrix row corrected in commit 17f0d25dba0b57dfd103a123a4fd977d16d873e4: printed p.67 image check complete; secondary Fattah attribution remains distinct from corpus verification.",
+    "Official University of Bamberg FD-Repo corpus record located and file manifest inspected: seven Harsini texts; transcript PDF 1.4 MB and audio WAV ZIP 514.0 MB, with listed MD5 values recorded in archive section 19. Files have not yet been downloaded or independently inspected; do not mark corpus/audio evidence verified.",
+    "Legacy corpus manifest DOI 10.48564/unibafd-53x0k-zxv69 inspected; newer hub lists replacement DOI 10.48564/unibafd-5ny05-56352, not yet resolved."
   ],
   "migratedResearchDrafts": [
     "laki/research-drafts/Course2_Harsini_Corpus_WordOrder_Access_Audit_2026-12-13.md",
@@ -888,7 +890,7 @@
     "laki/research-drafts/Course1_Lesson08_Harsini_Lexical_and_Morphological_Stress_Pilot_2026-12-13.md",
     "laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md"
   ],
-  "nextGate": "Next: obtain and independently inspect the original seven-text Harsini corpus transcripts and audio, verify all cited locators and pronunciation evidence, then arrange qualified Harsini speaker review. Do not publish learner-facing Laki lessons or add research pilots to lessons/index.json before these gates.",
+  "nextGate": "Acquire the 1.4 MB official corpus transcript PDF and, if feasible, the 514 MB WAV archive from the Bamberg FD-Repo record; verify the downloaded PDF/ZIP against the listed MD5 values, then check corpus locators and audio examples. If direct download remains blocked, ask the user to upload the transcript PDF or arrange access through fdm@uni-bamberg.de. Speaker review remains required.",
   "archiveSnapshots": [
     {
       "date": "2026-12-13",
@@ -977,6 +979,14 @@
       "commit": "ca065d617ab17b9cd1b89309d4c14593b6d5347d",
       "scope": "Recorded final correction to Lesson 09 matrix page-image status.",
       "caveat": "Corpus/audio verification and qualified Harsini speaker review remain pending."
+    },
+    {
+      "date": "2026-12-13",
+      "path": "laki/archives/Avasin_Laki_Work_Archive_2026-12-13.md",
+      "status": "updated-and-verified",
+      "commit": "baf5ec4ce17adeb5841f91f4ddc93970fc0731d8",
+      "scope": "Recorded official Bamberg Harsini corpus record, file sizes and manifest checksums; acquisition status explicitly remains pending.",
+      "caveat": "No transcript or audio file downloaded, checksum-verified or inspected."
     }
   ]
 }
