@@ -10,7 +10,7 @@
 This archive consolidates the work registered in `laki/curriculum-status.json`, the Course 1 research audits and teacher-facing pilots, and the Course 2 Harsini source audits. It is a continuity record, not a claim that the two courses are finished.
 
 - Keep all work on the feature branch. Do not edit `main`, merge PR #144, or publish the draft pathway without explicit approval.
-- Do not add a Laki lesson to `lessons/index.json` until it has a complete learner-facing Laki text, source references, qualified speaker review, a learner page, and tested progression metadata.
+- Do not add a Laki lesson to `lessons/index.json` until it has a complete learner-facing Laki text, source references, evidence-specific review (source/page-image accuracy; direct supplied-audio token checks where usable; genre/performance qualification; variety attribution only where supported; learner-text editorial review; and original lesson-sequence reconciliation), a learner page, and tested progression metadata. Recruiting a speaker is not a blanket prerequisite.
 - Harsini evidence is not automatically evidence for Kuhdasht, Kakavandi, Češin or every Laki variety. Keep variety labels attached to every claim.
 - Preserve scientific source transcription, glosses, locators, asterisks, parentheses and uncertainty. Do not silently normalize source data into Avasin spelling.
 - Treat Avasin orthography as an educational proposal, not a universally accepted Laki standard.
