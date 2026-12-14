@@ -113,3 +113,37 @@ Timing is provisional and must be adjusted after a learner-level pilot.
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. Chapter 2, §2.5.3, printed p.68. DOI: https://doi.org/10.20378/irb-51703. Official repository record: https://unora.unior.it/handle/11574/204065.
 
 Belelli's corpus locators are reproduced as given in the book. The underlying seven-text corpus transcription PDF has not yet been independently retrieved and checked in this project; these examples are book-verified, not independently corpus-verified.
+
+
+## 12. Full source contexts and verified examples (2026-12-13)
+
+The full searchable PDF text confirms §2.5.3, printed p.68, examples (20)–(23). The second example in the earlier pilot table was abbreviated; the complete source context is:
+
+| Example | Complete source form | Gloss and translation | Locator |
+|---|---|---|---|
+| (20) | `xwaš=(i)m=a=yān=a` [`ˈxwaˑʃmaˌjɑːna`] `m-āy` | `good=BP.1SG=DRCT=BP.3PL=IND IND-come.PRS.3SG`; ‘I like them!’ | [1:120] |
+| (21) | `tö hawās=(i)t=a` [`haˈwɑːsta`] `darpeykar-il-a bu` | `2SG attention=BP.2SG=DRCT door.and.structure-PL-DEF be.PRS.SBJV.3SG`; ‘Pay attention to the house’ | [6:168] |
+| (22) | `āwird-īm(i)n=a` [`ɒˑwɘɾˈdiːmna`] | `bring.PST-1PL=COP.PRS.3SG`; ‘We have brought’ | [2:24] |
+| (23) | `ma-š(i)k-an-in=ī` [`maˑʃkaˈnɘniː`] | `IND-break.PRS-CAUS.PRS-3PL=BP.3SG`; ‘They break it’ | [2:76] |
+
+The source says the short central /i/ is particularly unstable and is usually deleted when unstressed between consonants. Parentheses around /i/ in the morphological transcription are retained. The source also gives phonetic realizations for these examples; they are not a licence to infer a single fixed pronunciation for all tokens.
+
+## 13. Source-grounded formative tasks (teacher key included)
+
+**Task A — locate the variable vowel.** In examples (20)–(23), identify the segment shown in parentheses.
+
+**Teacher key:** short central /i/.
+
+**Task B — distinguish morphology from phonetic realization.** Which example explicitly includes a phonetic form in square brackets, and what do the brackets represent?
+
+**Teacher key:** All four examples have phonetic realizations in the source; square brackets mark phonetic transcription, distinct from the morphologically segmented source form.
+
+**Task C — state the conditioning environment.** What two conditions does Belelli give for the usual deletion of /i/?
+
+**Teacher key:** It is unstressed and between consonants. The source says “usually”, not “always”.
+
+**Task D — restore the omitted context.** In example (21), what material follows `tö hawās=(i)t=a`?
+
+**Teacher key:** `darpeykar-il-a bu`; preserve the complete example and its gloss when teaching.
+
+**Source:** Belelli 2021 §2.5.3, printed p.68, examples (20)–(23).
