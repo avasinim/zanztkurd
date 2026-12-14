@@ -301,3 +301,19 @@ The following source pages were inspected as PDF page images and compared with t
 - **Lesson 04:** Table 6 and printed pp.60–62. The page images confirm the six basic templates, frequency of CV/CVC, and marginal examples: `deyšt` ‘outside’ (CVCCC), `pyā` ‘man’ (CCV), `xwor` ‘down’ (CCVC), and `gwirg` ‘wolf’ (CCVCC). These examples have been added to the pilot. Commit: `9b054a0c4da74a956f6b631fcf8d854e4a5227b6`.
 
 These are source-page checks only. They do not replace qualified Harsini speaker review, audio/corpus verification, or final Laki-language drafting. Lesson 03's pp.41–50 detailed realizations are not marked complete. No pilot was added to the live lesson index; no change to `main` or publication.
+
+
+## 16. Lesson 03 detailed consonant page-image audit (2026-12-13)
+
+Printed pp.41–50 of Belelli (2021), §§2.1.1–2.1.3, were inspected as page images. The Lesson 03 pilot now contains a page-by-page evidence map for /ʔ/, stops/affricates, fricatives, nasals, laterals, vibrants, semivowels, consonant contrast examples and comparative remarks. The map explicitly preserves:
+
+- /ŋ/ as uncertain and potentially a predictable allophone of /n/ before homorganic velars and in /ng/ sequences;
+- /ɫ/ and /ř/ as having uncertain phonemic status;
+- marginal /ʔ, ġ, ʕ/ as distinct from the uncertain items;
+- conditioned /b/ lenition and =īš/=īž alternation;
+- the author's qualification that initial /x/ to /h/ weakening is less developed in primary Harsini evidence than some earlier accounts suggest;
+- the “minimal or near-minimal” wording for the consonant contrast list.
+
+Lesson 03 page-image audit commit: `2e81e119a20803f1c217ed9601e3df3ee03c4b9a`.
+
+This completes the page-image check of the cited Chapter 2 consonant section pp.39–50 for the Lesson 03 pilot. It does not complete speaker review, corpus/audio validation, or learner-facing Laki drafting.
