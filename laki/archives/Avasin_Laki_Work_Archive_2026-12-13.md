@@ -278,3 +278,14 @@ The exact stress-marked forms are retained as in the searchable PDF: `bowá`, `b
 This correction supersedes the earlier visual-reading interpretation in the continuation notes. No change was made to the primary source forms in Lessons 05, 07 or 09. The full searchable PDF text remains the exact transcription authority when the rendered page image is ambiguous.
 
 **Source:** Belelli 2021, printed pp.63–70; full searchable PDF https://www.kurdipedia.org/files/books/2024/607287.PDF.
+
+
+## 14. Checklist completion record (2026-12-13)
+
+The printed-page image check gates in the Lesson 05 and Lesson 06 research pilots have been marked complete after retrieving the page images for Belelli 2021 pp.63–68. Lesson 05 now records the p.68 image/text cross-check; Lesson 06 records the pp.63–66 image check and the rule that searchable PDF text controls ambiguous IPA glyphs. The remaining speaker-review, corpus cross-check, learner-prose and publication gates remain open.
+
+Latest checklist commits:
+- Lesson 05: `a935d98971eca1ab2246a218a26c9a29de81073b`
+- Lesson 06: `f609f638a229b46da170e892cd6333227868bc9e`
+
+No learner-facing lesson was published; no change to `main` or the live lesson index.
