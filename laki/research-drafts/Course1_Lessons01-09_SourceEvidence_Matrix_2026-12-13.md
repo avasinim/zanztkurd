@@ -1,0 +1,59 @@
+# Course 1 (Harsini source track) — Lessons 01–09 evidence matrix
+
+**Date:** 2026-12-13  
+**Status:** Internal research-control document; not learner-facing.  
+**Primary source:** Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703.
+
+## Purpose and evidence labels
+
+This matrix separates four different verification activities. They are not interchangeable:
+
+- **Book text:** searchable full-text extraction checked against the printed page references.
+- **Page image:** printed page image visually inspected. If a glyph is too small to distinguish, the image confirms context/layout only; the searchable text controls exact transcription.
+- **Corpus/audio:** independent inspection of the original seven-text corpus transcription and/or audio. A corpus locator printed in the book is not itself an independent corpus check.
+- **Speaker review:** qualified Harsini speaker review of pronunciation, dialect identity, glosses, parsing and proposed learner-language explanations.
+
+Status: **Complete** = explicitly checked; **Partial** = only specified pages or visual context checked; **Pending** = not yet checked. No status should be inferred from another column.
+
+## Evidence matrix
+
+| Lesson | Focus | Primary source location | Book text | Page image | Corpus/audio | Speaker review |
+|---|---|---|---|---|---|---|
+| 01 | Phone, phoneme, allophone; selected Harsini vowel contrasts | §§2.2–2.2.2, printed pp.54–59; selected contrasts p.58 | Complete | Complete for selected contrast set on p.58 | Pending; six selected pairs not independently matched to corpus | Pending |
+| 02 | Nine-vowel Harsini inventory; marginal loanword sounds; distributional qualifications | §2.2, Table 5, printed pp.54–58 | Complete | Complete for Table 5 and pp.54–57 | Pending | Pending |
+| 03 | Consonant inventory, semivowels, marginal and uncertain phonemes, conditioned realizations | §2.1–§2.1.3, Table 4 and printed pp.39–50 | Complete | Complete for pp.39–50 | Pending | Pending |
+| 04 | Syllable templates, frequency, marginal semivowel-related patterns, cluster ambiguity | §2.4, Table 6, printed pp.60–62 | Complete | Complete for Table 6 and pp.60–62 | Pending | Pending |
+| 05 | Deletion of short /i/ in unstressed interconsonantal position | §2.5.3, printed p.68, examples (20)–(23) | Complete | Complete for p.68 | Pending; book locators [1:120], [6:168], [2:24], [2:76] not independently checked | Pending |
+| 06 | Conditioned vowel coalescence / vowel-sequence outcomes | §2.5.1, printed pp.63–67, examples (1)–(13) | Complete | Partial: pp.63–66 inspected; searchable text controls ambiguous IPA; p.67 page-image check not recorded | Pending | Pending |
+| 07 | /n/ insertion or retention with certain pronouns, prepositions and numerals | §2.5.2, printed pp.67–68, examples (17)–(19); cross-reference §3.3.1 p.94 and abbreviation table p.xiv | Complete | Pending for pp.67–68 | Pending; book locators [4:151], [2:58], [laki_conv_1, 3:20] not independently checked | Pending |
+| 08 | Lexical, morphological and verbal stress | §2.6, printed pp.69–70 | Complete | Partial: pp.69–70 inspected for layout/context; small acute-accent glyphs ambiguous, exact marks retained from searchable text | Pending | Pending |
+| 09 | /t/ in a 2SG imperative clitic environment; epenthesis vs analogy | §2.5.2, printed pp.67–68, examples (14)–(16) | Complete | Pending for pp.67–68 | Pending; bi-ka-t=ā! is attributed to Fattah (2000:460) as cited by Belelli; not independently corpus-verified | Pending |
+
+## Critical source and dialect controls
+
+1. The source track represented here is **Harsini**, as described by Belelli (2021). It is not a dialect-neutral inventory for all Laki.
+2. Keep the Kuhdasht study by Geravand et al. (2021) separate. It may be used for a separately labelled comparison, never to fill gaps in Harsini evidence.
+3. Preserve Belelli's scientific transcription, segmentation, morpheme boundaries, diacritics, question marks, asterisks, glosses and corpus locators. Do not silently normalize them into Avasin spelling.
+4. Treat the book's transcription as provisional where Belelli says so. Avasin spelling is a separate proposed educational layer and needs documented speaker-reviewed mappings.
+5. Keep direct book examples distinct from examples attributed secondarily to Fattah (2000). A citation to a corpus line in the book is not an independent check of the underlying corpus.
+6. Do not turn a conditioned observation into an exceptionless rule. Preserve alternatives and uncertainty, especially for /n/ insertion vs retention, /t/ epenthesis vs analogy, and ambiguous vowel sequences.
+
+## Outstanding gates before learner-facing publication
+
+- [ ] Retrieve and inspect printed pp.67–68 as page images for Lessons 07 and 09.
+- [ ] Inspect printed p.67 image for Lesson 06 if the exact page-level visual audit is required; retain searchable PDF transcription where IPA glyphs remain ambiguous.
+- [ ] Obtain the original seven-text Harsini corpus transcription and audio, then independently verify every cited corpus locator used in Lessons 05–09 and any selected lexical item in Lessons 01–04.
+- [ ] Arrange qualified Harsini speaker review of every pronunciation, source transcription, gloss, morphological segmentation and teacher answer key.
+- [ ] Decide whether the website should teach Harsini as a named variety or provide a separately evidenced dialect-neutral introduction.
+- [ ] Draft all learner-facing explanations in Laki, not Sorani, and have them independently reviewed by a qualified speaker.
+- [ ] Produce audio only from an authentic, permission-cleared Harsini recording or a qualified speaker recording.
+- [ ] Test exercises, accessibility and progression before any lesson is added to the live lesson index.
+
+## Publication decision
+
+**Not approved for learner-facing publication.** All nine files remain teacher-facing research pilots. The matrix is a control document to prevent book-text verification, page-image inspection, corpus/audio validation and speaker review from being conflated. No research pilot should be added to lessons/index.json until the outstanding gates have been completed and documented.
+
+## References
+
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. https://doi.org/10.20378/irb-51703. Official repository: https://unora.unior.it/handle/11574/204065.
+- Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami, and Omid Varzandeh. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2):295–314. https://doi.org/10.22099/jill.2021.39390.1229. Used only as a separate Kuhdasht comparison, not as evidence for Harsini.
