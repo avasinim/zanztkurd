@@ -70,3 +70,8 @@ Inspected the actual PDF page images for printed pp.220–223 (PDF page indices 
 - p.223: the image confirms `šīrxwar` ‘newborn, nursling’; `fātakar` ‘person who celebrates a funeral’; `xanabanān` ‘henna-ing ceremony’; and `ziɫatirik` ‘fear, dread, terror [lit. explosion of the gallbladder]’. Footnote 139 reports Persian-like `hanābandān` in the DoBeS Archive; retain it as a separate variant/source item, not as a normalized Harsini form.
 
 Image verification for printed pp.220–225 is now complete. This verifies source forms and the cited analyses only; it does not approve the lesson for learners. HOLD remains.
+
+
+## 10. Additional p.222–223 compound boundary: gā(h) and xāna
+
+The page images show a subgroup of dependent compounds with gā(h) ‘place’ and xāna ‘house’ as heads. Belelli says these are often described as nominal derivation, with gā(h) and xāna analyzed as actual suffixes. Examples: tafrīg ‘amusement, leisure’ + gā(h) ‘place’ → tafrīgā(h) ‘place of leisure’; mirda ‘dead’ + šur- Present stem of ‘to wash’ + xāna ‘house’ → mirdašurxāna ‘mortuary, morgue (where dead bodies are washed before the funeral)’. Preserve the source's dual analysis; do not force all such formations into only one class. The lesson now includes both examples with this qualification.
