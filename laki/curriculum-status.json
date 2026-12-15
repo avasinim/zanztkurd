@@ -1606,6 +1606,38 @@
       "conditionalBoundary": "Conditional clauses are a separate section §3.14.2.4 beginning p.208",
       "status": "Source-backed Harsini research audit; not learner-facing prose",
       "caveats": "Do not invent comparative clause paradigms; preserve optional/omitted complementizers, distinguish finite Subjunctive purpose clauses from cautiously analyzed Infinitive constructions, and do not generalize to all Laki varieties."
+    },
+    "sourceAuditConditionalClauses": {
+      "source": "Belelli 2021, §3.14.2.4, printed pp.208–211, examples (454)–(463)",
+      "dialect": "Harsini only",
+      "mainConditionalConjunction": "a(ga)r ‘if’",
+      "patterns": [
+        "Realizable present/immediate future: protasis normally Present Subjunctive; apodosis Present Indicative (future/habitual) or Imperative.",
+        "Realizable condition ideally prior to future apodosis: protasis may use Preterite or Pluperfect, functioning as Past Subjunctive.",
+        "Past counterfactual: protasis Past Subjunctive; apodosis Imperfective."
+      ],
+      "qualifications": [
+        "Present Indicative in protasis is rare but seemingly possible (456).",
+        "Whether Imperfective can replace Past Subjunctive in counterfactual protasis is unclear.",
+        "Example 460 is ambiguous between real past and counterfactual readings."
+      ],
+      "otherConjunctions": [
+        "va šartī (ki) ‘on the condition that’",
+        "ma(ga)r (ya ki) ‘unless’",
+        "arā na ‘if not, otherwise’"
+      ],
+      "examples": [
+        "454–455 realizable present/immediate future",
+        "456 rare Indicative protasis",
+        "457–458 future context with ideally prior condition",
+        "459 past counterfactual",
+        "460 ambiguous reading",
+        "461 condition",
+        "462 unless",
+        "463 otherwise"
+      ],
+      "status": "Source-backed Harsini research audit; not learner-facing prose",
+      "caveats": "Keep protasis/apodosis separate; preserve semantic distinctions and uncertainty; do not generalize to all Laki varieties; appendix index 384 is not canonical lesson numbering."
     }
   }
 }
