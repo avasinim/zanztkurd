@@ -3489,5 +3489,44 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniIndefinitesAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_Indefinites_Quantifiers_SourceAudit_2026-12-15.md",
+    "status": "teacher-only-primary-source-page-level-audit; Harsini-only; not-universal-Laki; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "indefinites": "§3.6, printed pp.111–118",
+      "otherAnother": "§3.6.1, printed pp.118–119"
+    },
+    "forms": [
+      "kas(ī)",
+      "ahad(ī) only attested with hüč/hīč in corpus",
+      "yak(ī), yek(ī) with distributive and reciprocal uses",
+      "fiɫān(ī)",
+      "yāru",
+      "(ye) čī",
+      "(ye) hin(ī)",
+      "har; har čī/har če; har ke/har kī; har kām",
+      "hardik; har dö",
+      "hüč/hīč; hīčka; hüč kas; hüč/hīč ahad(ī)",
+      "(h)ame; tamām; kwil; kwil čī",
+      "čan(ī); zīyād; kam(ī)",
+      "tir; tirik reported/DoBeS-attested"
+    ],
+    "caveats": [
+      "Harsini-only; no universal Laki claim",
+      "Distinguish corpus attestation, Fattah/DoBeS reports and author hypotheses",
+      "yaktirī only occurrence functions as another one, not reciprocal",
+      "har has separate indefinite, discourse and repetitive adverbial functions",
+      "har dö, (h)ame, qirī and fira have limited or tentative evidence",
+      "Uncertain segmentation before -tir remains uncertain",
+      "No lesson or index entry created"
+    ],
+    "sourceLocators": [
+      "https://www.kurdipedia.org/files/books/2024/607287.PDF",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
