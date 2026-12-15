@@ -1489,3 +1489,14 @@ Also opened the linked SERKEFTIN post “Kurdish Grammar LEKÎ Reference Book (A
 Created teacher-only crosswalk `laki/research-drafts/Course2_Baran_OfficialOutline_vs_Avasin_24Theme_Crosswalk_2026-12-15.md`. It maps each of Avasin's 24 proposed, unnumbered themes against the visible topic outline on SERKEFTIN's official product page for Murat Baran's *Kurdish Grammar LEKÎ Reference Book*. It distinguishes clear catalogue-level overlap, partial overlap and topics not explicit in the visible seller outline. Not-explicit is not treated as absent from the book. The matrix records key limits: the seller outline is not a verified printed TOC; no book pages, forms, paradigms or dialect provenance have been inspected; Baran's romanized forms must not be silently converted to Avasin spelling; Harsini evidence must remain variety-labelled; Course 2 numbering remains unresolved. The new file is registered in the curriculum manifest. No learner lessons/index, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 187. SERKEFTIN audio category and Amazon access check — 2026-12-15
+
+The official SERKEFTIN Audio files category was opened and lists the “Kurdish Grammar LEKÎ Reference Book (Alphabet)” post. The individual post was opened: dated 7 June 2023, categorized as Audio files, tagged `audiofiles` and `laki`. Its accessible rendered page contains no visible playable/downloadable audio asset, transcript or filename. This corroborates the existence of a catalogue post, but no actual audio was retrieved or listened to; pronunciation, letter inventory, completeness and book correspondence remain unverified.
+
+The Amazon UK URL exposed by SERKEFTIN (ASIN B0C6W971BR) was attempted directly but was inaccessible through the current research interface. This is an access limitation, not evidence of unavailability; no Amazon metadata, ISBN, pagination, edition or preview was verified.
+
+Audit §4.7 and the manifest's `audioVerification` and `amazonVerification` fields record these findings. No learner lessons/index, main branch, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
