@@ -132,3 +132,8 @@ The printed images identify a subgroup of dependent compounds with gā(h) ‘pla
 ## 11. Structural/editorial QA of lesson draft
 
 A full read-back found and repaired a malformed derivational-suffix table row (extra cell), separated table continuation rows, and duplicated dependent-compound subsection labels. The lesson now uses sequential subgroup numbers 1–8. The `xanabanān` segmentation no longer attributes it to an unsupported specific verb; the source-attested whole-word gloss ‘henna-ing ceremony’ is retained. The Kurdish gloss for `mirdašurxāna` now accurately identifies a mortuary/morgue rather than a cemetery. `fātakar` remains aligned to the source gloss ‘person who celebrates a funeral’. Read-back checks passed. This remains a Sorani editorial draft, not learner-facing Laki; HOLD remains.
+
+
+## 12. Printed-page image audit of §§4.1–4.2, pp.213–219
+
+Images inspected. Verified and applied the following corrections: p.213 adds `xu(b) → xubī`, `kwilfat → kwilfatī`, `döwɫaman → döwɫamanī`; p.215 confirms `qāɫī → qāɫīča` with `ɫ`; p.219 confirms `dūr` as the base for `düredür`, preserves uncertainty over `-e-`, and records `kišmiš (?)` as uncertain. The teacher assessment key's Q11 note now includes source base `dūr`. The student copy wording remains unchanged; no answer key exposed. Learner-facing HOLD remains.
