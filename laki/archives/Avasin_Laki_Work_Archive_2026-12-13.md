@@ -1552,3 +1552,16 @@ Interrogatives: the audit records `kī`, `ča/če/čī`, `čü`, `čijürī`, `�
 Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_Reflexive_Demonstrative_Interrogative_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniReflexiveDemonstrativeInterrogativeAudit`. No learner lesson or course-index entry created. No changes to main, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 192. Belelli (2021) — Harsini indefinites, quantifiers and `tir` — 2026-12-15
+
+Completed a page-level primary-source audit of §3.6 (printed pp.111–118) and §3.6.1 (pp.118–119) in Sara Belelli's *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703.
+
+The audit records Harsini indefinite pronouns/adjectives and their functions: `kas(ī)`, `ahad(ī)`, `yak(ī)/yek(ī)`, `fiɫān(ī)`, `yāru`, `(ye) čī`, `(ye) hin(ī)`, `har` and its compounds, `hardik/har dö`, `hüč/hīč` and negative compounds, `(h)ame`, `tamām`, `kwil/kwil čī`, `čan(ī)`, `zīyād`, `kam(ī)`. It records the animate/inanimate contrast, suffix interaction, polarity/context, category flexibility and the distinction between direct corpus evidence and secondary-source reports or tentative interpretations.
+
+A key correction: although `yak` can have a reciprocal sense, Belelli says the only textual occurrence of `yaktirī` functions as ‘another one’, not ‘one another’. The form `tir` ‘other/another/else’ is treated separately in §3.6.1; `tirik` is reported via Fattah and DoBeS, not presented as the same level of direct evidence as the Harsini examples.
+
+Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_Indefinites_Quantifiers_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniIndefinitesAudit`. No learner lesson, quiz, answer key or lessons/index entry created. No changes to main, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
