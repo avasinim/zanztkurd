@@ -105,3 +105,13 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Chap
 - هەندێک نموونە لەخۆیاندا چەند پرۆسەیەک کۆدەکەنەوە؛ بۆیە پۆلێنکردنی وشە بە یەک پرۆسەی تاک هەمیشە دروست نییە.
 - خاڵی سەرەکیی چاودێری بۆ دەستکاریی داهاتوو: ڕوونکردنەوەی دۆخی -kar/-dar/-xwar/-gīrān/-banān لە نێوان پاشگر و توخمی لێکدراودا، بەبێ یەکلاکردنەوەی ئەوەی سەرچاوە یەکلا نەکردووەتەوە.
 - **HOLD** بەردەوامە. ئەم پشکنینە دەقی لەکیی فێرخواز دروست ناکات و هیچ پەسەندی زمانەوانی نادات.
+
+
+## 2026-12-14 source audit: verbal-origin suffixes and compounds
+- Audit: `laki/research-drafts/QA_Verbal_Origin_Suffixes_and_Compound_Constituents_v1_0_2026-12-14.md`
+- Corrected lesson: `laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md`
+- Corrected glossary: `laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md`
+- Finding: §4.1 lists -kar, -dar, -xwar, -gīrān and -banān in the derivational suffix discussion; §4.3 analyzes particular words containing them as compounds. These are construction-specific levels, not mutually exclusive labels for the strings in isolation.
+- Occurrence-level cases: fātakar, qwitqwitkara, (māɫ)hāɫunīšāndara, šīrxwar, dasgīrānī, xanabanān.
+- Status: source-faithfulness patch verified pending read-back; learner-facing HOLD remains active.
+- Next gate: re-check every cited occurrence against the printed source and retain all source-specific gloss/uncertainty; no new Laki forms.
