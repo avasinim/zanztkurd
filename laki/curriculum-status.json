@@ -3458,5 +3458,36 @@
       "https://www.kurdipedia.org/files/books/2024/607287.PDF"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniReflexiveDemonstrativeInterrogativeAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_Reflexive_Demonstrative_Interrogative_SourceAudit_2026-12-15.md",
+    "status": "teacher-only-primary-source-page-level-audit; Harsini-only; not-universal-Laki; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "reflexiveReciprocal": "§3.3.3, printed pp.100–103",
+      "demonstratives": "§3.4, printed pp.103–107",
+      "interrogatives": "§3.5, printed pp.107–111"
+    },
+    "evidence": [
+      "reflexive wiž with bound pronoun paradigm",
+      "reciprocal yak attested; yaktir(ik)ī reported but not attested in Harsini corpus",
+      "proximal demonstrative adjectives ī/e; distal a",
+      "demonstrative pronouns ya/ava and yāna/awāna with -la variants",
+      "interrogatives kī, ča/če/čī, čü, čijürī, čan(ī), ku/kura, key, ařā",
+      "kām and mar single occurrences; distinguish Fattah citations from primary Harsini data"
+    ],
+    "caveats": [
+      "Harsini-specific only",
+      "No Laki-wide generalization",
+      "Single-occurrence forms not treated as robust paradigms",
+      "No silent conversion to Avasin orthography",
+      "No learner lesson or lessons/index entry created"
+    ],
+    "sourceLocators": [
+      "https://www.kurdipedia.org/files/books/2024/607287.PDF",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
