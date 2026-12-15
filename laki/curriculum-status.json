@@ -3105,5 +3105,25 @@
       "finding": "Recovered lesson family and student assessment cover Derivation, Reduplication and Compounding; no separate Conversion section or objective found. This does not exclude a separate artifact outside the current repository tree.",
       "decision": "Do not add Conversion as a fourth unit to the recovered word-formation lesson. Retain as unresolved legacy syllabus label pending any separately supplied artifact."
     }
+  },
+  "course1PublishedInterviewTextEvidenceAudit": {
+    "artifact": "laki/research-drafts/Course1_Laki_PublishedInterview_TextEvidence_Audit_2026-12-15.md",
+    "sourceFile": "Library item Pasted text(9).txt; user-provided text copy",
+    "publicSource": "Fampolitic, “لەکی پەل گەورا ئەژ زوان کوردی”, 2026-07-18, https://www.fampolitic.com/home/detail/2140",
+    "status": "published-written-text-source; not audio-verified; not learner-lesson",
+    "attribution": "Interview with Dr. Behrouz Eftekharnia; page reports birthplace Delfan, Lorestan, and upbringing in Harsin, Kermanshah",
+    "permittedUse": [
+      "verbatim written-text analysis with attribution",
+      "cautious lexical/morphological extraction with separate analysis and confidence",
+      "future reading-comprehension pilot after language review"
+    ],
+    "exclusions": [
+      "no IPA or phonetic claims from text alone",
+      "no audio token/timecode claims",
+      "no definitive Harsin or Delfan dialect assignment for all features",
+      "no unverified geographic or phonological claims promoted as course facts"
+    ],
+    "next": "Build a paragraph/question-indexed concordance and verify grammatical claims against dialect-scoped primary sources; locate original interview audio only if lawfully accessible.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
