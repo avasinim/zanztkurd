@@ -1789,10 +1789,19 @@
       "Completed printed-page image check: p.214 visibly has döwɫaman (base for döwɫamanī); p.216 visibly has döwlaman in the -man paragraph and confirms -dā(n) container-noun analysis with āyl → āyldā(n). Corrected earlier p.217 references to p.216.",
       "Added item-specific 3-point marking criteria for short-answer Questions 9–12 in the teacher bank only; student copy unchanged; total remains 20 points. This supports consistent marking but is not independent pedagogical validation.",
       "Reconciled historical first-pass QA statements: -dā(n) general analysis restored and evidence count qualified; V1.5 metadata updated; =ö directly assessed in matching teacher/student Question 7; source spelling variants image-confirmed on pp.214 and 216. These are no longer open verification issues.",
-      "Created a controlled opening-unit adaptation map for the word-formation lesson. It separates the three processes, gives source-grounded Harsini examples, specifies linker/clitic distinctions, and records all Laki learner-facing terminology as TO VERIFY rather than inventing equivalents. This is an editorial bridge, not a Laki translation."
+      "Created a controlled opening-unit adaptation map for the word-formation lesson. It separates the three processes, gives source-grounded Harsini examples, specifies linker/clitic distinctions, and records all Laki learner-facing terminology as TO VERIFY rather than inventing equivalents. This is an editorial bridge, not a Laki translation.",
+      "Separated two previously conflated source contexts: p.216 döwla(t) → döwlaman under -man; p.214 döwɫaman → döwɫamanī under -ī. The latter is not a second -man output."
     ],
     "currentGate": "Opening-unit adaptation map is prepared. The first actual learner-facing Laki sentences still require verified target-variety wording and linguistic/editorial review; also pending: explicit headword policy for döwɫaman/döwlaman and independent pedagogical review.",
-    "adaptationMap": "laki/research-drafts/Laki_Learner_Text_Adaptation_Map_Word_Formation_v1_0_2026-12-14.md"
+    "adaptationMap": "laki/research-drafts/Laki_Learner_Text_Adaptation_Map_Word_Formation_v1_0_2026-12-14.md",
+    "sourceVariantReconciliation": {
+      "status": "corrected in lesson and glossary; source-page verification complete",
+      "finding": "Printed p.216 gives döwla(t) → döwlaman in the -man discussion. Printed p.214 gives döwɫaman → döwɫamanī as a separate -ī derivation. Do not present these as two outputs of one -man rule.",
+      "lesson": "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "glossary": "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
+      "qa": "laki/research-drafts/QA_Harsini_Word_Formation_Cross_Artifact_Review_v4_11_v1_5_2026-12-12.md",
+      "remainingEditorialDecision": "Choose a learner-facing headword only after considering both distinct source contexts; no source normalization is authorized."
+    }
   },
   "learnerFacingAdaptation": {
     "artifact": "laki/research-drafts/Harsini_Word_Formation_Learner_Adaptation_Map_v1_0_2026-12-14.md",
