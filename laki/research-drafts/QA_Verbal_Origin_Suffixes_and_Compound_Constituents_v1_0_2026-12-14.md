@@ -88,3 +88,12 @@ Read back the full learner-draft artifact after the pp.220–225 image audit. Ap
 - Retained `fātakar` with the source gloss ‘person who celebrates a funeral’, without narrowing it to a Fatiha reciter.
 
 Read-back QA: all suffix-table rows have four pipe delimiters (three columns); dependent-compound subgroups 1–8 appear in order; the `xanabanān` description does not claim an unsupported verb derivation; the `mirdašurxāna` gloss says mortuary/morgue. This is editorial QA only. The draft is still Sorani explanatory prose, not learner-facing Laki; HOLD remains.
+
+
+## 12. Printed-page image audit of derivation and reduplication, pp.213–219
+
+Inspected the actual page images for printed pp.213–219. Corrections/additions recorded in the lesson and glossary:
+- p.213 adds source examples `xu(b) → xubī`, `kwilfat → kwilfatī`, and `döwɫaman → döwɫamanī` for suffix `-ī`.
+- p.215 confirms `qāɫī → qāɫīča` with emphatic lateral `ɫ`, not plain `l`.
+- p.219 confirms the base is `dūr` ‘far’ → `düredür` ‘afar, far away’; the source is uncertain whether the medial `-e-` is Persian ezāfe `=e` or an occasional variant of `-a-`. `kišmiš (?)` is also printed with an uncertainty marker and must not be presented as certain evidence.
+The assessment teacher key now identifies `dūr` as the base for Q11's `düredür` example. This image audit does not make the draft learner-ready; HOLD remains.
