@@ -907,3 +907,8 @@ Printed p.216 identifies `-ar` and `-ān` as suffixes forming agent and action n
 ## 84. Translation precision for -(a)vān — 2026-12-15
 
 Printed p.216 describes the Fattah-cited `-(a)vān` suffix as “almost unproductive”. Corrected the Sorani rendering in the lesson and glossary from the ambiguous phrase `نزیکەیی و کەم‌بەرهەم` to `نزیکەی بێ‌بەرهەم`, with the English source wording retained for precision. Its examples `gā → gāvān` and `bāq → bāqavān` remain attributed to Fattah (2000:814), not independently attested in Belelli's Harsini corpus. QA and manifest updated. Learner-facing HOLD remains.
+
+
+## 85. Printed p.225 compound-linker and gloss reconciliation — 2026-12-15
+
+The row-by-row check against the printed p.225 image found that the active lesson and glossary explicitly segmented `pīražin` as `pīr + -a- + žin` and used it alongside `māŋašöw` as an explicit `-a-` example. The source gives `māŋ + šöw → māŋašöw` and `pīr + žin → pīražin` without explicit segmentation of `-a-` in either individual example. Its surrounding general statement says descriptive compounds may occur with or without compound marker `-a-`, but does not assign the marker to these two forms. Removed the unsupported example-level segmentation from lesson and glossary, corrected the lesson quiz to ask about the general function of `-a-`, and updated adaptation map, QA and manifest. Also corrected `kwiř pādišā` to ‘prince, king’s son’ (`شاژادە؛ کوڕی پاشا`), restored the source’s ‘tomorrow’ sense for `šöso`, and retained the source gloss `tickle` for `xitīmitī`. HOLD remains.
