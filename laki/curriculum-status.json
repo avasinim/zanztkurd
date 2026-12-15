@@ -1638,6 +1638,58 @@
       ],
       "status": "Source-backed Harsini research audit; not learner-facing prose",
       "caveats": "Keep protasis/apodosis separate; preserve semantic distinctions and uncertainty; do not generalize to all Laki varieties; appendix index 384 is not canonical lesson numbering."
+    },
+    "sourceAuditDerivation": {
+      "source": "Belelli 2021, Chapter 4 §4.1, printed pp.213–218",
+      "dialect": "Harsini only",
+      "overview": "Derivation through suffixation and prefixation; suffixation more widespread; only a limited subset of suffixes productive.",
+      "productiveOrCommonSuffixes": [
+        "-ī: abstract/concrete nouns, activity nouns, relational/origin adjectives",
+        "-ī(n): material/colour adjectives",
+        "-in: adjectives",
+        "-a: concrete nouns and action nouns; may combine with -īn"
+      ],
+      "diminutiveAndHypocoristic": [
+        "-aɫa",
+        "-üla",
+        "-ik/-ka",
+        "-ak",
+        "-ča",
+        "-čik/-čka",
+        "-jik"
+      ],
+      "otherSuffixes": [
+        "-gar",
+        "-čī",
+        "-(a)vān",
+        "-(i)ssān",
+        "-dā(n)",
+        "-man",
+        "-sān",
+        "-wāna",
+        "-wānik",
+        "-ar",
+        "-ān",
+        "-ānī",
+        "-(y)atī",
+        "-āna",
+        "-akī"
+      ],
+      "prefixes": [
+        "hām- shared quality",
+        "nā- negative/opposite",
+        "lā- Arabic-origin occasional lexicalized loans",
+        "bī- without and bā- with; may alternatively be analyzed as copulative compounds"
+      ],
+      "evidenceCaveats": [
+        "Many diminutive-like forms are lexicalized and may not retain diminutive meaning.",
+        "Most listed suffixes are less productive or occasional; do not infer productivity from presence in a word.",
+        "bī-/bā- formations have an alternative compound analysis.",
+        "Preserve source forms such as mašey and taɫāʔī.",
+        "Evidence is Harsini-specific; Avasin spellings are separate editorial adaptations."
+      ],
+      "status": "Source-backed research audit; not learner-facing prose",
+      "next": "§4.2 Reduplication, pp.218–220"
     }
   }
 }
