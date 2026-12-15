@@ -1743,3 +1743,16 @@ Reviewed the existing teacher-facing source audit `laki/research-drafts/Course2_
 No duplicate lesson or duplicate source audit was created. The existing audit was preserved and updated only to include the required Avasin credit line. It is now registered in `laki/curriculum-status.json` as `course2HarsiniPersonalEndingsSourceAudit`. The material remains teacher-only, Harsini-specific and not learner-ready. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 203. Preservation, registration and scope check — Harsini Present-stem finite constructions — 2026-12-15
+
+Reviewed the existing source audit `laki/research-drafts/Course2_Harsini_PresentStem_Constructions_SourceAudit_2026-12-13.md` together with its teacher assessment blueprint `laki/research-drafts/Course2_Harsini_PresentStem_Constructions_Assessment_Blueprint_v1_0_2026-12-15.md`. The source audit covers Belelli (2021), §§3.13.6.1–3.13.6.3, printed pp.162–168: Present Indicative, Present Subjunctive, Imperative and Prohibitive.
+
+Preserved distinctions include: Present Indicative `ma-/m-` and preceding-host `=a`; Present Subjunctive `bi-/b-`; Prohibitive `na-) replacing `bi-`; the two-person Imperative; irregular `dāštin` ‘have’ and ‘go’; possible 2PL Imperative/Prohibitive versus 3PL Subjunctive ambiguity; and the author's cautious treatment of inserted /t/ and /a/ before following clitics. Harsini-specific scope, secondary Fattah example provenance, and the absence of independent corpus-audio verification remain explicit.
+
+The existing source audit received the required Avasin credit line and is now registered in `laki/curriculum-status.json` as `course2HarsiniPresentStemConstructionsSourceAudit`. The related 12-item assessment blueprint remains teacher-only, not a student quiz. No learner lesson, answer key for learners, or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; official repository record https://unora.unior.it/handle/11574/204065.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
