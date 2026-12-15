@@ -137,3 +137,8 @@ A second direct inspection of the printed p.219 image shows the base is `dür` �
 ## 20. Superseding p.215 transcription correction: qālī, not qāɫī
 
 The printed p.215 image reads `qālī` ‘carpet’ → `qālīča` ‘small carpet, rug’, with plain `l`, not emphatic `ɫ`. The earlier `qāɫī → qāɫīča` notation in section 12 was a misreading and is withdrawn. Lesson and glossary have been corrected to `qālī` and `qālīča`. This contrasts with the emphatic `ɫ` confirmed in `gwiɫ` (p.222) and `kaɫašer` (p.225); do not normalize these distinct source forms.
+
+
+## 21. Preserve uncertainty and gloss for kišmiš, p.219
+
+The printed p.219 image gives `kišmiš` ‘raisin’ followed by `(?)`. The lesson now records the source gloss ‘raisin’ (Kurdish: مویز/کشمش) while retaining the uncertainty marker; the glossary records it as an uncertain lexical form without assigning a segmentation or treating it as decisive evidence for reduplication.
