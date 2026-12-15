@@ -2359,5 +2359,42 @@
       "complete Laki learner-facing lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2NonFiniteVerbalFormsAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_NonFiniteVerbalForms_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3, §3.13.9, pp.176–177; §3.13, p.144; Fattah (2000:385ff., 513) only as cited secondarily by Belelli",
+    "itemCount": 12,
+    "itemCodes": [
+      "NF01",
+      "NF02",
+      "NF03",
+      "NF04",
+      "NF05",
+      "NF06",
+      "NF07",
+      "NF08",
+      "NF09",
+      "NF10",
+      "NF11",
+      "NF12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "both non-finite forms are based on the Past stem",
+      "Infinitive suffix -(i)n has conditionally realized vowel after consonant-final stems",
+      "Past Participle suffix distribution is attributed to Fattah as cited by Belelli",
+      "example (354) is secondary-source evidence, not independently corpus-verified in the audit",
+      "Past Participles are infrequent in the available material",
+      "Present-Gerund-like value in example (355) is exceptional and must not be generalized",
+      "no invented Laki forms or paradigms"
+    ],
+    "remainingGates": [
+      "verify examples and suffix notation against printed-page images",
+      "independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "convert blueprint into student assessment only after lesson stabilization",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
