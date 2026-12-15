@@ -1988,5 +1988,30 @@
       "apply Avasin orthography/reference/credit checks and test page"
     ],
     "evidenceLimit": "No new corpus or audio token was verified by this dossier."
+  },
+  "course2NounMorphologyTeachingPackage": {
+    "status": "source-controlled-four-unit-teacher-package; not learner-ready; canonical-numbering-unresolved",
+    "source": "Belelli (2021), Chapter 3, §3.1, pp.71–88",
+    "file": "laki/research-drafts/Course2_Harsini_NounMorphology_TeachingPackage_v1_0_2026-12-15.md",
+    "units": [
+      "gender-and-bare-nouns",
+      "definiteness-and-indefiniteness",
+      "plural-morphology",
+      "ezafe-and-nominal-relations"
+    ],
+    "dialectScope": "Harsini of Harsin only",
+    "safeguards": [
+      "preserve -e/-ī distribution uncertainty",
+      "distinguish -a definite suffix from =a clitics",
+      "treat -el and borrowed plural patterns as limited evidence",
+      "no invented Laki forms"
+    ],
+    "remainingGates": [
+      "verify printed pages 71–88 and examples against source images/corpus",
+      "write learner-facing Laki prose",
+      "independent Laki language and teacher review",
+      "prepare student quiz and separate teacher key after text stabilization",
+      "Avasin orthography and technical QA"
+    ]
   }
 }
