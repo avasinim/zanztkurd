@@ -127,3 +127,8 @@ The printed source (Chapter 4, §4.3.2, p.222) gives `tafrī(h)` ‘amusement, l
 ## 18. Superseding printed-image correction: emphatic lateral in gwiɫ and kaɫašer
 
 Re-inspection of the actual printed page images supersedes the earlier plain-`l` readings recorded in sections 14 and 15. Printed p.222 shows `(gwiɫ)` ‘flower’ with emphatic lateral `ɫ`, and printed p.225 shows `kaɫašer` ‘rooster [lit. lion-head]’ with `ɫ`; its first constituent is separately given as `kala` ‘head’. Thus preserve the source contrast `kala + šer → kaɫašer` and do not normalize the output to `kalašer`. The lesson and glossary have been corrected. The earlier claims that `gwil` and `kalašer` have plain `l` are withdrawn.
+
+
+## 19. Superseding p.219 transcription correction: dür, not dūr
+
+A second direct inspection of the printed p.219 image shows the base is `dür` ‘far’ → `düredür` ‘afar, far away’. The earlier transcription `dūr` in sections 12 and 17 and the assessment key was incorrect; the image's vowel is `ü`, not long `ū`. Lesson, glossary, and teacher key have been corrected to `dür`. The source's uncertainty about the medial `-e-` remains unchanged. The earlier `dūr` claim is withdrawn.
