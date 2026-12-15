@@ -107,6 +107,23 @@ Schmidinger's substantive points, paraphrased:
 
 **Research use for Avasin:** this review supports treating Baran's work as a concise English-language beginner/reference grammar and as one bibliographic input for Course 2 research. It does not authorize direct transfer of its forms into Laki learner lessons. Obtain the actual book and inspect examples, variety provenance, and orthographic conventions before adaptation. Keep classification wording neutral and attributed.
 
+
+## 4.5 Official SERKEFTIN product page, sales route and ISBN lead
+
+The publisher/retailer’s own product page is now located: **https://serkeftin.com/en/produkt/kurdish-grammar-leki-reference-book/**. It identifies the product as *Kurdish Grammar LEKÎ Reference Book*, author Murat Baran, product ID **8844**, displayed price **£9.90**, category Laki/Lekî, and a BUY link to Amazon UK. Importantly, the product page's own field **Publisher** says **Amazon publishing** (not SERKEFTIN). This clarifies that SERKEFTIN operates the catalogue/product page and sales route, while the platform/publishing imprint is identified there as Amazon publishing. The earlier review's **Eigenverlag** may refer to self-publishing; the three labels are now plausibly compatible, but the title/copyright page is still needed for a definitive imprint statement.
+
+The Amazon UK BUY link exposed from the official product page points to ASIN **B0C6W971BR**. A secondary bibliographic trace (mirrored Laki-language article bibliography) gives **ISBN 979-8396561472** and cites the book as Baran, Murat (2023), *Kurdish Grammar: Lekî Reference Book*, Kwêyeşt: Amazon publishing. The ISBN is not displayed on the official SERKEFTIN product page or the review excerpt, so it remains a **secondary-source lead**, not yet a primary-source verified identifier. Do not treat the ISBN as confirmed until an Amazon/title-page/copyright-page record is inspected.
+
+The product page repeats the full contents outline and states that the Laki alphabet can be found among SERKEFTIN's audio files. This is a separate, potentially useful companion resource, but it does not mean the complete book PDF is available. Kurdipedia still explicitly marks the book PDF unavailable. Current displayed price and BUY link are time-sensitive and may change.
+
+Sources:
+- SERKEFTIN official product page, product ID 8844, price, publisher field, description, contents, audio pointer and Amazon BUY link: https://serkeftin.com/en/produkt/kurdish-grammar-leki-reference-book/ (lines 31–57, 58–118).
+- SERKEFTIN official book catalogue: https://serkeftin.com/en/product-category/books/ (lines 59–66).
+- Kurdipedia catalogue record, which lists SERKEFTIN as publisher but PDF unavailable: https://www.kurdipedia.org/Default.aspx?lng=8&q=20230904181514518832.
+- Secondary ISBN trace: https://apocalypse.henryratterman.com/content/wikipedia_en_all_nopic_2026-03/Laki_language (bibliography entry for Baran 2023; derivative source, not primary bibliographic authority).
+
+**Next evidence gate:** inspect the Amazon product record by ASIN B0C6W971BR and obtain a physical copy or its copyright/title pages; verify ISBN, exact place/imprint, pagination, edition and publication date. Also inspect the official SERKEFTIN Laki alphabet audio resource separately and record its actual files/content without assuming it is the book's complete audio companion.
+
 ## 5. Next verification gate
 
 Obtain a lawful copy or clear photographs/scans of:
