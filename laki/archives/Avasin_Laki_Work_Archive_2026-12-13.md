@@ -1656,3 +1656,68 @@ Postverbal particles recorded include `=ör`, `=(e)r`, `=(i)rā/=(a)rā`, `=ā` 
 Created teacher-only audit `laki/research-drafts/Course2_Belelli_Harsini_ComplexVerbs_SourceAudit_2026-12-15.md` and registered manifest key `course2BelelliHarsiniComplexVerbsAudit`. Harsini-specific, source romanization and evidence provenance preserved. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No main-branch or production changes, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 200. Complete inventory of research drafts present on the feature branch — 2026-12-15
+
+This addendum is a preservation index of **all 45 research-draft Markdown files dated 2026-12-15** found in the repository tree on the active feature branch at commit `e578075e2e14d1c6fd5efb7a21e6d42c80bbfde0`. It is deliberately an inventory, not a claim that every file is a final lesson or that every file has the same evidence status. Existing detailed archive sections 185–199 remain authoritative for the topics they discuss; this index also captures drafts and teaching/assessment artifacts that were not individually named in those sections.
+
+### Course 1 research and evidence files
+- `laki/research-drafts/Course1_Intro_Language_Dialect_ResearchMethod_LessonPlan_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course1_Laki_Interview_QuestionIndexed_TextConcordance_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course1_Laki_PublishedInterview_TextEvidence_Audit_2026-12-15.md`
+- `laki/research-drafts/Course1_Qamus1978_AlphabeticSection_Index_v1_0_2026-12-15.md`
+
+### Course 2 research, source audits, teaching packages and assessment blueprints
+- `laki/research-drafts/Course2_Baran_CrossVariety_CatalogueOutline_Architecture_Audit_2026-12-15.md`
+- `laki/research-drafts/Course2_Baran_OfficialOutline_vs_Avasin_24Theme_Crosswalk_2026-12-15.md`
+- `laki/research-drafts/Course2_Belelli_Harsini_Adpositions_SourceAudit_2026-12-15.md`
+- `laki/research-drafts/Course2_Belelli_Harsini_Adverbs_SourceAudit_2026-12-15.md`
+- `laki/research-drafts/Course2_Belelli_Harsini_ComplexVerbs_SourceAudit_2026-12-15.md`
+- `laki/research-drafts/Course2_Belelli_Harsini_Conjunctions_SourceAudit_2026-12-15.md`
+- `laki/research-drafts/Course2_Belelli_Harsini_DiscourseParticles_AdditiveClitic_SourceAudit_2026-12-15.md`
+- `laki/research-drafts/Course2_Belelli_Harsini_Indefinites_Quantifiers_SourceAudit_2026-12-15.md`
+- `laki/research-drafts/Course2_Belelli_Harsini_NounMorphology_PersonalPronouns_SourceEvidence_Audit_2026-12-15.md`
+- `laki/research-drafts/Course2_Belelli_Harsini_Numerals_Classifiers_MeasureWords_SourceAudit_2026-12-15.md`
+- `laki/research-drafts/Course2_Belelli_Harsini_Reflexive_Demonstrative_Interrogative_SourceAudit_2026-12-15.md`
+- `laki/research-drafts/Course2_Belelli_Harsini_VerbalStems_Causatives_Passives_SourceAudit_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Adjectives_Comparison_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Adpositions_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Adverbs_DiscourseParticles_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_ArgumentStructure_Alignment_InformationStructure_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_ComplexVerbs_LightVerbs_VerbalParticles_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Conjunctions_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Conversion_CategoryFlexibility_SourceAudit_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Copula_Existentials_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Demonstratives_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Interrogatives_Indefinites_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Modal_NegativePrefixes_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Modality_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_NonFiniteVerbalForms_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_NounMorphology_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_NounMorphology_TeachingPackage_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Numerals_Classifiers_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_PastStem_Constructions_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Perfect_Pluperfect_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_PersonalEndings_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_PersonalPronouns_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Physical_Mental_Emotional_States_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_PresentStem_Constructions_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Progressive_Periphrasis_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_StemAlternations_Causatives_Passives_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_Syntax_Coordination_Subordination_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_VerbalStems_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Laki_GrammarBook_Bibliographic_and_Structure_Verification_2026-12-15.md`
+
+### Cross-course completion planning
+- `laki/research-drafts/Laki_Two_Course_Completion_Plan_2026-12-15.md`
+
+### Preservation and interpretation notes
+- Every path above was present in the feature-branch repository tree at the recorded branch head. The detailed file content remains in its own file; this index does not duplicate or replace those contents.
+- Some source audits are registered in `laki/curriculum-status.json`; some teaching packages and assessment blueprints are standalone supporting artifacts and are not represented by a one-to-one manifest key. Absence of a dedicated manifest key is not evidence that the file is lost.
+- Harsini-specific evidence and teacher-facing assessment blueprints remain teacher/research materials, not approved universal Laki content or learner-ready lessons.
+- No draft is promoted to the canonical learner sequence by this inventory. No incomplete learner content is added to `lessons/index.json`.
+- Existing project restrictions remain: work stays on `feat/avasin-laki-pathway-activation-2026-12-12`; PR #144 remains Draft/unmerged; no change to `main`, production data, deployment or publication is authorized by this archive operation.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
