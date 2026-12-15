@@ -1630,3 +1630,16 @@ The §3.14.1 cross-reference adds clause-level `valī` (‘but, however’) and 
 Created teacher-only audit `laki/research-drafts/Course2_Belelli_Harsini_Conjunctions_SourceAudit_2026-12-15.md` and registered manifest key `course2BelelliHarsiniConjunctionsAudit`. Harsini-specific, source romanization preserved, no learner lesson, quiz, answer key or `lessons/index.json` entry created. No main-branch or production changes, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 198. Belelli (2021) — Harsini verbal stems, causatives and passives source audit — 2026-12-15
+
+Completed a primary-source page-level audit of §3.13 overview and §§3.13.1–3.13.1.4 (printed pp.144–152) in Sara Belelli, *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703.
+
+The audit records the Present/Past stem opposition and the constructions built on each stem. It distinguishes predictable stem correspondences from unpredictable pairs involving vowel alternation, contraction and suppletion. Prefix-conditioned lenition, glide formation, /h/ deletion and vowel coalescence are noted as processes that can obscure stem shapes. Asterisked stems are treated as reconstructed or unattested rather than as corpus evidence; primary Harsini attestations are separated from forms reported by Fattah or Lazard.
+
+The causative section is qualified: the `-in-` Present / `-ān-` Past formation is often better understood as transitivizing, since not all derived verbs have a factitive meaning and lexical restrictions apply. Passive forms are sparsely attested; the `-ir-` Present / `-yā-` Past pattern is reported cautiously, and Fattah's alternative proposal remains unvalidated by Belelli's primary data.
+
+Created teacher-only audit `laki/research-drafts/Course2_Belelli_Harsini_VerbalStems_Causatives_Passives_SourceAudit_2026-12-15.md` and registered manifest key `course2BelelliHarsiniVerbalStemsCausativesPassivesAudit`. Harsini-specific, source romanization and asterisk qualifications preserved. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to main, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
