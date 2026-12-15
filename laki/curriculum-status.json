@@ -2510,5 +2510,44 @@
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2CopulaExistentialsAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Copula_Existentials_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §§3.13.10–3.13.11.3, pp.178–188; Fattah (2000:522ff., 525, 529) cited secondarily",
+    "itemCount": 12,
+    "itemCodes": [
+      "CE01",
+      "CE02",
+      "CE03",
+      "CE04",
+      "CE05",
+      "CE06",
+      "CE07",
+      "CE08",
+      "CE09",
+      "CE10",
+      "CE11",
+      "CE12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "distinguish Present clitic copula, independent negative Present copula, Past clitic copula and full verb bīn",
+      "Past clitic copula forms Pluperfect; past copular clauses use full Preterite forms of bīn in available data",
+      "bīn paradigm partly reconstructed from sparse evidence and Fattah; native-speaker checking required",
+      "preserve uncertain and reconstructed forms such as =ya? and *wu-",
+      "hā- is a special Present locative-existential construction with postverbal location",
+      "negative Present hā- existential uses independent negative Present copula",
+      "other tense/mood existential constructions use bīn and locative position may vary",
+      "no invented forms, paradigms or examples"
+    ],
+    "remainingGates": [
+      "verify forms and examples against printed-page images pp.179–188",
+      "inspect separate corpus transcription and audio",
+      "native-speaker checking of reconstructed bīn paradigm",
+      "independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
