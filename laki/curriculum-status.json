@@ -2245,5 +2245,42 @@
       "convert blueprint into student assessment only after lesson stabilization",
       "resolve Course 2 canonical sequence"
     ]
+  },
+  "course2DemonstrativesAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Demonstratives_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3, §3.4, pp.103–106",
+    "itemCount": 12,
+    "itemCodes": [
+      "DEM01",
+      "DEM02",
+      "DEM03",
+      "DEM04",
+      "DEM05",
+      "DEM06",
+      "DEM07",
+      "DEM08",
+      "DEM09",
+      "DEM10",
+      "DEM11",
+      "DEM12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "distinguish demonstrative adjectives from demonstrative pronouns",
+      "preserve proximal ī/e and distal a forms",
+      "demonstrative clitic =a attaches to the end of the full noun phrase",
+      "disambiguate homophonous =a morphemes by context and syntax",
+      "preserve -al in yānala and awānala",
+      "do not conflate demonstrative and personal pronouns",
+      "no invented Laki examples"
+    ],
+    "remainingGates": [
+      "verify source examples against page images",
+      "independent linguistic/teacher review",
+      "complete Laki learner-facing lesson text",
+      "convert blueprint into student assessment only after lesson stabilization",
+      "resolve Course 2 canonical sequence"
+    ]
   }
 }
