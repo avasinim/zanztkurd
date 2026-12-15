@@ -1721,3 +1721,16 @@ This addendum is a preservation index of **all 45 research-draft Markdown files 
 - Existing project restrictions remain: work stays on `feat/avasin-laki-pathway-activation-2026-12-12`; PR #144 remains Draft/unmerged; no change to `main`, production data, deployment or publication is authorized by this archive operation.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 201. Belelli (2021) — Harsini modal and negative prefixes source audit — 2026-12-15
+
+Completed a page-level primary-source audit of §3.13.3 (printed pp.157–159), §3.13.4 (printed p.159), and the morphophonological cross-reference §2.5.1 (printed pp.63–67) in Sara Belelli, *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703.
+
+The audit records `ma-/m-` for Present Indicative and Imperfect formation, including its attachment to Present vs. Past stems, the normally associated preceding clitic `=a` (=IND), its vowel-conditioned absence/optionality, the lack of primary stress attraction, and incompatibility with `dāštin` ‘to have’. It distinguishes `bi-/b-` for Subjunctive and Imperative, its optional omission with complex verbs, and its incompatibility with `dāštin`.
+
+Negation is separated by tense/mood: `ni-` combines with `ma-` for negative Present Indicative and Imperfect, excluding affirmative `=a`; `na-/n-` negates the other tenses and moods and excludes `bi-`. Prefix-triggered changes before stems beginning /b/, /d/, /h/, /w/ and /y/ are cross-referenced to §2.5.1 rather than simplified into a single unqualified rule. The source's statement that negative `ma-` Prohibitive is unattested in the available Harsini material is retained with the author's explicit caveat that its absence cannot be decisively excluded.
+
+Created teacher-only audit `laki/research-drafts/Course2_Belelli_Harsini_Modal_NegativePrefixes_SourceAudit_2026-12-15.md` and registered manifest key `course2BelelliHarsiniModalNegativePrefixesAudit`. Harsini-specific evidence, source romanization, morpheme boundaries and uncertainty are preserved. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
