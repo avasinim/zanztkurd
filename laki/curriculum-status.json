@@ -3044,5 +3044,32 @@
       "complete learner-facing Laki prose",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2ConversionCategoryFlexibilitySourceAudit": {
+    "status": "teacher-research-audit-drafted; conversion-as-zero-derivation-not-established",
+    "file": "laki/research-drafts/Course2_Harsini_Conversion_CategoryFlexibility_SourceAudit_2026-12-15.md",
+    "source": "Belelli (2021), §§3.2, 3.9, Chapter 4 §§4.1–4.3, pp.89–93, 126–130, 213–225",
+    "variety": "Harsini of Harsin only",
+    "findings": [
+      "Chapter 4 contents list derivation, reduplication and compounding; no dedicated conversion section",
+      "§3.2 describes adjective/noun category flexibility with examples (78)–(81)",
+      "§3.2 example (83) and §3.9 describe adjective-adverbs",
+      "§3.9 describes adverb-nouns with nominal properties",
+      "these uses establish functional/category flexibility, not necessarily lexical zero derivation"
+    ],
+    "safeguards": [
+      "do not claim a productive zero-derivation rule without independent evidence",
+      "do not relabel every syntactic function shift as lexical conversion",
+      "do not infer a full conversion inventory from isolated examples",
+      "retain 'conversion' only as a historical syllabus label pending recovery of original lesson artifact",
+      "do not assign canonical lesson number or add to lessons/index.json",
+      "Harsini evidence is not generalizable to all Laki"
+    ],
+    "remainingGates": [
+      "inspect printed page images pp.89–91 and 126–130",
+      "verify example tokens against corpus transcription and audio",
+      "recover and compare historical conversion lesson artifact",
+      "qualified Harsini speaker and independent linguist review"
+    ]
   }
 }
