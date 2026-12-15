@@ -1786,7 +1786,9 @@
       "Revised Question 7 in teacher and student assessment copies to test =ö and distinguish qwitqwit, qwitöqāt and qāčöqwil; preserved 12 questions and 20 points.",
       "Compared morphology tables: 24 grouped lesson rows, 86 granular glossary entries, 20 exact shared morphology headings; differences are primarily granularity and expanded lexical indexing.",
       "Completed printed-page image check: p.214 visibly has döwɫaman (base for döwɫamanī); p.216 visibly has döwlaman in the -man paragraph and confirms -dā(n) container-noun analysis with āyl → āyldā(n). Corrected earlier p.217 references to p.216.",
-      "Added item-specific 3-point marking criteria for short-answer Questions 9–12 in the teacher bank only; student copy unchanged; total remains 20 points. This supports consistent marking but is not independent pedagogical validation."
-    ]
+      "Added item-specific 3-point marking criteria for short-answer Questions 9–12 in the teacher bank only; student copy unchanged; total remains 20 points. This supports consistent marking but is not independent pedagogical validation.",
+      "Reconciled historical first-pass QA statements: -dā(n) general analysis restored and evidence count qualified; V1.5 metadata updated; =ö directly assessed in matching teacher/student Question 7; source spelling variants image-confirmed on pp.214 and 216. These are no longer open verification issues."
+    ],
+    "currentGate": "Only three active gates remain: learner-facing Laki adaptation with linguistic/editorial review; explicit learner headword policy for source variants döwɫaman/döwlaman; independent pedagogical review/pilot."
   }
 }
