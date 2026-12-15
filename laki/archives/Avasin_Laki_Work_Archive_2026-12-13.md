@@ -1756,3 +1756,16 @@ The existing source audit received the required Avasin credit line and is now re
 **Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; official repository record https://unora.unior.it/handle/11574/204065.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 204. Preservation, registration and evidence-limit review — Harsini Past-stem finite constructions — 2026-12-15
+
+Reviewed the existing source audit `laki/research-drafts/Course2_Harsini_PastStem_Constructions_SourceAudit_2026-12-13.md` and its teacher assessment blueprint `laki/research-drafts/Course2_Harsini_PastStem_Constructions_Assessment_Blueprint_v1_0_2026-12-15.md`. The source audit covers Belelli (2021), §3.13.7.1–3.13.7.3, printed pp.169–173: Preterite, Imperfect and Past Subjunctive.
+
+The review preserves the distinction between Preterite (Past stem + personal endings; negative `na-`), Imperfect (`ma-` + Past stem + personal endings), and the reported Past Subjunctive (`bi-` + Past stem + `-ā-` + endings). It retains Belelli's note that Present Perfect is generally preferred for unspecified past events, the Harsini/Laki-Kermanshahi qualification of the Imperfect, and the competing analyses of `-ā-` in `ma-wāry-ā-ø` rather than treating it as a proven productive infix.
+
+The Past Subjunctive paradigm is explicitly attributed to Fattah (2000:389) as cited by Belelli; the book reports only one example in the available Harsini material and calls the information provisional. This is not a broadly corpus-established paradigm. The existing source audit received the required Avasin credit and is registered as `course2HarsiniPastStemConstructionsSourceAudit` in `laki/curriculum-status.json`. Its related 12-item assessment remains teacher-only. No learner lesson, learner quiz, or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Sara Belelli (2021), DOI 10.20378/irb-51703; official book record https://unora.unior.it/handle/11574/204065; separately catalogued corpus https://fd-repo.uni-bamberg.de/records/53x0k-zxv69.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
