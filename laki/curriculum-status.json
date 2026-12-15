@@ -888,7 +888,8 @@
     "laki/research-drafts/Course2_Harsini_Corpus_WordOrder_Access_Audit_2026-12-13.md",
     "laki/research-drafts/Course1_Lesson07_Harsini_N_Epenthesis_Retention_Pilot_2026-12-13.md",
     "laki/research-drafts/Course1_Lesson08_Harsini_Lexical_and_Morphological_Stress_Pilot_2026-12-13.md",
-    "laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md"
+    "laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md",
+    "laki/research-drafts/Laki_Learner_Text_Adaptation_Map_Word_Formation_v1_0_2026-12-14.md"
   ],
   "nextGate": "Continue with the user's supplied Laki recordings: establish file access in the active work session; create timestamped segments; transcribe only audible tokens; retain unclear spans; then annotate IPA, morphology and translation in separate layers under the Audio Transcription and Annotation Standard. Do not require the user to recruit or provide a speaker. Treat songs/recitations as performance-register evidence and do not infer a variety from filename or performer name. The Bamberg Harsini corpus transcript/audio may be pursued as optional, variety-specific corroboration if access is available; verify checksums and permissions before use. Do not mark any lesson audio-verified until its relevant tokens are actually checked against audio. Learner-facing Laki prose and original lesson-sequence recovery remain separate publication gates.",
   "archiveSnapshots": [
@@ -1787,8 +1788,10 @@
       "Compared morphology tables: 24 grouped lesson rows, 86 granular glossary entries, 20 exact shared morphology headings; differences are primarily granularity and expanded lexical indexing.",
       "Completed printed-page image check: p.214 visibly has döwɫaman (base for döwɫamanī); p.216 visibly has döwlaman in the -man paragraph and confirms -dā(n) container-noun analysis with āyl → āyldā(n). Corrected earlier p.217 references to p.216.",
       "Added item-specific 3-point marking criteria for short-answer Questions 9–12 in the teacher bank only; student copy unchanged; total remains 20 points. This supports consistent marking but is not independent pedagogical validation.",
-      "Reconciled historical first-pass QA statements: -dā(n) general analysis restored and evidence count qualified; V1.5 metadata updated; =ö directly assessed in matching teacher/student Question 7; source spelling variants image-confirmed on pp.214 and 216. These are no longer open verification issues."
+      "Reconciled historical first-pass QA statements: -dā(n) general analysis restored and evidence count qualified; V1.5 metadata updated; =ö directly assessed in matching teacher/student Question 7; source spelling variants image-confirmed on pp.214 and 216. These are no longer open verification issues.",
+      "Created a controlled opening-unit adaptation map for the word-formation lesson. It separates the three processes, gives source-grounded Harsini examples, specifies linker/clitic distinctions, and records all Laki learner-facing terminology as TO VERIFY rather than inventing equivalents. This is an editorial bridge, not a Laki translation."
     ],
-    "currentGate": "Only three active gates remain: learner-facing Laki adaptation with linguistic/editorial review; explicit learner headword policy for source variants döwɫaman/döwlaman; independent pedagogical review/pilot."
+    "currentGate": "Opening-unit adaptation map is prepared. The first actual learner-facing Laki sentences still require verified target-variety wording and linguistic/editorial review; also pending: explicit headword policy for döwɫaman/döwlaman and independent pedagogical review.",
+    "adaptationMap": "laki/research-drafts/Laki_Learner_Text_Adaptation_Map_Word_Formation_v1_0_2026-12-14.md"
   }
 }
