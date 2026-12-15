@@ -411,3 +411,15 @@ Disposition: these two textual inconsistencies are repaired and read-back checke
 A source-level check of Belelli (2021) §§3.1.5.2 and 3.1.6.2 identified an ambiguity/error in Q5. In §3.1.5.2, =a is the compound marker of an open/free compound construction, linking a head noun to a determiner. In §3.1.6.2, the same written form =a is used for a distinct demonstrative particle. Neither should be conflated with the internal compound linker -a- or the conjoining clitic =ö. Corrected the teacher bank and student copy Q5 option B to identify the §3.1.5.2 function explicitly; revised the glossary entry and usage rule to record both homographic functions separately.
 
 Also reconciled the glossary's remaining stale p.219 note so the base of düredür is consistently dūr. Read-back verification required. Q5 remains a single-best-answer item after the correction. HOLD remains pending full assessment audit and independent pedagogical review.
+
+
+## 48. Assessment items 1 and 8–12: scope precision, duplication, and segmentation — 2026-12-15
+
+Completed a first item-by-item audit of all 12 assessment prompts against lesson V4.11, source audit §§7.1–7.9, and the compounding source-verification note.
+
+- Q1 was potentially ambiguous because the book's introductory broad classification and the formal subsection headings do not use exactly the same labels. Reworded it to ask specifically about the formal §4.3 structure: §4.3.1 Copulative and §4.3.2 Determinative. The teacher rationale now explicitly notes the broader introductory terminology, preventing a false claim that the source uses one invariant two-label taxonomy.
+- Q8 and Q12 duplicated the same corpus-versus-Fattah provenance skill. Q8 remains the item on the two -(a)vān examples cited from Fattah (2000). Replaced Q12 with a distinct source-reading item on why māŋašöw and pīražin must not be mechanically segmented with -a-: the source gives surface forms and constituents but does not print that segmentation for either individual example.
+- Updated the student copy to match the revised Q1 and Q12 prompts. Updated Q12's teacher answer and three-point rubric.
+- Q3, Q4, Q6, and Q7 match the lesson's attested classifications on the current evidence. Q5's revised key distinguishes internal -a- from the §3.1.5.2 open/free compound marker =a. Q9–Q11 remain provisionally aligned; their detailed rubric/source audit is not yet closed.
+
+No claim of full assessment validation: distractor quality, item difficulty, and independent teacher/learner pilot remain open. HOLD remains in force.
