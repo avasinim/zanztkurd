@@ -941,3 +941,11 @@ Confirmed that the artifacts preserve the source's dual presentation: these are 
 Rechecked source-verification §3.2 (printed p.222) against glossary V1.5 and lesson V4.11. The source's subgroup heading explicitly marks qualified-before-qualifier order. For this subgroup, the first element is the semantic head and the second is its qualifier: `kwiř pādišā`, `kaf köwš`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `pišt čam`, `žīr baqaɫ`, `sarčupī`, and `sarā`. The source's lexical glosses support these roles; do not generalize this ordering to other dependent compounds.
 
 Source §3.2 then separately marks `sā` and less integrated `sāhib` ‘owner’ as heads in `sā māɫ` and `sāhib ʕazā`, with the following noun as qualifier. Updated glossary notes accordingly. Corrected `sarā` base notation to `sar + āw/āv` exactly as source §3.2 writes it (surface `sarā`) and added `sar + čupī` for `sarčupī`. Lesson already reflects the two order subgroups and required no change. QA section 30 records evidence and limits. HOLD remains.
+
+## 91. Verbal-origin compound subgroup: suffix inventory versus whole-word compound analysis — 2026-12-15
+
+Reconciled the §4.1 suffix inventory (printed pp.216–217) with dependent compounds in §4.3.2 (printed p.223). The p.217 image confirms `-kar`, `-dar`, `-xwar`, `-gīrān`, and `-banān` as suffixes in the §4.1 inventory, each printed with a leading hyphen and a gloss. Earlier QA wording that denied their established suffix status is superseded.
+
+The source also analyzes complete lexical forms as dependent compounds in §4.3.2. Preserve both levels: `šīr + -xwar → šīrxwar` (‘newborn, nursling’), `fāta + -kar → fātakar` (‘person who celebrates a funeral’), and `xana + -banān → xanabanān` (‘henna-ing ceremony’). Here `-xwar` is an agent noun from ‘eat’, `-kar` an agent noun from ‘do’, and `-banān` an action noun from ‘block, tie, apply’. `ziɫa + tirik- → ziɫatirik` is different: `tirik-` is the Present stem ‘explode/break’, not a suffix. Keep the whole-word gloss and literal gloss distinct; do not infer productivity or additional morphemes from these four lexical items.
+
+Glossary V1.5 was clarified for `šīrxwar` and `fātakar` so the hyphenated suffix form matches the source inventory. Lesson V4.11 already aligned; no change needed. QA §31 explicitly supersedes earlier contradictory notes. HOLD remains.
