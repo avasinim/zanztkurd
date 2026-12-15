@@ -337,3 +337,60 @@ Belelli groups adverbial clauses by semantic relation: time, purpose, consequenc
 ### Disposition
 
 **Source-backed Harsini adverbial-clause audit completed.** The next source section is §3.14.2.4 Conditional Clauses (pp.208–212); after that, Chapter 4 begins word formation (derivation p.213, reduplication p.218, compounding p.220).
+
+
+## Source audit: Conditional Clauses (§3.14.2.4)
+
+**Primary source:** Sara Belelli (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.14.2.4, printed pp.208–211, examples (454)–(463). Verified against the full searchable text and the official repository record. Evidence is specific to Harsini.
+
+### 1. Main conditional conjunction
+
+The most frequent conditional conjunction is `a(ga)r` ‘if’. The choice of verb forms in the protasis (condition clause) and apodosis (main/result clause) depends on the semantics of the conditional, not on a single invariant tense formula.
+
+### 2. Realizable conditions in the present or immediate future
+
+- When the condition is realizable or possible in the present or immediate future, the protasis normally takes Present Subjunctive.
+- The apodosis takes either Present Indicative (with future or habitual value) or Imperative.
+- Example (454) uses Present Subjunctive `b-e-y` in the protasis and Present Indicative `ni-ma-kwiš-(i)m-a=t` in the apodosis: ‘If you give me your three daughters, I will not kill you…’.
+- Example (455) similarly has Present Subjunctive in the protasis and a Present Indicative result: ‘If they do not change it, the field does not yield crop.’
+- Present Indicative in the protasis is rare but apparently possible; example (456) is explicitly presented as such. Do not convert the normal tendency into an absolute prohibition.
+
+### 3. Future context with an ideally prior condition
+
+When a realizable condition in a future context is viewed as preceding the event in the apodosis, the protasis may use a Past tense, generally Preterite or Pluperfect. Belelli analyzes these forms as functioning in effect like a Past Subjunctive.
+
+- Examples (457)–(458) illustrate this pattern.
+- This is not the same as the counterfactual-past pattern below; the temporal and modal interpretation differs.
+
+### 4. Counterfactual conditions in the past
+
+When the condition was possible in the past but did not happen:
+
+- protasis: Past Subjunctive;
+- apodosis: Imperfective.
+
+Example (459): `a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im` — ‘If I had known, I would have come’ (Fattah 2000:736).
+
+The author explicitly says it is unclear whether Imperfective may replace Past Subjunctive in the protasis, as in Persian. Example (460) is ambiguous: it may describe a real past situation (‘if they were sleeping late, we were also sleeping late’) or a counterfactual one (‘if they had slept late, we would also have slept late’). Do not present Imperfective in the protasis as an established alternative rule.
+
+### 5. Other conditional conjunctional phrases
+
+- `va šartī (ki)` ‘on the condition that’ — example (461).
+- `ma(ga)r (ya ki)` ‘unless’ — example (462).
+- `arā na` ‘if not, otherwise’ — example (463).
+
+These are distinct conjunctional expressions; preserve the source forms and their variants rather than collapsing them all into `a(ga)r`.
+
+### 6. Editorial safeguards and evidence limits
+
+- All descriptions are Harsini-specific and must not be generalized to Kuhdashti, Kakavandi, Češin or all Laki varieties without independent evidence.
+- Keep protasis and apodosis explicitly distinguished in teaching materials.
+- Teach the three semantic patterns separately: (a) realizable present/immediate future; (b) realizable condition ideally prior to a future result; (c) past counterfactual.
+- Retain the source's qualifications: Indicative protasis is rare but possible; Imperfective in the counterfactual protasis is uncertain; example (460) is ambiguous.
+- Do not infer rigid sequence-of-tense rules from these patterns.
+- Preserve source transcription and glosses in the evidence layer. Any Avasin orthographic rendering must be a separately labelled editorial adaptation.
+- This is a research audit, not finished learner-facing Laki prose. Appendix index 384 (“Conditional Clauses”) is a separate index number and does not settle canonical Course 2 lesson numbering.
+
+### Disposition
+
+**Source-backed Harsini conditional-clause audit completed.** The syntax section §3.14.2 is now audited through its conditional subsection. The next chapter begins Chapter 4, Word Formation: Derivation §4.1 (printed p.213), Reduplication §4.2 (p.218), and Compounding §4.3 (p.220). This should be treated as the next source sequence, not as automatic confirmation of the disputed Course 2 lesson numbering.
