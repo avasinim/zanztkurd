@@ -1806,6 +1806,7 @@
       "Keep -a, -a-, =a and =ö functionally distinct.",
       "Preserve source variants döwɫaman (p.214/lexicon) and döwlaman (p.216) pending an explicit learner-headword policy."
     ],
-    "nextGate": "Draft only a small Laki learner-facing sample after terminology review; require independent linguistic/editorial review before extending or publishing."
+    "nextGate": "Draft only a small Laki learner-facing sample after terminology review; require independent linguistic/editorial review before extending or publishing.",
+    "lastCorrection": "Corrected the adaptation-map section reference: linker/clitic distinctions belong across §§4.2–4.3, not a standalone §5. No learner-facing Laki prose has been drafted."
   }
 }
