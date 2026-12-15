@@ -373,7 +373,7 @@ D. پاشگری ناوی ئەنجامدەر
 
 ## ٩. سەرچاوەکان | Avasin Academic Reference Style
 
-<text>**سەرچاوەی سەرەکی**</text>
+**سەرچاوەی سەرەکی**
 
 **Belelli, Sara. (2021).** *The Laki Variety of Harsin: Grammar, Texts, Lexicon.* Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press.
 
