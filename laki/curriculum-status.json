@@ -3797,5 +3797,44 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniVerbalStemsCausativesPassivesAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_VerbalStems_Causatives_Passives_SourceAudit_2026-12-15.md",
+    "status": "teacher-only-primary-source-page-level-audit; Harsini-only; stem-attestation-and-reconstruction-distinguished; causative-transitivizing-function-qualified; passive-evidence-sparse; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "verbalOverview": "§3.13, printed pp.144–145",
+      "stems": "§3.13.1, printed pp.145–150",
+      "predictable": "§3.13.1.1",
+      "unpredictable": "§3.13.1.2",
+      "causatives": "§3.13.1.3, printed pp.150–151",
+      "passives": "§3.13.1.4, printed pp.151–152"
+    },
+    "coreFindings": [
+      "Harsini verb system contrasts Present and Past stems",
+      "Present stem forms Present Indicative, Present Subjunctive and Imperative/Prohibitive",
+      "Past stem forms Preterite, Imperfect, Past Subjunctive, Perfect, Pluperfect, Infinitive and Past Participle",
+      "Present stem is not generally predictable from Past stem or Infinitive",
+      "Prefixation can trigger lenition, glide formation, deletion and vowel coalescence",
+      "Asterisked stems are reconstructed or unattested, not directly corpus-attested",
+      "Causative -in-/-ān- often functions as transitivizer, not strictly factitive causative",
+      "Passive -ir-/-yā- pattern has sparse Harsini corpus evidence"
+    ],
+    "caveats": [
+      "Harsini-specific; no universal Laki generalization",
+      "Preserve starred reconstructions and source provenance",
+      "Separate primary Harsini corpus from Fattah and Lazard reports",
+      "Predictable correspondences are empirical tendencies, not exceptionless rules",
+      "Unpredictable stem pairs include suppletion and vowel alternation",
+      "Passive analysis remains cautious due to sparse attestations",
+      "Preserve Belelli romanization and morpheme boundaries",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "sourceLocators": [
+      "https://www.kurdipedia.org/files/books/2024/607287.PDF",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
