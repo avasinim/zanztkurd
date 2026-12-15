@@ -32,7 +32,7 @@ The lesson metadata has been corrected: V4.11 is identified as a draft whose con
 
 - Add one assessment item on `=ö` only after retaining the lesson's explicit teaching of its conjunctional-clitic analysis.
 - Keep the revised V1.5 comparison metadata explicit: reviewed against V1.5, but not described as fully synchronized.
-- Keep `-dā(n)` limited to the attested `āyl → āyldā(n)` example; do not state a productive general rule without further evidence.
+- Represent Belelli's general analysis faithfully: `-dā(n)` forms container nouns from nouns; separately state that this section illustrates it with one attested example (`āyl → āyldā(n)`), which alone does not demonstrate unrestricted productivity.
 - Keep the new Question 7 synchronized in teacher and student copies, preserving the 20-point total.
 - Preserve the documented source-internal variants `döwɫaman` (p.214 and lexicon) and `döwlaman` (p.217) in the evidence record; decide on a consistent learner-facing headword only through an explicit editorial policy, not by claiming one form is the sole source form.
 - Keep the 12-question, 20-point structure unless a pedagogical review supports a change; if adding a question, rebalance points explicitly and update both teacher and student copies together.
@@ -81,3 +81,8 @@ Compared the morphology inventory tables and relevant example/analysis sections 
 Applied controlled corrections: (a) changed the lesson metadata to say it has been comparatively reviewed against V1.5 but is not fully synchronized; (b) narrowed the -dā(n) description in both lesson and glossary to the attested āyl → āyldā(n) example, explicitly not a general productivity claim; (c) revised Question 7 in both teacher and student assessment copies to distinguish qwitqwit, qwitöqāt and qāčöqwil and test the clitic =ö analysis directly. The original 12-question structure and 20-point total remain unchanged.
 
 Remaining gates: inspect the printed page images for source-internal döwɫaman/döwlaman variation; translate/adapt the editorial draft into learner-facing Laki without adding unattested forms; conduct independent pedagogical review. The draft remains HOLD and is not approved for learner use or publication.
+
+
+## 8. Clarification of the -dā(n) evidence boundary (2026-12-14)
+
+The searchable source text explicitly generalizes that `-dā(n)` forms container nouns from nouns (printed p.216), then illustrates the claim with `āyl → āyldā(n)` ‘womb’. Therefore the project wording must not erase the author's stated general analysis. The corrected lesson/glossary wording preserves both levels: (1) the author's functional analysis, and (2) the fact that the cited subsection provides one direct example, which by itself does not establish unrestricted productivity or a broad set of attested formations. This supersedes the earlier over-narrow wording in the controlled patch. The source page image has not been inspected.
