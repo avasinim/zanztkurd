@@ -50,3 +50,25 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Chap
 Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Cited in Belelli (2021) for the `-(a)vān` examples.
 
 **Scope note:** This audit compares retrieved project artifacts and does not certify every linguistic example against the original book pages.
+
+
+
+## 6. Follow-up against the Chapter 4 source audits (2026-12-14)
+
+The independent source audits for Belelli (2021) §§4.1–4.3 and the cross-section reconciliation are now recorded in the Course 2 evidence audit. Rechecking the V4.11 lesson against those findings confirms the following disposition:
+
+### Confirmed hold items
+1. **-dā(n): narrow the rule.** The source audit records the example āyl → āyldā(n) ‘womb’ as a container noun. One lexicalized example does not by itself establish a broadly productive “container/place noun” suffix. Keep the example but narrow the generalization unless another independent source example is verified.
+2. **döwɫaman / döwlaman: unresolved transcription.** The lesson and the source-audit/glossary materials do not yet agree on the lateral symbol. Preserve both readings in the correction register; do not normalize the learner draft until the exact printed source form/page image is checked.
+3. **Version metadata: stale.** V4.11 declares alignment with glossary V1.4, while the retrieved current glossary is V1.5. Change the alignment label only after a complete diff and explicit synchronization.
+4. **Assessment gap for =ö.** The teacher bank/student copy do not directly test the analysis qāč + =ö + qwil or fit + =ö + fāmīl. The audit's recognition that =ö is a conjunction clitic should be reflected in an assessment item only through a coordinated update to both teacher and student copies, preserving the total point allocation.
+
+### Additional source-integration checks
+- Keep derivational suffix -a in §4.1 separate from compound/linking -a- and distributive clitic =a in §4.2; the visual similarity is not evidence of identical morphology.
+- Retain the source's ambiguity for bī-/bā- formations: the derivational-prefix analysis and possible copulative-compound analysis must both remain visible.
+- Keep reduplication as a separate §4.2 process in the lesson architecture, even though Belelli sometimes calls reduplicated forms compounds.
+- Preserve the Harsini-only scope and source transcription separately from any Avasin-script rendering.
+- Do not infer productivity from lexicalized diminutive-looking forms or from a single suffix example.
+
+### Disposition
+**HOLD — not approved for learner use, assessment administration, public release, merge or deployment.** The Chapter 4 research taxonomy is now reconciled, but the four items above remain open. Next action is a controlled source-page check for döwɫaman/döwlaman, then a full V4.11–V1.5 glossary diff and synchronized lesson/assessment corrections.
