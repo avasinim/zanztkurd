@@ -3167,12 +3167,39 @@
       "https://www.fampolitic.com/home/detail/2140"
     ],
     "policy": "Bibliographic identification is not a content audit. No lesson or grammar claim may be promoted from summaries alone.",
-    "next": "Obtain lawful full book or title/copyright pages, full table of contents and representative pages of all five formal chapters. Public cover image confirms title only; no TOC or ISBN located.",
+    "next": "Obtain the Eftekharnia–Afzali–Kavousi book's lawful title/copyright pages, TOC and representative pages. Separately seek Murat Baran's SERKEFTIN printed book/PDF; do not merge the two bibliographic records.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
     "coverImage": {
       "url": "https://kurdishbookhouse.com/wp-content/uploads/2024/02/20240221_203155-300x193.jpg",
       "observation": "Cover/spread visibly shows دستور زبان کردی لکی and Laki Kurdish Grammar.",
       "limitations": "Not a title/copyright page or table of contents; ISBN, edition and chapter headings not readable."
+    },
+    "separateRelatedResource": {
+      "title": "Kurdish Grammar LEKÎ Reference Book",
+      "author": "Murat Baran",
+      "publisher": "SERKEFTIN",
+      "place": "Germany",
+      "year": 2023,
+      "source": "https://www.kurdipedia.org/Default.aspx?lng=8&q=20230904181514518832",
+      "status": "separate-book; contents-outline-listed; PDF-unavailable",
+      "distinction": "Not the Eftekharnia–Afzali–Kavousi book published by Mahtab-e Gharb.",
+      "topics": [
+        "Laki features and alphabet",
+        "pronouns",
+        "diminutive suffixes",
+        "noun declension",
+        "present/past/future tenses",
+        "subjunctive",
+        "passive",
+        "adverbs",
+        "prepositions/circumpositions",
+        "adjectives/comparison",
+        "conjunctions/subordinate clauses",
+        "verb structure",
+        "numerals",
+        "verb stems"
+      ],
+      "usePolicy": "Comparative topic checklist only; no form-level or dialect-specific validation without the book and its examples."
     }
   }
 }
