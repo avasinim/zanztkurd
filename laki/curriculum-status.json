@@ -3528,5 +3528,52 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniNumeralsClassifiersAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_Numerals_Classifiers_MeasureWords_SourceAudit_2026-12-15.md",
+    "status": "teacher-only-primary-source-page-level-audit; Harsini-only; mixed-evidence-explicitly-separated; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "cardinal": "§3.7.1, printed pp.121–123",
+      "ordinal": "§3.7.2, printed pp.123–124",
+      "classifiersMeasureWords": "§3.8, printed pp.124–125"
+    },
+    "evidence": {
+      "cardinal": "Composite inventory; corpus references marked, remaining data supplemented by elicitation and DoBeS",
+      "ordinal": "-im/-om; first yakim/yakom or avaɫ; -īn series reported by Fattah but unattested",
+      "classifierCorpus": "gila is the only classifier attested in Belelli's Harsini corpus",
+      "reportedUnattested": [
+        "sar",
+        "sīx",
+        "liŋ",
+        "lam",
+        "das",
+        "tak",
+        "tā",
+        "nafar",
+        "tan"
+      ],
+      "measureWords": [
+        "man",
+        "kīlu",
+        "mitr",
+        "qāšoq"
+      ]
+    },
+    "caveats": [
+      "Harsini-only; no universal Laki generalization",
+      "Separate narrative corpus, elicitation, DoBeS and Fattah evidence",
+      "Only gila directly attested classifier in the available Harsini corpus; not proof of exclusivity in all speech",
+      "Do not transfer Pāyravand or other variety forms as Harsini corpus evidence",
+      "duān partitive interpretation uncertain",
+      "Fattah -īn ordinal series unattested in Belelli's available material",
+      "No learner lesson, quiz, answer key or lessons/index entry created"
+    ],
+    "sourceLocators": [
+      "https://www.kurdipedia.org/files/books/2024/607287.PDF",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
