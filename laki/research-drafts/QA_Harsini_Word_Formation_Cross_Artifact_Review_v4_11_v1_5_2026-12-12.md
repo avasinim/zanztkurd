@@ -127,3 +127,8 @@ Images of printed pp.220–223 have now been inspected. Confirmed: p.220's distr
 ## 10. p.222–223 subgroup with gā(h)/xāna
 
 The printed images identify a subgroup of dependent compounds with gā(h) ‘place’ and xāna ‘house’ as heads, often analyzed as nominal derivation with these elements as actual suffixes. Examples: tafrīgā(h) ‘place of leisure’; mirdašurxāna ‘mortuary/morgue’. The lesson/glossary now include these forms while retaining the source's analytical nuance: compound classification and suffixal analysis are not forced into a single exclusive label.
+
+
+## 11. Structural/editorial QA of lesson draft
+
+A full read-back found and repaired a malformed derivational-suffix table row (extra cell), separated table continuation rows, and duplicated dependent-compound subsection labels. The lesson now uses sequential subgroup numbers 1–8. The `xanabanān` segmentation no longer attributes it to an unsupported specific verb; the source-attested whole-word gloss ‘henna-ing ceremony’ is retained. The Kurdish gloss for `mirdašurxāna` now accurately identifies a mortuary/morgue rather than a cemetery. `fātakar` remains aligned to the source gloss ‘person who celebrates a funeral’. Read-back checks passed. This remains a Sorani editorial draft, not learner-facing Laki; HOLD remains.
