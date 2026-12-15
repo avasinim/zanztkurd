@@ -51,7 +51,7 @@
 - دووبارەکردنەوەی ڕاستەوخۆ: tön → töntön ‘very quickly’; zü/zī → zīzī ‘very early’.
 - وشەی دەنگ‌وەک: taktak ‘knock’; čiřčiř ‘drip’; wāpwāp ‘bow-wow’; qwitqwit ‘cluck-a-luck’; myowmyow ‘meow-meow’.
 - بە بەستەر: kiz → kizakiz ‘(continuous or intense) burning sensation’; qwit → qwitöqāt ‘(continuous or intense) cackling’.
-- dür → düredür ‘afar, far away’: سەرچاوە دڵنیا نییە -e- لێرەدا لەگەڵ ezāfe ـی فارسی یەکسانە یان گۆڕانێکی تایبەتیی ئەم نموونەیەیە.
+- dūr → düredür ‘afar, far away’: بنەی چاپکراو `dūr` ـە؛ سەرچاوە دڵنیا نییە -e- لێرەدا لەگەڵ ezāfe ـی فارسی یەکسانە یان گۆڕانێکی تایبەتیی ئەم نموونەیەیە.
 - هەندێک وشە گۆڕینی بزوێن یان دەنگی سەرەتاییان هەیە؛ řasm → řasmřosüm ‘customs and traditions’.
 
 ## 4. Compounding — لێکدانی وشە
