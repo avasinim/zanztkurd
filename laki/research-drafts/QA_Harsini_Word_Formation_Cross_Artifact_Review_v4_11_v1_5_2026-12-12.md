@@ -434,3 +434,10 @@ Audited the three short-answer items against Belelli (2021), §4.1 p.218, §4.2 
 - Q11: both examples are directly supported as uncertainty cases: `daspā` has the source's question-marked gloss on p.221; `düredür` on p.219 has base `dūr` and an explicitly unresolved medial `-e-` (Persian ezāfe `=e` versus an occasional variant of `-a-`). The key correctly preserves both uncertainties. Rubric: one point for each valid source-grounded example and one point for explaining the uncertainty of both; do not award full credit for naming forms without explanation.
 
 No edits to Q9–Q11 prompts, keys, or rubrics were necessary. All three are provisionally source-aligned. Remaining assessment blockers are distractor plausibility, difficulty calibration, and independent teacher/learner pilot. HOLD remains in force.
+
+
+## 50. Multiple-choice distractor audit (Q1–Q8) — 2026-12-15
+
+Added a teacher-only distractor rationale for every incorrect option in Q1–Q8. The audit classifies the misconception each option diagnoses: hierarchy errors (Q1–Q2), confusion among compound subtypes (Q3–Q4), conflation of internal linker and open/free marker (Q5), derivation/family-compound versus onomatopoeic reduplication (Q6), reduplication versus copulative compounding and the role of =ö (Q7), and confusion between Fattah-derived -(a)vān examples and Harsini corpus examples of other affixes/prefixes (Q8).
+
+No item wording or student-copy change was made. Weakness flagged for pilot rather than guessed revision: Q1/Q2 include some visibly easy distractors (e.g. POS labels or derivational labels), and Q6's three incorrect options are all non-onomatopoeic forms from other processes. Q8's distractors are source-distinct and useful for provenance discrimination. The next valid step is pilot analysis of option selection and response time; revise only using source-attested alternatives. The full teacher-only rationale is in Assessment Bank §7. HOLD remains.
