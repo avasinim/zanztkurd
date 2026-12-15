@@ -583,3 +583,8 @@ A targeted search in the full searchable text of Belelli (2021) confirms source-
 ## Controlled V4.11 / glossary V1.5 / assessment synchronization patch (2026-12-14)
 
 A table-level comparison found 24 grouped morphology rows in V4.11 and 86 more granular morphology/example entries in glossary V1.5; 20 morphology headings match exactly. Differences primarily reflect grouping/granularity and the glossary's expanded lexical index, not automatic contradictions. No full line-for-line synchronization is claimed. Applied a narrow -dā(n) statement to the attested āyl → āyldā(n) example in both lesson and glossary; revised lesson metadata to state comparative review against V1.5 without claiming complete synchronization; and revised Question 7 identically in teacher/student assessment copies to test the distinctions among qwitqwit, qwitöqāt and qāčöqwil, including clitic =ö. The 12-question, 20-point assessment structure is preserved. Outstanding: printed-page image check for source-internal döwɫaman/döwlaman variation, learner-facing Laki-language adaptation, and independent pedagogical review. Draft remains HOLD.
+
+
+## -dā(n) source-analysis clarification (2026-12-14)
+
+Correction to the earlier controlled patch: Belelli's searchable text explicitly states that `-dā(n)` forms container nouns from nouns, then cites `āyl → āyldā(n)` ‘womb’ as its example (printed p.216). Preserve the author's general functional analysis while distinguishing it from the empirical count: this subsection supplies one direct example, insufficient by itself to establish unrestricted productivity or a productive paradigm. Lesson and glossary wording updated accordingly. The earlier wording that reduced the suffix to only one lexical formation is superseded.
