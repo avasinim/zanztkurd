@@ -1604,3 +1604,16 @@ The additive clitic `=īš` (less often `=īž`) is recorded as a discourse/focu
 Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_DiscourseParticles_AdditiveClitic_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniDiscourseParticlesAudit`. This remains Harsini-specific research, not a universal Laki lesson. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to main, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 196. Belelli (2021) — Harsini adpositions source audit — 2026-12-15
+
+Completed a page-level primary-source audit of §§3.11–3.11.3 (printed pp.131–142) in Sara Belelli, *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703.
+
+The audit separates primary prepositions, secondary prepositions and circumpositions. Primary items include the polysemous `va`, `až` and `ařā`, alongside rare or limited forms `čü`, `bī`, `az`, `bi`, `bā` and `dar`. It records the directional clitic `=a` (glossed `=DRCT`) and distinguishes it from similar-looking material, including the possible `=ar/=r` directional variant and a separate verbal particle.
+
+Secondary prepositions are analyzed as grammaticalized nouns, adjectives, adverbs and locative expressions. Temporal constructions such as `var až`, `qabl a` and `baʕd a` are distinguished from spatial constructions. Circumpositions combine a preposition with a final clitic glossed `=POST`; the possible `=ava` variant is qualified as a tentative Southern Kurdish influence in two examples.
+
+Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_Adpositions_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniAdpositionsAudit`. The audit is Harsini-specific and preserves source romanization; rare, contact-related and tentative forms are qualified. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to main, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
