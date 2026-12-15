@@ -1990,20 +1990,23 @@
     "evidenceLimit": "No new corpus or audio token was verified by this dossier."
   },
   "course2NounMorphologyTeachingPackage": {
-    "status": "source-controlled-four-unit-teacher-package; not learner-ready; canonical-numbering-unresolved",
-    "source": "Belelli (2021), Chapter 3, §3.1, pp.71–88",
+    "status": "teacher-package-expanded-to-cover-section-3.1.1-through-3.1.6; not learner-ready",
+    "source": "Belelli (2021), Chapter 3, §3.1.1–3.1.6, pp.71–88",
     "file": "laki/research-drafts/Course2_Harsini_NounMorphology_TeachingPackage_v1_0_2026-12-15.md",
     "units": [
       "gender-and-bare-nouns",
       "definiteness-and-indefiniteness",
       "plural-morphology",
-      "ezafe-and-nominal-relations"
+      "ezafe-and-open-compounding",
+      "relative-particle-and-demonstrative-particle"
     ],
     "dialectScope": "Harsini of Harsin only",
     "safeguards": [
+      "Harsini of Harsin only",
       "preserve -e/-ī distribution uncertainty",
-      "distinguish -a definite suffix from =a clitics",
-      "treat -el and borrowed plural patterns as limited evidence",
+      "distinguish -a definite suffix from =a clitics and other homophonous =a particles",
+      "distinguish relative =ī from indefinite -ī and bound pronoun =ī",
+      "preserve optionality and discourse context of relative =ī",
       "no invented Laki forms"
     ],
     "remainingGates": [
