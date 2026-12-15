@@ -1500,3 +1500,14 @@ The Amazon UK URL exposed by SERKEFTIN (ASIN B0C6W971BR) was attempted directly 
 Audit §4.7 and the manifest's `audioVerification` and `amazonVerification` fields record these findings. No learner lessons/index, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 188. Course 2 — Murat Baran cross-variety catalogue-outline architecture audit — 2026-12-15
+
+Compared the visible catalogue outlines for Murat Baran's Laki, Şêxbizinî and Kurmanji reference books. The three records share a strong high-level topic architecture: alphabet/language features, six pronoun categories, diminutives and noun declension, tense/mood, passive, adverbs, adpositions, adjectives, conjunctions/subordination, verb structure, numerals/dates and verb stems. The comparison also records visible catalogue differences: the Kurmanji outline explicitly lists ergativity and causative form; the Laki outline includes the exact heading string "Hebîên / Nîbîên / Ha / Daştin"; and verb-structure subdivisions differ. These are catalogue-level observations only, not verified claims about the books' internal content.
+
+Created teacher-only file laki/research-drafts/Course2_Baran_CrossVariety_CatalogueOutline_Architecture_Audit_2026-12-15.md. Updated bibliographic audit §4.8 and registered manifest key course2BaranCrossVarietyCatalogueOutlineAudit. Explicitly prohibited transfer of Kurmanji/Şêxbizinî forms or analyses into Laki and prohibited using the unexplained Laki heading string as a learner example. No internal pages from any of the three books were inspected; no lesson or grammar form is validated.
+
+No learner lessons/index, main branch, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
