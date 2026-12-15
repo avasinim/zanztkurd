@@ -1508,6 +1508,21 @@
       "correspondences": "Checkpoint Lessons 35-39 align by topic order with appendix index 369-373; checkpoint Lesson 40 Coordination aligns with appendix index 378-380. Older snapshot Lessons 35-40 overlaps thematically with appendix index 381-387 but no one-to-one mapping is proven.",
       "limitation": "Appendix file is a topic/index archive, not verbatim lesson texts. It explicitly warns source verification is still required. Relative clauses and reduplication appear in appendix index but not in the older 35-40 snapshot grouping; conversion is in the snapshot grouping but not explicit in appendix 385-387.",
       "decision": "Keep lesson numbers and appendix index numbers separate. No canonical renumbering or chronology decision until original lesson artifacts/conversations are recovered."
+    },
+    "sourceAuditLesson40Coordination": {
+      "source": "Belelli 2021, §3.14.1, printed pp.195–196, examples (411)–(416)",
+      "dialect": "Harsini only; not generalized to Laki as a whole",
+      "evidence": [
+        "additive =ö ‘and’ (411)",
+        "negative na…(=ö) na ‘neither…nor’ (412)",
+        "paired/alternative či…(=ö) či (413)",
+        "disjunctive yā / yā…(=ö) yā (414)",
+        "adversative valī ‘but/however’ (415)",
+        "asyndetic juxtaposition (416)",
+        "discourse linking particles/adverbs noted by source"
+      ],
+      "status": "Source-backed research outline; not finished learner-facing Laki prose",
+      "caveats": "Preserve source transcription and glosses. =ö is a clitic conjunction; it is not obligatory in all paired constructions. Keep discourse particles distinct from conjunctions. No extrapolation to other Laki varieties. Lesson number 40 remains distinct from appendix index 378–380."
     }
   }
 }
