@@ -2710,5 +2710,46 @@
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2ModalNegativePrefixesAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Modal_NegativePrefixes_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §§3.13.3–3.13.4, pp.157–159; §2.5.1",
+    "itemCount": 12,
+    "itemCodes": [
+      "NP01",
+      "NP02",
+      "NP03",
+      "NP04",
+      "NP05",
+      "NP06",
+      "NP07",
+      "NP08",
+      "NP09",
+      "NP10",
+      "NP11",
+      "NP12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "ma- + Present stem forms Present Indicative; ma- + Past stem forms Imperfect",
+      "ni-ma- negates Present Indicative and Imperfect; affirmative =a is excluded",
+      "na-/n- negates other tenses and moods and excludes bi-",
+      "bi-/b- marks Subjunctive and Imperative; it is incompatible with negative prefixes",
+      "affirmative =a attaches to preceding constituent, with vowel-conditioned absence and optionality",
+      "distinguish enclitic =a from nominal suffix -a",
+      "preserve exceptional negative Present of dāštin and reconstructed analysis",
+      "negative ma- Prohibitive is unattested in available Harsini dataset, not categorically absent",
+      "preserve prefix-triggered stem changes after /b/, /d/, /h/, /w/ and /y/",
+      "do not teach speculative historical origins of ma- or =a as facts",
+      "no invented forms, paradigms or examples"
+    ],
+    "remainingGates": [
+      "verify examples and forms against page images pp.157–159 and §2.5.1",
+      "inspect corpus transcription/audio for prefix segmentation and surface forms",
+      "native-speaker and independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
