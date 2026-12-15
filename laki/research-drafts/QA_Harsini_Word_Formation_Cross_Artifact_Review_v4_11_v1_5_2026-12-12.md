@@ -152,3 +152,8 @@ The prior structural-QA note that `xanabanān` should not be attributed to a spe
 ## 15. p.222 footnote qualification
 
 The lesson/glossary now preserve footnote 138: the usual Harsini word for ‘sun’ is `xwar`; `āftāw/aftāw` and variants are attested in other Southern Kurdish dialects. The attested compound `(gwil) baraftāw` does not justify generalizing `aftāw` as the ordinary Harsini word. HOLD remains.
+
+
+## 16. Glossary table integrity and lesson alignment
+
+Read-back of Glossary V1.5 identified malformed rows in the first morphology table around `-banān`, `-xwar`, `gā(h)`, and `xāna`, where example and segmentation fields had shifted into extra columns. Repaired all four rows to the five-column header. The `-banān` row distinguishes the action noun function from the whole-word meaning of `xanabanān`; `-xwar` is linked to `šīrxwar` but not promoted to a proven suffix; `gā(h)` and `xāna` have separate example rows preserving the source's dual compound/nominal-derivation analyses. Read-back table scan passed: 35 rows/5 columns, 59 rows/5 columns, and 29 rows/4 columns. This does not claim semantic completeness or learner-facing approval; HOLD remains.
