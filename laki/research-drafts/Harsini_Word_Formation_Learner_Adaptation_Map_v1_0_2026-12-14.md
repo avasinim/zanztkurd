@@ -115,3 +115,14 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Chap
 - Occurrence-level cases: fātakar, qwitqwitkara, (māɫ)hāɫunīšāndara, šīrxwar, dasgīrānī, xanabanān.
 - Status: source-faithfulness patch verified pending read-back; learner-facing HOLD remains active.
 - Next gate: re-check every cited occurrence against the printed source and retain all source-specific gloss/uncertainty; no new Laki forms.
+
+
+## 7.5. ڕاستکردنەوەی وردی سەرچاوە — 2026-12-14
+
+لە پشکنینی دەقی ڕاستەوخۆی §4.1، لاپەڕەکانی 216–217، ئەم جیاوازییە پشتڕاست کراوەتەوە:
+- سەرچاوە بە ڕوونی `-ar` و `-ān` بە پاشگر دەناسێنێت؛ ئەمانە ناوی ئەنجامدەر و ناوی کردار لە بنەی ئێستای کردار دروست دەکەن.
+- پاشان `-kar`, `-dar`, `-xwar`, `-gīrān`, `-banān` لە لیستی فۆرمەکانی دواتردا دەهێنێت؛ دەق بە ڕوونی نایڵێت هەر یەک لەم پێنجانە خۆی پاشگرە.
+- لە §4.3.2، لاپەڕەکانی 223–225، هەندێکیان بە ناوی agent noun/action noun لە پێکهاتەی compound ـدا شیکراونەتەوە.
+- بۆیە لە دەقی فێرخوازدا ئەم پێنجانە بە «فۆرمی ناوی ئەنجامدەر/کردار لە لیستی §4.1» بناسرێن، نەک بە پاشگری سەلمێنراو؛ پۆلی وشەی تەواو بە پێی نموونەی §4.3.2 دیاری بکرێت.
+
+ئەمە ڕاستکردنەوەی تێبینیی پێشوویە؛ دۆخی وانە هەر **HOLD** ـە.
