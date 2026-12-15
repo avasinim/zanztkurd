@@ -162,3 +162,8 @@ Read-back of Glossary V1.5 identified malformed rows in the first morphology tab
 ## 17. Source transcription correction: tafrīgā(h)
 
 Direct source-text verification of p.222 confirms `tafrī(h)` ‘amusement, leisure’ + `gā(h)` ‘place’ → `tafrīgā(h)` ‘place of leisure’. The lesson and glossary previously used `tafrīg` as the base, which was not the printed source notation. Both artifacts now preserve `tafrī(h) + gā(h)` and the parentheses in the transcription. This is a source-form correction; learner-facing HOLD remains.
+
+
+## 18. Superseding source-image correction for p.222 and p.225 lateral symbols
+
+The prior image-audit notes in sections 13–14 that treated `kalašer` or `gwil` as plain-`l` forms are superseded. The actual p.222 image reads `(gwiɫ)` ‘flower’; p.225 reads `kaɫašer` ‘rooster’, while the cited base is `kala` ‘head’. The lesson/glossary now preserve `gwiɫ` and the morphophonological surface contrast `kala + šer → kaɫašer`. This correction supersedes the earlier plain-l claims; the printed-page coverage remains complete.
