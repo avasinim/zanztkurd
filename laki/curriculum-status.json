@@ -3619,5 +3619,76 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniDiscourseParticlesAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_DiscourseParticles_AdditiveClitic_SourceAudit_2026-12-15.md",
+    "status": "teacher-only-primary-source-page-level-audit; Harsini-only; additive-clitic-allomorphy-and-pragmatics-recorded; tentative-forms-qualified; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "discourseParticles": "§3.10, printed p.129",
+      "additiveClitic": "§3.10.1, printed pp.129–130"
+    },
+    "evidence": {
+      "discourseParticleExamples": [
+        "āfarīn",
+        "anü",
+        "anü ča",
+        "āxir",
+        "čü āxir",
+        "bi har hāɫ",
+        "dī",
+        "hin (dī)",
+        "har",
+        "xuɫāsa",
+        "řāsī",
+        "bigir",
+        "guyā",
+        "yaʕnī",
+        "mas(aɫ)an",
+        "fiɫān",
+        "yāna/(ya)hāna",
+        "tömarz (naka)",
+        "heyf",
+        "zinhār",
+        "bāša(d)",
+        "sa",
+        "sa xu",
+        "xu",
+        "xu dī",
+        "a/ārī/āre/baɫe",
+        "na",
+        "xeyr",
+        "āf/uf",
+        "hī/hu",
+        "ā/āy",
+        "ey/ay"
+      ],
+      "additiveClitic": "=īš, less frequently =īž; additive/focus/topic-shift functions; attaches to nouns, adjectives, adverbs, pronouns and verbs",
+      "allomorphy": [
+        "=yš/=yž after /a/",
+        "=š/=ž after /ö/, /ī/, /y/",
+        "variants after /w/ and /e/",
+        "occasional consonant loss yielding =ī after consonants"
+      ],
+      "contactAndTentative": [
+        "Persian (h)am may substitute or co-occur",
+        "yöwš/öwš analysed tentatively as pronoun öw plus additive clitic, optionally with ya"
+      ],
+      "har": "polyfunctional across indefinite adjective, discourse intensifier and repetitive/emphatic adverbial particle"
+    },
+    "caveats": [
+      "Harsini-specific; no universal Laki generalization",
+      "Pragmatic meanings are context-dependent; avoid one-form/one-gloss assumptions",
+      "Do not conflate =īš with Persian (h)am",
+      "yöwš/öwš segmentation is tentative",
+      "No silent Avasin orthographic conversion",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "sourceLocators": [
+      "https://www.kurdipedia.org/files/books/2024/607287.PDF",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
