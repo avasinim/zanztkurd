@@ -182,3 +182,8 @@ The printed p.215 image shows `qālī` ‘carpet’ → `qālīča` ‘small car
 ## 21. p.219 kišmiš uncertainty and gloss
 
 The printed source gives `kišmiš` ‘raisin’ (?) on p.219. The lesson/glossary now preserve both the source gloss and uncertainty; no segmentation or categorical reduplication analysis is assigned. This keeps the uncertain item visible without overstating the evidence.
+
+
+## 22. Distinguish the two source contexts for döwɫaman / döwlaman
+
+A row-level semantic reconciliation found that the earlier lesson and glossary phrasing incorrectly presented `döwɫaman` and `döwlaman` as two spellings of the output of one `-man` derivation. The printed source pages show two distinct contexts: p.216 gives `döwla(t) → döwlaman` in the `-man` discussion; p.214 gives `döwɫaman → döwɫamanī` as an example of the separate `-ī` suffix. The p.214 form is therefore the base of the `-ī` example, not a second output of `-man`. Lesson and glossary now keep these derivations separate while preserving both source spellings. The remaining learner-facing headword policy is still an editorial decision; no normalization is implied. HOLD remains.
