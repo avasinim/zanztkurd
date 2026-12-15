@@ -196,3 +196,37 @@ Sources:
 - SERKEFTIN Laki alphabet audio post: https://serkeftin.com/en/kurdish-grammar-leki-reference-book-alphabet/
 - Amazon UK ASIN B0C6W971BR: https://www.amazon.co.uk/Kurdish-Grammar-LEK%C3%8E-Laki-Reference/dp/B0C6W971BR (attempted, inaccessible through current research interface).
 
+
+
+## 4.8 Cross-variety catalogue comparison — shared outline architecture versus Laki-specific headings
+
+A limited comparison was made between the visible SERKEFTIN/Kurdipedia catalogue outlines for Murat Baran's Laki, Şêxbizinî and Kurmanji reference books. This is a comparison of **catalogue text only**, not a comparison of the books' actual grammar descriptions.
+
+### Shared architecture visible across the three outlines
+
+The Laki outline on the official SERKEFTIN product page presents the sequence: language peculiarities/alphabet; six pronoun categories; diminutive morphology and noun declension; present and past tense groupings; future and subjunctive; passive; adverbs; adpositions; adjectives; conjunctions/subordinate clauses; verb structures; numerals/dates; verb stems.
+
+The Şêxbizinî catalogue outline repeats nearly the same high-level sequence and most of the same headings: six pronoun categories; diminutive affixes; noun declension; tense/mood groupings; passive; adverbs; preposition/circumposition; adjectives; conjunctions/subordinate clauses; verb structure; numbers; verb stems. Its list includes additional distinctions in compound/separable verbs. The Kurmanji outline likewise repeats the same broad sequence, but its visible list explicitly includes items such as ergativity, causative form, and future subdivisions that are not explicit in the Laki outline.
+
+This establishes a **strong shared catalogue-outline architecture** across these three catalogue records. It does not establish that the internal chapters, examples, analyses, paradigms, or dialect data are copied or identical.
+
+### Laki headings that remain separately attributable to the Laki catalogue
+
+The Laki product outline specifically includes the sequence "Hebîên / Nîbîên / Ha / Daştin", and names simple, compound and separable verbs. These are recorded exactly as catalogue headings only. Their meanings, segmentation, phonological forms, grammatical category and relation to Harsini/Kuhdashti/Delfani or another local variety are not established by the outline. Do not normalize, translate as grammatical forms, or use these strings as learner examples without the book pages and contextual explanation.
+
+### Methodological consequence for Avasin
+
+1. Treat Baran's Laki outline as a structured catalogue map, not a stand-alone grammar source.
+2. Do not transfer a Kurmanji or Şêxbizinî heading, paradigm or analysis into Laki merely because the catalogue sequence is similar.
+3. Do not infer that a topic absent from the Laki list is absent from the Laki book; only the visible list is being compared.
+4. Keep each book and its variety attribution separate. The Şêxbizinî catalogue itself describes Şêxbizinî as a Southern Kurdish variety with significant Kurmanji features; that statement belongs to its own record, not to Laki.
+5. For Course 2 noun morphology and pronouns, the next evidence requirement remains actual Laki pages: definitions, paradigms, example sentences, translations/glosses, and any source/community attribution.
+
+### Sources and line locators
+
+- SERKEFTIN, *Kurdish Grammar LEKÎ Reference Book*, official product page: https://serkeftin.com/en/produkt/kurdish-grammar-leki-reference-book/ — author/product and publisher fields at lines 8–20; Laki description and contents at lines 25–87.
+- Kurdipedia, *Kurdish Grammar ŞÊXBIZINÎ Reference Book*: https://www.kurdipedia.org/default.aspx?lng=28&q=20230904182806518837 — variety description at lines 291–294; contents at lines 295–355; PDF unavailable at line 357.
+- Kurdipedia, *KURDISH GRAMMAR: KURMANJI Reference Book*: https://kurdipedia.org/default.aspx?lng=7&q=20230904173350518819 — description at lines 290–291; contents at lines 292–332; PDF unavailable at line 334.
+
+**Evidence boundary:** these pages are online catalogue records. The Kurmanji and Şêxbizinî records explicitly mark their PDFs unavailable, and Kurdipedia likewise marks the Laki PDF unavailable. No internal pages from any of the three books were inspected for this comparison. The cross-variety comparison cannot validate any Laki grammatical form.
+
