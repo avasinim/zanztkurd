@@ -3304,6 +3304,44 @@
       "status": "direct-page-attempt-inaccessible-through-current-research-interface",
       "metadataVerified": false,
       "note": "Access limitation only; not evidence of listing or book unavailability."
+    },
+    "kurdipediaRecordAudit": {
+      "url": "https://www.kurdipedia.org/Default.aspx?lng=8&q=20230904181514518832",
+      "title": "Kurdish Grammar LEKÎ Reference Book",
+      "author": "Murat Baran",
+      "place": "Germany",
+      "publisherField": "SERKEFTIN",
+      "releaseDate": 2023,
+      "descriptionSays": "Lekî variety of Southern Kurdish; contents romanized",
+      "acknowledgements": [
+        "Mohamed Fatei",
+        "Sassan Haashemi",
+        "Ali Fatahi",
+        "Mihran Moradî",
+        "Mêhran Nurî"
+      ],
+      "contributorRoles": "not specified; do not infer",
+      "contentsOutlineVisible": true,
+      "pdfField": false,
+      "pageSaysPdfUnavailable": true,
+      "attachedFileTypes": [
+        "Photo file only"
+      ],
+      "itemFinalizedAccordingToKurdipedia": false,
+      "catalogueDialectMetadata": [
+        "Kurdish - Lur",
+        "English"
+      ],
+      "dialectMetadataInterpretation": "catalogue classification only; not independent evidence of a specific Laki subvariety",
+      "primaryBookPagesInspected": false,
+      "status": "catalogue-record-audited; item-not-finalized; no-book-pdf; no-grammar-forms-verified",
+      "sourceLineRanges": [
+        "655-674",
+        "724",
+        "740-755",
+        "765-783"
+      ],
+      "policy": "Do not treat reproduced catalogue outline as a photographed book TOC or source for grammatical forms. Obtain actual pages and provenance before learner use."
     }
   },
   "course2BaranAvasin24ThemeCrosswalk": {
