@@ -2173,5 +2173,41 @@
       "convert items to accessible Laki student copy after lesson stabilization",
       "resolve Course 2 canonical sequence"
     ]
+  },
+  "course2AdpositionsAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Adpositions_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3, §§3.11–3.11.3, pp.131–142",
+    "itemCount": 12,
+    "itemCodes": [
+      "AD01",
+      "AD02",
+      "AD03",
+      "AD04",
+      "AD05",
+      "AD06",
+      "AD07",
+      "AD08",
+      "AD09",
+      "AD10",
+      "AD11",
+      "AD12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "teach polysemy through sourced contexts",
+      "distinguish primary, secondary and circumpositional structures",
+      "treat postposed elements as clitics attached to the nominal phrase",
+      "mark =ava as tentative possible Southern Kurdish variant",
+      "keep proposed relation to verbal particles explicitly unresolved",
+      "book examples used; audio archive not independently rechecked"
+    ],
+    "remainingGates": [
+      "verify source examples against page images",
+      "independent linguistic/teacher review",
+      "complete Laki learner-facing lesson text",
+      "convert blueprint into student assessment only after lesson stabilization",
+      "resolve Course 2 canonical sequence"
+    ]
   }
 }
