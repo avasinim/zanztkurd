@@ -272,3 +272,68 @@ Subject and object complement clauses are either introduced by `ki` (or one of i
 ### Disposition
 
 **Source-backed Harsini relative-clause audit completed.** Appendix index 382 (“Relative Clauses”) remains an index label; it does not by itself settle canonical course lesson numbering. The next source section is §3.14.2.3 Adverbial Clauses (printed pp.202–208).
+
+
+## Source audit: Adverbial Clauses (§3.14.2.3)
+
+**Primary source:** Sara Belelli (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.14.2.3, printed pp.202–208, examples (432)–(453). Checked against the searchable full text of the book and its official University of Bamberg / University of Naples open-access record. The evidence is Harsini-specific.
+
+### Scope
+
+Belelli groups adverbial clauses by semantic relation: time, purpose, consequence, cause, concession and comparison. They may be introduced by simple conjunctions or complex conjunctional phrases built from a nominal element and the complementizer `ki`, which is often implicit. Conditional clauses are treated separately in §3.14.2.4 (starting p.208); do not merge them into this subsection.
+
+### 1. Temporal clauses
+
+- Bare `ki` can follow a nominal element inside the dependent clause (subject, nominal predicate, object, adverb or adverbial phrase) and mark concomitance, ‘when/while’. Example (432): `šöw ki ma-xaf-e xāw=a mö-ün-ī` — ‘when he sleeps at night, he dreams’ [5:40].
+- `tā` introduces ‘until, as long as, while’; it can also mean ‘as much as/as far as’ (examples 433–434). The complementizer `ki` is rare after `tā`.
+- Immediate succession: `iska (ki)` ‘as soon as’ (435).
+- ‘After’: `baʕd (a ya) ki` (436–437).
+- ‘When’: `vaxtī (ki)` and `zamānī (ki)` (438–440). In these forms the temporal noun carries the relative particle `=ī`.
+- Temporal phrases can combine with prepositions: `až vaxtī (ki)` ‘from/since the time’, `tā vaxtī (ki)`, `tā zamānī (ki)`, `tā möwqey (ki)` ‘until the time/occasion’ (441–442).
+- Temporal relations may also be expressed by parataxis (without an overt subordinating link). Where the dependent event precedes the main event, the source documents Pluperfect (443). Subjunctive can be used when eventuality or uncertainty is emphasized.
+
+### 2. Purpose clauses
+
+- Purpose clauses may be introduced by `ki` or `tā`; `tā` is not usually followed by `ki`.
+- The finite verb of the dependent purpose clause is described as always Subjunctive (examples 444–445).
+- The author also notes examples that seem to involve the Infinitive (446–448), including activity/goal constructions. Keep these separate from the finite Subjunctive pattern; the source itself cautiously says ‘seem to involve’ the Infinitive rather than presenting a fully categorical analysis.
+
+### 3. Consequence clauses
+
+- Consequence clauses can be introduced by `ki`, by the phrase `va jürī (ki)` ‘in a way that’, or by parataxis.
+- Example (449) illustrates a result reading with no overt subordinating marker in the quoted portion.
+- As in the general subordination description, Subjunctive is used when the dependent event has an eventual/contingent nuance.
+
+### 4. Cause clauses
+
+- A causal clause may be introduced by `ki` (example 450).
+- More frequently, the source reports conjunctions/phrases:
+  * `čü(n) (ki)` ‘since, because’ (451);
+  * `ařā (ya ki)` ‘for, because’;
+  * `bi xātir (ya ki)` ‘for, because’ (452).
+- The complementizer may be absent in complex conjunctional phrases; retain the variants as source-reported rather than imposing a uniform form.
+
+### 5. Concessive clauses
+
+- The few concessive examples in the Harsini material use the indefinite relative expression `har čī` ‘whatever, however much, much as’.
+- A complementizer may optionally follow the expression, but it is absent in all attested examples.
+- Example (453): `pādišā har_čī ma-gīrd-ī va gīr ni-m-āy` — ‘however much the king might search, (the camel) wouldn’t be found’ [6:136].
+
+### 6. Comparison clauses: explicit evidence gap
+
+- Although comparison is included in the list of possible semantic relations at the start of the subsection, Belelli explicitly states that no adverbial clauses of comparison are attested in the available Harsini material.
+- Therefore, do not invent a Harsini comparative subordinate-clause pattern or add constructed examples. A future lesson may note this as an evidence gap, not as a missing paradigm to be filled speculatively.
+
+### Editorial and dialect safeguards
+
+- This section describes Harsini, the variety documented in Harsin; it is not automatically representative of Kuhdashti, Kakavandi, Češin or every Laki variety.
+- Preserve the source's romanized forms and segmentation in the research evidence layer. Any later Avasin-script educational spelling must be separately marked as editorial adaptation.
+- Keep semantic categories distinct: temporal, purpose, consequence, cause, concession and comparison. Do not treat every occurrence of `ki` as having the same function.
+- Do not teach the optional complementizer as obligatory. Parataxis and omission are explicitly documented.
+- Distinguish purpose clauses with finite Subjunctive verbs from the cautiously analyzed Infinitive constructions.
+- Keep conditional clauses in §3.14.2.4, not in this audit's adverbial categories.
+- This is a source audit, not finished learner-facing Laki prose. Appendix index 383 (“Adverbial Clauses”) is a separate index number and does not resolve the Course 2 numbering conflict.
+
+### Disposition
+
+**Source-backed Harsini adverbial-clause audit completed.** The next source section is §3.14.2.4 Conditional Clauses (pp.208–212); after that, Chapter 4 begins word formation (derivation p.213, reduplication p.218, compounding p.220).
