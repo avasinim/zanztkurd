@@ -116,7 +116,7 @@ The publisher/retailer’s own product page is now located: **https://serkeftin.
 
 The Amazon UK BUY link exposed from the official product page points to ASIN **B0C6W971BR**. A secondary bibliographic trace (mirrored Laki-language article bibliography) gives **ISBN 979-8396561472** and cites the book as Baran, Murat (2023), *Kurdish Grammar: Lekî Reference Book*, Kwêyeşt: Amazon publishing. The ISBN is not displayed on the official SERKEFTIN product page or the review excerpt, so it remains a **secondary-source lead**, not yet a primary-source verified identifier. Do not treat the ISBN as confirmed until an Amazon/title-page/copyright-page record is inspected.
 
-The product page repeats the full contents outline and states that the Laki alphabet can be found among SERKEFTIN's audio files. This is a separate, potentially useful companion resource, but it does not mean the complete book PDF is available. Kurdipedia still explicitly marks the book PDF unavailable. Current displayed price and BUY link are time-sensitive and may change.
+The product page publishes a detailed contents outline (now recorded in §4.6) and links to a separate SERKEFTIN post titled “Kurdish Grammar LEKÎ Reference Book (Alphabet)”. The post is categorized under Audio files, but the inspected page exposes no playable/downloadable audio asset in its rendered text. This is evidence that a related alphabet-audio post exists, not verification of the audio files themselves. It does not mean the complete book PDF is available. Kurdipedia still explicitly marks the book PDF unavailable. Current displayed price and BUY link are time-sensitive and may change.
 
 Sources:
 - SERKEFTIN official product page, product ID 8844, price, publisher field, description, contents, audio pointer and Amazon BUY link: https://serkeftin.com/en/produkt/kurdish-grammar-leki-reference-book/ (lines 31–57, 58–118).
@@ -146,3 +146,34 @@ Then create a page-indexed extraction and compare it with the interview's four-p
 5. Fampolitic, “لەکی پەل گەورا ئەژ زوان کوردی,” interview with Dr. Behrouz Eftekharnia, 18 July 2026: https://www.fampolitic.com/home/detail/2140 — interviewee's four-part description and stated limitations.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 4.6 Detailed contents outline and separate alphabet-audio post verified
+
+The official SERKEFTIN product page was opened and its complete visible contents outline was transcribed as a **publisher/retailer-provided topic list**, not as a verified table of contents from the physical book. The page lists:
+
+- Peculiarities of the Laki language; The Laki Alphabet.
+- Pronouns: personal, possessive, interrogative, demonstrative, reciprocal and reflexive; suffixes of diminution; declension of nouns.
+- Present tenses: simple present and present progressive; imperative; “Hebîên / Nîbîên / Ha / Daştin”; modal verbs; subjunctive with modal verbs.
+- Past tenses: simple past, past progressive, pluperfect and present perfect.
+- Future tense.
+- Subjunctive mood: present subjunctive, conditional perfect, past irrealis and conditional clauses.
+- Passive voice in present tenses, simple past, past progressive, present perfect and pluperfect.
+- Adverbs: temporal, modal and local.
+- Preposition and circumposition.
+- Adjectives: modifier, adverbial use, predicate with “to be”, formation from nouns and verbs (participle), substantivization and comparison.
+- Conjunctions and subordinate clauses.
+- Structure of Laki verbs: simple, compound and separable verbs.
+- Numbers: cardinal, ordinal, fractions and writing dates.
+- Verb stems.
+
+The product page also explicitly states that all contents are romanized and describes the book as a beginner/first-steps resource with overview tables, conjugation formulas and examples. These are **the seller's own promotional descriptions**, not an independent evaluation or verification of pedagogical quality. The outline does not supply page numbers, actual forms, examples, dialect sampling or chapter numbering.
+
+A linked SERKEFTIN post titled **“Kurdish Grammar LEKÎ Reference Book (Alphabet)”** was opened. It is dated 7 June 2023 and categorized as **Audio files**, with Laki tags. The rendered post contains comments but no visible audio player, downloadable file link or transcript. Therefore only the existence and category/date of the alphabet-audio post are verified; the audio content, pronunciation, completeness and relationship to the book remain unverified.
+
+**Sources:**
+- Official product page and visible description/contents: https://serkeftin.com/en/produkt/kurdish-grammar-leki-reference-book/ (rendered lines 8–27, 28–88).
+- Separate alphabet-audio post: https://serkeftin.com/en/kurdish-grammar-leki-reference-book-alphabet/ (rendered lines 7–9, 14–28, 77–88).
+
+**Research implication:** this outline is useful for planning a Course 2 comparison matrix (pronouns, noun morphology, tense/aspect/mood, voice, adverbs, adpositions, adjectives, clause structure, verbs and numerals). It is not sufficient to draft or validate a learner lesson. Every form and generalization still requires the book's actual pages and variety attribution. The audio post must not be used as pronunciation evidence until its actual audio asset is accessible and listened to.
+
