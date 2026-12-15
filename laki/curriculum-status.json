@@ -3002,5 +3002,47 @@
       "complete learner-facing Laki prose",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2VerbalStemsAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_VerbalStems_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §§3.13–3.13.1.1, pp.144–147",
+    "itemCount": 12,
+    "itemCodes": [
+      "VS01",
+      "VS02",
+      "VS03",
+      "VS04",
+      "VS05",
+      "VS06",
+      "VS07",
+      "VS08",
+      "VS09",
+      "VS10",
+      "VS11",
+      "VS12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "preserve binary Present/Past stem distinction",
+      "Present Indicative, Present Subjunctive and Imperative/Prohibitive use Present stem",
+      "Preterite, Imperfect, Past Subjunctive, Perfect/Pluperfect and non-finite forms use Past stem in their source-described constructions",
+      "record both Present and Past stems; neither is generally predictable from the other or Infinitive",
+      "Past stem is Belelli's main dictionary quotation form; dictionaries commonly list infinitives",
+      "final /ī/ or /y/ removal is a normal pattern only within the described subset, not a universal rule",
+      "secure examples namī-, xiřī-, řasī- remain distinct from starred provisional forms",
+      "retain asterisks on forms not securely attested in the available corpus",
+      "do not convert analogy or secondary inference into corpus attestation",
+      "separate underlying reconstructions from attested surface forms",
+      "independent page-image and corpus transcription/audio verification remains outstanding"
+    ],
+    "remainingGates": [
+      "verify printed forms and asterisk placement against pp.144–147 page images",
+      "check transcription and segmentation against source PDF and corpus files",
+      "reconcile with stem-alternations/causatives/passives blueprint",
+      "qualified Harsini speaker review and independent linguistic/teacher review",
+      "complete learner-facing Laki prose",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
