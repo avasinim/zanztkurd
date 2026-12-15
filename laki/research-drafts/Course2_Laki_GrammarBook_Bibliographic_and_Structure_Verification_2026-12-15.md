@@ -177,3 +177,22 @@ A linked SERKEFTIN post titled **“Kurdish Grammar LEKÎ Reference Book (Alphab
 
 **Research implication:** this outline is useful for planning a Course 2 comparison matrix (pronouns, noun morphology, tense/aspect/mood, voice, adverbs, adpositions, adjectives, clause structure, verbs and numerals). It is not sufficient to draft or validate a learner lesson. Every form and generalization still requires the book's actual pages and variety attribution. The audio post must not be used as pronunciation evidence until its actual audio asset is accessible and listened to.
 
+
+
+## 4.7 Audio category and Amazon record access check — 2026-12-15
+
+The official SERKEFTIN **Audio files** category was opened. It lists “Kurdish Grammar LEKÎ Reference Book (Alphabet)” as an audio-category entry, and the linked post is dated 7 June 2023 and tagged `audiofiles` and `laki`. The post itself was opened from the category page. Its accessible rendered page contains the post date/category/tags and three comments, but **no visible audio player, downloadable audio link, transcript, filename or media attachment**. Therefore the official category provides a second confirmation that SERKEFTIN catalogues a Laki alphabet audio post, but still does not expose an actual audio asset that can be downloaded or listened to in this audit. No pronunciation, letter inventory, recording completeness, speaker identity or relation to the book's exact alphabet section is verified.
+
+The Amazon UK product URL reached from SERKEFTIN's BUY link (ASIN `B0C6W971BR`) was also attempted directly. The page was inaccessible through the current research interface. This is an access limitation, not evidence that the listing or book is unavailable. No title-page metadata, ISBN, pagination, edition, preview or contents page could therefore be confirmed from Amazon in this pass.
+
+### Updated evidence gate
+- Audio post/category existence: corroborated by the official Audio files category and the individual post.
+- Actual audio asset and its contents: **not retrieved; not verified**.
+- Amazon record and primary bibliographic metadata: **not accessible in this pass; not verified**.
+- The online SERKEFTIN book description remains the only inspected source for Baran's detailed topic outline; no internal pages or grammar examples have been checked.
+
+Sources:
+- SERKEFTIN Audio files category: https://serkeftin.com/en/category/audio-files/
+- SERKEFTIN Laki alphabet audio post: https://serkeftin.com/en/kurdish-grammar-leki-reference-book-alphabet/
+- Amazon UK ASIN B0C6W971BR: https://www.amazon.co.uk/Kurdish-Grammar-LEK%C3%8E-Laki-Reference/dp/B0C6W971BR (attempted, inaccessible through current research interface).
+
