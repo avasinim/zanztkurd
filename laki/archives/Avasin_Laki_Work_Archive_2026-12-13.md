@@ -902,3 +902,8 @@ A row-level semantic check found that the active lesson/glossary table had combi
 ## 83. Superseding interpretation of agent/action suffix inventory — 2026-12-15
 
 Printed p.216 identifies `-ar` and `-ān` as suffixes forming agent and action nouns from Present stems of verbs; printed p.217 continues the suffix inventory with `-kar`, `-dar`, `-xwar`, `-gīrān`, and `-banān`, each written with a leading hyphen and given a gloss. This corrects the overly conservative interpretation recorded earlier in the lesson and QA, which had treated these five only as agent/action-related forms without established suffix status. The actual p.217 image confirms suffix notation. The lesson, glossary, standalone audit, cross-artifact QA and manifest were updated. Their suffix status in §4.1 remains distinct from the compound analysis of complete words in §4.3.2; no mechanical derivation from `-ar/-ān` is asserted. HOLD remains.
+
+
+## 84. Translation precision for -(a)vān — 2026-12-15
+
+Printed p.216 describes the Fattah-cited `-(a)vān` suffix as “almost unproductive”. Corrected the Sorani rendering in the lesson and glossary from the ambiguous phrase `نزیکەیی و کەم‌بەرهەم` to `نزیکەی بێ‌بەرهەم`, with the English source wording retained for precision. Its examples `gā → gāvān` and `bāq → bāqavān` remain attributed to Fattah (2000:814), not independently attested in Belelli's Harsini corpus. QA and manifest updated. Learner-facing HOLD remains.
