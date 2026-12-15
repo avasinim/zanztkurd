@@ -1565,3 +1565,16 @@ A key correction: although `yak` can have a reciprocal sense, Belelli says the o
 Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_Indefinites_Quantifiers_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniIndefinitesAudit`. No learner lesson, quiz, answer key or lessons/index entry created. No changes to main, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 193. Belelli (2021) — Harsini numerals, classifiers and measure words — 2026-12-15
+
+Completed a page-level audit of §§3.7–3.8 (printed pp.121–125) in Sara Belelli, *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703.
+
+The audit separates the cardinal inventory's evidence sources: some numerals are cited in the seven narrative texts, while the list is explicitly supplemented by direct elicitation and DoBeS materials. Cardinal numerals precede a singular counted noun without ezafe; compound numerals, approximation, distributive repetition, the qualified form `duān`, and the word `nism` ‘half’ are recorded. Ordinals use `-im/-om`; the `-īn` series is reported by Fattah but explicitly unattested in Belelli's available Harsini material.
+
+For classifiers, the only form attested in Belelli's Harsini corpus is `gila` ‘piece, unit’. Other forms (`sar, sīx, liŋ, lam, das`) are quoted from Fattah but unattested in her sample; `tak, tā, nafar, tan` are described as recent Persian-influenced forms and likewise unattested. Measure words (`man, kīlu, mitr, qāšoq)) share the numeral–singular noun position. The general mutual-exclusion pattern between classifiers and measure words has a noted counter-example.
+
+Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_Numerals_Classifiers_MeasureWords_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniNumeralsClassifiersAudit`. No learner lesson, quiz, answer key or lessons/index entry created. No changes to main, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
