@@ -897,3 +897,8 @@ The printed source gives `kišmiš` ‘raisin’ followed by `(?)`. Lesson and g
 ## 82. Separate source contexts for döwlaman and döwɫaman — 2026-12-15
 
 A row-level semantic check found that the active lesson/glossary table had combined two separate source examples as though both were outputs of the `-man` derivation. The printed p.216 example is `döwla(t) → döwlaman` in the `-man` discussion. The printed p.214 example is `döwɫaman → döwɫamanī` in the `-ī` discussion. Corrected the active lesson and glossary so the p.214 form is no longer presented as a second `-man` output. Both source spellings remain preserved in their respective derivational contexts. QA and manifest updated; the choice of a learner-facing headword remains an editorial decision. HOLD remains.
+
+
+## 83. Superseding interpretation of agent/action suffix inventory — 2026-12-15
+
+Printed p.216 identifies `-ar` and `-ān` as suffixes forming agent and action nouns from Present stems of verbs; printed p.217 continues the suffix inventory with `-kar`, `-dar`, `-xwar`, `-gīrān`, and `-banān`, each written with a leading hyphen and given a gloss. This corrects the overly conservative interpretation recorded earlier in the lesson and QA, which had treated these five only as agent/action-related forms without established suffix status. The actual p.217 image confirms suffix notation. The lesson, glossary, standalone audit, cross-artifact QA and manifest were updated. Their suffix status in §4.1 remains distinct from the compound analysis of complete words in §4.3.2; no mechanical derivation from `-ar/-ān` is asserted. HOLD remains.
