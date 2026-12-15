@@ -3754,5 +3754,48 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniConjunctionsAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_Conjunctions_SourceAudit_2026-12-15.md",
+    "status": "teacher-only-primary-source-audit; Harsini-only; coordination-and-clause-linking-distinguished; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "conjunctions": "§3.12, printed p.143",
+      "coordination": "§3.14.1, printed pp.195–196"
+    },
+    "forms": {
+      "coordinating": "=ö ‘and’",
+      "paired": [
+        "(h)am ... (h)am",
+        "či ... či",
+        "na ... na",
+        "yā ... yā"
+      ],
+      "adversative": "valī ‘but, however’",
+      "discourseConnectives": [
+        "=īš",
+        "anü",
+        "faqat",
+        "āxir",
+        "řāsī",
+        "yaʕnī"
+      ]
+    },
+    "caveats": [
+      "Harsini-specific; no universal Laki generalization",
+      "Repeat =ö after list items is a general tendency, not obligatory",
+      "Distinguish narrative-text examples from elicited laki_conv_1",
+      "či ... či is context-dependent (‘whether ... or’ / ‘both ... and’)",
+      "valī is discussed at clause/sentence level in §3.14.1",
+      "Discourse particles/adverbs are not all conjunctions in the same grammatical sense",
+      "Preserve source romanization and morpheme boundaries",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "sourceLocators": [
+      "https://www.kurdipedia.org/files/books/2024/607287.PDF",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
