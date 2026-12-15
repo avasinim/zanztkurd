@@ -157,3 +157,8 @@ The lesson/glossary now preserve footnote 138: the usual Harsini word for ‘sun
 ## 16. Glossary table integrity and lesson alignment
 
 Read-back of Glossary V1.5 identified malformed rows in the first morphology table around `-banān`, `-xwar`, `gā(h)`, and `xāna`, where example and segmentation fields had shifted into extra columns. Repaired all four rows to the five-column header. The `-banān` row distinguishes the action noun function from the whole-word meaning of `xanabanān`; `-xwar` is linked to `šīrxwar` but not promoted to a proven suffix; `gā(h)` and `xāna` have separate example rows preserving the source's dual compound/nominal-derivation analyses. Read-back table scan passed: 35 rows/5 columns, 59 rows/5 columns, and 29 rows/4 columns. This does not claim semantic completeness or learner-facing approval; HOLD remains.
+
+
+## 17. Source transcription correction: tafrīgā(h)
+
+Direct source-text verification of p.222 confirms `tafrī(h)` ‘amusement, leisure’ + `gā(h)` ‘place’ → `tafrīgā(h)` ‘place of leisure’. The lesson and glossary previously used `tafrīg` as the base, which was not the printed source notation. Both artifacts now preserve `tafrī(h) + gā(h)` and the parentheses in the transcription. This is a source-form correction; learner-facing HOLD remains.
