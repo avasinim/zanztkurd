@@ -2396,5 +2396,43 @@
       "convert blueprint into student assessment only after lesson stabilization",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2PresentStemConstructionsAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_PresentStem_Constructions_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3, §§3.13.6.1–3.13.6.3, pp.162–168; §3.13.5; §2.5.1",
+    "itemCount": 12,
+    "itemCodes": [
+      "PS01",
+      "PS02",
+      "PS03",
+      "PS04",
+      "PS05",
+      "PS06",
+      "PS07",
+      "PS08",
+      "PS09",
+      "PS10",
+      "PS11",
+      "PS12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "Present Indicative, Present Subjunctive, Imperative and Prohibitive are based on the Present stem",
+      "distinguish preceding-host clitic =a from verbal prefixes and endings",
+      "preserve irregular Present Indicative forms of have and go",
+      "distinguish negative Present Indicative ni-ma- from na- patterns",
+      "bi- may be omitted with complex verbs only in the source-described contexts",
+      "2PL Imperative/Prohibitive may be formally ambiguous with 3PL Subjunctive",
+      "intervening /t/ and /a/ before clitics remain analytically uncertain",
+      "no invented Harsini forms or paradigms"
+    ],
+    "remainingGates": [
+      "verify forms and paradigms against page images, including Tables 12–13",
+      "independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "convert blueprint into student assessment only after lesson stabilization",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
