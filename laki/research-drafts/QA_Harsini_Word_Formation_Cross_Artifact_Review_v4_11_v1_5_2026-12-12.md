@@ -147,3 +147,8 @@ The page image confirms `kalašer` with plain `l` (base `kala`, not `kaɫa`); `d
 ## 14. Superseding correction after direct inspection of p.222–223 images
 
 The prior structural-QA note that `xanabanān` should not be attributed to a specific verb is superseded. Printed p.223 explicitly describes `-banān` as an action noun from ‘to block, tie, apply’; the whole word means ‘henna-ing ceremony’. Also, `fāta` is ‘opening chapter (Ar. sūra) of the Quran’, not specifically Fatiha. Printed p.222 gives `(gwil)` with plain `l`, not `ɫ`. Lesson and glossary now follow these source details. Earlier statements in sections 11 and 13 are historical and superseded by this correction. HOLD remains.
+
+
+## 15. p.222 footnote qualification
+
+The lesson/glossary now preserve footnote 138: the usual Harsini word for ‘sun’ is `xwar`; `āftāw/aftāw` and variants are attested in other Southern Kurdish dialects. The attested compound `(gwil) baraftāw` does not justify generalizing `aftāw` as the ordinary Harsini word. HOLD remains.
