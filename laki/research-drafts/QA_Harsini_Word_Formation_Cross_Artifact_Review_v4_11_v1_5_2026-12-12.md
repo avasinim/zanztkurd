@@ -538,3 +538,10 @@ Compared lesson V4.11 and glossary V1.5 with Belelli (2021), Chapter 4 §4.1, p.
 ## 70. Audit of occasional borrowed suffixes `-ā`, `-īya`, `-an` — 2026-12-15
 
 Checked Belelli (2021), Chapter 4 §4.1, p.217, against lesson V4.11, glossary V1.5 and learner adaptation map. The source classifies these as occasional borrowed suffixes that are unproductive in Harsini, but their word classes differ: `-ā` forms adjectives (`dānā` ‘wise’); Arabic-origin `-īya` forms nouns (`höseynīya`); Arabic-origin `-an` forms adverbs (`asɫan`). The lesson note was expanded to preserve these distinctions. It does not assign Arabic origin to `-ā`, because the source does not. Glossary V1.5 now records each function separately, and map §7.33 gives learner-facing safeguards. No new forms, derivations or productivity claims were introduced. HOLD remains.
+## 71. `-ī` productivity scope, `tawānāy` surface form and `mašey` pragmatic meaning — 2026-12-15
+
+Rechecked Belelli (2021), §4.1 pp.213–214 and footnote 236 p.316, against lesson V4.11 and glossary V1.5. The source distinguishes nominal `-ī` (abstract/concrete nouns; activity nouns after occupational names; attachment to complex lexemes) from relational-adjective `-ī`. Only the relational-adjective use is explicitly described as extremely productive and attachable to virtually any noun. The lesson now limits the productivity statement to that function.
+
+`tawānā → tawānāy` is listed by the source among nominal examples under `-ī`, but the printed output is `tawānāy`; neither `tawānāī` nor a further suffix segmentation is warranted. The surface form is preserved.
+
+`maša(d) → mašey` is presented as a relational adjective at p.214, but footnote 236 p.316 says it need not indicate geographical origin: it may be an honorific for a person who has made the pilgrimage to Mashhad or for an elderly/respected person. The story translation uses “Sir, Mister.” The lesson note and glossary entry now retain both relational and honorific/contextual readings. No new morphology or lexical form was inferred. HOLD remains.
