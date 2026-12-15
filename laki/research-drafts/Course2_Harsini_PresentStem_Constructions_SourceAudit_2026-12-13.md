@@ -105,3 +105,5 @@ Do not present the inserted /t/ or /a/ as an established productive suffix witho
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §§3.13.6.1–3.13.6.3, pp.162–168; §2.5.1 for morphophonological changes. DOI: 10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Cited by Belelli for selected forms; not independently rechecked in this audit.
 - Official open-access record: https://unora.unior.it/handle/11574/204065
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
