@@ -1819,7 +1819,7 @@
       ],
       "nextGate": "Source-by-source audit of every occurrence of -kar/-dar/-xwar/-gīrān/-banān before drafting learner-facing Laki prose."
     },
-    "verbalOriginSuffixAudit": {
+    "agentActionFormsAndCompoundsAudit": {
       "artifact": "laki/research-drafts/QA_Verbal_Origin_Suffixes_and_Compound_Constituents_v1_0_2026-12-14.md",
       "lesson": "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
       "glossary": "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
@@ -1832,7 +1832,8 @@
         "-gīrān: dasgīrānī",
         "-banān: xanabanān"
       ],
-      "nextGate": "Check each form against the source wording and printed pages; retain source labels agent noun/action noun and do not infer a mechanical -ar/-ān segmentation."
+      "nextGate": "Check each form against the source wording and printed pages; retain source labels agent noun/action noun and do not infer a mechanical -ar/-ān segmentation.",
+      "correction": "Previous claim that all five forms are explicitly suffixes in §4.1 is withdrawn."
     }
   }
 }
