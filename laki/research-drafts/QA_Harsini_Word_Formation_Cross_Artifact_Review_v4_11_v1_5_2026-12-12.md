@@ -618,3 +618,23 @@ The source separately lists `činjik` (‘core, kernel’), `malüčik` (‘spar
 - خاڵدان: Q1–Q8 = 8؛ Q9–Q12 = 12؛ Q13–Q18 = 6؛ کۆی گشتی = 26 خاڵ.
 - هیچ فۆرم، نموونە یان بانگەشەی بەرهەمداریی نوێ دروست نەکرا؛ فۆرمە کەوانەییەکانی سەرچاوە پارێزراون.
 - ئەم زیادکردنە پۆششی ناوسازی باشتر دەکات، بەڵام پەسەندکردنی مامۆستای سەربەخۆ و pilot هێشتا پێویستن. بۆیە دۆخی بانکەکە پێش‌نوس/NOT READY بۆ تاقیکردنەوەی فەرمی دەمێنێتەوە. HOLD بەردەوامە.
+
+## 81. Structural heading and assessment parity check — 2026-12-15
+
+A targeted final pass compared the V4.11 lesson, teacher assessment bank, student copy, glossary and learner adaptation map.
+
+### 81.1. Lesson structure
+- V4.11 contained the content block “٨. پاشگری `-ī` لە لێکدراوی کردار-بنەڕەت” as bold text rather than a Markdown section heading, while the source-reference section was numbered 9.
+- This was a structural inconsistency, not a content or source discrepancy.
+- The bold line was changed to the level-two heading `## ٨. پاشگری `-ī` لە لێکدراوی کردار-بنەڕەت`. The two examples `dasgīrānī` and `nāmzadī` and all explanatory text were left unchanged.
+- The lesson now has a coherent numbered sequence: sections 1–9, with section 8 recognized as a heading.
+
+### 81.2. Teacher bank and student-copy parity
+- Q1–Q8: question stems and all answer options match exactly between the teacher bank and student copy after whitespace normalization.
+- Q9–Q12: question stems match exactly; the teacher bank additionally contains expected-answer guidance and marking notes, as intended.
+- Q13–Q18: the student copy contains all six question prompts/options. The teacher bank contains the corresponding answer key and source/evidence rationale in its dedicated section 9; the keyed answers are Q13=B, Q14=A, Q15=B, Q16=A, Q17=A, Q18=A. These keys were checked against the options and the recorded Belelli source functions/examples.
+- Student copy contains no answer key. The 18-question / 26-point arithmetic is internally consistent: Q1–Q8 = 8 points; Q9–Q12 = 12 points; Q13–Q18 = 6 points.
+- V4.11 itself still has a separate embedded five-question quiz with answers. This is not the same artifact as the 18-question student assessment. It remains a teacher/research draft and must not be presented as a clean learner quiz without an editorial decision about whether to remove answers or harmonize the assessment format.
+
+### 81.3. Remaining release boundary
+This check establishes document structure and assessment-document parity only. It does not certify item validity, difficulty, reliability, learner comprehension, or final Laki-language adaptation. A pilot and independent teacher review remain necessary. The learner adaptation map remains a planning document, not a finished Laki lesson. HOLD remains.
