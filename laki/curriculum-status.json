@@ -2772,7 +2772,6 @@
       "PE12"
     ],
     "safeguards": [
-      "Harsini of Harsin only; do not generalize neutral alignment to all Laki",
       "distinguish Present, Imperative/Prohibitive and Past ending sets",
       "Present endings serve Present Indicative and Present Subjunctive",
       "bracketed forms are conditioned allomorphs, not freely interchangeable",
@@ -2782,15 +2781,16 @@
       "preserve reduced 2PL -n after stems ending in /ā/ or /a/",
       "Past 3SG has zero ending; do not conflate with Present 3SG",
       "Past endings also occur in Present Perfect except 3SG",
-      "preserve Harsini neutral alignment; do not import neighbouring-variety tense-sensitive ergativity",
-      "label Fattah examples as secondary citations; no invented paradigms"
+      "label Fattah examples as secondary citations; no invented paradigms",
+      "do not describe Harsini as uniformly neutral: Belelli reports ergative properties in past transitive constructions; qualify the scope and distinguish agreement suffixes, pronominal clitics and nominal case"
     ],
     "remainingGates": [
       "verify Tables 12–14 and examples against printed-page images pp.159–162",
       "inspect separate corpus transcription/audio before claiming independent corpus verification",
       "qualified Harsini speaker review and independent linguistic/teacher review",
       "complete learner-facing Laki lesson text",
-      "resolve Course 2 canonical sequence before assigning lesson ID"
+      "resolve Course 2 canonical sequence before assigning lesson ID",
+      "reconcile alignment wording with Belelli §§2.2–2.3 and §3.4 and the argument-structure audit"
     ]
   },
   "course2SyntaxCoordinationSubordinationAssessmentBlueprint": {
@@ -2871,6 +2871,48 @@
       "check exact segmentation of derived and compound forms",
       "inspect separate corpus transcription/audio before claiming independent corpus verification",
       "qualified Harsini speaker review and independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
+  },
+  "course2ArgumentStructureAlignmentInformationStructureAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_ArgumentStructure_Alignment_InformationStructure_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §§2.2–2.3, 3.3.2, 3.4; Rasekh-Mahand (2024), pp.236–243",
+    "itemCount": 12,
+    "itemCodes": [
+      "AI01",
+      "AI02",
+      "AI03",
+      "AI04",
+      "AI05",
+      "AI06",
+      "AI07",
+      "AI08",
+      "AI09",
+      "AI10",
+      "AI11",
+      "AI12"
+    ],
+    "safeguards": [
+      "Harsini, Češin and Kakavandi evidence kept separate",
+      "distinguish verbal agreement suffixes, independent pronouns and pronominal clitics",
+      "independent subject pronouns often add emphasis or contrast",
+      "left/right dislocation does not establish a rigid constituent template",
+      "distinguish direct objects from Instrument, Comitative, Source, Goal and Recipient",
+      "Experiencer clitics are construction-specific; do not generalize to all arguments",
+      "Belelli reports ergative properties in Harsini past transitive constructions; qualify tense and construction",
+      "absence of pronominal clitics as A-past markers does not erase other past-transitive alignment properties",
+      "do not infer a productive nominal ergative-absolutive case paradigm",
+      "do not claim a categorical SOV rule from a small set of examples",
+      "OV/head-initial characterization is broad typology, not a Harsini corpus count",
+      "corpus timecodes not independently checked against audio/transcription"
+    ],
+    "remainingGates": [
+      "verify examples against printed-page images",
+      "inspect seven-text Harsini corpus transcription and WAV archive",
+      "qualified Harsini speaker review and independent linguistic/teacher review",
+      "reconcile previous alignment-related teaching blueprints",
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
