@@ -973,3 +973,10 @@ Glossary V1.5 was clarified for `šīrxwar` and `fātakar` so the hyphenated suf
 ## 96. ڕاستکردنەوەی نادڵنیاییی پاشگری `-a` لە `zuwān gwij(i)ra` — 2026-12-15
 
 لە پشکنینی بەراوردی وانە V4.11 و فەرهەنگ V1.5دا، فەرهەنگ segmentation ـی `zuwān gwij(i)ra`ی وەک `zuwān + gwijar + -a` بە شێوەی دڵنیا پیشان دەدا. بەڵام سەرچاوە لە p.225 بە وشەی «apparently» تەنیا زیادبوونی `-a` لە کۆتاییی compound پێشنیار دەکات. فەرهەنگ ڕاست کرایەوە بۆ `zuwān + gwij(i)r + (-a?)` و تێبینیی نادڵنیایی زیاد کرا. هەروەها لە `(māɫ)hāɫunīšāndara`دا `dar` بۆ `-dar` ڕێکخرایەوە، چونکە سەرچاوە ئەوە وەک پاشگری ناوی ئەنجامدەر دەناسێنێت. نموونەکانی p.224 `qwitqwitkara` و `(māɫ)hāɫunīšāndara` لە `-a`ی دروستکەری ناوی کۆنکرێت جیاکرانەوە لە `-a-`ی ناوخۆی compound و `=a`ی clitic. وانە پێشتر ڕاست بوو؛ تەنیا فەرهەنگ و تۆماری پاشکۆ نوێ کرانەوە. HOLD بەردەوامە.
+
+
+## 97. پشکنینی فراوانی کارکردی پاشگری `-a` — 2026-12-15
+
+Rechecked Belelli (2021), §4.1, pp.214–215, and §4.3.2, p.224. The source distinguishes several attested uses of the same suffix `-a`: concrete nouns from nouns/adjectives/numerals (`sifīd → sifīda xā`; `č(ih)el → čil(l)a`); an action noun from the Present stem `xan-` (‘laugh’) → `xana`; concrete nouns after material adjectives in `-ī(n)` (`čuwīn → čuwīna`; `nameyn → nameyna`; printed `zardīna xā`); and concrete nouns after agent nouns, `qwitqwit + -kar + -a → qwitqwitkara` and `(māɫ)+hāɫu+nīšān+-dar+-a → (māɫ)hāɫunīšāndara`.
+
+These are functions of derivational suffix `-a`, not the internal compound linker `-a-` or clitic `=a`. The learner lesson already includes the p.214 examples and the p.224 agent-noun examples; the glossary's `-a` row was expanded to cover all source examples. Preserve the source's exact parentheses and surface forms; do not infer further segmentation for `zardīna xā` or claim unrestricted productivity. HOLD remains.
