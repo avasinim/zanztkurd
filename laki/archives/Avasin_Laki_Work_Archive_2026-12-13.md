@@ -1452,3 +1452,10 @@ A separate Kurdipedia library record was found for **Kurdish Grammar LEKÎ Refer
 The contents of *Wiener Jahrbuch für Kurdische Studien* 11 (2023/24) lists a review by Thomas Schmidinger titled “Murat Baran: Kurdish Grammar: LEKÎ. Laki Reference Book” under Reviews, printed page 275. This confirms a review entry, but the review body has not yet been extracted; no judgment about the book's accuracy or scholarly quality is inferred. The same yearbook record gives ISBN 978-3-7069-1211-2 and DOI 10.23783/9783706912112 for the yearbook itself, not for Baran's book. Rebuy separately lists the LEKÎ title as a paperback but currently unavailable; no ISBN was visible. Audit and manifest updated. No learner lessons/index, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 182. Course 2 — full Thomas Schmidinger review read; Baran grammar metadata corrected — 2026-12-15
+
+The full review of Murat Baran's *Kurdish Grammar: LEKÎ. Laki Reference Book* was located in *Wiener Jahrbuch für Kurdische Studien* 11 (2023/24), printed p. 275. Its bibliographic line gives Eigenverlag, 2023, 122 pages, €11.21. The reviewer describes the grammar as concise and clearly organized, but cautions that it may be difficult to learn Lekî from this book alone; he nevertheless considers it useful for researchers and beginner learners. He also discusses the contested classification of Lekî as Southern Kurdish or Lori and notes that the book title reflects Baran's identification of Lekî as Kurdish. These are attributed reviewer's observations, not settled linguistic conclusions or proof of the book's individual analyses. Kurdipedia separately names SERKEFTIN as publisher; discrepancy remains unresolved pending title/copyright page. Audit and manifest updated. No learner lessons/index, main branch, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
