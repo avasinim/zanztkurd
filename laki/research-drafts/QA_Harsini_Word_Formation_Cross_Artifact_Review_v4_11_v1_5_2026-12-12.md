@@ -122,3 +122,8 @@ The lesson/glossary should therefore not call the five forms “suffixes” as a
 ## 9. Printed-page image verification expanded to pp.220–223
 
 Images of printed pp.220–223 have now been inspected. Confirmed: p.220's distributive clitic `=a` examples and separate `xana va xana`; p.221's uncertain `daspā (?)`, optional `=ō`, and lack of attested verbal-origin elements in copulative compounds in the available material; p.222's dependent head/qualifier relation, rare `-a-/-ā-` linkers and suffixal analysis of some `gā(h)/xāna` forms; p.223's exact glosses for `šīrxwar`, `fātakar`, `xanabanān`, `ziɫatirik`, plus footnote 139's distinct Persian-like `hanābandān` in the DoBeS Archive. The source wording for `fātakar` is “person who celebrates a funeral”; do not narrow it to a specific ritual action without evidence. The visual check of pp.220–225 is complete; learner-facing HOLD remains.
+
+
+## 10. p.222–223 subgroup with gā(h)/xāna
+
+The printed images identify a subgroup of dependent compounds with gā(h) ‘place’ and xāna ‘house’ as heads, often analyzed as nominal derivation with these elements as actual suffixes. Examples: tafrīgā(h) ‘place of leisure’; mirdašurxāna ‘mortuary/morgue’. The lesson/glossary now include these forms while retaining the source's analytical nuance: compound classification and suffixal analysis are not forced into a single exclusive label.
