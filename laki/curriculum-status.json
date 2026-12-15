@@ -2792,5 +2792,45 @@
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2SyntaxCoordinationSubordinationAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Syntax_Coordination_Subordination_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3 §3.14, pp.195–212",
+    "itemCount": 12,
+    "itemCodes": [
+      "SY01",
+      "SY02",
+      "SY03",
+      "SY04",
+      "SY05",
+      "SY06",
+      "SY07",
+      "SY08",
+      "SY09",
+      "SY10",
+      "SY11",
+      "SY12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "distinguish coordination, subordination, discourse particles and parataxis",
+      "ki/ka/gi/ga are source-reported complementizer variants; preserve quoted forms",
+      "mood selection is semantically motivated, not rigid mechanical concord",
+      "distinguish restrictive, non-restrictive, cleft/intermediate and indefinite relatives",
+      "finite purpose clauses normally use Subjunctive; keep limited Infinitive examples qualified",
+      "preserve uncertainty in conditional example (460)",
+      "non-attestation of comparison adverbial clauses is not proof of impossibility",
+      "label Fattah examples as secondary citations",
+      "corpus timecodes have not been independently checked against audio/transcription",
+      "no invented examples or generalized paradigms"
+    ],
+    "remainingGates": [
+      "verify examples (411)–(463) against printed-page images pp.195–212",
+      "inspect separate corpus transcription/audio",
+      "qualified Harsini speaker review and independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
