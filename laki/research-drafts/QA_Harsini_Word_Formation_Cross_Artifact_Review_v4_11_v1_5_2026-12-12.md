@@ -97,20 +97,19 @@ Inspected the actual PDF page images, not only searchable OCR. Printed p.214 vis
 Reviewed the teacher key and student copy together. The 12-item / 20-point structure remains intact, and the student wording for Questions 1–12 matches the teacher bank's question wording in the retrieved copies. A pedagogical weakness remained in the teacher bank: Questions 9–12 each carry three points, but the prior generic short-answer rubric did not operationalize partial credit per item. Added an item-specific 3-point guide to the teacher bank only: Q9 scores the lexical base and shared-possession analysis; Q10 scores the Harsin/Harsini evidence boundary and limits on generalization; Q11 scores two defensible uncertainty examples plus explanation; Q12 scores corpus-vs-secondary-source provenance. The student copy is unchanged and no answers are exposed. Alternative Q11 examples may receive credit only when the learner identifies the actual source uncertainty. This improves marking consistency but does not constitute a pilot or formal pedagogical approval. Status remains HOLD pending learner-facing Laki adaptation, editorial headword policy, and independent teacher/learner review.
 
 
-## 7. Verbal-origin suffixes versus compound constituents (2026-12-14)
+## 7. Agent/action forms and compound constituents (corrected 2026-12-14)
 
-A dedicated source-level audit was added at `laki/research-drafts/QA_Verbal_Origin_Suffixes_and_Compound_Constituents_v1_0_2026-12-14.md`.
+A dedicated source-level audit is recorded at `laki/research-drafts/QA_Verbal_Origin_Suffixes_and_Compound_Constituents_v1_0_2026-12-14.md`.
 
-Correction/clarification: Belelli §4.1 includes `-kar`, `-dar`, `-xwar`, `-gīrān` and `-banān` in the agent/action-forming suffix discussion. §4.3 also analyzes particular whole-word formations containing these forms as dependent determinative compounds. These are compatible levels of description: suffix status in the derivational inventory does not prevent a particular word from being a compound. Do not label the forms as “only compound constituents” or, conversely, classify every whole word containing them as derivation only.
+The earlier section 7 wording that called all five `-kar/-dar/-xwar/-gīrān/-banān` suffixes is withdrawn. Belelli §4.1 explicitly identifies `-ar` and `-ān` as suffixes; the five forms occur in the continuation as agent/action-related forms. Specific compound examples in §4.3.2 must be analyzed according to their whole-word structure and the source's labels. Do not call all five independently established suffixes.
 
-Occurrence-level distinctions recorded:
-- `-kar`: suffix inventory; `fātakar` compound; `qwitqwitkara` combines echoic base, `-kar`, and further `-a`.
-- `-dar`: suffix inventory; occurs in multi-constituent `(māɫ)hāɫunīšāndara`.
-- `-xwar`: suffix inventory; `šīrxwar` compound.
-- `-gīrān`: suffix inventory; `dasgīrānī` compound plus outer `-ī`.
-- `-banān`: suffix inventory and `xanabanān` compound; retain source gloss/uncertainty.
+The printed images of pp.224–225 have now been inspected:
+- p.224 explicitly labels `-a` as a suffix following agent nouns to form concrete nouns; examples `qwitqwitkara` and `(māɫ)hāɫunīšāndara`.
+- p.224 explicitly calls `-ī` a derivational suffix in `dasgīrānī` and `nāmzadī`.
+- p.225 describes `-a-` as a compound marker/linker between descriptive-compound elements, optionally present or absent.
+- p.225 cautiously says a suffix `-a` is apparently added at the end of `zuwān gwij(i)ra`; preserve the author's qualification.
 
-The V4.11 lesson table and V1.5 glossary have been corrected to represent both analytical levels. This is a source-faithfulness correction, not learner-facing approval. HOLD remains.
+The lesson/glossary must distinguish `-a` (suffix), `-a-` (internal compound linker), and `=a` (open-compound marker/clitic in §3.1.5.2). This source-faithfulness correction is not learner-facing approval. HOLD remains.
 
 
 ## 8. Correction after direct review of Belelli §4.1 (pp.216–217) and §4.3.2 (pp.223–225)
