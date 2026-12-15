@@ -758,3 +758,8 @@ Inspected the actual printed page images in Belelli (2021). Printed p.214 visibl
 ## 61. Reconciliation of historical status wording after image verification (2026-12-14)
 
 Reconciled earlier QA/audit/manifest statements that still described the source page-image checks as pending. The actual printed-page images confirm `döwɫaman` on p.214 and `döwlaman` on p.216; p.217 was an earlier page-reference error. The p.216 image also confirms the `-dā(n)` general analysis and its example. These image checks are closed. Remaining holds are the learner-facing Laki adaptation, explicit editorial choice for the displayed headword while retaining both source variants in research, and independent pedagogical review.
+
+
+## 62. Assessment short-answer marking rubric (2026-12-14)
+
+Read back the teacher assessment bank and student copy. The question wording for Questions 1–12 aligns in the retrieved files; the 8×1 + 4×3 scoring remains 20 points. Identified that the teacher bank's generic short-answer rubric did not specify how to award partial credit on Q9–Q12. Added a 3-point item-level marking guide to the teacher bank only, covering (Q9) `sā` ‘shadow’ and `hām-` shared-possession analysis; (Q10) Harsini/Harsin scope and non-generalization; (Q11) two defensible source uncertainties with explanation; and (Q12) corpus evidence versus secondary citation (Fattah via Belelli). Student copy unchanged; no answer key exposed. Q11 allows other examples only when the actual uncertainty is explained. This is a marking-consistency improvement, not a pilot or approval. HOLD remains.
