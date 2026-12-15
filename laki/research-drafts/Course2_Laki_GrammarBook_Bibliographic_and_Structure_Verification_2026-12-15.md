@@ -230,3 +230,36 @@ The Laki product outline specifically includes the sequence "Hebîên / Nîbîê
 
 **Evidence boundary:** these pages are online catalogue records. The Kurmanji and Şêxbizinî records explicitly mark their PDFs unavailable, and Kurdipedia likewise marks the Laki PDF unavailable. No internal pages from any of the three books were inspected for this comparison. The cross-variety comparison cannot validate any Laki grammatical form.
 
+
+
+## 4.9 Kurdipedia record completeness and metadata audit — 2026-12-15
+
+The full rendered Kurdipedia record for *Kurdish Grammar LEKÎ Reference Book* was inspected, including its metadata and attached-file section.
+
+### Directly visible record facts
+
+- Title: *Kurdish Grammar LEKÎ Reference Book*.
+- Author: Murat Baran.
+- Place of publication: Germany.
+- Publisher field: SERKEFTIN.
+- Release date: 2023.
+- The description explicitly presents the book as covering the Lekî variety of Southern Kurdish and says the contents are romanized.
+- The description thanks Mohamed Fatei, Sassan Haashemi, Ali Fatahi, Mihran Moradî and Mêhran Nurî for their continued support in creating the book. The record does not specify the nature of each person's contribution; do not label them as translators, proofreaders, dialect consultants or co-authors.
+- The page reproduces the contents outline, including the six pronoun headings and "The Suffixes of Diminution" and "Declension of Nouns" (rendered page lines 655–674).
+- The page states that the PDF is unavailable (line 724), its metadata field says PDF: No (line 755), and the attached-files table lists a **Photo file** only (lines 780–783).
+- Kurdipedia itself displays the notice that the item is not finalized according to its standards (line 775).
+- The record's language/dialect metadata lists "Kurdish - Lur" and English (lines 740–755). This is a catalogue classification, not independent linguistic proof of the book's variety provenance or a specific Laki subvariety.
+
+### Evidence grading
+
+1. **Bibliographic/catalogue description:** visible and attributable to the Kurdipedia record, with its source link to SERKEFTIN.
+2. **Book's internal grammar content:** not inspected. The reproduced contents list is not a table of contents photographed from the physical book.
+3. **Primary bibliographic metadata:** title page, copyright page, ISBN, edition, pagination and internal TOC remain unverified.
+4. **Dialect provenance:** the catalogue's "Kurdish - Lur" label is recorded as catalogue metadata only; no subvariety or locality can be inferred from it.
+5. **Contributors:** names acknowledged by the publisher description only; individual roles unknown.
+
+### Consequence for Avasin
+
+The record is useful for identifying a source and its declared coverage, but its own "not finalized" notice and the absence of the PDF/photo-only attachment state mean it cannot be upgraded to a verified grammar source for noun morphology or pronouns. Continue to require actual pages, contextual examples, translations/glosses, and explicit variety attribution before drafting learner material.
+
+Source: Kurdipedia full record, https://www.kurdipedia.org/Default.aspx?lng=8&q=20230904181514518832 — lines 655–674, 724, 740–755, 765–783.
