@@ -463,3 +463,10 @@ A closer construct-coverage review found that item-to-lesson alignment (QA §52)
 ## 54. Draft Derivation assessment item prepared — 2026-12-15
 
 Assessment Bank §8.2 now contains a teacher-only proposed 6-point constructed-response item using the lesson-attested pairs `zař → zargar` (base `zař`, suffix `-gar`, profession noun ‘goldsmith’) and `xwaš → nāxwaš` (base `xwaš`, prefix `nā-`, negative adjective ‘unwell/sick’). The rubric awards one point each for base, affix/position, and semantic function for each pair. The candidate directly samples the lesson's second objective (identify prefixes and suffixes) without inventing forms or asserting broad productivity. It is explicitly not approved, not part of the current 12-item bank administered to learners, and not copied into the student version. Teacher review and pilot testing of clarity, timing, and scoring agreement are required before any replacement or inclusion. HOLD.
+
+
+## 55. Derivation item: taught-content and rubric verification — 2026-12-15
+
+Rechecked the proposed teacher-only item in Assessment Bank §8.2 against the full lesson V4.11 §§2.1 and 2.4 and Glossary V1.5. Both target pairs are explicitly taught in the lesson: `zař → zargar` appears in the `-gar` suffix row with the gloss ‘goldsmith’; `xwaš → nāxwaš` appears in the `nā-` prefix row with the gloss ‘unwell/sick’. The lesson defines derivation as adding a morpheme to the beginning or end of a base, and explicitly distinguishes prefixes and suffixes. The proposed response demands (base, affix/position, semantic function) therefore follow directly from taught content. The glossary independently records `-gar` as a suffix and `nā-` as a prefix, with the same examples and functions.
+
+No content mismatch was found; no lesson, glossary, assessment prompt, key, rubric, or student-copy edit was warranted. This verifies document-level evidence and internal consistency only. It does not establish item difficulty, learner clarity, timing, scoring reliability, or teacher approval. The candidate remains teacher-only and unapproved pending independent review and pilot. HOLD remains.
