@@ -1818,6 +1818,21 @@
         "Keep -a-, =a and =ö distinct; preserve ambiguity in bī-/bā- analyses."
       ],
       "nextGate": "Source-by-source audit of every occurrence of -kar/-dar/-xwar/-gīrān/-banān before drafting learner-facing Laki prose."
+    },
+    "verbalOriginSuffixAudit": {
+      "artifact": "laki/research-drafts/QA_Verbal_Origin_Suffixes_and_Compound_Constituents_v1_0_2026-12-14.md",
+      "lesson": "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "glossary": "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
+      "status": "source-level distinction recorded; learner-facing HOLD",
+      "finding": "The five forms are included in the §4.1 suffix discussion and also occur as constituents in specific §4.3 compound analyses; classify the whole construction and the morpheme at their respective levels.",
+      "occurrences": [
+        "-kar: fātakar; qwitqwitkara",
+        "-dar: (māɫ)hāɫunīšāndara",
+        "-xwar: šīrxwar",
+        "-gīrān: dasgīrānī",
+        "-banān: xanabanān"
+      ],
+      "nextGate": "Printed-page verification of every cited occurrence and preservation of source glosses/uncertainties."
     }
   }
 }
