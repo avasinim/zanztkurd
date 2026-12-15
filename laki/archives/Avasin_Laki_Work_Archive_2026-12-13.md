@@ -1438,3 +1438,10 @@ Identified the book mentioned in the Fampolitic interview as **دستور زبا
 Inspected the cover image linked from the Kurdish Book House publication notice. The visible cover/spread shows the title **دستور زبان کردی لکی** and English title **Laki Kurdish Grammar**. This provides visual confirmation of the title wording only. The image is not the table of contents or copyright page and does not provide a readable ISBN, edition statement or formal chapter titles. The five-chapter notice versus four broad parts in the interview remains unresolved. The source audit and manifest now record this limited evidence and its restrictions. No lesson or live index entry created; no main/production/merge/deployment change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 180. Course 2 — separate Murat Baran Laki grammar reference identified — 2026-12-15
+
+A separate Kurdipedia library record was found for **Kurdish Grammar LEKÎ Reference Book**, authored by Murat Baran, published by SERKEFTIN in Germany in 2023. The record describes a romanized learning resource and exposes a topic outline spanning pronouns, noun declension, tense/mood, passive voice, adverbs, adpositions, adjectives, conjunctions, verb structure, numerals and verb stems. Kurdipedia explicitly marks the PDF unavailable. This is a different book from **دستور زبان کردی لکی** by Behrouz Eftekharnia, Arash Afzali and Mozhgan Kavousi (Mahtab-e Gharb, 1402): the records must not be conflated. The Murat Baran contents outline is retained only as a separate comparative topic checklist, not as evidence for the other book or for any Harsin/Delfan-specific form. Manifest and the existing bibliographic audit were updated. No learner lesson/live index, main branch, production data, merge or deployment change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
