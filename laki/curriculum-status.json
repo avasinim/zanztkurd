@@ -1833,7 +1833,21 @@
         "-banān: xanabanān"
       ],
       "nextGate": "Check each form against the source wording and printed pages; retain source labels agent noun/action noun and do not infer a mechanical -ar/-ān segmentation.",
-      "correction": "Previous claim that all five forms are explicitly suffixes in §4.1 is withdrawn."
+      "correction": "Previous claim that all five forms are explicitly suffixes in §4.1 is withdrawn.",
+      "printedPageImageVerification": {
+        "status": "complete for printed pages 224-225",
+        "findings": [
+          "p.224: -a follows agent nouns to form concrete nouns; qwitqwitkara and (māɫ)hāɫunīšāndara.",
+          "p.224: -ī is explicitly called a derivational suffix in dasgīrānī and nāmzadī.",
+          "p.225: -a- is a compound marker/linker between descriptive compound elements, optional in the described formations.",
+          "p.225: suffix -a is only apparently attached to the end of zuwān gwij(i)ra; retain the author's qualification."
+        ],
+        "distinctions": [
+          "-a derivational suffix",
+          "-a- internal compound linker",
+          "=a open-compound marker/clitic (§3.1.5.2)"
+        ]
+      }
     }
   }
 }
