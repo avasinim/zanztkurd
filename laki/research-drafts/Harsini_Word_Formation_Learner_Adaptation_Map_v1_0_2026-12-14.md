@@ -173,7 +173,7 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Chap
 
 - `kalašer` بە `l`ی ئاساییە؛ بنەی سەرچاوە `kala` ـە، نەک `kaɫa`.
 - `dasabirā` واتای «half-brother, best friend» هەیە؛ وشەی «خوشک» لە gloss ـدا زیاد ناکرێت.
-- `pīražin` بە شێوەی سەرچاوەیی بێ هێڵی segmentation دەمێنێتەوە؛ شیکردنەوەی مۆرفۆلۆژی `pīr + -a- + žin` ـە.
+- `pīražin` بە شێوەی سەرچاوەیی دەمێنێتەوە؛ سەرچاوە `pīr + žin` دەنووسێت و `-a-` لە segmentation ـی ئەم نموونەیەدا بە جیا نیشان نادات.
 
 
 ### 7.12. وردەکاریی پشتڕاستکراوی لاپەڕەکانی ٢٢٢–٢٢٣
@@ -222,3 +222,8 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Chap
 ### 7.19. تۆمارکردنی `kišmiš (?)`
 
 لە p.219 سەرچاوە `kišmiš` «raisin» بە نیشانەی گومان `(?)` دەهێنێت. لە وانە و فەرهەنگدا gloss ـەکە زیاد کرا، بەڵام segmentation و پۆلێنکردنی دڵنیا بۆی دانەنرا.
+
+
+## 9. Printed p.225 linker segmentation correction
+
+Do not treat `māŋašöw` or `pīražin` as explicitly segmented examples of `-a-`. The source's general statement allows descriptive compounds to occur with or without compound marker `-a-`, but the individual printed examples are `māŋ + šöw → māŋašöw` and `pīr + žin → pīražin`, with no explicit morpheme segmentation. Keep the surface forms and constituent glosses separate from any proposed internal analysis. The learner-facing lesson quiz must ask about the general function of `-a-`, not presuppose it in either form. Also correct `kwiř pādišā` to ‘prince, king’s son’ / `شاژادە؛ کوڕی پاشا`.
