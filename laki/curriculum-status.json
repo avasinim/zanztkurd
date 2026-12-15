@@ -2960,5 +2960,47 @@
       "complete learner-facing Laki prose",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2ConjunctionsAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Conjunctions_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §3.12, pp.143–144; §3.14.1, pp.195–197",
+    "itemCount": 12,
+    "itemCodes": [
+      "CJ01",
+      "CJ02",
+      "CJ03",
+      "CJ04",
+      "CJ05",
+      "CJ06",
+      "CJ07",
+      "CJ08",
+      "CJ09",
+      "CJ10",
+      "CJ11",
+      "CJ12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "preserve clitic status of =ö; do not write it as an independent free word",
+      "repeated =ö in lists is a tendency, not a categorical rule",
+      "juxtaposition with pauses and optional final =ö is attested",
+      "distinguish coordinator =ö from additive clitic =īš",
+      "(h)am…(h)am means both…and; optional intervening =ö",
+      "či…či has context-dependent readings; do not force one invariant gloss",
+      "na…na means neither…nor; optional intervening =ö",
+      "distinguish single yā ‘or’ from paired yā…yā ‘either…or’",
+      "valī is clause-level adversative connective in §3.14.1; preserve section boundary",
+      "distinguish conjunctions from discourse particles/adverbs such as anü, faqat, āxir, řāsī and yaʕnī",
+      "corpus transcription and audio not independently checked"
+    ],
+    "remainingGates": [
+      "verify examples (294)–(300), (412) and (414) against printed-page images",
+      "check clitic segmentation and pauses against corpus transcription/audio",
+      "qualified Harsini speaker review and independent linguistic/teacher review",
+      "reconcile with syntax coordination/subordination blueprint",
+      "complete learner-facing Laki prose",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
