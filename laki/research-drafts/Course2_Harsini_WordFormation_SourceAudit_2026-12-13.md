@@ -179,3 +179,17 @@ Full text: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/
 **و. سنووری بەڵگە:** `zuwān gwij(i)ra` پێکهاتەی وەسفییە؛ پاشگری کۆتایی `-a` تەنیا بە «apparently» پێشنیار کراوە و نابێت بە دڵنیایی بنووسرێت. لە `māŋašöw` و `pīražin`دا فۆرمی چاپکراو بەردەوام بپارێزرێت؛ `-a-` لە سەرچاوەدا بە جیا segmentation نەکراوە. `bī-` و `bā-` لە §4.1دا پێشگرن، بەڵام وشەی ئاڵۆزیان لەوانەیە وەک copulative compound ـیش شیکرابێتەوە.
 
 **ئەنجامی بەراورد:** نموونە سەرەکییەکانی dependent compound لە وانە V4.11 و فەرهەنگ V1.5دا هەن؛ پشکنینی وشە بە وشە هیچ فۆرمێکی پشتڕاستکراوی نوێی بۆ زیادکردن نەدۆزییەوە. تێبینییەکانی gloss و پەیوەندیی خێزانی لە فەرهەنگدا پارێزراون. دەستکاریی نووسینی لاتینی یان دروستکردنی فۆرمی نوێ پێویست نەبوو.
+
+### 7.8 پشکنینی لێکدراوی دیاریکەری وەسفی و بەستەرەکان (§4.3.2، p.225)
+
+لە p.225دا سەرچاوە جیاوازیی دوو ژێرپۆلی determinative compounds ڕوون دەکاتەوە: dependent compounds پەیوەندیی case/genitival لە نێوان head و qualifier هەیە؛ descriptive compoundsدا head noun لەگەڵ ناوێکی apposition یان هاوەڵناوی وەسفی دێت. لە descriptive compoundsدا qualifier دەتوانێت پێش یان دوای head بێت و دوو توخمەکە دەتوانن بە compound marker ـی -a- ببەسترێنەوە یان بێ ئەوە بن.
+
+نموونەی ناو + ناو: das + birā → dasabirā ‘half-brother, best friend’؛ māŋ + šöw → māŋašöw ‘moonlight night’؛ kala + šer → kaɫašer ‘rooster [lit. lion-head]’. نموونەی ناو + هاوەڵناو، qualifier پێش head: dā kaɫiŋ ‘grandmother’، bowa kaɫiŋ ‘grandfather’، zuwān gwij(i)ra ‘uvula’. head پێش qualifier: kalāsyāw، bīvažin، pīramard، pīražin، kamdas، xwiš(h)āɫ، badbaxt، řīčarmī، lampiř.
+
+سنووری segmentation: سەرچاوە -a- وەک compound marker ـێکی گشتی بۆ ئەم جۆرە باس دەکات، بەڵام نابێت بەبێ بەڵگەی چاپکراوی ڕوون ئەم نیشانەیە لە هەر نموونەیەکدا بە segmentation ـی دڵنیا دابنرێت. بۆیە فۆرمی چاپکراوی māŋašöw و pīražin و پێکهاتەی بنەیییان بپارێزرێت؛ ئاماژە بە -a- وەک شیکردنەوەی گشتیی سەرچاوە بکرێت، نەک بڕیارێکی وردی مۆرفیمی بۆ هەموو نموونەکان.
+
+جیاوازیی نیشانەکان: -a- linker/compound marker ـی ناوەڕاستە؛ =a لە §3.1.5.2دا compound marker ـی open/free compound ـە کە head بە determiner دەبەستێتەوە؛ -a لە zuwān gwij(i)raدا تەنیا بە ‘apparently’ وەک پاشگری کۆتایی پێشنیار کراوە؛ ئەم سێیانە یەک شت نین. هەروەها -ā- لە dependent compoundsدا بە سەرچاوە وەک بەستەری دەنگیی دەگمەن باس کراوە و نابێت بە -a- یەکسان بکرێت.
+
+پەیوەندیی derivation و compounding: لێکدراوەکان دەتوانن پاشگرە دروستکەرەکان وەربگرن؛ ئەمە لە ئاستی lexemeدا compounding ـە و لە ئاستی مۆرفۆلۆژیی دواتردا derivation. -aی کۆتاییی qwitqwitkara و (māɫ)hāɫunīšāndara و -īی dasgīrānī لە -a-ی ناوەڕاست جیاوازن. هیچ یاسایەکی گشتیی نوێ لەسەر هەموو پێکهاتەکان دروست ناکرێت.
+
+ئەنجامی بەراورد: وانە V4.11 و فەرهەنگ V1.5 پێشتر نموونە سەرچاوەییەکانی descriptive compounds و gloss ـەکانیان لەخۆ گرتبوون؛ گۆڕینی فۆرمی فێرخواز یان زیادکردنی segmentation پێویست نەبوو. ئەم تۆمارە بەشی dependent compounds ـی 7.7 تەواو دەکات و جیاوازیی نیشانەکانی -a-, -ā-, =a, -a ڕوونتر دەکاتەوە.
