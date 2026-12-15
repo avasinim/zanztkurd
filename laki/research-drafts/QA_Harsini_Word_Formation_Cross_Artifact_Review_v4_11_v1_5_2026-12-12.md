@@ -404,3 +404,10 @@ Two concrete cross-artifact inconsistencies were found and corrected:
 The student copy contains the same Q11 prompt but no answer key or contradictory base-form claim; no edit was needed. The lesson and glossary already reflect the corrected source forms. No new Laki lexical item or learner-facing translation was introduced.
 
 Disposition: these two textual inconsistencies are repaired and read-back checked. The assessment remains a draft pending a complete source-to-question audit, level-of-difficulty review, and independent teacher/student pilot. The Laki learner text remains unresolved and HOLD remains.
+
+
+## 47. Assessment item 5: disambiguating the two functions written =a — 2026-12-15
+
+A source-level check of Belelli (2021) §§3.1.5.2 and 3.1.6.2 identified an ambiguity/error in Q5. In §3.1.5.2, =a is the compound marker of an open/free compound construction, linking a head noun to a determiner. In §3.1.6.2, the same written form =a is used for a distinct demonstrative particle. Neither should be conflated with the internal compound linker -a- or the conjoining clitic =ö. Corrected the teacher bank and student copy Q5 option B to identify the §3.1.5.2 function explicitly; revised the glossary entry and usage rule to record both homographic functions separately.
+
+Also reconciled the glossary's remaining stale p.219 note so the base of düredür is consistently dūr. Read-back verification required. Q5 remains a single-best-answer item after the correction. HOLD remains pending full assessment audit and independent pedagogical review.
