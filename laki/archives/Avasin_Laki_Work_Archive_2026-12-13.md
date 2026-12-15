@@ -857,3 +857,8 @@ Printed p.225 image confirms `kalašer` with plain l and base `kala`, not `kaɫa
 ## 74. Superseding visual correction for p.222–223 lexical details — 2026-12-14
 
 The printed images establish three corrections: p.222 has `(gwil)` ‘flower’ with plain l; p.223 `fāta` means ‘opening chapter (Ar. sūra) of the Quran’, not specifically Fatiha; and `-banān` is explicitly an action noun from ‘to block, tie, apply’, forming `xanabanān` ‘henna-ing ceremony’. This supersedes section 71's earlier statement that no specific verb base was supported. Lesson and glossary updated; the earlier note remains only as historical record. HOLD remains.
+
+
+## 75. p.222 footnote 138 lexical qualification — 2026-12-14
+
+Printed p.222 footnote 138 states that the usual Harsini word for ‘sun’ is xwar; āftāw/aftāw and variants are attested in other Southern Kurdish dialects. The lesson/glossary now preserve this qualification for `(gwil) baraftāw` and do not generalize aftāw as the ordinary Harsini lexeme for ‘sun’.
