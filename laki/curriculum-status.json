@@ -3283,6 +3283,27 @@
       ],
       "status": "post-exists; rendered page exposes no playable/downloadable audio asset or transcript",
       "evidenceLimit": "Existence/date/category verified only; audio content, pronunciation, completeness and relation to book unverified."
+    },
+    "audioVerification": {
+      "officialCategoryUrl": "https://serkeftin.com/en/category/audio-files/",
+      "categoryListsLakiAlphabetPost": true,
+      "postUrl": "https://serkeftin.com/en/kurdish-grammar-leki-reference-book-alphabet/",
+      "postDate": "2023-06-07",
+      "tags": [
+        "audiofiles",
+        "laki"
+      ],
+      "renderedPostHasPlayableOrDownloadableAsset": false,
+      "audioAssetRetrieved": false,
+      "pronunciationOrInventoryVerified": false,
+      "status": "post-and-category-existence-corroborated; actual audio file/content not accessible in inspected page"
+    },
+    "amazonVerification": {
+      "asin": "B0C6W971BR",
+      "url": "https://www.amazon.co.uk/Kurdish-Grammar-LEK%C3%8E-Laki-Reference/dp/B0C6W971BR",
+      "status": "direct-page-attempt-inaccessible-through-current-research-interface",
+      "metadataVerified": false,
+      "note": "Access limitation only; not evidence of listing or book unavailability."
     }
   },
   "course2BaranAvasin24ThemeCrosswalk": {
