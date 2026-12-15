@@ -832,3 +832,8 @@ Inspected the actual PDF page images for printed pp.224–225 (PDF page indices 
 ## 69. Printed-page image verification completed for pp.220–223 — 2026-12-14
 
 Inspected actual page images for printed pp.220–223 (PDF page indices 240–243). Recorded p.220's distributive =a constructions separately from the corpus phrase xana va xana ‘from smile to smile’; p.221's uncertain daspā (?), optional =ō, and absence of attested verbal-origin elements in copulative compounds in the available material; p.222's dependent head/qualifier relation, rare -a-/-ā- linkers, and suffixal analysis of some gā(h)/xāna formations; p.223's source glosses fātakar ‘person who celebrates a funeral’, xanabanān ‘henna-ing ceremony’, šīrxwar ‘newborn, nursling’, ziɫatirik ‘fear, dread, terror [lit. explosion of the gallbladder]’, plus footnote 139's distinct Persian-like hanābandān in the DoBeS Archive. Lesson wording for fātakar was aligned to the source gloss rather than narrowing it to “reciter of Fatiha”. With section 68, image inspection of printed pp.220–225 is complete. Learner-facing HOLD remains.
+
+
+## 70. Additional p.222–223 morphology boundary: gā(h)/xāna — 2026-12-14
+
+The page images show dependent-compound formations with gā(h) ‘place’ and xāna ‘house’ as heads, but the author notes these are often analyzed as nominal derivations with gā(h) and xāna as actual suffixes. The lesson/glossary now include tafrīgā(h) ‘place of leisure’ and mirdašurxāna ‘mortuary/morgue’ with this dual analytical perspective preserved. This becomes an explicit learner-facing editorial issue: terminology must not erase the source's two levels of analysis. HOLD remains.
