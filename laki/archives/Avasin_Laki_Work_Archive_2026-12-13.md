@@ -1286,3 +1286,8 @@ Created `laki/research-drafts/Course2_Harsini_Demonstratives_Assessment_Blueprin
 ## 153. Course 2 — Harsini adverbs and discourse particles assessment blueprint — 2026-12-15
 
 Created `laki/research-drafts/Course2_Harsini_Adverbs_DiscourseParticles_Assessment_Blueprint_v1_0_2026-12-15.md`. The 12-item teacher blueprint maps to Belelli (2021), Ch.3 §§3.9–3.10.1, pp.126–130. It assesses the open/overlapping adverb class, adjective-adverbs versus adverb-nouns, manner/time/place/quantity, contextual functions of har and dī, heterogeneous discourse particles, and additive clitic =īš with conditioned allomorphy. It preserves the tentative yöwš/öwš analysis, separates Persian (h)am from =īš, and labels source/variety limits. This is not a student quiz or canonical lesson. Manifest updated; no live lesson registration or production change; PR #144 remains draft/HOLD.
+
+
+## 154. Course 2 — Harsini interrogatives and indefinites assessment blueprint — 2026-12-15
+
+Created `laki/research-drafts/Course2_Harsini_Interrogatives_Indefinites_Assessment_Blueprint_v1_0_2026-12-15.md`. The 12-item teacher blueprint maps to Belelli (2021), Ch.3 §§3.5–3.6.1, pp.107–119. It distinguishes interrogative pronouns/adjectives/adverbs; preserves ča/če/čī contrasts and person/non-person distinctions; covers compound interrogatives with prepositions, indefinite pronouns/adjectives, har/hüč patterns, -e/-ī(k), and the “another” suffix -tir/-tirik. It explicitly marks limited evidence for kām and mar and does not assign reciprocal meaning to yaktir(ik)ī without evidence. This is not a student quiz or canonical lesson. Manifest updated; no live lesson registration or production change; PR #144 remains draft/HOLD.
