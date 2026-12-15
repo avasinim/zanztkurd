@@ -192,3 +192,8 @@ A row-level semantic reconciliation found that the earlier lesson and glossary p
 ## 23. Superseding interpretation of the agent/action suffix inventory — 2026-12-15
 
 Printed p.216 says `-ar` and `-ān` form agent and action nouns from Present stems and introduces the continuation of the suffix inventory. The actual p.217 image visibly lists `-kar`, `-dar`, `-xwar`, `-gīrān`, and `-banān` with leading hyphens and their glosses. Therefore these five are suffixes in §4.1; the earlier statement that the source did not explicitly identify them as suffixes was too conservative and is withdrawn. In §4.3.2, the complete lexemes containing them may be analyzed as compounds and may receive further suffixation. These are compatible levels of analysis. Lesson, glossary and standalone audit updated. No mechanical derivation of the five from `-ar/-ān` is asserted. HOLD remains.
+
+
+## 24. Translation precision: -(a)vān productivity — 2026-12-15
+
+Printed p.216 describes the Fattah-cited `-(a)vān` suffix as “almost unproductive”, related to a verbal base ‘to protect, guard’ and forming profession nouns with the meaning ‘guardian of X’. The earlier Sorani wording `نزیکەیی و کەم‌بەرهەم` could be read as “approximate”, which does not accurately express “almost unproductive”. The lesson and glossary now use `نزیکەی بێ‌بەرهەم` and retain the English source label for precision. The examples `gā → gāvān` and `bāq → bāqavān` remain attributed to Fattah (2000:814), not independently attested in Belelli's Harsini corpus. HOLD remains.
