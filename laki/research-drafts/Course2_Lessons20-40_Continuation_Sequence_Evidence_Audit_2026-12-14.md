@@ -87,3 +87,33 @@ The 2026-11-28 snapshot separately records Lessons 73–77 as verbal-system topi
 - The book text confirms the section titles, formulae and examples above, but this pass did **not** independently inspect the original page images for every small diacritic in the pp.173–176 paradigms. Therefore exact glyph-level validation of all table cells remains open.
 - The 2026-12-06 checkpoint's caution about checking the Perfect/Pluperfect tables is justified. No table should yet be marked fully verified at character level.
 - Lesson 40 (Coordination, §3.14.1, pp.195–196) remains outside this focused source pass.
+
+
+## Newly recovered parallel appendix index: Lessons 378–387
+
+A separate Library file, **Avasin_Laki_Appendices_330-406_Archive_v1.0.docx** (2026-12-07), was found and its full four pages read. This is a topic/index archive, not the full lesson texts. It records the following sequence:
+
+| Appendix number | Recorded topic |
+|---:|---|
+| 378 | Coordination |
+| 379 | Additive and Disjunctive Coordination |
+| 380 | Coordinate Clauses and Clause Linking |
+| 381 | Subordination and Complement Clauses |
+| 382 | Relative Clauses |
+| 383 | Adverbial Clauses |
+| 384 | Conditional Clauses |
+| 385 | Derivation |
+| 386 | Reduplication |
+| 387 | Compounding |
+
+This is a significant parallel record. Its 378–380 coordination cluster is topically consistent with the 2026-12-06 checkpoint's Lesson 40 “Coordination”. Its 381–387 sequence also overlaps substantially with the 2026-11-28 snapshot's older 35–40 grouping (complement/adverbial/conditional clauses and word formation/conversion/compounds), but the mapping is not one-to-one: the appendix index separately includes relative clauses and reduplication, and does not explicitly list “conversion” in 385–387. Therefore this is evidence of related topic families, not proof of exact lesson-number equivalence or a resolved chronology.
+
+The same appendix archive records 369–373 as Past Subjunctive, Present Perfect, Pluperfect, Infinitive/Past Participle, and Tense–Mood–Aspect summary. This strongly corroborates the *topic order* in checkpoint Lessons 35–39, but the appendix numbers differ (369–373 vs lesson numbers 35–39). It does not establish that the lesson numbers were formally renumbered, nor does it validate the detailed paradigms.
+
+The archive itself warns that it is not a verbatim copy of all lesson texts, that some forms and paradigms require direct PDF/source checks, and that numbering is a work-path index rather than proof of completion or publication. Preserve these caveats.
+
+### Revised reconciliation status
+- The two Course 2 records are not simply random contradictory lists: the appendix index reveals a third numbering layer with topic-level correspondences.
+- The newer checkpoint sequence 35–39 aligns by topic order with appendix items 369–373; Lesson 40 Coordination aligns with appendix items 378–380.
+- The older snapshot's 35–40 clause/word-formation sequence overlaps with appendix items 381–387, but exact mapping remains unresolved.
+- Do not renumber or declare a canonical sequence until the original lesson artifacts/conversation records are recovered. Keep “lesson number” and “appendix index number” as distinct fields.
