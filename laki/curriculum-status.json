@@ -3167,7 +3167,7 @@
       "https://www.fampolitic.com/home/detail/2140"
     ],
     "policy": "Bibliographic identification is not a content audit. No lesson or grammar claim may be promoted from summaries alone.",
-    "next": "Obtain actual Murat Baran book and inspect title/copyright pages, full TOC and representative grammar pages; resolve Eigenverlag/SERKEFTIN metadata; keep its grammar examples separate from other Laki varieties until provenance is verified.",
+    "next": "Inspect Amazon ASIN B0C6W971BR and obtain title/copyright pages to verify ISBN, pagination, imprint and edition; separately inspect the official SERKEFTIN Laki alphabet audio resource.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
     "coverImage": {
       "url": "https://kurdishbookhouse.com/wp-content/uploads/2024/02/20240221_203155-300x193.jpg",
@@ -3236,8 +3236,29 @@
     "publisherReconciliation": {
       "review": "Eigenverlag",
       "kurdipedia": "SERKEFTIN",
-      "status": "unresolved; title/copyright page required",
-      "note": "May refer to self-publishing versus imprint/platform, but do not assume."
+      "officialProductPagePublisherField": "Amazon publishing",
+      "likelyRoles": "SERKEFTIN product catalogue/sales route; Amazon publishing as platform/imprint; Eigenverlag as self-publishing description",
+      "status": "plausible reconciliation; not definitive until title/copyright page",
+      "note": "Do not state a final publisher/imprint until primary book metadata is inspected."
+    },
+    "officialProductPage": {
+      "url": "https://serkeftin.com/en/produkt/kurdish-grammar-leki-reference-book/",
+      "productId": "8844",
+      "displayedPrice": "£9.90",
+      "productAuthor": "Murat Baran",
+      "publisherField": "Amazon publishing",
+      "sellerCatalogue": "SERKEFTIN",
+      "amazonASIN": "B0C6W971BR",
+      "amazonBuyLink": "https://www.amazon.co.uk/Kurdish-Grammar-LEK%C3%8E-Laki-Reference/dp/B0C6W971BR",
+      "status": "official product page verified; live price may change",
+      "audioPointer": "Product page says the alphabet is available in SERKEFTIN audio files; separate inspection pending."
+    },
+    "isbnLead": {
+      "value": "979-8396561472",
+      "status": "secondary bibliographic lead; not yet primary-source verified",
+      "source": "https://apocalypse.henryratterman.com/content/wikipedia_en_all_nopic_2026-03/Laki_language",
+      "citedImprint": "Kwêyeşt: Amazon publishing",
+      "nextVerification": "Amazon product record and title/copyright page."
     }
   }
 }
