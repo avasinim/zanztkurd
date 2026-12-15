@@ -837,3 +837,8 @@ Inspected actual page images for printed pp.220–223 (PDF page indices 240–24
 ## 70. Additional p.222–223 morphology boundary: gā(h)/xāna — 2026-12-14
 
 The page images show dependent-compound formations with gā(h) ‘place’ and xāna ‘house’ as heads, but the author notes these are often analyzed as nominal derivations with gā(h) and xāna as actual suffixes. The lesson/glossary now include tafrīgā(h) ‘place of leisure’ and mirdašurxāna ‘mortuary/morgue’ with this dual analytical perspective preserved. This becomes an explicit learner-facing editorial issue: terminology must not erase the source's two levels of analysis. HOLD remains.
+
+
+## 71. Structural/editorial QA of the word-formation lesson draft — 2026-12-14
+
+Read back the full V4.11 lesson draft after source-image verification. Repaired the derivational-suffix Markdown table to a consistent three-column structure; numbered the eight dependent-compound subgroups sequentially; removed an unsupported specific verb etymology from the `xanabanān` analysis while retaining the source gloss ‘henna-ing ceremony’; corrected `mirdašurxāna` to ‘mortuary/morgue’ rather than cemetery; and aligned `fātakar` with the source gloss ‘person who celebrates a funeral’. Read-back checks passed. The draft is still Sorani explanatory prose, not learner-facing Laki; HOLD remains.
