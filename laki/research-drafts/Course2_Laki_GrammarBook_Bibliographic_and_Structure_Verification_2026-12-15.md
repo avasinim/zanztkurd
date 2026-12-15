@@ -90,6 +90,23 @@ Sources:
 
 **Research implication:** the next useful step is to retrieve the full Schmidinger review (printed p. 275 onward) or a lawful physical copy of Baran's book. The review can provide an independent bibliographic/critical description, but it cannot replace the book's examples and page-level linguistic evidence.
 
+
+## 4.4 Full text of Thomas Schmidinger's review located and read
+
+The full review was located in *Wiener Jahrbuch für Kurdische Studien* 11 (2023/24), printed page 275 (PDF page 275 in the source extraction), under the heading **“Murat Baran: Kurdish Grammar: LEKÎ. Laki Reference Book.”** The review metadata printed above the review states: **Eigenverlag, 2023, 122 Seiten, €11,21**. This corrects the earlier assumption that only the table-of-contents entry was available. The yearbook PDF includes the full review text, not merely the contents listing.
+
+Schmidinger's substantive points, paraphrased:
+1. He describes Lekî/Lakî as a West Iranian language/form and notes that its classification is contested: it is often grouped with Feylî, Kelhurî, Kirmanşahî and sometimes Şêxbizinî as Southern Kurdish, while another classification treats it as a Lori dialect. The reviewer explicitly notes the political dimension of this classification debate.
+2. He characterizes the book as a concise, clearly organized summary of grammar, consistent with the author's other grammar/reference books.
+3. He says the book title makes clear that Baran identifies Lekî as a Kurdish dialect; Schmidinger notes that this position is politically and scientifically disputed, although widely accepted among many non-Lekî-speaking Kurds.
+4. He cautions that learning Lekî from this grammar alone would probably be difficult. At the same time, he calls it an important tool for researchers of Kurdish varieties and for people who want to learn this particular variety, and describes it as the only English-language grammatical description available to him at the time. He says it is designed for beginners and may allow a learner to start without prior knowledge of another Kurdish dialect.
+
+**Limits:** this is a reviewer's assessment, not an independent verification of every grammatical analysis in the book. The review does not supply a chapter-by-chapter contents list or enough primary examples to validate forms, dialect attribution, or Avasin orthography. Its description of the classification debate must be presented as attributed scholarly commentary, not as a settled conclusion. The review's bibliographic line says “Eigenverlag”; Kurdipedia's record names SERKEFTIN as publisher and points to serkeftin.com. These may describe self-publishing and imprint/platform differently, but that reconciliation is not yet verified from the book's title/copyright page. The price €11.21 is the historical review listing, not a current sale price.
+
+**Primary source:** Thomas Schmidinger, review of Murat Baran, *Kurdish Grammar: LEKÎ. Laki Reference Book*, in *Wiener Jahrbuch für Kurdische Studien* 11 (2023/24), printed p. 275. Full public PDF: https://depot.phaidra.at/api/object/o%3A362/download ; extracted review lines 8630–8651. Yearbook bibliographic metadata: ISBN 978-3-7069-1211-2, DOI 10.23783/9783706912112 (these identify the yearbook, not Baran's book).
+
+**Research use for Avasin:** this review supports treating Baran's work as a concise English-language beginner/reference grammar and as one bibliographic input for Course 2 research. It does not authorize direct transfer of its forms into Laki learner lessons. Obtain the actual book and inspect examples, variety provenance, and orthographic conventions before adaptation. Keep classification wording neutral and attributed.
+
 ## 5. Next verification gate
 
 Obtain a lawful copy or clear photographs/scans of:
