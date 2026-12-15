@@ -1770,7 +1770,7 @@
     "status": "hold; editorial/teacher-facing draft only; not approved for learner use, formal assessment administration, publication, merge or deployment",
     "openItems": [
       "Convert the Sorani explanatory draft into learner-facing Laki using only source-verified forms, with linguistic and editorial review.",
-      "Conduct independent pedagogical review/pilot of the revised teacher/student assessment; preserve the 12-question, 20-point structure unless formally reviewed.",
+      "Conduct independent pedagogical review/pilot of the current 18-question, 26-point teacher/student assessment; any structural changes require a documented teacher decision.",
       "Choose an explicit learner-facing editorial headword policy for the image-confirmed source variants döwɫaman (p.214/lexicon) and döwlaman (p.216); retain both in research records."
     ],
     "crossSectionChecks": [
@@ -1793,9 +1793,11 @@
       "Separated two previously conflated source contexts: p.216 döwla(t) → döwlaman under -man; p.214 döwɫaman → döwɫamanī under -ī. The latter is not a second -man output.",
       "Corrected the §4.1 agent/action suffix inventory after printed pp.216–217 image review: -kar, -dar, -xwar, -gīrān and -banān are listed as suffixes with leading hyphens; their occurrence inside whole compounds in §4.3.2 is a separate analytical level.",
       "Corrected the Sorani rendering of Fattah-cited -(a)vān from an ambiguous ‘approximate/low-productivity’ phrase to ‘almost unproductive’, matching Belelli p.216; preserved attribution to Fattah (2000:814).",
-      "Printed p.225 row-by-row audit: removed unsupported -a- segmentation from māŋašöw and pīražin; revised lesson quiz to test the general linker function; corrected kwiř pādišā gloss to prince/king's son."
+      "Printed p.225 row-by-row audit: removed unsupported -a- segmentation from māŋašöw and pīražin; revised lesson quiz to test the general linker function; corrected kwiř pādišā gloss to prince/king's son.",
+      "Cross-artifact assessment parity verified: Q1–Q8 stems/options match exactly; Q9–Q12 stems match; student Q13–Q18 are paired with teacher answer keys B, A, B, A, A, A. The student copy has 18 questions and 26 points (8 + 12 + 6); supersedes stale 12-question/20-point metadata.",
+      "Corrected V4.11 section 8 from bold inline text to a level-two heading; no lesson content or examples changed."
     ],
-    "currentGate": "Opening-unit adaptation map is prepared. The first actual learner-facing Laki sentences still require verified target-variety wording and linguistic/editorial review; also pending: explicit headword policy for döwɫaman/döwlaman and independent pedagogical review.",
+    "currentGate": "Opening-unit adaptation map is prepared. The first actual learner-facing Laki sentences still require verified target-variety wording and linguistic/editorial review; also pending: explicit headword policy for döwɫaman/döwlaman and independent pedagogical review/pilot of the 18-question, 26-point assessment. V4.11 remains a teacher/research draft.",
     "adaptationMap": "laki/research-drafts/Laki_Learner_Text_Adaptation_Map_Word_Formation_v1_0_2026-12-14.md",
     "sourceVariantReconciliation": {
       "status": "corrected in lesson and glossary; source-page verification complete",
@@ -1825,6 +1827,25 @@
       "correction": "Remove explicit -a- segmentation from these two examples; preserve source surface forms and constituent glosses. Teach the general function of -a- without claiming either form is an explicitly segmented example.",
       "relatedGlossCorrection": "kwiř pādišā = prince, king's son; Sorani gloss corrected to شاژادە؛ کوڕی پاشا.",
       "otherSourceGlosses": "šöso includes ‘tomorrow’; xitīmitī retains source gloss ‘tickle'."
+    },
+    "assessmentParity": {
+      "status": "document-parity-verified; pedagogical-pilot-pending",
+      "teacherBank": "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
+      "studentCopy": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
+      "questionCount": 18,
+      "pointTotal": 26,
+      "scoring": {
+        "q1_q8": 8,
+        "q9_q12": 12,
+        "q13_q18": 6
+      },
+      "findings": [
+        "Q1-Q8 stems and options exact match",
+        "Q9-Q12 stems exact match; teacher copy includes expected answers and marking guidance",
+        "Q13-Q18 prompts/options in student copy; teacher key recorded separately: B,A,B,A,A,A",
+        "V4.11 has a separate embedded five-question quiz with answers; do not confuse it with the 18-question student copy"
+      ],
+      "qaSection": 81
     }
   },
   "learnerFacingAdaptation": {
