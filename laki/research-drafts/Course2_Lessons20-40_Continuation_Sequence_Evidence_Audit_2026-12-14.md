@@ -478,3 +478,57 @@ Prefixation is less widespread than suffixation; fewer prefixes participate in l
 - This is a research audit, not finished learner-facing Laki prose. Avasin-script renderings must be stored as a separate editorial layer. Appendix index 386 is not proof of a canonical course lesson number; the historical Course 2 numbering conflict remains unresolved.
 
 **Disposition:** source-backed research outline only. Next source section: §4.3 Compounding, printed p.220 onward.
+
+
+
+## Source audit: Compounding (§4.3)
+
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 4 §4.3, printed pp.220–225, including §§4.3.1–4.3.2. The searchable full text was checked against the official University of Bamberg Press repository record. Evidence below describes Harsini of Harsin; it is not automatically generalizable to all Laki varieties.
+
+### Overall classification
+Belelli describes compounding as the most productive mechanism of lexical innovation in Harsini and divides compounds broadly into **copulative** and **determinative/descriptive** formations. These classes differ in semantic relation and head structure.
+
+### 1. Copulative compounds (§4.3.1, pp.220–222)
+- Consist of two elements, usually nouns or adjectives, coordinated so that both are semantic heads. Elements are often synonyms or complementary; the binomial commonly denotes unity or totality.
+- The most common pattern is simple juxtaposition:
+  - **Noun + Noun:** dam + řü → damřü ‘face’; žin + šü → žinšü ‘wife and husband, married couple’; dar + peykar → darpeykar ‘whole door/whole house’; šöw + so → šöso ‘(early) morning, next day/morning, tomorrow’; das + pā → daspā ‘arms and legs, hands and feet’ (the source marks this last gloss with (?)).
+  - **Adjective + Adjective:** tak + tanyā → taktanyā ‘all alone’; kam + kwitī → kamkwitī ‘in part, partially’.
+- Belelli reports no attested copulative compounds with elements of verbal origin (Participles, Infinitives or verbal stems) in the available material. This is a corpus limitation, not proof that such forms are impossible.
+- A linking vocalic element, usually conjunction clitic =ö, may join the terms: fit + fāmīl → fitöfāmīl ‘(whole) family, relatives’; qāč + qwil → qāčöqwil ‘(whole) leg’. In at least some cases the linker is optional; damřü ~ damöřü has no significant meaning difference in the source.
+- A small number of compounds contain a prepositional element, e.g. (gwiɫ) bar + aftāw → (gwiɫ) baraftāw ‘sunflower’. The author notes the usual Harsini word for ‘sun’ is xwar; āftāw/aftāw is attested in other Southern Kurdish dialects of the region. Preserve this dialect/lexical caveat.
+
+### 2. Determinative compounds (§4.3.2, pp.222–225)
+The source distinguishes **dependent** and **descriptive** determinative compounds.
+
+#### A. Dependent determinative compounds
+- Express a case relation, usually genitival, between a semantic head (noun, adjective or verbal stem) and a qualifier (noun, adjective or adverb). Many are kinship and anatomical terms.
+- Qualifier may precede or follow the head; the two elements are hardly ever joined by a vocalic linker such as compound -a- or linking -ā-.
+- The compound may take derivational affixes.
+- Attested patterns include:
+  - **Noun + Noun, qualifier before head:** šü + birā → šübirā ‘brother-in-law (husband’s brother)’; birā + žin → birāžin ‘sister-in-law (brother’s wife)’; bowa + žin → bowažin ‘stepmother’; hāɫu + žin → hāɫužin ‘aunt (maternal uncle’s wife)’; mamu + žin → mamužin ‘aunt (paternal uncle’s wife)’.
+  - **Place/house heads:** tafrī(h) + gā(h) → tafrīgā(h) ‘place of leisure’; mirda + šur- + xāna → mirdašurxāna ‘mortuary/morgue’. Although sometimes analyzed as nominal derivation with gā(h) or xāna as suffixes, Belelli places them in this compound discussion; retain the analytical nuance.
+  - **Head before qualifier:** kwiř + pādišā → kwiř pādišā ‘prince, king’s son’; kaf + köwš → kaf köwš ‘sole (of shoe)’; kaf + das → kaf das ‘palm’; mič + das → mič das ‘wrist’; kwinā + pit → kwinā pit ‘nostril’; ban + kilik → ban kilik ‘knuckle’; pišt + čam → pišt čam ‘eyelid’; žīr + baqaɫ → žīr baqaɫ ‘armpit’; sar + čupī → sarčupī ‘person who leads a row of dancers’; sar + āw/āv → sarā ‘spring/headwater’.
+  - Heads sā or sāhib ‘owner’ occur in sā māɫ ‘owner of the house/master of the house’ and sāhib ʕazā ‘relative of the deceased in charge of organizing the funeral’.
+  - **Noun/adjective/adverb + verbal element:** šīr + -xwar → šīrxwar ‘newborn, nursling’; fāta + -kar → fātakar ‘person who celebrates a funeral’; xana + -banān → xanabanān ‘henna-ing ceremony’; ziɫa + tirik- → ziɫatirik ‘fear, dread, terror [lit. explosion of the gallbladder]’.
+  - Kinship compounds with Past stem zā- ‘give birth’: hāɫuzā, āmuzā, mīmzā, pīšazā, birārzā, ditarzā, kwiřarzā. Some forms carry -r, described as an old oblique marker on the first element. The usual Harsini word for paternal uncle is mamu; āmu here is a borrowed form. Do not regularize the irregular forms or infer a fully productive pattern from this list.
+- Agent-noun compounds may take derivational -a to form concrete nouns: qwitqwit + -kar + -a → qwitqwitkara ‘cackling thing’; (māɫ)hāɫunīšāndara ‘ladybird’ (source's literal explanatory gloss). Other verbal-origin compounds may take -ī: das + -gīrān + -ī → dasgīrānī ‘engagement’; nām + zad- + -ī → nāmzadī ‘engagement’ (the latter contains a Persian verbal stem).
+
+#### B. Descriptive determinative compounds
+- The head noun is accompanied by a noun in apposition or a qualifying adjective. The two elements may be linked by compound marker -a- or may occur without it. The qualifier can precede or follow the head.
+- **Noun + Noun, qualifier before head:** das + birā → dasabirā ‘half-brother, best friend’; māŋ + šöw → māŋašöw ‘moonlight night’.
+- **Noun + Noun, head followed by qualifier:** kala + šer → kaɫašer ‘rooster [lit. lion-head]’.
+- **Noun + Adjective, qualifier before head:** dā + kaɫiŋ → dā kaɫiŋ ‘grandmother’; bowa + kaɫiŋ → bowa kaɫiŋ ‘grandfather’. One example appears to add final -a: zuwān + gwijar + -a → zuwān gwij(i)ra ‘uvula [lit. small tongue]’.
+- **Noun + Adjective, head followed by qualifier:** kal + āsyāw → kalāsyāw ‘old mill’; bīva + žin → bīvažin ‘widow’; pīr + mard → pīramard ‘old man’; pīr + žin → pīražin ‘old woman’; kam + das → kamdas ‘poor’; xwaš + hāɫ → xwiš(h)āɫ ‘happy’; bad + baxt → badbaxt ‘poor, miserable’; řīš + čarmī → řīčarmī ‘old man’; lam + piř → lampiř ‘pregnant’.
+- Some descriptive compounds have a possessive meaning; the source says only a few complex adjectives of this kind are attested.
+
+### Evidence assessment and teaching cautions
+- Keep three structures distinct: copulative compounds (two semantic heads), dependent determinatives (a head–qualifier case relation), and descriptive determinatives (a head with appositional/qualifying material).
+- Do not impose a universal word order: the qualifier can precede or follow the head in determinative compounds; the two subtypes have different tendencies.
+- Do not treat every linker as obligatory: =ö can be optional in copulative compounds; descriptive compounds may or may not use -a-; dependent compounds rarely use vocalic linkers.
+- Do not infer a productive verbal compound pattern from isolated agent/action-noun examples. The author explicitly reports no copulative compounds with verbal-origin elements in the available material.
+- Preserve source uncertainties and lexical qualifications: daspā (?); distinction between Harsini xwar and regional Southern Kurdish āftāw; borrowed āmu; historical -r; and the alternative analysis of gā(h)/xāna.
+- All examples above retain Belelli's source transcription, not Avasin orthography. Any Avasin-script adaptation must be a separate editorial layer and must not overwrite source forms.
+- This is a source audit, not finished learner-facing Laki prose. The evidence is Harsini-specific and cannot be generalized to other Laki varieties without separate sources.
+- Appendix index 387 is a parallel topic index, not proof of canonical Course 2 lesson numbering; the historical numbering conflict remains unresolved.
+
+**Disposition:** source-backed research outline only. Chapter 4 §4.3 (pp.220–225) audited. No learner-facing lesson is approved or published by this audit.
