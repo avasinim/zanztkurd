@@ -137,3 +137,8 @@ A full read-back found and repaired a malformed derivational-suffix table row (e
 ## 12. Printed-page image audit of §§4.1–4.2, pp.213–219
 
 Images inspected. Verified and applied the following corrections: p.213 adds `xu(b) → xubī`, `kwilfat → kwilfatī`, `döwɫaman → döwɫamanī`; p.215 confirms `qāɫī → qāɫīča` with `ɫ`; p.219 confirms `dūr` as the base for `düredür`, preserves uncertainty over `-e-`, and records `kišmiš (?)` as uncertain. The teacher assessment key's Q11 note now includes source base `dūr`. The student copy wording remains unchanged; no answer key exposed. Learner-facing HOLD remains.
+
+
+## 13. Final p.225 descriptive-compound corrections
+
+The page image confirms `kalašer` with plain `l` (base `kala`, not `kaɫa`); `dasabirā` means ‘half-brother, best friend’ (not half-sister); and `pīražin` is analyzed with the linker `-a-` while the source surface spelling is unhyphenated. The lesson/glossary now separate the original source form from morphological segmentation and remove the unsupported sister gloss. Image verification for pp.213–225 is complete; learner-facing HOLD remains.
