@@ -117,3 +117,8 @@ The page image shows `(gwil) baraftāw` ‘sunflower’ and footnote 138 states 
 ## 16. Lesson–glossary structural reconciliation, 2026-12-14
 
 A complete Markdown-table scan of the V1.5 glossary found four rows in the first morphology table with extra cells caused by a malformed insertion around `-banān`, `-xwar`, `gā(h)`, and `xāna`. Repaired them to the table's five-column schema. The `-banān` row now keeps the morpheme-level source function (action noun from ‘to block, tie, apply’) distinct from the whole-word gloss `xanabanān` ‘henna-ing ceremony’. The `-xwar` row links the source-listed agent/action form to `šīrxwar` without asserting it is a proven suffix. `gā(h)` and `xāna` each have their own row with `tafrīgā(h)` and `mirdašurxāna` as examples, retaining the source's dual compound/nominal-derivation analysis. Read-back scan: table 1 = 35 rows including header/separator, all 5 cells; table 2 = 59 rows, all 5 cells; table 3 = 29 rows, all 4 cells. No table has inconsistent row widths. This is structural and editorial alignment only; learner-facing HOLD remains.
+
+
+## 17. Source-form correction for tafrīgā(h), p.222
+
+The printed source (Chapter 4, §4.3.2, p.222) gives `tafrī(h)` ‘amusement, leisure’ + `gā(h)` ‘place’ → `tafrīgā(h)` ‘place of leisure’. The lesson had incorrectly segmented the base as `tafrīg`; this was corrected to the exact source notation `tafrī(h) + gā(h)` in both lesson and glossary. The source form's parenthesized `h` is preserved; do not silently normalize it to `tafrīg`.
