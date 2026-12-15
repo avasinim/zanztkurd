@@ -1392,3 +1392,15 @@ Created `laki/research-drafts/Course2_Harsini_Conversion_CategoryFlexibility_Sou
 ## 173. Course 2 — historical word-formation artifact recovery and Conversion disposition — 2026-12-15
 
 Extended the Conversion/category-flexibility source audit with a targeted search of the current repository. Recovered V4.11 and V4.9 Harsini word-formation lesson drafts, the student assessment copy, the learner adaptation map, and the cross-artifact QA review. The recovered lesson family consistently presents three processes: Derivation, Reduplication and Compounding. The student assessment also explicitly covers those three; no separate Conversion section or objective was found in the recovered artifacts. This is project-history evidence, not independent linguistic evidence, and it cannot exclude a separate artifact outside the current repository tree. The audit and Manifest now record this boundary and disposition: do not add Conversion as a fourth unit to the recovered word-formation lesson; retain it only as an unresolved legacy syllabus label pending a separately located/supplied artifact. Read-back verification of audit and Manifest is the next required check. No learner lesson or production change.
+
+## 174. Course 2 word-formation lesson structure and assessment parity — 2026-12-15
+
+Completed a focused cross-artifact pass over V4.11, Glossary V1.5, the teacher assessment bank, student copy, learner adaptation map, and cross-artifact QA.
+
+- Corrected the V4.11 section 8 label for the `-ī` forms in verbal compounds from bold inline text to a level-two heading; examples and explanatory prose were not changed.
+- Compared teacher/student assessment content: Q1–Q8 stems and options match exactly; Q9–Q12 stems match and teacher guidance remains teacher-only; student Q13–Q18 prompts/options are paired with teacher keys B, A, B, A, A, A.
+- Confirmed the student assessment totals 18 questions and 26 points: Q1–Q8 = 8; Q9–Q12 = 12; Q13–Q18 = 6. The V4.11 lesson's embedded five-question quiz is a separate draft artifact, not the 18-question student copy.
+- Found and corrected stale `wordFormationDraftQA` Manifest wording that still claimed 12 questions / 20 points. Manifest now records 18 / 26 and the verified parity result.
+- Cross-artifact QA section 81 records the method, findings and limits. These checks do not replace teacher review or learner pilot.
+
+**Release boundary:** V4.11 remains a Sorani teacher/research draft; the adaptation map is not a completed Laki lesson. No learner publication, formal test administration, production data change, main-branch change, merge or deployment. HOLD remains.
