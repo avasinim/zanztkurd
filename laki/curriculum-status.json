@@ -2832,5 +2832,47 @@
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2WordFormationAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 4 §§4.1–4.3, pp.213–225",
+    "itemCount": 12,
+    "itemCodes": [
+      "WF01",
+      "WF02",
+      "WF03",
+      "WF04",
+      "WF05",
+      "WF06",
+      "WF07",
+      "WF08",
+      "WF09",
+      "WF10",
+      "WF11",
+      "WF12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "distinguish derivation, reduplication and compounding",
+      "preserve distinctions among -ī, -ī(n), -in and different lexical functions",
+      "diminutive/affectionate suffixes can be lexicalized and do not always mean small",
+      "distinguish productive patterns from low-productivity and borrowed forms",
+      "-(a)vān examples are secondary citations from Fattah via Belelli",
+      "preserve competing prefixal and copulative-compound analyses of bī-/bā- forms",
+      "preserve uncertainty in düredür and other source segmentations",
+      "distinguish copulative from determinative compounds",
+      "distinguish -a-, open-compound =a, demonstrative =a, =ö and final -a",
+      "preserve source-specific qualifier/head order and lexical glosses",
+      "no invented forms, paradigms, productivity claims or segmentation"
+    ],
+    "remainingGates": [
+      "verify examples and glosses against printed-page images pp.213–225",
+      "check exact segmentation of derived and compound forms",
+      "inspect separate corpus transcription/audio before claiming independent corpus verification",
+      "qualified Harsini speaker review and independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
