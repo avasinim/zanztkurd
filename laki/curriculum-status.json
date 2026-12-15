@@ -2103,5 +2103,40 @@
       "pilot item clarity and scoring",
       "resolve Course 2 canonical sequence"
     ]
+  },
+  "course2PersonalPronounsAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_PersonalPronouns_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3, §3.3, pp.93–102",
+    "itemCount": 12,
+    "itemCodes": [
+      "PR01",
+      "PR02",
+      "PR03",
+      "PR04",
+      "PR05",
+      "PR06",
+      "PR07",
+      "PR08",
+      "PR09",
+      "PR10",
+      "PR11",
+      "PR12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "preserve source transliteration and clitic forms",
+      "do not generalize homa or Harsini clitics to all Laki",
+      "distinguish corpus-attested yak from secondarily reported yaktir(ik)ī",
+      "retain uncertainty in =ī/=e/=y distribution and reflexive coreference",
+      "not a student quiz; no canonical lesson number assigned"
+    ],
+    "remainingGates": [
+      "complete Laki learner-facing lesson text",
+      "independent linguistic/teacher review",
+      "corpus/audio and printed-page verification where feasible",
+      "convert items to accessible Laki student copy after lesson stabilization",
+      "resolve Course 2 canonical sequence"
+    ]
   }
 }
