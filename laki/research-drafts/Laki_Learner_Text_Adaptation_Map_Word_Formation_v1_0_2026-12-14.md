@@ -52,7 +52,7 @@ The learner must be shown that the three processes are distinguished by **how th
 
 ### 4.3 Keep linker and clitic notation separate
 
-- `-a-` is a morphological linker inside certain compounds, e.g. `māŋ-a-šöw`.
+- `-a-` is a morphological linker inside certain compounds, e.g. the source-printed form `māŋašöw`; do not impose `-a-` segmentation where the source does not print it.
 - `=ö` is a clitic conjunction in the cited linked examples; it is not the same thing as `-a-`.
 - `=a` has more than one analysis/function in the source and must be explained only in the relevant construction. Do not silently add an equals sign to the source's surface spelling.
 - Derivational suffix `-a`, compound linker `-a-`, and clitic `=a` must not be merged into one category.
