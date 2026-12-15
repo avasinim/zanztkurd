@@ -172,3 +172,8 @@ The prior image-audit notes in sections 13–14 that treated `kalašer` or `gwil
 ## 19. Superseding p.219 source reading: dür
 
 The printed p.219 image is decisive: it reads `dür` ‘far’ → `düredür`, not `dūr`. Earlier notes in section 12 and the assessment key using `dūr` are superseded. Lesson, glossary, and teacher key now use `dür`; the uncertainty over the medial `-e-` is preserved. Student copy wording remains unchanged.
+
+
+## 20. Superseding p.215 lateral reading: qālī
+
+The printed p.215 image shows `qālī` ‘carpet’ → `qālīča` ‘small carpet, rug’ with plain `l`. The earlier `qāɫī` reading in section 12 is superseded; lesson and glossary corrected. Preserve the contrast: `qālī` has plain `l`, whereas `gwiɫ` on p.222 and `kaɫašer` on p.225 have emphatic `ɫ`.
