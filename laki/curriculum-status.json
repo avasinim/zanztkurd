@@ -2320,5 +2320,44 @@
       "complete Laki learner-facing lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2InterrogativesIndefinitesAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Interrogatives_Indefinites_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3, §§3.5–3.6.1, pp.107–119",
+    "itemCount": 12,
+    "itemCodes": [
+      "QI01",
+      "QI02",
+      "QI03",
+      "QI04",
+      "QI05",
+      "QI06",
+      "QI07",
+      "QI08",
+      "QI09",
+      "QI10",
+      "QI11",
+      "QI12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "distinguish interrogative pronouns, adjectives and adverbs",
+      "preserve differences among ča, če and čī",
+      "mark kām and mar as limited evidence",
+      "distinguish human kī from non-human ča/čī",
+      "retain contextual functions of har",
+      "preserve uncertainty and evidence limits for indefinite forms",
+      "distinguish -tir meaning another from comparative -tir",
+      "do not assign reciprocal meaning to yaktir(ik)ī without evidence",
+      "no invented Laki examples"
+    ],
+    "remainingGates": [
+      "verify cited examples against page images",
+      "inspect relevant corpus audio where available",
+      "independent linguistic/teacher review",
+      "complete Laki learner-facing lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
