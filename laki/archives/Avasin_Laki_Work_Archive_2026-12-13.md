@@ -922,3 +922,10 @@ A read-back of the complete V4.11 lesson found a stale sentence in the copulativ
 ## 87. Kinship compound glossary alignment — 2026-12-15
 
 Rechecked kinship forms against the source-verification transcription (§3.4, source pp.222–223). Corrected five glossary analyses: `mīmī → mīmzā`, `pīš → pīšazā`, `birā → birārzā`, `dit → ditarzā`, and `kwiř → kwiřarzā`. Removed the unsupported explicit segmentations `pīš + a + zā`, `birā + r + zā`, `dit + ar + zā`, and `kwiř + ar + zā`. The source's general statement that some first elements carry an old oblique `-r` remains preserved, but it is not expanded into unverified per-form morpheme boundaries. The source-attested `mīmī` base is retained. The lesson already uses source-faithful base-to-form arrows and needs no edit. QA section 27 records the evidence boundary. No learner-facing Laki prose was created; HOLD remains.
+
+
+## 88. Dependent-compound semantic head/qualifier audit — 2026-12-15
+
+Reviewed source-verification §4.3 against lesson V4.11 and glossary V1.5. Added a cautious role analysis for the five clear kinship compounds: `šübirā` (head `birā`, qualifier `šü`), `birāžin` (head `žin`, qualifier `birā`), `bowažin` (head `žin`, qualifier `bowa`), `hāɫužin` (head `žin`, qualifier `hāɫu`), and `mamužin` (head `žin`, qualifier `mamu`). These are explicitly labeled editorial semantic analyses, not source quotations or morpheme segmentation.
+
+Did not assign definitive head/qualifier roles to anatomical/relational compounds (`kwiř pādišā`, `kaf köwš`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `pišt čam`, `žīr baqaɫ`, `sarčupī`, `sarā`) because the source supplies lexical glosses but not an itemized role analysis. Added this boundary to QA. Reaffirmed the dual analysis of `gā(h)` and `xāna`: dependent-compound members in the discussion, but also analyzed as actual nominal derivational suffixes in some forms. No lesson/glossary labels changed and no learner-facing Laki prose was created. HOLD remains.
