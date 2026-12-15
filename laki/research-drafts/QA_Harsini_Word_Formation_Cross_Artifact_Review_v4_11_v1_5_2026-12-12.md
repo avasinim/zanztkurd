@@ -393,3 +393,14 @@ The lesson and glossary already include the descriptive subtype, the source-back
 Kept four distinct forms apart: internal compound marker/linker -a-; rare linking vowel -ā- in dependent compounds; open/free compound marker =a (§3.1.5.2); and final derivational -a suggested only for zuwān gwij(i)ra and explicitly attached to agent nouns in examples such as qwitqwitkara. Likewise, later derivational suffixes such as -ī in dasgīrānī remain distinct from compounding. The source's statement that compounds can take derivational affixes is compatible with a compound receiving further derivation; these are different morphological levels.
 
 Result: descriptive determinative compounds and the linker/affix boundaries are now explicitly covered in the source audit. No unsupported segmentation, unattested Laki form, or general productivity rule was introduced. HOLD remains.
+## 46. Final integration pass: assessment and learner-adaptation map — 2026-12-15
+
+Compared lesson V4.11, glossary V1.5, teacher assessment bank 1.0, student copy 1.0, and the Laki learner-text adaptation map against the completed source audits.
+
+Two concrete cross-artifact inconsistencies were found and corrected:
+1. The teacher assessment bank's expected answer for Q11 and its source-image note had retained the superseded base form `dür`. Both now read `dūr`, consistent with the printed p.219 image and the corrected lesson/glossary/source audit. The medial `-e-` remains uncertain; no analysis was forced.
+2. The Laki adaptation map had shown `māŋ-a-šöw` as a segmented example. It now preserves the source-printed `māŋašöw` and explicitly prohibits imposing `-a-` segmentation where the source does not print it.
+
+The student copy contains the same Q11 prompt but no answer key or contradictory base-form claim; no edit was needed. The lesson and glossary already reflect the corrected source forms. No new Laki lexical item or learner-facing translation was introduced.
+
+Disposition: these two textual inconsistencies are repaired and read-back checked. The assessment remains a draft pending a complete source-to-question audit, level-of-difficulty review, and independent teacher/student pilot. The Laki learner text remains unresolved and HOLD remains.
