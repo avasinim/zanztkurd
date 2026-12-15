@@ -733,3 +733,8 @@ Recommended per-example evidence fields: exact source form/segmentation, source 
 ## 56. Harsini Word Formation V4.11 integration QA (2026-12-14)
 
 Rechecked V4.11 lesson and its cross-artifact QA note against the reconciled Belelli 2021 Chapter 4 §§4.1–4.3 research taxonomy. Open items: narrow -dā(n) to the attested āyl → āyldā(n) ‘womb’ example unless further evidence is found; resolve döwɫaman/döwlaman against the printed source page image; V4.11's declared glossary V1.4 alignment is stale because V1.5 is the latest retrieved glossary; and the teacher/student assessment pair does not directly test =ö. Boundary checks also require keeping derivational -a, linker -a- and clitic =a distinct; preserving possible bī-/bā- alternative analyses; and keeping reduplication separate from §4.3 compounding. Draft remains HOLD; no learner use, test administration, publication, merge or deployment. Next: page-image check, full V4.11–V1.5 diff, then synchronized lesson and assessment corrections.
+
+
+## 57. Source-internal transcription variation: döwɫaman / döwlaman (2026-12-14)
+
+Targeted inspection of Belelli (2021)'s searchable full text confirms that the book itself uses both forms: `döwɫaman` on printed p.214 (base for `döwɫamanī`) and in the Chapter 7 lexicon; `döwlaman` on printed p.217 in the derivation of `-man`. The book's transcription key distinguishes `l` /l/ and `ɫ` /ɫ/. The retrieved V1.5 glossary and V4.11 both use `döwɫaman`, matching p.214 and the lexicon. Corrected the previous QA wording: this is source-internal variation, not a demonstrated V4.11/V1.5 disagreement. Both source variants remain in the research record; no normalization was made. Printed page-image inspection and an explicit learner-facing headword policy remain open.
