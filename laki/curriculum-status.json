@@ -1883,6 +1883,32 @@
       ],
       "limitation": "This is source-image verification and editorial correction, not learner-facing approval.",
       "chapter4ImageCoverage": "complete for printed pp.213-225"
+    },
+    "glossaryTableIntegrity": {
+      "status": "verified",
+      "fixes": [
+        "Repaired -banān row to five columns; distinguished morpheme function from whole-word xanabanān gloss.",
+        "Repaired -xwar row and linked it to šīrxwar without claiming proven suffix status.",
+        "Added separate gā(h) and xāna rows preserving compound/nominal-derivation dual analysis."
+      ],
+      "tables": [
+        {
+          "table": 1,
+          "rowsIncludingHeaderAndSeparator": 35,
+          "columns": 5
+        },
+        {
+          "table": 2,
+          "rowsIncludingHeaderAndSeparator": 59,
+          "columns": 5
+        },
+        {
+          "table": 3,
+          "rowsIncludingHeaderAndSeparator": 29,
+          "columns": 4
+        }
+      ],
+      "limitation": "Structural validation only; semantic completeness and learner-facing approval remain open."
     }
   }
 }
