@@ -64,6 +64,10 @@ The notice's description of comparative Laki–Sorani–Persian work is compatib
 - The notice says later chapters compare Laki and Sorani features with Persian. Each example must be checked for its actual variety, speaker/community, source, and comparison target before it is adapted into a learner lesson.
 - A bibliographic match is not a content audit. No lesson claims, paradigms, phoneme inventories, or dialect maps should be copied from summaries alone.
 
+### 4.1 Cover-image inspection — limited additional evidence
+
+The Kurdish Book House announcement links a cover image. Visual inspection shows the title **دستور زبان کردی لکی** and the English title **Laki Kurdish Grammar** on the cover/spread. The visible image is a cover/back-cover image, not the table of contents or copyright page. It does not expose a readable ISBN, edition statement, formal chapter titles, or the full internal structure. Image URL: https://kurdishbookhouse.com/wp-content/uploads/2024/02/20240221_203155-300x193.jpg. This visually confirms the title wording but does not close the primary-book inspection gate.
+
 ## 5. Next verification gate
 
 Obtain a lawful copy or clear photographs/scans of:
@@ -80,6 +84,7 @@ Then create a page-indexed extraction and compare it with the interview's four-p
 1. Kurdish Book House, “کتاب دستور زبان کردیِ لکی منتشر شد,” dated 1402-12-02: https://kurdishbookhouse.com/ku/100-1132/ — five chapters, 198 pages, Chapter 1 description, three authors.
 2. Kurdish Book House, Laki-script announcement “کتاو دەستوور زوان کوردی لەکی ڤەباوەت ڕێزوان لەکی چاپ و ڤڵارا بی”: https://kurdishbookhouse.com/ku/100-1131/ — title and author spellings; same page count and chapter-count summary.
 3. Elmnet, Mozhgan Kavousi author/catalog page: https://elmnet.ir/author/مژگان-کاووسی — catalog metadata listing all three authors, Mahtab-e Gharb and 1402. This is a machine-generated record and must be checked against the physical book.
-4. Fampolitic, “لەکی پەل گەورا ئەژ زوان کوردی,” interview with Dr. Behrouz Eftekharnia, 18 July 2026: https://www.fampolitic.com/home/detail/2140 — interviewee's four-part description and stated limitations.
+4. Kurdish Book House cover image, linked from the publication notice: https://kurdishbookhouse.com/wp-content/uploads/2024/02/20240221_203155-300x193.jpg — visual title confirmation only; no readable ISBN or contents.
+5. Fampolitic, “لەکی پەل گەورا ئەژ زوان کوردی,” interview with Dr. Behrouz Eftekharnia, 18 July 2026: https://www.fampolitic.com/home/detail/2140 — interviewee's four-part description and stated limitations.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
