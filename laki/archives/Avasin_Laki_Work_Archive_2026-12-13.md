@@ -1459,3 +1459,10 @@ The contents of *Wiener Jahrbuch für Kurdische Studien* 11 (2023/24) lists a re
 The full review of Murat Baran's *Kurdish Grammar: LEKÎ. Laki Reference Book* was located in *Wiener Jahrbuch für Kurdische Studien* 11 (2023/24), printed p. 275. Its bibliographic line gives Eigenverlag, 2023, 122 pages, €11.21. The reviewer describes the grammar as concise and clearly organized, but cautions that it may be difficult to learn Lekî from this book alone; he nevertheless considers it useful for researchers and beginner learners. He also discusses the contested classification of Lekî as Southern Kurdish or Lori and notes that the book title reflects Baran's identification of Lekî as Kurdish. These are attributed reviewer's observations, not settled linguistic conclusions or proof of the book's individual analyses. Kurdipedia separately names SERKEFTIN as publisher; discrepancy remains unresolved pending title/copyright page. Audit and manifest updated. No learner lessons/index, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 183. Course 2 — official SERKEFTIN sales page and ISBN lead — 2026-12-15
+
+The official SERKEFTIN product page for *Kurdish Grammar LEKÎ Reference Book* was located. It identifies Murat Baran as author, product ID 8844, displayed price £9.90, and an Amazon UK BUY link (ASIN B0C6W971BR). The page's Publisher field reads **Amazon publishing**, while SERKEFTIN is the product catalogue/sales route; the Schmidinger review says Eigenverlag and Kurdipedia lists SERKEFTIN as publisher. These labels may reflect self-publishing, platform/imprint and sales catalogue roles, but definitive reconciliation awaits title/copyright pages. A secondary bibliography gives ISBN 979-8396561472; this remains a lead, not primary-source verified. The product page points to separate SERKEFTIN audio files for the Laki alphabet; this does not establish a complete book PDF/audio edition. Audit and manifest updated. No learner lessons/index, main branch, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
