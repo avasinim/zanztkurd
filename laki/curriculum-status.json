@@ -3869,5 +3869,42 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniModalNegativePrefixesAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_Modal_NegativePrefixes_SourceAudit_2026-12-15.md",
+    "status": "teacher-only-primary-source-page-level-audit; Harsini-specific; modal-and-negative-prefix-distribution-qualified; morphophonological-interactions-cross-referenced; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "modalPrefixes": "§3.13.3, printed pp.157–159",
+      "negativePrefixes": "§3.13.4, printed p.159",
+      "morphophonology": "§2.5.1, printed pp.63–67"
+    },
+    "coreFindings": [
+      "ma-/m- forms Present Indicative with Present stem and Imperfect with Past stem",
+      "Affirmative ma- constructions normally require preceding =a (=IND), with source-described vowel-conditioned absence/optionality",
+      "ma- does not normally attract primary stress and is incompatible with dāštin",
+      "bi-/b- marks Subjunctive and Imperative; it may be omitted with complex verbs and is incompatible with dāštin",
+      "ni- combines with ma- to negate Present Indicative and Imperfect; negative ni- excludes affirmative =a",
+      "na-/n- negates other tenses and moods and excludes bi-",
+      "Prefixes can trigger secondary morphophonological changes before stems beginning /b/, /d/, /h/, /w/ and /y/",
+      "No negative ma- Prohibitive is attested in the available Harsini material, but absence cannot be decisively excluded"
+    ],
+    "caveats": [
+      "Harsini-specific; no universal Laki generalization",
+      "Keep modal prefix allomorphy distinct from stem-initial morphophonological change",
+      "Preserve =a placement exceptions and optionality after other vowels; reasons remain uninvestigated",
+      "Do not conflate affirmative =a with negative ni-ma- forms",
+      "Do not combine na- and bi- or ni- with bi-",
+      "dāštin incompatibilities are lexical/conjugational restrictions, not a general rule for all verbs",
+      "Negative ma- Prohibitive absence is not proof of categorical absence",
+      "Preserve source romanization, morpheme boundaries and page locators",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "sourceLocators": [
+      "https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
