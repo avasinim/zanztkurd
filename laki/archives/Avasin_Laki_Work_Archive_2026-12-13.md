@@ -872,3 +872,8 @@ Read-back of the consolidated glossary found malformed rows in the first morphol
 ## 77. Printed p.222 correction: tafrī(h) + gā(h) — 2026-12-14
 
 The source gives `tafrī(h)` ‘amusement, leisure’ + `gā(h)` ‘place’ → `tafrīgā(h)` ‘place of leisure’. Corrected the lesson and glossary from the inaccurate segmentation `tafrīg + gā(h)` to `tafrī(h) + gā(h)`, preserving the source's parenthesized `h`. Learner-facing HOLD remains.
+
+
+## 78. Superseding correction of emphatic lateral — printed pp.222 and 225 — 2026-12-14
+
+Re-inspection of the actual page images supersedes earlier plain-l notes. p.222 reads `(gwiɫ)` ‘flower’ with emphatic ɫ. p.225 reads `kaɫašer` ‘rooster [lit. lion-head]’ with emphatic ɫ, although its first constituent is `kala` ‘head’. Lesson and glossary now preserve `kala + šer → kaɫašer`; prior `gwil`/`kalašer` plain-l readings are withdrawn.
