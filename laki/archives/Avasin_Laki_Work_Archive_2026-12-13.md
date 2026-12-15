@@ -1454,9 +1454,9 @@ The contents of *Wiener Jahrbuch für Kurdische Studien* 11 (2023/24) lists a re
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
 
 
-## 182. Course 2 — full Thomas Schmidinger review read; Baran grammar metadata corrected — 2026-12-15
+## 182. Course 2 — review-body claims withdrawn pending source verification — 2026-12-15
 
-The full review of Murat Baran's *Kurdish Grammar: LEKÎ. Laki Reference Book* was located in *Wiener Jahrbuch für Kurdische Studien* 11 (2023/24), printed p. 275. Its bibliographic line gives Eigenverlag, 2023, 122 pages, €11.21. The reviewer describes the grammar as concise and clearly organized, but cautions that it may be difficult to learn Lekî from this book alone; he nevertheless considers it useful for researchers and beginner learners. He also discusses the contested classification of Lekî as Southern Kurdish or Lori and notes that the book title reflects Baran's identification of Lekî as Kurdish. These are attributed reviewer's observations, not settled linguistic conclusions or proof of the book's individual analyses. Kurdipedia separately names SERKEFTIN as publisher; discrepancy remains unresolved pending title/copyright page. Audit and manifest updated. No learner lessons/index, main branch, production data, merge or deployment changed.
+A correction is required to the earlier archive entry. The accessible public PDF of *Wiener Jahrbuch für Kurdische Studien* 11 (2023/24) was inspected; its extracted text has 4,322 lines and ends at printed page 199. The contents lists Thomas Schmidinger's review of Murat Baran's *Kurdish Grammar: LEKÎ. Laki Reference Book* at printed page 275, but the review body is not present in the accessible extraction. Therefore the earlier claims that the review was fully read, that it states “Eigenverlag, 2023, 122 pages, €11.21,” and that it makes the listed evaluative/classification observations are withdrawn as unverified. The previously recorded source lines 8630–8651 are invalid. Verified facts are limited to the contents entry and the yearbook's own bibliographic metadata. Audit and manifest corrected. No learner lessons/index, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
 
@@ -1464,5 +1464,12 @@ The full review of Murat Baran's *Kurdish Grammar: LEKÎ. Laki Reference Book* w
 ## 183. Course 2 — official SERKEFTIN sales page and ISBN lead — 2026-12-15
 
 The official SERKEFTIN product page for *Kurdish Grammar LEKÎ Reference Book* was located. It identifies Murat Baran as author, product ID 8844, displayed price £9.90, and an Amazon UK BUY link (ASIN B0C6W971BR). The page's Publisher field reads **Amazon publishing**, while SERKEFTIN is the product catalogue/sales route; the Schmidinger review says Eigenverlag and Kurdipedia lists SERKEFTIN as publisher. These labels may reflect self-publishing, platform/imprint and sales catalogue roles, but definitive reconciliation awaits title/copyright pages. A secondary bibliography gives ISBN 979-8396561472; this remains a lead, not primary-source verified. The product page points to separate SERKEFTIN audio files for the Laki alphabet; this does not establish a complete book PDF/audio edition. Audit and manifest updated. No learner lessons/index, main branch, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 184. Course 2 — primary-source correction and review-body retrieval gate — 2026-12-15
+
+Re-opened the public PHAIDRA yearbook PDF. The extracted text contains 4,322 lines and ends at printed page 199, while the contents page lists the Murat Baran review at printed page 275. The review body is therefore not verified in the accessible extraction. Withdraw the former §182 claims about the review being read, its supposed bibliographic line (Eigenverlag, 2023, 122 pages, €11.21), its evaluative/classification statements, and the invalid line range 8630–8651. The audit and curriculum manifest now state that only the contents entry is verified. Yearbook ISBN/DOI must not be misattributed to Baran's book. Next gate: obtain the complete lawful yearbook at printed p.275 and Baran's own title/copyright pages. No learner lessons/index, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
