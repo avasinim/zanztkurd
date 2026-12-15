@@ -1972,5 +1972,21 @@
       "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
     },
     "releaseGate": "All learner-facing text must be in verified Laki, reviewed for language and scientific accuracy, have source notes, exercises/quizzes with validated keys, and tested progression metadata. Keep main and production unchanged until explicit approval."
+  },
+  "course1RecoveredIntroductoryModule": {
+    "title": "زمان، شێوەزار و شێوازی توێژینەوە",
+    "status": "recovered-early-plan-expanded-as-unnumbered-teacher-dossier; learner-facing-Laki-text-not-yet-written",
+    "sourceRecord": "laki/research-drafts/Avasin_Laki_Research_Log_v0.3.md §6",
+    "dossier": "laki/research-drafts/Course1_Intro_Language_Dialect_ResearchMethod_LessonPlan_v1_0_2026-12-15.md",
+    "numbering": "Unnumbered until original 25-topic sequence is reconciled; do not assume it remained Lesson 1 in every revision.",
+    "remainingGates": [
+      "select and verify a general-linguistics terminology source with exact pages",
+      "verify Belelli (2021) Part I exact subsection/pages",
+      "directly inspect Geravand et al. (2021) exact sections/pages",
+      "write learner-facing Laki prose and obtain language review",
+      "prepare source-provenance exercise, quiz and separate teacher key",
+      "apply Avasin orthography/reference/credit checks and test page"
+    ],
+    "evidenceLimit": "No new corpus or audio token was verified by this dossier."
   }
 }
