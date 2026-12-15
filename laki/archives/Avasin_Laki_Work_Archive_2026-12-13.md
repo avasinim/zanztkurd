@@ -1226,3 +1226,8 @@ Q9 بەرامبەر §4.1، p.218 پشتڕاست کرایەوە: `sā` واتا�
 ## 141. زیادکردنی Q13–Q18 بۆ پۆششی ناوسازی — 2026-12-15
 
 شەش پرسیاری زیادە بۆ Derivation بە بنەمای Belelli (2021), Chapter 4 §4.1, pp.216–217 زیاد کران: -man, -sān, -(i)ssān, -dā(n), -wāna/-wānik و پۆلێنی پاشگرەکانی ناوی ئەنجامدەر/کردار. Student Copy بەبێ وەڵامنامە و Teacher Bank لەگەڵ کلیلی وەڵام و سنووری بەڵگە نوێ کرانەوە. کۆی خاڵەکان لە ٢٠ بۆ ٢٦ گۆڕا (Q1–Q8: 8؛ Q9–Q12: 12؛ Q13–Q18: 6). هیچ نموونەی نوێ یان بەرهەمداریی بێ‌بەڵگە زیاد نەکرا. پەسەندکردنی مامۆستا و pilot هێشتا ماون؛ تاقیکردنەوە فەرمی نییە. QA §80 زیاد کرا؛ HOLD بەردەوامە.
+
+
+## 142. Scope confirmation — both Laki courses — 2026-12-15
+
+The user explicitly confirmed that the target is completion of **both** Laki courses: Course 1 (ڕێنووسی سەرەتاییی لەکی) and Course 2 (ڕێزمان و مۆرفۆلۆژیی لەکی). A two-workstream completion plan was created at `laki/research-drafts/Laki_Two_Course_Completion_Plan_2026-12-15.md`. It records the current evidence, missing original lesson texts, Course 2 numbering conflict, learner-language and assessment gates, and the release hold. The user requires the Avasin Academic Reference Style at the end of every lesson and the exact credit line `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`. No learner lesson was marked complete by this planning update; `main`, production data and the live lesson index remain unchanged.
