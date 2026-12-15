@@ -3690,5 +3690,69 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniAdpositionsAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_Adpositions_SourceAudit_2026-12-15.md",
+    "status": "teacher-only-primary-source-page-level-audit; Harsini-only; rare-contact-and-tentative-forms-qualified; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "overview": "§3.11, printed p.131",
+      "primaryPrepositions": "§3.11.1, printed pp.131–136",
+      "secondaryPrepositions": "§3.11.2, printed pp.136–141",
+      "circumpositions": "§3.11.3, printed pp.141–142"
+    },
+    "evidence": {
+      "primary": [
+        "va",
+        "až",
+        "ařā",
+        "čü",
+        "bī",
+        "az",
+        "bi",
+        "bā",
+        "dar"
+      ],
+      "structural": [
+        "va cliticized as =a, analyzed as directional particle =DRCT",
+        "=ar/=r possible directional variant; distinguish homonymous verbal particle",
+        "prepositions show changes with bound pronouns",
+        "secondary prepositions are grammaticalized nouns/adjectives/adverbs",
+        "circumpositions combine preposition with final =POST clitic"
+      ],
+      "temporalSecondary": [
+        "var až",
+        "qabl a",
+        "baʕd a"
+      ],
+      "spatialExamples": [
+        "va/=a sar",
+        "va/=a nām",
+        "va/=a xwor",
+        "forms involving pīš, pas, mil, dīm"
+      ],
+      "circumpositionPatterns": [
+        "va/=a ... =(a)rā",
+        "va/=a ... =(i)rā",
+        "va/=a mil ... =arā",
+        "va/=a ... =ā",
+        "possible =ava variant in two examples; qualified as possible Southern Kurdish influence"
+      ]
+    },
+    "caveats": [
+      "Harsini-specific; no universal Laki generalization",
+      "va is polysemous and requires contextual/syntactic analysis",
+      "až may lose its consonant and resemble =a",
+      "čü, bī, az, bi, bā and dar have limited, unclear or contact-related evidence",
+      "Do not treat =ava as a settled Harsini postposition",
+      "Preserve source romanization; no silent Avasin orthographic conversion",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "sourceLocators": [
+      "https://www.kurdipedia.org/files/books/2024/607287.PDF",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
