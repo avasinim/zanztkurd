@@ -3836,5 +3836,38 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniComplexVerbsAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_ComplexVerbs_SourceAudit_2026-12-15.md",
+    "status": "teacher-only-primary-source-page-level-audit; Harsini-only; nominal-components-light-verbs-distinguished-from-postverbal-particles; primary-vs-secondary-evidence-separated; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "complexVerbs": "§3.13.2, printed p.152",
+      "nominalComponents": "§3.13.2.1, printed pp.153–155",
+      "verbalParticles": "§3.13.2.2, printed pp.155–157"
+    },
+    "coreFindings": [
+      "Complex verbs include nominal component plus light verb, or simple verb plus preverb/postverbal particle",
+      "CVC can be noun, adjective, adverb or prepositional phrase; CVC carries most lexical semantics",
+      "Light verbs kird-/ka-, bī-/bu-, āwird-/ār-, hāt-/ā(y)-, kat-, dā-/de-, girt-/gir-, xword-/xwa-, dāšt-/dir-, čī-/č-, nyā-/n-, dī-/bīn-, kišyā-/kīš-, āyšt-/āž-",
+      "Complex verbs inflect through the verbal component; modal bi- may be omitted",
+      "Postverbal particles include =ör, =(e)r, =(i)rā/=(a)rā, =ā and single attestation =ow",
+      "Particles add spatial/manner nuances and are distinct from CVC/light-verb structures"
+    ],
+    "caveats": [
+      "Harsini-specific; no universal Laki generalization",
+      "Arabic/Persian-origin CVC components occur frequently",
+      "Light-verb pairings are tendencies and lexical patterns, not exceptionless valency rules",
+      "Distinguish outward-motion =(e)r from =(a)r ‘hit/strike’ and Fattah’s preverb dir",
+      "Fattah examples are secondary evidence, not primary narrative attestations",
+      "Preserve source romanization and morpheme boundaries",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "sourceLocators": [
+      "https://www.kurdipedia.org/files/books/2024/607287.PDF",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
