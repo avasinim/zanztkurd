@@ -842,3 +842,8 @@ The page images show dependent-compound formations with gā(h) ‘place’ and x
 ## 71. Structural/editorial QA of the word-formation lesson draft — 2026-12-14
 
 Read back the full V4.11 lesson draft after source-image verification. Repaired the derivational-suffix Markdown table to a consistent three-column structure; numbered the eight dependent-compound subgroups sequentially; removed an unsupported specific verb etymology from the `xanabanān` analysis while retaining the source gloss ‘henna-ing ceremony’; corrected `mirdašurxāna` to ‘mortuary/morgue’ rather than cemetery; and aligned `fātakar` with the source gloss ‘person who celebrates a funeral’. Read-back checks passed. The draft is still Sorani explanatory prose, not learner-facing Laki; HOLD remains.
+
+
+## 72. Printed-page image audit of derivation and reduplication — 2026-12-14
+
+Inspected printed pp.213–219. Added three source-attested -ī examples from p.213: xu(b) → xubī, kwilfat → kwilfatī, döwɫaman → döwɫamanī. Corrected p.215's qāɫī → qāɫīča, preserving emphatic ɫ. Corrected the base of p.219's düredür to dūr ‘far’, preserved the source's uncertainty over medial -e-, and retained kišmiš (?) as uncertain. Teacher assessment Q11 now identifies dūr; student copy unchanged. Combined with earlier verified pp.220–225, printed image inspection of Chapter 4 pp.213–225 is now complete. Learner-facing HOLD remains.
