@@ -2067,5 +2067,41 @@
       "independently verify Laki attribution and source spellings",
       "expert review before any learner-facing use"
     ]
+  },
+  "course2NounMorphologyAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_NounMorphology_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3, §3.1.1–§3.1.6, pp.71–88",
+    "itemCount": 12,
+    "itemCodes": [
+      "NM01",
+      "NM02",
+      "NM03",
+      "NM04",
+      "NM05",
+      "NM06",
+      "NM07",
+      "NM08",
+      "NM09",
+      "NM10",
+      "NM11",
+      "NM12"
+    ],
+    "design": "Mix of identification, contrastive analysis, context-sensitive interpretation and critical evidence-limit questions; teacher key and marking guidance included",
+    "safeguards": [
+      "Harsini of Harsin only",
+      "no invented Laki forms",
+      "keep source examples in scientific transcription",
+      "distinguish homophonous -a, =a and =ī forms",
+      "retain uncertainty for -e/-ī, -el, =i and optional =ī",
+      "not a student quiz; no canonical lesson number assigned"
+    ],
+    "remainingGates": [
+      "complete Laki learner-facing lesson text",
+      "independent linguistic/teacher review",
+      "convert items to accessible Laki student copy after lesson stabilization",
+      "pilot item clarity and scoring",
+      "resolve Course 2 canonical sequence"
+    ]
   }
 }
