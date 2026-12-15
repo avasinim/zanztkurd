@@ -475,3 +475,8 @@ No content mismatch was found; no lesson, glossary, assessment prompt, key, rubr
 ## 56. Proposed Derivation item exclusion from student copy — 2026-12-15
 
 Inspected the complete current student assessment copy after verifying the teacher-bank proposal in §8.2. The student copy does not contain either candidate pair (`zař → zargar` or `xwaš → nāxwaš`), nor the proposed teacher answer/rubric. This confirms the proposal has not leaked into the learner-facing assessment and the administered 12-item copy remains unchanged. This check is a content-presence verification, not a full re-audit of all 12 items. Teacher approval and pilot remain outstanding; HOLD.
+
+
+## 57. Q12 prompt–rubric demand alignment — 2026-12-15
+
+A focused audit compared the Q12 prompt, teacher expected answer, detailed scoring row, student-copy prompt, and Source Audit §7.8. The prompt asks why the two examples `māŋašöw` and `pīražin` should not receive a confident `-a-` segmentation. The former scoring row awarded its first point for naming only one of the two examples, creating a small under-specification between the plural/two-example prompt and the rubric. The teacher-bank rubric was revised so the three points now require: (1) identifying both printed forms; (2) explaining that the source gives their constituents but does not explicitly segment `-a-` in either; and (3) distinguishing the general linker rule from form-specific segmentation evidence. This is consistent with the source audit's exact distinction and does not add a new linguistic claim. The student prompt is unchanged, so teacher/student question wording remains identical. No learner-facing answer key was added. Requires teacher review/pilot as before; HOLD.
