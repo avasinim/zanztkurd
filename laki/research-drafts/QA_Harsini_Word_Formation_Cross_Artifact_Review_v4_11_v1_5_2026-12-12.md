@@ -470,3 +470,8 @@ Assessment Bank §8.2 now contains a teacher-only proposed 6-point constructed-r
 Rechecked the proposed teacher-only item in Assessment Bank §8.2 against the full lesson V4.11 §§2.1 and 2.4 and Glossary V1.5. Both target pairs are explicitly taught in the lesson: `zař → zargar` appears in the `-gar` suffix row with the gloss ‘goldsmith’; `xwaš → nāxwaš` appears in the `nā-` prefix row with the gloss ‘unwell/sick’. The lesson defines derivation as adding a morpheme to the beginning or end of a base, and explicitly distinguishes prefixes and suffixes. The proposed response demands (base, affix/position, semantic function) therefore follow directly from taught content. The glossary independently records `-gar` as a suffix and `nā-` as a prefix, with the same examples and functions.
 
 No content mismatch was found; no lesson, glossary, assessment prompt, key, rubric, or student-copy edit was warranted. This verifies document-level evidence and internal consistency only. It does not establish item difficulty, learner clarity, timing, scoring reliability, or teacher approval. The candidate remains teacher-only and unapproved pending independent review and pilot. HOLD remains.
+
+
+## 56. Proposed Derivation item exclusion from student copy — 2026-12-15
+
+Inspected the complete current student assessment copy after verifying the teacher-bank proposal in §8.2. The student copy does not contain either candidate pair (`zař → zargar` or `xwaš → nāxwaš`), nor the proposed teacher answer/rubric. This confirms the proposal has not leaked into the learner-facing assessment and the administered 12-item copy remains unchanged. This check is a content-presence verification, not a full re-audit of all 12 items. Teacher approval and pilot remain outstanding; HOLD.
