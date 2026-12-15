@@ -1524,3 +1524,16 @@ Source: https://www.kurdipedia.org/Default.aspx?lng=8&q=20230904181514518832
 No changes to main, production data, lesson index, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 190. Belelli (2021) — Harsini noun morphology and personal pronouns page-level source audit — 2026-12-15
+
+A primary-source page-level audit was completed using Sara Belelli, *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703. The University of Naples record identifies the work as Harsini documentation; the PDF front matter gives Bamberg Studies in Kurdish Linguistics 2, University of Bamberg Press, 2021, print and online ISBNs, DOI and CC BY 4.0 licence (with stated exclusions).
+
+Noun morphology §§3.1.1–3.1.5, printed pp.71–86, was checked: no morphological grammatical-gender distinction; contextual interpretation of unmarked nouns; definite -a/-ka; indefinite -e/-ī with unresolved distribution and -īk in suffixing contexts; plural -al/-l and limited -el variation; ezafe =i rare/variable with juxtaposition dominant; and a distinct compound marker =a. The audit explicitly distinguishes definite -a, compound marker =a and indicative clitic =a.
+
+Personal pronouns §§3.3.1–3.3.2, printed pp.93–100, were checked: independent forms mi(n)/ma, īma, tö(n), homa, öw, awāna; bound forms =im/=m, =mān, =it/=t, =tān, =ī/=e/=y, =yān. Their syntactic functions, enclitic hosts and allomorphic caveats are recorded in the source audit.
+
+Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_NounMorphology_PersonalPronouns_SourceEvidence_Audit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniNounPronounAudit`. This is Harsini-specific evidence only, not a universal Laki grammar. No generic Laki learner lesson or course-index entry was created. No changes to main, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
