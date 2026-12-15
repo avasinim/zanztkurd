@@ -847,3 +847,8 @@ Read back the full V4.11 lesson draft after source-image verification. Repaired 
 ## 72. Printed-page image audit of derivation and reduplication — 2026-12-14
 
 Inspected printed pp.213–219. Added three source-attested -ī examples from p.213: xu(b) → xubī, kwilfat → kwilfatī, döwɫaman → döwɫamanī. Corrected p.215's qāɫī → qāɫīča, preserving emphatic ɫ. Corrected the base of p.219's düredür to dūr ‘far’, preserved the source's uncertainty over medial -e-, and retained kišmiš (?) as uncertain. Teacher assessment Q11 now identifies dūr; student copy unchanged. Combined with earlier verified pp.220–225, printed image inspection of Chapter 4 pp.213–225 is now complete. Learner-facing HOLD remains.
+
+
+## 73. Final p.225 transcription and gloss corrections — 2026-12-14
+
+Printed p.225 image confirms `kalašer` with plain l and base `kala`, not `kaɫa`; `dasabirā` means ‘half-brother, best friend’, not half-sister; and surface form `pīražin` is unhyphenated while the morphological analysis includes linker `-a-` (`pīr + -a- + žin`). Lesson and glossary updated. Combined image audit of Chapter 4 pp.213–225 is complete. Learner-facing HOLD remains.
