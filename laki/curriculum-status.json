@@ -1793,5 +1793,19 @@
     ],
     "currentGate": "Opening-unit adaptation map is prepared. The first actual learner-facing Laki sentences still require verified target-variety wording and linguistic/editorial review; also pending: explicit headword policy for döwɫaman/döwlaman and independent pedagogical review.",
     "adaptationMap": "laki/research-drafts/Laki_Learner_Text_Adaptation_Map_Word_Formation_v1_0_2026-12-14.md"
+  },
+  "learnerFacingAdaptation": {
+    "artifact": "laki/research-drafts/Harsini_Word_Formation_Learner_Adaptation_Map_v1_0_2026-12-14.md",
+    "status": "pre-translation-editorial-map; not learner-facing; HOLD",
+    "source": "Belelli 2021, Chapter 4, §§4.1–4.3, pp.213–225",
+    "purpose": "Map the Sorani V4.11 research draft into source-bounded adaptation units before any Laki learner prose is written.",
+    "constraints": [
+      "Keep Harsini evidence distinct from Laki-wide claims.",
+      "Preserve source transcription, segmentation, gloss, translation and analysis as separate layers.",
+      "Do not invent Laki learner forms, examples, paradigms or terminology.",
+      "Keep -a, -a-, =a and =ö functionally distinct.",
+      "Preserve source variants döwɫaman (p.214/lexicon) and döwlaman (p.216) pending an explicit learner-headword policy."
+    ],
+    "nextGate": "Draft only a small Laki learner-facing sample after terminology review; require independent linguistic/editorial review before extending or publishing."
   }
 }
