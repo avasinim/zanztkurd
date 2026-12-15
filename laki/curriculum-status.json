@@ -3167,7 +3167,7 @@
       "https://www.fampolitic.com/home/detail/2140"
     ],
     "policy": "Bibliographic identification is not a content audit. No lesson or grammar claim may be promoted from summaries alone.",
-    "next": "Retrieve Thomas Schmidinger's full review (printed p. 275 onward) or lawful physical copy of Murat Baran's book; independently continue to seek the Eftekharnia–Afzali–Kavousi book's TOC and pages.",
+    "next": "Obtain actual Murat Baran book and inspect title/copyright pages, full TOC and representative grammar pages; resolve Eigenverlag/SERKEFTIN metadata; keep its grammar examples separate from other Laki varieties until provenance is verified.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
     "coverImage": {
       "url": "https://kurdishbookhouse.com/wp-content/uploads/2024/02/20240221_203155-300x193.jpg",
@@ -3206,12 +3206,23 @@
       "reviewTitle": "Murat Baran: Kurdish Grammar: LEKÎ. Laki Reference Book",
       "venue": "Wiener Jahrbuch für Kurdische Studien 11 (2023/24)",
       "printedPage": 275,
-      "section": "Rezensionen/Reviews",
-      "source": "https://depot.phaidra.at/api/object/o%3A362/download#page=9",
-      "status": "contents-entry-verified; review-body-not-yet-extracted",
-      "yearbookISBN": "978-3-7069-1211-2",
-      "yearbookDOI": "10.23783/9783706912112",
-      "caution": "No claims about the review's evaluation or book's linguistic quality until full review text is read."
+      "fullText": "verified in public yearbook PDF",
+      "source": "https://depot.phaidra.at/api/object/o%3A362/download",
+      "sourceLines": "8630-8651",
+      "bookMetadataAsPrintedInReview": {
+        "publisherDescription": "Eigenverlag",
+        "year": 2023,
+        "pages": 122,
+        "priceAtReview": "€11.21"
+      },
+      "assessment": {
+        "description": "Concise, clearly organized grammar summary.",
+        "limitation": "Reviewer says learning from this grammar alone would probably be difficult.",
+        "audience": "Important tool for researchers and learners; designed for beginners.",
+        "language": "Reviewer describes it as the only English-language grammatical description available to him at the time."
+      },
+      "classification": "Reviewer describes Lekî as West Iranian and notes competing classifications as Southern Kurdish or Lori; classification is politically and scientifically contested. Attribute this to reviewer; do not present as settled fact.",
+      "caution": "Reviewer's assessment, not independent validation of individual grammatical analyses or examples."
     },
     "retailTrace": {
       "retailer": "rebuy",
@@ -3221,6 +3232,12 @@
       "status": "currently-unavailable-on-retrieved-page",
       "isbn": "not-exposed",
       "priceNote": "Displayed from-price is not a current offer."
+    },
+    "publisherReconciliation": {
+      "review": "Eigenverlag",
+      "kurdipedia": "SERKEFTIN",
+      "status": "unresolved; title/copyright page required",
+      "note": "May refer to self-publishing versus imprint/platform, but do not assume."
     }
   }
 }
