@@ -143,3 +143,8 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Chap
 - p.223: gloss ـی سەرچاوە بۆ `fātakar` «person who celebrates a funeral» ـە؛ `xanabanān` «henna-ing ceremony» ـە؛ `hanābandān`ی footnote 139 فۆرمێکی جیاوازە لە DoBeS Archive.
 
 ئێستا پشکنینی وێنەی چاپکراوی هەموو لاپەڕەکانی 220–225 تەواوە؛ بەڵام ئەمە تەنیا پشتڕاستکردنەوەی سەرچاوەیە و بە مانای پەسەندکردنی وانە بۆ فێرخواز نییە.
+
+
+### 7.8. پۆلێنکردنی دووڕووی `gā(h)` و `xāna`
+
+لە لاپەڕەکانی 222–223دا سەرچاوە ژێرگرووپێک لە dependent compounds دەهێنێت کە `gā(h)` «شوێن» و `xāna` «ماڵ» وەک headیان هەیە؛ بەڵام دەڵێت زۆرجار بە nominal derivationیش شیکاری دەکرێن و ئەم دوو توخمە وەک suffix ـی ڕاستەقینە دادەنرێن. نموونەکان `tafrīgā(h)` و `mirdašurxāna` ـن. لە وانەدا ئەم دوو ئاستەی شیکردنەوەی سەرچاوە بپارێزرێن.
