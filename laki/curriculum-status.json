@@ -1908,7 +1908,10 @@
           "columns": 4
         }
       ],
-      "limitation": "Structural validation only; semantic completeness and learner-facing approval remain open."
+      "limitation": "Structural validation only; semantic completeness and learner-facing approval remain open.",
+      "sourceCorrections": [
+        "Printed p.222: tafrī(h) ‘amusement, leisure’ + gā(h) ‘place’ → tafrīgā(h); corrected prior tafrīg + gā(h) segmentation in lesson and glossary."
+      ]
     }
   }
 }
