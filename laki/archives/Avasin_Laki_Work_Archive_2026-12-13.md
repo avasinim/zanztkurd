@@ -748,3 +748,8 @@ Re-read the Harsini Word Formation V4.11 lesson, glossary V1.5, teacher assessme
 ## 59. -dā(n) source-analysis wording clarification (2026-12-14)
 
 Rechecked Belelli's searchable text for §4.1. The source explicitly says `-dā(n)` forms container nouns from nouns, followed by one example `āyl → āyldā(n)` ‘womb’ (printed p.216). Corrected the earlier over-narrow patch: lesson and glossary now preserve the author's general functional analysis, while clearly noting that one cited example alone does not establish unrestricted productivity. This supersedes the earlier phrasing that reduced the suffix to only the attested lexical item. Printed page-image inspection remains outstanding. The draft remains HOLD.
+
+
+## 60. Printed-page image verification: -man and -dā(n) (2026-12-14)
+
+Inspected the actual printed page images in Belelli (2021). Printed p.214 visibly gives `döwɫaman` as the base of `döwɫamanī`; printed p.216 visibly gives `döwla(t) → döwlaman` in the `-man` paragraph. This confirms source-internal variation; previous records saying p.217 are corrected to p.216. The same p.216 image confirms the general analysis of `-dā(n)` as forming container nouns from nouns and the example `āyl → āyldā(n)` ‘womb’. Closed the page-image verification gate for these forms. Both variants remain in the research record; no normalization. Remaining HOLD items: learner-facing Laki adaptation, explicit editorial headword policy, and independent pedagogical review.
