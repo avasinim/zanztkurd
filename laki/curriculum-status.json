@@ -1432,5 +1432,36 @@
       }
     ],
     "note": "Archive v1.1/v1.2 explicitly state that appendix contents 77-160 were registered by topic/summary, not consolidated as complete texts. Appendix 163/164 are later comparative/morphosyntactic research records and must not be conflated with Course 1 Lessons 1-25."
+  },
+  "course2LessonNumberingConflict": {
+    "status": "unresolved; two dated records give different topics for lessons 35-40",
+    "sourceA": {
+      "name": "Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx",
+      "section": 3,
+      "lessons35to40": [
+        "complement clauses",
+        "adverbial clauses",
+        "conditionals",
+        "word formation",
+        "conversion",
+        "compounds"
+      ],
+      "lessons41to46": "noun number; definiteness/indefiniteness; grammatical gender; unmarked nouns; plural markers; Ezafe"
+    },
+    "sourceB": {
+      "name": "Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx",
+      "section": 4,
+      "lessons35to40": [
+        "Past Subjunctive (§3.13.7.3)",
+        "Present Perfect (§3.13.8.1)",
+        "Pluperfect (§3.13.8.2)",
+        "Infinitive and Past Participle (§3.13.9)",
+        "verbal-system summary (§3.13.10)",
+        "Coordination (§3.14.1)"
+      ]
+    },
+    "checkpointNote": "The 2026-12-06 checkpoint explicitly flags the numbering conflict and requires resolution before Lesson 41; it also says Lessons 35-40 and prior verbal paradigms need source-by-source verification.",
+    "decision": "Preserve both dated records; do not silently renumber, merge, or choose a canonical sequence until original lesson artifacts/conversation records and source-page evidence are reconciled.",
+    "boundary": "Course 2 numbering conflict; unrelated to Course 1 historical Lessons 1-25 recovery."
   }
 }
