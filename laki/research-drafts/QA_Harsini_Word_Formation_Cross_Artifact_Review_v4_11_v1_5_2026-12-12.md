@@ -269,3 +269,17 @@ Direct source-text verification against Belelli (2021), §4.1, pp.214 and 216, c
 - p.216: `döwla(t)` ‘richness’ → `döwlaman` ‘rich’, illustrating suffix `-man` expressing possession of the base item/quality. Preserve the printed plain `l` and parenthetical `(t)` in the base notation.
 
 Therefore neither form should be normalized to the other, treated as a spelling variant, or selected as a universal learner headword for both derivations. In learner-facing presentation, teach them as two linked but distinct derivational chains: `döwla(t) → döwlaman` (`-man`) and `döwɫaman → döwɫamanī` (`-ī`). Keep the source's surface forms and transcription distinctions; do not infer further segmentation inside `döwla(t)` or `döwɫaman` beyond the suffixes explicitly under discussion. Existing glossary V1.5 and lesson V4.11 already preserve the distinction; no content edit to either is warranted. The adaptation map's earlier statement that learner headword selection remained unresolved is refined: there is no single headword to choose across these distinct derivations; pedagogical display should retain both chains. HOLD remains.
+
+
+## 33. پشکنینی تەواوی نموونەکانی `-ī` و `-man` لە §4.1 — 2026-12-15
+
+پشتڕاستکردنەوەی لیستی نموونەکانی §4.1ی Belelli (2021)، چاپی لاپەڕەکانی 213–216، ئەم زانیارییانە دەسەلمێنێت:
+
+- `döz → dözī` ‘theft’؛ `ʕarus → ʕarusī` ‘wedding’؛ `xwaš → xwašī` ‘happiness’؛ `dirīž → dirīžī` ‘length’؛ `xu(b) → xubī` ‘benefit’.
+- `tawānā → tawānāy` ‘strength, power, means’؛ سەرچاوە ئەمە لە ژێر پاشگری `-ī`دا دەهێنێت، بەڵام فۆرمی بەرهەمهاتووی چاپکراو `tawānāy` ـە؛ نابێت بە `tawānāī` یان segmentation ـێکی بێ‌بەڵگە بگۆڕدرێت.
+- `kwilfat → kwilfatī` ‘housekeeping’، بە تایبەتی بۆ ناوی چالاکی/کار لە دوای ناوی پیشە.
+- `döwɫaman → döwɫamanī` ‘richness’؛ ئەمە نموونەی بەستنەوەی `-ī` بە وشەیەکی ئاڵۆزە و `ɫ`ی emphatic پارێزراوە.
+- `harsīn → harsīnī` و `maša(d) → mašey` نموونەی هاوەڵناوی پەیوەندی/ڕەچەڵەکن؛ لە پۆلی ناوی ئەبستراکت جیا بپارێزرێن.
+- `döwla(t) → döwlaman` ‘rich’ نموونەی جیاوازی `-man` ـە و نابێت لەگەڵ زنجیرەی `döwɫaman → döwɫamanī` تێکەڵ بکرێت.
+
+وانەی V4.11 لیستی سەرەکییەکەی پێشتر هەبوو؛ فەرهەنگی V1.5 بۆ تەواوکردنی تۆماری نموونەکان بە `xubī`، `tawānāy`، `kwilfatī` و `döwɫamanī` نوێ کرایەوە. هیچ segmentation ـی زیادە بۆ `tawānāy` دانەنرا. HOLD بەردەوامە.
