@@ -1779,13 +1779,14 @@
       "Preserve Harsini-only scope and separate source transcription from Avasin rendering.",
       "Source-internal transcription variation is visually confirmed: p.214/lexicon döwɫaman versus p.216 döwlaman; V4.11 and V1.5 use döwɫaman. Do not treat this as a V4.11/V1.5 mismatch."
     ],
-    "next": "Prepare the source-grounded learner-facing Laki adaptation and conduct independent linguistic/editorial and pedagogical review.",
+    "next": "Prepare source-grounded learner-facing Laki adaptation; then conduct independent teacher/learner pilot using the item-level marking guide.",
     "completedPatches": [
       "Clarified -dā(n): preserve Belelli's general container-noun analysis while stating that the subsection illustrates it with one direct example, not proof of unrestricted productivity.",
       "Updated V4.11 metadata to state comparative review against glossary V1.5 without claiming full synchronization.",
       "Revised Question 7 in teacher and student assessment copies to test =ö and distinguish qwitqwit, qwitöqāt and qāčöqwil; preserved 12 questions and 20 points.",
       "Compared morphology tables: 24 grouped lesson rows, 86 granular glossary entries, 20 exact shared morphology headings; differences are primarily granularity and expanded lexical indexing.",
-      "Completed printed-page image check: p.214 visibly has döwɫaman (base for döwɫamanī); p.216 visibly has döwlaman in the -man paragraph and confirms -dā(n) container-noun analysis with āyl → āyldā(n). Corrected earlier p.217 references to p.216."
+      "Completed printed-page image check: p.214 visibly has döwɫaman (base for döwɫamanī); p.216 visibly has döwlaman in the -man paragraph and confirms -dā(n) container-noun analysis with āyl → āyldā(n). Corrected earlier p.217 references to p.216.",
+      "Added item-specific 3-point marking criteria for short-answer Questions 9–12 in the teacher bank only; student copy unchanged; total remains 20 points. This supports consistent marking but is not independent pedagogical validation."
     ]
   }
 }
