@@ -2138,5 +2138,40 @@
       "convert items to accessible Laki student copy after lesson stabilization",
       "resolve Course 2 canonical sequence"
     ]
+  },
+  "course2NumeralsClassifiersAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Numerals_Classifiers_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3, §§3.7–3.8, pp.121–125",
+    "itemCount": 12,
+    "itemCodes": [
+      "NC01",
+      "NC02",
+      "NC03",
+      "NC04",
+      "NC05",
+      "NC06",
+      "NC07",
+      "NC08",
+      "NC09",
+      "NC10",
+      "NC11",
+      "NC12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "separate corpus-attested forms from elicitation/DoBeS additions",
+      "only gila directly attested as classifier in Belelli corpus",
+      "mark Fattah classifier inventory as secondarily reported and unattested in Belelli sample",
+      "retain uncertainty for duān and ordinal OCR forms",
+      "not a student quiz; no canonical lesson number assigned"
+    ],
+    "remainingGates": [
+      "verify ordinal examples against page images",
+      "complete Laki learner-facing lesson text",
+      "independent linguistic/teacher review",
+      "convert items to accessible Laki student copy after lesson stabilization",
+      "resolve Course 2 canonical sequence"
+    ]
   }
 }
