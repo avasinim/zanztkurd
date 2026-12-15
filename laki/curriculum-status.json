@@ -1835,12 +1835,16 @@
       "nextGate": "Check each form against the source wording and printed pages; retain source labels agent noun/action noun and do not infer a mechanical -ar/-ān segmentation.",
       "correction": "Previous claim that all five forms are explicitly suffixes in §4.1 is withdrawn.",
       "printedPageImageVerification": {
-        "status": "complete for printed pages 224-225",
+        "status": "complete for printed pages 220-225",
         "findings": [
           "p.224: -a follows agent nouns to form concrete nouns; qwitqwitkara and (māɫ)hāɫunīšāndara.",
           "p.224: -ī is explicitly called a derivational suffix in dasgīrānī and nāmzadī.",
           "p.225: -a- is a compound marker/linker between descriptive compound elements, optional in the described formations.",
-          "p.225: suffix -a is only apparently attached to the end of zuwān gwij(i)ra; retain the author's qualification."
+          "p.225: suffix -a is only apparently attached to the end of zuwān gwij(i)ra; retain the author's qualification.",
+          "p.220: distributive clitic =a examples are distinct from the Harsini corpus phrase xana va xana ‘from smile to smile’.",
+          "p.221: daspā is marked uncertain; =ō is optional in some copulative compounds; no verbal-origin elements are attested in copulative compounds in the available material.",
+          "p.222: dependent compounds express a head/qualifier case relation; -a-/-ā- linkers are rare; some gā(h)/xāna elements are analyzed as suffixes.",
+          "p.223: source glosses fātakar as ‘person who celebrates a funeral’; xanabanān as ‘henna-ing ceremony’; footnote 139 separately records Persian-like hanābandān in DoBeS Archive."
         ],
         "distinctions": [
           "-a derivational suffix",
