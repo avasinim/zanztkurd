@@ -27,14 +27,14 @@ The lesson identifies itself as V4.11 aligned with glossary V1.4. The retrieved 
 1. **Assessment coverage of `=ö`:** The teacher bank and student copy do not explicitly test the analysis `qāč + =ö + qwil` or `fit + =ö + fāmīl`. Question 7 describes `qwitöqāt` only as a “linker” example, without testing the specific source analysis of `=ö`. The proposed optional item in the earlier discrepancy audit remains uninserted.
 2. **Version alignment:** V4.11 still says it is aligned with glossary V1.4, while the latest retrieved glossary is V1.5. A controlled re-check is required before describing the pair as synchronized.
 3. **Potential derivational overstatement:** In the lesson, the `-dā(n)` row describes a general container/place-forming function but gives only `āyl → āyldā(n)` ‘womb’. The source-supported example alone does not establish that broad productive function. Narrow the wording to the attested lexical example unless additional direct evidence is documented.
-4. **Transcription check:** The lesson's `döwɫaman` spelling should be compared with the source and controlled glossary form `döwlaman`; do not normalize it without source inspection.
+4. **Source-internal transcription variation:** Belelli's searchable text has `döwɫaman` on printed p.214 and in the lexicon entry, but `döwlaman` on printed p.217 in the derivation of `-man`. The retrieved V1.5 glossary uses `döwɫaman`, matching the lesson and the p.214/lexicon attestations. The source itself therefore varies; do not describe the glossary as `döwlaman` or silently normalize the form.
 
 ## 3. Recommended controlled patch
 
 - Add one assessment item on `=ö` only after retaining the lesson's explicit teaching of its conjunctional-clitic analysis.
 - Update the lesson's alignment metadata only after the V1.5 glossary comparison is complete.
 - Narrow the `-dā(n)` generalization to the source-attested `āyldā(n)` example unless more evidence is verified.
-- Resolve `döwɫaman` against the source transcription.
+- Preserve the documented source-internal variants `döwɫaman` (p.214 and lexicon) and `döwlaman` (p.217) in the evidence record; decide on a consistent learner-facing headword only through an explicit editorial policy, not by claiming one form is the sole source form.
 - Keep the 12-question, 20-point structure unless a pedagogical review supports a change; if adding a question, rebalance points explicitly and update both teacher and student copies together.
 
 ## 4. Disposition
@@ -59,7 +59,7 @@ The independent source audits for Belelli (2021) §§4.1–4.3 and the cross-sec
 
 ### Confirmed hold items
 1. **-dā(n): narrow the rule.** The source audit records the example āyl → āyldā(n) ‘womb’ as a container noun. One lexicalized example does not by itself establish a broadly productive “container/place noun” suffix. Keep the example but narrow the generalization unless another independent source example is verified.
-2. **döwɫaman / döwlaman: unresolved transcription.** The lesson and the source-audit/glossary materials do not yet agree on the lateral symbol. Preserve both readings in the correction register; do not normalize the learner draft until the exact printed source form/page image is checked.
+2. **döwɫaman / döwlaman: source-internal variation confirmed in searchable text.** Belelli uses `döwɫaman` on p.214 and in the lexicon, but `döwlaman` on p.217. The current V1.5 glossary and V4.11 both use `döwɫaman`. This is not a lesson-versus-glossary mismatch; retain both source forms in the research record and defer any single-form learner policy to editorial review. The page images have not yet been visually inspected.
 3. **Version metadata: stale.** V4.11 declares alignment with glossary V1.4, while the retrieved current glossary is V1.5. Change the alignment label only after a complete diff and explicit synchronization.
 4. **Assessment gap for =ö.** The teacher bank/student copy do not directly test the analysis qāč + =ö + qwil or fit + =ö + fāmīl. The audit's recognition that =ö is a conjunction clitic should be reflected in an assessment item only through a coordinated update to both teacher and student copies, preserving the total point allocation.
 
@@ -71,4 +71,4 @@ The independent source audits for Belelli (2021) §§4.1–4.3 and the cross-sec
 - Do not infer productivity from lexicalized diminutive-looking forms or from a single suffix example.
 
 ### Disposition
-**HOLD — not approved for learner use, assessment administration, public release, merge or deployment.** The Chapter 4 research taxonomy is now reconciled, but the four items above remain open. Next action is a controlled source-page check for döwɫaman/döwlaman, then a full V4.11–V1.5 glossary diff and synchronized lesson/assessment corrections.
+**HOLD — not approved for learner use, assessment administration, public release, merge or deployment.** The Chapter 4 research taxonomy is now reconciled, but the four items above remain open. Next action is a full V4.11–V1.5 glossary diff and synchronized lesson/assessment corrections; the `döwɫaman/döwlaman` evidence is now recorded as source-internal variation, with page-image inspection still outstanding.
