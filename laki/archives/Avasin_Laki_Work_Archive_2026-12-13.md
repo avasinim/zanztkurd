@@ -1482,3 +1482,10 @@ Opened the official SERKEFTIN product page for *Kurdish Grammar LEKÎ Reference 
 Also opened the linked SERKEFTIN post “Kurdish Grammar LEKÎ Reference Book (Alphabet),” dated 7 June 2023 and categorized under Audio files with Laki tags. The rendered post exposes no playable/downloadable audio asset or transcript. Only the existence/date/category of the post is verified; its pronunciation content and relation to the book remain unverified. Audit and manifest updated. No learner lesson/live index, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 186. Course 2 — Murat Baran online outline mapped against Avasin's proposed 24 themes — 2026-12-15
+
+Created teacher-only crosswalk `laki/research-drafts/Course2_Baran_OfficialOutline_vs_Avasin_24Theme_Crosswalk_2026-12-15.md`. It maps each of Avasin's 24 proposed, unnumbered themes against the visible topic outline on SERKEFTIN's official product page for Murat Baran's *Kurdish Grammar LEKÎ Reference Book*. It distinguishes clear catalogue-level overlap, partial overlap and topics not explicit in the visible seller outline. Not-explicit is not treated as absent from the book. The matrix records key limits: the seller outline is not a verified printed TOC; no book pages, forms, paradigms or dialect provenance have been inspected; Baran's romanized forms must not be silently converted to Avasin spelling; Harsini evidence must remain variety-labelled; Course 2 numbering remains unresolved. The new file is registered in the curriculum manifest. No learner lessons/index, main branch, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
