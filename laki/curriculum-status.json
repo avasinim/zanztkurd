@@ -2589,5 +2589,45 @@
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2ModalityAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Modality_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §3.13.13, pp.190–193",
+    "itemCount": 12,
+    "itemCodes": [
+      "MO01",
+      "MO02",
+      "MO03",
+      "MO04",
+      "MO05",
+      "MO06",
+      "MO07",
+      "MO08",
+      "MO09",
+      "MO10",
+      "MO11",
+      "MO12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "distinguish lexical šāad from impersonal possibility/capability with conjugated 3SG bīn",
+      "distinguish impersonal bīn possibility from personal ability tünis(t)-",
+      "preserve Subjunctive dependent predicates where attested",
+      "keep Present volition stems xā- and eyt-/e- separate and label unequal evidence",
+      "xās(t)- is only Past stem attested in the discussed material, not proof no other form exists",
+      "fixed me expresses necessity/obligation and also has a separate imminent-event use",
+      "distinguish fixed bīlā from conjugated īl-",
+      "do not add bāad or bās without independent evidence",
+      "do not invent personal paradigm for impersonal 3SG bīn",
+      "no invented forms, paradigms or examples"
+    ],
+    "remainingGates": [
+      "verify examples (392)–(403) against printed-page images pp.190–193",
+      "inspect separate corpus transcription/audio",
+      "native-speaker and independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
