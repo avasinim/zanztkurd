@@ -801,3 +801,17 @@ Key editorial hold points:
 - qwitqwitkara illustrates stacked processes: an echoic/reduplicated base plus further word-building material.
 
 The map was updated and the manifest now records these findings and the next gate: source-by-source classification of each verbal-origin element before any learner-facing Laki prose is drafted. **HOLD remains active**; no Laki lesson text, new Laki forms, or linguistic approval was created.
+
+
+## 66. Verbal-origin suffixes and compound constituents — 2026-12-14
+
+A source-level occurrence audit was created for Belelli (2021), Chapter 4 §§4.1 and 4.3. It corrects an over-narrow wording in the previous terminology review: -kar, -dar, -xwar, -gīrān and -banān are included in the §4.1 derivational suffix discussion, while specific complete words containing them are analyzed as compounds in §4.3. These are compatible levels of analysis, not a contradiction.
+
+Occurrence record:
+- -kar: suffix discussion; fātakar; qwitqwitkara (echoic base + -kar + -a).
+- -dar: suffix discussion; multi-constituent (māɫ)hāɫunīšāndara.
+- -xwar: suffix discussion; šīrxwar.
+- -gīrān: suffix discussion; dasgīrānī with outer -ī.
+- -banān: suffix discussion; xanabanān; preserve the source's uncertain/limited gloss.
+
+The V4.11 lesson and V1.5 glossary were corrected to show both levels explicitly. The standalone audit and cross-artifact QA record the same finding; manifest and adaptation map point to the audit. No learner-facing Laki prose or new Laki forms were produced. **HOLD remains active.**
