@@ -3346,5 +3346,46 @@
     "caveat": "Not explicit in a seller's outline does not establish absence from the book. No forms, paradigms, page examples, dialect provenance or correctness are validated.",
     "policy": "Do not add to learner lesson index; no learner prose or grammar forms derived from outline alone.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BaranCrossVarietyCatalogueOutlineAudit": {
+    "artifact": "laki/research-drafts/Course2_Baran_CrossVariety_CatalogueOutline_Architecture_Audit_2026-12-15.md",
+    "status": "teacher-only-catalogue-outline-comparison; no-internal-pages-inspected; no-grammar-forms-validated",
+    "books": [
+      "Murat Baran — Kurdish Grammar LEKÎ Reference Book",
+      "Murat Baran — Kurdish Grammar ŞÊXBIZINÎ Reference Book",
+      "Murat Baran — KURDISH GRAMMAR: KURMANJI Reference Book"
+    ],
+    "sources": [
+      "https://serkeftin.com/en/produkt/kurdish-grammar-leki-reference-book/",
+      "https://www.kurdipedia.org/default.aspx?lng=28&q=20230904182806518837",
+      "https://kurdipedia.org/default.aspx?lng=7&q=20230904173350518819"
+    ],
+    "sharedCatalogueFamilies": [
+      "language-features-and-alphabet",
+      "six-pronoun-categories",
+      "diminutives-and-noun-declension",
+      "tense-and-mood",
+      "passive",
+      "adverbs",
+      "adpositions",
+      "adjectives",
+      "conjunctions-and-subordinate-clauses",
+      "verb-structure",
+      "numerals-and-dates",
+      "verb-stems"
+    ],
+    "observedDifferences": [
+      "Kurmanji outline explicitly lists ergativity and causative form; these are not explicit in the Laki outline",
+      "Laki outline includes exact heading string Hebîên / Nîbîên / Ha / Daştin; meaning and analysis unverified",
+      "Verb-structure subdivisions and level of detail differ among outlines"
+    ],
+    "caveats": [
+      "Shared catalogue structure does not prove identical book chapters or grammatical content",
+      "No forms, paradigms, examples, translations, pronunciation or dialect provenance validated",
+      "Do not transfer Kurmanji or Şêxbizinî analyses to Laki",
+      "Not explicit in a catalogue outline does not prove absence from the actual book"
+    ],
+    "policy": "Teacher-only research; do not add learner content or lessons/index entries from this outline comparison.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
