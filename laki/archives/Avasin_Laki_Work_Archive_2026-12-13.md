@@ -1591,3 +1591,16 @@ Evidence examples are separated by type: seven narrative texts, the elicited con
 Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_Adverbs_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniAdverbsAudit`. This remains Harsini-specific research, not a universal Laki lesson. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to main, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 195. Belelli (2021) — Harsini discourse particles and additive clitic — 2026-12-15
+
+Completed a page-level primary-source audit of §§3.10–3.10.1 (printed pp.129–130) in Sara Belelli, *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703.
+
+The audit records the discourse-particle class as heterogeneous and pragmatically context-dependent, with examples including `anü`, `dī`, `har`, `xu`, `řāsī`, affirmative/negative particles, interjections and expressions invoking God. It avoids assigning a single fixed gloss to forms with multiple discourse functions.
+
+The additive clitic `=īš` (less often `=īž`) is recorded as a discourse/focus marker that can attach to nouns, adjectives, adverbs, pronouns and verbs. Host-conditioned allomorphy (`=yš/=yž`, `=š/=ž`, and occasional reduced `=ī`) is documented with examples. Persian `(h)am` may substitute or co-occur, but is not treated as an allomorph. The proposed segmentation of `yöwš/öwš` involving pronoun `öw` and the additive clitic is explicitly marked tentative. The multiple functions of `har` are cross-referenced to the adverb and indefinites audits.
+
+Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_DiscourseParticles_AdditiveClitic_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniDiscourseParticlesAudit`. This remains Harsini-specific research, not a universal Laki lesson. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to main, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
