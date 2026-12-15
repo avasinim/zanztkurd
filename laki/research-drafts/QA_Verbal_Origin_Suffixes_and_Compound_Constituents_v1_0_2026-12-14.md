@@ -107,3 +107,8 @@ Direct image review of printed p.225 confirms: `kala` ‘head’ + `šer` ‘lio
 ## 14. Superseding p.222–223 visual correction: -banān, fāta, gwil
 
 The page-image audit of printed pp.222–223 provides explicit evidence that supersedes the earlier caution in section 11: on p.223 `-banān` is explicitly an action noun from the verb ‘to block, tie, apply’, yielding `xanabanān` ‘henna-ing ceremony’. The earlier statement that the source did not clarify a specific verb relation is withdrawn. The same image gives `fāta` as ‘opening chapter (Ar. sūra) of the Quran’, not specifically the named Fatiha; the lesson gloss was corrected accordingly. On p.222 the source form is `(gwil)` ‘flower’ with plain `l`, not emphatic `ɫ`; the lesson example was corrected. These changes supersede earlier QA notes and the lesson/glossary now reflect the printed page.
+
+
+## 15. p.222 footnote 138: lexical qualification of aftāw
+
+The page image shows `(gwil) baraftāw` ‘sunflower’ and footnote 138 states that the usual Harsini word for ‘sun’ is `xwar`; `āftāw/aftāw` and variants are attested in other Southern Kurdish dialects. The lesson/glossary now preserve this qualification and do not present `aftāw` as the ordinary Harsini word for ‘sun’.
