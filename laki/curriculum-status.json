@@ -3575,5 +3575,49 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniAdverbsAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_Adverbs_SourceAudit_2026-12-15.md",
+    "status": "teacher-only-primary-source-page-level-audit; Harsini-only; corpus-elicitation-secondary-evidence-separated; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "overview": "§3.9, printed p.126",
+      "manner": "§3.9.1, printed pp.126–127",
+      "time": "§3.9.2, printed pp.127–128",
+      "place": "§3.9.3, printed p.128",
+      "quantityDegree": "§3.9.4, printed p.128"
+    },
+    "evidence": {
+      "categories": [
+        "manner",
+        "time",
+        "place",
+        "quantity and degree"
+      ],
+      "distinctions": [
+        "adjective-adverbs",
+        "adverb-nouns",
+        "adverb/preposition overlap"
+      ],
+      "specialCases": [
+        "har is polyfunctional: indefinite adjective, intensifying discourse particle, repetitive adverbial particle",
+        "qirī and fira attested only in adverbial function in available Harsini corpus",
+        "elicited laki_conv_1 forms kept separate from narrative-text examples",
+        "Fattah-only forms marked as secondary-source evidence"
+      ]
+    },
+    "caveats": [
+      "Harsini-specific; no universal Laki generalization",
+      "Preserve source romanization; no silent Avasin orthographic conversion",
+      "Do not infer productivity from isolated suffixes or constructions",
+      "Adverb/preposition classification requires syntactic context",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "sourceLocators": [
+      "https://www.kurdipedia.org/files/books/2024/607287.PDF",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
