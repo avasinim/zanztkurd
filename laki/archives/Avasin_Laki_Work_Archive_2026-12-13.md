@@ -1578,3 +1578,16 @@ For classifiers, the only form attested in Belelli's Harsini corpus is `gila` �
 Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_Numerals_Classifiers_MeasureWords_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniNumeralsClassifiersAudit`. No learner lesson, quiz, answer key or lessons/index entry created. No changes to main, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 194. Belelli (2021) — Harsini adverbs source audit — 2026-12-15
+
+Completed a page-level primary-source audit of §3.9 (printed pp.126–128) in Sara Belelli, *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703.
+
+The audit records the four semantic groups (manner, time, place, quantity/degree) and the author's distinction between adjective-adverbs and adverb-nouns. It also documents the formal overlap between adverbs and prepositions, and warns that classification must use sentence-level syntax rather than English glosses alone.
+
+Evidence examples are separated by type: seven narrative texts, the elicited conversation `laki_conv_1`, and forms reported through Fattah. Special controls include the three functions of `har` (indefinite adjective, intensifying discourse particle and repetitive adverbial particle); the adverb-only corpus functions of `qirī` and `fira`; time/place forms with nominal behavior; reduplication; and the limited examples of `-hā`, `-al`, and `va/=a` constructions. No productivity is inferred from isolated examples.
+
+Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_Adverbs_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniAdverbsAudit`. This remains Harsini-specific research, not a universal Laki lesson. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to main, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
