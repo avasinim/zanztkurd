@@ -365,3 +365,11 @@ Reconciled Belelli (2021), §4.2, pp.218–220, the printed-page image audit rec
 The p.219 printed-page check in archive §72 establishes the base as `dūr`, not `dür`. Corrected the lesson V4.11, glossary V1.5 and source audit §3 to `dūr → düredür`; the medial `-e-` analysis remains uncertain and no further segmentation is imposed. `kišmiš (?)` remains uncertain and is not treated as conclusive reduplication evidence. The source's sole Harsini corpus example `xana va xana` is preserved with the uncertainty around the role of `va` and possible relation to final `-a`/clitic `=a`.
 
 Cross-artifact result: after the correction, the lesson, glossary and source audit agree on the source base `dūr`. The categories remain distinct; `-a-`, `=ö`, `=a` and full preposition `va` are not conflated. No unattested Laki form or general productivity rule was created. Draft status and HOLD remain.
+
+## 43. Complete copulative compound audit (§4.3.1) — 2026-12-15
+
+Rechecked Belelli (2021), §4.3.1, pp.220–222, against lesson V4.11, glossary V1.5 and source audit §7.1/§7.6. The source distinguishes noun+noun binomials (`damřü`, `žinšü`, `darpeykar`, `šöso`, `daspā`) from adjective+adjective combinations (`taktanyā`, `kamkwitī`). It also records compounds with conjoining clitic `=ö` (`fitöfāmīl`, `qāčöqwil`), optional alternation `damřü ~ damöřü` without a meaning difference, and a smaller class with a prepositional-origin element: `(gwiɫ) baraftāw` ‘sunflower’.
+
+Lesson V4.11 already contained these source-supported examples and distinctions, so no lesson edit was required. Glossary V1.5 was completed with the missing entries `taktanyā`, `kamkwitī`, `fitöfāmīl`, `qāčöqwil`, `damöřü` and `(gwiɫ) baraftāw`. Corrected the `daspā` Kurdish gloss to reflect only the source's uncertain alternatives ‘arms and legs / hands and feet (?)’; removed the unsupported `چەک` wording. `=ö` remains a conjunction clitic, not a morphological linker; it is not conflated with `-a-` or `=a`.
+
+Cross-artifact result: lesson examples are already aligned; glossary now records all reviewed copulative subtypes and the printed-source gloss uncertainty. No unattested Laki form, segmentation or productivity rule was introduced. HOLD remains.
