@@ -75,3 +75,16 @@ Image verification for printed pp.220–225 is now complete. This verifies sourc
 ## 10. Additional p.222–223 compound boundary: gā(h) and xāna
 
 The page images show a subgroup of dependent compounds with gā(h) ‘place’ and xāna ‘house’ as heads. Belelli says these are often described as nominal derivation, with gā(h) and xāna analyzed as actual suffixes. Examples: tafrīg ‘amusement, leisure’ + gā(h) ‘place’ → tafrīgā(h) ‘place of leisure’; mirda ‘dead’ + šur- Present stem of ‘to wash’ + xāna ‘house’ → mirdašurxāna ‘mortuary, morgue (where dead bodies are washed before the funeral)’. Preserve the source's dual analysis; do not force all such formations into only one class. The lesson now includes both examples with this qualification.
+
+
+## 11. Structural and editorial QA of the Harsini lesson draft — 2026-12-14
+
+Read back the full learner-draft artifact after the pp.220–225 image audit. Applied the following source-faithfulness and document-structure corrections:
+
+- Repaired the derivational-suffix Markdown table: every row now has the same three data columns; the `-ar/-ān` row no longer has an accidental fourth cell, and the `-ānī`, `-(y)atī`, `-āna`, and `-akī` entries remain in the same table.
+- Numbered the eight dependent-compound subgroups consecutively (1–8) to remove duplicated subsection labels.
+- Removed an unsupported specific etymological gloss from `xanabanān`; it is now presented as `xana` + source-listed `-banān` form, with the source-attested whole-word gloss ‘henna-ing ceremony’, and no invented verb base.
+- Corrected the Kurdish gloss for `mirdašurxāna` to ‘place where dead bodies are washed before the funeral; mortuary/morgue’, avoiding the misleading ‘cemetery’ reading.
+- Retained `fātakar` with the source gloss ‘person who celebrates a funeral’, without narrowing it to a Fatiha reciter.
+
+Read-back QA: all suffix-table rows have four pipe delimiters (three columns); dependent-compound subgroups 1–8 appear in order; the `xanabanān` description does not claim an unsupported verb derivation; the `mirdašurxāna` gloss says mortuary/morgue. This is editorial QA only. The draft is still Sorani explanatory prose, not learner-facing Laki; HOLD remains.
