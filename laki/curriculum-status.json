@@ -1539,6 +1539,40 @@
       ],
       "status": "Source-backed research outline, not learner-facing lesson prose",
       "caveats": "Do not treat tendencies as absolute agreement rules; preserve source forms and distinguish appendix index 381 from canonical lesson numbering."
+    },
+    "sourceAuditRelativeClauses": {
+      "source": "Belelli 2021, §3.14.2.2, printed pp.199–202, examples (423)–(431), with §3.1.6.1 for relative particle allomorphy",
+      "dialect": "Harsini only",
+      "structure": "Relative clause follows antecedent, introduced by ki or reported variants; antecedent may be cross-referenced pronominally",
+      "restrictive": "Optional head enclitic =ī; often omitted; normally absent with demonstrative heads, with one recorded exception",
+      "relativeParticle": "=ī; =y before /a/ and /ā/; not realized after /ī/; formally homophonous with indefinite -ī and 3SG bound pronoun =ī",
+      "nonRestrictive": "Short pause before relative clause; antecedent never overtly marked by =ī",
+      "types": [
+        "restrictive/determinative",
+        "non-restrictive/appositive",
+        "intermediate cleft relatives",
+        "indefinite relatives"
+      ],
+      "indefiniteIntroducers": [
+        "har ke/har kī",
+        "har čī",
+        "har kām",
+        "har je",
+        "noun with har"
+      ],
+      "mood": "Indicative for factual relative clause; Subjunctive preferred for contingency or doubt",
+      "examples": [
+        "423 demonstrative antecedent + ki",
+        "424 optional relative =ī",
+        "425 demonstrative head without =ī",
+        "426 demonstrative + relative marker exceptional coexistence",
+        "427 indefinite-looking head / relative analysis",
+        "428 non-restrictive relative with pause",
+        "429–430 cleft/intermediate relatives",
+        "431 indefinite relative"
+      ],
+      "status": "Source-backed Harsini research audit; not learner-facing prose",
+      "caveats": "Do not make =ī obligatory or conflate its homophonous functions; retain prosodic and structural distinctions; appendix index 382 is not canonical lesson numbering."
     }
   }
 }
