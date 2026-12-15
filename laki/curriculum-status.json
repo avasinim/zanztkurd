@@ -3167,7 +3167,12 @@
       "https://www.fampolitic.com/home/detail/2140"
     ],
     "policy": "Bibliographic identification is not a content audit. No lesson or grammar claim may be promoted from summaries alone.",
-    "next": "Obtain lawful title/copyright pages, full table of contents and representative pages from all five formal chapters; page-index and compare with interview's four-part outline.",
-    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+    "next": "Obtain lawful full book or title/copyright pages, full table of contents and representative pages of all five formal chapters. Public cover image confirms title only; no TOC or ISBN located.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
+    "coverImage": {
+      "url": "https://kurdishbookhouse.com/wp-content/uploads/2024/02/20240221_203155-300x193.jpg",
+      "observation": "Cover/spread visibly shows دستور زبان کردی لکی and Laki Kurdish Grammar.",
+      "limitations": "Not a title/copyright page or table of contents; ISBN, edition and chapter headings not readable."
+    }
   }
 }
