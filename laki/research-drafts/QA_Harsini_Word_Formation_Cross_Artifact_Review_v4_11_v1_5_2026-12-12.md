@@ -24,7 +24,7 @@ The lesson metadata has been corrected: V4.11 is identified as a draft whose con
 - The Harsin/Harsini evidence boundary is stated in all four artifacts.
 
 ### Remaining gaps
-1. **Source-page image check:** The searchable text records `döwɫaman` on p.214 and in the lexicon, but `döwlaman` on p.217. This source-internal variation is documented; printed page images have not yet been visually inspected. Preserve both readings in research and do not silently normalize.
+1. **Source-page image check — completed:** Printed p.214 visibly has `döwɫaman` in the base for `döwɫamanī`; printed p.216 visibly has `döwlaman` in the derivation of `-man`. The earlier p.217 reference was an indexing error and is corrected. Preserve both forms; do not silently normalize.
 2. **Learner-facing readiness:** V4.11 remains an editorial/teacher-facing draft written in Sorani explanatory prose, not the final learner-facing Laki lesson. A complete Laki-language adaptation and linguistic/editorial review are still required before learner use.
 3. **Pedagogical validation:** The revised assessment pair preserves the 12-question, 20-point structure, but independent teacher/learner piloting and difficulty review remain outstanding.
 
@@ -34,13 +34,13 @@ The lesson metadata has been corrected: V4.11 is identified as a draft whose con
 - Keep the revised V1.5 comparison metadata explicit: reviewed against V1.5, but not described as fully synchronized.
 - Represent Belelli's general analysis faithfully: `-dā(n)` forms container nouns from nouns; separately state that this section illustrates it with one attested example (`āyl → āyldā(n)`), which alone does not demonstrate unrestricted productivity.
 - Keep the new Question 7 synchronized in teacher and student copies, preserving the 20-point total.
-- Preserve the documented source-internal variants `döwɫaman` (p.214 and lexicon) and `döwlaman` (p.217) in the evidence record; decide on a consistent learner-facing headword only through an explicit editorial policy, not by claiming one form is the sole source form.
+- Preserve the page-image-confirmed source variants `döwɫaman` (p.214 and lexicon) and `döwlaman` (p.216) in the evidence record; decide on a learner-facing headword only through an explicit editorial policy.
 - Keep the 12-question, 20-point structure unless a pedagogical review supports a change; if adding a question, rebalance points explicitly and update both teacher and student copies together.
 
 ## 4. Disposition
 
 **PASS:** Four source artifacts re-read; the `-dā(n)` claim narrowed in lesson and glossary; lesson metadata now accurately describes the V1.5 comparison; Question 7 revised in both assessment copies with the original 20-point total preserved.  
-**HOLD:** Source page-image inspection for the source-internal `döwɫaman/döwlaman` variation; Laki-language learner adaptation; independent pedagogical review.  
+**HOLD:** Laki-language learner adaptation; independent pedagogical review. The page-image check for the source-internal `döwɫaman/döwlaman` variation is complete.  
 **NOT APPROVED:** Learner use, formal test administration, public release, merge to `main`, or deployment.
 
 ## 5. Principal source
@@ -86,3 +86,8 @@ Remaining gates: inspect the printed page images for source-internal döwɫaman/
 ## 8. Clarification of the -dā(n) evidence boundary (2026-12-14)
 
 The searchable source text explicitly generalizes that `-dā(n)` forms container nouns from nouns (printed p.216), then illustrates the claim with `āyl → āyldā(n)` ‘womb’. Therefore the project wording must not erase the author's stated general analysis. The corrected lesson/glossary wording preserves both levels: (1) the author's functional analysis, and (2) the fact that the cited subsection provides one direct example, which by itself does not establish unrestricted productivity or a broad set of attested formations. This supersedes the earlier over-narrow wording in the controlled patch. The source page image has not been inspected.
+
+
+## 9. Printed-page image verification (2026-12-14)
+
+Inspected the actual PDF page images, not only searchable OCR. Printed p.214 visibly shows `döwɫaman` as the base for `döwɫamanī`; printed p.216 visibly shows `döwla(t) → döwlaman` in the `-man` suffix paragraph. This confirms source-internal variation in the printed book. Earlier references to p.217 are corrected to p.216. The same p.216 image visibly confirms the author's general statement that `-dā(n)` forms container nouns from nouns and the example `āyl → āyldā(n)`. The page-image gate for these two issues is now closed. Do not normalize either form without an explicit editorial policy.
