@@ -3167,7 +3167,7 @@
       "https://www.fampolitic.com/home/detail/2140"
     ],
     "policy": "Bibliographic identification is not a content audit. No lesson or grammar claim may be promoted from summaries alone.",
-    "next": "Obtain the Eftekharnia–Afzali–Kavousi book's lawful title/copyright pages, TOC and representative pages. Separately seek Murat Baran's SERKEFTIN printed book/PDF; do not merge the two bibliographic records.",
+    "next": "Retrieve Thomas Schmidinger's full review (printed p. 275 onward) or lawful physical copy of Murat Baran's book; independently continue to seek the Eftekharnia–Afzali–Kavousi book's TOC and pages.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
     "coverImage": {
       "url": "https://kurdishbookhouse.com/wp-content/uploads/2024/02/20240221_203155-300x193.jpg",
@@ -3200,6 +3200,27 @@
         "verb stems"
       ],
       "usePolicy": "Comparative topic checklist only; no form-level or dialect-specific validation without the book and its examples."
+    },
+    "independentReview": {
+      "reviewer": "Thomas Schmidinger",
+      "reviewTitle": "Murat Baran: Kurdish Grammar: LEKÎ. Laki Reference Book",
+      "venue": "Wiener Jahrbuch für Kurdische Studien 11 (2023/24)",
+      "printedPage": 275,
+      "section": "Rezensionen/Reviews",
+      "source": "https://depot.phaidra.at/api/object/o%3A362/download#page=9",
+      "status": "contents-entry-verified; review-body-not-yet-extracted",
+      "yearbookISBN": "978-3-7069-1211-2",
+      "yearbookDOI": "10.23783/9783706912112",
+      "caution": "No claims about the review's evaluation or book's linguistic quality until full review text is read."
+    },
+    "retailTrace": {
+      "retailer": "rebuy",
+      "title": "Kurdish Grammar: LEKÎ Laki Reference Book",
+      "format": "paperback",
+      "listing": "https://www.rebuy.de/kaufen/author/murat-baran",
+      "status": "currently-unavailable-on-retrieved-page",
+      "isbn": "not-exposed",
+      "priceNote": "Displayed from-price is not a current offer."
     }
   }
 }
