@@ -1431,3 +1431,10 @@ Refined the pilot concordance by adding public rendered-page line locators for a
 Identified the book mentioned in the Fampolitic interview as **دستور زبان کردیِ لکی**. Kurdish Book House's announcement identifies three authors (Dr. Behrouz Eftekharnia, Arash Afzali and Mozhgan Kavousi), reports 198 pages and five formal chapters, and summarizes Chapter 1 as phonetic transcription/syllable structure plus a proposed writing system; later chapters are described as comparative Laki/Sorani–Persian work. An Elmnet machine-generated catalog record independently lists the same authors, Mahtab-e Gharb and year 1402, but publisher/year have not been checked against the title/copyright page. The interviewee describes four broad subject parts (phonology, verb, noun/noun phrase, particles), creating an unresolved four-part/five-chapter discrepancy. It may reflect broad subject groupings versus formal chapter count, but this remains a hypothesis until the actual table of contents is inspected. ISBN, edition, title page, table of contents and primary book pages remain unavailable. This is a teacher-only bibliographic audit, not a content validation or learner lesson. Registered in `laki/curriculum-status.json`. No entry added to `lessons/index.json`; no main-branch, production-data, merge or deployment change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 179. Course 2 — Laki grammar book cover-image inspection — 2026-12-15
+
+Inspected the cover image linked from the Kurdish Book House publication notice. The visible cover/spread shows the title **دستور زبان کردی لکی** and English title **Laki Kurdish Grammar**. This provides visual confirmation of the title wording only. The image is not the table of contents or copyright page and does not provide a readable ISBN, edition statement or formal chapter titles. The five-chapter notice versus four broad parts in the interview remains unresolved. The source audit and manifest now record this limited evidence and its restrictions. No lesson or live index entry created; no main/production/merge/deployment change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
