@@ -1844,14 +1844,18 @@
           "p.220: distributive clitic =a examples are distinct from the Harsini corpus phrase xana va xana ‘from smile to smile’.",
           "p.221: daspā is marked uncertain; =ō is optional in some copulative compounds; no verbal-origin elements are attested in copulative compounds in the available material.",
           "p.222: dependent compounds express a head/qualifier case relation; -a-/-ā- linkers are rare; some gā(h)/xāna elements are analyzed as suffixes.",
-          "p.223: source glosses fātakar as ‘person who celebrates a funeral’; xanabanān as ‘henna-ing ceremony’; footnote 139 separately records Persian-like hanābandān in DoBeS Archive."
+          "p.223: source glosses fātakar as ‘person who celebrates a funeral’; xanabanān as ‘henna-ing ceremony’; footnote 139 separately records Persian-like hanābandān in DoBeS Archive.",
+          "pp.222-223: compounds with gā(h) and xāna are also described as nominal derivations with these elements analyzed as actual suffixes; examples tafrīgā(h) and mirdašurxāna. Preserve both analytical perspectives."
         ],
         "distinctions": [
           "-a derivational suffix",
           "-a- internal compound linker",
           "=a open-compound marker/clitic (§3.1.5.2)"
         ]
-      }
+      },
+      "openEditorialIssues": [
+        "Choose learner-facing terminology for dual compound/nominal-derivation analysis of gā(h)/xāna formations"
+      ]
     }
   }
 }
