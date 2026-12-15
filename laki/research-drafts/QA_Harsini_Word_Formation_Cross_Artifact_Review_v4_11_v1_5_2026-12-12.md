@@ -383,3 +383,13 @@ Cross-checked the learner lesson and glossary rows for the examples and their gl
 Preserved uncertainty and boundaries: the final `-a` in `zuwān gwij(i)ra` is only suggested (‘apparently’); no confident suffix analysis was added. The surface forms `māŋašöw` and `pīražin` were not segmented with an unprinted `-a-`. Derivational suffixes in §4.1 are not conflated with compound-level analysis in §4.3.2; final `-a` in `qwitqwitkara` and `(māɫ)hāɫunīšāndara` is distinct from internal linker `-a-` and clitic `=a`.
 
 Result: lesson V4.11 and glossary V1.5 already contained the reviewed dependent-compound examples; no learner-facing text or glossary edit was required. Source audit §7.7 now records the complete subtypes and the uncertainty boundaries. No new Laki forms or productivity claims were introduced. HOLD remains.
+
+## 45. Descriptive determinative compounds and linker boundary audit (§4.3.2, p.225) — 2026-12-15
+
+Completed the descriptive half of the determinative-compound audit against Belelli (2021), p.225, lesson V4.11, glossary V1.5, and source audit §7.8. The source defines descriptive compounds as a head noun accompanied by an appositional noun or qualifying adjective. Qualifier may precede or follow the head; the elements may be linked by compound marker -a- or occur without it. Reviewed the printed examples: dasabirā, māŋašöw, kaɫašer, dā kaɫiŋ, bowa kaɫiŋ, zuwān gwij(i)ra, kalāsyāw, bīvažin, pīramard, pīražin, kamdas, xwiš(h)āɫ, badbaxt, řīčarmī, and lampiř.
+
+The lesson and glossary already include the descriptive subtype, the source-backed examples, their order patterns, and the relevant glosses. No learner-facing or glossary edits were required. Preserved uncertainty around the final -a in zuwān gwij(i)ra (‘apparently’ in the source), and did not impose morpheme-by-morpheme -a- segmentation on examples where the source prints only the whole form and its lexical bases.
+
+Kept four distinct forms apart: internal compound marker/linker -a-; rare linking vowel -ā- in dependent compounds; open/free compound marker =a (§3.1.5.2); and final derivational -a suggested only for zuwān gwij(i)ra and explicitly attached to agent nouns in examples such as qwitqwitkara. Likewise, later derivational suffixes such as -ī in dasgīrānī remain distinct from compounding. The source's statement that compounds can take derivational affixes is compatible with a compound receiving further derivation; these are different morphological levels.
+
+Result: descriptive determinative compounds and the linker/affix boundaries are now explicitly covered in the source audit. No unsupported segmentation, unattested Laki form, or general productivity rule was introduced. HOLD remains.
