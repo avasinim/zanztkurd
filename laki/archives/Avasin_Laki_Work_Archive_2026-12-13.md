@@ -882,3 +882,8 @@ Re-inspection of the actual page images supersedes earlier plain-l notes. p.222 
 ## 79. Superseding p.219 transcription correction — 2026-12-14
 
 The printed p.219 image reads `dür` ‘far’ → `düredür` ‘afar, far away’; the prior `dūr` reading was mistaken. Lesson, glossary, and teacher key corrected to `dür`. The medial `-e-` remains uncertain in the source; that uncertainty is retained. The earlier `dūr` notation is superseded.
+
+
+## 80. Superseding p.215 lateral correction — 2026-12-14
+
+The printed p.215 image reads `qālī` ‘carpet’ → `qālīča` ‘small carpet, rug’ with plain `l`, not `ɫ`. Lesson and glossary corrected. This supersedes section 72's earlier `qāɫī` reading. Keep distinct from emphatic-l forms `gwiɫ` (p.222) and `kaɫašer` (p.225).
