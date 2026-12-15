@@ -242,3 +242,13 @@ The source's wording is carefully dual: in this subsection these are presented a
 Terminology boundary: the phrase “as its head” applies to the semantic rightmost constituent (`gā(h)`/`xāna`), not to the first element. The base `tafrī(h)` must remain exactly as printed; do not normalize it to `tafrīg`. For `mirdašurxāna`, preserve `šur-` as the Present stem ‘wash’ and do not collapse it into a suffix.
 
 Read-back comparison: lesson V4.11 lines covering §4 and glossary V1.5 rows for `gā(h)` and `xāna` agree with the source-verification note. No source-supported correction was required. HOLD remains.
+
+## 30. Dependent compounds: source order and semantic head audit — 2026-12-15
+
+Directly re-read source-verification §3.2 (printed p.222). The source explicitly separates (i) qualifier-before-qualified compounds (§3.1) from (ii) qualified-before-qualifier compounds (§3.2). In the second group, the source sequence and lexical meanings support the first member as semantic head and the second as qualifier. This is not a rule to infer roles from order outside the source's stated subgroup.
+
+Verified examples in §3.2: `kwiř` (son/head) + `pādišā` (king/qualifier) → `kwiř pādišā`; `kaf` (flat surface/head) + `köwš` (shoe/qualifier) → sole; `kaf` + `das` → palm; `mič` (wrist/head) + `das` (hand/qualifier) → wrist; `kwinā` (hole/head) + `pit` (nose/qualifier) → nostril; `ban` (band/joint/head) + `kilik` (finger/qualifier) → knuckle; `pišt` (back/head) + `čam` (eye/qualifier) → eyelid; `žīr` (under/head) + `baqaɫ` (armpit-space/qualifier) → armpit; `sar` (head/origin) + `čupī` (dance/qualifier) → leader of a dance line; and `sar` + `āw/āv` (water) → `sarā` ‘spring/source’.
+
+Source §3.2 separately identifies `sā` or less integrated `sāhib` ‘owner’ as the head in `sā māɫ` and `sāhib ʕazā`; the following noun is the qualifier. These are retained as a distinct possessive/owner subgroup rather than silently merged into the preceding examples.
+
+Corrected glossary `sarā` segmentation from the ambiguous `sar + ā/āw` to the source-faithful `sar + āw/āv`, retaining the surface form `sarā`. Added the source-supported `sar + čupī` analysis for `sarčupī`, and clarified head/qualifier roles for `sā māɫ` and `sāhib ʕazā`. Lesson V4.11 already has the source-faithful subgroup headings and sequence; no lesson edit required. HOLD remains.
