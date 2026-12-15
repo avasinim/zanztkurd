@@ -1404,3 +1404,9 @@ Completed a focused cross-artifact pass over V4.11, Glossary V1.5, the teacher a
 - Cross-artifact QA section 81 records the method, findings and limits. These checks do not replace teacher review or learner pilot.
 
 **Release boundary:** V4.11 remains a Sorani teacher/research draft; the adaptation map is not a completed Laki lesson. No learner publication, formal test administration, production data change, main-branch change, merge or deployment. HOLD remains.
+
+## 175. Course 1 — published Laki interview text evidence audit — 2026-12-15
+
+Recovered the user's Library text copy `Pasted text(9).txt` and matched it to the public Fampolitic article “لەکی پەل گەورا ئەژ زوان کوردی” (18 July 2026), an interview with Dr. Behrouz Eftekharnia: https://www.fampolitic.com/home/detail/2140. The page reports the interviewee's birthplace as Delfan, Lorestan, and upbringing in Harsin, Kermanshah. The substantial Laki text is accepted as a published written-text sample for cautious textual analysis, not as audio or a controlled phonetic corpus. No IPA, raw hearing, timecodes or pronunciation claims are inferred. Geographic and linguistic assertions in the interview remain attributed claims pending independent dialect-specific verification. The audit is registered in `laki/curriculum-status.json`; source text, gloss, analysis, variety attribution and Avasin spelling must remain separate. No learner lesson, live index, production data or main-branch change. PR #144 remains draft/HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
