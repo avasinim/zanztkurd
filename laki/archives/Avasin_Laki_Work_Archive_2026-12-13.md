@@ -1617,3 +1617,16 @@ Secondary prepositions are analyzed as grammaticalized nouns, adjectives, adverb
 Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_Adpositions_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniAdpositionsAudit`. The audit is Harsini-specific and preserves source romanization; rare, contact-related and tentative forms are qualified. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to main, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 197. Belelli (2021) — Harsini conjunctions source audit — 2026-12-15
+
+Completed a source audit of §3.12 (printed p.143; PDF pp.163–164) and the clause-level cross-reference §3.14.1 (printed pp.195–196; PDF pp.215–216) in Sara Belelli, *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703.
+
+The audit records clitic conjunction `=ö` ‘and’, repeated coordination in lists, and the alternative of juxtaposition with optional conjunction before the final term. It documents paired patterns `(h)am...ham` (‘both...and’), `či...či` (context-dependent ‘whether...or’ / ‘both...and’), `na...na` (‘neither...nor’) and `yā...yā` (‘either...or’). It separates narrative-text examples from elicited `laki_conv_1` examples.
+
+The §3.14.1 cross-reference adds clause-level `valī` (‘but, however’) and notes that discourse particles/adverbs such as `=īš`, `anü`, `faqat`, `āxir`, `řāsī` and `yaʕnī` may connect clauses after pauses. These are not all conjunctions in the same grammatical sense. Clause coordination and discourse linking are therefore distinguished from the narrower word/phrase inventory of §3.12.
+
+Created teacher-only audit `laki/research-drafts/Course2_Belelli_Harsini_Conjunctions_SourceAudit_2026-12-15.md` and registered manifest key `course2BelelliHarsiniConjunctionsAudit`. Harsini-specific, source romanization preserved, no learner lesson, quiz, answer key or `lessons/index.json` entry created. No main-branch or production changes, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
