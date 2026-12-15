@@ -1962,5 +1962,15 @@
         "Printed p.222: tafrī(h) ‘amusement, leisure’ + gā(h) ‘place’ → tafrīgā(h); corrected prior tafrīg + gā(h) segmentation in lesson and glossary."
       ]
     }
+  },
+  "completionScope": {
+    "confirmedByUser": "2026-12-15",
+    "scope": "Complete both Laki courses: Course 1 basic Laki orthography and Course 2 Laki grammar and morphology.",
+    "executionPolicy": "Work on both courses in parallel workstreams; preserve dialect-specific evidence; do not reconstruct missing historical lesson prose; do not publish or add incomplete learner pages to lessons/index.json.",
+    "lessonEndMatter": {
+      "referenceStyle": "Avasin Academic Reference Style with full bibliographic identity, verified DOI/URL, exact section/page locators, and evidence-limit notes.",
+      "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+    },
+    "releaseGate": "All learner-facing text must be in verified Laki, reviewed for language and scientific accuracy, have source notes, exercises/quizzes with validated keys, and tested progression metadata. Keep main and production unchanged until explicit approval."
   }
 }
