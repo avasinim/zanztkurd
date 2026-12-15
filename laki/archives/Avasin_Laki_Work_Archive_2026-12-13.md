@@ -737,7 +737,7 @@ Rechecked V4.11 lesson and its cross-artifact QA note against the reconciled Bel
 
 ## 57. Source-internal transcription variation: döwɫaman / döwlaman (2026-12-14)
 
-Targeted inspection of Belelli (2021)'s searchable full text confirms that the book itself uses both forms: `döwɫaman` on printed p.214 (base for `döwɫamanī`) and in the Chapter 7 lexicon; `döwlaman` on printed p.217 in the derivation of `-man`. The book's transcription key distinguishes `l` /l/ and `ɫ` /ɫ/. The retrieved V1.5 glossary and V4.11 both use `döwɫaman`, matching p.214 and the lexicon. Corrected the previous QA wording: this is source-internal variation, not a demonstrated V4.11/V1.5 disagreement. Both source variants remain in the research record; no normalization was made. Printed page-image inspection and an explicit learner-facing headword policy remain open.
+Targeted inspection of Belelli (2021)'s searchable full text confirms that the book itself uses both forms: `döwɫaman` on printed p.214 (base for `döwɫamanī`) and in the Chapter 7 lexicon; `döwlaman` on printed p.216 in the derivation of `-man`. The book's transcription key distinguishes `l` /l/ and `ɫ` /ɫ/. The retrieved V1.5 glossary and V4.11 both use `döwɫaman`, matching p.214 and the lexicon. Corrected the previous QA wording: this is source-internal variation, not a demonstrated V4.11/V1.5 disagreement. Both source variants remain in the research record; no normalization was made. Printed page-image inspection is complete; an explicit learner-facing headword policy remains open.
 
 
 ## 58. Controlled V4.11 / V1.5 / assessment synchronization patch (2026-12-14)
@@ -747,9 +747,14 @@ Re-read the Harsini Word Formation V4.11 lesson, glossary V1.5, teacher assessme
 
 ## 59. -dā(n) source-analysis wording clarification (2026-12-14)
 
-Rechecked Belelli's searchable text for §4.1. The source explicitly says `-dā(n)` forms container nouns from nouns, followed by one example `āyl → āyldā(n)` ‘womb’ (printed p.216). Corrected the earlier over-narrow patch: lesson and glossary now preserve the author's general functional analysis, while clearly noting that one cited example alone does not establish unrestricted productivity. This supersedes the earlier phrasing that reduced the suffix to only the attested lexical item. Printed page-image inspection remains outstanding. The draft remains HOLD.
+Rechecked Belelli's searchable text for §4.1. The source explicitly says `-dā(n)` forms container nouns from nouns, followed by one example `āyl → āyldā(n)` ‘womb’ (printed p.216). Corrected the earlier over-narrow patch: lesson and glossary now preserve the author's general functional analysis, while clearly noting that one cited example alone does not establish unrestricted productivity. This supersedes the earlier phrasing that reduced the suffix to only the attested lexical item. Printed page-image inspection is now complete. The draft remains HOLD.
 
 
 ## 60. Printed-page image verification: -man and -dā(n) (2026-12-14)
 
 Inspected the actual printed page images in Belelli (2021). Printed p.214 visibly gives `döwɫaman` as the base of `döwɫamanī`; printed p.216 visibly gives `döwla(t) → döwlaman` in the `-man` paragraph. This confirms source-internal variation; previous records saying p.217 are corrected to p.216. The same p.216 image confirms the general analysis of `-dā(n)` as forming container nouns from nouns and the example `āyl → āyldā(n)` ‘womb’. Closed the page-image verification gate for these forms. Both variants remain in the research record; no normalization. Remaining HOLD items: learner-facing Laki adaptation, explicit editorial headword policy, and independent pedagogical review.
+
+
+## 61. Reconciliation of historical status wording after image verification (2026-12-14)
+
+Reconciled earlier QA/audit/manifest statements that still described the source page-image checks as pending. The actual printed-page images confirm `döwɫaman` on p.214 and `döwlaman` on p.216; p.217 was an earlier page-reference error. The p.216 image also confirms the `-dā(n)` general analysis and its example. These image checks are closed. Remaining holds are the learner-facing Laki adaptation, explicit editorial choice for the displayed headword while retaining both source variants in research, and independent pedagogical review.
