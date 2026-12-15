@@ -11,37 +11,37 @@
 - `Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md`
 - `Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md`
 
-The lesson identifies itself as V4.11 aligned with glossary V1.4. The retrieved glossary V1.5 is a later expanded edition, so that version declaration is now stale and does not itself certify V1.5 alignment.
+The lesson metadata has been corrected: V4.11 is identified as a draft whose content has undergone a comparative review against glossary V1.5; full content synchronization is not claimed. The glossary is a more granular expanded index, not a line-for-line duplicate of the lesson.
 
 ## 2. Confirmed cross-artifact findings
 
 ### Aligned items
 - The lesson and glossary both include the source-supported segmentations `qāč + =ö + qwil` and `fit + =ö + fāmīl`.
 - The lesson and glossary distinguish `-a-`, `=a`, and `=ö`.
-- The teacher bank and student copy retain the same 12-question structure and 20-point allocation.
+- The teacher bank and student copy retain the same 12-question structure and 20-point allocation; Question 7 has now been revised identically in both copies to test =ö directly.
 - The teacher bank's answer keys and the student copy's question wording align in the retrieved text for the inspected items.
-- `qwitqwit` and `qwitöqāt` are distinguished in the lesson, glossary, and assessment text.
+- `qwitqwit`, `qwitöqāt` and `qāčöqwil` are now distinguished in the lesson and revised Question 7: onomatopoeic reduplication, reduplication with clitic =ö, and copulative compound with clitic =ö, respectively.
 - The Harsin/Harsini evidence boundary is stated in all four artifacts.
 
 ### Remaining gaps
-1. **Assessment coverage of `=ö`:** The teacher bank and student copy do not explicitly test the analysis `qāč + =ö + qwil` or `fit + =ö + fāmīl`. Question 7 describes `qwitöqāt` only as a “linker” example, without testing the specific source analysis of `=ö`. The proposed optional item in the earlier discrepancy audit remains uninserted.
-2. **Version alignment:** V4.11 still says it is aligned with glossary V1.4, while the latest retrieved glossary is V1.5. A controlled re-check is required before describing the pair as synchronized.
-3. **Potential derivational overstatement:** In the lesson, the `-dā(n)` row describes a general container/place-forming function but gives only `āyl → āyldā(n)` ‘womb’. The source-supported example alone does not establish that broad productive function. Narrow the wording to the attested lexical example unless additional direct evidence is documented.
-4. **Source-internal transcription variation:** Belelli's searchable text has `döwɫaman` on printed p.214 and in the lexicon entry, but `döwlaman` on printed p.217 in the derivation of `-man`. The retrieved V1.5 glossary uses `döwɫaman`, matching the lesson and the p.214/lexicon attestations. The source itself therefore varies; do not describe the glossary as `döwlaman` or silently normalize the form.
+1. **Source-page image check:** The searchable text records `döwɫaman` on p.214 and in the lexicon, but `döwlaman` on p.217. This source-internal variation is documented; printed page images have not yet been visually inspected. Preserve both readings in research and do not silently normalize.
+2. **Learner-facing readiness:** V4.11 remains an editorial/teacher-facing draft written in Sorani explanatory prose, not the final learner-facing Laki lesson. A complete Laki-language adaptation and linguistic/editorial review are still required before learner use.
+3. **Pedagogical validation:** The revised assessment pair preserves the 12-question, 20-point structure, but independent teacher/learner piloting and difficulty review remain outstanding.
 
 ## 3. Recommended controlled patch
 
 - Add one assessment item on `=ö` only after retaining the lesson's explicit teaching of its conjunctional-clitic analysis.
-- Update the lesson's alignment metadata only after the V1.5 glossary comparison is complete.
-- Narrow the `-dā(n)` generalization to the source-attested `āyldā(n)` example unless more evidence is verified.
+- Keep the revised V1.5 comparison metadata explicit: reviewed against V1.5, but not described as fully synchronized.
+- Keep `-dā(n)` limited to the attested `āyl → āyldā(n)` example; do not state a productive general rule without further evidence.
+- Keep the new Question 7 synchronized in teacher and student copies, preserving the 20-point total.
 - Preserve the documented source-internal variants `döwɫaman` (p.214 and lexicon) and `döwlaman` (p.217) in the evidence record; decide on a consistent learner-facing headword only through an explicit editorial policy, not by claiming one form is the sole source form.
 - Keep the 12-question, 20-point structure unless a pedagogical review supports a change; if adding a question, rebalance points explicitly and update both teacher and student copies together.
 
 ## 4. Disposition
 
-**PASS:** Four source artifacts retrieved and preserved on the project feature branch; targeted term-presence and question-structure checks completed.  
-**HOLD:** Assessment does not directly test `=ö`; lesson/glossary version metadata is stale; two lesson wording/transcription items require source review.  
-**NOT APPROVED:** Formal test use, public release, merge to `main`, or deployment.
+**PASS:** Four source artifacts re-read; the `-dā(n)` claim narrowed in lesson and glossary; lesson metadata now accurately describes the V1.5 comparison; Question 7 revised in both assessment copies with the original 20-point total preserved.  
+**HOLD:** Source page-image inspection for the source-internal `döwɫaman/döwlaman` variation; Laki-language learner adaptation; independent pedagogical review.  
+**NOT APPROVED:** Learner use, formal test administration, public release, merge to `main`, or deployment.
 
 ## 5. Principal source
 
@@ -72,3 +72,12 @@ The independent source audits for Belelli (2021) §§4.1–4.3 and the cross-sec
 
 ### Disposition
 **HOLD — not approved for learner use, assessment administration, public release, merge or deployment.** The Chapter 4 research taxonomy is now reconciled, but the four items above remain open. Next action is a full V4.11–V1.5 glossary diff and synchronized lesson/assessment corrections; the `döwɫaman/döwlaman` evidence is now recorded as source-internal variation, with page-image inspection still outstanding.
+
+
+## 7. Controlled synchronization patch (2026-12-14)
+
+Compared the morphology inventory tables and relevant example/analysis sections in V4.11 and glossary V1.5. The lesson has 24 grouped morphology rows; the glossary has 86 more granular morphology/example entries. Twenty morphology headings match exactly; the remaining differences are chiefly granularity and separate treatment of verbal components, linkers/clitics, and additional lexical index entries. This is a complementary lesson-plus-index relationship, not a line-for-line duplicate. No unsupported claim of full synchronization is made.
+
+Applied controlled corrections: (a) changed the lesson metadata to say it has been comparatively reviewed against V1.5 but is not fully synchronized; (b) narrowed the -dā(n) description in both lesson and glossary to the attested āyl → āyldā(n) example, explicitly not a general productivity claim; (c) revised Question 7 in both teacher and student assessment copies to distinguish qwitqwit, qwitöqāt and qāčöqwil and test the clitic =ö analysis directly. The original 12-question structure and 20-point total remain unchanged.
+
+Remaining gates: inspect the printed page images for source-internal döwɫaman/döwlaman variation; translate/adapt the editorial draft into learner-facing Laki without adding unattested forms; conduct independent pedagogical review. The draft remains HOLD and is not approved for learner use or publication.
