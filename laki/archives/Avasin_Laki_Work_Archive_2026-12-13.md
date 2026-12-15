@@ -877,3 +877,8 @@ The source gives `tafrī(h)` ‘amusement, leisure’ + `gā(h)` ‘place’ →
 ## 78. Superseding correction of emphatic lateral — printed pp.222 and 225 — 2026-12-14
 
 Re-inspection of the actual page images supersedes earlier plain-l notes. p.222 reads `(gwiɫ)` ‘flower’ with emphatic ɫ. p.225 reads `kaɫašer` ‘rooster [lit. lion-head]’ with emphatic ɫ, although its first constituent is `kala` ‘head’. Lesson and glossary now preserve `kala + šer → kaɫašer`; prior `gwil`/`kalašer` plain-l readings are withdrawn.
+
+
+## 79. Superseding p.219 transcription correction — 2026-12-14
+
+The printed p.219 image reads `dür` ‘far’ → `düredür` ‘afar, far away’; the prior `dūr` reading was mistaken. Lesson, glossary, and teacher key corrected to `dür`. The medial `-e-` remains uncertain in the source; that uncertainty is retained. The earlier `dūr` notation is superseded.
