@@ -177,3 +177,8 @@ The printed p.219 image is decisive: it reads `dür` ‘far’ → `düredür`, 
 ## 20. Superseding p.215 lateral reading: qālī
 
 The printed p.215 image shows `qālī` ‘carpet’ → `qālīča` ‘small carpet, rug’ with plain `l`. The earlier `qāɫī` reading in section 12 is superseded; lesson and glossary corrected. Preserve the contrast: `qālī` has plain `l`, whereas `gwiɫ` on p.222 and `kaɫašer` on p.225 have emphatic `ɫ`.
+
+
+## 21. p.219 kišmiš uncertainty and gloss
+
+The printed source gives `kišmiš` ‘raisin’ (?) on p.219. The lesson/glossary now preserve both the source gloss and uncertainty; no segmentation or categorical reduplication analysis is assigned. This keeps the uncertain item visible without overstating the evidence.
