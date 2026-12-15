@@ -935,3 +935,9 @@ Did not assign definitive head/qualifier roles to anatomical/relational compound
 Rechecked printed p.222 transcription in source-verification §3.1 against lesson V4.11 and glossary V1.5. Confirmed right-headed structures: `tafrī(h)` + `gā(h)` → `tafrīgā(h)` (place of leisure), and `mirda` + `šur-` (Present stem ‘wash’) + `xāna` → `mirdašurxāna` (mortuary/morgue). The head is the rightmost constituent (`gā(h)` or `xāna`); the preceding element(s) qualify it.
 
 Confirmed that the artifacts preserve the source's dual presentation: these are compound lexemes in this discussion, while the author notes that `gā(h)` and `xāna` can be analyzed as derivational suffixes in some forms. Kept `tafrī(h)` exactly as printed (not normalized to `tafrīg`) and retained `šur-` as the Present stem ‘wash’. No lesson/glossary changes needed; QA-only confirmation recorded. HOLD remains.
+
+## 90. Dependent compounds: qualified-before-qualifier and owner-head subgroup — 2026-12-15
+
+Rechecked source-verification §3.2 (printed p.222) against glossary V1.5 and lesson V4.11. The source's subgroup heading explicitly marks qualified-before-qualifier order. For this subgroup, the first element is the semantic head and the second is its qualifier: `kwiř pādišā`, `kaf köwš`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `pišt čam`, `žīr baqaɫ`, `sarčupī`, and `sarā`. The source's lexical glosses support these roles; do not generalize this ordering to other dependent compounds.
+
+Source §3.2 then separately marks `sā` and less integrated `sāhib` ‘owner’ as heads in `sā māɫ` and `sāhib ʕazā`, with the following noun as qualifier. Updated glossary notes accordingly. Corrected `sarā` base notation to `sar + āw/āv` exactly as source §3.2 writes it (surface `sarā`) and added `sar + čupī` for `sarčupī`. Lesson already reflects the two order subgroups and required no change. QA section 30 records evidence and limits. HOLD remains.
