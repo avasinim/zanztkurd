@@ -394,3 +394,61 @@ These are distinct conjunctional expressions; preserve the source forms and thei
 ### Disposition
 
 **Source-backed Harsini conditional-clause audit completed.** The syntax section §3.14.2 is now audited through its conditional subsection. The next chapter begins Chapter 4, Word Formation: Derivation §4.1 (printed p.213), Reduplication §4.2 (p.218), and Compounding §4.3 (p.220). This should be treated as the next source sequence, not as automatic confirmation of the disputed Course 2 lesson numbering.
+
+
+## Source audit: Derivation (§4.1)
+
+**Primary source:** Sara Belelli (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, Chapter 4, §4.1, printed pp.213–218. Checked in the searchable full text (lines corresponding to examples and discussion of §4.1) and cross-checked against the official University of Naples repository record. Evidence is Harsini-specific.
+
+### 1. General profile
+
+Harsini forms new lexical items through category transposition, affixation and compounding. Category transposition already described elsewhere includes nominalization of adjectives, adjectivization of nouns and adverbialization of nouns/adjectives. §4.1 focuses on derivational affixes. Belelli notes that many suffixes occur, but only a limited subset is productive; suffixation is more widespread than prefixation.
+
+### 2. Major suffixes and their functions
+
+- **-ī**: forms nouns from nouns/adjectives, with abstract or concrete meanings; also forms function/activity nouns after occupational terms. Examples: `döz` ‘thief’ → `dözī` ‘theft’; `ʕarus` ‘bride’ → `ʕarusī` ‘wedding’; `xwaš` ‘good/happy’ → `xwašī` ‘happiness’; `kwilfat` ‘housekeeper/maid’ → `kwilfatī` ‘housekeeping’. It can attach to already complex words: `döwɫaman` ‘rich’ → `döwɫamanī` ‘richness’. It also forms relational/origin adjectives and is described as extremely productive in this function: `harsīn` → `harsīnī` ‘pertaining to Harsin’; `maša(d)` → `mašey` ‘pertaining to Mashhad / someone returned from pilgrimage to Mashhad’.
+- **-ī(n)**: forms material or colour adjectives from nouns, with or without final nasal: `zař` ‘gold’ → `zařī` ‘golden’; `nama(d)` ‘felt’ → `nameyn` ‘felt-made’; `ču` ‘wood’ → `čuwī(n)` ‘wooden’. A figurative extension is documented: `saŋ` ‘stone’ → `sangīn` ‘made of stone; heavy’.
+- **-in**: forms adjectives from nouns, adjectives or adverbs: `bān` ‘top’ → `bānin` ‘upper’; `čirk` ‘dirt’ → `čirkin` ‘dirty’.
+- **-a**: forms concrete nouns from nouns, adjectives and numerals; can combine with -īn (e.g. `čuwīna` ‘wooden thing’, `nameyna` ‘felt-made thing’, `zardīna xā` ‘egg yolk’). It also forms action nouns from verbal stems: `xan-` ‘laugh (Present stem)’ → `xana` ‘laughter, smile’. The source also notes concrete, highly descriptive formations from complex lexemes with verbal elements.
+
+### 3. Diminutive, hypocoristic and endearment suffixes
+
+The source lists suffixes containing /l/, /ɫ/, /k/, /č/ and /j/, attached mainly to nouns and less often to adjectives. Frequent forms include **-aɫa, -üla, -ik/-ka, -ak, -ča, -čik/-čka, -jik**. Examples include `büčik` ‘small’ → `büčkaɫa` ‘tiny’; `mama(d)` → `mamüla` (hypocoristic); `pā` ‘foot’ → `pāčik/pāčka` ‘small foot’; `qālī` ‘carpet’ → `qālīča` ‘small carpet/rug’. Crucially, many forms are lexicalized: the base may not occur independently and the derived word may have little or no diminutive meaning (e.g. `malüčik` ‘sparrow’, `tütik` ‘puppy’, `mārmülik` ‘lizard’, `mamak` ‘breast’). Do not assign a productive diminutive meaning to every word ending in these sequences.
+
+### 4. Other suffixes: productivity and semantic notes
+
+- **-gar, -čī** (identified as Turkic-origin): trade/profession or agent nouns, e.g. `zař` ‘gold’ → `zargar` ‘goldsmith’; `qāčāq` ‘smuggling’ → `qāčāxčī` ‘smuggler’.
+- **-(a)vān**: cited from Fattah (2000:814), almost unproductive; profession noun ‘guardian of X’, e.g. `gāvān` ‘cattle breeder’, `bāqavān` ‘gardener’.
+- **-(i)ssān**: place nouns, often the location associated with the base: `bīmārissān` ‘hospital’; `lakissān` ‘Lakestān’; `lořissān` ‘Lorestān’. Also occurs in seasonal names `zim(is)sān` ‘winter’ and `tāw(is)sān` ‘summer’.
+- **-dā(n)**: container nouns, e.g. `āyl` ‘child’ → `āyldā(n)` ‘womb’.
+- **-man**: possession of the base's item/quality, e.g. `döwla(t)` ‘richness’ → `döwlaman` ‘rich’.
+- **-sān**: similarity, e.g. `ʕarus` ‘bride’ → `ʕarusān` ‘doll’ (literally ‘bride-like’).
+- **-wāna, -wānik**: a limited set of accessory/jewellery nouns, related to a verbal base ‘bind/tie’: `kilik` ‘finger’ → `kilkawāna` ‘ring’; `mil` ‘neck’ → `milwānik` ‘necklace’.
+- **-ar, -ān** (the latter probably from Persian): agent/action nouns from Present stems; listed formations include `-kar` ‘doer’, `-dar` ‘giver’, `-xwar` ‘eater’, `-gīrān` ‘taking’, `-banān` ‘application/blockage’. They commonly feed further suffixation or compounding.
+- **-ānī**: nouns from nouns, e.g. `lif` ‘joined/couple’ → `lifānī` ‘twin’.
+- **-(y)atī**: only a small number of noun formations, e.g. `āzīyatī` ‘mourning’.
+- **-āna**: nouns and adjective-adverbs, e.g. `čaq` ‘snap’ → `čaqāna` ‘finger snapping’.
+- **-akī**: adjectives/adverbs from nouns, adjectives or adverbs, e.g. `šöw` ‘night’ → `šöwakī` ‘at night’.
+- Other forms such as **-ā, -īya, -an** occur in occasional borrowings and are described as unproductive in Harsini.
+
+### 5. Prefixation
+
+Prefixation is less widespread than suffixation; fewer prefixes participate in lexical derivation. Derived words generally remain in the same lexical class as their base.
+
+- **hām-**: shared possession of a quality, usually with nominal bases: `sā` ‘shadow’ → `hāmsā` ‘neighbour’ (literally one sharing the same shadow); `zāmā` ‘groom’ → `hāmzāmā` ‘brother-in-law’; `böwī` ‘bride’ → `hāmböwī` ‘sister-in-law’. A Persian-like variant `ham-` occurs in lexical items such as `hamsāda/hamsāya`.
+- **nā-**: negative/opposite meaning, forming privative adjectives: `xwaš` ‘good/happy’ → `nāxwaš` ‘sick’; `řāhat` ‘comfortable/calm’ → `nāřāhat` ‘uncomfortable/upset’.
+- **lā-**: Arabic-origin, found in occasional highly lexicalized loans, e.g. `aqaɫ` ‘least’ → `lāaqaɫ` ‘at least’.
+- **bī-** ‘without’ and **bā-** ‘with’ attach to nominal bases in formations that resemble prepositional phrases: `bīkār` ‘unemployed’, `bīčāra` ‘hopeless/miserable’, `bāxavar` ‘informed/aware’, `bāhuš` ‘intelligent’. Belelli explicitly notes that these may alternatively be analyzed as copulative compounds (§4.2.1); do not force a single analysis.
+
+### 6. Editorial safeguards and evidence limits
+
+- This description is of Harsini, not a universal Laki derivational inventory. Do not generalize to Kuhdashti, Kakavandi, Češin or other varieties without independent evidence.
+- Productivity is uneven. Mark highly productive, limited, almost unproductive, occasional and lexicalized patterns separately; do not treat every listed suffix as equally active.
+- Keep homographic/phonologically similar endings distinct by function and lexical evidence. In particular, do not infer derivation merely from a word-final string.
+- Preserve the author's transcription and segmentation in the evidence layer. Avasin orthographic forms must be separately labelled as editorial adaptations, not as the source's orthography.
+- Examples such as `mašey` and `taɫāʔī` must be preserved as printed; do not regularize them into a predicted suffix form.
+- This is a source audit, not finished learner-facing Laki prose. Appendix index 385 (“Derivation”) is an index item, not confirmation of canonical Course 2 lesson numbering.
+
+### Disposition
+
+**Source-backed Harsini derivation audit completed.** The next source subsection is §4.2 Reduplication (printed pp.218–220), followed by §4.3 Compounding (pp.220–226).
