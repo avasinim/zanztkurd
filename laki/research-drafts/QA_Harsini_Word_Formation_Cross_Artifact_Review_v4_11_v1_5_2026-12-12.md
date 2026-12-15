@@ -59,7 +59,7 @@ The independent source audits for Belelli (2021) §§4.1–4.3 and the cross-sec
 
 ### Confirmed hold items
 1. **-dā(n): narrow the rule.** The source audit records the example āyl → āyldā(n) ‘womb’ as a container noun. One lexicalized example does not by itself establish a broadly productive “container/place noun” suffix. Keep the example but narrow the generalization unless another independent source example is verified.
-2. **döwɫaman / döwlaman: source-internal variation confirmed in searchable text.** Belelli uses `döwɫaman` on p.214 and in the lexicon, but `döwlaman` on p.217. The current V1.5 glossary and V4.11 both use `döwɫaman`. This is not a lesson-versus-glossary mismatch; retain both source forms in the research record and defer any single-form learner policy to editorial review. The page images have not yet been visually inspected.
+2. **döwɫaman / döwlaman: source-internal variation visually confirmed.** Belelli uses `döwɫaman` on printed p.214 and in the lexicon, but `döwlaman` on printed p.216. The current V1.5 glossary and V4.11 use `döwɫaman`. This is not a lesson-versus-glossary mismatch; retain both source forms in research and defer any single-form learner policy to editorial review.
 3. **Version metadata: stale.** V4.11 declares alignment with glossary V1.4, while the retrieved current glossary is V1.5. Change the alignment label only after a complete diff and explicit synchronization.
 4. **Assessment gap for =ö.** The teacher bank/student copy do not directly test the analysis qāč + =ö + qwil or fit + =ö + fāmīl. The audit's recognition that =ö is a conjunction clitic should be reflected in an assessment item only through a coordinated update to both teacher and student copies, preserving the total point allocation.
 
@@ -71,7 +71,7 @@ The independent source audits for Belelli (2021) §§4.1–4.3 and the cross-sec
 - Do not infer productivity from lexicalized diminutive-looking forms or from a single suffix example.
 
 ### Disposition
-**HOLD — not approved for learner use, assessment administration, public release, merge or deployment.** The Chapter 4 research taxonomy is now reconciled, but the four items above remain open. Next action is a full V4.11–V1.5 glossary diff and synchronized lesson/assessment corrections; the `döwɫaman/döwlaman` evidence is now recorded as source-internal variation, with page-image inspection still outstanding.
+**HOLD — not approved for learner use, assessment administration, public release, merge or deployment.** The V4.11–V1.5 comparison and synchronized assessment corrections are recorded. The source page-image checks are complete; remaining gates are learner-facing Laki adaptation, explicit headword policy, and independent pedagogical review.
 
 
 ## 7. Controlled synchronization patch (2026-12-14)
@@ -80,12 +80,12 @@ Compared the morphology inventory tables and relevant example/analysis sections 
 
 Applied controlled corrections: (a) changed the lesson metadata to say it has been comparatively reviewed against V1.5 but is not fully synchronized; (b) narrowed the -dā(n) description in both lesson and glossary to the attested āyl → āyldā(n) example, explicitly not a general productivity claim; (c) revised Question 7 in both teacher and student assessment copies to distinguish qwitqwit, qwitöqāt and qāčöqwil and test the clitic =ö analysis directly. The original 12-question structure and 20-point total remain unchanged.
 
-Remaining gates: inspect the printed page images for source-internal döwɫaman/döwlaman variation; translate/adapt the editorial draft into learner-facing Laki without adding unattested forms; conduct independent pedagogical review. The draft remains HOLD and is not approved for learner use or publication.
+Remaining gates: translate/adapt the editorial draft into learner-facing Laki without adding unattested forms; set an explicit headword policy for the two image-confirmed source variants; conduct independent pedagogical review. The draft remains HOLD and is not approved for learner use or publication.
 
 
 ## 8. Clarification of the -dā(n) evidence boundary (2026-12-14)
 
-The searchable source text explicitly generalizes that `-dā(n)` forms container nouns from nouns (printed p.216), then illustrates the claim with `āyl → āyldā(n)` ‘womb’. Therefore the project wording must not erase the author's stated general analysis. The corrected lesson/glossary wording preserves both levels: (1) the author's functional analysis, and (2) the fact that the cited subsection provides one direct example, which by itself does not establish unrestricted productivity or a broad set of attested formations. This supersedes the earlier over-narrow wording in the controlled patch. The source page image has not been inspected.
+The printed p.216 image confirms that `-dā(n)` forms container nouns from nouns and gives `āyl → āyldā(n)` ‘womb’. The lesson/glossary preserve the author's general functional analysis while distinguishing it from the one directly illustrated example; that example alone does not establish unrestricted productivity. The printed-page image check is complete.
 
 
 ## 9. Printed-page image verification (2026-12-14)
