@@ -687,3 +687,16 @@ Three patterns are distinguished: (1) realizable/possible present or immediate-f
 The author says it is unclear whether Imperfective can replace Past Subjunctive in the counterfactual protasis; example (460) is ambiguous between a real past and counterfactual reading. Other conjunctional phrases: va šartī (ki) ‘on the condition that’ (461), ma(ga)r (ya ki) ‘unless’ (462), and arā na ‘if not, otherwise’ (463).
 
 Keep protasis/apodosis distinct, teach the three semantic patterns separately, and preserve the source's uncertainties. This is Harsini evidence only, not a general Laki rule or learner-facing prose. Appendix index 384 is not canonical Course 2 lesson numbering. Chapter 4 Word Formation follows: Derivation §4.1 p.213, Reduplication §4.2 p.218, Compounding §4.3 p.220.
+
+
+## 52. Source audit: Derivation (§4.1)
+
+Checked Belelli (2021), Chapter 4 §4.1, printed pp.213–218, using the searchable full text and official repository record. Evidence is Harsini-specific. The author notes that suffixation is more widespread than prefixation and that, although many suffixes occur, only a limited subset is productive.
+
+Major suffixes: -ī forms abstract/concrete nouns, activity nouns and highly productive relational/origin adjectives; -ī(n) forms material/colour adjectives; -in forms adjectives; -a forms concrete nouns and action nouns and can combine with -īn. Diminutive/hypocoristic/endearment forms include -aɫa, -üla, -ik/-ka, -ak, -ča, -čik/-čka and -jik, but many resulting lexemes are lexicalized and no longer have transparent diminutive meaning.
+
+Other suffixes include -gar/-čī (trade/agent), -(a)vān (almost unproductive profession nouns), -(i)ssān (place nouns), -dā(n) (container nouns), -man (possession), -sān (similarity), -wāna/-wānik (limited accessory terms), -ar/-ān (agent/action nouns from Present stems), -ānī (noun formation), -(y)atī (few nouns), -āna (nouns and adjective-adverbs), and -akī (adjectives/adverbs). Occasional borrowed suffixes -ā, -īya and -an are unproductive.
+
+Prefixation is less widespread: hām- expresses shared possession of a quality; nā- expresses negation/opposition; lā- occurs in occasional Arabic-origin lexicalized loans. bī- ‘without’ and bā- ‘with’ attach to nominal bases, but the author notes these may alternatively be analyzed as copulative compounds. Preserve this analytical ambiguity.
+
+Do not infer productivity from a single lexicalized word, do not merge homophonous endings by appearance alone, and preserve source forms (including mašey and taɫāʔī). This is Harsini evidence only; Avasin spellings are separate editorial adaptations. This remains a research audit, not learner-facing prose. Appendix index 385 does not settle canonical Course 2 lesson numbering. Next: §4.2 Reduplication, pp.218–220.
