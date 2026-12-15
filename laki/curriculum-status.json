@@ -1830,7 +1830,7 @@
       "status": "reviewed; editorial HOLD",
       "findings": [
         "Derivation, reduplication and compounding have distinct core diagnostics, but individual complex words may combine processes.",
-        "The verbal-origin elements -kar, -dar, -xwar, -gīrān and -banān appear in both derivational inventories and compound analyses; each occurrence needs source-level classification, without assuming one universal status.",
+        "The suffixes -kar, -dar, -xwar, -gīrān and -banān are listed in §4.1; particular complete words containing them may be analyzed as compounds in §4.3.2. Preserve these as compatible analytical levels, and classify each occurrence in context.",
         "The clitic =ö may link reduplicated elements or copulative compound constituents; its presence alone does not determine the word-formation class.",
         "Keep -a-, =a and =ö distinct; preserve ambiguity in bī-/bā- analyses."
       ],
@@ -1841,7 +1841,7 @@
       "lesson": "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
       "glossary": "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
       "status": "corrected source wording; learner-facing HOLD",
-      "finding": "§4.1 explicitly calls -ar and -ān suffixes forming agent/action nouns. The five forms -kar, -dar, -xwar, -gīrān and -banān are listed in the continuation of that discussion; the source does not explicitly call each of the five a suffix. In §4.3.2, particular whole-word compounds contain forms identified as agent nouns/action nouns.",
+      "finding": "§4.1 identifies -ar and -ān as suffixes forming agent/action nouns from Present stems, then continues the suffix inventory with -kar, -dar, -xwar, -gīrān and -banān, each printed with a leading hyphen and a gloss on p.217. These five are suffixes in the source inventory. In §4.3.2, particular complete lexemes containing them are analyzed as compounds or receive further suffixation; the two analytical levels are compatible.",
       "occurrences": [
         "-kar: fātakar; qwitqwitkara",
         "-dar: (māɫ)hāɫunīšāndara",
@@ -1849,11 +1849,12 @@
         "-gīrān: dasgīrānī",
         "-banān: xanabanān"
       ],
-      "nextGate": "Check each form against the source wording and printed pages; retain source labels agent noun/action noun and do not infer a mechanical -ar/-ān segmentation.",
-      "correction": "Previous claim that all five forms are explicitly suffixes in §4.1 is withdrawn.",
+      "nextGate": "Keep the suffix status of each form in §4.1 distinct from the compound analysis of the complete lexemes in §4.3.2; do not mechanically derive the five forms from -ar/-ān.",
+      "correction": "The earlier conservative claim that the source did not explicitly identify the five forms as suffixes is withdrawn; printed p.217 confirms the leading-hyphen suffix notation.",
       "printedPageImageVerification": {
-        "status": "complete for printed pages 220-225",
+        "status": "complete for printed pages 216-217 and 220-225",
         "findings": [
+          "pp.216-217: -ar and -ān form agent/action nouns from Present stems; p.217 continues the suffix inventory with -kar, -dar, -xwar, -gīrān and -banān, each written with a leading hyphen and glossed. The five are suffixes in §4.1.",
           "p.224: -a follows agent nouns to form concrete nouns; qwitqwitkara and (māɫ)hāɫunīšāndara.",
           "p.224: -ī is explicitly called a derivational suffix in dasgīrānī and nāmzadī.",
           "p.225: -a- is a compound marker/linker between descriptive compound elements, optional in the described formations.",
