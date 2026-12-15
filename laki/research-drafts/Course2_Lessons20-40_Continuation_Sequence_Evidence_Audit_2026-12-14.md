@@ -215,3 +215,60 @@ Subject and object complement clauses are either introduced by `ki` (or one of i
 ### Disposition
 
 **Source-backed research outline for complement clauses.** The next source-audit stage should separately inspect §3.14.2.2 Relative Clauses (pp.199–202) and §3.14.2.3 Adverbial Clauses (pp.202 onward); do not merge them into this complement-clause subsection.
+
+
+## Source audit: Relative Clauses (§3.14.2.2)
+
+**Primary source:** Sara Belelli (2021), *The Laki variety of Harsin: grammar, texts, lexicon*, §3.14.2.2, printed pp.199–202, examples (423)–(431). The source describes Harsini; findings below must not be generalized to all Laki varieties.
+
+### 1. Basic structure
+
+- Relative clauses are introduced by the complementizer `ki` or one of its reported variants, and follow their antecedent.
+- The antecedent may be repeated or cross-referenced inside the dependent clause by a personal pronoun or demonstrative.
+- Example (423): `a kwiř=a ki dī-t=e birā=m=a` — ‘that boy that you saw is my brother’ (Fattah 2000:710). The demonstrative antecedent is followed by `ki` and the relative clause.
+
+### 2. Restrictive / determinative relatives and the relative particle `=ī`
+
+- In a restrictive (determinative) relative, the head noun phrase may optionally carry the enclitic relative particle `=ī` before the complementizer.
+- Example (424): `nām qār-al=ī gi dir-in` — ‘into the caves that they have’ [4:126].
+- The particle is optional and is most often omitted. It is normally absent when the head is accompanied by a demonstrative adjective.
+- Example (425): `a āw qadīm=a gi istifāda kird-in=a vit-in=a angaɫ dir-ī` — ‘the old water that they used, they’ve said it has parasites’ [laki_conv_1, 10:22–10:26]. The demonstrative head is followed by the complementizer.
+- One recorded exception has both a demonstrative adjective and the relative marker (apparently replacing the demonstrative particle `=a`): example (426), `ma-řas-ī=a māɫ a žin=ī gi a dit-al=a dir-ī`, ‘(he) reaches the house of that woman who has those daughters’ [4:81].
+
+### 3. Form and ambiguity of `=ī`
+
+- The relative particle is reported as `=ī`, with allomorph `=y` before /a/ and /ā/, and is not realized after /ī/ (cross-reference §3.1.6.1; Fattah 2000:708).
+- It is formally indistinguishable from the indefinite marker `-ī` and the 3SG bound pronoun `=ī`. The source therefore treats some individual forms as ambiguous rather than assigning the relative analysis automatically.
+- Example (427): `va viɫāt-ī ki tö vazīr bu-y, a viɫāt=a jā mi nīya` — ‘in a country where you would be minister, that country is not my place’ (Fattah 2000:714). The source notes the literal structure and the possible relative-particle analysis of the indefinite-looking head.
+
+### 4. Non-restrictive relatives and prosody
+
+- Non-restrictive (appositive/descriptive) relatives provide supplementary information. Their antecedent is separated from the relative clause by a short pause and is never overtly marked by `=ī`.
+- Example (428): `dit sivom, ki dī xavar dir-ī ...` — ‘the third daughter, who is finally aware of where she is going, has a little kitten’ [2:44].
+- Thus the distinction is not only lexical: the source explicitly uses a short pause and absence of overt relative marking as diagnostics for non-restrictive relatives.
+
+### 5. Intermediate relatives / cleft constructions
+
+- A third, intermediate type occurs in cleft constructions built with a copula. These relatives provide essential information to the sentence while being described as non-restrictive.
+- The main verb may intervene between the head and the dependent relative.
+- Example (429): `ya har ava=sa ki mi dī-m=as=e` — ‘this is exactly the one I have seen’ [2:106].
+- Example (430): `zamīn=īš-ī has-ø ki masan hin söwzījāt=a` — ‘there is a field, too, which, for instance, is (planted with) vegetables’ [laki_conv_1, 9:51–9:55].
+
+### 6. Indefinite relative clauses
+
+- Indefinite relatives may be introduced by `har ke/har kī` ‘whoever’, `har čī` ‘whatever/whichever’, `har kām` ‘each one’, `har je` ‘wherever’, or by a noun accompanied by the indefinite `har`.
+- These expressions can in principle be followed by the complementizer, but it is most often omitted.
+- Example (431): `har_kī ma-nīš-ī farār=a ma-k-e` — ‘whoever sits down runs away’ [4:109].
+
+### 7. Verb mood and evidence limits
+
+- The dependent verb is Indicative when the relative clause expresses a matter of fact; Subjunctive is preferred when contingency or doubt is present.
+- These are source-described tendencies for Harsini, not universal rules for all Laki varieties.
+- Do not teach `=ī` as obligatory: the source calls it optional and reports frequent omission.
+- Do not conflate `=ī` with the indefinite suffix or 3SG bound pronoun simply because the forms are homophonous; analyze each occurrence in context.
+- Preserve the source's distinction among restrictive, non-restrictive, cleft/intermediate and indefinite relatives. Prosodic pause is part of the evidence for the non-restrictive type.
+- Keep source transcription, gloss, translation and any later Avasin-script educational rendering in separate fields. This is a research audit, not finished learner-facing Laki prose.
+
+### Disposition
+
+**Source-backed Harsini relative-clause audit completed.** Appendix index 382 (“Relative Clauses”) remains an index label; it does not by itself settle canonical course lesson numbering. The next source section is §3.14.2.3 Adverbial Clauses (printed pp.202–208).
