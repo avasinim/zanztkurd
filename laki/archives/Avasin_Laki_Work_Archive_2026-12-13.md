@@ -676,3 +676,14 @@ Temporal clauses: bare ki can mark concomitance after a nominal element; tā mea
 Purpose clauses use ki or tā; the finite dependent verb is described as always Subjunctive (444–445). Some examples seem to involve the Infinitive (446–448), but the author's wording is cautious; preserve this distinction. Consequence clauses use ki, va jürī (ki) ‘in a way that’, or parataxis (449). Cause clauses use ki, more frequently čü(n) (ki), ařā (ya ki), and bi xātir (ya ki) (450–452). The few concessive clauses use har čī ‘whatever/however much’; a complementizer is optional but absent from all attested examples (453). Although comparison is listed as a possible semantic relation, the author explicitly states that no adverbial clauses of comparison are attested in the available Harsini material.
 
 Do not invent comparative constructions; do not make optional complementizers obligatory; distinguish purpose Subjunctive from Infinitive constructions; keep conditional clauses separate. Appendix index 383 is not canonical lesson numbering. This remains a research audit, not learner-facing Laki prose.
+
+
+## 51. Source audit: Conditional Clauses (§3.14.2.4)
+
+Checked Belelli (2021), §3.14.2.4, printed pp.208–211, examples (454)–(463), against the full searchable text and official repository record. Evidence is Harsini-specific. The most frequent conditional conjunction is a(ga)r ‘if’. Verb selection depends on the semantics of the condition.
+
+Three patterns are distinguished: (1) realizable/possible present or immediate-future condition: protasis normally Present Subjunctive, apodosis Present Indicative (future or habitual) or Imperative (454–455); Present Indicative in the protasis is rare but apparently possible (456). (2) In a future context where the realizable condition is ideally prior to the apodosis, the protasis may use Preterite or Pluperfect, functioning in effect as Past Subjunctive (457–458). (3) Past counterfactual: protasis Past Subjunctive, apodosis Imperfective (459).
+
+The author says it is unclear whether Imperfective can replace Past Subjunctive in the counterfactual protasis; example (460) is ambiguous between a real past and counterfactual reading. Other conjunctional phrases: va šartī (ki) ‘on the condition that’ (461), ma(ga)r (ya ki) ‘unless’ (462), and arā na ‘if not, otherwise’ (463).
+
+Keep protasis/apodosis distinct, teach the three semantic patterns separately, and preserve the source's uncertainties. This is Harsini evidence only, not a general Laki rule or learner-facing prose. Appendix index 384 is not canonical Course 2 lesson numbering. Chapter 4 Word Formation follows: Derivation §4.1 p.213, Reduplication §4.2 p.218, Compounding §4.3 p.220.
