@@ -3125,5 +3125,16 @@
     ],
     "next": "Build a paragraph/question-indexed concordance and verify grammatical claims against dialect-scoped primary sources; locate original interview audio only if lawfully accessible.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course1LakiInterviewQuestionIndexedConcordance": {
+    "artifact": "laki/research-drafts/Course1_Laki_Interview_QuestionIndexed_TextConcordance_v1_0_2026-12-15.md",
+    "status": "pilot-written-text-concordance; not-audio-verified; not-learner-lesson",
+    "source": "Fampolitic, “لەکی پەل گەورا ئەژ زوان کوردی”, 2026-07-18, https://www.fampolitic.com/home/detail/2140",
+    "sourceCopy": "Library item Pasted text(9).txt; duplicate article extraction treated as one witness",
+    "locators": "BIO, Q1–Q9, CLOSE",
+    "registerSize": 28,
+    "policy": "Verbatim source strings; topic tags only; no IPA, no validated dictionary senses, no final morphological segmentation, no dialect assignment from biography alone",
+    "next": "Qualified Laki-reader review; paragraph-level token concordance; verify book structure and typological claims against primary dialect-scoped sources",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
