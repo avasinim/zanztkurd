@@ -773,3 +773,12 @@ A cross-check of the QA note and evidence audit found that historical first-pass
 ## 64. Opening-unit learner-text adaptation map (2026-12-14)
 
 Created `laki/research-drafts/Laki_Learner_Text_Adaptation_Map_Word_Formation_v1_0_2026-12-14.md`. This is a controlled editorial bridge for the opening of the Harsini word-formation lesson, not a learner-facing translation. It maps the core concepts (Derivation, Reduplication, Compounding), supplies only source-audited Harsini illustrations, and distinguishes affixes, the `-a-` linker, and clitics `=a` / `=ö`. It also provides a four-unit paragraph adaptation plan, a terminology register, Avasin orthography/evidence safeguards, and an acceptance checklist. No Laki technical equivalents or sentences were invented: all learner-facing Laki wording remains marked TO VERIFY. The three active project gates remain: actual Laki learner prose with review, explicit editorial headword policy for `döwɫaman/döwlaman`, and independent pedagogical review. No live lesson registration, publication, merge or deployment.
+
+
+## 63. Harsini word-formation learner adaptation map — 2026-12-14
+
+Created `laki/research-drafts/Harsini_Word_Formation_Learner_Adaptation_Map_v1_0_2026-12-14.md` and registered it in `laki/curriculum-status.json`.
+
+The map divides the Sorani V4.11 draft into its introduction, derivation, reduplication, compounding, the -a- / =a distinction, and summary/assessment. For each unit it records source-supported content, the adaptation work required, and risks that must not be introduced into Laki learner prose. It preserves Harsini as the evidence variety, separates source transcription/segmentation/gloss/translation/analysis, and keeps -a, -a-, =a and =ö distinct. It also retains the source-confirmed variants döwɫaman (p.214 and lexicon) and döwlaman (p.216) pending an explicit editorial headword decision.
+
+**Disposition: HOLD.** This is an editorial adaptation map, not a Laki lesson or linguistic approval. No Laki examples, paradigms or terminology were invented. Next gate: review terminology and produce only a small, source-bounded learner-facing Laki sample for independent linguistic/editorial review.
