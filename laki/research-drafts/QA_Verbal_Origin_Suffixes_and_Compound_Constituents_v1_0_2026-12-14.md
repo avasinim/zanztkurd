@@ -97,3 +97,8 @@ Inspected the actual page images for printed pp.213–219. Corrections/additions
 - p.215 confirms `qāɫī → qāɫīča` with emphatic lateral `ɫ`, not plain `l`.
 - p.219 confirms the base is `dūr` ‘far’ → `düredür` ‘afar, far away’; the source is uncertain whether the medial `-e-` is Persian ezāfe `=e` or an occasional variant of `-a-`. `kišmiš (?)` is also printed with an uncertainty marker and must not be presented as certain evidence.
 The assessment teacher key now identifies `dūr` as the base for Q11's `düredür` example. This image audit does not make the draft learner-ready; HOLD remains.
+
+
+## 13. Final p.225 descriptive-compound transcription/gloss correction
+
+Direct image review of printed p.225 confirms: `kala` ‘head’ + `šer` ‘lion’ → `kalašer` ‘rooster [lit. lion-head]’, with plain `l`, not emphatic `ɫ`; `dasabirā` is glossed ‘half-brother, best friend’, not ‘half-brother/sister’; and `pīražin` contains the compound linker analyzed as `pīr + -a- + žin`, while the source's surface spelling remains `pīražin` without segmentation hyphens. Lesson and glossary corrected accordingly. Preserve source spelling separately from morphological segmentation.
