@@ -78,3 +78,5 @@ Belelli's paradigms in §§3.13.6–3.13.7 confirm the distribution:
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.13.5, pp.159–162; §§3.13.6–3.13.7 for paradigmatic confirmation. DOI: 10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Cited by Belelli for selected suffix allomorphs and examples; not independently rechecked in this audit.
 - Official open-access PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
