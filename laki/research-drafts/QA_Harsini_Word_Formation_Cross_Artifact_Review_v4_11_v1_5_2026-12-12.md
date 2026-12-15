@@ -111,3 +111,10 @@ Occurrence-level distinctions recorded:
 - `-banān`: suffix inventory and `xanabanān` compound; retain source gloss/uncertainty.
 
 The V4.11 lesson table and V1.5 glossary have been corrected to represent both analytical levels. This is a source-faithfulness correction, not learner-facing approval. HOLD remains.
+
+
+## 8. Correction after direct review of Belelli §4.1 (pp.216–217) and §4.3.2 (pp.223–225)
+
+The prior wording that all five forms `-kar`, `-dar`, `-xwar`, `-gīrān`, `-banān` are explicitly suffixes in §4.1 is withdrawn. The source explicitly identifies `-ar` and `-ān` as suffixes forming agent/action nouns from Present stems; it then lists the five forms as resulting agent/action-related items. In §4.3.2, the source explicitly calls `-xwar` and `-kar` agent nouns and `-banān` an action noun in whole-word compound examples. `-dar` and `-gīrān` likewise occur in compound decompositions, with the source's labels and further suffixes preserved.
+
+The lesson/glossary should therefore not call the five forms “suffixes” as an established fact. Use “agent/action-related forms listed in the continuation of §4.1” and retain their exact §4.3.2 roles. This is a source-faithfulness correction; HOLD remains.
