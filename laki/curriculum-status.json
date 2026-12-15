@@ -1472,6 +1472,17 @@
     "lessons20to34": "Recorded as a continuity index; individual status/source locators preserved in the audit; not recovered as full lesson texts.",
     "lessons35to40": "Past Subjunctive; Present Perfect; Pluperfect; Infinitive and Past Participle; verbal-system summary; Coordination. All require source-by-source verification.",
     "lessons73to77": "Earlier record's verbal topics; relationship to 35-39 unresolved; line-by-line verification required.",
-    "decision": "Preserve both 2026-11-28 and 2026-12-06 sequences; no automatic renumbering, merging, approval or Lesson 41 continuation."
+    "decision": "Preserve both 2026-11-28 and 2026-12-06 sequences; no automatic renumbering, merging, approval or Lesson 41 continuation.",
+    "sourceAuditLessons35to39": {
+      "source": "Belelli 2021, Chapter 3, §§3.13.7.3–3.13.10, printed pp.172–178",
+      "inspected": "Full searchable book text",
+      "lesson35": "Past Subjunctive template and five-verb paradigm are attributed to Fattah 2000:389; only one cited example; Belelli explicitly calls the information provisional because further examples are lacking.",
+      "lesson36": "Perfect (Present Perfect): Past stem + personal endings + 3SG Present clitic copula; 3SG /ī/ is not analyzed; final /s/ appears with further suffixation.",
+      "lesson37": "Pluperfect: Past stem + conjugated Past clitic copula; temporal anteriority to a past reference point; conditional/modal readings may translate as Past Subjunctive.",
+      "lesson38": "Infinitive Past stem + -(i)n; Past Participle suffix distribution attributed to Fattah 2000:385ff.; few Harsini attestations.",
+      "lesson39": "Summary of verbal system using firutin; synopsis, not independent evidence.",
+      "limitations": "Searchable text inspected, but all glyphs in paradigms pp.173–176 have not been independently image-checked; exact table-cell transcription remains open.",
+      "decision": "Keep all lessons as source-audited drafts, not fully verified learner-facing content. Harsini-specific only; no generalization to all Laki."
+    }
   }
 }
