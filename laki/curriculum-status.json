@@ -2549,5 +2549,45 @@
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2ProgressivePeriphrasisAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Progressive_Periphrasis_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §3.13.12, pp.189–190; Fattah (2000:505) cited secondarily",
+    "itemCount": 12,
+    "itemCodes": [
+      "PG01",
+      "PG02",
+      "PG03",
+      "PG04",
+      "PG05",
+      "PG06",
+      "PG07",
+      "PG08",
+      "PG09",
+      "PG10",
+      "PG11",
+      "PG12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "Imperfect has progressive, durative, repetitive and habitual past functions; English Past Progressive is approximate",
+      "preserve uncertainty of -ā- and IMPF? in example (346)",
+      "Present progressive = Present Indicative auxiliary + finite Present Indicative main verb",
+      "Past progressive = Preterite auxiliary + finite Imperfect main verb",
+      "source reports progressive periphrasis does not permit negation; do not invent negative forms",
+      "har iterative/continuative construction is distinct from progressive periphrasis",
+      "imminent want + Subjunctive is distinct from ordinary volitional want",
+      "āwirdin/girtin serialization is tentative and not a productive rule",
+      "Fattah examples (385) and (386) are secondary-source citations",
+      "no invented forms, paradigms or examples"
+    ],
+    "remainingGates": [
+      "verify examples (346), (383)–(389) against printed-page images pp.189–190",
+      "inspect separate corpus transcription/audio and verify tokens",
+      "independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
