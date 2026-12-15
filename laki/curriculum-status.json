@@ -1792,7 +1792,8 @@
       "Created a controlled opening-unit adaptation map for the word-formation lesson. It separates the three processes, gives source-grounded Harsini examples, specifies linker/clitic distinctions, and records all Laki learner-facing terminology as TO VERIFY rather than inventing equivalents. This is an editorial bridge, not a Laki translation.",
       "Separated two previously conflated source contexts: p.216 döwla(t) → döwlaman under -man; p.214 döwɫaman → döwɫamanī under -ī. The latter is not a second -man output.",
       "Corrected the §4.1 agent/action suffix inventory after printed pp.216–217 image review: -kar, -dar, -xwar, -gīrān and -banān are listed as suffixes with leading hyphens; their occurrence inside whole compounds in §4.3.2 is a separate analytical level.",
-      "Corrected the Sorani rendering of Fattah-cited -(a)vān from an ambiguous ‘approximate/low-productivity’ phrase to ‘almost unproductive’, matching Belelli p.216; preserved attribution to Fattah (2000:814)."
+      "Corrected the Sorani rendering of Fattah-cited -(a)vān from an ambiguous ‘approximate/low-productivity’ phrase to ‘almost unproductive’, matching Belelli p.216; preserved attribution to Fattah (2000:814).",
+      "Printed p.225 row-by-row audit: removed unsupported -a- segmentation from māŋašöw and pīražin; revised lesson quiz to test the general linker function; corrected kwiř pādišā gloss to prince/king's son."
     ],
     "currentGate": "Opening-unit adaptation map is prepared. The first actual learner-facing Laki sentences still require verified target-variety wording and linguistic/editorial review; also pending: explicit headword policy for döwɫaman/döwlaman and independent pedagogical review.",
     "adaptationMap": "laki/research-drafts/Laki_Learner_Text_Adaptation_Map_Word_Formation_v1_0_2026-12-14.md",
@@ -1817,6 +1818,13 @@
       "sourceWording": "almost unproductive",
       "sourcePage": "printed p.216",
       "attribution": "Fattah (2000:814), as cited by Belelli; examples gā → gāvān and bāq → bāqavān are not independently Harsini-corpus attestations."
+    },
+    "p225CompoundLinkerCorrection": {
+      "status": "corrected in lesson, glossary, adaptation map and cross-artifact QA",
+      "finding": "The printed p.225 examples are māŋ + šöw → māŋašöw and pīr + žin → pīražin. The source's general paragraph says descriptive compounds may use -a- or not, but it does not explicitly segment -a- in either individual example.",
+      "correction": "Remove explicit -a- segmentation from these two examples; preserve source surface forms and constituent glosses. Teach the general function of -a- without claiming either form is an explicitly segmented example.",
+      "relatedGlossCorrection": "kwiř pādišā = prince, king's son; Sorani gloss corrected to شاژادە؛ کوڕی پاشا.",
+      "otherSourceGlosses": "šöso includes ‘tomorrow’; xitīmitī retains source gloss ‘tickle'."
     }
   },
   "learnerFacingAdaptation": {
