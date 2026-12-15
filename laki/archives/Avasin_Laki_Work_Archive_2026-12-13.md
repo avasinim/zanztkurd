@@ -815,3 +815,10 @@ Occurrence record:
 - -banān: suffix discussion; xanabanān; preserve the source's uncertain/limited gloss.
 
 The V4.11 lesson and V1.5 glossary were corrected to show both levels explicitly. The standalone audit and cross-artifact QA record the same finding; manifest and adaptation map point to the audit. No learner-facing Laki prose or new Laki forms were produced. **HOLD remains active.**
+
+
+## 67. Correction: suffix labels for -kar/-dar/-xwar/-gīrān/-banān — 2026-12-14
+
+Direct review of Belelli (2021), §4.1, printed pp.216–217, requires a correction to Archive section 66 and the earlier standalone QA. The source explicitly identifies **-ar and -ān** as suffixes forming agent/action nouns from Present stems. It then lists -kar ‘doer’, -dar ‘giver’, -xwar ‘eater’, -gīrān ‘taking’ and -banān ‘application, blockage’ in the continuation of that discussion, without explicitly calling each of those five a suffix. In §4.3.2, printed pp.223–225, specific whole-word compounds contain forms identified as agent nouns/action nouns.
+
+The previous blanket statement “the five forms are suffixes in §4.1” is withdrawn. The corrected description is “agent/action-related forms listed after the -ar/-ān suffix discussion”; classify each whole compound using the source's own wording. The lesson, glossary, standalone audit, cross-artifact QA, adaptation map and manifest were updated accordingly. HOLD remains active.
