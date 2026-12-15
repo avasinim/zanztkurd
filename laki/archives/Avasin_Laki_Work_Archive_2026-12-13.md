@@ -887,3 +887,8 @@ The printed p.219 image reads `dür` ‘far’ → `düredür` ‘afar, far away
 ## 80. Superseding p.215 lateral correction — 2026-12-14
 
 The printed p.215 image reads `qālī` ‘carpet’ → `qālīča` ‘small carpet, rug’ with plain `l`, not `ɫ`. Lesson and glossary corrected. This supersedes section 72's earlier `qāɫī` reading. Keep distinct from emphatic-l forms `gwiɫ` (p.222) and `kaɫašer` (p.225).
+
+
+## 81. p.219 kišmiš uncertainty preserved — 2026-12-14
+
+The printed source gives `kišmiš` ‘raisin’ followed by `(?)`. Lesson and glossary now preserve the gloss and uncertainty; no segmentation or certain reduplication classification is assigned.
