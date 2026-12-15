@@ -1790,7 +1790,8 @@
       "Added item-specific 3-point marking criteria for short-answer Questions 9–12 in the teacher bank only; student copy unchanged; total remains 20 points. This supports consistent marking but is not independent pedagogical validation.",
       "Reconciled historical first-pass QA statements: -dā(n) general analysis restored and evidence count qualified; V1.5 metadata updated; =ö directly assessed in matching teacher/student Question 7; source spelling variants image-confirmed on pp.214 and 216. These are no longer open verification issues.",
       "Created a controlled opening-unit adaptation map for the word-formation lesson. It separates the three processes, gives source-grounded Harsini examples, specifies linker/clitic distinctions, and records all Laki learner-facing terminology as TO VERIFY rather than inventing equivalents. This is an editorial bridge, not a Laki translation.",
-      "Separated two previously conflated source contexts: p.216 döwla(t) → döwlaman under -man; p.214 döwɫaman → döwɫamanī under -ī. The latter is not a second -man output."
+      "Separated two previously conflated source contexts: p.216 döwla(t) → döwlaman under -man; p.214 döwɫaman → döwɫamanī under -ī. The latter is not a second -man output.",
+      "Corrected the §4.1 agent/action suffix inventory after printed pp.216–217 image review: -kar, -dar, -xwar, -gīrān and -banān are listed as suffixes with leading hyphens; their occurrence inside whole compounds in §4.3.2 is a separate analytical level."
     ],
     "currentGate": "Opening-unit adaptation map is prepared. The first actual learner-facing Laki sentences still require verified target-variety wording and linguistic/editorial review; also pending: explicit headword policy for döwɫaman/döwlaman and independent pedagogical review.",
     "adaptationMap": "laki/research-drafts/Laki_Learner_Text_Adaptation_Map_Word_Formation_v1_0_2026-12-14.md",
@@ -1801,6 +1802,13 @@
       "glossary": "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
       "qa": "laki/research-drafts/QA_Harsini_Word_Formation_Cross_Artifact_Review_v4_11_v1_5_2026-12-12.md",
       "remainingEditorialDecision": "Choose a learner-facing headword only after considering both distinct source contexts; no source normalization is authorized."
+    },
+    "suffixInventoryVerification": {
+      "status": "corrected after printed-page image inspection",
+      "sourcePages": "Belelli 2021, printed pp.216-217",
+      "finding": "p.216 identifies -ar and -ān as suffixes forming agent/action nouns from Present stems; p.217 visibly lists -kar, -dar, -xwar, -gīrān and -banān with leading hyphens and glosses in the suffix inventory. All five are suffixes in §4.1.",
+      "distinction": "Suffix status in §4.1 is compatible with their occurrence as constituents of complete compounds in §4.3.2, and with further suffixation of some whole forms.",
+      "correction": "Withdraw the previous overly conservative claim that the source did not explicitly identify the five as suffixes. Do not mechanically derive them from -ar/-ān."
     }
   },
   "learnerFacingAdaptation": {
