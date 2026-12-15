@@ -167,3 +167,8 @@ Direct source-text verification of p.222 confirms `tafrī(h)` ‘amusement, leis
 ## 18. Superseding source-image correction for p.222 and p.225 lateral symbols
 
 The prior image-audit notes in sections 13–14 that treated `kalašer` or `gwil` as plain-`l` forms are superseded. The actual p.222 image reads `(gwiɫ)` ‘flower’; p.225 reads `kaɫašer` ‘rooster’, while the cited base is `kala` ‘head’. The lesson/glossary now preserve `gwiɫ` and the morphophonological surface contrast `kala + šer → kaɫašer`. This correction supersedes the earlier plain-l claims; the printed-page coverage remains complete.
+
+
+## 19. Superseding p.219 source reading: dür
+
+The printed p.219 image is decisive: it reads `dür` ‘far’ → `düredür`, not `dūr`. Earlier notes in section 12 and the assessment key using `dūr` are superseded. Lesson, glossary, and teacher key now use `dür`; the uncertainty over the medial `-e-` is preserved. Student copy wording remains unchanged.
