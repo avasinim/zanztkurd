@@ -227,3 +227,10 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Chap
 ## 9. Printed p.225 linker segmentation correction
 
 Do not treat `māŋašöw` or `pīražin` as explicitly segmented examples of `-a-`. The source's general statement allows descriptive compounds to occur with or without compound marker `-a-`, but the individual printed examples are `māŋ + šöw → māŋašöw` and `pīr + žin → pīražin`, with no explicit morpheme segmentation. Keep the surface forms and constituent glosses separate from any proposed internal analysis. The learner-facing lesson quiz must ask about the general function of `-a-`, not presuppose it in either form. Also correct `kwiř pādišā` to ‘prince, king’s son’ / `شاژادە؛ کوڕی پاشا`.
+
+
+### 7.20. یەکخستنی تێبینیی کۆن لەسەر پاشگرەکانی verbal-origin — 2026-12-15
+
+ئەم بەشە تێبینیی کۆنی §7.2 خاڵی 1 و §7.4 خاڵی سێیەم، هەروەها ڕوونکردنەوەی پێشووی §7.5، ڕاست دەکاتەوە و جێیان دەگرێتەوە. وێنەی چاپکراوی §4.1، لاپەڕەکانی 216–217، `-kar`، `-dar`، `-xwar`، `-gīrān` و `-banān` بە ڕوونی وەک پاشگر لە لیستی suffix ـەکاندا دەهێنێت؛ بۆیە نابێت لە دەقی فێرخوازدا پاشگر بوونیان ڕەت بکرێتەوە. لە هەمان کاتدا، §4.3.2 لە ئاستی وشەی تەواودا هەندێک لە وشەکانی تێکەڵ بەو فۆرمانە وەک dependent compound شیکاری دەکات. ئەم دوو ئاستە هاوتەریبن، نەک دژبەیەک.
+
+لە گواستنەوەی فێرخوازدا پاشگر بوونی فۆرمەکان لە ئاستی مۆرفیمی و پۆلی وشەی تەواو لە ئاستی compound جیا بکرێنەوە؛ نموونەی تاک بە یاسای بەرهەمداری گشتی ناگۆڕدرێت. QAی ورد لە QA_Verbal_Origin_Suffixes_and_Compound_Constituents_v1_0_2026-12-14.md و تۆماری نوێی QAی cross-artifact بەڵگەکەیان هەڵگرتووە. HOLD هەر بەردەوامە.
