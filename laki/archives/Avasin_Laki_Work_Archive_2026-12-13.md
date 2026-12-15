@@ -1643,3 +1643,16 @@ The causative section is qualified: the `-in-` Present / `-ān-` Past formation 
 Created teacher-only audit `laki/research-drafts/Course2_Belelli_Harsini_VerbalStems_Causatives_Passives_SourceAudit_2026-12-15.md` and registered manifest key `course2BelelliHarsiniVerbalStemsCausativesPassivesAudit`. Harsini-specific, source romanization and asterisk qualifications preserved. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to main, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 199. Belelli (2021) — Harsini complex verbs source audit — 2026-12-15
+
+Completed a primary-source page-level audit of §3.13.2–§3.13.2.2 (printed pp.152–157) in Sara Belelli, *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703.
+
+The audit separates two structures: (1) nominal component + light verb, where the component may be a noun, adjective, adverb or prepositional phrase and carries most lexical meaning; and (2) simple verb + postverbal verbal particle, where the particle contributes spatial/manner nuance. It records common light verbs and their Harsini patterns, including `kird-/ka-`, `bī-/bu-`, `āwird-/ār-`, `hāt-/ā(y)-`, `kat-`, `dā-/de-`, `girt-/gir-`, `xword-/xwa-`, `dāšt-/dir-`, `čī-/č-`, `nyā-/n-`, `dī-/bīn-`, `kišyā-/kīš-` and `āyšt-/āž-`.
+
+Postverbal particles recorded include `=ör`, `=(e)r`, `=(i)rā/=(a)rā`, `=ā` and the single-attested `=ow`. The audit keeps outward-motion `=(e)r` distinct from `=(a)r` ‘hit/strike’ and from Fattah's reported preverb `dir`, which Belelli says is not supported by additional primary data. Fattah-derived examples are explicitly separated from primary narrative-text attestations. Modal `bi-` may be omitted with complex verbs.
+
+Created teacher-only audit `laki/research-drafts/Course2_Belelli_Harsini_ComplexVerbs_SourceAudit_2026-12-15.md` and registered manifest key `course2BelelliHarsiniComplexVerbsAudit`. Harsini-specific, source romanization and evidence provenance preserved. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No main-branch or production changes, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
