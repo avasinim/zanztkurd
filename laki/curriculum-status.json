@@ -2282,5 +2282,43 @@
       "convert blueprint into student assessment only after lesson stabilization",
       "resolve Course 2 canonical sequence"
     ]
+  },
+  "course2AdverbsDiscourseParticlesAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Adverbs_DiscourseParticles_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3, §§3.9–3.10.1, pp.126–130",
+    "itemCount": 12,
+    "itemCodes": [
+      "ADV01",
+      "ADV02",
+      "ADV03",
+      "ADV04",
+      "ADV05",
+      "ADV06",
+      "ADV07",
+      "ADV08",
+      "ADV09",
+      "ADV10",
+      "ADV11",
+      "ADV12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "adverb class treated as open and overlapping",
+      "distinguish adjective-adverbs from adverb-nouns",
+      "preserve contextual functions of har and dī",
+      "separate corpus-located forms from secondary/elicitation evidence",
+      "preserve conditioned allomorphy of =īš",
+      "tentative yöwš/öwš analysis remains tentative",
+      "distinguish Persian (h)am from =īš",
+      "no invented Laki examples"
+    ],
+    "remainingGates": [
+      "verify cited examples against page images",
+      "independent linguistic/teacher review",
+      "inspect relevant corpus audio where available",
+      "complete Laki learner-facing lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
