@@ -95,3 +95,19 @@ Inspected the actual PDF page images, not only searchable OCR. Printed p.214 vis
 ## 10. Item-level marking rubric review (2026-12-14)
 
 Reviewed the teacher key and student copy together. The 12-item / 20-point structure remains intact, and the student wording for Questions 1–12 matches the teacher bank's question wording in the retrieved copies. A pedagogical weakness remained in the teacher bank: Questions 9–12 each carry three points, but the prior generic short-answer rubric did not operationalize partial credit per item. Added an item-specific 3-point guide to the teacher bank only: Q9 scores the lexical base and shared-possession analysis; Q10 scores the Harsin/Harsini evidence boundary and limits on generalization; Q11 scores two defensible uncertainty examples plus explanation; Q12 scores corpus-vs-secondary-source provenance. The student copy is unchanged and no answers are exposed. Alternative Q11 examples may receive credit only when the learner identifies the actual source uncertainty. This improves marking consistency but does not constitute a pilot or formal pedagogical approval. Status remains HOLD pending learner-facing Laki adaptation, editorial headword policy, and independent teacher/learner review.
+
+
+## 7. Verbal-origin suffixes versus compound constituents (2026-12-14)
+
+A dedicated source-level audit was added at `laki/research-drafts/QA_Verbal_Origin_Suffixes_and_Compound_Constituents_v1_0_2026-12-14.md`.
+
+Correction/clarification: Belelli §4.1 includes `-kar`, `-dar`, `-xwar`, `-gīrān` and `-banān` in the agent/action-forming suffix discussion. §4.3 also analyzes particular whole-word formations containing these forms as dependent determinative compounds. These are compatible levels of description: suffix status in the derivational inventory does not prevent a particular word from being a compound. Do not label the forms as “only compound constituents” or, conversely, classify every whole word containing them as derivation only.
+
+Occurrence-level distinctions recorded:
+- `-kar`: suffix inventory; `fātakar` compound; `qwitqwitkara` combines echoic base, `-kar`, and further `-a`.
+- `-dar`: suffix inventory; occurs in multi-constituent `(māɫ)hāɫunīšāndara`.
+- `-xwar`: suffix inventory; `šīrxwar` compound.
+- `-gīrān`: suffix inventory; `dasgīrānī` compound plus outer `-ī`.
+- `-banān`: suffix inventory and `xanabanān` compound; retain source gloss/uncertainty.
+
+The V4.11 lesson table and V1.5 glossary have been corrected to represent both analytical levels. This is a source-faithfulness correction, not learner-facing approval. HOLD remains.
