@@ -1424,3 +1424,10 @@ Created `laki/research-drafts/Course1_Laki_Interview_QuestionIndexed_TextConcord
 Refined the pilot concordance by adding public rendered-page line locators for all 31 candidate source forms. The locator map now ties forms to the relevant interview answer blocks (Q2 at public-page lines 34–37; Q3 at 38–40; Q4 at 41–44; Q5 at 45–48; Q6 at 49–51; Q7 at 52–54; Q8 at 55–57; Q9 at 58–60; closing at 61–62). Corrected the scope description to Q1–Q9. These are paragraph/line locators, not page numbers, and do not supply validated glosses, audio evidence or morphology. The source remains one published written interview, not independent dialect attestations. Manifest updated. No learner lesson or live lesson-index entry created.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 178. Course 2 — Laki grammar book bibliographic and structure verification — 2026-12-15
+
+Identified the book mentioned in the Fampolitic interview as **دستور زبان کردیِ لکی**. Kurdish Book House's announcement identifies three authors (Dr. Behrouz Eftekharnia, Arash Afzali and Mozhgan Kavousi), reports 198 pages and five formal chapters, and summarizes Chapter 1 as phonetic transcription/syllable structure plus a proposed writing system; later chapters are described as comparative Laki/Sorani–Persian work. An Elmnet machine-generated catalog record independently lists the same authors, Mahtab-e Gharb and year 1402, but publisher/year have not been checked against the title/copyright page. The interviewee describes four broad subject parts (phonology, verb, noun/noun phrase, particles), creating an unresolved four-part/five-chapter discrepancy. It may reflect broad subject groupings versus formal chapter count, but this remains a hypothesis until the actual table of contents is inspected. ISBN, edition, title page, table of contents and primary book pages remain unavailable. This is a teacher-only bibliographic audit, not a content validation or learner lesson. Registered in `laki/curriculum-status.json`. No entry added to `lessons/index.json`; no main-branch, production-data, merge or deployment change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
