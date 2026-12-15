@@ -602,3 +602,16 @@ Crucial caveat in v1.1/v1.2: appendix contents 77–160 were recorded by topic/s
 The same archives add Appendix 163 (comparative basis of Harsin, Kakavandi and Kuhdasht) and Appendix 164 (Kakavandi pronoun-system source audit). These are later comparative/morphosyntactic research appendices, not Course 1 Lessons 1–25.
 
 The Course 1 recovery audit and curriculum manifest now preserve this range map and the course boundary. The full numbered Course 1 Lessons 1–25 sequence and verbatim appendix texts remain unrecovered. No lesson numbers have been inferred from appendix numbers.
+
+
+## 43. Course 2 Lessons 35–40 numbering conflict — checkpoint comparison (2026-12-14)
+
+Read the full four-page Library file `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx` and compared it with section 3 of the full `Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx`.
+
+The 2026-11-28 snapshot assigns Course 2 Lessons 35–40 to complement clauses, adverbial clauses, conditionals, word formation, conversion and compounds. It then assigns Lessons 41–46 to nominal morphology topics and Lessons 73–77 to verbal topics.
+
+The 2026-12-06 checkpoint assigns Lessons 35–40 instead to Past Subjunctive, Present Perfect, Pluperfect, Infinitive/Past Participle, verbal-system summary and Coordination, with Belelli (2021) section/page locators. The checkpoint explicitly calls out the conflict, prohibits automatic merging/deletion, and says numbering must be resolved before Lesson 41. It also warns that these lessons and earlier verbal paradigms remain drafts needing line-by-line source verification.
+
+Decision: keep both dated sequences as conflicting records. Do not select a canonical numbering, renumber, merge, or continue to Lesson 41 until the original lesson artifacts/conversation records and source-page evidence are reconciled. This is a Course 2 issue and must not be confused with Course 1 historical Lessons 1–25. The checkpoint is a continuity record, not academic approval or proof of completion.
+
+No lesson was published; no change to main, production data or the live lesson index.
