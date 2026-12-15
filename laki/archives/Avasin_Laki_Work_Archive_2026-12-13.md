@@ -1356,3 +1356,14 @@ Created `laki/research-drafts/Course2_Harsini_Syntax_Coordination_Subordination_
 ## 167. Course 2 — Harsini word formation assessment blueprint — 2026-12-15
 
 Created `laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md`. The 12-item teacher blueprint maps to Belelli (2021), Chapter 4 §§4.1–4.3, pp.213–225. It assesses derivation, reduplication and compounding; nominal and adjectival suffix functions; diminutive/affectionate and lexicalized forms; low-productivity and borrowed affixes; prefixes and competing analyses; copulative and determinative compounds; and the critical distinctions among medial linker `-a-`, open-compound marker `=a`, demonstrative `=a`, conjoining clitic `=ö`, and final suffix `-a`. It preserves source uncertainty, secondary Fattah citations for `-(a)vān), and the Harsini-only boundary. Manifest registration and blueprint read-back verified. Teacher-only; not a student quiz or canonical learner lesson; no live lesson registration or production change. PR #144 remains draft/HOLD.
+
+
+## 168. Course 2 — Harsini argument structure, alignment and information structure assessment blueprint — 2026-12-15
+
+Created `laki/research-drafts/Course2_Harsini_ArgumentStructure_Alignment_InformationStructure_Assessment_Blueprint_v1_0_2026-12-15.md`. The 12-item teacher blueprint maps to Belelli (2021), §§2.2–2.3, 3.3.2 and 3.4, and Rasekh-Mahand (2024), pp.236–243. It assesses verbal subject indexing, independent pronouns, left/right dislocation, direct and oblique roles, construction-specific Experiencer clitics, past-transitive alignment, dialect-specific A-past clitic behavior, and limits of word-order claims. It keeps Harsini, Češin and Kakavandi distinct and does not infer a categorical SOV rule. Manifest registration and blueprint read-back verified.
+
+### Alignment correction to prior personal-endings blueprint
+
+The earlier wording in PE11 that characterized Harsini as having “neutral alignment throughout its verbal system” was too broad and conflicts with the argument-structure source audit. Belelli reports ergative properties in Harsini past transitive constructions. The personal-endings blueprint PE11 has therefore been rewritten to distinguish the agreement-ending paradigms from construction- and tense-specific alignment properties. The Manifest safeguard has also been corrected. Do not infer a productive nominal ergative-absolutive case paradigm; do not confuse the report that pronominal clitics are not A-past markers in Harsini/Češin with the separate past-transitive alignment properties. The revised blueprint and Manifest were read back. This correction supersedes the earlier PE11 wording.
+
+Teacher-only; not a student quiz or canonical learner lesson. No live lesson registration or production change. PR #144 remains draft/HOLD.
