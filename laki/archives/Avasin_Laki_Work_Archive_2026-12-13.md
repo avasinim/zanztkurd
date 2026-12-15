@@ -615,3 +615,14 @@ The 2026-12-06 checkpoint assigns Lessons 35–40 instead to Past Subjunctive, P
 Decision: keep both dated sequences as conflicting records. Do not select a canonical numbering, renumber, merge, or continue to Lesson 41 until the original lesson artifacts/conversation records and source-page evidence are reconciled. This is a Course 2 issue and must not be confused with Course 1 historical Lessons 1–25. The checkpoint is a continuity record, not academic approval or proof of completion.
 
 No lesson was published; no change to main, production data or the live lesson index.
+
+
+## 44. Course 2 Lessons 20–40 continuation index and source-status audit (2026-12-14)
+
+Read the full four-page `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx` (Library file) and extracted its Lessons 20–40 continuity table, per-lesson source locators, and status notes. Recorded the full sequence in `laki/research-drafts/Course2_Lessons20-40_Continuation_Sequence_Evidence_Audit_2026-12-14.md` and registered it in the manifest.
+
+The checkpoint says Lessons 20–34 are continuity records, not full lesson texts; it records specific checks needed for adverbs, particles, adpositions, conjunctions, verb stems, complex verbs, prefixes, personal endings and tense/mood forms. Lessons 35–40 are Past Subjunctive, Present Perfect, Pluperfect, Infinitive/Past Participle, verbal-system summary and Coordination, but the checkpoint explicitly marks their tables/examples for verification. Lesson 35 is noted as based on Fattah (2000) with no corpus evidence; Lesson 37's paradigm is explicitly not approved due to form-error risk.
+
+The 2026-11-28 snapshot still assigns 35–40 to clause types and word formation. The checkpoint also identifies older Lessons 73–77 as verbal topics requiring line-by-line source verification, without resolving how they relate to the newer 35–39 sequence. Decision remains unresolved: preserve both records, recover original lesson/chat artifacts, compare against Belelli (2021), and do not renumber or proceed to Lesson 41 yet.
+
+No learner-facing lesson was published; no main-branch, production-data or live lesson-index change was made.
