@@ -1523,6 +1523,22 @@
       ],
       "status": "Source-backed research outline; not finished learner-facing Laki prose",
       "caveats": "Preserve source transcription and glosses. =ö is a clitic conjunction; it is not obligatory in all paired constructions. Keep discourse particles distinct from conjunctions. No extrapolation to other Laki varieties. Lesson number 40 remains distinct from appendix index 378–380."
+    },
+    "sourceAuditSubordinationComplementClauses": {
+      "source": "Belelli 2021, §§3.14.2–3.14.2.1, printed pp.197–199, examples (417)–(422)",
+      "dialect": "Harsini; no generalization to all Laki varieties",
+      "complementizer": "ki with source-reported variants ka, gi, ga; complementizer may be omitted and clauses may be juxtaposed",
+      "verbChoice": "Indicative with statement/observation/verification/belief/feeling; Subjunctive preferred with doubt, necessity, hope, decision, habit and modality; Imperfective generally for counterfactual complements; semantic rather than rigid tense agreement",
+      "examples": [
+        "417 knowledge predicate, optional ki, Indicative",
+        "418 report predicate, optional ki, Indicative",
+        "419 hearing predicate, no overt ki",
+        "420 expectation/doubt context, Subjunctive",
+        "421 necessity/permission expression, Subjunctive",
+        "422 ki introducing direct speech"
+      ],
+      "status": "Source-backed research outline, not learner-facing lesson prose",
+      "caveats": "Do not treat tendencies as absolute agreement rules; preserve source forms and distinguish appendix index 381 from canonical lesson numbering."
     }
   }
 }
