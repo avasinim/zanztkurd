@@ -3979,5 +3979,43 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniPastStemConstructionsSourceAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_PastStem_Constructions_SourceAudit_2026-12-13.md",
+    "status": "teacher-only-source-audit; Harsini-specific; preterite-imperfect-past-subjunctive-distinguished; past-subjunctive-provisional-secondary-paradigm; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "preterite": "§3.13.7.1, printed pp.169–170",
+      "imperfect": "§3.13.7.2, printed pp.170–172",
+      "pastSubjunctive": "§3.13.7.3, printed pp.172–173",
+      "personalEndings": "§3.13.5"
+    },
+    "coreFindings": [
+      "Preterite is Past stem plus personal endings and is negated with na-",
+      "Present Perfect is generally preferred for many past events when time is unspecified",
+      "Harsini Imperfect uses ma- plus Past stem plus personal endings and expresses prolonged, continuous or habitual past events",
+      "Belelli characterizes this Imperfect construction as associated with the Laki-Kermanshahi dialect group",
+      "The /ā/ in ma-wāry-ā-ø has competing analyses and is not decisive proof of a productive Imperfect infix",
+      "Past Subjunctive is reported as bi- plus Past stem plus -ā- plus personal endings",
+      "The Past Subjunctive paradigm is cited from Fattah (2000:389), with only one Harsini example and explicitly provisional status"
+    ],
+    "caveats": [
+      "Harsini-specific; do not generalize to all Laki or Southern Kurdish",
+      "Keep Preterite, Imperfect and Past Subjunctive formation distinct",
+      "Do not import other Southern Kurdish durative constructions into Harsini",
+      "Preserve competing analyses of -ā- in the hail example",
+      "Attribute Past Subjunctive paradigm to Fattah as cited by Belelli, not as broad primary-corpus evidence",
+      "Past Subjunctive mainly describes past irrealis conditional protasis and is not used for orders, suggestions or prayers",
+      "Source audit did not independently inspect corpus transcription PDF or listen to WAV recordings",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "relatedAssessment": "laki/research-drafts/Course2_Harsini_PastStem_Constructions_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "sourceLocators": [
+      "https://unora.unior.it/handle/11574/204065",
+      "https://doi.org/10.20378/irb-51703",
+      "https://fd-repo.uni-bamberg.de/records/53x0k-zxv69"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
