@@ -77,6 +77,19 @@ The Kurdipedia record exposes a contents outline covering Laki features/alphabet
 
 **Source:** Kurdipedia, “Kurdish Grammar LEKÎ Reference Book,” record dated 4 September 2023; author Murat Baran; publisher SERKEFTIN; PDF marked unavailable: https://www.kurdipedia.org/Default.aspx?lng=8&q=20230904181514518832. The record says its bibliographic source is https://serkeftin.com/en.
 
+
+## 4.3 Independent review record and second-hand catalogue trace
+
+A further independent bibliographic trace was located in **Wiener Jahrbuch für Kurdische Studien 11 (2023/24)**. Its contents lists, under **Rezensionen/Reviews**, an entry by **Thomas Schmidinger** titled **“Murat Baran: Kurdish Grammar: LEKÎ. Laki Reference Book”**, assigned to printed page **275**. This verifies that the book was the subject of a review entry in that yearbook. The available PDF text extraction located the table-of-contents entry, but did not yet yield the body of the review; therefore no evaluative claims about the book's quality, linguistic accuracy, dialect coverage or methodology are made. The yearbook record itself identifies publisher PRÆSENS, volume 11 (2023/24), ISBN 978-3-7069-1211-2, DOI 10.23783/9783706912112. The review's own DOI or a separate standalone text has not been verified.
+
+A separate second-hand catalogue page at rebuy lists **Kurdish Grammar: LEKÎ Laki Reference Book** under Murat Baran as a paperback, but marks it **currently unavailable**. The displayed historical “from” price is not a current offer and should not be used as a purchase quote. No ISBN or edition details are exposed in the retrieved listing.
+
+Sources:
+- Wiener Jahrbuch für Kurdische Studien 11 (2023/24), contents, printed p. 275 entry: https://depot.phaidra.at/api/object/o%3A362/download#page=9 (review entry appears in the contents at lines 186–212 of the extracted text; journal/yearbook bibliographic details at lines 0–39 and 79–85).
+- rebuy, Murat Baran author catalogue, LEKÎ title listing and availability status: https://www.rebuy.de/kaufen/author/murat-baran.
+
+**Research implication:** the next useful step is to retrieve the full Schmidinger review (printed p. 275 onward) or a lawful physical copy of Baran's book. The review can provide an independent bibliographic/critical description, but it cannot replace the book's examples and page-level linguistic evidence.
+
 ## 5. Next verification gate
 
 Obtain a lawful copy or clear photographs/scans of:
