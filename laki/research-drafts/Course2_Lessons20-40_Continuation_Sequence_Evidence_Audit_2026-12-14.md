@@ -588,3 +588,8 @@ A table-level comparison found 24 grouped morphology rows in V4.11 and 86 more g
 ## -dā(n) source-analysis clarification (2026-12-14)
 
 Correction to the earlier controlled patch: Belelli's searchable text explicitly states that `-dā(n)` forms container nouns from nouns, then cites `āyl → āyldā(n)` ‘womb’ as its example (printed p.216). Preserve the author's general functional analysis while distinguishing it from the empirical count: this subsection supplies one direct example, insufficient by itself to establish unrestricted productivity or a productive paradigm. Lesson and glossary wording updated accordingly. The earlier wording that reduced the suffix to only one lexical formation is superseded.
+
+
+## Printed-page image verification: `döwɫaman/döwlaman` and `-dā(n)` (2026-12-14)
+
+Inspected page images from the full PDF. Printed p.214 visibly shows `döwɫaman` as the base for `döwɫamanī`; printed p.216 visibly shows `döwla(t) → döwlaman` in the `-man` suffix paragraph. Therefore the source-internal variation is image-confirmed, and previous p.217 references are corrected to p.216. The p.216 image also visibly confirms the author's general statement that `-dā(n)` forms container nouns from nouns, followed by `āyl → āyldā(n)` ‘womb’. These page-image gates are closed; keep the two source forms separate and do not silently normalize.
