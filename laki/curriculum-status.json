@@ -2209,5 +2209,41 @@
       "convert blueprint into student assessment only after lesson stabilization",
       "resolve Course 2 canonical sequence"
     ]
+  },
+  "course2AdjectivesComparisonAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Adjectives_Comparison_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), Chapter 3, §§3.2–3.2.1, pp.89–93",
+    "itemCount": 12,
+    "itemCodes": [
+      "ADJ01",
+      "ADJ02",
+      "ADJ03",
+      "ADJ04",
+      "ADJ05",
+      "ADJ06",
+      "ADJ07",
+      "ADJ08",
+      "ADJ09",
+      "ADJ10",
+      "ADJ11",
+      "ADJ12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "adjectives do not inflect for gender or number",
+      "distinguish ezafe =i, demonstrative/clitic =a and linking vowel -a-",
+      "preserve source uncertainty for čü",
+      "limit -tirik claims to attested Harsin-area evidence",
+      "superlative evidence explicitly marked as limited",
+      "no new Laki examples invented"
+    ],
+    "remainingGates": [
+      "verify forms and examples against source page images",
+      "independent linguistic/teacher review",
+      "complete Laki learner-facing lesson text",
+      "convert blueprint into student assessment only after lesson stabilization",
+      "resolve Course 2 canonical sequence"
+    ]
   }
 }
