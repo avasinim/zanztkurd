@@ -167,3 +167,51 @@ Belelli additionally notes that clauses/sentences can be linked after a pause by
 ### Lesson 40 disposition
 
 **Source-backed draft outline only.** A learner lesson can be developed around additive, negative, alternative, disjunctive and adversative coordination, plus asyndetic clause chaining, but it must remain labelled “Harsini evidence (Belelli 2021)” unless additional variety-specific sources are added. This audit does not resolve the competing lesson-number histories: “Lesson 40” remains the checkpoint label, while appendix index 378–380 is a separate numbering system.
+
+
+## Source audit: Subordination and Complement Clauses (§§3.14.2–3.14.2.1)
+
+**Primary source:** Belelli (2021), §3.14.2 and §3.14.2.1, printed pp.197–199, examples (417)–(422). The searchable full text of the official open-access book was checked. This section is evidence for Harsini, not a blanket description of every Laki variety.
+
+### General subordination framework (§3.14.2)
+
+- Subordinating link-words include simple and complex conjunctions. The generalized complementizer is **`ki`**, with variants **`ka`, `gi`, `ga`**.
+- The complementizer can introduce subject and object clauses, relative clauses, and temporal, causal or consecutive adverbial clauses; it also combines with conjunctions, pronouns, adverbs and prepositions to form complex subordinating expressions.
+- Subordinating elements are often omitted. In such cases clauses are juxtaposed (parataxis), and the subordinate relation must be inferred from context.
+- The source's broad verb-choice generalization: Subjunctive where there is eventuality, contingency or uncertainty; Indicative for expressed reality; Imperfect normally expresses irreality. Tense choice is described as semantically motivated rather than controlled by rigid sequence-of-tense rules.
+
+### Complement clauses (§3.14.2.1)
+
+Subject and object complement clauses are either introduced by `ki` (or one of its variants) or appear in parataxis with the complementizer omitted.
+
+**A. Indicative after statement, observation, verification, belief or feeling verbs**
+
+- (417) `ma-zān-im (ki) kwil=yān kār=a ma-ka-n` — ‘I know that they all work.’ The complementizer is optional in the printed example. Source attribution: Fattah (2000:701).
+- (418) `mardim m-uš-in (ki) Hasan čwār māɫ dir-ī` — ‘People say that Hassan has four houses.’ Source attribution: Fattah (2000:701).
+- (419) `šinaft-im=a e dīv-al=a šīša_ʕomr dir-ītin` — ‘I’ve heard from these demons that you have bottles of life.’ [2:58]. The source presents this as a complement example without an overt `ki`, consistent with the stated possibility of parataxis/omission.
+
+**B. Subjunctive after doubt and expressions of necessity, hope, decision or habit**
+
+- (420) The source describes Subjunctive preference after a main predicate expressing doubt, and also with verbal expressions of necessity, hope, decision and habit. The example contains `bi-kat-e` ‘may happen / happen’ in the expected-event clause: `... entezār kīšyā-n=a ki bi-kat-e na-kat-e=a`; translation: ‘... they expected it to happen, (however) it has not happened.’ [laki_conv_1, 8:38–8:43]
+- (421) `dī haq n-er-ī b-us-ī era` — ‘You don’t have the right to stay here anymore.’ The dependent verb `b-us-ī` is Subjunctive after the necessity/permission expression. [1:109]
+
+**C. Impersonal predicates, counterfactuals and direct speech**
+
+- The source says the Subjunctive is normally required after impersonal expressions of supposition, necessity, decision or judgement, with examples of expressions such as `qarāra ...`, `xua ...`, `heyfa ...`, `ʕeyb dirī ...` and `ʕeyb nerī ...`.
+- If the event is viewed as already accomplished or its certainty needs emphasis, Indicative may occur instead.
+- In completive clauses after modality expressions, Subjunctive is normally required (cross-reference §3.13.13).
+- When the dependent clause is counterfactual, the source says the verb is generally in the Imperfective.
+- (422) `ki` can introduce direct speech after an introductory verb meaning ‘say’ or ‘think’; the introductory declarative verb itself may also be implicit. The example is a direct question following `ki`: ‘Bastard, how have you stolen this camel?’ [6:176].
+
+### Evidence limits and editorial rules
+
+- These are descriptions of Harsini in Belelli (2021). Do not generalize to all Laki varieties without independent evidence.
+- Keep `ki/ka/gi/ga` as source-reported variants; do not silently normalize them into one spelling or assume free interchangeability in every environment.
+- Do not turn the source's semantic tendencies into absolute tense-agreement rules. It explicitly says tense selection is semantically motivated.
+- Omission of the complementizer is a documented option; do not write a lesson rule that every complement clause must contain `ki`.
+- Preserve source segmentation, IPA/transcription conventions, glosses and examples in the evidence layer. Avasin-script renderings, if prepared later, must be separately labelled as editorial teaching forms.
+- This audit is a research note, not finished learner-facing Laki prose. The appendix index's Lesson 381 “Subordination and Complement Clauses” is a separate index number, not automatically the same as a canonical Course 2 lesson number.
+
+### Disposition
+
+**Source-backed research outline for complement clauses.** The next source-audit stage should separately inspect §3.14.2.2 Relative Clauses (pp.199–202) and §3.14.2.3 Adverbial Clauses (pp.202 onward); do not merge them into this complement-clause subsection.
