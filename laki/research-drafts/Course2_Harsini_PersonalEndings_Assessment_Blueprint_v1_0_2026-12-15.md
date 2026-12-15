@@ -67,10 +67,10 @@ A learner-facing lesson derived from this material should eventually enable lear
 **Expected answer:** Past 3SG has a zero ending (-ø), unlike the overt and vowel-conditioned Present 3SG forms.  
 **Marking:** 1 point for -ø; 1 point for a clear contrast with Present 3SG.
 
-### PE11 — Alignment in Harsini (2 points)
-**Prompt:** What alignment pattern does Belelli describe for Harsini, and why should it not be replaced with a tense-sensitive ergative paradigm in teaching these endings?  
-**Expected answer:** Harsini is described as having neutral alignment throughout its verbal system: the same personal endings cross-reference the Subject of an intransitive verb and the Agent of a transitive verb, including in Past clauses. The source contrasts this with tense-sensitive alignment in many neighbouring varieties.  
-**Marking:** 1 point for neutral alignment; 1 point for explaining the S/A distribution and variety boundary.
+### PE11 — Alignment qualification and past transitive clauses (2 points)
+**Prompt:** How should the personal-ending paradigms be distinguished from the alignment properties reported for Harsini past transitive clauses?
+**Expected answer:** The personal-ending tables describe agreement suffix forms and their distribution; they do not justify calling the whole Harsini verbal system uniformly neutral. Belelli reports ergative properties in past transitive constructions. This is a construction- and tense-specific alignment observation, not proof of a productive nominal ergative-absolutive case paradigm. Comparative work reports that pronominal clitics are not used as A-past markers in Harsini/Češin; this must not be confused with the separate past-transitive alignment properties.
+**Marking:** 1 point for identifying past-transitive ergative properties; 1 point for limiting the claim and distinguishing agreement suffixes, clitics and nominal case.
 
 ### PE12 — Match endings to constructions and assess evidence (2 points)
 **Prompt:** Match the relevant ending set to (a) Present Indicative, (b) Present Subjunctive, (c) Preterite, (d) Imperfect, and (e) Present Perfect. State one evidence caution.  
