@@ -74,3 +74,5 @@ With complex verbs, the modal prefix is expectedly optional. The Past Subjunctiv
 ## 7. Status
 
 **Source-audited research note; not a completed learner lesson.** Before learner-facing use, verify the paradigms against the printed page images, inspect the corpus transcription/audio where possible, and develop a Laki-language explanation with reviewed examples. Keep Harsini labelled and separate from Kuhdasht, Kakavandi, Češin and other Laki varieties.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
