@@ -3425,5 +3425,38 @@
     ],
     "policy": "Teacher-only research; do not add learner content or lessons/index entries from this outline comparison.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2BelelliHarsiniNounPronounAudit": {
+    "artifact": "laki/research-drafts/Course2_Belelli_Harsini_NounMorphology_PersonalPronouns_SourceEvidence_Audit_2026-12-15.md",
+    "status": "teacher-only-primary-source-page-level-audit; Harsini-only; not-universal-Laki; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "nounMorphology": "§§3.1.1–3.1.5, printed pp.71–86",
+      "personalPronouns": "§§3.3.1–3.3.2, printed pp.93–100"
+    },
+    "evidence": [
+      "gender not morphologically distinguished",
+      "unmarked nouns contextually interpreted",
+      "definite -a/-ka",
+      "indefinite -e/-ī with unresolved distribution and -īk variant",
+      "plural -al/-l with limited -el",
+      "ezafe =i rare and variable; juxtaposition dominant",
+      "compound marker =a distinct from definite -a and indicative clitic =a",
+      "independent and bound personal pronoun sets with phonological variants"
+    ],
+    "caveats": [
+      "Harsini variety only; no universal Laki generalization",
+      "Indefinite suffix distribution not fully resolved by author",
+      "Plural allomorph variation limited; no full rule inferred",
+      "Do not conflate definite -a, compound marker =a, and indicative clitic =a",
+      "No silent conversion from source romanization to Avasin orthography",
+      "No learner lesson created; no lessons/index entry"
+    ],
+    "sourceLocators": [
+      "https://unora.unior.it/handle/11574/204065",
+      "https://www.kurdipedia.org/files/books/2024/607287.PDF"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
