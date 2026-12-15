@@ -665,3 +665,14 @@ Checked Belelli (2021), §3.14.2.2, printed pp.199–202, examples (423)–(431)
 Non-restrictive/appositive relatives provide supplementary information; the antecedent is separated by a short pause and is never overtly marked by =ī. Cleft constructions form an intermediate type: essential to the sentence but described as non-restrictive, with possible insertion of the main verb between head and relative clause. Indefinite relatives use forms such as har ke/har kī, har čī, har kām, har je, or a noun with har; ki is possible but most often omitted. Indicative is used for factual relative clauses; Subjunctive is preferred with contingency or doubt.
 
 Do not teach =ī as obligatory or conflate its homophonous functions. Preserve restrictive, non-restrictive, cleft and indefinite types, including prosodic evidence. This is a research audit, not learner-facing Laki prose. Appendix index 382 is not canonical course lesson numbering.
+
+
+## 50. Source audit: Adverbial Clauses (§3.14.2.3)
+
+Checked Belelli (2021), §3.14.2.3, printed pp.202–208, examples (432)–(453). This is Harsini evidence only. The section surveys time, purpose, consequence, cause, concession and comparison; conditional clauses are treated separately in §3.14.2.4.
+
+Temporal clauses: bare ki can mark concomitance after a nominal element; tā means ‘until/as long as/while’ and also ‘as much/as far as’; iska (ki) ‘as soon as’; baʕd (a ya) ki ‘after’; vaxtī (ki) and zamānī (ki) ‘when’; and prepositional phrases such as až vaxtī (ki), tā vaxtī (ki), tā zamānī (ki), tā möwqey (ki). Temporal relations can also be expressed by parataxis. Pluperfect is attested where the temporal event precedes the main event; Subjunctive may emphasize eventuality/uncertainty.
+
+Purpose clauses use ki or tā; the finite dependent verb is described as always Subjunctive (444–445). Some examples seem to involve the Infinitive (446–448), but the author's wording is cautious; preserve this distinction. Consequence clauses use ki, va jürī (ki) ‘in a way that’, or parataxis (449). Cause clauses use ki, more frequently čü(n) (ki), ařā (ya ki), and bi xātir (ya ki) (450–452). The few concessive clauses use har čī ‘whatever/however much’; a complementizer is optional but absent from all attested examples (453). Although comparison is listed as a possible semantic relation, the author explicitly states that no adverbial clauses of comparison are attested in the available Harsini material.
+
+Do not invent comparative constructions; do not make optional complementizers obligatory; distinguish purpose Subjunctive from Infinitive constructions; keep conditional clauses separate. Appendix index 383 is not canonical lesson numbering. This remains a research audit, not learner-facing Laki prose.
