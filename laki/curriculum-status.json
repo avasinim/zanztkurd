@@ -3137,5 +3137,37 @@
     "next": "Qualified Laki-reader review; paragraph-level token concordance; verify book structure and typological claims against primary dialect-scoped sources",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
     "paragraphLocators": "Rendered public article lines L35–L62, indexed per source form in the concordance"
+  },
+  "course2LakiGrammarBookBibliographicStructureAudit": {
+    "artifact": "laki/research-drafts/Course2_Laki_GrammarBook_Bibliographic_and_Structure_Verification_2026-12-15.md",
+    "status": "teacher-only-bibliographic-audit; partial-independent-corroboration; primary-book-not-inspected",
+    "title": "دستور زبان کردیِ لکی",
+    "authors": [
+      "Behrouz Eftekharnia",
+      "Arash Afzali",
+      "Mozhgan Kavousi"
+    ],
+    "publisher": "Mahtab-e Gharb (ماهتاب غرب); catalog record only, title page not inspected",
+    "year": "1402 Solar Hijri; catalog record",
+    "lengthPages": 198,
+    "announcedFormalChapterCount": 5,
+    "interviewDescribedSubjectParts": [
+      "phonology",
+      "verb",
+      "noun and noun phrase",
+      "particles"
+    ],
+    "discrepancy": "Book announcement reports five formal chapters; interview describes four broad subject parts. Do not reconcile without actual table of contents.",
+    "isbn": "not located",
+    "primaryBookText": "not obtained; TOC and representative pages required",
+    "sources": [
+      "https://kurdishbookhouse.com/ku/100-1132/",
+      "https://kurdishbookhouse.com/ku/100-1131/",
+      "https://elmnet.ir/author/مژگان-کاووسی",
+      "https://www.fampolitic.com/home/detail/2140"
+    ],
+    "policy": "Bibliographic identification is not a content audit. No lesson or grammar claim may be promoted from summaries alone.",
+    "next": "Obtain lawful title/copyright pages, full table of contents and representative pages from all five formal chapters; page-index and compare with interview's four-part outline.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
