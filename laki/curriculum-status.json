@@ -1463,5 +1463,15 @@
     "checkpointNote": "The 2026-12-06 checkpoint explicitly flags the numbering conflict and requires resolution before Lesson 41; it also says Lessons 35-40 and prior verbal paradigms need source-by-source verification.",
     "decision": "Preserve both dated records; do not silently renumber, merge, or choose a canonical sequence until original lesson artifacts/conversation records and source-page evidence are reconciled.",
     "boundary": "Course 2 numbering conflict; unrelated to Course 1 historical Lessons 1-25 recovery."
+  },
+  "course2Lessons20to40EvidenceAudit": {
+    "status": "continuity sequence transcribed from 2026-12-06 checkpoint; source verification incomplete; Lessons 35-40 numbering conflict unresolved",
+    "file": "laki/research-drafts/Course2_Lessons20-40_Continuation_Sequence_Evidence_Audit_2026-12-14.md",
+    "source": "Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx pp.1-4",
+    "comparisonSource": "Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx §3",
+    "lessons20to34": "Recorded as a continuity index; individual status/source locators preserved in the audit; not recovered as full lesson texts.",
+    "lessons35to40": "Past Subjunctive; Present Perfect; Pluperfect; Infinitive and Past Participle; verbal-system summary; Coordination. All require source-by-source verification.",
+    "lessons73to77": "Earlier record's verbal topics; relationship to 35-39 unresolved; line-by-line verification required.",
+    "decision": "Preserve both 2026-11-28 and 2026-12-06 sequences; no automatic renumbering, merging, approval or Lesson 41 continuation."
   }
 }
