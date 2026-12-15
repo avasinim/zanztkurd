@@ -3284,5 +3284,46 @@
       "status": "post-exists; rendered page exposes no playable/downloadable audio asset or transcript",
       "evidenceLimit": "Existence/date/category verified only; audio content, pronunciation, completeness and relation to book unverified."
     }
+  },
+  "course2BaranAvasin24ThemeCrosswalk": {
+    "artifact": "laki/research-drafts/Course2_Baran_OfficialOutline_vs_Avasin_24Theme_Crosswalk_2026-12-15.md",
+    "status": "teacher-only-topic-crosswalk; based-on-official-online-product-outline; physical-book-and-page-level-content-not-inspected",
+    "comparedAgainst": "Course2_Curriculum_Sequence_Reconciliation_2026-12-13.md — proposed 24 themes, unnumbered",
+    "source": "https://serkeftin.com/en/produkt/kurdish-grammar-leki-reference-book/",
+    "coverageSummary": {
+      "strongCatalogueOverlap": [
+        "adjectives-and-comparison",
+        "pronoun-categories",
+        "adpositions",
+        "verbal-stems",
+        "tense-and-aspect",
+        "mood-and-subjunctive",
+        "conjunctions-and-subordination"
+      ],
+      "partialOverlap": [
+        "noun-and-nominal-morphology",
+        "numerals",
+        "adverbs",
+        "passive",
+        "non-finite-forms",
+        "word-formation",
+        "complex-predicates",
+        "clause-types"
+      ],
+      "notExplicitInVisibleOutline": [
+        "negation",
+        "discourse-particles",
+        "classifiers",
+        "Ezafe",
+        "explicit-clitic-and-agreement-analysis",
+        "existential-constructions",
+        "reduplication",
+        "dedicated-word-order",
+        "systematic-dialect-comparison"
+      ]
+    },
+    "caveat": "Not explicit in a seller's outline does not establish absence from the book. No forms, paradigms, page examples, dialect provenance or correctness are validated.",
+    "policy": "Do not add to learner lesson index; no learner prose or grammar forms derived from outline alone.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
