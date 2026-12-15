@@ -949,3 +949,7 @@ Reconciled the §4.1 suffix inventory (printed pp.216–217) with dependent comp
 The source also analyzes complete lexical forms as dependent compounds in §4.3.2. Preserve both levels: `šīr + -xwar → šīrxwar` (‘newborn, nursling’), `fāta + -kar → fātakar` (‘person who celebrates a funeral’), and `xana + -banān → xanabanān` (‘henna-ing ceremony’). Here `-xwar` is an agent noun from ‘eat’, `-kar` an agent noun from ‘do’, and `-banān` an action noun from ‘block, tie, apply’. `ziɫa + tirik- → ziɫatirik` is different: `tirik-` is the Present stem ‘explode/break’, not a suffix. Keep the whole-word gloss and literal gloss distinct; do not infer productivity or additional morphemes from these four lexical items.
 
 Glossary V1.5 was clarified for `šīrxwar` and `fātakar` so the hyphenated suffix form matches the source inventory. Lesson V4.11 already aligned; no change needed. QA §31 explicitly supersedes earlier contradictory notes. HOLD remains.
+
+## 92. ڕاستکردنەوەی تێبینیی کۆنی learner adaptation map — 2026-12-15
+
+لە پشکنینی بەراوردیی map ـی فێرخوازدا دەرکەوت تێبینییە کۆنەکانی §7.2 خاڵی 1 و §7.4 خاڵی سێیەم و §7.5 لەگەڵ پشکنینی نوێی سەرچاوە ناکۆکن. §4.1ی چاپکراو (pp.216–217) بە ڕوونی `-kar`, `-dar`, `-xwar`, `-gīrān`, `-banān` وەک suffix دەناسێنێت؛ §4.3.2 لە ئاستی وشەی تەواودا compound analysis دەکات. map ـەکە بە §7.20 ڕاست کرایەوە و تێبینییە کۆنەکان بە ڕوونی supersede کران. هیچ دەقی فێرخواز یان وانەی سەرەکی نەگۆڕدرا؛ HOLD هەر بەردەوامە.
