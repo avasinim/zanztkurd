@@ -2916,5 +2916,49 @@
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2PhysicalMentalEmotionalStatesAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_Physical_Mental_Emotional_States_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §3.13.14, pp.193–195; §3.3.2, p.100",
+    "itemCount": 12,
+    "itemCodes": [
+      "SE01",
+      "SE02",
+      "SE03",
+      "SE04",
+      "SE05",
+      "SE06",
+      "SE07",
+      "SE08",
+      "SE09",
+      "SE10",
+      "SE11",
+      "SE12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only; keep Češin and other Laki varieties separate",
+      "distinguish logical Experiencer from grammatical Subject; state/condition behaves as Subject and controls agreement",
+      "co-referential NP/independent pronoun may be analyzed as a non-canonical Subject, with qualified attribution",
+      "do not relabel all Experiencer clitics as ordinary direct-object markers",
+      "preserve printed clitic segmentation in examples (404)–(410)",
+      "bad + come and xwaš + come are distinct source-attested patterns",
+      "example (407) is reciprocal because of yak; do not flatten the meaning",
+      "gwisna/tešna example uses copular material; one example does not prove a productive paradigm",
+      "hawās attention construction uses a 2SG clitic and Subjunctive be; do not reduce it to ordinary transitive watch",
+      "hālī understanding uses a 3PL clitic and become",
+      "second clause of example (410) is a separate negative ability construction, not part of the Experiencer construction",
+      "these are more or less fixed expressions; do not invent productive extensions",
+      "corpus transcription and audio not independently checked"
+    ],
+    "remainingGates": [
+      "verify examples (404)–(410) and clitic segmentation against page images pp.193–195",
+      "verify §3.3.2 cross-reference against page image p.100",
+      "inspect seven-text corpus transcription and WAV archive",
+      "qualified Harsini speaker review and independent linguistic/teacher review",
+      "reconcile with argument-structure blueprint to avoid duplication",
+      "complete learner-facing Laki prose",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
