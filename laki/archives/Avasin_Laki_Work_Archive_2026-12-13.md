@@ -1410,3 +1410,10 @@ Completed a focused cross-artifact pass over V4.11, Glossary V1.5, the teacher a
 Recovered the user's Library text copy `Pasted text(9).txt` and matched it to the public Fampolitic article “لەکی پەل گەورا ئەژ زوان کوردی” (18 July 2026), an interview with Dr. Behrouz Eftekharnia: https://www.fampolitic.com/home/detail/2140. The page reports the interviewee's birthplace as Delfan, Lorestan, and upbringing in Harsin, Kermanshah. The substantial Laki text is accepted as a published written-text sample for cautious textual analysis, not as audio or a controlled phonetic corpus. No IPA, raw hearing, timecodes or pronunciation claims are inferred. Geographic and linguistic assertions in the interview remain attributed claims pending independent dialect-specific verification. The audit is registered in `laki/curriculum-status.json`; source text, gloss, analysis, variety attribution and Avasin spelling must remain separate. No learner lesson, live index, production data or main-branch change. PR #144 remains draft/HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 176. Course 1 — Laki interview question-indexed text concordance pilot — 2026-12-15
+
+Created `laki/research-drafts/Course1_Laki_Interview_QuestionIndexed_TextConcordance_v1_0_2026-12-15.md` from the published Fampolitic interview “لەکی پەل گەورا ئەژ زوان کوردی” (18 July 2026), with the user-provided Library text copy treated as one witness despite its duplicated extraction. The concordance indexes BIO, Q1–Q9 and CLOSE; records 28 exact source strings as searchable candidates with topic tags; and separates written-text evidence from pronunciation, IPA, lexical sense, morphological analysis and dialect attribution. It explicitly marks interviewee statements about geography, ergativity and phoneme inventories as attributed claims requiring independent verification. No audio, learner lesson, quiz, canonical course ID or live lesson-index entry was created. Manifest registration was added. Source transcription, gloss, analysis and Avasin normalization remain separate layers.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
