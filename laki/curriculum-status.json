@@ -2434,5 +2434,42 @@
       "convert blueprint into student assessment only after lesson stabilization",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2PastStemConstructionsAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_PastStem_Constructions_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §3.13.7.1–3.13.7.3, pp.169–173; §3.13, p.144; §3.13.5; Past Subjunctive paradigm cited from Fattah (2000:389)",
+    "itemCount": 12,
+    "itemCodes": [
+      "PST01",
+      "PST02",
+      "PST03",
+      "PST04",
+      "PST05",
+      "PST06",
+      "PST07",
+      "PST08",
+      "PST09",
+      "PST10",
+      "PST11",
+      "PST12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "Preterite = Past stem + personal endings",
+      "Imperfect = ma- + Past stem + personal endings",
+      "Past Subjunctive reported as bi- + Past stem + -ā- + personal endings; paradigm attributed secondarily to Fattah",
+      "Past Subjunctive evidence is provisional: only one example in the available material",
+      "uncertain /ā/ in ma-wāry-ā-ø has multiple possible analyses",
+      "Present Perfect is generally preferred for unspecified past events",
+      "no invented forms, paradigms or examples"
+    ],
+    "remainingGates": [
+      "verify paradigms and examples against printed-page images pp.169–173",
+      "inspect separate corpus transcription and audio",
+      "independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
