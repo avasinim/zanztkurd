@@ -46,3 +46,44 @@ The 2026-11-28 snapshot separately records Lessons 73–77 as verbal-system topi
 5. Keep all learner-facing Laki prose separate from Sorani research notes. Do not label a Sorani scaffold as a completed Laki lesson.
 
 **Current decision:** unresolved. Preserve both dated sequences. Do not renumber, merge, approve unverified paradigms, or proceed to Lesson 41 until the original artifacts and source-page evidence are reconciled.
+
+
+## Source audit of Lessons 35–39 against Belelli (2021)
+
+**Source consulted:** Sara Belelli, The Laki Variety of Harsin: Grammar, Texts, Lexicon (2021), Chapter 3, printed pp.172–178, §§3.13.7.3–3.13.10. The full searchable book text was inspected. All claims below are specifically about Harsini as described by Belelli, not all Laki varieties.
+
+### Lesson 35 — Past Subjunctive (§3.13.7.3, printed pp.172–173)
+- Belelli attributes the form to Fattah (2000:389), with the template bi- + Past stem + -ā- + personal endings (Table 14).
+- The displayed paradigm uses five verbs: nīšt- ‘sit’, kird- ‘do’, dā- (> yā-) ‘give’, (h)āt- ‘come’, dāšt- ‘have’.
+- Complex verbs may omit the modal prefix bi-. Negation uses na-, replacing bi- if present.
+- The one cited example is a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im ‘if I had known, I would have come’ (Fattah 2000:763).
+- **Critical caveat:** Belelli says the available material lacks further examples and explicitly says the information in this paragraph is provisional. The checkpoint's statement “no corpus evidence” is accurate in substance: this section's paradigm is sourced to Fattah, not supported by multiple Harsini corpus tokens. Do not teach the full paradigm as independently corpus-verified.
+
+### Lesson 36 — Perfect / Present Perfect (§3.13.8.1, printed pp.173–175)
+- Belelli's section heading is “Perfect (Present Perfect)”. The construction is Past stem + personal endings (Table 14) + 3SG Present clitic copula.
+- The five-verb paradigm is printed across pp.173–174. In 3SG, /ī/ appears between a consonant-final Past stem and the Present clitic copula; Belelli marks its nature as “not analyzed” and says its relation to the Past Participle morpheme is only probable.
+- The final /s/ of the 3SG clitic copula is realized only when another suffix follows; example (349) dī-m=as=e ‘I have seen her’ [2:106].
+- It commonly describes past events whose consequences remain relevant, but Belelli says Harsini normally prefers this form to the Preterite for past-time events generally, especially when time reference is unspecified. Example (350) is a long narrative passage [1:132–134].
+- **Caution:** preserve the table's parenthesized variants exactly; do not regularize forms or silently turn the unresolved 3SG vowel into an established morpheme.
+
+### Lesson 37 — Pluperfect / Past Perfect (§3.13.8.2, printed pp.175–176)
+- Belelli's heading is “Pluperfect (Past Perfect)”. The form is Past stem + conjugated Past clitic copula.
+- The paradigm is given for the same five verbs. The table contains parenthesized/variant endings, including nīštü(t) and forms such as dāštüm(in); retain these as printed pending a separate table-image check rather than normalize them.
+- Its core temporal function is to locate an event before a past reference point, usually expressed by a Preterite. Example (351) kat=ün ‘they had fallen’ is attributed to Fattah (2000:379); example (352) is a Harsini corpus passage [laki_conv_1, 31:19–31:21].
+- Belelli notes that some Harsini Pluperfect forms appear to translate as Past Subjunctives in certain conditional/modal environments; example (353) [6:166]. Do not collapse this into a single invariant translation rule.
+
+### Lesson 38 — Non-finite forms: Infinitive and Past Participle (§3.13.9, printed pp.176–177)
+- The section introduces two nominal non-finite forms based on the Past stem.
+- **Infinitive (§3.13.9.1, p.176):** Past stem + -(i)n; the vowel is realized only after consonant-final stems. It behaves as a verbal noun and can take nominal suffixes and bound possessive pronouns. Example (354) āyl āwird-in ‘delivering a child’ / ‘bringing a child’ (Fattah 2000:513). Belelli notes infinitives seem to occur as main verbs in purpose adverbial clauses.
+- **Past Participle (§3.13.9.2, p.177):** Belelli attributes the suffix account to Fattah (2000:385ff.): -ī/-e after stems ending in a consonant, -ā after stems ending in /y/, and no suffix after vowel-final stems (formally identical to the Past stem). It normally functions adjectivally, sometimes nominally. Example (355) a xanī ‘that one who laughs’ [4:179] is described as one of the few occurrences and has a Present Gerund-like epithet function.
+- **Caution:** the participial suffix distribution is attributed to Fattah; actual Harsini attestations are described as few. Separate source generalization from corpus frequency.
+
+### Lesson 39 — Summary of the verbal system (§3.13.10, printed p.178)
+- This is a synopsis, not a new independent paradigm or additional corpus evidence.
+- Belelli summarizes forms with the verb firutin ‘to sell’: Present Indicative mafirušim; Present Subjunctive bifirušim; Imperative bifiruš; Preterite firutim; Past Subjunctive bifirutām; Imperfect mafirutim; Perfect firutima(s); Pluperfect firutüm; Infinitive firutin; Past Participle firute/firutī.
+- Teach this only after the individual constructions have been verified; label it as the author's Harsini summary. In particular, the provisional Past Subjunctive and limited Past Participle evidence must remain visibly qualified.
+
+### Evidence status after inspection
+- The book text confirms the section titles, formulae and examples above, but this pass did **not** independently inspect the original page images for every small diacritic in the pp.173–176 paradigms. Therefore exact glyph-level validation of all table cells remains open.
+- The 2026-12-06 checkpoint's caution about checking the Perfect/Pluperfect tables is justified. No table should yet be marked fully verified at character level.
+- Lesson 40 (Coordination, §3.14.1, pp.195–196) remains outside this focused source pass.
