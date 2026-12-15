@@ -1573,6 +1573,39 @@
       ],
       "status": "Source-backed Harsini research audit; not learner-facing prose",
       "caveats": "Do not make =ī obligatory or conflate its homophonous functions; retain prosodic and structural distinctions; appendix index 382 is not canonical lesson numbering."
+    },
+    "sourceAuditAdverbialClauses": {
+      "source": "Belelli 2021, §3.14.2.3, printed pp.202–208, examples (432)–(453)",
+      "dialect": "Harsini only",
+      "categories": [
+        "temporal",
+        "purpose",
+        "consequence",
+        "cause",
+        "concession",
+        "comparison (no examples attested)"
+      ],
+      "temporalMarkers": [
+        "ki for concomitance",
+        "tā ‘until/as long as/while; as much as/as far as’",
+        "iska (ki) ‘as soon as’",
+        "baʕd (a ya) ki ‘after’",
+        "vaxtī (ki) and zamānī (ki) ‘when’",
+        "až vaxtī (ki), tā vaxtī (ki), tā zamānī (ki), tā möwqey (ki)"
+      ],
+      "purpose": "ki or tā; finite dependent verb described as always Subjunctive; some examples cautiously analyzed as involving Infinitive",
+      "consequence": "ki, va jürī (ki) ‘in a way that’, or parataxis",
+      "cause": [
+        "ki",
+        "čü(n) (ki)",
+        "ařā (ya ki)",
+        "bi xātir (ya ki)"
+      ],
+      "concession": "har čī ‘whatever/however much’; optional complementizer not present in attested examples",
+      "comparison": "No adverbial clauses of comparison attested in the available Harsini corpus",
+      "conditionalBoundary": "Conditional clauses are a separate section §3.14.2.4 beginning p.208",
+      "status": "Source-backed Harsini research audit; not learner-facing prose",
+      "caveats": "Do not invent comparative clause paradigms; preserve optional/omitted complementizers, distinguish finite Subjunctive purpose clauses from cautiously analyzed Infinitive constructions, and do not generalize to all Laki varieties."
     }
   }
 }
