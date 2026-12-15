@@ -212,3 +212,20 @@ A final cross-section read-back found one superseded sentence still present in t
 ## 27. Kinship `zā-` forms: remove unsupported example-level segmentation — 2026-12-15
 
 Compared glossary rows 115–122 against the source-verification transcription, §3.4 (source pp.222–223). The source explicitly gives the lexical bases and resulting kinship forms (`mīmī → mīmzā`, `pīš → pīšazā`, `birā → birārzā`, `dit → ditarzā`, `kwiř → kwiřarzā`) and identifies `zā-` as the Past stem ‘give birth’. It notes that some first elements take an old oblique `-r`, but does not license the glossary's explicit `pīš + a + zā`, `birā + r + zā`, `dit + ar + zā`, or `kwiř + ar + zā` segmentations. Glossary entries now preserve the source's base-to-whole-form evidence and explicitly mark the internal segmentation as unconfirmed. `mīmī` remains the attested base for `mīmzā`; no unattested `mīm` base is introduced. Learner lesson already presents base → form and retains the general `-r` caveat, so no change to learner prose was needed. HOLD remains.
+
+
+## 28. Dependent-compound head/qualifier audit — 2026-12-15
+
+Compared the source-verification transcription (§4.3, printed pp.222–223) with lesson V4.11 and glossary V1.5. The source defines dependent determinatives as a genitive-type relation between a qualified semantic head and a qualifier; the qualifier may precede or follow. It does not provide a complete item-by-item head/qualifier annotation. Therefore the following is an editorial semantic analysis, not a quotation or explicit source segmentation:
+
+- `šübirā`: head `birā` (brother); qualifier `šü` (husband) — husband's brother.
+- `birāžin`: head `žin` (wife); qualifier `birā` (brother) — brother's wife.
+- `bowažin`: head `žin` (wife); qualifier `bowa` (father) — father's wife/stepmother.
+- `hāɫužin`: head `žin` (wife); qualifier `hāɫu` (maternal uncle) — maternal uncle's wife.
+- `mamužin`: head `žin` (wife); qualifier `mamu` (paternal uncle) — paternal uncle's wife.
+
+For the anatomical and relational examples (`kwiř pādišā`, `kaf köwš`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `pišt čam`, `žīr baqaɫ`, `sarčupī`, `sarā`), the source provides lexical glosses and the general head/qualifier framework, but not a fully explicit role assignment for every item. These should not be mechanically annotated from linear order. Keep the lexical glosses and flag role assignment as editorial analysis pending independent linguistic review.
+
+The audit also confirms the `gā(h)`/`xāna` subgroup: `tafrī(h) + gā(h) → tafrīgā(h)` and `mirda + šur- + xāna → mirdašurxāna`. The source presents these in the dependent-compound discussion while noting that `gā(h)` and `xāna` can also be analyzed as actual nominal derivational suffixes in some forms. Preserve both levels; do not force a single classification for every lexical item.
+
+No lesson or glossary head/qualifier labels were added in this pass because those labels would turn analytical interpretations into apparently source-attested facts. No learner-facing Laki prose was created. HOLD remains.
