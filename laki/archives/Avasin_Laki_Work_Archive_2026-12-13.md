@@ -787,3 +787,17 @@ The map divides the Sorani V4.11 draft into its introduction, derivation, redupl
 ## 64. Adaptation-map internal reference correction — 2026-12-14
 
 A consistency check against the actual V4.11 lesson headings found that the adaptation map's row label "§5 -a- and =a" implied a standalone section that does not exist. Corrected it to identify the linker/clitic distinctions across §§4.2–4.3. The row now distinguishes morphological linker `-a-`, conjunction clitic `=ö`, and distributive clitic `=a`; it explicitly prevents treating them as one morpheme. The manifest records this correction. The adaptation map remains editorial-only and HOLD; no Laki learner prose was invented or approved.
+
+
+## 65. Three-process boundary QA — 2026-12-14
+
+Extended the learner adaptation map with a controlled comparison of Derivation, Reduplication and Compounding in V4.11 against Belelli (2021), Chapter 4 §§4.1–4.3. The review confirms the core distinction but identifies multi-process words and boundary cases that must not be forced into one category.
+
+Key editorial hold points:
+- The verbal-origin elements -kar, -dar, -xwar, -gīrān and -banān appear in derivational inventory material and in analyses of compounds. Their status must be resolved occurrence by occurrence against the source, not generalized.
+- The clitic =ö can connect reduplicated elements (qwitöqāt) or copulative compound constituents (qāčöqwil); the clitic itself does not classify the construction.
+- Preserve the distinct functions of -a-, =a and =ö.
+- Retain the source's ambiguity around bī-/bā- rather than forcing all examples into derivation.
+- qwitqwitkara illustrates stacked processes: an echoic/reduplicated base plus further word-building material.
+
+The map was updated and the manifest now records these findings and the next gate: source-by-source classification of each verbal-origin element before any learner-facing Laki prose is drafted. **HOLD remains active**; no Laki lesson text, new Laki forms, or linguistic approval was created.
