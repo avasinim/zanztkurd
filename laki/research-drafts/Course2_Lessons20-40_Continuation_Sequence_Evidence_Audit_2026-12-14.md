@@ -568,3 +568,8 @@ For every candidate example, maintain separate fields for: (i) exact source form
 - Before drafting student lessons, the next gate is to reconcile the evidence list against the existing Harsini Word Formation draft and its compound-gloss QA, identify duplicate or conflicting examples, and keep source transcription separate from Avasin spelling.
 
 **Disposition:** Chapter 4 cross-section reconciliation recorded; no publication or course renumbering.
+
+
+## Draft integration QA — V4.11 (2026-12-14)
+
+Compared the existing Harsini Word Formation V4.11 lesson and cross-artifact QA note with the newly reconciled Belelli 2021 Chapter 4 §§4.1–4.3 audits. Confirmed open items: narrow the generalization for -dā(n) to the attested āyl → āyldā(n) ‘womb’ unless further examples are verified; preserve döwɫaman/döwlaman as an unresolved transcription pending source-page image check; V4.11's glossary alignment label is stale (V1.4 vs retrieved V1.5); and the paired assessment artifacts do not directly test =ö. Added boundary checks separating derivational -a, linking -a- and clitic =a, preserving bī-/bā- analytical ambiguity, and keeping reduplication distinct from §4.3 compounding. The draft remains HOLD and is not approved for learners or publication.
