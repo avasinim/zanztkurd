@@ -2013,5 +2013,56 @@
       "prepare student quiz and separate teacher key after text stabilization",
       "Avasin orthography and technical QA"
     ]
+  },
+  "course1QamusAlphabeticSectionIndex": {
+    "status": "source-structure-indexed; lexical-transcription-and-dialect-attribution-pending",
+    "file": "laki/research-drafts/Course1_Qamus1978_AlphabeticSection_Index_v1_0_2026-12-15.md",
+    "source": "User-supplied Qāmūs (Lak) wa (Lor), Baghdad 1978, 232-page PDF",
+    "observedSectionSequence": [
+      "ب",
+      "پ",
+      "ت",
+      "ج",
+      "چ",
+      "ح",
+      "خ",
+      "د",
+      "ذ",
+      "ر",
+      "ز",
+      "ژ",
+      "س",
+      "ش",
+      "ص",
+      "ض",
+      "ط",
+      "ع",
+      "غ",
+      "ف",
+      "ق",
+      "ک",
+      "گ",
+      "ل",
+      "م",
+      "ن",
+      "و",
+      "ه",
+      "ی"
+    ],
+    "evidenceScope": "Section headings, dividers and page spans only; no row-level lexical transcription validated",
+    "safeguards": [
+      "not a universal Laki alphabet or Avasin orthography standard",
+      "do not infer dialect attribution from section heading or row position",
+      "keep Lori, Kermanshahi and Persian columns separate",
+      "preserve unresolved page-folio and layout discrepancies",
+      "do not promote OCR or unverified headwords into the Laki lexicon"
+    ],
+    "remainingGates": [
+      "reconcile layout and column structure on PDF pp.24–68",
+      "recheck folio discrepancy around PDF pp.125–126 and sections ص/ض/ط",
+      "perform row-level transcription with column alignment and exact source locators",
+      "independently verify Laki attribution and source spellings",
+      "expert review before any learner-facing use"
+    ]
   }
 }
