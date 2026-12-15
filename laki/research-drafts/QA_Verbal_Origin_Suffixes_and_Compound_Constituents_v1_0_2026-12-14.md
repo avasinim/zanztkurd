@@ -42,3 +42,19 @@ Therefore, describe the five forms conservatively as **agent/action-related form
 The prior QA's central observation remains valid only in revised form: the forms listed after the -ar/-ān discussion recur as agent/action elements in specific compounds. What is withdrawn is the claim that Belelli explicitly calls all five forms suffixes. The lesson and glossary must reflect this narrower source reading.
 
 No learner-facing Laki prose is approved. HOLD remains.
+
+## 7. Printed-page image verification: §§4.3.2, pp.224–225
+
+The page images were inspected directly (PDF page indices 244–245; printed pages 224–225).
+
+### Printed p.224
+- The source explicitly says an agent noun can be followed by suffix `-a`, forming concrete nouns (§4.1).
+- Exact examples: `qwitqwit` ‘cackle, cluck’ + `-kar` agent noun from ‘to do’ + `-a` → `qwitqwitkara` ‘cackling thing, Cackle-cackle’; and `māɫ` ‘house’ + `hāɫu` ‘uncle’ + `nīšān` ‘show, display’ + `-dar` agent noun from ‘to give’ + `-a` → `(māɫ)hāɫunīšāndara` ‘ladybird [lit. the one who shows the uncle(’s house)]’.
+- The same page explicitly calls `-ī` a derivational suffix in `das` ‘hand’ + `-gīrān` ‘taking’ + `-ī` → `dasgīrānī` ‘engagement’; and gives `nām + zad- + -ī → nāmzadī`.
+
+### Printed p.225
+- Descriptive compounds may link their two elements through compound marker `-a-` or may occur without it.
+- In `zuwān` ‘tongue’ + `gwijar` ‘small, little’ + `-a` → `zuwān gwij(i)ra` ‘uvula [lit. small tongue]’, the source says a suffix `-a` is “apparently” attached to the end of the compound. Preserve this qualification; do not convert it into an unrestricted rule.
+- Therefore distinguish derivational suffix `-a`, compound linker `-a-`, and the open-compound clitic/marker `=a` (§3.1.5.2). Their graphic similarity is not evidence that they are the same morpheme.
+
+Image inspection complete for printed pp.224–225. This verifies these examples and labels only; it does not approve the lesson for learners. HOLD remains.
