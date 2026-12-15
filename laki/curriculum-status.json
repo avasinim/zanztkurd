@@ -1858,11 +1858,11 @@
       ]
     },
     "structuralEditorialQA": {
-      "status": "read-back checks passed; learner-facing HOLD",
+      "status": "read-back checks passed; p.223 source-based etymology corrected; learner-facing HOLD",
       "checks": [
         "Derivational suffix table normalized to three data columns; all rows retained in one table.",
         "Dependent-compound subgroups numbered sequentially 1-8.",
-        "xanabanān gloss retained as source-attested ‘henna-ing ceremony’; no unsupported verb etymology asserted.",
+        "xanabanān is segmented with source-supported -banān, an action noun from ‘to block, tie, apply’; whole-word gloss ‘henna-ing ceremony’.",
         "mirdašurxāna gloss corrected to mortuary/morgue, not cemetery.",
         "fātakar gloss aligned to source wording ‘person who celebrates a funeral’."
       ],
@@ -1875,7 +1875,10 @@
         "p.215: corrected qāɫī → qāɫīča, preserving source ɫ.",
         "p.219: corrected the base for düredür to dūr; preserved uncertainty about medial -e-; recorded kišmiš (?) as uncertain.",
         "Teacher assessment Q11 key now identifies source base dūr; student copy unchanged.",
-        "p.225 final check: kalašer has plain l and base kala; dasabirā means ‘half-brother, best friend’ (not half-sister); pīražin source spelling is unhyphenated and its linker analysis is pīr + -a- + žin."
+        "p.225 final check: kalašer has plain l and base kala; dasabirā means ‘half-brother, best friend’ (not half-sister); pīražin source spelling is unhyphenated and its linker analysis is pīr + -a- + žin.",
+        "p.222: source has (gwil) ‘flower’ with plain l, not emphatic ɫ.",
+        "p.223: fāta means ‘opening chapter (Ar. sūra) of the Quran’, not specifically the named Fatiha.",
+        "p.223: -banān is explicitly an action noun from ‘to block, tie, apply’; this supersedes the earlier provisional statement that its verb relation was unclear."
       ],
       "limitation": "This is source-image verification and editorial correction, not learner-facing approval.",
       "chapter4ImageCoverage": "complete for printed pp.213-225"
