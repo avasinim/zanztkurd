@@ -3906,5 +3906,38 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniPersonalEndingsSourceAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_PersonalEndings_SourceAudit_2026-12-13.md",
+    "status": "teacher-only-source-audit; Harsini-specific; present-imperative-past-ending-sets-and-conditioned-allomorphy-documented; alignment-qualified; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "personalEndings": "§3.13.5, printed pp.159–162",
+      "paradigmaticConfirmation": "§§3.13.6–3.13.7"
+    },
+    "coreFindings": [
+      "Harsini personal endings are described with neutral alignment across the verbal system",
+      "Present Indicative and Present Subjunctive use Table 12 endings",
+      "Imperative/Prohibitive has only 2SG zero and 2PL -in/-an with conditioned -n",
+      "Past tenses use Table 14 endings with zero 3SG",
+      "Bracketed forms encode stem-final-vowel-conditioned allomorphy, not free variation",
+      "Final /t/ in 2SG/3SG is sensitive to following clitics and word-edge position",
+      "Past endings are also used in Present Perfect, except for 3SG"
+    ],
+    "caveats": [
+      "Harsini-specific; do not generalize neutral alignment to all Laki",
+      "Distinguish source-attested corpus examples from Fattah secondary citations",
+      "Preserve bracketed allomorphs and their vowel environments",
+      "Preserve final /t/ conditioning; do not normalize all person endings",
+      "Past Subjunctive evidence is provisional in Belelli and not established by this audit",
+      "No independent audio or separate corpus-transcription verification performed",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "sourceLocators": [
+      "https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
