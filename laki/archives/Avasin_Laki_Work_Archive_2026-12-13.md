@@ -626,3 +626,11 @@ The checkpoint says Lessons 20–34 are continuity records, not full lesson text
 The 2026-11-28 snapshot still assigns 35–40 to clause types and word formation. The checkpoint also identifies older Lessons 73–77 as verbal topics requiring line-by-line source verification, without resolving how they relate to the newer 35–39 sequence. Decision remains unresolved: preserve both records, recover original lesson/chat artifacts, compare against Belelli (2021), and do not renumber or proceed to Lesson 41 yet.
 
 No learner-facing lesson was published; no main-branch, production-data or live lesson-index change was made.
+
+## 45. Belelli source-text audit of Course 2 Lessons 35–39 (2026-12-14)
+
+Inspected Sara Belelli (2021), Chapter 3, §§3.13.7.3–3.13.10, printed pp.172–178, through the full searchable text. Recorded a focused audit in laki/research-drafts/Course2_Lessons20-40_Continuation_Sequence_Evidence_Audit_2026-12-14.md and registered it in the manifest.
+
+Findings: Lesson 35 Past Subjunctive is attributed to Fattah (2000:389), supported by one cited example, and explicitly called provisional by Belelli due to lack of further examples. Lesson 36 Perfect/Present Perfect is Past stem + personal endings + 3SG Present clitic copula; the 3SG /ī/ is marked not analyzed, and final /s/ occurs only with further suffixation. Lesson 37 Pluperfect is Past stem + conjugated Past clitic copula; some contexts can translate like Past Subjunctive. Lesson 38 gives Infinitive -(i)n and a Past Participle suffix distribution attributed to Fattah (2000:385ff.), with few Harsini attestations. Lesson 39 is a synopsis using firutin, not a new independent evidence source.
+
+Limitation: this pass inspected searchable book text, but did not independently verify every diacritic in the paradigms against page images (especially pp.173–176). The table-cell glyph audit remains open; Lesson 40 Coordination was not covered. No learner-facing lesson was published and no branch/main/production/live-index release was made.
