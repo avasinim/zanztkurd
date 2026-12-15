@@ -1417,3 +1417,10 @@ Recovered the user's Library text copy `Pasted text(9).txt` and matched it to th
 Created `laki/research-drafts/Course1_Laki_Interview_QuestionIndexed_TextConcordance_v1_0_2026-12-15.md` from the published Fampolitic interview “لەکی پەل گەورا ئەژ زوان کوردی” (18 July 2026), with the user-provided Library text copy treated as one witness despite its duplicated extraction. The concordance indexes BIO, Q1–Q9 and CLOSE; records 28 exact source strings as searchable candidates with topic tags; and separates written-text evidence from pronunciation, IPA, lexical sense, morphological analysis and dialect attribution. It explicitly marks interviewee statements about geography, ergativity and phoneme inventories as attributed claims requiring independent verification. No audio, learner lesson, quiz, canonical course ID or live lesson-index entry was created. Manifest registration was added. Source transcription, gloss, analysis and Avasin normalization remain separate layers.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 177. Course 1 — Interview concordance paragraph-level locator pass — 2026-12-15
+
+Refined the pilot concordance by adding public rendered-page line locators for all 31 candidate source forms. The locator map now ties forms to the relevant interview answer blocks (Q2 at public-page lines 34–37; Q3 at 38–40; Q4 at 41–44; Q5 at 45–48; Q6 at 49–51; Q7 at 52–54; Q8 at 55–57; Q9 at 58–60; closing at 61–62). Corrected the scope description to Q1–Q9. These are paragraph/line locators, not page numbers, and do not supply validated glosses, audio evidence or morphology. The source remains one published written interview, not independent dialect attestations. Manifest updated. No learner lesson or live lesson-index entry created.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
