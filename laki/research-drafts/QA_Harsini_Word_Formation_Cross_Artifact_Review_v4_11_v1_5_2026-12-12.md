@@ -141,7 +141,7 @@ Images inspected. Verified and applied the following corrections: p.213 adds `xu
 
 ## 13. Final p.225 descriptive-compound corrections
 
-The page image confirms `kalašer` with plain `l` (base `kala`, not `kaɫa`); `dasabirā` means ‘half-brother, best friend’ (not half-sister); and `pīražin` is analyzed with the linker `-a-` while the source surface spelling is unhyphenated. The lesson/glossary now separate the original source form from morphological segmentation and remove the unsupported sister gloss. Image verification for pp.213–225 is complete; learner-facing HOLD remains.
+The page image confirms `kalašer` with plain `l` (base `kala`, not `kaɫa`) and `dasabirā` means ‘half-brother, best friend’ (not half-sister). The earlier claim in this review that `pīražin` is explicitly analyzed with linker `-a-` is superseded by Section 25: the printed source gives `pīr + žin → pīražin` without explicit segmentation of `-a-`. Image verification for pp.213–225 is complete; learner-facing HOLD remains.
 
 
 ## 14. Superseding correction after direct inspection of p.222–223 images
