@@ -3939,5 +3939,45 @@
       "https://doi.org/10.20378/irb-51703"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniPresentStemConstructionsSourceAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_PresentStem_Constructions_SourceAudit_2026-12-13.md",
+    "status": "teacher-only-source-audit; Harsini-specific; present-indicative-subjunctive-imperative-prohibitive-described; irregular-have-and-go-preserved; clitic-uncertainty-qualified; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "presentIndicative": "§3.13.6.1, printed pp.162–164",
+      "presentSubjunctive": "§3.13.6.2, printed pp.165–166",
+      "imperativeProhibitive": "§3.13.6.3, printed pp.167–168",
+      "related": "§§3.13.3–3.13.5; §2.5.1"
+    },
+    "coreFindings": [
+      "Present Indicative, Present Subjunctive, Imperative and Prohibitive are based on the Harsini Present stem",
+      "Present Indicative uses ma-/m- and the preceding-host clitic =a with source-described conditioning",
+      "Present Subjunctive uses bi-/b- plus Present stem and Present endings",
+      "Imperative has only 2SG and 2PL; Prohibitive uses na- instead of bi-",
+      "dāštin ‘have’ has irregular Present Indicative and Present Subjunctive formations",
+      "č-/maču ‘go’ has an irregular 3SG Present Indicative form",
+      "2PL Imperative/Prohibitive may be formally ambiguous with 3PL Subjunctive",
+      "Segments /t/ and /a/ between Imperative/Prohibitive and following clitics are described cautiously"
+    ],
+    "caveats": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "Keep =a clitic distinct from verbal prefixes and suffixes",
+      "Preserve irregular forms of dāštin and ‘go’",
+      "Distinguish ni-ma- negative Present Indicative from na- negative Subjunctive and Prohibitive",
+      "bi- may be omitted in specified complex-verb contexts; do not generalize omission indiscriminately",
+      "2PL imperative/prohibitive and 3PL subjunctive may require contextual disambiguation",
+      "Inserted /t/ and /a/ before clitics have unsettled analysis",
+      "Some examples are attributed secondarily to Fattah; preserve provenance",
+      "Underlying audit did not independently inspect corpus transcription PDF or WAV audio",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "relatedAssessment": "laki/research-drafts/Course2_Harsini_PresentStem_Constructions_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "sourceLocators": [
+      "https://unora.unior.it/handle/11574/204065",
+      "https://doi.org/10.20378/irb-51703"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
