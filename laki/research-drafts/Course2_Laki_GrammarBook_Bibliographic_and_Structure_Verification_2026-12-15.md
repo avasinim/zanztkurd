@@ -68,6 +68,15 @@ The notice's description of comparative Laki–Sorani–Persian work is compatib
 
 The Kurdish Book House announcement links a cover image. Visual inspection shows the title **دستور زبان کردی لکی** and the English title **Laki Kurdish Grammar** on the cover/spread. The visible image is a cover/back-cover image, not the table of contents or copyright page. It does not expose a readable ISBN, edition statement, formal chapter titles, or the full internal structure. Image URL: https://kurdishbookhouse.com/wp-content/uploads/2024/02/20240221_203155-300x193.jpg. This visually confirms the title wording but does not close the primary-book inspection gate.
 
+
+## 4.2 A distinct, separately authored Laki grammar resource — do not conflate
+
+A separate Kurdipedia library record identifies **Kurdish Grammar LEKÎ Reference Book**, author **Murat Baran**, place of publication Germany, publisher **SERKEFTIN**, release date 2023. The record's description says it is romanized and intended for learners of the Lekî variety described there as Southern Kurdish. It names supporting contributors Mohamed Fatei, Sassan Haashemi, Ali Fatahi, Mihran Moradî and Mêhran Nurî. Kurdipedia explicitly says the PDF is unavailable; its listed source is the SERKEFTIN website. This is **not** the 198-page book by Eftekharnia, Afzali and Kavousi: authorship, publisher and presentation are different.
+
+The Kurdipedia record exposes a contents outline covering Laki features/alphabet, pronouns, diminutive suffixes, noun declension, present and past tenses, future, subjunctive, passive voice, adverbs, prepositions/circumpositions, adjectives and comparison, conjunctions/subordinate clauses, verb structure, numerals and verb stems. This outline is useful as a separate comparative topic checklist only. It is not a substitute for the unavailable PDF, does not verify the Eftekharnia book's chapter structure, and cannot be used to attribute individual forms to Harsin, Delfan or any other local variety without inspecting the actual examples and source notes.
+
+**Source:** Kurdipedia, “Kurdish Grammar LEKÎ Reference Book,” record dated 4 September 2023; author Murat Baran; publisher SERKEFTIN; PDF marked unavailable: https://www.kurdipedia.org/Default.aspx?lng=8&q=20230904181514518832. The record says its bibliographic source is https://serkeftin.com/en.
+
 ## 5. Next verification gate
 
 Obtain a lawful copy or clear photographs/scans of:
