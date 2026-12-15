@@ -229,3 +229,16 @@ For the anatomical and relational examples (`kwiř pādišā`, `kaf köwš`, `ka
 The audit also confirms the `gā(h)`/`xāna` subgroup: `tafrī(h) + gā(h) → tafrīgā(h)` and `mirda + šur- + xāna → mirdašurxāna`. The source presents these in the dependent-compound discussion while noting that `gā(h)` and `xāna` can also be analyzed as actual nominal derivational suffixes in some forms. Preserve both levels; do not force a single classification for every lexical item.
 
 No lesson or glossary head/qualifier labels were added in this pass because those labels would turn analytical interpretations into apparently source-attested facts. No learner-facing Laki prose was created. HOLD remains.
+
+## 29. gā(h)/xāna head-position and dual-analysis audit — 2026-12-15
+
+Direct comparison with source-verification §3.1 (printed p.222) confirms that `gā(h)` and `xāna` are the rightmost qualified heads in the two cited compound lexemes:
+
+- `tafrī(h)` (amusement/leisure, qualifier) + `gā(h)` (place, head) → `tafrīgā(h)` (place of leisure).
+- `mirda` (dead, qualifier) + `šur-` (Present stem ‘wash’) + `xāna` (house, head) → `mirdašurxāna` (mortuary/morgue).
+
+The source's wording is carefully dual: in this subsection these are presented as compound lexemes; elsewhere the author notes that `gā(h)` and `xāna` are sometimes analyzed as derivational suffixes. The lesson's current paragraph and glossary rows preserve this distinction. No change to either artifact is warranted.
+
+Terminology boundary: the phrase “as its head” applies to the semantic rightmost constituent (`gā(h)`/`xāna`), not to the first element. The base `tafrī(h)` must remain exactly as printed; do not normalize it to `tafrīg`. For `mirdašurxāna`, preserve `šur-` as the Present stem ‘wash’ and do not collapse it into a suffix.
+
+Read-back comparison: lesson V4.11 lines covering §4 and glossary V1.5 rows for `gā(h)` and `xāna` agree with the source-verification note. No source-supported correction was required. HOLD remains.
