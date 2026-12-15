@@ -782,3 +782,8 @@ Created `laki/research-drafts/Harsini_Word_Formation_Learner_Adaptation_Map_v1_0
 The map divides the Sorani V4.11 draft into its introduction, derivation, reduplication, compounding, the -a- / =a distinction, and summary/assessment. For each unit it records source-supported content, the adaptation work required, and risks that must not be introduced into Laki learner prose. It preserves Harsini as the evidence variety, separates source transcription/segmentation/gloss/translation/analysis, and keeps -a, -a-, =a and =ö distinct. It also retains the source-confirmed variants döwɫaman (p.214 and lexicon) and döwlaman (p.216) pending an explicit editorial headword decision.
 
 **Disposition: HOLD.** This is an editorial adaptation map, not a Laki lesson or linguistic approval. No Laki examples, paradigms or terminology were invented. Next gate: review terminology and produce only a small, source-bounded learner-facing Laki sample for independent linguistic/editorial review.
+
+
+## 64. Adaptation-map internal reference correction — 2026-12-14
+
+A consistency check against the actual V4.11 lesson headings found that the adaptation map's row label "§5 -a- and =a" implied a standalone section that does not exist. Corrected it to identify the linker/clitic distinctions across §§4.2–4.3. The row now distinguishes morphological linker `-a-`, conjunction clitic `=ö`, and distributive clitic `=a`; it explicitly prevents treating them as one morpheme. The manifest records this correction. The adaptation map remains editorial-only and HOLD; no Laki learner prose was invented or approved.
