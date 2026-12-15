@@ -252,3 +252,11 @@ Verified examples in §3.2: `kwiř` (son/head) + `pādišā` (king/qualifier) �
 Source §3.2 separately identifies `sā` or less integrated `sāhib` ‘owner’ as the head in `sā māɫ` and `sāhib ʕazā`; the following noun is the qualifier. These are retained as a distinct possessive/owner subgroup rather than silently merged into the preceding examples.
 
 Corrected glossary `sarā` segmentation from the ambiguous `sar + ā/āw` to the source-faithful `sar + āw/āv`, retaining the surface form `sarā`. Added the source-supported `sar + čupī` analysis for `sarčupī`, and clarified head/qualifier roles for `sā māɫ` and `sāhib ʕazā`. Lesson V4.11 already has the source-faithful subgroup headings and sequence; no lesson edit required. HOLD remains.
+
+## 31. Supersede stale suffix-inventory QA notes; classify verbal elements occurrence by occurrence — 2026-12-15
+
+Sections 104, 117, 119 and 159 contain earlier interpretations that are now superseded. The printed p.217 image check and the later corrected record (QA §23; archive §67 and §91) establish that `-kar`, `-dar`, `-xwar`, `-gīrān` and `-banān` are listed with leading hyphens and glosses in the §4.1 suffix inventory. Do not repeat the older claim that their suffix status is unestablished. Preserve the separate level of analysis: in §4.3.2 the complete lexemes `šīrxwar`, `fātakar` and `xanabanān` are analyzed as dependent compounds, with `-xwar` described as an agent noun, `-kar` as an agent noun and `-banān` as an action noun. The two descriptions are compatible, not mutually exclusive.
+
+Occurrence-level distinctions retained: `šīrxwar` = `šīr + -xwar`; `fātakar` = `fāta + -kar`; `xanabanān` = `xana + -banān`; `ziɫatirik` = `ziɫa + tirik-`, where `tirik-` is the Present stem ‘explode/break’, not a suffix. The source's complete-word glosses remain respectively ‘newborn/nursling’, ‘person who celebrates a funeral’, ‘henna-ing ceremony’, and ‘fear/dread/terror (literally explosion of the gallbladder)’. Do not infer unattested internal segmentation or general productivity from these lexical examples.
+
+Updated glossary entries for `šīrxwar` and `fātakar` to display the source-attested hyphenated suffix form consistently. Lesson V4.11 already has the correct suffix inventory and compound analyses; no lesson edit required. HOLD remains.
