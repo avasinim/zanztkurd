@@ -132,3 +132,8 @@ Re-inspection of the actual printed page images supersedes the earlier plain-`l`
 ## 19. Superseding p.219 transcription correction: dür, not dūr
 
 A second direct inspection of the printed p.219 image shows the base is `dür` ‘far’ → `düredür` ‘afar, far away’. The earlier transcription `dūr` in sections 12 and 17 and the assessment key was incorrect; the image's vowel is `ü`, not long `ū`. Lesson, glossary, and teacher key have been corrected to `dür`. The source's uncertainty about the medial `-e-` remains unchanged. The earlier `dūr` claim is withdrawn.
+
+
+## 20. Superseding p.215 transcription correction: qālī, not qāɫī
+
+The printed p.215 image reads `qālī` ‘carpet’ → `qālīča` ‘small carpet, rug’, with plain `l`, not emphatic `ɫ`. The earlier `qāɫī → qāɫīča` notation in section 12 was a misreading and is withdrawn. Lesson and glossary have been corrected to `qālī` and `qālīča`. This contrasts with the emphatic `ɫ` confirmed in `gwiɫ` (p.222) and `kaɫašer` (p.225); do not normalize these distinct source forms.
