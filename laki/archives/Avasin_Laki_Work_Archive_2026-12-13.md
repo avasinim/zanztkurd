@@ -867,3 +867,8 @@ Printed p.222 footnote 138 states that the usual Harsini word for ‘sun’ is x
 ## 76. Glossary V1.5 table integrity correction — 2026-12-14
 
 Read-back of the consolidated glossary found malformed rows in the first morphology table around `-banān`, `-xwar`, `gā(h)`, and `xāna`. Repaired each to the five-column table schema. The `-banān` row separates action-noun function from the whole-word gloss `xanabanān`; `-xwar` is linked to `šīrxwar` without calling it a proven suffix; `gā(h)` and `xāna` are separate rows retaining dual compound/nominal-derivation analysis. All tables rechecked: 35 rows/5 columns, 59 rows/5 columns, 29 rows/4 columns. Structural QA only; learner-facing HOLD remains.
+
+
+## 77. Printed p.222 correction: tafrī(h) + gā(h) — 2026-12-14
+
+The source gives `tafrī(h)` ‘amusement, leisure’ + `gā(h)` ‘place’ → `tafrīgā(h)` ‘place of leisure’. Corrected the lesson and glossary from the inaccurate segmentation `tafrīg + gā(h)` to `tafrī(h) + gā(h)`, preserving the source's parenthesized `h`. Learner-facing HOLD remains.
