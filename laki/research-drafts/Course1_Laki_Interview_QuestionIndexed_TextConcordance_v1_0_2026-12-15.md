@@ -8,7 +8,7 @@
 ## 1. Editorial protocol
 
 - The Laki source strings below are preserved as printed in the article. No Avasin normalization is silently applied.
-- The article's interview questions are used as stable locators: Q1–Q8. The biographical introduction is BIO.
+- The article's interview questions are used as stable locators: Q1–Q9. The biographical introduction is BIO.
 - A form's presence in a written text does not establish its exact pronunciation. No IPA, phonetic segmentation, or audio timecode is supplied.
 - Glosses below are **contextual topic labels**, not validated dictionary definitions. Lexical sense, inflection, clitic boundaries and dialect attribution require specialist review.
 - Repeated instances within the duplicated Library extraction are not counted as independent tokens.
@@ -31,41 +31,41 @@
 
 ## 3. First-pass source-form register
 
-These are searchable source strings, not a normalized vocabulary list. The “topic tag” is only a locator aid.
+These are searchable source strings, not a normalized vocabulary list. The “topic tag” is only a locator aid. The line references point to the rendered public article opened on 2026-12-15; they are paragraph locators, not page numbers. They identify the first directly relevant occurrence unless multiple lines are listed.
 
-| Source form (verbatim) | Locator | Topic tag | Review note |
+| Source form (verbatim) | Interview locator | Topic tag | Public-page line | Review note |
 |---|---|---|---|
-| `دەنگناسی` | Q2 | phonology | Appears in the description of the book's first part; verify terminology against the book |
-| `کردە` | Q2 | verb | Book-part label; verify whether the source uses it as a grammatical term in this context |
-| `نوم` | Q2 | noun | Book-part label; do not normalize spelling here |
-| `گوروو نومی` | Q2 | noun phrase / nominal group | Exact phrase retained; segmentation and translation require review |
-| `پیت` | Q2 | letter / orthography | Context concerns letters and writing |
-| `ڕێنووس` | Q2 | orthography | Exact form in the interview |
-| `ئزافە` | Q2 | ezafe | Technical term used in discussion of orthography |
-| `بڕگە` | Q2 | syllable | Occurs in the comparison of syllable structure |
-| `دیالکتە` | Q2–Q3 | dialect | Technical term; compare spelling variants in the same source |
-| `ئرگتیڤ` | Q3 | ergativity | Interviewee's typological claim; verify independently |
-| `نائرگتیڤ` | Q3 | non-ergative | Occurs in the qualification about some varieties |
-| `مورفولوژی` | Q3 | morphology | Technical term |
-| `ڕیشە` | Q3 | root | Context: word formation with roots and affixes |
-| `پێشگر` | Q3 | prefix | Context: affixation |
-| `نامگر` | Q3 | affix | Exact form; do not silently replace with a preferred technical term |
-| `پاشگر` | Q3 | suffix | Context: affixation |
-| `فونولوژی` | Q3 | phonology | Technical term; source also gives parenthetical gloss |
-| `فونیم` | Q3 | phoneme | Inventory counts are attributed claims, not validated here |
-| `دەنگدار` | Q3 | voiced / vowel-related wording | Exact context must be checked before assigning a narrow phonetic gloss |
-| `بێدەنگ` | Q3 | voiceless / consonant-related wording | Exact context must be checked before assigning a narrow phonetic gloss |
-| `دیفتونگەل` | Q2 | diphthongs | Technical term in book description |
-| `فەرهەنگ ڤتەیی` | Q5 | dictionary | Context: calls for compiling a Laki dictionary |
-| `فولکلور` | Q5 | folklore | Cultural/lexical context |
-| `وشەسازی` | Q5 | word formation | Explicitly named as a research/teaching need |
-| `ڕێزوان‌نووسی` | Q5 | grammar writing | Preserve the half-space as printed |
-| `زوان داڵکەیی` | Q4–Q6 | mother tongue | Sociolinguistic context; confirm exact lexical analysis |
-| `شوناس` | Q6 | identity | Context: identity and language |
-| `ئورگانیزە کردن` | Q8–Q9 | organizing | Multiword expression; retain as a phrase |
-| `بنکەل زوانی فێرکاری` | Q5 | language-learning resources | Phrase needs native-speaker review before translation |
-| `کتاوخانە` | Q9 | library | Context: Kurdish libraries |
-| `کوردی بنۆسیمن` | CLOSE | write Kurdish | Preserve the full closing phrase; no normalized rewrite |
+| `دەنگناسی` | Q2 | phonology | L35 | Appears in the description of the book's first part; verify terminology against the book |
+| `کردە` | Q2 | verb | L35–L36 | Book-part label; verify whether the source uses it as a grammatical term in this context |
+| `نوم` | Q2 | noun | L35–L36 | Book-part label; do not normalize spelling here |
+| `گوروو نومی` | Q2 | noun phrase / nominal group | L35–L36 | Exact phrase retained; segmentation and translation require review |
+| `پیت` | Q2 | letter / orthography | L35 | Context concerns letters and writing |
+| `ڕێنووس` | Q2 | orthography | L35 | Exact form in the interview |
+| `ئزافە` | Q2 | ezafe | L35 | Technical term used in discussion of orthography |
+| `بڕگە` | Q2 | syllable | L36 | Occurs in the comparison of syllable structure |
+| `دیالکتە` | Q2–Q3 | dialect | L36 | Technical term; compare spelling variants in the same source |
+| `ئرگتیڤ` | Q3 | ergativity | L39 | Interviewee's typological claim; verify independently |
+| `نائرگتیڤ` | Q3 | non-ergative | L39 | Occurs in the qualification about some varieties |
+| `مورفولوژی` | Q3 | morphology | L40 | Technical term |
+| `ڕیشە` | Q3 | root | L40 | Context: word formation with roots and affixes |
+| `پێشگر` | Q3 | prefix | L40 | Context: affixation |
+| `نامگر` | Q3 | affix | L40 | Exact form; do not silently replace with a preferred technical term |
+| `پاشگر` | Q3 | suffix | L40 | Context: affixation |
+| `فونولوژی` | Q3 | phonology | L40 | Technical term; source also gives parenthetical gloss |
+| `فونیم` | Q3 | phoneme | L40 | Inventory counts are attributed claims, not validated here |
+| `دەنگدار` | Q3 | voiced / vowel-related wording | L35, L40 | Exact context must be checked before assigning a narrow phonetic gloss |
+| `بێدەنگ` | Q3 | voiceless / consonant-related wording | L35, L40 | Exact context must be checked before assigning a narrow phonetic gloss |
+| `دیفتونگەل` | Q2 | diphthongs | L35 | Technical term in book description |
+| `فەرهەنگ ڤتەیی` | Q5 | dictionary | L47 | Context: calls for compiling a Laki dictionary |
+| `فولکلور` | Q5 | folklore | L47 | Cultural/lexical context |
+| `وشەسازی` | Q5 | word formation | L48 | Explicitly named as a research/teaching need |
+| `ڕێزوان‌نووسی` | Q5 | grammar writing | L48 | Preserve the half-space as printed |
+| `زوان داڵکەیی` | Q4–Q6 | mother tongue | L42, L48, L50–L51 | Sociolinguistic context; confirm exact lexical analysis |
+| `شوناس` | Q6 | identity | L51 | Context: identity and language |
+| `ئورگانیزە کردن` | Q8–Q9 | organizing | L56–L57 | Multiword expression; retain as a phrase |
+| `بنکەل زوانی فێرکاری` | Q5 | language-learning resources | L48 | Phrase needs native-speaker review before translation |
+| `کتاوخانە` | Q9 | library | L59 | Context: Kurdish libraries |
+| `کوردی بنۆسیمن` | CLOSE | write Kurdish | L62 | Preserve the full closing phrase; no normalized rewrite |
 
 ## 4. Potential morphology / grammar follow-up targets
 
