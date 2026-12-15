@@ -68,3 +68,22 @@ Retain “conversion” as a historical syllabus label only until the original l
 
 ---
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 8. Historical project-artifact recovery — 2026-12-15
+A targeted repository search recovered the earlier word-formation artifacts. These are project records, not independent linguistic sources, but they help determine what the historical lesson actually taught:
+
+1. `Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md` (read-back SHA at audit time: `e15a5fb554a6a267ebbf9e2e73858f3265d33034`) is explicitly titled “Derivation, Reduplication and Compounding”. Its opening states that Chapter 4 presents these three processes. Its learning objectives cover derivation, affixes, reduplication and compound types. No “conversion” section or objective was found in the recovered text.
+2. Earlier `Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md` (SHA: `7e061bd5d8f3955a0bc7a597436c28a19fa19d0d`) has the same three-process framing.
+3. `Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md` (SHA: `35b5b83a527b89c4e2be1deee542f0736c417099`) states that the assessment covers the three principal processes Derivation, Reduplication and Compounding.
+4. `Harsini_Word_Formation_Learner_Adaptation_Map_v1_0_2026-12-14.md` (SHA: `89b5c8803c54b6cadaf111f48c73c4a8f8c59abf`) maps the recovered draft's same three sections and explicitly treats it as an adaptation map, not a learner-ready Laki lesson.
+5. The cross-artifact review `QA_Harsini_Word_Formation_Cross_Artifact_Review_v4_11_v1_5_2026-12-12.md` records the relationship among the lesson, glossary, teacher assessment and student copy, and confirms that V4.11 remained a Sorani explanatory draft rather than final learner-facing Laki prose.
+
+**Historical conclusion:** In the recovered word-formation lesson family, “conversion” is not a separate taught section or assessment domain. The earlier lesson family follows Belelli Chapter 4's three-part structure. This does not prove that no separate historical lesson file ever existed elsewhere, but no such separate artifact was found in the current repository tree during this search. Therefore, do not add a fourth “conversion” unit to the recovered word-formation lesson merely because the word appears in an older syllabus/topic list. If the user later supplies a separate source file, reassess it independently.
+
+## 9. Updated disposition
+The evidence now supports treating “conversion” as an unresolved legacy syllabus label, not as a verified standalone Course 2 unit. The source-backed teaching content currently available is:
+- Chapter 4: derivation, reduplication and compounding;
+- §3.2 and §3.9: lexical category flexibility, adjective-adverbs and adverb-nouns.
+
+Keep the research audit separate from the learner lesson. The original word-formation draft still requires complete Laki adaptation, source-page and transcription/audio checks, expert review, and curriculum-sequence approval.
