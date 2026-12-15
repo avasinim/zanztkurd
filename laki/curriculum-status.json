@@ -1874,9 +1874,11 @@
         "p.213: added xu(b) → xubī, kwilfat → kwilfatī, and döwɫaman → döwɫamanī for -ī.",
         "p.215: corrected qāɫī → qāɫīča, preserving source ɫ.",
         "p.219: corrected the base for düredür to dūr; preserved uncertainty about medial -e-; recorded kišmiš (?) as uncertain.",
-        "Teacher assessment Q11 key now identifies source base dūr; student copy unchanged."
+        "Teacher assessment Q11 key now identifies source base dūr; student copy unchanged.",
+        "p.225 final check: kalašer has plain l and base kala; dasabirā means ‘half-brother, best friend’ (not half-sister); pīražin source spelling is unhyphenated and its linker analysis is pīr + -a- + žin."
       ],
-      "limitation": "This is source-image verification and editorial correction, not learner-facing approval."
+      "limitation": "This is source-image verification and editorial correction, not learner-facing approval.",
+      "chapter4ImageCoverage": "complete for printed pp.213-225"
     }
   }
 }
