@@ -142,3 +142,8 @@ Images inspected. Verified and applied the following corrections: p.213 adds `xu
 ## 13. Final p.225 descriptive-compound corrections
 
 The page image confirms `kalašer` with plain `l` (base `kala`, not `kaɫa`); `dasabirā` means ‘half-brother, best friend’ (not half-sister); and `pīražin` is analyzed with the linker `-a-` while the source surface spelling is unhyphenated. The lesson/glossary now separate the original source form from morphological segmentation and remove the unsupported sister gloss. Image verification for pp.213–225 is complete; learner-facing HOLD remains.
+
+
+## 14. Superseding correction after direct inspection of p.222–223 images
+
+The prior structural-QA note that `xanabanān` should not be attributed to a specific verb is superseded. Printed p.223 explicitly describes `-banān` as an action noun from ‘to block, tie, apply’; the whole word means ‘henna-ing ceremony’. Also, `fāta` is ‘opening chapter (Ar. sūra) of the Quran’, not specifically Fatiha. Printed p.222 gives `(gwil)` with plain `l`, not `ɫ`. Lesson and glossary now follow these source details. Earlier statements in sections 11 and 13 are historical and superseded by this correction. HOLD remains.
