@@ -1873,8 +1873,8 @@
       "findings": [
         "p.213: added xu(b) → xubī, kwilfat → kwilfatī, and döwɫaman → döwɫamanī for -ī.",
         "p.215: corrected qāɫī → qāɫīča, preserving source ɫ.",
-        "p.219: corrected the base for düredür to dūr; preserved uncertainty about medial -e-; recorded kišmiš (?) as uncertain.",
-        "Teacher assessment Q11 key now identifies source base dūr; student copy unchanged.",
+        "p.219: corrected the base for düredür to dür; preserved uncertainty about medial -e-; recorded kišmiš (?) as uncertain.",
+        "Teacher assessment Q11 key now identifies source base dür; student copy unchanged.",
         "p.225: source output is kaɫašer with emphatic lateral ɫ; its first constituent is kala ‘head’, so preserve kala + šer → kaɫašer.",
         "p.222: source has (gwiɫ) ‘flower’ with emphatic lateral ɫ.",
         "p.223: fāta means ‘opening chapter (Ar. sūra) of the Quran’, not specifically the named Fatiha.",
@@ -1888,6 +1888,13 @@
         "p222": "(gwiɫ) ‘flower’ with emphatic ɫ",
         "p225": "kala ‘head’ + šer ‘lion’ → kaɫašer ‘rooster’; output has emphatic ɫ",
         "supersedes": "Earlier notes that read gwil and kalašer with plain l."
+      },
+      "supersedingDuredurCorrection": {
+        "status": "verified from printed p.219 image",
+        "sourceForm": "dür ‘far’",
+        "derivedForm": "düredür ‘afar, far away’",
+        "linker": "-e-; source remains uncertain whether Persian ezāfe =e or occasional variant of -a-",
+        "supersedes": "Earlier transcription dūr in the lesson, glossary, and teacher key."
       }
     },
     "glossaryTableIntegrity": {
