@@ -2670,5 +2670,45 @@
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2StemAlternationsCausativesPassivesAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_StemAlternations_Causatives_Passives_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §§3.13.1.1–3.13.1.4, pp.145–152",
+    "itemCount": 12,
+    "itemCodes": [
+      "SA01",
+      "SA02",
+      "SA03",
+      "SA04",
+      "SA05",
+      "SA06",
+      "SA07",
+      "SA08",
+      "SA09",
+      "SA10",
+      "SA11",
+      "SA12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "distinguish four source-described predictable patterns: final /ī,y/, -yā-, final /d,t/, and -is(t)/-s(t)",
+      "record Present and Past stems separately for unpredictable verbs",
+      "preserve all asterisks, parentheses and uncertainty markers",
+      "distinguish source-attested forms from reconstructions and secondary citations",
+      "do not equate -in-/-ān- derivation with uniformly factitive causation",
+      "do not assume every verb has a causative/transitivized counterpart",
+      "passive -ir-/-yā- is sparse and Laki-Kermanshahi-specific in the source",
+      "proposed -iryā- Past passive remains hypothetical",
+      "distinguish simple-verb morphological passive from lexical valency changes in complex verbs",
+      "no invented forms, paradigms or examples"
+    ],
+    "remainingGates": [
+      "verify forms and examples against printed-page images pp.145–152",
+      "inspect separate corpus transcription/audio",
+      "native-speaker and independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
