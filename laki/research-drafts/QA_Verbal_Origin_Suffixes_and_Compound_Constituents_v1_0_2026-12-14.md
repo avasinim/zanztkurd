@@ -4,25 +4,25 @@ Source: Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexico
 Status: source-text correction; learner-facing HOLD.
 
 ## Correction to the previous audit
-The earlier claim that §4.1 explicitly treats -kar, -dar, -xwar, -gīrān and -banān themselves as derivational suffixes was too strong and is withdrawn.
+The earlier claim that §4.1 did not explicitly identify -kar, -dar, -xwar, -gīrān and -banān as suffixes was too conservative and is withdrawn.
 
 The source's wording is more specific:
 1. §4.1 says **-ar and -ān** (the latter probably from Persian) form agent and action nouns from the Present stem of verbs.
 2. It then says the resulting items generally participate in the formation of complex lexemes through further suffixation and/or composition.
-3. In the following list, it records -kar ‘doer’, -dar ‘giver’, -xwar ‘eater’, -gīrān ‘taking’ and -banān ‘application, blockage’. The passage does not explicitly state that each of these five is itself a suffix, nor does it provide a mechanical segmentation deriving each from -ar/-ān plus an independently attested base.
+3. The continuation on printed p.217 lists -kar ‘doer’, -dar ‘giver’, -xwar ‘eater’, -gīrān ‘taking’ and -banān ‘application, blockage’ with leading hyphens, in the suffix inventory. The printed page image confirms their suffix notation. It does not provide a mechanical segmentation deriving each from -ar/-ān plus an independently attested base.
 4. In §4.3.2, particular whole words are explicitly analyzed as compounds containing agent nouns or action nouns from verbs.
 
-Therefore, describe the five forms conservatively as **agent/action-related forms listed in the continuation of §4.1**, not as five independently established suffixes. In §4.3.2, describe their role in the specific whole-word compounds exactly as the author does.
+Therefore, describe the five forms as **suffixes listed in the continuation of §4.1**, with agent/action functions and the source glosses shown; do not mechanically derive them from -ar/-ān. In §4.3.2, describe their role in the specific whole-word compounds exactly as the author does.
 
 ## Occurrence-level evidence
 
 | Form | §4.1 wording/context | §4.3.2 whole-word analysis | Safe editorial description |
 |---|---|---|---|
-| -kar | Listed as ‘doer’ after the discussion of -ar/-ān agent/action nouns. | fāta + -kar (agent noun from ‘do’) → fātakar; qwitqwit + -kar + -a → qwitqwitkara. | Agent-noun form listed in §4.1; constituent in these specific compounds. Do not label -kar a proven suffix by itself. |
-| -dar | Listed as ‘giver’ in the same list. | māɫ + hāɫu + nīšān + -dar + -a → (māɫ)hāɫunīšāndara. | Agent-noun form listed in §4.1; constituent in the documented multi-element compound. |
-| -xwar | Listed as ‘eater’. | šīr + -xwar (agent noun from ‘eat’) → šīrxwar. | Agent-noun form listed in §4.1; compound constituent in this example. |
-| -gīrān | Listed as ‘taking’. | das + -gīrān (taking) + -ī → dasgīrānī. | Action-noun form listed in §4.1; compound constituent with further derivational -ī. |
-| -banān | Listed with source gloss ‘application, blockage’. | xana + -banān (action noun from ‘block, tie, apply’) → xanabanān. | Action-noun form listed in §4.1; compound constituent. Preserve the source gloss and its semantic uncertainty. |
+| -kar | Listed as ‘doer’ after the discussion of -ar/-ān agent/action nouns. | fāta + -kar (agent noun from ‘do’) → fātakar; qwitqwit + -kar + -a → qwitqwitkara. | Suffix listed in §4.1 as ‘doer’; constituent in these specific compounds. |
+| -dar | Listed as ‘giver’ in the same list. | māɫ + hāɫu + nīšān + -dar + -a → (māɫ)hāɫunīšāndara. | Suffix listed in §4.1 as ‘giver’; constituent in the documented multi-element compound. |
+| -xwar | Listed as ‘eater’. | šīr + -xwar (agent noun from ‘eat’) → šīrxwar. | Suffix listed in §4.1 as ‘eater’; compound constituent in this example. |
+| -gīrān | Listed as ‘taking’. | das + -gīrān (taking) + -ī → dasgīrānī. | Suffix listed in §4.1 as ‘taking’; compound constituent with further derivational -ī. |
+| -banān | Listed with source gloss ‘application, blockage’. | xana + -banān (action noun from ‘block, tie, apply’) → xanabanān. | Suffix listed in §4.1 as ‘application, blockage’; compound constituent. Preserve the source gloss and its semantic uncertainty. |
 
 ## Other source distinctions relevant to this correction
 - §4.1 separately describes -a as forming concrete nouns, including after complex lexemes with verbal-origin elements.
@@ -142,3 +142,8 @@ The printed p.215 image reads `qālī` ‘carpet’ → `qālīča` ‘small car
 ## 21. Preserve uncertainty and gloss for kišmiš, p.219
 
 The printed p.219 image gives `kišmiš` ‘raisin’ followed by `(?)`. The lesson now records the source gloss ‘raisin’ (Kurdish: مویز/کشمش) while retaining the uncertainty marker; the glossary records it as an uncertain lexical form without assigning a segmentation or treating it as decisive evidence for reduplication.
+
+
+## 15. Superseding suffix-inventory correction — printed pp.216–217
+
+A direct inspection of the printed source images resolves the earlier overly conservative interpretation in sections 1–3. Printed p.216 states that `-ar` and `-ān` form agent and action nouns from Present stems of verbs and introduces the continuation of the inventory. Printed p.217 visibly lists `-kar`, `-dar`, `-xwar`, `-gīrān`, and `-banān` with leading hyphens and their respective glosses. These are suffixes in the source inventory, not merely unclassified agent/action forms. The earlier statement that the source did not explicitly identify them as suffixes is withdrawn. Keep their suffix status in §4.1 distinct from the analysis of complete lexemes in §4.3.2, where some occur as constituents of compounds or receive further suffixation. Do not infer a mechanical segmentation deriving the five from `-ar/-ān`. The lesson and glossary have been corrected to reflect this. HOLD remains.
