@@ -452,3 +452,29 @@ Prefixation is less widespread than suffixation; fewer prefixes participate in l
 ### Disposition
 
 **Source-backed Harsini derivation audit completed.** The next source subsection is §4.2 Reduplication (printed pp.218–220), followed by §4.3 Compounding (pp.220–226).
+
+
+
+## Source audit: Reduplication (§4.2)
+
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 4 §4.2, printed pp.218–220. The full searchable text was checked against the official open-access book record. All evidence below is Harsini-specific; it must not be generalized to every Laki variety.
+
+### Structural patterns and meanings
+
+1. **Simple juxtaposition of an unchanged base:** mostly adjectives/adverbs, but also nouns; typically conveys repetition, distribution or intensity. Examples: tön → töntön ‘very quickly’; zü/zī → zīzī ‘very early’ (p.218).
+2. **Onomatopoeic reduplication:** repeated sound/noise terms: taktak ‘knock’, čiřčiř ‘drip’, wāpwāp ‘bow-wow’, qwitqwit ‘cluck-a-luck’, myowmyow ‘meow-meow’ (pp.218–219).
+3. **A linking vocalic element:** the repeated terms may be linked by -a- or conjunction clitic =ö: kiz → kizakiz ‘(continuous or intense) burning sensation’; qwit → qwitöqāt ‘(continuous or intense) cackling’. One example has -e-, dür → düredür ‘afar, far away’; Belelli explicitly leaves open whether this is Persian ezāfe =e or an occasional context-conditioned variant of -a- (p.219).
+4. **Arabic broken plural as the second element:** řasm → řasmřosüm ‘customs and traditions’ (p.219). Do not reinterpret this as a regular productive Harsini plural rule.
+5. **Internal vowel or initial-consonant alternation:** the second element may change its vowel, often to /ā/, or its initial consonant, often to /m/, with or without a linker. The /m/-alternation frequently yields a generic plural sense, roughly ‘X and the like’: taɫā, zař → taɫāmaɫā, zařömař; ʕaxd → ʕaxdömaxd; qāčāq → qāčāqömāčāq; jaŋ → jaŋimaŋ (p.219). The source also lists xitīmitī ‘tickle’ and kišmiš ‘raisin’ with a question mark; retain that uncertainty.
+6. **Echoic reduplication:** described as very productive in Harsini, creating neologisms and wordplay. Examples from the texts: xiftilīxiftān and nāzīlīnāzān (p.220). These are attested playful forms, not templates from which to invent ordinary vocabulary.
+7. **Distributive phrases with clitic =a:** two repeated words joined by =a express ‘from X to X’ / distribution: māɫa māɫ ‘from house to house’; viɫāta viɫāt ‘from village to village’; šara šar ‘from town to town’; sarbāna sarbān ‘from roof to roof’; yaka yak ‘one by one’ (p.220). Fattah (2000:749) reports preservation of full preposition va between terms (žīr va žīr ‘secretly, discreetly’); Belelli confirms only one Harsini corpus example, xana va xana ‘from smile to smile’ [1:99], and notes that va may be conditioned by the final -a of the repeated form, which could otherwise obscure clitic =a.
+
+### Evidence and teaching cautions
+
+- Reduplication is not one uniform operation: the source distinguishes unchanged repetition, sound-symbolic forms, linking elements, broken-plural second terms, internal alternations, echoic formations and distributive constructions.
+- Meanings are construction-sensitive: intensity/repetition, sound imitation, generic ‘X and the like’, and spatial or numerical distribution must not be collapsed into one gloss.
+- The author calls echoic reduplication very productive, but this does not authorize inventing new forms for learner examples. Use only attested examples unless a separate elicitation/validation process is documented.
+- Preserve the exact source transcription, segmentation and uncertainty markers. In particular, keep the question mark on kišmiš and the author's uncertainty about -e-.
+- This is a research audit, not finished learner-facing Laki prose. Avasin-script renderings must be stored as a separate editorial layer. Appendix index 386 is not proof of a canonical course lesson number; the historical Course 2 numbering conflict remains unresolved.
+
+**Disposition:** source-backed research outline only. Next source section: §4.3 Compounding, printed p.220 onward.
