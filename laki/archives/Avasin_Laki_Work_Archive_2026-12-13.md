@@ -1473,3 +1473,12 @@ The official SERKEFTIN product page for *Kurdish Grammar LEKÎ Reference Book* w
 Re-opened the public PHAIDRA yearbook PDF. The extracted text contains 4,322 lines and ends at printed page 199, while the contents page lists the Murat Baran review at printed page 275. The review body is therefore not verified in the accessible extraction. Withdraw the former §182 claims about the review being read, its supposed bibliographic line (Eigenverlag, 2023, 122 pages, €11.21), its evaluative/classification statements, and the invalid line range 8630–8651. The audit and curriculum manifest now state that only the contents entry is verified. Yearbook ISBN/DOI must not be misattributed to Baran's book. Next gate: obtain the complete lawful yearbook at printed p.275 and Baran's own title/copyright pages. No learner lessons/index, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 185. Course 2 — official Baran book contents outline and Laki alphabet-audio post — 2026-12-15
+
+Opened the official SERKEFTIN product page for *Kurdish Grammar LEKÎ Reference Book*. Its visible outline covers Laki features/alphabet; six pronoun types; diminutive suffixes and noun declension; present, past and future; subjunctive, passive; adverbs; prepositions/circumpositions; adjective uses and formation; conjunctions/subordinate clauses; simple, compound and separable verbs; numbers/dates; and verb stems. The page says the material is romanized and markets it as a beginner/first-steps resource with tables, conjugation formulas and examples. These are seller-provided descriptions and an online outline, not the physical book's verified chapter list or inspected grammar evidence.
+
+Also opened the linked SERKEFTIN post “Kurdish Grammar LEKÎ Reference Book (Alphabet),” dated 7 June 2023 and categorized under Audio files with Laki tags. The rendered post exposes no playable/downloadable audio asset or transcript. Only the existence/date/category of the post is verified; its pronunciation content and relation to the book remain unverified. Audit and manifest updated. No learner lesson/live index, main branch, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
