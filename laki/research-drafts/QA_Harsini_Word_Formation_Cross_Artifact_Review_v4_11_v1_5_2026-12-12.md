@@ -423,3 +423,14 @@ Completed a first item-by-item audit of all 12 assessment prompts against lesson
 - Q3, Q4, Q6, and Q7 match the lesson's attested classifications on the current evidence. Q5's revised key distinguishes internal -a- from the §3.1.5.2 open/free compound marker =a. Q9–Q11 remain provisionally aligned; their detailed rubric/source audit is not yet closed.
 
 No claim of full assessment validation: distractor quality, item difficulty, and independent teacher/learner pilot remain open. HOLD remains in force.
+
+
+## 49. Assessment items 9–11: source and rubric audit — 2026-12-15
+
+Audited the three short-answer items against Belelli (2021), §4.1 p.218, §4.2 p.219, §4.3.1 p.221, the full lesson V4.11, and glossary V1.5.
+
+- Q9: the key is source-aligned. Belelli identifies `sā` as ‘shadow’ and analyzes `hām-` as shared possession of the quality/property expressed by the base; `hāmsā` is glossed ‘neighbour’, literally ‘one who shares the (same) shadow’. Keep this as the author's literal analysis, not as an independently established etymology. The 3-point rubric appropriately tests base meaning, prefix function, and composition of the literal gloss.
+- Q10: the key correctly limits the evidence to Harsini spoken in Harsin and requires comparative evidence before extending claims to all Laki varieties. It is a methodological reasoning item rather than a recall item; keep the answer open to equivalent formulations that state the dialect and evidence limitation.
+- Q11: both examples are directly supported as uncertainty cases: `daspā` has the source's question-marked gloss on p.221; `düredür` on p.219 has base `dūr` and an explicitly unresolved medial `-e-` (Persian ezāfe `=e` versus an occasional variant of `-a-`). The key correctly preserves both uncertainties. Rubric: one point for each valid source-grounded example and one point for explaining the uncertainty of both; do not award full credit for naming forms without explanation.
+
+No edits to Q9–Q11 prompts, keys, or rubrics were necessary. All three are provisionally source-aligned. Remaining assessment blockers are distractor plausibility, difficulty calibration, and independent teacher/learner pilot. HOLD remains in force.
