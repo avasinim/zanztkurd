@@ -1807,6 +1807,17 @@
       "Preserve source variants döwɫaman (p.214/lexicon) and döwlaman (p.216) pending an explicit learner-headword policy."
     ],
     "nextGate": "Draft only a small Laki learner-facing sample after terminology review; require independent linguistic/editorial review before extending or publishing.",
-    "lastCorrection": "Corrected the adaptation-map section reference: linker/clitic distinctions belong across §§4.2–4.3, not a standalone §5. No learner-facing Laki prose has been drafted."
+    "lastCorrection": "Corrected the adaptation-map section reference: linker/clitic distinctions belong across §§4.2–4.3, not a standalone §5. No learner-facing Laki prose has been drafted.",
+    "boundaryReview": {
+      "artifact": "laki/research-drafts/Harsini_Word_Formation_Learner_Adaptation_Map_v1_0_2026-12-14.md",
+      "status": "reviewed; editorial HOLD",
+      "findings": [
+        "Derivation, reduplication and compounding have distinct core diagnostics, but individual complex words may combine processes.",
+        "The verbal-origin elements -kar, -dar, -xwar, -gīrān and -banān appear in both derivational inventories and compound analyses; each occurrence needs source-level classification, without assuming one universal status.",
+        "The clitic =ö may link reduplicated elements or copulative compound constituents; its presence alone does not determine the word-formation class.",
+        "Keep -a-, =a and =ö distinct; preserve ambiguity in bī-/bā- analyses."
+      ],
+      "nextGate": "Source-by-source audit of every occurrence of -kar/-dar/-xwar/-gīrān/-banān before drafting learner-facing Laki prose."
+    }
   }
 }
