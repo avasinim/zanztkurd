@@ -117,3 +117,53 @@ The archive itself warns that it is not a verbatim copy of all lesson texts, tha
 - The newer checkpoint sequence 35–39 aligns by topic order with appendix items 369–373; Lesson 40 Coordination aligns with appendix items 378–380.
 - The older snapshot's 35–40 clause/word-formation sequence overlaps with appendix items 381–387, but exact mapping remains unresolved.
 - Do not renumber or declare a canonical sequence until the original lesson artifacts/conversation records are recovered. Keep “lesson number” and “appendix index number” as distinct fields.
+
+
+## Source audit of Lesson 40 — Coordination (§3.14.1)
+
+**Primary source:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.14.1, printed pp.195–196, examples (411)–(416). The source was checked in its searchable full text. The evidence below is specifically Harsini; it is not a Laki-wide generalization.
+
+### Scope and analysis
+
+Belelli states that the conjunctions introduced in §3.12 for coordinating words and phrases are also used to join grammatically equivalent clauses and sentences. The section documents:
+
+1. **Additive coordination — `=ö` ‘and’** (411):  
+   `kwič(i)k-a m-e=a dar=ī=ö ma-č-u`  
+   Source segmentation/gloss: `stone-DEF IND-give.PRS=DRCT door=BP.3SG=CONJ IND-go.PRS.3SG`.  
+   Translation: ‘He places the rock at its entrance and goes away.’ [4:136]
+
+2. **Negative coordination — `na … (=ö) na` ‘neither … nor’** (412):  
+   `na jin=am na āyimīzā-yk=am`  
+   Gloss: `neither sprite=COP.PRS.1SG nor human.being-INDF1=COP.PRS.1SG`.  
+   Translation: ‘I’m neither a sprite nor a human being.’ [1:46]
+
+3. **Alternative / paired coordination — `či … (=ö) či`** (413):  
+   `či bi-gir-in či na-gir-in, ī řasm=a bās dāšt=ün`  
+   Gloss: `what SBJV-get.PRS-3PL what NEG-get.PRS-3PL PROX tradition=DEM must have.PST=COP.PST.3PL`.  
+   Translation: ‘whether they get it [i.e. a medical certificate] or not, they must maintain this [i.e. the pāxasür] tradition.’ [laki_conv_1, 6:57–6:59]
+
+4. **Disjunctive coordination — `yā` and `yā … (=ö) yā` ‘or / either … or’** (414):  
+   `yā da māɫ=in yā dwā(n)za māɫ=in`  
+   Gloss: `either ten house=COP.PRS.3PL or twelve house=COP.PRS.3PL`.  
+   Translation: ‘they are (composed by) ten or twelve households.’ [laki_conv_1, 11:08–11:10]
+
+5. **Adversative coordination — `valī` ‘but, however’** (415):  
+   The source gives a longer conditional exchange in which `valī` links two clauses of equal rank. Preserve the full source string in the primary source transcription; do not reduce it to a fabricated minimal example. The example begins `agar si dit-a=t b-e-y` and contains `... valī xu dī ar ...`; translation in the source: ‘If you’ll give (me) your three daughters I won’t kill you but, well then, if you won’t give them (to me) I’ll eat you.’ [2:18]
+
+6. **Juxtaposition without an overt conjunction** (416):  
+   `mö-w(i)rš-in-e ma-n-ī=a tu daɫq=e m-āž-e=a bin xwirjīn`  
+   The source glosses a sequence of coordinated actions: ‘She fries it, puts it in a packet (and) throws it to the bottom of the saddlebag.’ [1:68]
+
+Belelli additionally notes that clauses/sentences can be linked after a pause by discourse particles or adverbs such as `=īš` ‘too’, `anü` ‘then’, `faqat` ‘only/just’, `āxir` ‘finally’, `řāsī` ‘by the way’, and `yaʕnī` ‘that is to say’. These are described as discourse-linking resources, not all as conjunctions of the same grammatical class.
+
+### Evidence assessment
+
+- **Verified from source text:** the categories above, the six example numbers, source transcriptions as reproduced in the searchable text, glosses/translations, and Harsini-specific attribution.
+- **Important distinction:** `=ö` is a clitic conjunction; the section also permits omission of the clitic in paired patterns and permits asyndetic juxtaposition. Do not present every coordination as requiring an overt conjunction.
+- **Cross-reference:** §3.12 is the prior description of conjunctions; §3.14.1 applies these to clauses and sentences. Lesson 40 should therefore explain the syntax-level use, not duplicate the whole conjunction inventory as if it were new.
+- **Not established:** frequency rankings beyond the source's statement that `=ö` is the most frequent coordinating element in §3.12; productivity in other Laki varieties; or a universal Laki coordination rule.
+- **Publication limitation:** this is a source-audit note, not finished learner-facing Laki prose. The source's Latin transcription and segmentation must remain unchanged in the evidence layer. Any Avasin-script teaching rendering needs a separate, explicitly labelled editorial layer.
+
+### Lesson 40 disposition
+
+**Source-backed draft outline only.** A learner lesson can be developed around additive, negative, alternative, disjunctive and adversative coordination, plus asyndetic clause chaining, but it must remain labelled “Harsini evidence (Belelli 2021)” unless additional variety-specific sources are added. This audit does not resolve the competing lesson-number histories: “Lesson 40” remains the checkpoint label, while appendix index 378–380 is a separate numbering system.
