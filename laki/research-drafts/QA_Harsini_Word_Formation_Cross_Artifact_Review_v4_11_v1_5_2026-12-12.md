@@ -260,3 +260,12 @@ Sections 104, 117, 119 and 159 contain earlier interpretations that are now supe
 Occurrence-level distinctions retained: `šīrxwar` = `šīr + -xwar`; `fātakar` = `fāta + -kar`; `xanabanān` = `xana + -banān`; `ziɫatirik` = `ziɫa + tirik-`, where `tirik-` is the Present stem ‘explode/break’, not a suffix. The source's complete-word glosses remain respectively ‘newborn/nursling’, ‘person who celebrates a funeral’, ‘henna-ing ceremony’, and ‘fear/dread/terror (literally explosion of the gallbladder)’. Do not infer unattested internal segmentation or general productivity from these lexical examples.
 
 Updated glossary entries for `šīrxwar` and `fātakar` to display the source-attested hyphenated suffix form consistently. Lesson V4.11 already has the correct suffix inventory and compound analyses; no lesson edit required. HOLD remains.
+
+## 32. Keep the two source forms `döwɫaman` and `döwlaman` distinct — 2026-12-15
+
+Direct source-text verification against Belelli (2021), §4.1, pp.214 and 216, confirms two separate derivational examples, not competing spellings of one form:
+
+- p.214: `döwɫaman` ‘rich, wealthy’ → `döwɫamanī` ‘richness’, illustrating suffix `-ī` attached to an already complex lexeme. Preserve emphatic `ɫ` exactly as printed.
+- p.216: `döwla(t)` ‘richness’ → `döwlaman` ‘rich’, illustrating suffix `-man` expressing possession of the base item/quality. Preserve the printed plain `l` and parenthetical `(t)` in the base notation.
+
+Therefore neither form should be normalized to the other, treated as a spelling variant, or selected as a universal learner headword for both derivations. In learner-facing presentation, teach them as two linked but distinct derivational chains: `döwla(t) → döwlaman` (`-man`) and `döwɫaman → döwɫamanī` (`-ī`). Keep the source's surface forms and transcription distinctions; do not infer further segmentation inside `döwla(t)` or `döwɫaman` beyond the suffixes explicitly under discussion. Existing glossary V1.5 and lesson V4.11 already preserve the distinction; no content edit to either is warranted. The adaptation map's earlier statement that learner headword selection remained unresolved is refined: there is no single headword to choose across these distinct derivations; pedagogical display should retain both chains. HOLD remains.
