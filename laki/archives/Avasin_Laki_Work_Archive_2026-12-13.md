@@ -1281,3 +1281,8 @@ Created `laki/research-drafts/Course2_Harsini_Adjectives_Comparison_Assessment_B
 ## 152. Course 2 — Harsini demonstratives assessment blueprint — 2026-12-15
 
 Created `laki/research-drafts/Course2_Harsini_Demonstratives_Assessment_Blueprint_v1_0_2026-12-15.md`. The 12-item teacher blueprint maps to Belelli (2021), Ch.3 §3.4, pp.103–106. It covers proximal/distal demonstratives, demonstrative adjectives and pronouns, singular/plural forms, the final demonstrative clitic =a and its placement after the full noun phrase, the plural suffix -al in yānala/awānala, and overlap between demonstrative and personal pronouns. It explicitly disambiguates homophonous =a morphemes through syntax/context and preserves Harsin-only scope. The cross-reference to adverbs of manner is kept for the separate §3.9.1 unit. This is not a student quiz or canonical lesson. Manifest updated; no live lesson registration or production change; PR #144 remains draft/HOLD.
+
+
+## 153. Course 2 — Harsini adverbs and discourse particles assessment blueprint — 2026-12-15
+
+Created `laki/research-drafts/Course2_Harsini_Adverbs_DiscourseParticles_Assessment_Blueprint_v1_0_2026-12-15.md`. The 12-item teacher blueprint maps to Belelli (2021), Ch.3 §§3.9–3.10.1, pp.126–130. It assesses the open/overlapping adverb class, adjective-adverbs versus adverb-nouns, manner/time/place/quantity, contextual functions of har and dī, heterogeneous discourse particles, and additive clitic =īš with conditioned allomorphy. It preserves the tentative yöwš/öwš analysis, separates Persian (h)am from =īš, and labels source/variety limits. This is not a student quiz or canonical lesson. Manifest updated; no live lesson registration or production change; PR #144 remains draft/HOLD.
