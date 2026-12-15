@@ -112,3 +112,8 @@ The page-image audit of printed pp.222–223 provides explicit evidence that sup
 ## 15. p.222 footnote 138: lexical qualification of aftāw
 
 The page image shows `(gwil) baraftāw` ‘sunflower’ and footnote 138 states that the usual Harsini word for ‘sun’ is `xwar`; `āftāw/aftāw` and variants are attested in other Southern Kurdish dialects. The lesson/glossary now preserve this qualification and do not present `aftāw` as the ordinary Harsini word for ‘sun’.
+
+
+## 16. Lesson–glossary structural reconciliation, 2026-12-14
+
+A complete Markdown-table scan of the V1.5 glossary found four rows in the first morphology table with extra cells caused by a malformed insertion around `-banān`, `-xwar`, `gā(h)`, and `xāna`. Repaired them to the table's five-column schema. The `-banān` row now keeps the morpheme-level source function (action noun from ‘to block, tie, apply’) distinct from the whole-word gloss `xanabanān` ‘henna-ing ceremony’. The `-xwar` row links the source-listed agent/action form to `šīrxwar` without asserting it is a proven suffix. `gā(h)` and `xāna` each have their own row with `tafrīgā(h)` and `mirdašurxāna` as examples, retaining the source's dual compound/nominal-derivation analysis. Read-back scan: table 1 = 35 rows including header/separator, all 5 cells; table 2 = 59 rows, all 5 cells; table 3 = 29 rows, all 4 cells. No table has inconsistent row widths. This is structural and editorial alignment only; learner-facing HOLD remains.
