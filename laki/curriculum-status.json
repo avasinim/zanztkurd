@@ -3206,23 +3206,16 @@
       "reviewTitle": "Murat Baran: Kurdish Grammar: LEKÎ. Laki Reference Book",
       "venue": "Wiener Jahrbuch für Kurdische Studien 11 (2023/24)",
       "printedPage": 275,
-      "fullText": "verified in public yearbook PDF",
+      "status": "contents-entry-verified; review-body-not-present-in-accessible-PDF-extraction",
       "source": "https://depot.phaidra.at/api/object/o%3A362/download",
-      "sourceLines": "8630-8651",
-      "bookMetadataAsPrintedInReview": {
-        "publisherDescription": "Eigenverlag",
-        "year": 2023,
-        "pages": 122,
-        "priceAtReview": "€11.21"
-      },
-      "assessment": {
-        "description": "Concise, clearly organized grammar summary.",
-        "limitation": "Reviewer says learning from this grammar alone would probably be difficult.",
-        "audience": "Important tool for researchers and learners; designed for beginners.",
-        "language": "Reviewer describes it as the only English-language grammatical description available to him at the time."
-      },
-      "classification": "Reviewer describes Lekî as West Iranian and notes competing classifications as Southern Kurdish or Lori; classification is politically and scientifically contested. Attribute this to reviewer; do not present as settled fact.",
-      "caution": "Reviewer's assessment, not independent validation of individual grammatical analyses or examples."
+      "sourceLines": "205-212 (contents entry only)",
+      "withdrawnClaims": [
+        "full review text read",
+        "Eigenverlag, 2023, 122 pages, €11.21",
+        "reviewer's evaluative and classification statements",
+        "source line range 8630-8651"
+      ],
+      "caution": "The accessible PDF extraction inspected in this session contains 4,322 lines and ends at printed page 199; the review is listed at printed page 275. Do not attribute metadata or substantive claims to the review until the actual review page is obtained."
     },
     "retailTrace": {
       "retailer": "rebuy",
@@ -3259,6 +3252,7 @@
       "source": "https://apocalypse.henryratterman.com/content/wikipedia_en_all_nopic_2026-03/Laki_language",
       "citedImprint": "Kwêyeşt: Amazon publishing",
       "nextVerification": "Amazon product record and title/copyright page."
-    }
+    },
+    "nextVerification": "Obtain the yearbook review at printed page 275 through a complete lawful copy, and obtain Baran's title/copyright pages and full book."
   }
 }
