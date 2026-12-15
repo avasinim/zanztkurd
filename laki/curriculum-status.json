@@ -1856,6 +1856,17 @@
       "openEditorialIssues": [
         "Choose learner-facing terminology for dual compound/nominal-derivation analysis of gā(h)/xāna formations"
       ]
+    },
+    "structuralEditorialQA": {
+      "status": "read-back checks passed; learner-facing HOLD",
+      "checks": [
+        "Derivational suffix table normalized to three data columns; all rows retained in one table.",
+        "Dependent-compound subgroups numbered sequentially 1-8.",
+        "xanabanān gloss retained as source-attested ‘henna-ing ceremony’; no unsupported verb etymology asserted.",
+        "mirdašurxāna gloss corrected to mortuary/morgue, not cemetery.",
+        "fātakar gloss aligned to source wording ‘person who celebrates a funeral’."
+      ],
+      "limitation": "The current draft remains Sorani explanatory prose and is not learner-facing Laki."
     }
   }
 }
