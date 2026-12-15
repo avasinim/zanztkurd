@@ -1511,3 +1511,16 @@ Created teacher-only file laki/research-drafts/Course2_Baran_CrossVariety_Catalo
 No learner lessons/index, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 189. Murat Baran Laki book — Kurdipedia record completeness and metadata audit — 2026-12-15
+
+Inspected the full rendered Kurdipedia record, including the attached-file and metadata sections. The record identifies the title, Murat Baran, Germany, SERKEFTIN and 2023; says the book covers Lekî as Southern Kurdish and is romanized; reproduces the six pronoun headings, diminutive suffixes and noun declension; and acknowledges five supporters without specifying their roles. Crucially, Kurdipedia states the PDF is unavailable, its PDF metadata is "No", the attached-files list contains a photo file only, and the item is not finalized according to Kurdipedia's standards. The metadata field "Kurdish - Lur" is recorded as a catalogue classification only, not as proof of a specific Laki subvariety or locality.
+
+Added audit §4.9 and manifest field `kurdipediaRecordAudit`. The source is useful for bibliographic identification and topic discovery only. No actual book pages, ISBN, pagination, internal TOC, paradigms, examples or dialect provenance were verified. No learner lesson was created or added.
+
+Source: https://www.kurdipedia.org/Default.aspx?lng=8&q=20230904181514518832
+
+No changes to main, production data, lesson index, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
