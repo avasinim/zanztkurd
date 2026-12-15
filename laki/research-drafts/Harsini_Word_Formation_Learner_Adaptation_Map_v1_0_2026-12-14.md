@@ -174,3 +174,10 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Chap
 - `kalašer` بە `l`ی ئاساییە؛ بنەی سەرچاوە `kala` ـە، نەک `kaɫa`.
 - `dasabirā` واتای «half-brother, best friend» هەیە؛ وشەی «خوشک» لە gloss ـدا زیاد ناکرێت.
 - `pīražin` بە شێوەی سەرچاوەیی بێ هێڵی segmentation دەمێنێتەوە؛ شیکردنەوەی مۆرفۆلۆژی `pīr + -a- + žin` ـە.
+
+
+### 7.12. وردەکاریی پشتڕاستکراوی لاپەڕەکانی ٢٢٢–٢٢٣
+
+- `gwil` «گوڵ» بە `l`ی ئاساییە.
+- `fāta` لە سەرچاوەدا «opening chapter (Ar. sūra) of the Quran» ـە؛ بە ناوی دیاریکراوی Fatiha مەناسێنرێت.
+- `-banān` لە `xanabanān`دا action noun ـە لە کرداری «to block, tie, apply»؛ ئەم پەیوەندییە لە وێنەی p.223 بە ڕوونی پشتڕاست کراوەتەوە و تێبینیی پێشووی دژ بەوە هەڵدەوەشێندرێتەوە.
