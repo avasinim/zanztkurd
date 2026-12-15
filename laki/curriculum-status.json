@@ -3244,7 +3244,25 @@
       "amazonASIN": "B0C6W971BR",
       "amazonBuyLink": "https://www.amazon.co.uk/Kurdish-Grammar-LEK%C3%8E-Laki-Reference/dp/B0C6W971BR",
       "status": "official product page verified; live price may change",
-      "audioPointer": "Product page says the alphabet is available in SERKEFTIN audio files; separate inspection pending."
+      "audioPointer": "Product page says the alphabet is available in SERKEFTIN audio files; separate inspection pending.",
+      "contentsOutline": [
+        "peculiarities of Laki; Laki alphabet",
+        "pronouns: personal, possessive, interrogative, demonstrative, reciprocal, reflexive",
+        "diminutive suffixes; noun declension",
+        "present: simple present, present progressive, imperative, Hebîên/Nîbîên/Ha/Daştin, modal verbs, subjunctive with modal verbs",
+        "past: simple past, past progressive, pluperfect, present perfect",
+        "future tense",
+        "subjunctive: present, conditional perfect, past irrealis, conditional clauses",
+        "passive in present, simple past, past progressive, present perfect, pluperfect",
+        "temporal, modal and local adverbs",
+        "prepositions and circumpositions",
+        "adjectives: modifier, adverbial and predicative uses; formation from nouns and verbs; substantivization; comparison",
+        "conjunctions and subordinate clauses",
+        "verb structure: simple, compound and separable verbs",
+        "cardinal, ordinal and fractional numbers; dates",
+        "verb stems"
+      ],
+      "promotionalDescription": "Page says all contents are romanized; beginner/first-steps resource with overview tables, conjugation formulas and examples. Seller description only, not independent pedagogical assessment."
     },
     "isbnLead": {
       "value": "979-8396561472",
@@ -3253,6 +3271,18 @@
       "citedImprint": "Kwêyeşt: Amazon publishing",
       "nextVerification": "Amazon product record and title/copyright page."
     },
-    "nextVerification": "Obtain the yearbook review at printed page 275 through a complete lawful copy, and obtain Baran's title/copyright pages and full book."
+    "nextVerification": "Obtain lawful physical/book pages and inspect title/copyright, pagination, full printed TOC and representative grammar examples. Separately obtain the actual audio asset linked to the 7 June 2023 alphabet post before using it as pronunciation evidence.",
+    "audioPost": {
+      "title": "Kurdish Grammar LEKÎ Reference Book (Alphabet)",
+      "url": "https://serkeftin.com/en/kurdish-grammar-leki-reference-book-alphabet/",
+      "posted": "2023-06-07",
+      "category": "Audio files",
+      "tags": [
+        "audiofiles",
+        "laki"
+      ],
+      "status": "post-exists; rendered page exposes no playable/downloadable audio asset or transcript",
+      "evidenceLimit": "Existence/date/category verified only; audio content, pronunciation, completeness and relation to book unverified."
+    }
   }
 }
