@@ -1483,6 +1483,31 @@
       "lesson39": "Summary of verbal system using firutin; synopsis, not independent evidence.",
       "limitations": "Searchable text inspected, but all glyphs in paradigms pp.173–176 have not been independently image-checked; exact table-cell transcription remains open.",
       "decision": "Keep all lessons as source-audited drafts, not fully verified learner-facing content. Harsini-specific only; no generalization to all Laki."
+    },
+    "parallelAppendixIndex330to406": {
+      "source": "Avasin_Laki_Appendices_330-406_Archive_v1.0.docx, dated 2026-12-07, full 4 pages read",
+      "topics378to387": [
+        "378 Coordination",
+        "379 Additive and Disjunctive Coordination",
+        "380 Coordinate Clauses and Clause Linking",
+        "381 Subordination and Complement Clauses",
+        "382 Relative Clauses",
+        "383 Adverbial Clauses",
+        "384 Conditional Clauses",
+        "385 Derivation",
+        "386 Reduplication",
+        "387 Compounding"
+      ],
+      "topics369to373": [
+        "369 Past Subjunctive",
+        "370 Present Perfect",
+        "371 Pluperfect",
+        "372 Infinitive and Past Participle",
+        "373 Tense–Mood–Aspect System"
+      ],
+      "correspondences": "Checkpoint Lessons 35-39 align by topic order with appendix index 369-373; checkpoint Lesson 40 Coordination aligns with appendix index 378-380. Older snapshot Lessons 35-40 overlaps thematically with appendix index 381-387 but no one-to-one mapping is proven.",
+      "limitation": "Appendix file is a topic/index archive, not verbatim lesson texts. It explicitly warns source verification is still required. Relative clauses and reduplication appear in appendix index but not in the older 35-40 snapshot grouping; conversion is in the snapshot grouping but not explicit in appendix 385-387.",
+      "decision": "Keep lesson numbers and appendix index numbers separate. No canonical renumbering or chronology decision until original lesson artifacts/conversations are recovered."
     }
   }
 }
