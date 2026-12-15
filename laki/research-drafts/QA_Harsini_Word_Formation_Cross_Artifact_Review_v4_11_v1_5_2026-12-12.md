@@ -357,3 +357,11 @@ Therefore neither form should be normalized to the other, treated as a spelling 
 - `-akī` هاوەڵناو یان ئاوەڵکار لە ناو، هاوەڵناو یان ئاوەڵکار دروست دەکات؛ `šöw → šöwakī` ‘at night’.
 
 وانە و فەرهەنگ پێشتر ئەم چوار فۆرم و نموونانەیان تۆمار کردووە؛ بۆیە دەستکاریی ناوەڕۆکیان پێویست نەبوو. تۆماری سەرچاوە بە 2.8 فراوان کرا بۆ ئەوەی ئەرکی هەر پاشگرێک، gloss ـی چاپکراو، و سنووری بەڵگەکە بە جیاوازی تۆمار بکرێن. `-ānī` و `-(y)atī` وەک ناوساز، `-āna` وەک ناوساز و دروستکەری adjective-adverb، و `-akī` وەک دروستکەری هاوەڵناو/ئاوەڵکار جیا دەکرێنەوە. هیچ یاسای بەرهەمهێنانی گشتی لە نموونە تاکەکانەوە دەرنەهێنرا و هیچ فۆرمی نوێی لەکی دروست نەکرا. HOLD بەردەوامە.
+
+## 42. Reduplication cross-artifact review and p.219 base correction — 2026-12-15
+
+Reconciled Belelli (2021), §4.2, pp.218–220, the printed-page image audit recorded in archive §72, source audit §3 and §7.4, lesson V4.11, and glossary V1.5. The lesson and glossary retain the principal documented patterns: direct repetition (`töntön`, `zīzī`); onomatopoeia (`taktak`, `čiřčiř`, `wāpwāp`, `qwitqwit`, `myowmyow`); linker `-a-` (`kizakiz`); clitic `=ö` (`qwitöqāt`); the uncertain medial `-e-` in `düredür`; broken-plural second member (`řasmřosüm`); vowel/initial-consonant alternations with generic ‘X and the like’ readings; echoic forms (`xiftilīxiftān`, `nāzīlīnāzān`); and distributive phrases (`māɫa māɫ`, `viɫāta viɫāt`, `šara šar`, `sarbāna sarbān`, `yaka yak`).
+
+The p.219 printed-page check in archive §72 establishes the base as `dūr`, not `dür`. Corrected the lesson V4.11, glossary V1.5 and source audit §3 to `dūr → düredür`; the medial `-e-` analysis remains uncertain and no further segmentation is imposed. `kišmiš (?)` remains uncertain and is not treated as conclusive reduplication evidence. The source's sole Harsini corpus example `xana va xana` is preserved with the uncertainty around the role of `va` and possible relation to final `-a`/clitic `=a`.
+
+Cross-artifact result: after the correction, the lesson, glossary and source audit agree on the source base `dūr`. The categories remain distinct; `-a-`, `=ö`, `=a` and full preposition `va` are not conflated. No unattested Laki form or general productivity rule was created. Draft status and HOLD remain.
