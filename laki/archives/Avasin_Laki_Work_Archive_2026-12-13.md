@@ -1537,3 +1537,18 @@ Personal pronouns §§3.3.1–3.3.2, printed pp.93–100, were checked: independ
 Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_NounMorphology_PersonalPronouns_SourceEvidence_Audit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniNounPronounAudit`. This is Harsini-specific evidence only, not a universal Laki grammar. No generic Laki learner lesson or course-index entry was created. No changes to main, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 191. Belelli (2021) — Harsini reflexives, demonstratives and interrogatives — 2026-12-15
+
+Completed a page-level primary-source audit of Sara Belelli, *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703. The audit covers §3.3.3 (printed pp.100–103), §3.4 (pp.103–107) and §3.5 (pp.107–111).
+
+Reflexives: Harsini `wiž` ‘self, own’ combines with bound personal pronouns; third-person singular clitic is optional. Reciprocal `yak` is attested, while Fattah's `yaktir(ik)ī` is not attested in Belelli's available Harsini corpus.
+
+Demonstratives: proximal adjectives `ī/e`, distal `a`; proximal pronouns `ya/yāna`, distal `ava/awāna`, with plural `-la` variants. The audit records number invariance of adjectives, the phrase-final demonstrative particle `=a`, and the documented overlap between demonstratives and third-person pronouns.
+
+Interrogatives: the audit records `kī`, `ča/če/čī`, `čü`, `čijürī`, `čan(ī)`, `ku/kura`, `key`, `ařā`; `kām` and `mar` are single-occurrence evidence. It separates primary Harsini corpus data from forms cited via Fattah.
+
+Created teacher-only file `laki/research-drafts/Course2_Belelli_Harsini_Reflexive_Demonstrative_Interrogative_SourceAudit_2026-12-15.md`; registered manifest key `course2BelelliHarsiniReflexiveDemonstrativeInterrogativeAudit`. No learner lesson or course-index entry created. No changes to main, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
