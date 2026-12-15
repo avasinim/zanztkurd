@@ -3135,6 +3135,7 @@
     "registerSize": 31,
     "policy": "Verbatim source strings; topic tags only; no IPA, no validated dictionary senses, no final morphological segmentation, no dialect assignment from biography alone",
     "next": "Qualified Laki-reader review; paragraph-level token concordance; verify book structure and typological claims against primary dialect-scoped sources",
-    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
+    "paragraphLocators": "Rendered public article lines L35–L62, indexed per source form in the concordance"
   }
 }
