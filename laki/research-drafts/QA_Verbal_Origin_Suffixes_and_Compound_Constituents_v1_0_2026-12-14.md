@@ -58,3 +58,15 @@ The page images were inspected directly (PDF page indices 244–245; printed pag
 - Therefore distinguish derivational suffix `-a`, compound linker `-a-`, and the open-compound clitic/marker `=a` (§3.1.5.2). Their graphic similarity is not evidence that they are the same morpheme.
 
 Image inspection complete for printed pp.224–225. This verifies these examples and labels only; it does not approve the lesson for learners. HOLD remains.
+
+
+## 8. Printed-page image verification: pp.220–223
+
+Inspected the actual PDF page images for printed pp.220–223 (PDF page indices 240–243).
+
+- p.220: echoic reduplication and distributive expressions with clitic `=a` are shown; the Harsini corpus example `xana va xana` ‘from smile to smile’ is separate and must not be silently normalized to `=a`.
+- p.221: copulative compounds include `daspā` with the author's uncertainty marker (?), and the source says no verbal-origin elements are attested in copulative compounds in the available material. The clitic conjunction `=ō` may occur between coordinated elements and is optional in at least some cases.
+- p.222: dependent determinative compounds express a case/genitive-type relation between head and qualifier; vocalic linkers are rare, with `-a-` and `-ā-` examples. Some forms with `gā(h)` and `xāna` are described as nominal derivation with those elements analyzed as actual suffixes.
+- p.223: the image confirms `šīrxwar` ‘newborn, nursling’; `fātakar` ‘person who celebrates a funeral’; `xanabanān` ‘henna-ing ceremony’; and `ziɫatirik` ‘fear, dread, terror [lit. explosion of the gallbladder]’. Footnote 139 reports Persian-like `hanābandān` in the DoBeS Archive; retain it as a separate variant/source item, not as a normalized Harsini form.
+
+Image verification for printed pp.220–225 is now complete. This verifies source forms and the cited analyses only; it does not approve the lesson for learners. HOLD remains.
