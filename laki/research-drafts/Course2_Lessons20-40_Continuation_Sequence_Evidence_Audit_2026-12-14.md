@@ -532,3 +532,39 @@ The source distinguishes **dependent** and **descriptive** determinative compoun
 - Appendix index 387 is a parallel topic index, not proof of canonical Course 2 lesson numbering; the historical numbering conflict remains unresolved.
 
 **Disposition:** source-backed research outline only. Chapter 4 §4.3 (pp.220–225) audited. No learner-facing lesson is approved or published by this audit.
+
+
+
+## Cross-section reconciliation: Chapter 4 Word Formation (§§4.1–4.3)
+
+**Source:** Belelli (2021), Chapter 4, printed pp.213–225. This synthesis reconciles the three section audits already recorded above; it does not replace their example-level evidence. The source documents Harsini of Harsin, so the resulting inventory remains variety-specific.
+
+### A. Comparative map
+
+| Mechanism | Structural operation | Typical evidence in the source | Main interpretive guardrail |
+|---|---|---|---|
+| Derivation (§4.1) | Adds a derivational prefix or suffix to a base; may change lexical category or add a semantic feature. | Suffixes -ī, -ī(n), -in, -a; diminutive/hypocoristic endings; agent/action and other specialized suffixes; prefixes hām-, nā-, lā-, bī-, bā-. | Productivity varies sharply. Some forms are lexicalized, borrowed or marginal; do not infer a live rule from word-final resemblance. |
+| Reduplication (§4.2) | Repeats a base or a modified echo of it, sometimes with a linker or internal alternation. | töntön, zīzī; sound-symbolic forms; -a-/=ö linkers; vowel or initial-consonant alternations; echoic forms; distributive pairs. | Meaning depends on construction: intensity, sound imitation, generic ‘X and the like’, or distribution. Do not invent forms from productive patterns. |
+| Compounding (§4.3) | Combines two or more lexical elements in a semantic relation. | Copulative compounds; dependent determinatives; descriptive determinatives; compounds containing verbal elements. | Distinguish two semantic heads from head–qualifier structures; word order and linkers are not uniform. |
+
+### B. Boundary cases and non-equivalences
+
+1. **Derivational -a vs compound/linking -a-.** In §4.1, suffix -a derives concrete nouns and action nouns (e.g. xan- → xana). In §§4.2–4.3, -a- can be a vocalic linker inside reduplicated or descriptive compound forms, while =a is also described in a distributive construction. These are not one morpheme or one rule merely because their written shapes resemble each other. Preserve the source's segmentation and grammatical analysis in each item.
+2. **bī-/bā- formations.** §4.1 lists bī- ‘without’ and bā- ‘with’ as prefixing elements, but explicitly notes that some resulting lexemes may instead be analyzed as copulative compounds (§4.2.1 in the source's cross-reference). Keep both analyses visible where the source does; do not force a single classification.
+3. **Verbal-origin material.** §4.1 describes agent/action-forming suffixes such as -kar, -dar, -xwar, -gīrān and -banān, which can feed further derivation or composition. §4.3 also records dependent compounds containing verbal stems or agent/action nouns. This is compatible evidence across different constructions, not proof that every verbal element behaves alike. In particular, the absence of copulative compounds with verbal-origin elements in the available corpus must remain a bounded corpus observation.
+4. **Reduplication vs compounding.** Belelli uses compound terminology for some reduplicated formations, but the source treats reduplication as its own §4.2 process. For teaching and data coding, keep reduplication as a separate mechanism under the broader umbrella of word formation; do not merge it with the §4.3 compound taxonomy.
+5. **Homographic endings and lexicalization.** Similar final sequences may have different functions. Diminutive-looking forms may be lexicalized without diminutive meaning; suffixes with limited productivity and occasional borrowings must not be presented as equally productive paradigms.
+
+### C. Recommended evidence model for future lesson drafting
+
+For every candidate example, maintain separate fields for: (i) exact source form and segmentation; (ii) source gloss/translation and page/example locator; (iii) proposed morphological mechanism; (iv) morpheme function and productivity status as stated by the source; (v) variety label (Harsini); (vi) uncertainty/alternative analysis; and (vii) any Avasin-script educational adaptation, stored separately from the source form. Do not create a learner-facing paradigm by extrapolating beyond attested examples.
+
+### D. Editorial disposition
+
+- Chapter 4 §§4.1–4.3 now have individual source audits and this cross-section synthesis.
+- The evidence supports a **research taxonomy**, not a universal Laki word-formation grammar. No claim is made here about Kuhdashti, Kakavandi, Češin or other varieties.
+- The three sections do not by themselves determine the historical Course 2 lesson numbers. Appendix indices 385–387 remain parallel topic references, not approved lesson numbers.
+- This synthesis is an editorial/teacher-facing research instrument, not learner-facing Laki prose. It is not approved for registration in lessons/index.json.
+- Before drafting student lessons, the next gate is to reconcile the evidence list against the existing Harsini Word Formation draft and its compound-gloss QA, identify duplicate or conflicting examples, and keep source transcription separate from Avasin spelling.
+
+**Disposition:** Chapter 4 cross-section reconciliation recorded; no publication or course renumbering.
