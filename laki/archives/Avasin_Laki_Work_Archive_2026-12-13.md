@@ -1734,3 +1734,12 @@ Negation is separated by tense/mood: `ni-` combines with `ma-` for negative Pres
 Created teacher-only audit `laki/research-drafts/Course2_Belelli_Harsini_Modal_NegativePrefixes_SourceAudit_2026-12-15.md` and registered manifest key `course2BelelliHarsiniModalNegativePrefixesAudit`. Harsini-specific evidence, source romanization, morpheme boundaries and uncertainty are preserved. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 202. Preservation and manifest registration — Harsini personal endings source audit — 2026-12-15
+
+Reviewed the existing teacher-facing source audit `laki/research-drafts/Course2_Harsini_PersonalEndings_SourceAudit_2026-12-13.md` against Belelli (2021), §3.13.5, printed pp.159–162, and its paradigmatic cross-references in §§3.13.6–3.13.7. The existing audit already records the Present, Imperative/Prohibitive and Past ending sets; stem-conditioned bracketed allomorphs; clitic-conditioned final /t/; Harsini's source-described neutral alignment; the use of Past endings in Present Perfect; and the distinction between Belelli corpus examples and Fattah secondary citations.
+
+No duplicate lesson or duplicate source audit was created. The existing audit was preserved and updated only to include the required Avasin credit line. It is now registered in `laki/curriculum-status.json` as `course2HarsiniPersonalEndingsSourceAudit`. The material remains teacher-only, Harsini-specific and not learner-ready. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
