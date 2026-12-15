@@ -149,3 +149,16 @@ The archive also adds Appendix 163, “Comparative basis of Laki varieties” (H
 ### Recovery conclusion refined
 
 The old archive now supports a distinction between (a) the historical Course 1 thematic scope, (b) the appendix register 77–84 for phonology, and (c) Course 2 appendix ranges 85–160. It still does not provide the individual titles/order or verbatim texts of Course 1 preparatory Lessons 1–25. Do not map the current Harsini pilots 01–09 onto those historical 25 lesson numbers without direct evidence.
+
+
+## 11. Course 2 numbering conflict — 2026-11-28 snapshot vs 2026-12-06 continuation checkpoint
+
+Read the full four-page `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx` from the Library and compared it with section 3 of the full 2026-11-28 Closeout Snapshot.
+
+The 2026-11-28 snapshot records Course 2 Lessons 35–40 as: complement clauses; adverbial clauses; conditionals; word formation; conversion; compounds. It then records Lessons 41–46 as noun number, definiteness/indefiniteness, gender, unmarked nouns, plural markers, Ezafe; and Lessons 73–77 as verbal-system topics.
+
+The 2026-12-06 checkpoint records a different sequence for Lessons 35–40: Past Subjunctive (§3.13.7.3, p.172 onward); Present Perfect (§3.13.8.1, pp.173–175); Pluperfect (§3.13.8.2, pp.175–176); Infinitive and Past Participle (§3.13.9, pp.176–177); verbal-system summary (§3.13.10, p.178); Coordination (§3.14.1, pp.195–196). The checkpoint itself explicitly flags this conflict, says the two records must not be automatically merged or renumbered, and requires resolving the numbering before Lesson 41. It also notes the earlier Lessons 73–77 verbal material requires line-by-line verification against Belelli (2021).
+
+The checkpoint's Lessons 20–34 list provides a useful separate continuity index, but does not resolve the conflict between the two 35–40 sequences. These are Course 2 records and must not be mixed into Course 1's historical 1–25 recovery.
+
+Decision: preserve both dated sequences as conflicting historical records; do not choose one as canonical, overwrite either, or continue to Lesson 41 until the original conversation/lesson artifacts and source-page references have been reconciled. The 2026-12-06 checkpoint is a continuity/preservation document, not proof that the listed lessons are academically verified or complete.
