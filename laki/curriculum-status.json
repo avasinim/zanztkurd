@@ -2629,5 +2629,46 @@
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2ComplexVerbsLightVerbsParticlesAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_ComplexVerbs_LightVerbs_VerbalParticles_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §§3.13.2–3.13.2.2, pp.152–157",
+    "itemCount": 12,
+    "itemCodes": [
+      "CV01",
+      "CV02",
+      "CV03",
+      "CV04",
+      "CV05",
+      "CV06",
+      "CV07",
+      "CV08",
+      "CV09",
+      "CV10",
+      "CV11",
+      "CV12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only",
+      "distinguish nominal-component complex verbs from simple verb plus verbal-particle constructions",
+      "nominal component carries most lexical meaning; light verb contributes inflection and may affect valency",
+      "do not infer unattested combinations from productivity",
+      "preserve source-specific light-verb stem alternations and lenition",
+      "preserve conditioned host and distribution of =a",
+      "bi- omission is limited to source-described complex-verb contexts",
+      "particle meanings are semantic tendencies, not absolute translations",
+      "label Fattah examples as secondary citations",
+      "keep Harsini distinct from other Southern Kurdish and Lorestān varieties",
+      "possible overlap with circumpositional clitics remains unresolved",
+      "no invented forms, paradigms or lexical combinations"
+    ],
+    "remainingGates": [
+      "verify examples (301)–(310) against page images pp.152–157",
+      "inspect separate corpus transcription/audio",
+      "native-speaker and independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
