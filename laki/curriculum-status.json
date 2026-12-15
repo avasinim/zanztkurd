@@ -2751,5 +2751,46 @@
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
     ]
+  },
+  "course2PersonalEndingsAssessmentBlueprint": {
+    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "file": "laki/research-drafts/Course2_Harsini_PersonalEndings_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "source": "Belelli (2021), §3.13.5, pp.159–162; §§3.13.6–3.13.7 for paradigmatic confirmation",
+    "itemCount": 12,
+    "itemCodes": [
+      "PE01",
+      "PE02",
+      "PE03",
+      "PE04",
+      "PE05",
+      "PE06",
+      "PE07",
+      "PE08",
+      "PE09",
+      "PE10",
+      "PE11",
+      "PE12"
+    ],
+    "safeguards": [
+      "Harsini of Harsin only; do not generalize neutral alignment to all Laki",
+      "distinguish Present, Imperative/Prohibitive and Past ending sets",
+      "Present endings serve Present Indicative and Present Subjunctive",
+      "bracketed forms are conditioned allomorphs, not freely interchangeable",
+      "preserve /ā/ and /a/ conditioned Present 3SG forms and vowel replacement",
+      "distinguish final /t/ at word edge from clitic-conditioned realization",
+      "Imperative/Prohibitive endings occur only in second person; 2SG zero and 2PL -in/-an",
+      "preserve reduced 2PL -n after stems ending in /ā/ or /a/",
+      "Past 3SG has zero ending; do not conflate with Present 3SG",
+      "Past endings also occur in Present Perfect except 3SG",
+      "preserve Harsini neutral alignment; do not import neighbouring-variety tense-sensitive ergativity",
+      "label Fattah examples as secondary citations; no invented paradigms"
+    ],
+    "remainingGates": [
+      "verify Tables 12–14 and examples against printed-page images pp.159–162",
+      "inspect separate corpus transcription/audio before claiming independent corpus verification",
+      "qualified Harsini speaker review and independent linguistic/teacher review",
+      "complete learner-facing Laki lesson text",
+      "resolve Course 2 canonical sequence before assigning lesson ID"
+    ]
   }
 }
