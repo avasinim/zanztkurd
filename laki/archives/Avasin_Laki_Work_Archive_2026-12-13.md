@@ -917,3 +917,8 @@ The row-by-row check against the printed p.225 image found that the active lesso
 ## 86. Cross-section consistency repair: descriptive-compound linker — 2026-12-15
 
 A read-back of the complete V4.11 lesson found a stale sentence in the copulative-compound section that still treated `māŋ-a-šöw` and `pīr-a-žin` as explicitly segmented examples of `-a-`. This contradicted the corrected §4.3.2 discussion and the p.225 source verification. The lesson now states that `-a-` is discussed as a general compound marker/linker, while the individual source examples remain `māŋ + šöw → māŋašöw` and `pīr + žin → pīražin` without asserted example-level segmentation. The glossary already had no matching stale segmentation string. `=ö` remains distinct from `-a-` and `=a`. No new Laki form or learner-facing prose was created; HOLD remains.
+
+
+## 87. Kinship compound glossary alignment — 2026-12-15
+
+Rechecked kinship forms against the source-verification transcription (§3.4, source pp.222–223). Corrected five glossary analyses: `mīmī → mīmzā`, `pīš → pīšazā`, `birā → birārzā`, `dit → ditarzā`, and `kwiř → kwiřarzā`. Removed the unsupported explicit segmentations `pīš + a + zā`, `birā + r + zā`, `dit + ar + zā`, and `kwiř + ar + zā`. The source's general statement that some first elements carry an old oblique `-r` remains preserved, but it is not expanded into unverified per-form morpheme boundaries. The source-attested `mīmī` base is retained. The lesson already uses source-faithful base-to-form arrows and needs no edit. QA section 27 records the evidence boundary. No learner-facing Laki prose was created; HOLD remains.
