@@ -122,3 +122,8 @@ A complete Markdown-table scan of the V1.5 glossary found four rows in the first
 ## 17. Source-form correction for tafrīgā(h), p.222
 
 The printed source (Chapter 4, §4.3.2, p.222) gives `tafrī(h)` ‘amusement, leisure’ + `gā(h)` ‘place’ → `tafrīgā(h)` ‘place of leisure’. The lesson had incorrectly segmented the base as `tafrīg`; this was corrected to the exact source notation `tafrī(h) + gā(h)` in both lesson and glossary. The source form's parenthesized `h` is preserved; do not silently normalize it to `tafrīg`.
+
+
+## 18. Superseding printed-image correction: emphatic lateral in gwiɫ and kaɫašer
+
+Re-inspection of the actual printed page images supersedes the earlier plain-`l` readings recorded in sections 14 and 15. Printed p.222 shows `(gwiɫ)` ‘flower’ with emphatic lateral `ɫ`, and printed p.225 shows `kaɫašer` ‘rooster [lit. lion-head]’ with `ɫ`; its first constituent is separately given as `kala` ‘head’. Thus preserve the source contrast `kala + šer → kaɫašer` and do not normalize the output to `kalašer`. The lesson and glossary have been corrected. The earlier claims that `gwil` and `kalašer` have plain `l` are withdrawn.
