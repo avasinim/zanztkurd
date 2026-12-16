@@ -1877,3 +1877,15 @@ The source audit received the required Avasin credit and is registered in `laki/
 **Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 3 §3.14, pp.195–212. DOI: 10.20378/irb-51703; official record https://unora.unior.it/handle/11574/204065.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 213. Cross-audit — adpositions, adverbs and conjunctions — 2026-12-15
+
+Added the integrated boundary review `laki/research-drafts/Course2_Harsini_Adpositions_Adverbs_Conjunctions_CrossAudit_v1_0_2026-12-15.md`. It aligns the three page-level Belelli audits for §3.9 (adverbs, pp.126–128), §3.11 (adpositions, pp.131–142), and §3.12 (conjunctions, pp.143–144), with clause-level coordination cross-reference to §3.14.1 (pp.195–197). The three detailed audits and their 12-item teacher-facing assessment blueprints were already present and registered; their scope remains Harsini of Harsin, not all Laki.
+
+The cross-audit preserves four important boundaries: (1) adverbs and prepositions overlap formally, so construction and syntactic function guide classification; (2) adverb-nouns and grammaticalized secondary prepositions retain different structural analyses; (3) `va/=a` used before an abstract noun in a manner expression is not a productive suffix rule; and (4) `=ö` coordination must be distinguished from discourse particles such as `=īš`, `anü`, `faqat`, `āxir`, `řāsī` and `yaʕnī`. Word/phrase coordination in §3.12 is kept separate from clause-level coordination/subordination in §3.14.
+
+Three earlier research summaries dated 2026-12-13 were retained, received the required Avasin credit and registered as legacy teacher/research audits; the newer 2026-12-15 page-level audits remain the primary working references. Narrative corpus, elicited conversation and Fattah secondary-source examples remain distinct. Corpus audio/timecodes have not been independently rechecked in this cross-audit. No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §§3.9–3.12, pp.126–144; §3.14.1, pp.195–197. DOI: 10.20378/irb-51703.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
