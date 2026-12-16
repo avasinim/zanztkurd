@@ -197,3 +197,10 @@ Updated `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PictureS
 Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_Elicitation_SourceTag_QA_v1_0_2026-12-16.md`. Inventory: EL[LakH] on (1008), (1009), (1011), (1013), (1014), (1018), (1021), (1022), (1023). Mohammadirad (2020) Chapter 1 §1.5.2 documents three elicitation tasks (picture stories, filling-the-gap, conjugation tables), strongly supporting an elicitation-related interpretation. EL itself is not expanded in the abbreviation list and item-level task mapping remains unresolved. Keep separate from CG and explicit Belelli (2016) citations. No assessment or live lesson content changed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 19. Harsini EL filling-the-gap item crosswalk — §307 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_FillingGap_ItemNumber_Crosswalk_QA_v1_0_2026-12-16.md`. The nine EL[LakH] examples map to Appendix 2 §8.2.1 numbered filling-the-gap situations: (1008)→64, (1009)→37, (1011)→78, (1013)→73, (1014)→68, (1018)→36, (1021)→75, (1022)→67, (1023)→44. Chapter 1 §1.5.2.2 documents 80 speech situations and a database item-number convention. The numbers are task-item locators, not footnotes. Formal expansion of EL remains unverified; example (1013)/item 73 retains a “bring it” vs. “bring him” context/translation discrepancy. Learner release remains HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
