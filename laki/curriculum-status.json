@@ -6077,5 +6077,47 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsiniBinNegativeModalPrefixInteractionQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_Bin_Negative_Modal_Prefix_Interaction_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "prefix-distribution-PASS; paradigms-and-examples-PASS; reconstructed-analysis-labelled-PASS; native-speaker-and-audio-verification-HOLD; cross-variety-generalization-HOLD; learner-release-HOLD",
+    "source": "Belelli 2021 §2.5.1; §3.13.4; §3.13.11.2 pp.180-183 examples (361)-(366)",
+    "prefixes": {
+      "ni": "Present Indicative/Imperfect with ma-",
+      "na": "other tenses and moods; excludes bi-; n- before vowels and semivowels"
+    },
+    "surfaceForms": {
+      "presentIndicativeNegative": [
+        "nimowim",
+        "nimowī(t)",
+        "nimoü(t)",
+        "nimow(t)",
+        "nimowīmin",
+        "nimoümin",
+        "nimowītin",
+        "nimoü(t)in",
+        "nimowin"
+      ],
+      "presentSubjunctiveNegative": [
+        "nowim",
+        "nowī(t)",
+        "noü(t)",
+        "now(t)",
+        "nowīmin",
+        "noümin",
+        "nowītin",
+        "noütin",
+        "nowin"
+      ]
+    },
+    "analysisCaveat": "wī-/ *wu- are intermediate/reconstructed analysis; many paradigm cells unattested and contraction wī > ü uncertain",
+    "actions": [
+      "created bīn negative/modal prefix interaction QA",
+      "updated archive, evidence provenance and curriculum status",
+      "no learner assessment or live lesson changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
