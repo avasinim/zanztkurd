@@ -192,3 +192,5 @@ In these latter constructions, the locative expression can precede or follow the
 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §§3.13.10–3.13.11.3, pp. 178–188. DOI: 10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. Cited secondarily in Belelli (2021), especially pp. 515–516 and 522ff.; semantic particle discussion pp. 525, 529. Full bibliographic details should be taken from Belelli's bibliography.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
