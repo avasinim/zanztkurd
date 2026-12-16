@@ -77,3 +77,10 @@ A separate check of Belelli (2021), §3.13.13, printed pp.191–193, examples (3
 A dedicated retrieval-boundary audit was added. Mohammadirad (2020) §1.5.2.1 describes the eight-picture-story elicitation method and lists Chore Girl; the Harsini Appendix 3 section identifies August 2017 fieldwork and exposes only two CG[LakH]-tagged examples in the inspected published text: (1007) item 6 and (1017) item 1. The thesis separately says natural data were not compiled for Harsini. Belelli (2021)'s public Harsin corpus is a distinct dataset of seven texts recorded in Jan–Feb 2014, not identified by its repository record as the 2017 elicitation archive. Therefore the complete Chore Girl response is not located in the publicly inspected materials; do not claim it does not exist or infer absence of modal responses. The next valid route is an authorized copy of the original 2017 recording, transcript, notebook or item-level response sheet. No learner assessment or live lesson changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 8. Full TFS semantic-target crosswalk — §312 — 2026-12-16
+
+Added the 19-item target map in `Course2_Laki_PronominalClitics_Harsini_CG_FullStoryboard_SemanticTarget_Crosswalk_QA_v1_0_2026-12-16.md`. The official TFS notes specify permission contexts at slides 2, 3, 4, 6, 7, 9, 10, 13 and 18; ability at 3, 4, 6, 7, 9, 10 and 19; obligation at 4, 7 and 10; and modality/negation interaction at 2, 4, 7, 10 and 19. Embedded speech (2,18), embedded yes-no questions (3,18) and contrasting “but” (15) are recorded separately. This is a map of elicitation design only, not a reconstruction of Harsini answers. Example (1007) remains a non-modal arrival clause within potentially modal-targeted item 6. Full response attribution and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
