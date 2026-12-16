@@ -66,13 +66,25 @@ The same direct-source retrieval confirms that echoic reduplication is explicitl
 
 This correction is grounded in Belelli (2021), Chapter 3 §3.1.5.1, p.85; §3.9.1, p.127; Chapter 4 §4.2, pp.218–220. The accessible source text also states that compounding is the most productive mechanism of lexical innovation in Harsini (§4.3, p.220).
 
+
+### 3.6 Page-level compounding audit (pp.220–225)
+
+The published text was reopened and the full §4.3 passage was checked at lines 842–862 of the accessible text rendering. The source's hierarchy is now represented accurately: §4.3 introductory “copulative/descriptive” ideal division; formal §4.3.1 Copulative and §4.3.2 Determinative; determinative split into dependent and descriptive. The source audit note and boundary audit were compared against these lines.
+
+The dependent subtype's genitival/case relation, two possible orders, rarity of internal vocalic linkers, further derivational affixation, kinship and anatomical examples, gā(h)/xāna head compounds, verbal-origin components, and zā- Past-stem kinship compounds are now explicitly captured in the boundary audit. -r is treated as an old oblique marker on some relationship terms, not a general new suffix. The source's notes that āmu is borrowed and mamu is the usual Harsini term, and that mīmzā is based on mīmī, are retained.
+
+The descriptive subtype's appositional noun/qualifying adjective structure, optional -a-, variable order, and tentative final -a in zuwān gwij(i)ra are preserved. The audit now distinguishes the lexical linker -a-, open-NP compound marker =a, demonstrative =a, distributive repeated-word =a, coordinating =ö, and prepositional-origin bar in baraftāw. The source's “no verbal-origin members” statement is limited specifically to copulative compounds; verbal-origin elements are attested in dependent determinatives.
+
+Direct-source locations: Belelli (2021), §4.3.1 pp.220–222 and §4.3.2 pp.222–225; cross-reference §3.1.5.2 p.85 and §3.1.6.2 p.87. The full source text was inspected in an accessible text rendering; no new page-image check or corpus audio verification was performed.
+
 ## 4. Assessment blueprint QA
 
 - WF01–WF06: consistent with the source audit's distinction among derivation, affix evidence, productivity, lexicalization and competing prefix/compound analyses.
 - WF07: revised to distinguish lexical reduplication from distributive `=a` repetition.
 - WF08: now records both source alternatives for `-e-` in `düredür`: Persian-like ezāfe `=e`, or an occasional variant of the reduplication linker `-a-`, perhaps phonologically conditioned; §3.1.5.1 separately treats `=e` as fixed/non-productive in its cited occurrences.
-- WF09–WF10: preserve copulative vs determinative classification and the source's variable element order.
-- WF11: revised to distinguish `-a-`, `=a`, `=ö` and final `-a`, including tentative analysis in `zuwān gwij(i)ra`.
+- WF09: copulative compounds require both elements to be semantic heads; =ö may coordinate the elements, and no verbal-origin members are attested in this subclass in the available Harsini material.
+- WF10: expanded to distinguish dependent determinatives (genitival/case relation, rare linker, either order) from descriptive determinatives (appositional noun/qualifying adjective, optional -a-, either order). Includes verbal-origin elements and the zā- Past-stem kinship subgroup.
+- WF11: revised to distinguish internal -a-, open-NP compound marker =a, demonstrative =a, distributive repeated-word =a, coordination =ö, and final derivational -a; preserves tentative analysis in zuwān gwij(i)ra.
 - WF12: retains Harsini scope, productivity, secondary citation and source-uncertainty cautions.
 
 The 12-item, 24-point blueprint remains a teacher assessment design, not a student-ready quiz. Its score bands are planning suggestions, not validated psychometric thresholds.
@@ -80,7 +92,7 @@ The 12-item, 24-point blueprint remains a teacher assessment design, not a stude
 ## 5. Remaining evidence and release gates
 
 - Evidence remains Harsini of Harsin; no generalization to all Laki varieties.
-- The PDF endpoint was not accessible for a new page-image check during this pass. This audit relies on existing source audits and their previously recorded text verification.
+- A current accessible text rendering of the published book was inspected for §4.3, pp.220–225; a new visual page-image check was not performed.
 - Corpus transcription PDF/WAV have not been independently retrieved, checked or listened to in this pass.
 - No new corpus token counts, timecodes or pronunciation claims are made.
 - Obtain qualified Harsini speaker/linguist review and direct printed-page image comparison before learner publication.
@@ -89,7 +101,7 @@ The 12-item, 24-point blueprint remains a teacher assessment design, not a stude
 
 ## 6. Outcome
 
-**Editorial consistency status:** two earlier classification/analysis ambiguities corrected, plus one source-precision refinement for `düredür`; the source's productivity claims for echoic reduplication and compounding are now recorded explicitly.  
+**Editorial consistency status:** direct-source word-formation corrections and page-level compounding refinements recorded; dependent/descriptive determinative subtypes and homonymous =a functions now distinguished across audit and assessment.  
 **Publication status:** HOLD — teacher/research material only; not learner-ready.  
 **Repository status:** work remains on the feature branch; no changes to `main`, production data, merge or deployment.
 
