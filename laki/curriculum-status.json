@@ -5206,5 +5206,26 @@
       "No independent Harsini speaker/linguist review, learner pilot or psychometric validation"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniQ13Q18KeyAndStudentCopyLeakageQA": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course2_Harsini_Assessment_Q13_Q18_TeacherStudent_Parity_QA_v1_0_2026-12-16.md",
+    "status": "current-key-reconciled; three-student-answer-leaks-removed; document-readback-required; teacher-research-only; Harsin-only; publication-HOLD",
+    "currentTeacherKeys": {
+      "Q13": "C",
+      "Q14": "D",
+      "Q15": "A",
+      "Q16": "B",
+      "Q17": "C",
+      "Q18": "D"
+    },
+    "correction": "Supersedes stale Q13-Q18 key list in prior parity QA; removes answer-label/rationale blocks from student Q15, Q16 and Q18 while preserving all stems/options and the teacher key.",
+    "safeguards": [
+      "Student copy remains without answer key; teacher key remains in teacher bank",
+      "No learner release or formal testing approval",
+      "No production data, deployment, merge or main change",
+      "Harsini of Harsin only"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
