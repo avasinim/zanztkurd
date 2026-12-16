@@ -4582,15 +4582,24 @@
   "course2HarsiniWordFormationRepositoryManifestIntegrityQA": {
     "date": "2026-12-16",
     "artifact": "laki/research-drafts/Course2_Harsini_WordFormation_RepositoryManifest_Integrity_QA_v1_0_2026-12-15.md",
-    "status": "pass-recursive-repository-path-and-register-integrity-after-WF07-QA-addition; teacher-research-only; Harsin-only; publication-hold",
-    "findings": "Rechecked the recursive research branch tree (579 entries, truncated=false). All 22 filtered Course 2 Harsini word-formation, derivation, reduplication, compounding and assessment QA artifact references resolve to existing tree paths; no missing or blank artifact reference. All six core lesson/glossary/assessment/index paths are present. The newly registered WF07 source-example answerability QA path resolves.",
+    "status": "pass-recursive-repository-path-and-register-integrity-after-WF03-WF04-QA; teacher-research-only; Harsin-only; publication-hold",
+    "findings": "Rechecked the recursive research branch tree (581 entries, truncated=false). All 26 unique registered Course 2 Harsini word-formation, derivation, reduplication, compounding and assessment QA artifact references resolve to existing tree paths; no missing or blank artifact reference. All six core lesson/glossary/assessment/index paths are present. The WF07, WF08 and WF03-WF04 answerability QA registrations resolve.",
     "limits": [
       "Repository path/register integrity only; not a new linguistic re-review of every artifact",
       "V4.11 remains Sorani teacher/research prose; the blueprint remains teacher-facing",
       "Harsini of Harsin only; no generalization to all Laki varieties",
       "No learner pilot, corpus WAV/transcription review, independent speaker review or psychometric evidence"
     ],
-    "release": "lessons/index.json remains unchanged (SHA 31fbda7326cc32b66b021430cb92ea00e75ae9ec). No learner release, production data, deployment, merge or main change. PR #144 remains Draft/open/unmerged."
+    "release": "lessons/index.json remains unchanged (SHA 31fbda7326cc32b66b021430cb92ea00e75ae9ec). No learner release, production data, deployment, merge or main change. PR #144 remains Draft/open/unmerged.",
+    "filteredReferenceCount": 26,
+    "recursiveTreeEntries": 581,
+    "missingArtifactPaths": 0,
+    "blankArtifactPaths": 0,
+    "latestAdditions": [
+      "laki/research-drafts/Course2_Harsini_WF07_SourceExample_Answerability_QA_v1_0_2026-12-16.md",
+      "laki/research-drafts/Course2_Harsini_WF08_Duredur_PrintedBase_SourceImage_QA_v1_0_2026-12-16.md",
+      "laki/research-drafts/Course2_Harsini_WF03_WF04_Assessment_Answerability_QA_v1_0_2026-12-16.md"
+    ]
   },
   "course2HarsiniWordFormationAssessmentCoverageScoreAlignmentQA": {
     "artifact": "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Coverage_Score_Alignment_QA_v1_0_2026-12-15.md",
