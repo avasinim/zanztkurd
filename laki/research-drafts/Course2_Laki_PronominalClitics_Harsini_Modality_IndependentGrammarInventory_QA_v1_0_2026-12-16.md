@@ -81,3 +81,10 @@ No source transcription, gloss, translation or example number in the learner ass
 The public thesis establishes that Harsini was among the languages elicited with picture stories, including Chore Girl, and that the Harsini clitic fieldwork took place in August 2017. The inspected Harsini Appendix 3 section publishes two CG[LakH] tokens, (1007) and (1017), not a complete story transcript. Mohammadirad also states that natural data were not compiled for Harsini. Belelli's public corpus record describes a separate set of seven texts recorded in 2014. These facts do not prove that the 2017 Chore Girl recording is nonexistent; they establish only that it has not been located in the public materials inspected. Full response-level modality analysis remains HOLD pending authorized access to the original recording/transcript/notebook.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 8. TFS item-level target matrix — §312 — 2026-12-16
+
+The official Chore Girl target notes are now mapped across all 19 story-text items. This matrix preserves the TFS-defined sets for permission, ability, obligation and modality/negation; it also keeps embedded speech, embedded yes-no questions and the contrasting coordinator as separate additional targets. The matrix describes elicitation opportunities, not Harsini forms. Belelli's independent modality inventory remains a separate grammar baseline, and the complete 2017 Harsini response is still unavailable in the publicly inspected materials. Do not assign independent grammar examples to storyboard items.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
