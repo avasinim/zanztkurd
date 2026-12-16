@@ -2612,3 +2612,16 @@ Updated V4.11 lesson and glossary V1.5 to state the distinction rather than reta
 Limits: source text and official PDF entry checked; no independent Harsini speaker/teacher review, learner pilot or psychometric validation. Evidence remains Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. Publication HOLD remains.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 261. Teacher/student assessment parity — Q13–Q18 — 2026-12-16
+
+A document-level comparison found that the student copy contained all 18 prompts, while the teacher assessment bank contained Q1–Q12 prompts and the Q13–Q18 answer key but omitted the Q13–Q18 stems/options. This left the teacher bank incomplete as a standalone assessment document.
+
+Compared Q1–Q12 question headings and A–D options: 12/12 exact match between teacher bank and student copy. Added Q13–Q18 stems, all A–D options, keyed answers and rationales to the teacher bank, preserving the existing compact answer-key table and renumbering it as section 10. The six added prompts/options now match the student copy. Key sequence: B, A, B, A, A, A. Score arithmetic verified: Q1–Q8 = 8; Q9–Q12 = 12; Q13–Q18 = 6; total = 26 points across 18 items.
+
+Morphological evidence safeguards retained: Q13 and Q14 do not infer productivity from a single example; Q15 preserves -(i)ssān and the printed seasonal forms; Q16 retains the one-example limit for -dā(n); Q17 treats -wāna/-wānik forms as bounded examples; Q18 distinguishes suffix inventory functions from the analysis of whole compounds containing those elements.
+
+Created `laki/research-drafts/Course2_Harsini_Assessment_Q13_Q18_TeacherStudent_Parity_QA_v1_0_2026-12-16.md` and recorded the result in `laki/curriculum-status.json`. This was a document parity audit, not a fresh page-image or corpus audit. No independent Laki expert review, learner pilot, item-difficulty/reliability analysis or psychometric validation. Harsin-only evidence. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. Publication HOLD remains.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
