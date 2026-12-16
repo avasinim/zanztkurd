@@ -61,3 +61,9 @@ No source transcription, gloss, translation, quiz, answer key or live lesson was
 The author's public Data page lists a Proclitics resource based on the thesis's appendix paradigms and numbered examples, not a complete Harsini Chore Girl recording or transcript. The listed archived recordings are Hewramî collections. No separate public 2017 Harsini CG recording, full item transcript or speaker/session metadata was found in the checked materials. This is not proof that private or unpublished records do not exist. Full response and learner release remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 28. Speaker/task sampling constraint — §316 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_SpeakerTaskSampling_Attribution_Constraint_QA_v1_0_2026-12-16.md`. The thesis's first-informant/all-three-tasks versus next-two/partial-or-random-tasks protocol means the overall sample cannot be treated as proof that every informant narrated all eight picture stories. Neither Harsini CG token has a speaker/session ID or a story-completion matrix. The public Proclitics dataset is not a raw Chore Girl archive. Speaker attribution, full retelling and learner release remain HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
