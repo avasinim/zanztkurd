@@ -1782,3 +1782,16 @@ The example `kat=ün` ‘they had fallen’ remains attributed to Fattah (2000:3
 **Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; official book record https://unora.unior.it/handle/11574/204065; separately catalogued corpus https://fd-repo.uni-bamberg.de/records/53x0k-zxv69.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 206. Preservation, registration and evidence-limit review — Harsini copula and locative-existential constructions — 2026-12-15
+
+Reviewed the existing source audit `laki/research-drafts/Course2_Harsini_Copula_Existentials_SourceAudit_2026-12-13.md` together with its 12-item teacher assessment blueprint `laki/research-drafts/Course2_Harsini_Copula_Existentials_Assessment_Blueprint_v1_0_2026-12-15.md`. The audit covers Belelli (2021), §§3.13.10–3.13.11.3, printed pp.178–188: the verbal-system summary, Present and Past clitic copulas, full verb `bīn` ‘be/become’, and locative-existential forms based on `hā-`.
+
+The review preserves the distinction between the Present clitic copula and full `bīn`; the independent (non-enclitic) negative Present copula; and the Past clitic copula used for Pluperfect rather than as the main predicate in past copular clauses in the available data. It retains the source's qualification that past copular clauses use full Preterite forms of `bīn` in the described material. The `bīn` paradigm is partly reconstructed from sparse Harsini evidence and Fattah (2000:522ff.), so unattested forms and the reconstructed Present `*wu-` must not be presented as equally corpus-attested.
+
+The special Present locative-existential `hā-` construction is kept distinct: the described location phrase follows the existential verb; negative Present uses the independent negative Present copula; other tenses/moods use `bīn` with a locative expression, whose position can vary. The separate corpus transcription PDF and WAV files were not independently inspected. The source audit received the required Avasin credit and is registered as `course2HarsiniCopulaExistentialsSourceAudit` in `laki/curriculum-status.json`. Its assessment remains teacher-only. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; official book record https://unora.unior.it/handle/11574/204065; separately catalogued corpus https://fd-repo.uni-bamberg.de/records/53x0k-zxv69.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
