@@ -2345,3 +2345,18 @@ New artifact: `laki/research-drafts/Course2_Harsini_WordFormation_RepositoryMani
 Scope limitation: this is path/manifest integrity, not a fresh line-by-line linguistic re-review or a certification of every example, gloss, source locator, answer key or scoring item. V4.11 remains Sorani teacher/research prose, not learner-facing Laki text. Harsini of Harsin only. No learner lesson registration, `lessons/index.json` change, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 242. Word-formation assessment coverage and score alignment QA — 2026-12-15
+
+Compared the teacher bank/key, 18-item student copy and separate 12-item/24-point WF01–WF12 teacher blueprint. Q1–Q12 student prompts align with the corresponding bank prompts and short-answer rubrics. Q13–Q18 prompts align with the teacher key sequence B, A, B, A, A, A. Score arithmetic is consistent: Q1–Q8 = 8; Q9–Q12 = 12; Q13–Q18 = 6; Q1–Q18 = 26 points.
+
+Critical distinction: the separate WF01–WF12 blueprint is a 12-item, 24-point teacher planning instrument, not the same assessment form and not additive to the 26-point student copy.
+
+Coverage gap identified: the 18-item copy does not fully cover blueprint outcomes WF02 (`-ī` functions), WF03 (`-ī/-ī(n)/-in` contrast), WF04 (diminutive/affectionate and lexicalization), WF05 (full borrowed/low-productivity suffix coverage), WF06 (prefix meanings and competing analyses), WF07–WF08 (breadth of reduplication and `düredür` uncertainty), and WF11 (all `-a-`, `=a`, `=ö`, final `-a` distinctions). Q1/Q2 overlap and Q6's distractors may make it relatively easy; these concerns are noted in the existing bank and require pilot evidence. The 18-item form should remain explicitly scoped to its actual sampled outcomes unless revised.
+
+New artifact: `laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Coverage_Score_Alignment_QA_v1_0_2026-12-15.md` — created. Registered in `laki/curriculum-status.json`.
+
+No new printed-page image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis was performed. Harsini of Harsin only; V4.11 remains Sorani teacher/research prose. No learner publication, canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
