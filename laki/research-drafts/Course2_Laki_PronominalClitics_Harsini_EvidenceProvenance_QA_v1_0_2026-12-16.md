@@ -120,3 +120,10 @@ The official Chore Girl story-text item 6 is among the storyboard's possible per
 Belelli (2021), §3.13.13, printed pp.191–193, examples (390)–(403), documents Harsini constructions for obligation/necessity (`bāad/bās`, fixed `me`), possibility (`šāad`, impersonal `bīn`), capability (`tünis(t)-` and `bīn`), volition (`xā-`, `eyt-/e-`, `xās(t)-`) and letting/permission (`bīlā` / `hīšt-`). Examples (394) and (396) provide negative capability/possibility constructions. This is independent grammar/text evidence, not Chore Girl elicitation and not a source for the two CG-tagged tokens (1007), (1017). It establishes that Harsini has relevant modal resources, but cannot establish the forms selected by the Chore Girl consultant or the scope judgements elicited in that task. Full response-level attribution remains HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 15. Full Harsini Chore Girl response record: public retrieval boundary — §311 — 2026-12-16
+
+The thesis describes picture-story elicitation, lists Chore Girl in Table 3, and states that Harsini clitic data were collected in August 2017. Its inspected Harsini Appendix 3 section publishes two `CG[LakH]` examples, (1007) and (1017), but not a full story transcript. The thesis explicitly states that natural data were not compiled for Harsini. Belelli's public 2021 corpus repository record describes seven Harsini texts recorded in Jan–Feb 2014, a distinct dataset not identified as Mohammadirad's 2017 elicitation archive. Conclusion: the complete Harsini Chore Girl response is not located in the publicly inspected materials. Do not infer non-existence, destruction or absence of modal forms. An authorized original 2017 recording, transcript, field notebook or item-response sheet is required for item-level modality analysis.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
