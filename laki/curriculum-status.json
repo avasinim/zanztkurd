@@ -4530,5 +4530,18 @@
       "No learner lesson registration or lessons/index.json change",
       "No production data, deployment, merge or main change"
     ]
+  },
+  "course2HarsiniWordFormationAssessmentCoverageScoreAlignmentQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Coverage_Score_Alignment_QA_v1_0_2026-12-15.md",
+    "status": "internal-assessment-key-score-pass; blueprint-coverage-gap-identified; Harsini-of-Harsin; teacher-research-only; publication-hold",
+    "findings": "Q1-Q12 student prompts align with teacher bank; Q13-Q18 key sequence B,A,B,A,A,A aligns with prompts; score arithmetic 8+12+6=26. Separate WF01-WF12 blueprint is 12 items/24 points and is not the same form.",
+    "coverageGap": "The 18-item form does not fully cover WF02, WF03, WF04, WF05, WF06, WF07-WF08 and WF11 blueprint outcomes; Q1/Q2 overlap and Q6 may be easy per bank's own notes.",
+    "limits": [
+      "Document-level only; no new source-page image inspection",
+      "No corpus transcription/WAV review",
+      "No independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
+      "Harsini of Harsin only",
+      "No learner release or lessons/index.json change"
+    ]
   }
 }
