@@ -146,3 +146,9 @@ The new §314 audit verifies the two explicit CG[LakH] examples (1007) and (1017
 Checked the author's current public Data page and archive list. The Proclitics dataset contains thesis-derived paradigms and numbered examples, not the full Harsini Chore Girl recording or item-by-item transcript. The public archived audio collections listed are Hewramî recordings. No separate public 2017 Harsini CG audio, transcript or speaker/session metadata was identified. This does not rule out private or unpublished records. Keep response-level modality and learner release on HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 19. Speaker/task sampling attribution — §316 — 2026-12-16
+
+Added the §316 sampling constraint audit. The thesis states the first informant completed all three task types and the next two completed one or a random combination; it does not identify which informant completed which picture stories. The two Harsini CG tokens lack speaker/session identifiers and an eight-story completion matrix. The public Proclitics resource is paradigm/example data, not a raw elicitation corpus. No token is assigned to a speaker or complete Chore Girl retelling. Full response and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
