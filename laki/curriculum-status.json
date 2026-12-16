@@ -4555,5 +4555,21 @@
       "Harsini of Harsin only",
       "No learner release or lessons/index.json change"
     ]
+  },
+  "course2HarsiniGlossaryLessonTableStructureConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Glossary_Lesson_TableStructure_Concordance_QA_v1_0_2026-12-15.md",
+    "status": "table-structure-pass-after-repairs; selected-17-entry-derivational-crosswalk-pass; not-full-lexical-audit; teacher-research-only; Harsin-only; publication-hold",
+    "findings": "All Markdown tables in glossary V1.5 and lesson V4.11 have consistent row cell counts. Repaired two four/five-cell mismatches in glossary's four-column additional-example table and two four-cell rows in lesson's three-column suffix table. Compared 17 matching suffix inventory entries; core examples/category distinctions align.",
+    "intentionalDifferences": [
+      "Lesson includes tawānā → tawānāy among -ī examples; glossary preserves tawānāy in cautionary note without transparent productive segmentation.",
+      "Glossary indexes additional -a outputs from separate later derivational operations/subsections; not omitted from the lesson's treatment."
+    ],
+    "limits": [
+      "Not a line-by-line audit of all 66 lexical rows, all compounding/reduplication analyses or source pages",
+      "No new source-page image, corpus transcription/WAV, independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
+      "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose",
+      "WF01-WF12 assessment coverage gap remains open",
+      "No learner release or lessons/index.json change"
+    ]
   }
 }
