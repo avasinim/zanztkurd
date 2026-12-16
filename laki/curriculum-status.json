@@ -5632,14 +5632,16 @@
       "Example (1007), item 6, is a friends-arrival clause used for 3SG possessor indexing on dūs-al, not a modal token",
       "Example (1017), item 1, is an identification/possessive clause used for clitic placement and possessor indexing, not a modal token",
       "In (1017), ow=š is glossed 3SG=ADD; final =ē is glossed 3SG:POS",
-      "These two selected tokens cannot establish whether the complete Harsini retelling contains modal forms"
+      "These two selected tokens cannot establish whether the complete Harsini retelling contains modal forms",
+      "Chore Girl item 6 is a possible permission/ability context, but example (1007) records only the friends' arrival and not the embedded modal request; the excerpt cannot establish the full retelling's modal content"
     ],
     "actions": [
       "created dedicated target-design versus token-evidence QA",
       "updated CG source-tag QA and evidence provenance QA",
       "appended archive §309 and manifest section 21",
       "left student/teacher assessment wording, source transcriptions and live lesson content unchanged",
-      "no production data, merge or deployment"
+      "no production data, merge or deployment",
+      "added item-6 context-versus-token qualification after checking the complete storyboard text"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
