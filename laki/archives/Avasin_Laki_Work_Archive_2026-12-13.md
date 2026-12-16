@@ -3409,3 +3409,18 @@ Corrected the student draft's Češin gloss capitalization from `PREP=2SG see.PS
 No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 299. Harsini A-past source disagreement — assessment correction — 2026-12-16
+
+Identified a substantive disagreement in the source record:
+- Mohammadirad (2020), Figure 17 p.162, maps Laki Harsini among varieties with obligatory clitic A-past indexing.
+- The same thesis, Figure 24 p.184, classifies LakH among varieties using verbal inflection for A-past.
+- Rasekh-Mahand (2024), pp.241–242, explicitly says Harsini clitics do not perform A-past marking, citing Belelli (2021). Belelli §3.3.2 pp.96–100 lists bound-pronoun functions but does not list A-past.
+
+Corrected the student C1 evidence card and question so learners identify the source disagreement rather than being required to give an unsupported single yes/no answer. Updated the teacher rubric, instructional blueprint, comparison matrix, example-selection QA, and source locators. Created:
+`laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_APast_SourceDisagreement_QA_v1_0_2026-12-16.md`
+
+QA PASS for transparent representation of the discrepancy. HOLD for specialist resolution of the underlying Harsini evidence, speaker review where feasible, and learner piloting. No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
