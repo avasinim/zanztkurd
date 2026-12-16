@@ -2120,3 +2120,19 @@ The cross-audit records the source's limited evidence for `-dā(n)`, `-man`, `-s
 All changed artifacts were read back. No new source-page image, corpus transcript, WAV, independent speaker review or learner pilot was performed. No `lessons/index.json`, production data, canonical lesson ID or release state changed. Harsini of Harsin only. Publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 230. Harsini derivation extension assessment alignment QA — 2026-12-15
+
+Completed a six-item crosswalk of the derivation extension Q13–Q18 against Belelli (2021) Chapter 4 §4.1, the V4.11 lesson, teacher answer bank and student copy. All six items have lesson-level coverage and the teacher key aligns with the student options: B, A, B, A, A, A. The extension adds 6 points to the 20-point Q1–Q12 subtotal, producing the stated 26-point 18-question form.
+
+The crosswalk confirms that Q13 tests `-man` with `döwla(t) → döwlaman`; Q14 tests similarity `-sān`; Q15 tests place/region and seasonal `-(i)ssān`; Q16 preserves the one-example limit for `-dā(n)); Q17 checks the two limited `-wāna/-wānik` examples; Q18 checks the source's agent/action suffix grouping. It also records that the six items do not cover the full derivation inventory or all prefixes and do not test productive formation of unfamiliar words.
+
+New artifact:
+- `laki/research-drafts/Course2_Harsini_Derivation_Extension_Assessment_Alignment_QA_v1_0_2026-12-15.md`
+
+Formatting repair:
+- `laki/research-drafts/Course2_Harsini_Derivation_Inventory_Lesson_Glossary_CrossAudit_v1_0_2026-12-15.md` — repaired two malformed inline-code delimiters in the `-man` row and source-form boundary note.
+
+All new/changed files were read back. No learner pilot, psychometric review, new PDF page-image check, corpus transcript check, audio review or independent speaker review was performed. No canonical lesson ID, `lessons/index.json`, production data or deployment state changed. Harsini of Harsin only. Publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
