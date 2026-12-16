@@ -5492,5 +5492,19 @@
       "16-mark total retained"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsThreeExampleSourceTranscriptionGlossTranslationAudit": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_ThreeExample_SourceTranscription_Gloss_Translation_Audit_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "primary-source-transcription-gloss-translation-locator-PASS; independent-specialist-review-and-learner-release-HOLD",
+    "correction": "Češin source gloss restored to lowercase prep=2sg see.pst-1sg",
+    "checks": [
+      "Kakavandi example (972) p.378",
+      "Harsini example (107) pp.97-98",
+      "Češin example (30) pp.242-243",
+      "host/function distinction",
+      "source gloss case and English translations"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
