@@ -90,3 +90,9 @@ Added the dedicated §313 protocol QA. The official TFS instructions call for an
 Added the dedicated §314 token/speaker audit. The two explicit CG[LakH] tokens are (1007), locator 6, and (1017), locator 1. Source glosses distinguish the possessor clitic from the additive clitic: in (1017), `ow=š` is `3SG=ADD` and final `=ē` is `3SG:POS`. Neither token encodes a modal response. The thesis's general minimum-three-native-speaker methodology does not identify the consultant or session for either example and does not establish that they belong to the same retelling. Exact CG session date, full retelling and response-level modality remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 10. Public discoverability audit — §315 — 2026-12-16
+
+The new §315 audit checks the author's current Data page and archived collections. Public datasets include clitic paradigms/examples, but the Proclitics resource is based on thesis appendix paradigms and is not a full Harsini Chore Girl transcript or audio archive. The listed archived recordings are Hewramî. No separate public Harsini CG audio, item transcript or speaker/session metadata was identified. This finding is limited to public discoverability and does not imply non-existence of private or unpublished material. Full response remains HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
