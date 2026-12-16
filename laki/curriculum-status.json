@@ -5874,5 +5874,33 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsHarsiniCGSeparateCorpusIdentityBoundaryQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_SeparateCorpus_IdentityBoundary_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "Belelli-2014-seven-text-Harsini-corpus-verified; corpus-specific-speaker-metadata-verified; no-crosswalk-to-Mohammadirad-CG; independent-grammar-use-only; CG-response-HOLD; learner-release-HOLD",
+    "dataset": "University of Bamberg DOI 10.48564/unibafd-53x0k-zxv69",
+    "facts": [
+      "Seven Harsini connected-speech texts recorded in Harsin 2014-01-10 to 2014-02-27",
+      "WAV audio and PDF transcripts are openly listed",
+      "Belelli Text 1 has main consultant M.G., secondary S.S. and a third brief speaker",
+      "DoBeS laki_conv_1 and laki_conv_2 are separately described recordings, not CG sessions",
+      "No published cross-study mapping links these sources to Mohammadirad CG[LakH] examples (1007)/(1017)"
+    ],
+    "permittedUse": [
+      "independent Harsini connected-speech and grammar checks with exact source attribution"
+    ],
+    "prohibitedInference": [
+      "do not use Belelli 2014 recordings as Chore Girl response",
+      "do not attribute CG tokens to Belelli speaker initials",
+      "do not infer 2017 modal answers from 2014 narrative corpus"
+    ],
+    "actions": [
+      "created independent corpus identity-boundary QA",
+      "updated archive, curriculum status, public discoverability QA, sampling attribution QA, evidence provenance and manifest",
+      "no source examples, learner assessment or live lesson changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
