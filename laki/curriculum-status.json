@@ -6007,5 +6007,41 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsiniCliticCopulaVsBoundPronounAuditQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_CliticCopula_vs_BoundPronoun_Audit_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "source-paradigm-and-token-audit-PASS; category-and-function-boundaries-PASS; acoustic-verification-HOLD; cross-variety-generalization-HOLD; learner-release-HOLD",
+    "source": "Belelli 2021 §3.3.2 pp.97-98; §3.13.8.1-.2 pp.173-175; §3.13.11.1 pp.179-180 examples (356)-(360)",
+    "copulaParadigm": {
+      "1SG": "=im [=m]",
+      "2SG": "=ī(t) [=y(t), =t]",
+      "3SG": "=a(s) [=s(a)/=ya?]",
+      "1PL": "=īmin [=ymin, =min]",
+      "2PL": "=ītin [=ytin, =tin]",
+      "3PL": "=in [=n]"
+    },
+    "attested3SG": [
+      "=sa after /a/",
+      "=as in example (357)",
+      "=ya after /ā/ is tentative; no conclusive example"
+    ],
+    "examples": [
+      "(356) [5:13]",
+      "(357) [2:106]"
+    ],
+    "categoryBoundaries": [
+      "=sa/=as present clitic copula",
+      "final =e in (357) is BP, not copula",
+      "past clitic copula is used in Pluperfect, not attested as main predicate in past copula clauses",
+      "negative Present Indicative copula is non-enclitic"
+    ],
+    "actions": [
+      "created clitic copula vs BP audit",
+      "updated archive, evidence provenance and curriculum status",
+      "no learner assessment or live lesson changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
