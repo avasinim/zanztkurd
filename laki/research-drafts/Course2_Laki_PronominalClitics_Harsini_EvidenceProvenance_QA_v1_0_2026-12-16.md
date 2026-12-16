@@ -106,3 +106,10 @@ The two CG[LakH] examples map directly to the official TFS Working Group (2011) 
 The TFS Chore Girl storyboard targets permission, ability, obligation and modality/negation interactions at the level of the elicitation design. The two Harsini examples tagged CG[LakH] in Mohammadirad (2020), (1007) and (1017), are selected in the thesis's clitic analysis and do not themselves instantiate modal expressions. Example (1007) is a friends-arrival clause used for possessor indexing; example (1017) is an identification/possessive clause used for clitic placement. In (1017), `ow=š` is glossed `3SG=ADD`, while the final `=ē` is `3SG:POS`; only the latter is the possessor marker. This distinction prevents a task-level modality target from being misreported as token-level modal evidence. It does not imply that the full Harsini story contains no modal forms. Harsini modality conclusions remain HOLD pending a dedicated response-level audit.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 13. Item 6: modal elicitation context versus extracted Harsini clause — §309 follow-up — 2026-12-16
+
+The official Chore Girl story-text item 6 is among the storyboard's possible permission and ability contexts because the friends ask whether Mary can come out to play. The Harsini token (1007), “Her friends came over,” captures only the friends' arrival event, not the embedded modal question. It is therefore non-modal evidence in a potentially modal context. The selected Appendix 3 example cannot establish what the speaker said about the request in the complete retelling or whether Harsini marks permission/ability. This qualification is added to prevent a false inference from excerpted clitic data.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
