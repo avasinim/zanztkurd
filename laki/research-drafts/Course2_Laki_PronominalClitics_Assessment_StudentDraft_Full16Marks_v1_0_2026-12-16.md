@@ -67,13 +67,14 @@ Use the evidence cards and answer each prompt in 2–4 sentences. Each prompt is
 
 ### Evidence card 1 — A-past
 
-- Mohammadirad's description of Kakavandi/Kakevandi documents clitic indexing of A-past NPs and describes it as obligatory in the relevant past-transitive pattern.
-- Belelli's description of Harsini does not use bound pronouns to index A-past NPs.
-- Rasekh-Mahand's Češin chapter does not report a general A-past clitic paradigm.
+- Mohammadirad (2020) explicitly documents obligatory A-past clitic indexing in Kakavandi/Kakevandi (Appendix 3 §8.3.1.6.2, p.378, example 972).
+- For Harsini, the same dissertation contains conflicting classifications: Figure 17 (p.162) maps Laki Harsini among varieties with obligatory A-past clitic indexing, while Figure 24 (p.184) places LakH in the group where A-past is indexed by inflectional morphology (verbal affixes).
+- Rasekh-Mahand (2024: 241–242) states that Harsini clitics do not function as A-past markers, citing Belelli (2021); Belelli §3.3.2 (pp.96–100) describes bound-pronoun functions but does not list A-past among them.
+- Rasekh-Mahand (2024: 241–242) also says Češin clitics are not used as A-past markers.
 
-Sources: Mohammadirad (2020), §8.3.1.6.2, p.378; Belelli (2021), §3.3.2, pp.96–100; Rasekh-Mahand (2024), pp.241–242.
+Sources: Mohammadirad (2020), Figure 17, p.162 and Figure 24, p.184; Appendix 3 §8.3.1.6.2, p.378; Belelli (2021), §3.3.2, pp.96–100; Rasekh-Mahand (2024), pp.241–242.
 
-**C1.** Explain why the Kakavandi/Kakevandi A-past pattern must not be presented as a rule for all Laki varieties.
+**C1.** Compare the source accounts of A-past marking in Kakavandi/Kakevandi, Harsini and Češin. Identify the disagreement about Harsini and explain what can—and cannot—be concluded without resolving it.
 
 ### Evidence card 2 — The host `ben`
 
