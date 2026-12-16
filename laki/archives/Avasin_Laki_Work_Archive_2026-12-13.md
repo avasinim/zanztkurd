@@ -1945,3 +1945,17 @@ Evidence remains Harsini-of-Harsin specific. Corpus, elicited and secondary-sour
 **Source:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 3 §§3.1–3.2, 3.9, 3.13; Chapter 4 §§4.1–4.3. DOI: 10.20378/irb-51703.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 219. Derivation productivity, morpheme segmentation and evidence-class audit — 2026-12-15
+
+Added `laki/research-drafts/Course2_Harsini_Derivation_Productivity_MorphemeSegmentation_Audit_v1_0_2026-12-15.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniDerivationProductivitySegmentationAudit`. This deepens the existing Chapter 4 §4.1 audit (Belelli 2021: 213–218) by separating source-stated productivity from single examples, lexicalized forms, borrowed affixes, secondary citations and unresolved analyses.
+
+Key controls: relational-adjective `-ī` is explicitly highly productive, but this claim is not generalized to all `-ī` functions; `-(a)vān` is reported as almost unproductive and its examples are secondary citations to Fattah; `-gar/-čī` have Turkish-origin identification and examples but no individual productivity rating; `-(y)atī` is explicitly limited to a small number of nouns; `-ā`, `-īya` and `-an` are occasional borrowed forms reported as unproductive. The distinct forms `-ī`, `-ī(n)`, `-in` are not merged. Diminutive-looking lexicalized words are not mechanically segmented. The source's uncertainty between prefixation and copulative-compound analysis for `bī-/bā-` forms is retained.
+
+The audit also distinguishes derivational morphology from nominal/verbal inflection, lexical prefixes from verbal mood/negative prefixes, internal linker `-a-` from clitic `=a` and word-final `-a`, and suffixes from full compound lexemes. Printed forms such as `tawānāy`, `zim(is)sān` and `tāw(is)sān` are preserved without invented segmentation.
+
+Evidence remains Harsini-of-Harsin specific. Fattah citations are not reclassified as primary corpus attestations. This pass used the existing page-specific source notes; it did not independently verify page images or retrieve/listen to the corpus PDF/WAV. No learner-facing Laki prose, student quiz, answer key, canonical lesson number or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 4 §4.1, pp.213–218; related footnote p.316.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
