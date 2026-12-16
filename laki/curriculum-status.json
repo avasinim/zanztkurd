@@ -4652,5 +4652,23 @@
       "Harsini of Harsin only; glossary remains pre-draft index/checklist; V4.11 remains Sorani teacher/research prose",
       "WF01-WF12 assessment coverage gap remains open"
     ]
+  },
+  "course2HarsiniGlossaryArchiveLedgerCountReconciliationQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Glossary_ArchiveLedger_Count_Reconciliation_QA_v1_0_2026-12-15.md",
+    "status": "archive-and-manifest-count-concordance-pass; teacher-research-only; Harsin-only; publication-hold",
+    "coverage": {
+      "section1": 41,
+      "section2Diminutive": 15,
+      "section2CoreLexical": 68,
+      "section2_1Additional": 27
+    },
+    "finding": "Current §245 QA and manifest correctly report 68 core rows; current §247 QA and manifest correctly report 41 §1 entries. Historical archive §§245 and 247 retain the original 66 and 39 counts; this addendum records that archive-ledger distinction without erasing the history.",
+    "limits": [
+      "No new printed-page image inspection or corpus transcription/WAV review",
+      "No independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
+      "Harsini of Harsin only; glossary remains pre-draft index/checklist; V4.11 remains Sorani teacher/research prose",
+      "WF01-WF12 assessment coverage gap remains open",
+      "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
+    ]
   }
 }
