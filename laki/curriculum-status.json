@@ -5271,5 +5271,36 @@
       "Require page-level variety attribution, segmentation, glosses, comparative explanation and uncertainty before teaching adaptation"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiNominalMorphologyHarsinCesinKuhdashtComparativeEvidenceAudit": {
+    "artifact": "laki/research-drafts/Course2_Laki_NominalMorphology_Harsin_Cesin_Kuhdasht_ComparativeEvidenceAudit_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "source-based-comparative-audit-complete; Kakavandi-nominal-paradigm-gap-retained; teacher-research-only; learner-release-HOLD",
+    "varieties": [
+      "Harsini of Harsin",
+      "Laki of Češin (Ahl-e Haqq community)",
+      "Kuhdasht Laki",
+      "Kakavandi Laki (clitic evidence only in inspected materials)"
+    ],
+    "sources": [
+      "Belelli 2021 ch.3 §3.1 pp.71-88",
+      "Rasekh-Mahand 2024 ch.7 pp.231-248 DOI 10.1515/9783111168852-007",
+      "Taghipour 2021 CJL 66(4) pp.548-575 DOI 10.1017/cnj.2021.32",
+      "Mirdehghan & Moradkhani 2010 Iranian Studies 43(4) pp.513-531 DOI 10.1080/00210862.2010.495569"
+    ],
+    "findings": [
+      "Harsin and Cesin indefinite markers reported identical by Rasekh-Mahand",
+      "Plural and definiteness patterns differ in the inspected Harsin and Cesin descriptions",
+      "Cesin sample reports juxtaposition without Ezafe; Harsin reports variable but predominantly juxtaposed constructions",
+      "Kuhdasht plural placement depends on anaphoric/deictic and definite/indefinite DP type in Taghipour analysis",
+      "Kakavandi inspected sources support clitic/pronoun comparison, not a full noun inflection paradigm"
+    ],
+    "controls": [
+      "Do not generalize one variety's paradigm to all Laki",
+      "Do not conflate Kakavandi Laki with Harsini of Harsin",
+      "Keep source transcription, gloss and locality labels",
+      "No learner lesson or canonical lesson ID created"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
