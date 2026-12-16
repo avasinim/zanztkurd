@@ -1821,3 +1821,17 @@ The source audit received the required Avasin credit and is registered in `laki/
 **Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; §3.13.9, pp.176–177; official book record https://unora.unior.it/handle/11574/204065.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 209. Preservation, registration and evidence-limit review — Harsini progressive periphrasis and phrasal aspect — 2026-12-15
+
+Reviewed the existing source audit `laki/research-drafts/Course2_Harsini_Progressive_Periphrasis_SourceAudit_2026-12-13.md` and its 12-item teacher assessment blueprint `laki/research-drafts/Course2_Harsini_Progressive_Periphrasis_Assessment_Blueprint_v1_0_2026-12-15.md`. The source audit covers Belelli (2021), §3.13.12, printed pp.189–190.
+
+The review distinguishes the Harsini Imperfect's progressive, durative, repetitive and habitual past meanings from the separate progressive periphrasis. In the present periphrasis, both `dāštin` ‘have’ and the main verb are finite Present Indicative forms; in the past periphrasis, the auxiliary is Preterite and the main verb Imperfect. Belelli reports that the periphrasis does not permit negation; no negative forms are invented.
+
+The uncertain analysis of final `-ā-` in `ma-wāry-ā-ø` remains marked `IMPF?`, with the author's alternative analyses preserved. Iterative/continuative `har` constructions remain separate from the auxiliary progressive. Imminent-action ‘want’ + Subjunctive remains distinct from ordinary volitional ‘want’. The possible inchoative serialization with ‘bring’ or ‘take’ remains tentative. Examples (385) and (386) remain attributed to Fattah (2000:505) as cited by Belelli; they are not represented as primary corpus tokens. The separately catalogued Bamberg transcription PDF and WAV files were not independently inspected/listened to in this audit.
+
+The source audit received the required Avasin credit and is registered in `laki/curriculum-status.json` as `course2HarsiniProgressivePeriphrasisSourceAudit`. The related 12-item assessment blueprint remains teacher-only. No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; §3.13.12, pp.189–190; official repository record https://unora.unior.it/handle/11574/204065.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
