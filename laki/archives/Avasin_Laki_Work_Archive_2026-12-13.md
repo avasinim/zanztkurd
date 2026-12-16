@@ -2276,3 +2276,25 @@ Updated:
 No new PDF page-image inspection, corpus transcript, WAV, expert/speaker review, learner pilot or psychometric validation was performed. Harsini-of-Harsin only; V4.11 remains Sorani teacher/research prose. No canonical lesson ID, `lessons/index.json` entry, production-data change, deployment or `main` change. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 238. Place/container/possession/similarity/accessory suffix concordance QA — 2026-12-15
+
+Document-level comparison of V4.11, glossary V1.5, the derivation productivity/morpheme-segmentation audit and the derivation inventory cross-audit returned PASS. No content edit was needed.
+
+The concordance preserves:
+- `-(i)ssān`: related to the verbal base ‘place, set’; place/region nouns and season names. Preserve `bīmārissān`, `lakissān`, `lořissān`, `zim(is)sān`, `tāw(is)sān` exactly; do not infer extra internal segmentation.
+- `-dā(n)`: source-described container/receptacle noun formation, but only one direct example `āyl → āyldā(n)`; do not infer a productive paradigm.
+- `-man`: one direct adjective example `döwla(t) → döwlaman`; keep separate from `döwɫaman → döwɫamanī`, where `-ī` attaches to the complex base.
+- `-sān`: similarity formation, one direct example `ʕarus → ʕarusān` (‘bride-like’); no broad productivity claim.
+- `-wāna/-wānik`: limited accessory/jewellery nouns related to ‘bind, tie’: `kilik → kilkawāna`, `mil → milwānik`; no free productivity inference.
+
+New artifact:
+- `laki/research-drafts/Course2_Harsini_PlaceContainerPossessionSimilarityAccessory_Suffixes_Concordance_QA_v1_0_2026-12-15.md` — read-back SHA `a87ff6cf4aa64b285fd1d7d0ee1cf6d0cf3babaa`.
+
+Updated:
+- `laki/curriculum-status.json` — valid JSON; QA registered; read-back SHA `464673430fae7081ee2b2dffc87dee8868ae0c51`.
+
+No new PDF page-image inspection, corpus transcription, WAV, expert/speaker review, learner pilot or psychometric validation was performed. Harsini-of-Harsin only; V4.11 remains Sorani teacher/research prose. No canonical lesson ID, `lessons/index.json` entry, production-data change, deployment or `main` change. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
