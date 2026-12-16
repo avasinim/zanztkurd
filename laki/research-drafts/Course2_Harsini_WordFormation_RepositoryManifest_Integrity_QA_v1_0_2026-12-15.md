@@ -239,3 +239,10 @@ Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_Modality_Inde
 Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ResponseRecord_Availability_QA_v1_0_2026-12-16.md`. The published thesis describes Harsini picture-story elicitation including Chore Girl and August 2017 fieldwork, but its inspected Harsini appendix contains only two CG-tagged examples, not the complete retelling. Mohammadirad says natural data were not compiled for Harsini. The separate public Belelli corpus comprises seven texts recorded in 2014. Therefore the full 2017 Chore Girl response is not located in the publicly inspected materials, but its existence in private or other archives is unknown. Further modal analysis requires authorized access to the original recording/transcript/notebook/item-response sheet. Do not infer absence of modal responses.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 24. Full Chore Girl semantic-target crosswalk — §312 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_FullStoryboard_SemanticTarget_Crosswalk_QA_v1_0_2026-12-16.md`. The 19-item matrix records the exact TFS target sets: permission 2,3,4,6,7,9,10,13,18; ability 3,4,6,7,9,10,19; obligation 4,7,10; modality/negation 2,4,7,10,19. Additional embedded speech, embedded yes-no question and contrasting “but” are kept separate. The crosswalk maps elicitation design only; it does not identify any Harsini speaker response. Item 6 remains a possible permission/ability context while example (1007) itself only reports friends' arrival. Full response attribution and learner release remain HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
