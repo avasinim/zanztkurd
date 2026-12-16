@@ -2928,7 +2928,7 @@
     ]
   },
   "course2WordFormationAssessmentBlueprint": {
-    "status": "teacher-assessment-blueprint-drafted; WF03 refined from printed p.214; not learner-ready",
+    "status": "teacher-assessment-blueprint-drafted; WF03 refined from printed p.214; WF06 clarified against printed p.218; not learner-ready",
     "file": "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md",
     "source": "Belelli (2021), Chapter 4 §§4.1–4.3, pp.213–225",
     "itemCount": 12,
@@ -2974,7 +2974,16 @@
       "finding": "The prior answer used only the parenthetical čuwī(n) example and did not clearly teach the source's statement that material/colour forms occur with and without final n.",
       "correction": "Expected answer now includes printed non-nasal taɫā → taɫāʔī and nasal saŋ → sangīn, while retaining ču → čuwī(n), and adds the source-qualified maša(d) → mašey explanation.",
       "sourceImage": "Belelli (2021), printed p.214 visually inspected."
-    }
+    },
+    "answerabilityRefinements": [
+      {
+        "date": "2026-12-16",
+        "item": "WF05-WF06",
+        "finding": "WF05 already matched printed pp.215–216. WF06 omitted the source's Persian-like ham- borrowed-word form and compressed the bī-/bā- analysis.",
+        "correction": "WF06 now records ham- in hamsāda/hamsāya without free-alternation claims and describes bī-/bā- as prepositional elements attached to a nominal base with an alternative copulative-compound analysis.",
+        "sourceImages": "Belelli (2021), printed pp.215–218 visually inspected."
+      }
+    ]
   },
   "course2ArgumentStructureAlignmentInformationStructureAssessmentBlueprint": {
     "status": "teacher-assessment-blueprint-drafted; not learner-ready",
@@ -5122,6 +5131,28 @@
       "preserve WF04 lexicalization and pāča ‘valley’ caution",
       "printed p.214 image checked; pp.215–216 remain under existing document-level concordance only",
       "no student copy, lessons/index.json, production data, main, deployment, merge or learner release change"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniWF05WF06AssessmentAnswerabilityQA": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course2_Harsini_WF05_WF06_Assessment_Answerability_QA_v1_0_2026-12-16.md",
+    "status": "WF05-bounded-source-answerability-pass; WF06-answer-precision-refined-after-printed-page-review; teacher-research-only; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §4.1, printed pp.215–218",
+    "findings": "WF05 accurately preserves the Turkic origin and profession/agent functions of -gar/-čī, and the almost-unproductive, secondarily cited -(a)vān examples. WF06 now retains the source's ham- borrowed-word variant and the dual analysis of bī-/bā- prepositional formations.",
+    "correction": "WF06 expected answer adds hamsāda/hamsāya as Persian-like ham- examples, without inferring free productive alternation; bī-/bā- now described as prepositional elements attaching to nominal bases, also analyzable as copulative compounds. WF05 unchanged.",
+    "sourceImages": "Printed pp.215–218 visually inspected.",
+    "safeguards": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "retain secondary provenance of -(a)vān forms from Fattah (2000:814) as cited by Belelli",
+      "do not infer productivity from listed lexical items",
+      "preserve ham- in borrowed words as a source-specific Persian-like form, not free allomorphy",
+      "preserve both analyses offered for bī-/bā- complexes"
+    ],
+    "limits": [
+      "No corpus transcription PDF or WAV reinspection/listening",
+      "No independent Harsini speaker/linguist review, learner pilot or psychometric validation",
+      "WF05/WF06 blueprint remains teacher-facing, not learner-ready"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
