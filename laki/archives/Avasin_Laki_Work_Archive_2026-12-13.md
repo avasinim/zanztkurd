@@ -2719,3 +2719,19 @@ Updated teacher distractor-analysis rows and the pilot-readiness QA. No answer k
 No learner lesson text, canonical lesson IDs, lessons/index.json, production data or main changed. No deployment, merge or learner release. Expert review, learner pilot and psychometric validation remain outstanding; evidence remains Harsini of Harsin only. Publication HOLD remains.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 268. Q9–Q12 short-answer rubric operationalization — 2026-12-16
+
+Reviewed the teacher answer key, student prompts and existing three-point analytic rubric for the four short-answer items. The student copy remains free of teacher answers and scoring notes.
+
+- **Q9 (`hāmsā`):** split scoring into the gloss of `sā`, the contribution of `hām-`, and the link to the source's “shared shade” explanation. “Neighbour” alone does not establish the internal analysis.
+- **Q10 (scope):** score Harsini/Harsin scope, the limit against generalizing to all Laki varieties, and the need for independent comparative evidence.
+- **Q11 (uncertainty):** each of the two examples earns its point only when the learner identifies the uncertainty specific to that form; the third point requires explaining why source uncertainty must be preserved. A bare list of two forms cannot earn full credit.
+- **Q12 (segmentation):** score recognition of both printed forms, distinction between listed components and unsupported `-a-` segmentation, and distinction between a general linker rule and evidence for each particular form.
+
+Added marker instructions: three integer 1-point criteria per question; accept equivalent scientific wording; do not deduct for style when the analysis is correct; resolve marker disagreement by citing the answer evidence and criterion rather than averaging scores mechanically.
+
+Teacher bank updated; student copy unchanged. QA and curriculum manifest updated. This is a rubric-design repair only: no learner data, double-marking or inter-rater statistic exists yet. Independent double-marking, criterion-level agreement analysis and a learner pilot remain required. No canonical lesson ID, `lessons/index.json`, production data, `main`, deployment or merge changed. PR #144 remains Draft/open; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
