@@ -204,3 +204,10 @@ Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_Elicitatio
 Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_FillingGap_ItemNumber_Crosswalk_QA_v1_0_2026-12-16.md`. The nine EL[LakH] examples map to Appendix 2 §8.2.1 numbered filling-the-gap situations: (1008)→64, (1009)→37, (1011)→78, (1013)→73, (1014)→68, (1018)→36, (1021)→75, (1022)→67, (1023)→44. Chapter 1 §1.5.2.2 documents 80 speech situations and a database item-number convention. The numbers are task-item locators, not footnotes. Formal expansion of EL remains unverified; example (1013)/item 73 retains a “bring it” vs. “bring him” context/translation discrepancy. Learner release remains HOLD.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 20. Harsini CG Chore Girl storyboard locator crosswalk — §308 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ChoreGirl_StoryboardLocator_Crosswalk_QA_v1_0_2026-12-16.md`. Mohammadirad (2020) Appendix 3 §8.3.1.7 uses CG[LakH] on (1007) and (1017), with numeric locators 6 and 1. Both map to the official TFS Working Group (2011) Chore Girl storyboard: (1007) “Her friends came over” → story item 6; (1017) “This is Mary, and that is her mother” → item 1. Numeric suffixes are storyboard item locators, not footnotes. Matches are contextual rather than verbatim translations. Both CG items' task provenance is mapped; learner release remains HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
