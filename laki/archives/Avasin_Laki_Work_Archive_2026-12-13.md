@@ -3011,3 +3011,31 @@ WF12 remains answerable without change. Its expected answer asks for any two sou
 - No canonical lesson ID, learner release, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 281. Course 2 WF01–WF12 cross-item rubric consistency QA — 2026-12-16
+
+Created `laki/research-drafts/Course2_Harsini_WF01_WF12_CrossItem_Rubric_Consistency_QA_v1_0_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniWF01WF12CrossItemRubricConsistencyQA`.
+
+### Cross-item result
+
+Reviewed all twelve items in the separate 12-item/24-point teacher blueprint for prompt, expected-answer and marking alignment, arithmetic, sequence coverage, repeated concepts and variety scope. The 24-point total is correct; the planning bands cover 0–24 without gaps or overlaps and remain unvalidated planning bands.
+
+Three rubric gaps were clarified without changing prompts, item order, answers, point allocation or source transcription:
+
+- **WF02:** require one source example for each of the two distinct functions of `-ī`.
+- **WF05:** explicitly assess the `-gar/-čī` occupational/agent function and Turkish origin, and separately assess `-(a)vān`'s almost-unproductive status and secondary citation.
+- **WF06:** require source-supported meanings/examples for all four named prefixes (`hām-`, `nā-`, `bī-`, `bā-`), while preserving the dual analysis of `bī-/bā-` and not inferring free alternation between `hām-` and borrowed-word `ham-`.
+
+WF08's base `dür` and unresolved medial `-e-` are consistent with the V4.11 source-audit note. WF09–WF11 incorporate their prior item-level QA. Repeated examples/concepts across items are intentional and do not create a factual contradiction; teachers should avoid double-counting one response across separately administered items.
+
+### Verification and limits
+
+- Blueprint: only WF02, WF05 and WF06 marking lines changed; no prompt, expected answer, score or item order changed.
+- The 18-question/26-point student copy, V4.11, glossary V1.5 and `lessons/index.json` remain unchanged.
+- No corpus transcription PDF/WAV reinspection or listening, independent Harsini speaker/linguist review, learner pilot, inter-rater reliability study or psychometric validation was performed.
+- All claims remain Harsini of Harsin only. The teacher blueprint is not a learner-ready Laki lesson or approved student assessment.
+- No canonical lesson ID, learner release, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
