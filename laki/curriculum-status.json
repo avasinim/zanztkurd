@@ -4895,5 +4895,22 @@
     "remaining": "Independent double-marking and criterion-level agreement analysis on actual pilot responses remain outstanding; no learner pilot or psychometric validation.",
     "shortAnswerRubric": "Q9-Q12 analytic rubric operationalized with three independent 1-point criteria per item; Q11 awards separate points for each example only when its specific uncertainty is explained, plus a point for preserving source uncertainty; marker protocol requires integer scoring, equivalent scientific wording, no style deductions, and evidence-based reconciliation. No inter-rater agreement measured yet.",
     "shortAnswerCalibration": "Teacher bank includes hypothetical full (3/3), partial (2/3), and weak (0–1/3) anchor responses for Q9–Q12, with item-specific scoring cautions. Anchors are training examples, not learner data; independent marker scoring of anchors can calibrate interpretation but does not establish inter-rater reliability. §270 review clarified the Q11 partial-credit anchor to exactly 2/3: both example-specific uncertainties are identified, but the reason to preserve source uncertainty is omitted; the weak bare-list anchor is 0/3. §271 prompt-to-anchor audit: Q9 2/3 anchor meets gloss + prefix criteria but omits shared-shade link; Q10 2/3 anchor meets locality + scope criteria but omits comparative-evidence criterion; Q10 weak generic 'dialects differ' anchor fixed at 0/3; Q11 2/3 explicit; Q12 2/3 meets printed-form + unproven-segmentation criteria but omits general-rule/item-evidence distinction."
+  },
+  "course2HarsiniAssessmentDoubleMarkingProtocol": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Q9_Q12_DoubleMarking_Record_Form_v1_0_2026-12-16.md",
+    "status": "template-created; independent-double-marking-not-yet-performed; no-learner-data; no-agreement-statistic; teacher-research-only; Harsin-only; publication-hold",
+    "scope": "Q9-Q12; three binary analytic criteria per item; two independent markers; evidence excerpt per criterion; criterion-level disagreement log; documented adjudication",
+    "protocol": "Anonymized response codes; blind independent scoring before comparison; preserve original ratings; use NA only for administrative nonavailability/not-administered, not blank answers; resolve by evidence and rubric, never mechanical averaging; third adjudicator or unresolved status if consensus fails.",
+    "safeguards": [
+      "No learner names or direct identifiers in records",
+      "Constructed anchors are not learner data and cannot establish reliability",
+      "No agreement statistic until real independent double-marking data exist; report denominators and missingness",
+      "Harsini of Harsin only; no generalization to all Laki",
+      "No student-copy, lesson-index, production, main, deployment or release change"
+    ],
+    "teacherBank": "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
+    "studentCopy": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
+    "relatedQA": "laki/research-drafts/Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md",
+    "verification": "Blank instrument only. No learner response has been scored; independent double-marking and criterion-level agreement analysis remain outstanding."
   }
 }
