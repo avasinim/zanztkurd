@@ -2298,3 +2298,20 @@ Updated:
 No new PDF page-image inspection, corpus transcription, WAV, expert/speaker review, learner pilot or psychometric validation was performed. Harsini-of-Harsin only; V4.11 remains Sorani teacher/research prose. No canonical lesson ID, `lessons/index.json` entry, production-data change, deployment or `main` change. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 239. Agent/action suffix and compound-boundary concordance QA — 2026-12-15
+
+Document-level comparison of V4.11, glossary V1.5, the derivation productivity/morpheme-segmentation audit and the derivation inventory cross-audit returned PASS. The source-listed forms `-ar`, `-ān`, `-kar`, `-dar`, `-xwar`, `-gīrān` and `-banān` remain derivational suffixes in Belelli (2021) §4.1, pp.216–217. Their occurrence inside complete compounds in §4.3.2, pp.223–224 is a distinct analytical level, not a contradiction.
+
+The QA preserves semantic differences: `-kar`, `-dar` and `-xwar` are agent forms (‘doer’, ‘giver’, ‘eater’); `-gīrān` and `-banān` are action nouns (‘taking’; ‘application/blockage’). It separately records `fātakar`, `šīrxwar`, `xanabanān`, `qwitqwitkara`, `(māɫ)hāɫunīšāndara` and `dasgīrānī`, preserving the later concrete-noun `-a` or outer derivational `-ī` where applicable. No unsupported paradigm, productivity rating, etymology or segmentation was added. No lesson or glossary edit was needed.
+
+New artifact:
+- `laki/research-drafts/Course2_Harsini_AgentActionSuffix_CompoundBoundary_Concordance_QA_v1_0_2026-12-15.md` — created and read-back checked.
+
+Updated:
+- `laki/curriculum-status.json` — QA registered; JSON parsed successfully.
+
+Evidence remains Harsini of Harsin only. Existing notes record earlier printed-page image verification; no new page-image inspection, corpus transcription, WAV listening, expert/speaker review, learner pilot or psychometric validation was performed. V4.11 remains Sorani teacher/research prose, not learner-facing Laki text. No canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
