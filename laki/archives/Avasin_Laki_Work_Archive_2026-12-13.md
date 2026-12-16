@@ -3149,3 +3149,27 @@ The audit compares Harsini of Harsin, Češin and Kuhdasht feature-by-feature an
 Comparative research audit complete; learner-release HOLD. No universal Laki noun paradigm is claimed. No learner-facing lesson, quiz, canonical lesson ID or `lessons/index.json` entry was created. No production data, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 287. Course 2 — Full-text comparative audit of Laki pronominal clitics: Kakavandi, Harsin and Češin — 2026-12-16
+
+Created laki/research-drafts/Course2_Laki_PronominalClitics_Kakavandi_Harsin_Cesin_ComparativeAudit_2026-12-16.md and registered it in laki/curriculum-status.json as course2LakiPronominalCliticsKakavandiHarsinCesinAudit.
+
+### New primary-source access
+
+The full 2020 doctoral dissertation by Masoud Mohammadirad, *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*, was retrieved and inspected, including Appendix 3 §8.3.1.6 on Laki Kakevandi, printed pp.377–383. This closes the previous evidence gap: Kakavandi is no longer represented only by the Cambridge article abstract. The comparison also rechecked Belelli (2021: 96–100) for Harsini of Harsin and Rasekh-Mahand (2024: 241–243) for Češin.
+
+### Main findings
+
+- The three clitic paradigms differ in their 3SG and 3PL forms. Kakavandi has 3SG =ē and 3PL =(ā)n/(a)n, often reduced to a monoconsonantal form; Harsini has 3SG =ī/=e [=y] with phonologically conditioned variants and 3PL =yān; Češin has 3SG =ē/=ey and 3PL =yān.
+- All three sources document possessor and adpositional-complement functions, but the object and alignment functions differ.
+- Kakavandi uses clitics for A-past agent indexing; the dissertation says this is the only listed function in which they are obligatory. Example (972) has māhī-a=m ‘I ate the fish’.
+- Harsini clitics do not function as A-past markers in Belelli's account.
+- Češin clitics mark objects but are not obligatory object-agreement markers; the variety uses verbal person endings in a predominantly accusative pattern. A dummy preposition ben is a host for object clitics in several examples and is described as a local development, not a general Laki rule.
+
+### Decision
+
+PASS for direct source evidence and the three-way comparative audit; HOLD for learner release. No universal Laki clitic paradigm is asserted. No learner lesson, quiz, answer key, canonical lesson ID or lessons/index.json entry was created. No production data, deployment, merge or main change was made. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
