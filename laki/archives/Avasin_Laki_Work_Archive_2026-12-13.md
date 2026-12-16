@@ -2089,3 +2089,18 @@ Updated artifacts:
 The student copy was not changed. The 18-item form remains draft/internal-use only; the 12-item blueprint is not a validated test. No learner pilot, psychometric analysis, page-image review, corpus transcription check or WAV listening was performed. No learner lesson, published quiz, answer-key release or `lessons/index.json` entry created. Evidence remains Harsini of Harsin only. Publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 228. Harsini word-formation lesson and assessment alignment QA — 2026-12-15
+
+Compared lesson draft V4.11 with the 18-item/26-point student assessment and its teacher answer bank. All 18 assessment targets have corresponding lesson coverage: compounding hierarchy and subtypes; representative dependent/copulative forms; internal linker and clitic distinctions; echoic reduplication; secondary-source status of `-(a)vān`; `hāmsā); Harsini-only scope; uncertainty in `daspā` and `düredür`; and the six supplementary derivation items.
+
+A contradictory editorial note was found in the lesson's final printed-page verification note: it implied that `-a-` was separately marked for `māŋašöw` and `pīražin). The source and the main body of the lesson do not separately segment `-a-` in either form. The note was corrected to state that these printed forms and their base components are preserved without inferred internal-linker segmentation. The general existence of `-a-` in some descriptive compounds is not proof of segmentation in every example.
+
+Updated:
+- `laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md` — corrected the contradictory note.
+- `laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md` — added the required Avasin project credit.
+- `laki/research-drafts/Course2_Harsini_WordFormation_Lesson_Assessment_Alignment_QA_v1_0_2026-12-15.md` — new 18-item coverage matrix and release-gate review.
+
+All three changed files were read back. The lesson's source examples and uncertainty labels were otherwise retained. No canonical lesson ID or course sequence assigned; no `lessons/index.json` or production data changed. No new page-image review, corpus transcription verification, WAV listening, qualified speaker review or learner pilot performed. The assessment remains internal draft; the 12-item/24-point blueprint is a separate instrument. Harsini of Harsin only. Publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
