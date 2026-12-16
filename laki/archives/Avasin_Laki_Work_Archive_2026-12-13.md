@@ -2537,3 +2537,27 @@ New QA artifact: `laki/research-drafts/Course2_Harsini_Reduplication_p218_220_So
 Limitations: accessible full-text rendering used; no fresh printed PDF page-image inspection, new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. [1:99] is retained as cited by Belelli. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 256. Copulative compounds on Belelli pp.220–222 — 2026-12-16
+
+Audited §4.3.1 against V4.11, glossary V1.5, the compounding source-verification note and the existing reduplication/compounding boundary audit. Source diagnostic: two coordinated elements (usually nouns or adjectives) are both semantic heads; they are often synonymous or complementary and the resulting binomial commonly expresses unity or totality. This is the defining contrast with dependent determinatives, where one element is the head and the other its qualifier.
+
+Concordance retained:
+- Noun+noun: `damřü` ‘face’; `žinšü` ‘wife and husband, married couple’; `darpeykar` ‘whole door/whole house’; `šöso` ‘(early) morning, the next day/morning, tomorrow’.
+- Uncertain `daspā` gloss: ‘arms and legs, hands and feet’ (?) — uncertainty retained.
+- Adjective+adjective: `taktanyā` ‘all alone’; `kamkwitī` ‘in part, partially’.
+- Clitic conjunction `=ö): `fitöfāmīl`, `qāčöqwil); optional form alternation `damřü ~ damöřü) in some cases, without significant meaning difference.
+- Special prepositional-origin element `bar) in `(gwiɫ) baraftāw) ‘sunflower’.
+
+Two bounded clarifications made:
+1. V4.11's earlier definition only described two elements of the same class. It now states both-semantic-head status, common synonymy/complementarity, unity/totality readings, and contrast with determinative head–qualifier structure.
+2. Glossary V1.5's mixed label for `(gwiɫ) baraftāw) is clarified. The source places the example at the end of §4.3.1, but `bar) is prepositional in origin, not the `=ö) conjunction and not a general compound linker.
+
+The source's taxonomy nuance remains: introductory §4.3 ideally divides compounds into “copulative” and “descriptive”; formal subsections are §4.3.1 “Copulative compounds” and §4.3.2 “Determinative compounds”, the latter internally divided into dependent and descriptive types. The source's statement that no verbal-origin members occur among copulative examples is restricted to the available copulative material; verbal-origin elements do occur in dependent determinatives. Compounding overall is described as the most productive lexical-innovation mechanism in Harsini, not every subtype or example.
+
+New QA artifact: `laki/research-drafts/Course2_Harsini_CopulativeCompounds_p220_222_SourceLessonGlossary_Concordance_QA_v1_0_2026-12-16.md`; registered in `laki/curriculum-status.json`.
+
+Limitations: accessible full-text rendering used; no fresh printed PDF page-image inspection, new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
