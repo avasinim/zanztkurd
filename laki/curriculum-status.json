@@ -4185,5 +4185,16 @@
     "status": "legacy-teacher-research-audit; Harsin-only; retained-not-learner-lesson",
     "scope": "Earlier teacher/research summary; retained for continuity; detailed 2026-12-15 page-level audit is the primary working reference.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "harsiniCorpusAccessRequestDraft": {
+    "artifact": "laki/research-drafts/Bamberg_Harsini_Corpus_Access_Request_Draft_2026-12-13.md",
+    "status": "revised-email-draft; not-sent",
+    "to": "fdm@uni-bamberg.de",
+    "cc": "fdm.its@uni-bamberg.de",
+    "purpose": "Request canonical replacement DOI, working PDF/WAV file URLs, access conditions and citation guidance.",
+    "includes": "Exact failing PDF endpoint, legacy file names and published MD5 values, current corpus hub, and distinction between listed metadata and retrieved file bytes.",
+    "requiresBeforeSending": "User review and replacement of [Your name].",
+    "sent": false,
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
