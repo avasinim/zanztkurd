@@ -4849,13 +4849,13 @@
     "artifact": "laki/research-drafts/Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md",
     "status": "qualitative-audit-pass; answer-position-rebalanced; teacher-student-parity-pass; not-ready-for-formal-assessment; Harsin-only; publication-hold",
     "scope": "14 MC items Q1-Q8 and Q13-Q18; short-answer Q9-Q12 reviewed separately",
-    "findings": "Correct-answer position distribution: Q1-Q8 A4/B4/C0/D0; Q13-Q18 A4/B2/C0/D0; total A8/B6/C0/D0. Strong position imbalance: no correct C or D. Q16 and Q18 have longer/more detailed keyed answers, creating answer-length cues. Q15 options lack parallel specificity; Q14/Q17/Q18 contain remote distractors. Q1/Q2 partially overlap; Q6 distractors are from visibly different processes. Q3/Q4/Q5/Q7/Q8 are comparatively stronger conceptual/provenance items. Q9-Q12 are short-answer; rubric clarity and inter-rater agreement need pilot.",
-    "repairs": "Added teacher-only section 11 to the assessment bank documenting findings and pre-pilot recommendations. No prompts, options, keys or student copy changed.",
+    "findings": "Before repair the key distribution was Q1-Q8 A4/B4/C0/D0 and Q13-Q18 A4/B2/C0/D0. After synchronized reordering of the options, the distribution is A3/B3/C4/D4. All 14 items have exact teacher/student option-text parity; teacher keys and distractor-label mapping were updated. No option wording or keyed linguistic content changed. Q16 and Q18 keyed options remain longer/more detailed; Q15 specificity and some weak distractors remain risks.",
+    "repairs": "Reordered A-D options in both teacher and student copies; updated Q1-Q8 inline answer labels, Q13-Q18 inline keys and compact key table, remapped teacher distractor table, added section 11.5 answer mapping. Updated pilot-readiness QA and archive §265.",
     "recommendations": [
-      "Reorder options to remove position pattern and represent C/D while preserving answer content",
+      "Preserve the balanced A3/B3/C4/D4 distribution and independently recheck the key after future edits",
       "Make option length, grammar and specificity parallel, especially Q15/Q16/Q18",
       "Improve weak distractors only with source-grounded lesson examples",
-      "Maintain teacher/student parity and independently verify key after shuffling",
+      "Maintain teacher/student parity",
       "Pilot option frequencies, difficulty/discrimination cautiously, response times, skipped items and short-answer inter-rater agreement"
     ],
     "limits": [
@@ -4865,10 +4865,10 @@
       "No learner release, lessons/index.json change, production data change, deployment, merge or main change"
     ],
     "teacherBank": "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
-    "teacherBankSha": "acbb3e2b65114429cb8ae62cee92e488adb534ba",
+    "teacherBankSha": "7569c07f42709562b08a3ea9f53f714564fd9c1d",
     "studentCopy": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
     "studentCopySha": "c54ca226cb25f46c609056e2930a75eeb105ef9c",
-    "qaSha": "540f252d9b3db8ebef6f53add52eee55e2840723",
+    "qaSha": "0af93556f26631745a409f9603e8b7401de726e2",
     "answerPositions": {
       "A": 3,
       "B": 3,
@@ -4891,7 +4891,7 @@
       "17": "C",
       "18": "D"
     },
-    "verification": "All 14 questions: teacher/student option text and labels match exactly; teacher answer labels resolve to the keyed option. Correct-answer distribution verified as A3/B3/C4/D4. Teacher distractor label map and Q13-Q18 compact key updated. Option wording and keyed linguistic content unchanged.",
+    "verification": "Read-back verified exact A-D option-text parity in teacher and student copies for Q1-Q8 and Q13-Q18 (14/14); teacher key labels resolve to the intended correct option; Q13-Q18 compact key matches inline key; answer distribution A3/B3/C4/D4. lessons/index.json SHA remains 31fbda7326cc32b66b021430cb92ea00e75ae9ec.",
     "remaining": "Q16 and Q18 keyed options remain longer/more detailed than distractors; Q15 specificity and some weak distractors remain design risks. Pilot and independent expert review still required."
   }
 }
