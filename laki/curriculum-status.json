@@ -4593,5 +4593,22 @@
       "Harsini of Harsin only; glossary remains index/checklist; V4.11 remains Sorani teacher/research prose",
       "WF01-WF12 assessment coverage gap remains open"
     ]
+  },
+  "course2HarsiniGlossaryAdditional27ExamplesSourceBoundaryQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Glossary_Additional27Examples_SourceBoundary_QA_v1_0_2026-12-15.md",
+    "status": "27-row-appendix-accounting-and-source-boundary-pass; teacher-research-only; Harsin-only; publication-hold",
+    "coverage": {
+      "kinshipAndZAAdjacent": 8,
+      "verbalOriginAndLayeredCompounds": 8,
+      "descriptiveAndOwnerHeadedCompounds": 11,
+      "total": 27
+    },
+    "editorialChange": "Clarified nöwzā(d): internal segmentation unspecified; not counted as evidence for zā- morpheme or productive kinship pattern.",
+    "limits": [
+      "Document-level cross-audit against existing source notes, not fresh page-image or corpus verification",
+      "No new PDF image inspection, corpus transcript/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
+      "Harsini of Harsin only; glossary remains pre-draft index/checklist; V4.11 remains Sorani teacher/research prose",
+      "WF01-WF12 assessment coverage gap remains open"
+    ]
   }
 }
