@@ -86,7 +86,7 @@ def main() -> int:
         ("Course 1", course1, "https://avasinim.github.io/zanztkurd/laki-course-1.html", "ڕێنووسی سەرەتاییی لەکی", "دەقی وانەی فێرخواز هێشتا تەواو نییە"),
         ("Course 2", course2, "https://avasinim.github.io/zanztkurd/laki-course-2.html", "ڕێزمان و مۆرفۆلۆژیی لەکی", "زنجیرەی فەرمی و وانەی لەکی هێشتا پەسەند نەکراون"),
     ):
-        if not re.search(r'<html\\b[^>]*\\blang=["\\']ckb["\\'][^>]*\\bdir=["\\']rtl["\\']', page, re.I):
+        if '<html lang="ckb" dir="rtl">' not in page:
             fail(errors, f"{name} page must declare Kurdish RTL metadata")
         if canonical not in page or title not in page:
             fail(errors, f"{name} page is missing its canonical URL or official course title")
@@ -96,7 +96,7 @@ def main() -> int:
         fail(errors, "Course 1 must expose exactly the nine documented teacher-facing research pilots")
     if len(re.findall(r'class="ld-item"', course2)) != 24:
         fail(errors, "Course 2 must expose the 24 proposed curriculum themes")
-    if "ژمارەی وانەی فەرمی" not in course2:
+    if "٦٧١–٦٩٥" not in course2 or "نەک ژمارەی وانەی فەرمی" not in course2:
         fail(errors, "Course 2 supplementary 671–695 strand must remain separate from canonical course numbering")
 
     try:
