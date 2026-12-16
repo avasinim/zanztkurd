@@ -20,13 +20,13 @@ Option order was first rebalanced in both copies. In this follow-up, the wording
 | All 14 (after position repair; before Q18 wording refinement) | 3 | 3 | 4 | 4 | 14 |
 | All 14 (current key) | 3 | 3 | 4 | 4 | 14 |
 
-**Finding and repair:** The original key had no correct C or D positions. Options were reordered in both copies without changing any option wording or keyed linguistic content. The current distribution remains A=3, B=3, C=4, D=4. The teacher answer key, Q13–Q18 compact key, and distractor-label mapping were updated after Q18's final correct option is D, preserving the balanced answer-position distribution. The student copy exposes no answer key. Read-back confirmed exact A–D option-text parity for all 14 items and that each teacher answer label points to the intended option.
+**Finding and repair:** The original key had no correct C or D positions. Options were reordered in both copies without changing any option wording or keyed linguistic content. The current distribution remains A=3, B=3, C=4, D=4. The teacher answer key, Q13–Q18 compact key, and distractor-label mapping were updated; Q18's final correct option is D, preserving the balanced answer-position distribution. The student copy exposes no answer key. Read-back confirmed exact A–D option-text parity for all 14 items and that each teacher answer label points to the intended option.
 
 ## 3. Item-level distractor review
 
 ### Q1–Q8
 
-- **Q1–Q2:** The options diagnose level/category confusion, but some alternatives (Noun/Adjective; Prefixal/Suffixal) are remote from the target classification and may be too easy. Q1 and Q2 also partly overlap in taxonomy recall.
+- **Q1–Q2:** Distractors now use nearby source taxonomy labels. Q1 distinguishes the two formal §4.3 headings from subtype pairs or other word-formation processes; Q2 tests the two Determinative subtypes against mixed-level taxonomy pairs. The items still assess adjacent taxonomy knowledge, so possible overlap remains a pilot question.
 - **Q3–Q4:** The options are reasonably tied to neighboring compound classes and lexical examples. These are stronger classification items, though the actual discrimination remains untested.
 - **Q5:** Strong conceptual distinction between internal `-a-` and clitic `=a`; alternatives test suffix/number/interchangeability misconceptions.
 - **Q6:** The stem now asks which source-listed onomatopoeic form represents a dog's barking. All four choices are source-listed sound-imitative forms (`taktak`, `čiřčiř`, `qwitqwit`, `wāpwāp`), so the distractors are in the same semantic class and differ by their documented sound meanings.
@@ -58,7 +58,7 @@ The existing analytic rubric should be checked for inter-rater agreement during 
 
 1. Answer positions have been rebalanced (A=3, B=3, C=4, D=4); retain this balanced order and recheck the key if options are edited.
 2. Q15, Q16 and Q18 option-parallelism repairs have been completed; retain the revised forms for expert review.
-3. Reassess remaining weaker distractors in Q14 and Q17 using only examples and categories already taught and supported by the source.
+3. Review Q1/Q2 for possible taxonomy overlap during expert review and pilot; assess the revised Q6/Q14/Q17 distractors using option-selection data.
 4. Keep each distractor tied to a diagnosable misconception; avoid invented forms, unsupported productivity claims, or options that depend on obscure details not taught.
 5. Preserve teacher/student exact parity and independently verify the answer key after option reordering.
 
@@ -75,9 +75,9 @@ Distractors that are never selected, attract high-performing learners disproport
 
 ## 7. Decision and limits
 
-**PASS — qualitative design audit, answer-position balancing and Q15/Q16/Q18 parallelism repair completed; NOT READY for formal learner assessment.** Remaining design risks include possible overlap between Q1 and Q2 and untested discrimination among the revised distractors. These are qualitative concerns, not measured difficulty findings.
+**PASS — qualitative design audit, answer-position balancing, and source-grounded distractor repairs for Q1/Q2/Q6/Q14/Q15/Q16/Q17/Q18 completed; NOT READY for formal learner assessment.** Remaining design risks include possible overlap between Q1 and Q2 and untested discrimination among the revised distractors. These are qualitative concerns, not measured difficulty findings.
 
-Q1, Q2, Q6, Q14 and Q17 distractors/stems were revised identically in teacher and student copies using source-listed taxonomy terms, sound-imitative examples and derivational forms. Q15, Q16 and Q18 option wording was also revised in parallel; Q18's final correct answer is D. Teacher inline and compact keys were synchronized. No question stem, lesson ID, or `lessons/index.json` entry changed. No learner release, production-data change, deployment, merge or `main` change. No independent Laki expert review, learner pilot or psychometric validation. The evidence remains Harsini of Harsin only.
+Q1, Q2, Q6, Q14 and Q17 distractors/stems were revised identically in teacher and student copies using source-listed taxonomy terms, sound-imitative examples and derivational forms. Q15, Q16 and Q18 option wording was also revised in parallel; Q18's final correct answer is D. Teacher inline and compact keys were synchronized. No canonical lesson ID or `lessons/index.json` entry changed. No learner release, production-data change, deployment, merge or `main` change. No independent Laki expert review, learner pilot or psychometric validation. The evidence remains Harsini of Harsin only.
 
 ## 8. Academic source
 
