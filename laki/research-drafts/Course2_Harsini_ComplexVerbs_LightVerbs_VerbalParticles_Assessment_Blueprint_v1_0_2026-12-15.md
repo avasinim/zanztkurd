@@ -4,7 +4,7 @@
 **Status:** teacher-assessment blueprint; not learner-ready  
 **Scope:** Harsini of Harsin only  
 **Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §§3.13.2–3.13.2.2, pp.152–157.  
-**Source audit:** `Course2_Harsini_ComplexVerbs_LightVerbs_VerbalParticles_SourceAudit_2026-12-13.md`
+**Source audits:** `Course2_Belelli_Harsini_ComplexVerbs_SourceAudit_2026-12-15.md` (expanded page-level audit); `Course2_Harsini_ComplexVerbs_LightVerbs_VerbalParticles_SourceAudit_2026-12-13.md` (companion note on `=a`, personal-ending placement and evidence tiers).
 
 ## 1. Purpose and scoring
 
@@ -68,8 +68,8 @@ Twelve teacher-facing items (24 points; 2 points each) assess the distinction be
 
 ### CV10 — Particle meaning as tendency
 **Prompt:** Give two source-described particle tendencies and explain how strongly they should be translated.  
-**Expected answer:** `=ör` usually emphasizes upward movement; `=(e)r` emphasizes outward movement; `=(i)rā/=(a)rā` usually downward or around movement; `=ā` usually backward movement, repetition or change of state. Meanings are tendencies and context-sensitive, not fixed one-to-one glosses.  
-**Marking:** 1 point for two accurate tendencies; 1 for qualification/context sensitivity.  
+**Expected answer:** `=ör` usually emphasizes upward movement; `=(e)r` emphasizes outward movement; `=ā` usually emphasizes backward movement, repetition or change of state. `=(i)rā/=(a)rā` is described as usually downward or surrounding/circling movement, but its cited example (307) is from Fattah (2000:448), not the primary Harsini narrative corpus. The isolated `=ow` example (310) is one Harsini corpus token, not evidence of a productive or usual pattern. Meanings are tendencies and context-sensitive, not fixed one-to-one glosses.  
+**Marking:** 1 point for two accurate tendencies; 1 for evidence-tier and context qualification.  
 **Evidence:** §3.13.2.2, pp.155–157; examples (301)–(310).
 
 ### CV11 — Postverbal placement and evidence type
@@ -98,7 +98,9 @@ Twelve teacher-facing items (24 points; 2 points each) assess the distinction be
 10. Mark Fattah (2000) examples as secondary citations; do not claim independent corpus verification.
 11. Keep Laki-Kermanshahi, other Southern Kurdish varieties, and Laki of Lorestān distinct.
 12. Keep possible overlap with circumpositional postpositions unresolved.
-13. The separate corpus transcription PDF and WAV recordings were not independently inspected.
+13. Treat `=(i)rā/=(a)rā` example (307) and the separate `dir` examples (304)–(306) as secondary Fattah citations, not primary Harsini corpus attestations.
+14. Treat `=ow` as one cited Harsini corpus occurrence, not a productive or usual particle pattern.
+15. The separate corpus transcription PDF and WAV recordings were not independently inspected.
 14. No invented forms, paradigms, or lexical combinations.
 
 ## 4. Completion gates
