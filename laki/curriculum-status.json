@@ -2928,7 +2928,7 @@
     ]
   },
   "course2WordFormationAssessmentBlueprint": {
-    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "status": "teacher-assessment-blueprint-drafted; WF03 refined from printed p.214; not learner-ready",
     "file": "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md",
     "source": "Belelli (2021), Chapter 4 §§4.1–4.3, pp.213–225",
     "itemCount": 12,
@@ -2967,7 +2967,14 @@
       "qualified Harsini speaker review and independent linguistic/teacher review",
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
-    ]
+    ],
+    "answerabilityRefinement": {
+      "date": "2026-12-16",
+      "item": "WF03",
+      "finding": "The prior answer used only the parenthetical čuwī(n) example and did not clearly teach the source's statement that material/colour forms occur with and without final n.",
+      "correction": "Expected answer now includes printed non-nasal taɫā → taɫāʔī and nasal saŋ → sangīn, while retaining ču → čuwī(n), and adds the source-qualified maša(d) → mašey explanation.",
+      "sourceImage": "Belelli (2021), printed p.214 visually inspected."
+    }
   },
   "course2ArgumentStructureAlignmentInformationStructureAssessmentBlueprint": {
     "status": "teacher-assessment-blueprint-drafted; not learner-ready",
@@ -5092,5 +5099,21 @@
       "V4.11 remains Sorani teacher/research prose; learner release remains on hold"
     ],
     "release": "No canonical lesson ID, learner release, lessons/index.json entry, production-data change, deployment, merge or main change. PR #144 remains Draft/open/unmerged."
+  },
+  "course2HarsiniWF03WF04AssessmentAnswerabilityQA": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course2_Harsini_WF03_WF04_Assessment_Answerability_QA_v1_0_2026-12-16.md",
+    "status": "bounded-answerability-pass-after-WF03-example-clarification; WF04-document-concordance-pass; teacher/research-only; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §4.1, printed pp.213–218",
+    "findings": "WF03 is answerable after explicitly showing both printed non-nasal and nasal material/colour examples; -in remains separate. WF04 remains answerable from the existing lesson/glossary source concordance; no new p.215–216 page-image inspection is claimed.",
+    "correction": "WF03 expected answer refined to include taɫā → taɫāʔī and saŋ → sangīn, retain ču → čuwī(n), and preserve the contextual gloss for maša(d) → mašey. No WF04 or learner-facing text change.",
+    "safeguards": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "preserve printed -ī(n)/-īn and -in distinction without inferring free allomorphy",
+      "preserve WF04 lexicalization and pāča ‘valley’ caution",
+      "printed p.214 image checked; pp.215–216 remain under existing document-level concordance only",
+      "no student copy, lessons/index.json, production data, main, deployment, merge or learner release change"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
