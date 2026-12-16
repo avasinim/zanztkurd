@@ -2967,3 +2967,47 @@ The previous WF06 expected answer omitted the `ham-` borrowed-word variant and c
 - No canonical lesson ID, learner release, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 280. Course 2 WF09–WF12 assessment answerability and marking QA — 2026-12-16
+
+Created `laki/research-drafts/Course2_Harsini_WF09_WF12_Assessment_Answerability_QA_v1_0_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniWF09WF12AssessmentAnswerabilityQA`.
+
+### Direct printed-page image review
+
+Visually inspected Belelli (2021), Chapter 4 printed pp.220–225, plus Chapter 3 printed pp.85 and 87 for the nominal marker distinctions.
+
+### WF09 — copulative compounds
+
+Printed p.221 defines copulative compounds as two coordinated elements, usually nouns or adjectives, both functioning as semantic heads. Their members are often synonymous or complementary, and the binomial commonly conveys unity or totality. Examples include `žinšü`, `darpeykar`, `šöso` and the qualified/uncertain gloss `daspā` (...?). The expected answer was accurate, but its marking line did not explicitly require the two examples requested by the prompt.
+
+**Correction:** the WF09 marking rule now requires two accurate source examples and the unity/totality or complementary reading. The uncertain gloss for `daspā` must remain qualified if selected.
+
+### WF10 — determinative compounds
+
+Printed p.222 defines dependent determinatives as a case relation, usually genitive, between a qualified semantic head and its qualifier; the qualifier may precede or follow, and vocalic linkers are hardly ever used. Printed pp.222–223 show both qualifier-before-head (`šübirā`) and head-before-qualifier (`kwiř pādišā`). Printed p.225 defines descriptive compounds as a head noun with an appositional noun or qualifying adjective; they may contain `-a-` or no linker, and the order also varies (`māŋašöw`, `dā kaɫiŋ`, `pīramard`).
+
+**Correction:** the WF10 rubric now requires one source example from each determinative subtype, correct head–qualifier direction, and recognition that constituent order/linker use is not universal.
+
+### WF11 — `-a-`, the different `=a` functions, `=ö` and final `-a`
+
+Printed p.85 (§3.1.5.2) calls the `=a` construction an **open compound** or **free compound**. Its canonical order is a head noun followed by a determiner, usually an adjective and more rarely a noun, linked by `=a`; the definite marker follows the formed phrase. Printed p.87 (§3.1.6.2) separately describes the demonstrative particle `=a), attached to a noun or noun phrase determined by a demonstrative adjective.
+
+Printed p.220 shows distributive repeated-word constructions joined by clitic `=a`, usually interpretable as directional: `māɫa māɫ` ‘from house to house’, `viɫāta viɫāt`, and `yaka yak`. This is not the open/free compound marker. Printed p.221 confirms `=ö` as a clitic conjunction between copulative members, optional in some cases. Printed p.224 explicitly adds word-final derivational `-a` to agent-noun compounds (`qwitqwitkara`, `(māɫ)hāɫunīšāndara)). Printed p.225 retains the tentative “apparently” analysis for final `-a` in `zuwān gwij(i)ra`.
+
+**Correction:** WF11 now uses the source terminology “open/free compound”, explains its head + determiner order, distinguishes the open-compound marker, demonstrative particle and distributive repeated-word `=a` by host/function, and keeps internal `-a-`, conjunction `=ö` and final derivational `-a` apart. The rubric is operationalized around these distinct categories and preserves the tentative final-`a` analysis.
+
+### WF12 — source criticism
+
+WF12 remains answerable without change. Its expected answer asks for any two source-critical cautions and lists source-supported choices including Harsini-only scope, lexical attestation versus productivity, low-productivity/borrowed suffixes, secondary citations, uncertain segmentation/terminology and competing analyses of `bī-/bā-`. The item is a source-criticism checkpoint, not evidence of empirical assessment validation.
+
+### Cross-artifact and release controls
+
+- WF09–WF11 expected answers/marking were refined in the 12-item/24-point teacher blueprint; WF12 remained unchanged.
+- V4.11 lesson draft and glossary V1.5 were not changed.
+- The 18-question/26-point student copy and `lessons/index.json` were not changed.
+- No corpus transcription PDF/WAV reinspection or listening, independent Harsini speaker/linguist review, learner pilot or psychometric validation was performed.
+- All claims remain limited to Harsini of Harsin; do not generalize to all Laki varieties.
+- No canonical lesson ID, learner release, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
