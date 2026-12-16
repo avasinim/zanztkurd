@@ -71,3 +71,10 @@ Until such a source is recovered, the appropriate status is “full response rec
 No lesson text, quiz, answer key, source transcription, gloss or translation was changed. No live lesson index, production data, merge or deployment was changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 7. Full storyboard target matrix — §312 — 2026-12-16
+
+The new 19-item TFS crosswalk records the source's exact target groups: permission (2,3,4,6,7,9,10,13,18); ability (3,4,6,7,9,10,19); obligation (4,7,10); modality/negation (2,4,7,10,19). It separately records embedded speech (2,18), embedded yes-no questions (3,18) and contrasting “but” (15). A dash in the matrix means the TFS notes do not list that item for that target; it is not negative evidence about Harsini. Item 6 is a modal elicitation context, while published Harsini example (1007) captures only friends arriving. The complete Harsini response remains unlocated in inspected public sources; no speaker response or absence is inferred.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
