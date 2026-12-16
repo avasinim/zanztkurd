@@ -4502,5 +4502,20 @@
       "V4.11 remains Sorani teacher/research prose, not learner-facing Laki lesson text"
     ],
     "publication": "No canonical lesson ID or lessons/index.json entry; no production-data change, deployment, merge or main change."
+  },
+  "course2HarsiniDerivationChainMorphologicalBoundaryFinalQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_DerivationChain_MorphologicalBoundary_Final_QA_v1_0_2026-12-15.md",
+    "status": "document-level-concordance-pass; Harsini-of-Harsin; teacher-research-only; publication-hold",
+    "source": "Belelli (2021), Chapter 4 §§4.1–4.3, pp.213–225; cross-reference Chapter 3 nominal and verbal morphology",
+    "finding": "Affixal derivation, compounding, reduplication, inflection, lexicalization and category/function transpositions are kept distinct. Reviewed evidence does not establish a separately systematized productive zero-derivation/conversion process.",
+    "edits": "No lesson or glossary edit required; integrated final QA artifact added.",
+    "limitations": [
+      "Harsini of Harsin only",
+      "No new source-page image inspection in this pass",
+      "No new corpus transcription retrieval or WAV listening",
+      "No independent speaker/expert review, learner pilot or psychometric validation",
+      "V4.11 remains Sorani teacher/research prose, not learner-facing Laki lesson text"
+    ],
+    "publication": "No canonical lesson ID or lessons/index.json entry; no production-data change, deployment, merge or main change."
   }
 }
