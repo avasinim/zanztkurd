@@ -94,3 +94,8 @@ Added hypothetical anchor responses for Q9–Q12 to the teacher bank: full-credi
 ### Q11 anchor consistency check — §270
 
 Reviewed the Q9–Q12 calibration anchors against the three independent 1-point criteria. The previous Q11 partial-credit description allowed a 1–2/3 range without specifying which criteria were met. Replaced it with a criterion-explicit 2/3 anchor: the learner identifies the uncertainty attached to `daspā (?)` and both possible analyses of `-e-` in `düredür`, but does not explain why source uncertainty must be preserved. The weak anchor remains a bare list and earns 0/3 because it identifies neither uncertainty. This is a scoring-clarity repair, not learner evidence; no inter-rater statistic is claimed.
+
+
+### Q9–Q12 prompt-to-anchor consistency check — §271
+
+Compared each student prompt, teacher expected answer, three 1-point criteria and calibration examples. Q9's prompt elicits the internal relation; its 2/3 anchor meets the `sā` gloss and `hām-` contribution criteria but omits the full shared-shade link. Q10's 2/3 anchor identifies Harsini of Harsin and limits generalization, omitting the need for independent comparative evidence. The former Q10 weak anchor (“dialects differ”) had a 0–1/3 range that was not operational; revised it to exactly 0/3 because it identifies neither the studied variety/locality, the evidence boundary, nor comparative evidence. Q11's §270 anchor is criterion-explicit at 2/3. Q12's 2/3 anchor recognizes both printed forms and the lack of explicit `-a-` segmentation but omits the general-rule versus item-specific-evidence distinction. No prompt or student copy changed. This is a qualitative alignment audit, not empirical reliability evidence.
