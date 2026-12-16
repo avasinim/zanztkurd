@@ -56,8 +56,8 @@ Each answer receives 0, 1 or 2 marks. Award 2 only when both the contrast and th
 
 ### C3. Vaff=clitic order
 
-- **2 marks:** explains that sequence order alone does not determine grammatical role; the source reports different roles for verbal affix and clitic across present and past examples, so tense and clause context must be checked.
-- **1 mark:** notes that tense/context matters but does not explain the role contrast, or explains role contrast without connecting it to tense.
+- **2 marks:** explains that sequence order alone does not determine grammatical role; in the described present examples the clitic can index O or 3SG:R after a verbal person affix, whereas in the described past-transitive pattern the verbal affix indexes O (or R in the stated 3SG A-past context) and the clitic indexes A-past. Learner must connect the interpretation to tense and clause context.
+- **1 mark:** notes that tense/context matters but omits the role contrast, or gives part of the role contrast without explaining why order alone is insufficient.
 - **0 marks:** assumes a fixed role from linear order alone or gives an unsupported universal rule.
 
 ## Mark summary
