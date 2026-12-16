@@ -3545,3 +3545,10 @@ Created `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_TargetDe
 Refined the §309 interpretation after checking the official storyboard's complete item text and target notes. Item 6 is listed as a possible permission and ability context: friends come over and ask whether Mary can come out to play. Harsini example (1007), “Her friends came over,” matches only the arrival event and does not encode the embedded modal request. The correct conclusion is therefore not that item 6 is non-modal as a whole, but that the selected clause (1007) is non-modal within a potentially modal-elicitation context. The Appendix 3 excerpt cannot tell us whether the speaker produced a modal response elsewhere in the full retelling. Updated the dedicated QA and both provenance notes; no assessment or live lesson text changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 310. Independent Harsini modality inventory and Chore Girl evidence boundary — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_Modality_IndependentGrammarInventory_QA_v1_0_2026-12-16.md`. Belelli (2021), §3.13.13, printed pp.191–193, examples (390)–(403), documents Harsini forms for obligation/necessity (`bāad/bās`, fixed `me`), possibility (`šāad`, impersonal `bīn`), capability (`tünis(t)-` and `bīn`), volition (`xā-`, `eyt-/e-`, `xās(t)-`) and letting/permission (`bīlā` / `hīšt-`). Negative examples (394), “Dolls can’t eat,” and (396), “cannot kill this dragon,” show negative modal constructions. This confirms variety-level modal resources relevant to the TFS Chore Girl semantic domains, but these examples are independent Belelli grammar/text data, not Chore Girl responses. They do not establish which forms the Chore Girl consultant used. The two CG-tagged clitic tokens (1007) and (1017) remain non-modal examples selected for clitic analysis. Learner release and full Chore Girl response attribution remain HOLD; no assessment or live lesson content changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
