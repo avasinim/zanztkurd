@@ -5976,5 +5976,36 @@
       "no learner content, production data, main branch, merge or deployment changed"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsini3SGBoundPronounAllomorphyAuditQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_3SG_BoundPronoun_Allomorphy_Audit_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "source-description-and-locators-PASS; category-boundaries-PASS; audio-alignment-HOLD; cross-variety-generalization-HOLD; learner-release-HOLD",
+    "source": "Belelli 2021 §2.5.1 p.64 example (1); §3.3.2 pp.97-98 examples (107)-(110); §3.13.11.1 pp.179-180",
+    "distribution": [
+      "after consonants: =ī and =e; source describes apparent free alternation, gender hypothesis unresolved",
+      "after /ā/: normally =y",
+      "after /a/: =e supersedes final /a/",
+      "after other vowels: =e appears unmodified"
+    ],
+    "corpusLocators": [
+      "[6:72]",
+      "[2:102]",
+      "[1:79]",
+      "[2:45]"
+    ],
+    "boundaries": [
+      "BP distinct from clitic copula =as/=sa/=ya",
+      "BP distinct from directional/indicative =a",
+      "additive =īš/=yš distinct from BP",
+      "no cross-variety generalization"
+    ],
+    "actions": [
+      "created source-backed 3SG BP allomorphy QA",
+      "updated archive and evidence provenance",
+      "no learner assessment or live lesson changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
