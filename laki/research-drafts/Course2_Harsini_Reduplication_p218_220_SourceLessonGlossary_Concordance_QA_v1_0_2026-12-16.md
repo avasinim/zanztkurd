@@ -19,7 +19,7 @@ The glossary V1.5's core table already covered direct repetition, echoic forms, 
 | Direct juxtaposition | `tön → töntön` ‘very quickly’; `zü/zī → zīzī` ‘very early’. | Correctly presented as direct repetition. These meanings are not generalized to all repeated forms. |
 | Echoic/ononatopoeic repetition | `taktak` ‘knock’; `čiřčiř` ‘drip’; `wāpwāp` ‘bow-wow’; `qwitqwit` ‘cluck-a-luck’; `myowmyow` ‘meow-meow’. | Correctly distinguished from other patterns. The source's strong productivity statement is limited to echoic reduplication. |
 | Linking material | `kiz → kizakiz` with `-a-`; `qwit → qwitöqāt` with conjunction `=ö). | Correctly distinguishes the internal linking vowel from the conjoining clitic. Do not treat `qwitqwit` and `qwitöqāt` as the same form. |
-| Uncertain linker | `dūr → düredür`; medial `-e-). | Correctly retains the two source alternatives: Persian-like ezāfe `=e) or occasional variant of `-a-), possibly phonologically conditioned. No productive `-e-) rule is inferred. |
+| Uncertain linker | `dūr → düredür`; medial `-e-`. | Correctly retains the two source alternatives: Persian-like ezāfe `=e` or occasional variant of `-a-`, possibly phonologically conditioned. No productive `-e-` rule is inferred. |
 | Broken plural as second member | `řasm → řasmřosüm` ‘customs and traditions’. | Correctly identifies the second term as the Arabic broken plural of the base. |
 | Vowel/initial-consonant alternation | `taɫāmaɫā`, `zařömař`, `ʕaxdömaxd`, `qāčāqömāčāq`, `jaŋimaŋ). | Lesson retains the source's broad description: vowel often changes to /ā/ or initial consonant often to /m/, sometimes with a linker; forms can have a generic plural sense. No unrestricted productive rule is added. |
 | Echoic neologisms/wordplay | `xiftilīxiftān`, `nāzīlīnāzān). | Lesson lists them as attested Harsini text examples; further segmentation or gloss is not invented. |
@@ -32,7 +32,7 @@ The glossary V1.5's core table already covered direct repetition, echoic forms, 
 - The book's lexicon independently lists `xitīmitī` as a noun meaning ‘tickle’ (printed p.452).
 - Therefore the lesson's former placement of the word as an example under the alternation pattern was too strong.
 - V4.11 now says that the form occurs near the list but is not supported as an example of /ā/ or /m/ alternation; no segmentation is supplied.
-- `kišmiš (?)) remains uncertain as marked by the source and is not assigned a segmentation.
+- `kišmiš (?)` remains uncertain as marked by the source and is not assigned a segmentation.
 
 ## 4. Glossary update
 
@@ -42,7 +42,7 @@ Added §2.2, “Additional examples from §4.2”, to V1.5. It indexes:
 - `xiftilīxiftān), `nāzīlīnāzān);
 - `xana va xana), with corpus locator [1:99];
 - `žīr va žīr), explicitly attributed to Fattah (2000:749), not the Harsini corpus.
-The supplement does not change the historical 68-row core table count. `xitīmitī) is discussed as an unresolved adjacent lexical item, not added as a reduplication example. `kišmiš (?)) remains in the existing uncertainty row.
+The supplement does not change the historical 68-row core table count. `xitīmitī` is discussed as an unresolved adjacent lexical item, not added as a reduplication example. `kišmiš (?)` remains in the existing uncertainty row.
 
 ## 5. Boundaries retained
 
@@ -51,7 +51,7 @@ The supplement does not change the historical 68-row core table count. `xitīmit
 3. `düredür)'s medial `-e-) remains a one-attestation uncertainty, not a productive linker.
 4. Echoic reduplication is the pattern explicitly described as very productive; this does not license a blanket productivity claim for all reduplication patterns.
 5. The source's generic-plural description is a semantic tendency for forms involving initial /m/ change, not a categorical rule for every reduplicated word.
-6. `xitīmitī) and `kišmiš (?)) are not treated as secure examples of the alternation pattern.
+6. `xitīmitī` and `kišmiš (?)` are not treated as secure examples of the alternation pattern.
 
 ## 6. Changes and verification
 
