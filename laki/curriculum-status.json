@@ -5553,22 +5553,27 @@
   "course2LakiPronominalCliticsHarsiniCGPictureStorySourceTagQA": {
     "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PictureStory_SourceTag_QA_v1_0_2026-12-16.md",
     "date": "2026-12-16",
-    "status": "CG-ChoreGirl-picture-story-code-confirmed; elicitation-provenance-confirmed; Belelli-similar-corpus-example-not-same-token-unproven; full-example-crosswalk-partial; learner-release-HOLD",
+    "status": "CG-ChoreGirl-code-confirmed; only-1007-and-1017-CG-tagged; published-links-1012-1016-1020-crosschecked-to-Belelli-2021; no-2021-corpus-match-located-for-CG-items; bounded-negative-search; learner-release-HOLD",
     "source": "Mohammadirad 2020, Chapter 1 §1.5.2.1 Table 3 p.38; §1.5.3 Table 6 p.47; Belelli 2021 examples (210) p.118 and (259) p.138",
     "findings": [
-      "CG is explicitly the Chore girl picture-story task code in the thesis's elicitation methodology",
-      "A CG[LakH] Harsini tag identifies picture-story elicitation, not a published grammar citation",
-      "Belelli 2016 is separately listed as a supplementary source for Harsini",
-      "Belelli 2021 examples (210) and (259) independently attest a similar kam-ī xamīr=a bin=ī=a ma-sīn-ī sentence at text locator [1:68]",
-      "Similarity does not establish token identity with a Mohammadirad CG-tagged example",
-      "EL[LakH] remains distinct; its abbreviation is not explicitly expanded in the available abbreviation list",
-      "Complete example-by-example CG-to-Belelli crosswalk remains partial"
+      "Complete inspected Appendix 3 §8.3.1.7 contains CG[LakH] tags only on examples (1007) and (1017)",
+      "CG is explicitly the Chore girl picture-story elicitation task code",
+      "No exact matching token for (1007) or (1017) was located in the searchable 2021 Belelli book/corpus text; this does not prove absence from all 2016 dissertation materials",
+      "Examples (1012), (1016) and (1020) are not CG-tagged; Mohammadirad explicitly cites Belelli 2016 pages 225, 225 and 186",
+      "Corresponding 2021 material located at Text 1 [1:63] p.354; Text 1 [1:68] and examples 210 p.118/259 p.138; Text 4 [4:124] p.294",
+      "Belelli 2021 is a revised and updated version of the 2016 dissertation; do not assume pagination equivalence",
+      "Preserve transcription and segmentation variants as printed",
+      "EL[LakH] on examples 1022–1023 remains distinct and exact task is still unidentified"
     ],
     "actions": [
       "created dedicated CG picture-story source-tag QA",
       "refined the Harsini provenance QA and appended archive §304",
       "appended manifest section 16",
       "did not change the student/teacher assessment because examples (1022)-(1023) carry EL[LakH], not CG[LakH]",
+      "no live lessons/index.json entry, production data, merge or deployment",
+      "appended full example-by-example crosswalk §305",
+      "updated Harsini provenance QA, archive §305 and manifest section 17",
+      "left student/teacher assessment content and source examples unchanged",
       "no live lessons/index.json entry, production data, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
