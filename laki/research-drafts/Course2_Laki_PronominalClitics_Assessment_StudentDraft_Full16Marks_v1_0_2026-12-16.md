@@ -52,7 +52,7 @@ b. What person and grammatical function does `=ī` express here?
 
 ```
 ben=et   di-m
-PREP=2SG see.PST-1SG
+prep=2sg see.pst-1sg
 ‘I saw you.’
 ```
 
