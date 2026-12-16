@@ -1997,3 +1997,21 @@ Copulative vs determinative compounds, dependent vs descriptive subtypes, flexib
 Evidence limitations remain: no new page-image, corpus transcription or WAV verification was performed in this pass; all grammatical generalizations remain Harsini-of-Harsin specific. No learner lesson, quiz, answer key, canonical lesson ID or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 223. Direct-source refinement — reduplication linker and productivity — 2026-12-15
+
+A fresh retrieval of Belelli's published source text led to a correction across the Course 2 word-formation artifacts. The earlier description of the linker in `düredür` as potentially “a special change in this example” was not source-faithful enough. Belelli §4.2 offers two alternatives: Persian-like ezāfe `=e`, or an occasional variant of the reduplication linker `-a-`, perhaps conditioned by phonology. In §3.1.5.1, the author separately describes Persian-like `=e` as fixed with its host and non-productive in the cited occurrences. The source's two discussions are now both preserved rather than forced into a single analysis.
+
+Direct-source retrieval also confirms that echoic reduplication is explicitly “very productive,” creating neologisms and wordplay in the Harsini texts; this productivity statement is not generalized to all reduplication. Compounding is described as the most productive mechanism of lexical innovation in Harsini. The `=a` repeated-word distributive construction is listed with `māɫa māɫ`, `viɫāta viɫāt`, `šara šar`, `sarbāna sarbān`, and `yaka yak`; §3.9.1 separately describes `yaka yak` as a reduplicated adverbial expression with distributive reading.
+
+Updated artifacts:
+- `laki/research-drafts/Course2_Harsini_WordFormation_SourceAudit_2026-12-13.md`
+- `laki/research-drafts/Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_WordFormation_NP_Predicate_Boundary_CrossAudit_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_WordFormation_ThreeProcess_Consistency_QA_v1_0_2026-12-15.md`
+- `laki/curriculum-status.json`
+
+**Source:** Belelli (2021), *The Laki Variety of Harsin*, Chapter 3 §§3.1.5.1 and 3.9.1, pp.85 and 127; Chapter 4 §§4.2–4.3, pp.218–220. The PDF's transcription system remains explicitly provisional (Notes on transcription, pp.ix–x). No new corpus WAV listening or independent corpus transcription-token verification was performed. No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
