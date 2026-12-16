@@ -2015,3 +2015,24 @@ Updated artifacts:
 **Source:** Belelli (2021), *The Laki Variety of Harsin*, Chapter 3 §§3.1.5.1 and 3.9.1, pp.85 and 127; Chapter 4 §§4.2–4.3, pp.218–220. The PDF's transcription system remains explicitly provisional (Notes on transcription, pp.ix–x). No new corpus WAV listening or independent corpus transcription-token verification was performed. No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 224. Direct-source compounding taxonomy and boundary audit — 2026-12-15
+
+The published text of Belelli (2021) §4.3, pp.220–225 was reopened in an accessible full-text rendering and checked line by line. The formal taxonomy is now recorded accurately: the introduction says compounds may ideally be divided into “copulative” and “descriptive”; formal subsections are §4.3.1 Copulative and §4.3.2 Determinative; determinative compounds are divided into dependent and descriptive types. These are nested classification levels, not competing flat taxonomies.
+
+The boundary audit now records:
+- Copulative compounds: both elements are semantic heads, often synonyms/complements, with unity/totality readings. Adjective + adjective is attested. The source reports no verbal-origin members in this subclass in the available material. The conjunction clitic =ö may join members and can sometimes alternate with juxtaposition. Prepositional-origin bar occurs in a small number of compounds (e.g. baraftāw) and is not the general linker.
+- Dependent determinatives: genitival/case relation between a semantic head (noun, adjective or verbal stem) and qualifier (noun, adjective or adverb); qualifier can precede or follow; vocalic linkers -a-/-ā- are rare. These compounds can take derivational affixes.
+- Dependent subtypes include kinship/anatomical terms; gā(h) and xāna compounds are treated as compounds in this section even though often described as derivation; verbal-origin members such as -xwar, -kar, -banān and tirik-; and kinship compounds with Past stem zā- ‘give birth’. Some first elements carry -r, an old oblique marker on relationship terms. āmu is borrowed; mamu is the usual Harsini term for paternal uncle. mīmzā is based on mīmī. Preserve these source details and do not infer a productive zā- suffix.
+- Descriptive determinatives: head noun plus appositional noun or qualifying adjective; may or may not contain internal -a-; order varies. Final -a in zuwān gwij(i)ra is only “apparently” a suffix.
+- Distinguish internal lexical -a-, open-NP compound marker =a (§3.1.5.2), demonstrative =a (§3.1.6.2), distributive repeated-word =a (§4.2), coordination =ö, and prepositional-origin bar. Do not treat them as one morpheme.
+
+Updated artifacts:
+- laki/research-drafts/Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12-15.md
+- laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md
+- laki/research-drafts/Course2_Harsini_WordFormation_ThreeProcess_Consistency_QA_v1_0_2026-12-15.md
+- laki/curriculum-status.json
+
+**Source:** Belelli (2021), §4.3.1 pp.220–222; §4.3.2 pp.222–225; §3.1.5.2 p.85; §3.1.6.2 p.87. An accessible full-text rendering of the published work was inspected; no new page-image check, corpus transcription retrieval, or WAV listening was done. No learner lesson, student quiz, answer key or lessons/index.json entry created. No changes to main, production data, merge or deployment. Publication remains HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
