@@ -3455,3 +3455,15 @@ Updated student C3 to require comparison across both varieties; updated teacher 
 Decision: PASS for source alignment and student/teacher assessment alignment. Learner-release HOLD remains pending independent variety-specific linguistic review, speaker review where feasible, full learner-facing Laki prose and piloting. No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 302. Harsini clitic evidence provenance and corpus-status QA — 2026-12-16
+
+Audited the data-provenance boundary for the Harsini clitic-affix examples used in the three-variety assessment. Mohammadirad (2020), Chapter 1, Table 2 and its corpus description, states that natural data were not compiled for Laki Harsini; the thesis relies mainly on published sources and/or elicited data for Harsini. This broad statement does not identify the individual provenance of examples (1022)–(1023), so their exact published/elicited pathway remains unverified.
+
+Added a provenance caution to the student C3 evidence card and a matching moderation instruction to the teacher key. The grammatical role assignments in the examples were not changed. Created:
+`laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EvidenceProvenance_QA_v1_0_2026-12-16.md`
+
+Decision: PASS for adding the dissertation-level corpus limitation; HOLD for the individual provenance of examples (1022)–(1023), independent variety-specific review, full learner-facing Laki prose and learner piloting. No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
