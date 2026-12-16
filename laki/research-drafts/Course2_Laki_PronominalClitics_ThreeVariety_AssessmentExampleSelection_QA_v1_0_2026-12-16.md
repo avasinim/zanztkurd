@@ -1,0 +1,89 @@
+# Course 2 — Pronominal clitics: three-variety assessment example selection and source-locator QA
+
+**Date:** 2026-12-16  
+**Status:** source-example selection QA; teacher-facing; not a learner assessment.  
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 1. Purpose
+
+Select one source-attested example from each of the three varieties for the proposed 16-mark assessment's source-interpretation section. Selection is bounded to examples already transcribed and analysed in the source audits. Preserve source notation; do not normalize or create Laki forms.
+
+## 2. Selected examples
+
+### A. Kakavandi/Kakevandi — A-past clitic indexing
+
+**Source:** Mohammadirad (2020), Appendix 3 §8.3.1.6, “Laki Kakevandi,” printed p.378, example (972); full source audit in `Course2_Laki_PronominalClitics_Kakavandi_Harsin_Cesin_ComparativeAudit_2026-12-16.md`.
+
+Source-attested form:
+```
+māhī-a=m
+```
+Source gloss/function recorded in the comparative audit: definite object noun ‘fish’ + 1SG clitic indexing A-past; translation: ‘I ate the fish.’
+
+**Assessment focus:** identify the clitic host and distinguish the grammatical function (1SG:A-past) from the host (the definite object NP).
+
+**Qualification:** this is the Kakavandi/Kakevandi pattern described in the dissertation. The author states that A-past clitic indexing is obligatory in the described pattern. Do not transfer this analysis to Harsini or Češin.
+
+### B. Harsini of Harsin — 3SG bound pronoun as adpositional complement
+
+**Source:** Belelli (2021), Chapter 3 §3.3.2, printed pp.97–98, example (107); full PDF inspected.
+
+Source-attested example:
+```
+xišt tiɫā-ka dā-m=as=a bin=ī
+ingot gold-DEF give.PST-1SG=COP.PRS.3SG=DRCT to=BP.3SG
+‘I gave him the gold ingot.’
+```
+
+**Assessment focus:** identify `=ī` as the 3SG bound pronoun attached to `bin` ‘to’, and identify its adpositional-complement function.
+
+**Qualification:** Belelli reports that after consonants the 3SG form has two attested variants, `=ī` and `=e`, and says their alternation seems free in the Harsini texts but needs further investigation. The example is a specific attestation, not a categorical rule for every host or every variety.
+
+### C. Laki of Češin — direct-object clitic hosted by dummy preposition
+
+**Source:** Rasekh-Mahand (2024), printed pp.242–243, example (30); open PDF inspected.
+
+Source-attested example:
+```
+ben=et di-m
+prep=2sg see.pst-1sg
+‘I saw you.’
+```
+
+**Assessment focus:** identify `=et` as 2SG object clitic, attached to `ben`, which the author analyses as a dummy preposition/host without inherent meaning.
+
+**Qualification:** the author says the clitic attaches to `ben` in most cases of object indexing in the Češin data, and describes this as an independent development apparently not observed in Harsin or other Laki dialects in the region. Do not generalize this host pattern to all Laki.
+
+## 3. Source-interpretation marking key (2 marks per example)
+
+For each selected example:
+- **1 mark — variety, form and host:** correctly name the variety, identify the clitic and its phonological host.
+- **1 mark — function and context:** correctly identify the grammatical function and the clause context, and state the variety-specific qualification.
+
+No full credit if the form is assigned to the wrong variety. No function mark if the learner infers grammatical function from host position alone.
+
+## 4. Important distinctions for the teacher key
+
+| Example | Variety | Clitic function | Host | Key caution |
+|---|---|---|---|---|
+| (972) `māhī-a=m` | Kakavandi/Kakevandi | 1SG A-past | Definite object NP | A-past indexing is not Harsini/Češin rule |
+| (107) `bin=ī` | Harsini of Harsin | 3SG adpositional complement | Preposition `bin` | Preserve =ī/=e uncertainty |
+| (30) `ben=et` | Češin | 2SG direct object | Dummy preposition `ben` | Specific independent development |
+
+## 5. QA decision
+
+**PASS — source selection:** each variety has one identifiable, source-numbered example and a printed-page locator. The forms and glosses are retained as source transcriptions.
+
+**PASS — contrastive coverage:** the examples illustrate three different functions and host configurations; they do not falsely suggest that the same form or function is shared by all varieties.
+
+**HOLD — student assessment release:** before the student copy is drafted, an independent Laki linguist must verify the Kakavandi example (972) against the printed dissertation page and check all three transcriptions, glosses and translations. The learner-facing prompt must include sufficient gloss-key information. Speaker review and full learner-facing Laki prose remain required.
+
+No learner assessment, answer key, canonical lesson ID, `lessons/index.json` entry, production data change, merge or deployment is created or authorized by this QA.
+
+## 6. References
+
+- Mohammadirad, Masoud. 2020. *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*. Doctoral thesis, Université Sorbonne Nouvelle – Paris 3. Appendix 3 §8.3.1.6, printed p.378, example (972). https://masoudmohammadirad.github.io/Mohammadirad_PHD_thesis.pdf
+- Belelli, Sara. 2021. *The Laki variety of Harsin: Grammar, texts, lexicon*. Bamberg Studies in Kurdish Linguistics 2. Chapter 3 §3.3.2, printed pp.97–98, example (107). https://doi.org/10.20378/irb-51703
+- Rasekh-Mahand, Mohammad. 2024. “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features.” In *Gorani in its Historical and Linguistic Context*, printed pp.242–243, example (30). https://doi.org/10.1515/9783111168852-007
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
