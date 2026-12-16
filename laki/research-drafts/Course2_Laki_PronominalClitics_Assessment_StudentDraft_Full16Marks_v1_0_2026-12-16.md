@@ -16,7 +16,7 @@ Answer briefly. Each question is worth 1 mark.
 1. What is a *clitic*?
 2. In a source example, what is meant by the *host* of a clitic?
 3. Explain the difference between a clitic's host and its grammatical function.
-4. In the gloss labels used in this assessment, what do **A**, **O** and **R** refer to?
+4. In Mohammadirad's (2020) glossing convention, what do **A**, **O** and **R** refer to?
 
 ## Part B — Interpret the source examples (6 marks)
 
