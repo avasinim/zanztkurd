@@ -5008,5 +5008,26 @@
       "No learner-facing Laki prose or lesson index entry"
     ],
     "release": "Teacher-assessment QA only; publication HOLD."
+  },
+  "course2HarsiniWF07SourceExampleAnswerabilityQA": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course2_Harsini_WF07_SourceExample_Answerability_QA_v1_0_2026-12-16.md",
+    "status": "bounded-source-example-answerability-pass-after-WF07-example-and-marking-refinement; teacher-research-only; Harsin-only; publication-hold",
+    "source": "Belelli 2021, Chapter 4 §4.2, printed pp.218-220; accessible full-text rendering and existing source/lesson concordance",
+    "scope": "WF07 in the separate 12-item/24-point Course 2 word-formation teacher assessment blueprint",
+    "finding": "The former expected answer identified vowel/initial-consonant alternation and its qualified generalizing meaning, but did not supply a concrete source form for that pattern. WF07 now includes the source-listed forms taɫāmaɫā, zařömař, ʕaxdömaxd, qāčāqömāčāq and jaŋimaŋ. The marking rule now requires patterns with matching forms and a source-supported semantic interpretation.",
+    "safeguards": [
+      "Preserve the source's qualified description: vowels often change to /ā/ and/or initial consonants often to /m/, sometimes with linking material",
+      "Do not impose unsupported one-to-one segmentation or a categorical productive rule on every listed form",
+      "Keep lexical reduplication distinct from distributive repeated-word construction with =a",
+      "Keep internal -a- distinct from the conjoining clitic =ö"
+    ],
+    "limits": [
+      "Accessible full-text rendering and existing source/lesson QA used; no fresh printed PDF page-image inspection",
+      "No new corpus transcription or WAV review; no independent Harsini speaker/linguist review",
+      "No learner pilot, item-difficulty/discrimination analysis, inter-rater reliability estimate or psychometric validation",
+      "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; assessment remains a teacher blueprint"
+    ],
+    "release": "No canonical lesson ID, learner release, lessons/index.json entry, production-data change, deployment, merge or main change. PR #144 remains Draft/open/unmerged."
   }
 }
