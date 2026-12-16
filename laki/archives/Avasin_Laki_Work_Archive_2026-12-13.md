@@ -3376,3 +3376,22 @@ The general clitic definition is attributed to Crystal (2008:80), as quoted in M
 QA PASS for the terminology correction and source locator. Learner release remains HOLD pending independent variety-specific linguistic review, speaker review where feasible, and learner validation. No lesson catalogue, `lessons/index.json`, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 297. Course 2 — Pronominal clitics: tense, host and function alignment QA — 2026-12-16
+
+Reconciled the student assessment, teacher key, instructional blueprint and earlier example-selection rubric.
+
+### Corrections
+- Expanded student evidence card C3 to state the documented Kakavandi/Kakevandi present vs past-transitive Vaff=clitic role contrast explicitly.
+- Aligned teacher C3 scoring anchors with that evidence.
+- Harmonized A/O/R definitions in the instructional blueprint with Mohammadirad (2020:29 and n.21).
+- Clarified Part B scoring: 1 mark for host and 1 for function/person; variety is given in the heading, while variety qualification is addressed in Part C.
+- Updated the older example-selection rubric to match the actual 16-mark assessment.
+
+### QA result
+PASS for internal consistency, answerability and arithmetic (4+6+6=16). HOLD for independent source-page verification, variety-specific specialist review, speaker review where feasible, and learner piloting. This does not constitute learner-release approval.
+
+No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
