@@ -2060,12 +2060,12 @@ Compared the derivation productivity/segmentation audit with the legacy consolid
 
 The derivation audit now explicitly preserves additional examples and distinctions for future source-led adaptation:
 
-- Concrete-noun `-a`: added `zardīna xā` ‘egg yolk’ alongside `sifīda xā`, `čil(l)a`, `čuwīna`, `nameyna`, and `xana`. Further `-a) after verbal-origin complex lexemes remains a separate later derivational layer.
-- Turkic-origin `-gar/-čī): added `zargar` ‘goldsmith’ and `qāčāxčī` ‘smuggler’. The source describes profession/agent formation from nouns or verbal stems but does not assign individual productivity ratings.
-- `-man): explicitly records the one direct example `döwla(t) → döwlaman` ‘richness → rich’. This is not to be conflated with `döwɫaman → döwɫamanī`, where derivational `-ī) attaches to an already complex base.
-- Similarity/accessory and low-frequency formations: `ʕarusān`, `kilkawāna`, `milwānik`, `lifānī`, `āzīyatī`, `čaqāna), source analysis of `šabānaruz), and `šöwakī`.
-- Prefix inventory examples: `hāmsā`, `hāmzāmā`, `hāmböwī`, `nāxwaš`, `nāřāhat`, limited `lāaqaɫ`, and `bīkār`, `bīčāra`, `bāxavar), `bāhuš`; alternative prefix/compound analyses remain open where the source leaves them open.
-- Exact-form controls: preserve printed `tawānāy); keep `-ī(n)) examples distinct from `-in); preserve `pāča) ‘valley’ as a lexical gloss rather than a diminutive meaning; and retain `gāvān), `bāqavān) as secondary Fattah examples under almost-unproductive `-(a)vān).
+- Concrete-noun `-a`: added `zardīna xā` ‘egg yolk’ alongside `sifīda xā`, `čil(l)a`, `čuwīna`, `nameyna`, and `xana`. Further `-a` after verbal-origin complex lexemes remains a separate later derivational layer.
+- Turkic-origin `-gar/-čī`:  added `zargar` ‘goldsmith’ and `qāčāxčī` ‘smuggler’. The source describes profession/agent formation from nouns or verbal stems but does not assign individual productivity ratings.
+- `-man`:  explicitly records the one direct example `döwla(t) → döwlaman` ‘richness → rich’. This is not to be conflated with `döwɫaman → döwɫamanī`, where derivational `-ī` attaches to an already complex base.
+- Similarity/accessory and low-frequency formations: `ʕarusān`, `kilkawāna`, `milwānik`, `lifānī`, `āzīyatī`, `čaqāna`,  source analysis of `šabānaruz`,  and `šöwakī`.
+- Prefix inventory examples: `hāmsā`, `hāmzāmā`, `hāmböwī`, `nāxwaš`, `nāřāhat`, limited `lāaqaɫ`, and `bīkār`, `bīčāra`, `bāxavar`,  `bāhuš`; alternative prefix/compound analyses remain open where the source leaves them open.
+- Exact-form controls: preserve printed `tawānāy`; keep `-ī(n)` examples distinct from `-in`; preserve `pāča` ‘valley’ as a lexical gloss rather than a diminutive meaning; and retain `gāvān`,  `bāqavān` as secondary Fattah examples under almost-unproductive `-(a)vān`.
 
 The glossary remains a pre-draft checklist, not an independent evidence authority or learner standard. No new morphemes or productivity rules are inferred. All examples remain Harsini-of-Harsin. No learner lesson, student quiz, answer key or `lessons/index.json` entry was created. Publication remains HOLD pending printed-page image and qualified Harsini review.
 
