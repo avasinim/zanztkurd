@@ -78,3 +78,12 @@ The full Harsini Appendix 3 §8.3.1.7 scan refines the provenance record:
 - The 2021 book is a revised and updated version of the 2016 dissertation. Do not assume equivalence between the 2016 page numbers and 2021 book pages. Preserve transcription and segmentation variants as printed.
 
 The earlier provenance caution remains applicable: Harsini natural data were not compiled for Mohammadirad’s thesis; CG items are elicitation; examples 1022–1023 carry EL[LakH] with exact task still unexpanded/unidentified. No student/teacher assessment wording or source example was altered.
+
+
+## 9. EL-tag inventory and methodological interpretation — §306 — 2026-12-16
+
+Nine examples in Mohammadirad (2020), Appendix 3 §8.3.1.7, carry `EL[LakH]`: (1008), (1009), (1011), (1013), (1014), (1018), (1021), (1022), (1023). Chapter 1 §1.5.2, pp.37–45, describes three elicitation task types (picture-story narration, filling-the-gap situations, conjugation tables) and their self-production/translation methods. Together with the appendix's August 2017 Harsini fieldwork statement, this strongly supports an elicitation-related interpretation of EL.
+
+But EL is not explicitly expanded in the available abbreviation list (pp. XI–XIII), and no item-by-item link assigns these nine examples to one of the three tasks. Formal expansion and exact task identity remain HOLD. Do not equate EL with CG, assign a task based on content, treat them as natural-corpus tokens, or reclassify them as Belelli citations. Numbers following some tags in extracted text remain uninterpreted until the original typographic layout/database is checked.
+
+The dedicated EL source-tag QA was added. No assessment transcription or learner-facing item changed.
