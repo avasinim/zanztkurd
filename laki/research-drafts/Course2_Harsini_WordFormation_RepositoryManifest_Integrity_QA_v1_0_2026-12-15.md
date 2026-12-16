@@ -111,3 +111,15 @@ Verified source forms, glosses, translations and printed locators for Kakavandi/
 Recursive branch tree count must be refreshed after this addition. No canonical lesson, `lessons/index.json`, production data, merge or deployment changed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 11. Harsini A-past source disagreement audit — 2026-12-16
+
+Added:
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_APast_SourceDisagreement_QA_v1_0_2026-12-16.md`
+
+Identified conflicting source positions: Mohammadirad (2020) Figure 17 p.162 maps LakH as obligatory clitic A-past, while Figure 24 p.184 classifies LakH as verbal-inflection A-past; Rasekh-Mahand (2024:241–242) says Harsini clitics do not mark A-past, citing Belelli. Rewrote student C1 and teacher rubric to test source criticism, and updated the instructional blueprint and example-selection QA. Specialist resolution remains HOLD.
+
+Recursive branch tree count must be refreshed after this addition. No canonical lesson, `lessons/index.json`, production data, merge or deployment changed.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
