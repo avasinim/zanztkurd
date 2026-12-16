@@ -9,7 +9,7 @@
 
 Reviewed all 14 multiple-choice items (Q1–Q8 and Q13–Q18) for distractor plausibility, conceptual proximity, option parallelism, cueing by length/detail, and correct-answer position. Reviewed Q9–Q12 separately as short-answer items, for which distractor analysis does not apply. This is a qualitative, document-level design audit; no student response dataset was available.
 
-No question, option, answer key, or student-facing copy was changed in this audit. Findings were added to the teacher bank only.
+Option order and answer labels were updated in both teacher and student copies; option wording and keyed linguistic content were not changed. The teacher key and distractor-label mapping were revised to match.
 
 ## 2. Correct-answer position audit
 
@@ -55,7 +55,7 @@ The existing analytic rubric should be checked for inter-rater agreement during 
 
 ## 5. Recommended pre-pilot repairs
 
-1. Reorder answer options so correct positions are not patterned and C/D are represented; do not change the keyed linguistic content merely to balance letters.
+1. Answer positions have been rebalanced (A=3, B=3, C=4, D=4); retain this balanced order and recheck the key if options are edited.
 2. Make options more parallel in length, grammatical form, and specificity, especially Q15, Q16 and Q18.
 3. Improve only clearly weak distractors (notably Q14, Q17 and Q18) using examples and categories already taught and supported by the source.
 4. Keep each distractor tied to a diagnosable misconception; avoid invented forms, unsupported productivity claims, or options that depend on obscure details not taught.
@@ -74,9 +74,9 @@ Distractors that are never selected, attract high-performing learners disproport
 
 ## 7. Decision and limits
 
-**PASS — qualitative design audit completed; NOT READY for formal learner assessment.** Correct-answer position imbalance is a concrete repair requirement. Q16 and Q18 contain answer-length/detail cues; several distractors in Q1, Q2, Q6, Q14, Q17 and Q18 may be too remote. These are design risks, not measured difficulty findings.
+**PASS — qualitative design audit and answer-position repair completed; NOT READY for formal learner assessment.** Q16 and Q18 contain answer-length/detail cues; several distractors in Q1, Q2, Q6, Q14, Q17 and Q18 may be too remote. These are design risks, not measured difficulty findings.
 
-No questions, options, keys, student-copy content, lesson IDs, or `lessons/index.json` entries were changed. No learner release, production-data change, deployment, merge or `main` change. No independent Laki expert review, learner pilot or psychometric validation. The evidence remains Harsini of Harsin only.
+No question stems, option wording, keyed linguistic content, lesson IDs, or `lessons/index.json` entries were changed. Option order and answer labels changed identically in teacher and student copies. No learner release, production-data change, deployment, merge or `main` change. No independent Laki expert review, learner pilot or psychometric validation. The evidence remains Harsini of Harsin only.
 
 ## 8. Academic source
 
