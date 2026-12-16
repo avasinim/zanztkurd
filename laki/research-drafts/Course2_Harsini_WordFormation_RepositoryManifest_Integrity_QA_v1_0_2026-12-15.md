@@ -225,3 +225,10 @@ Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_TargetDesi
 Refined the §309 QA to distinguish the complete TFS item 6 (a potential permission/ability context because friends ask whether Mary can come out to play) from Harsini example (1007), which records only “Her friends came over.” The token is non-modal but occurs in a potentially modal-targeted story context; the selected clitic example cannot establish what the full retelling contained. No learner assessment or live lesson content changed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 22. Independent Harsini modality inventory QA — §310 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_Modality_IndependentGrammarInventory_QA_v1_0_2026-12-16.md`. Belelli (2021) §3.13.13, printed pp.191–193, examples (390)–(403), independently documents obligation/necessity, possibility, capability, volition and letting/permission constructions in Harsini, including negative capability examples (394) and (396). This establishes variety-level modal resources relevant to Chore Girl's semantic domains, but none of the examples is attributed to Chore Girl. Do not infer the elicited consultant's exact forms from this independent grammar inventory. Full Chore Girl response attribution and learner release remain HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
