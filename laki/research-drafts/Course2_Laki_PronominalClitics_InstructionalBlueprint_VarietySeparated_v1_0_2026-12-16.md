@@ -98,7 +98,7 @@ Required caution: ben-hosting is a reported Češin-specific development, not a 
 | A-past clitic? | Yes; described as obligatory for A-past NPs in the relevant system. | No in the detailed Harsini account (Appendix 3 p.384; Figure 24 p.184); Figure 17 p.162 appears inconsistent. | No, according to Rasekh-Mahand (2024). |
 | O clitic? | Yes; present O and past alignment must be distinguished. | Direct-object use attested; not an obligatory O-agreement system in the account. | Yes, but explicitly non-obligatory. |
 | Placement focus | VP-internal first eligible host; exceptional 3SG; multiple hosts and Vaff=clitic sequences. | Phonological allomorphy and host-conditioned forms. | Object clitic on dummy host ben in the reported examples. |
-| Main warning | Do not transfer tense-sensitive alignment to other varieties. | Mohammadirad Figures 17 and 24 conflict; Rasekh-Mahand's reading of Belelli differs from Figure 17. Leave Harsini A-past unresolved pending specialist review. | Do not generalize ben or non-obligatory O marking to all Laki. |
+| Main warning | Do not transfer tense-sensitive alignment to other varieties. | Detailed Appendix 3 and Figure 24 classify Harsini as lacking A-past clitics; Figure 17 appears inconsistent and needs map-level clarification. | Do not generalize ben or non-obligatory O marking to all Laki. |
 
 ## 8. Suggested lesson flow (not canonical numbering)
 
