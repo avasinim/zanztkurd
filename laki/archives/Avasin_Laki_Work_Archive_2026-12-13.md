@@ -3603,3 +3603,9 @@ Created laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_SeparateC
 Created laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusToken_CliticEvidence_MicroAudit_QA_v1_0_2026-12-16.md. Audited source-located tokens in Belelli (2021): corpus examples (294)/(295) [7:12]/[7:10] for =ö conjunction; examples (20)–(23) [1:120], [6:168], [2:24], [2:76] for unstable short /i/ in pronominal clitics/person markers/verbal forms. Example (296) with =īš is explicitly [laki_conv_1], a separate DoBeS conversation, not one of the seven 2014 texts. Kept =ö, =īš, BP clitics, direct marker and copula as distinct categories; preserved original transcription/gloss. No audio segment was downloaded/listened to, so phonetic validation remains HOLD. These Harsini tokens do not answer Chore Girl modality questions. No learner content, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 319. Belelli Harsini corpus conjunction and locator audit — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusConjunctions_SourceLocator_Audit_QA_v1_0_2026-12-16.md`. Audited Belelli (2021) §3.12, printed pp.143–144, examples (294)–(300). The numeric locators (294), (295), (297), (300) identify Texts 7, 7, 1 and 5 in the seven-text corpus; examples (296), (298), (299) explicitly belong to the separate DoBeS conversation `laki_conv_1`. Kept clitic conjunction `=ö`, additive `=īš`, paired forms `(h)am …(=ö) (h)am`, `či …(=ö) či`, `na …(=ö) na`, and disjunctive `yā …(=ö) yā` distinct. Audio alignment, cross-variety generalization and learner release remain HOLD. No learner content, main branch, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
