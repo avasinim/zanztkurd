@@ -68,13 +68,13 @@ Use the evidence cards and answer each prompt in 2–4 sentences. Each prompt is
 ### Evidence card 1 — A-past
 
 - Mohammadirad (2020) explicitly documents obligatory A-past clitic indexing in Kakavandi/Kakevandi (Appendix 3 §8.3.1.6.2, p.378, example 972).
-- For Harsini, the same dissertation contains conflicting classifications: Figure 17 (p.162) maps Laki Harsini among varieties with obligatory A-past clitic indexing, while Figure 24 (p.184) places LakH in the group where A-past is indexed by inflectional morphology (verbal affixes).
-- Rasekh-Mahand (2024: 241–242) states that Harsini clitics do not function as A-past markers, citing Belelli (2021); Belelli §3.3.2 (pp.96–100) describes bound-pronoun functions but does not list A-past among them.
-- Rasekh-Mahand (2024: 241–242) also says Češin clitics are not used as A-past markers.
+- For Harsini, the detailed dialect description in the same dissertation states that A-past clitic indexing is absent (Appendix 3 §8.3.1.7.2, p.384); Figure 24 (p.184) also classifies LakH among varieties where A-past is indexed by inflectional morphology. Chapter 5 §5.5.1, p.234 n.87 likewise says A-past clitics are absent in Southern Kurdish, including Laki Harsini.
+- However, Figure 17 (p.162) appears to map LakH among varieties with obligatory A-past clitic indexing. This map entry is inconsistent with the thesis's detailed Harsini section and its Figure 24 classification.
+- Rasekh-Mahand (2024: 241–242) independently states that Harsini clitics do not function as A-past markers, citing Belelli (2021); the same chapter says Češin clitics are not used as A-past markers.
 
-Sources: Mohammadirad (2020), Figure 17, p.162 and Figure 24, p.184; Appendix 3 §8.3.1.6.2, p.378; Belelli (2021), §3.3.2, pp.96–100; Rasekh-Mahand (2024), pp.241–242.
+Sources: Mohammadirad (2020), Figure 17, p.162; Figure 24, p.184; Appendix 3 §8.3.1.7.2, p.384; Chapter 5 §5.5.1, p.234 n.87; Rasekh-Mahand (2024), pp.241–242.
 
-**C1.** Compare the source accounts of A-past marking in Kakavandi/Kakevandi, Harsini and Češin. Identify the disagreement about Harsini and explain what can—and cannot—be concluded without resolving it.
+**C1.** What is the best-supported conclusion about A-past clitic marking in Harsini? Explain how the detailed Harsini description and Figure 24 compare with Figure 17, and distinguish this from the Kakavandi/Kakevandi and Češin evidence.
 
 ### Evidence card 2 — The host `ben`
 
