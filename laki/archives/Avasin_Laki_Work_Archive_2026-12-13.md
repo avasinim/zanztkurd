@@ -2594,7 +2594,7 @@ Compared the V4.11 lesson, glossary V1.5, the compounding source-verification no
 
 Confirmed that `=ö`, internal `-a-`, suffix `-a`, and the separately analysed `=a` markers remain distinct; `bar` in `(gwiɫ) baraftāw` remains prepositional in origin. Dependent versus descriptive determinatives, uncertain forms, kinship `zā-`, old oblique `-r`, and outer derivation remain properly bounded.
 
-One discrepancy remains open: lesson/glossary give `sarā` as ‘water source/source of water’, while the source-verification note gives ‘spring(head)’ and the determinative QA says ‘spring/headwater’. No gloss was silently replaced; recheck the printed lexicon/page image before harmonizing.
+One discrepancy remains open: lesson/glossary give `sarā` as ‘water source/source of water’, while the source-verification note gives ‘spring(head)’ and the determinative QA says ‘spring/headwater’. A direct check of printed p.452 (PDF screenshot page 472) shows the `x`-section entries, including `xwar` ‘sun’, not `sarā`; p.452 is therefore not the lexical evidence page. No gloss was silently replaced; locate the correct lexical entry page before harmonizing.
 
 New QA artifact: `laki/research-drafts/Course2_Harsini_Compounding_CrossArtifact_Consistency_Audit_v1_0_2026-12-16.md`; registered in `laki/curriculum-status.json`.
 
