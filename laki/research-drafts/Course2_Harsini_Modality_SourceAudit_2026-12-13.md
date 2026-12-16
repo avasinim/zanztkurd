@@ -118,3 +118,5 @@ Example (403) is a prohibition with the conjugated ‘let’ verb, followed by a
 ## 10. References
 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §3.13.13, pp. 190–193. DOI: 10.20378/irb-51703.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
