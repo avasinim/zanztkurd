@@ -9,7 +9,7 @@
 
 Reviewed all 14 multiple-choice items (Q1–Q8 and Q13–Q18) for distractor plausibility, conceptual proximity, option parallelism, cueing by length/detail, and correct-answer position. Reviewed Q9–Q12 separately as short-answer items, for which distractor analysis does not apply. This is a qualitative, document-level design audit; no student response dataset was available.
 
-Option order was first rebalanced in both copies. In this follow-up, the wording of Q15, Q16 and Q18 options was revised in parallel in both copies using suffix functions and examples already documented in the source. The keyed classifications remain source-aligned; the Q18 correct position changed from D to C. The teacher key, compact key and distractor-label analysis were updated.
+Option order was first rebalanced in both copies. In this follow-up, the wording of Q15, Q16 and Q18 options was revised in parallel in both copies using suffix functions and examples already documented in the source. The keyed classifications remain source-aligned; the Q18 correct position was finalized as D after a temporary option swap, preserving the balanced key distribution. The teacher key, compact key and distractor-label analysis were updated.
 
 ## 2. Correct-answer position audit
 
@@ -20,7 +20,7 @@ Option order was first rebalanced in both copies. In this follow-up, the wording
 | All 14 (after position repair; before Q18 wording refinement) | 3 | 3 | 4 | 4 | 14 |
 | All 14 (current key) | 3 | 3 | 4 | 4 | 14 |
 
-**Finding and repair:** The original key had no correct C or D positions. Options were reordered in both copies without changing any option wording or keyed linguistic content. The current distribution remains A=3, B=3, C=4, D=4. The teacher answer key, Q13–Q18 compact key, and distractor-label mapping were updated after Q18's correct option was moved to D to preserve the balanced answer-position distribution. The student copy exposes no answer key. Read-back confirmed exact A–D option-text parity for all 14 items and that each teacher answer label points to the intended option.
+**Finding and repair:** The original key had no correct C or D positions. Options were reordered in both copies without changing any option wording or keyed linguistic content. The current distribution remains A=3, B=3, C=4, D=4. The teacher answer key, Q13–Q18 compact key, and distractor-label mapping were updated after Q18's final correct option is D, preserving the balanced answer-position distribution. The student copy exposes no answer key. Read-back confirmed exact A–D option-text parity for all 14 items and that each teacher answer label points to the intended option.
 
 ## 3. Item-level distractor review
 
@@ -29,7 +29,7 @@ Option order was first rebalanced in both copies. In this follow-up, the wording
 - **Q1–Q2:** The options diagnose level/category confusion, but some alternatives (Noun/Adjective; Prefixal/Suffixal) are remote from the target classification and may be too easy. Q1 and Q2 also partly overlap in taxonomy recall.
 - **Q3–Q4:** The options are reasonably tied to neighboring compound classes and lexical examples. These are stronger classification items, though the actual discrimination remains untested.
 - **Q5:** Strong conceptual distinction between internal `-a-` and clitic `=a`; alternatives test suffix/number/interchangeability misconceptions.
-- **Q6:** The correct `wāpwāp` is contrasted with forms from prefixation and kinship compounding. The distractors are source-grounded but belong to visibly distant processes, so the item may be easy.
+- **Q6:** The stem now asks which source-listed onomatopoeic form represents a dog's barking. All four choices are source-listed sound-imitative forms (`taktak`, `čiřčiř`, `qwitqwit`, `wāpwāp`), so the distractors are in the same semantic class and differ by their documented sound meanings.
 - **Q7:** Stronger analytical item: the options target confusion among direct echoic repetition, reduplication with `=ö`, and copulative coordination with `=ö`.
 - **Q8:** Useful source-provenance item. Distractors are genuine forms from other affix groups in the lesson, though not all are from the same suffix class.
 
@@ -38,10 +38,10 @@ Option order was first rebalanced in both copies. In this follow-up, the wording
 | Item | Finding | Recommendation |
 |---|---|---|
 | Q13 | A, C and D correspond to other suffix functions tested nearby; conceptual cross-confusion is useful. | Retain concept; avoid generalizing productivity from the single cited example. |
-| Q14 | A/B distinction against Q13 is meaningful; C/D are broad and remote. | Consider closer, source-grounded alternatives only if the lesson teaches them. |
+| Q14 | All choices now pair a suffix function with a source example: `-man`, `-(i)ssān`, `-dā(n)`, and `-sān`. | Retain provisionally; the learner must distinguish neighboring derivational functions rather than reject remote categories. |
 | Q15 | Revised options now use parallel “function + source example” structure; distractors draw on `-man`, `-sān` and `-dā(n)` functions from the same derivation discussion. | Retain provisionally; confirm that learners distinguish the suffix functions rather than relying on example recognition. |
 | Q16 | Revised options now have similar length and parallel function/example structure; the correct `-dā(n)` option no longer uniquely carries a long caveat. | Retain provisionally; preserve the evidence limit in the teacher rationale and assess it in short-answer discussion, not as a keyed-option length cue. |
-| Q17 | B swaps the suffix forms; C swaps the glosses; both are useful. D is an obviously distant semantic mismatch. | Keep the swap-based distractors; replace D only with a source-grounded, plausible confusion. |
+| Q17 | All three distractors now use the two source-listed forms and alter suffix assignment, gloss assignment, or both. | Retain provisionally; option-level selection data should show whether the three distinct swap patterns diagnose meaningful confusions. |
 | Q18 | All four options now use parallel two-group classifications. Distractors test reversal of agent/action categories or substitution of other derivational functions. Correct key is D. | Retain provisionally; preserve the distinction between the source's classification of listed forms and claiming five equivalent productive suffixes. |
 
 ## 4. Short-answer items Q9–Q12
@@ -75,9 +75,9 @@ Distractors that are never selected, attract high-performing learners disproport
 
 ## 7. Decision and limits
 
-**PASS — qualitative design audit, answer-position balancing and Q15/Q16/Q18 parallelism repair completed; NOT READY for formal learner assessment.** Remaining design risks include potentially remote distractors in Q1, Q2, Q6, Q14 and Q17. These are qualitative concerns, not measured difficulty findings.
+**PASS — qualitative design audit, answer-position balancing and Q15/Q16/Q18 parallelism repair completed; NOT READY for formal learner assessment.** Remaining design risks include possible overlap between Q1 and Q2 and untested discrimination among the revised distractors. These are qualitative concerns, not measured difficulty findings.
 
-Q15, Q16 and Q18 option wording was revised identically in teacher and student copies; keyed linguistic content was preserved. Q18's correct answer is now C and the teacher key was updated. No question stem, lesson ID, or `lessons/index.json` entry changed. No learner release, production-data change, deployment, merge or `main` change. No independent Laki expert review, learner pilot or psychometric validation. The evidence remains Harsini of Harsin only.
+Q1, Q2, Q6, Q14 and Q17 distractors/stems were revised identically in teacher and student copies using source-listed taxonomy terms, sound-imitative examples and derivational forms. Q15, Q16 and Q18 option wording was also revised in parallel; Q18's final correct answer is D. Teacher inline and compact keys were synchronized. No question stem, lesson ID, or `lessons/index.json` entry changed. No learner release, production-data change, deployment, merge or `main` change. No independent Laki expert review, learner pilot or psychometric validation. The evidence remains Harsini of Harsin only.
 
 ## 8. Academic source
 
