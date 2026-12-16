@@ -58,13 +58,13 @@ A future learner-facing lesson should enable learners to distinguish derivation,
 **Marking:** 1 point for definition; 1 for examples and semantic relationship.
 
 ### WF10 — Determinative compounds and order (2 points)
-**Prompt:** Distinguish dependent and descriptive determinative compounds. Give one example and explain whether the qualifier must always precede the head.
-**Expected answer:** Determinative compounds contain a head and a dependent/qualifying element. Dependent compounds involve a case/genitival relation; descriptive compounds combine a head with an appositional noun or descriptive adjective. The qualifier can precede or follow the head in descriptive compounds: bīva + žin → bīvažin ‘widow’; pīr + mard → pīramard ‘old man’; dā kaɫiŋ ‘grandmother’.
+**Prompt:** Distinguish dependent from descriptive determinative compounds. Give one example of each, identify the head–qualifier relation, and explain why neither order nor linking vowel can be treated as universal.
+**Expected answer:** Dependent compounds express a case relation, usually genitival, between a semantic head and its qualifier; the qualifier can precede or follow the head and the two elements are hardly ever joined by -a- or -ā-. Examples: šübirā ‘brother-in-law’ (qualifier + head) and kwiř pādišā ‘prince’ (head + qualifier). Descriptive compounds pair a head with an appositional noun or qualifying adjective; they may contain -a- or no linker, and the qualifier can precede or follow: māŋašöw ‘moonlight night’, dā kaɫiŋ ‘grandmother’, pīramard ‘old man’.
 **Marking:** 1 point for distinction; 1 for example and flexible order.
 
 ### WF11 — Do not conflate -a-, =a, =ö and final -a (2 points)
-**Prompt:** Explain the differences among medial linker -a-, open-compound marker =a, conjoining clitic =ö and final suffix -a. Why is this distinction important?
-**Expected answer:** Internal -a- is a compound linker described for some compounds, but do not segment every printed compound with an -a- sequence unless the source supports it; =a marks an open/free compound in §3.1.5.2 and is distinct from the demonstrative clitic =a in §3.1.6.2; =ö is the coordinating clitic ‘and’; word-final derivational -a is a separate suffix (e.g. the source's analysis of qwitqwitkara and (māɫ)hāɫunīšāndara). In zuwān gwij(i)ra, final -a is proposed only tentatively (‘apparently’) and must not be stated as certain. These forms and functions are not one morpheme and must not be conflated.
+**Prompt:** Distinguish internal -a-, open-NP compound marker =a, demonstrative =a, distributive repeated-word =a, coordination =ö and word-final derivational -a. Why must these not be treated as one morpheme?
+**Expected answer:** Internal -a- links some descriptive compounds and is rare in dependent compounds; do not segment every printed sequence mechanically. Open-NP compound marker =a (§3.1.5.2) links a head noun to a modifier; demonstrative =a (§3.1.6.2) is homonymous but has a different function. Distributive repeated-word =a (§4.2), usually interpretable as directional, is a further context-specific use. Coordination =ö means ‘and’ and can occur between copulative-compound members, sometimes alternating with juxtaposition. Word-final derivational -a is separate (e.g. qwitqwitkara and (māɫ)hāɫunīšāndara); final -a in zuwān gwij(i)ra is only tentative (‘apparently’).
 **Marking:** 1 point for at least three distinctions; 1 for explaining why segmentation and function matter.
 
 ### WF12 — Evidence, productivity and source criticism (2 points)
@@ -77,7 +77,7 @@ Total: 24 points. Suggested teacher planning bands: 21–24 secure, 16–20 deve
 
 ## Completion gates before learner use
 1. Verify all examples and glosses against printed-page images pp.213–225.
-2. Check exact segmentation of derived and compound forms, especially -a-, =a, =ö and final -a.
+2. Check exact segmentation of derived and compound forms, especially dependent vs descriptive determinatives, compound-internal -a-, open-NP =a, demonstrative/directional homonyms, =ö and final -a.
 3. Inspect the separate corpus transcription/audio before claiming independent corpus verification.
 4. Obtain qualified Harsini speaker review and independent linguistic/teacher review.
 5. Rewrite as full learner-facing Laki prose; this blueprint is not a lesson.
