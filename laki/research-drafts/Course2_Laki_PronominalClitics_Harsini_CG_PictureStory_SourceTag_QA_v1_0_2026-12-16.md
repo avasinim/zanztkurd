@@ -133,3 +133,10 @@ No student/teacher assessment wording, original source transcription, gloss, tra
 - TFS Working Group (2011), *Chore Girl*, story text items 1 and 6; instructions and storyboard metadata: https://www.totemfieldstoryboards.org/stories/chore_girl/
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 9. Storyboard target versus individual clitic examples — §309 — 2026-12-16
+
+The official Chore Girl storyboard is designed to elicit deontic possibility (permission), circumstantial possibility (ability), deontic necessity (obligation), and modality/negation interactions. That is a task-level design, not a claim that every response is modal. The two Harsini CG-tagged tokens already crosswalked in §308 are not themselves modal examples: (1007), “Her friends came over” (story item 6), is used for 3SG possessor indexing on `dūs-al`; (1017), “This is Mary, and that is her mother” (item 1), is used for clitic placement/possessor indexing. In (1017), the source gloss distinguishes `ow=š` (`3SG=ADD`) from final `=ē` (`3SG:POS`); do not label `=š` as possessive. These two selected examples cannot establish Harsini's modal system or absence of modal forms in the full retelling. Dedicated target-vs-evidence QA created; no assessment or live lesson text changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
