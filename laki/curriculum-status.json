@@ -1015,7 +1015,7 @@
     "note": "Qualified Harsini speaker review is optional corroboration, not a blanket prerequisite. User-supplied songs, recitations and narration may be analyzed without recruiting a speaker; no lesson is audio-verified until relevant tokens are actually checked against audio."
   },
   "corpusAccessAudit": {
-    "date": "2026-12-13",
+    "date": "2026-12-15",
     "officialHubDoi": "10.48564/unibafd-5ny05-56352",
     "legacyRecord": "https://fd-repo.uni-bamberg.de/records/53x0k-zxv69",
     "metadataVerified": true,
@@ -1041,10 +1041,24 @@
     ],
     "recordDescription": "Seven Harsini texts recorded in Harsin in 2014.",
     "sessionOutcome": "Transcription PDF download attempt failed; no local files, no independent checksums, and no audio inspection.",
-    "nextAction": "Try current DOI in a browser session or request access/help from fdm@uni-bamberg.de; no email sent.",
-    "status": "metadata-confirmed; corpus-content-unverified",
+    "nextAction": "Request working file access or confirmation of replacement DOI from fdm@uni-bamberg.de; copy fdm.its@uni-bamberg.de for endpoint failure. No email sent.",
+    "status": "metadata-and-legacy-file-listing-confirmed; file-endpoint-inaccessible; corpus-content-unverified",
     "contactDraft": "laki/research-drafts/Bamberg_Harsini_Corpus_Access_Request_Draft_2026-12-13.md",
-    "contactStatus": "draft-created; not sent"
+    "contactStatus": "draft-created; not sent",
+    "latestRecheck": {
+      "legacyRecord": "https://fd-repo.uni-bamberg.de/records/53x0k-zxv69",
+      "currentHub": "https://extern.fis.uni-bamberg.de/en/entities/researchdata/a32bba66-44ea-4a4b-aaff-92e00d7b32c8/",
+      "replacementDoi": "10.48564/unibafd-5ny05-56352",
+      "exactPdfEndpointTested": "https://fd-repo.uni-bamberg.de/records/53x0k-zxv69/files/laki-harsin_all-texts.pdf?download=1",
+      "result": "Legacy record remains open and lists all three files and published MD5 values; PDF endpoint inaccessible in retrieval session; replacement DOI is listed in current hub but target inaccessible; Zenodo counterpart listed TBA.",
+      "downloaded": false,
+      "localChecksumVerified": false,
+      "transcriptionInspected": false,
+      "audioInspected": false,
+      "wordOrderCountsProduced": false,
+      "recheckDate": "2026-12-15"
+    },
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   },
   "speakerReviewProtocol": {
     "file": "laki/research-drafts/Course1_Harsini_Speaker_Review_Protocol_2026-12-13.md",
