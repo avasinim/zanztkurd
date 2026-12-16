@@ -4574,19 +4574,18 @@
   },
   "course2HarsiniGlossary66LexemeSourceBoundaryCrossAuditQA": {
     "artifact": "laki/research-drafts/Course2_Harsini_Glossary_66Lexeme_SourceBoundary_CrossAudit_QA_v1_0_2026-12-15.md",
-    "status": "66-row-core-table-cross-audit-pass-after-boundary-wording-correction; not-full-glossary-audit; teacher-research-only; Harsin-only; publication-hold",
+    "status": "corrected-68-row-core-table-cross-audit-pass; not-full-glossary-audit; teacher-research-only; Harsin-only; publication-hold",
     "coverage": {
-      "derivationalSuffixExamples": 15,
+      "derivationalSuffixExamples": 17,
       "prefixDerivedForms": 9,
       "lexicalReduplicationAndSoundSymbolic": 10,
       "distributiveRepeatedWord": 5,
       "copulativeCompounds": 5,
       "determinativeCompounds": 22,
-      "total": 66
+      "total": 68
     },
-    "finding": "Boundary audit §4.1 previously cited māŋašöw and pīražin as confirmed internal -a- examples, conflicting with §3.3/§3.4 and the glossary. Corrected §4.1 to state the general linker rule without those unsegmented forms.",
+    "finding": "The 68-row core lexical table had been missing its Markdown header/separator; both were added. The earlier 66 count omitted bānin and čirkin from the -in suffix category. The first 15-row diminutive table and separate 27-row §2.1 table are outside this 68-row count. Earlier internal -a- boundary correction for māŋašöw and pīražin remains in force.",
     "limits": [
-      "Separate 27-row §2.1 additional-example table not included",
       "No new printed-page image inspection; PDF retrieval endpoint inaccessible",
       "No corpus transcript/WAV or independent Harsini speaker/teacher review",
       "No learner pilot or psychometric analysis",
@@ -4613,15 +4612,42 @@
   },
   "course2HarsiniGlossaryMorphemeStructure39EntryConcordanceQA": {
     "artifact": "laki/research-drafts/Course2_Harsini_Glossary_MorphemeStructure_39Entry_Concordance_QA_v1_0_2026-12-15.md",
-    "status": "39-entry-section1-index-concordance-pass; teacher-research-only; Harsin-only; publication-hold",
+    "status": "corrected-41-entry-section1-index-concordance-pass; teacher-research-only; Harsin-only; publication-hold",
     "coverage": {
       "fiveColumnMorphologyRows": 35,
-      "fiveColumnCopulativeCompoundRows": 4,
-      "total": 39
+      "fiveColumnCopulativeCompoundRows": 6,
+      "total": 41
     },
-    "editorialChange": "No further §1 content edit required; both tables have consistent five-column widths.",
+    "editorialChange": "Added missing five-column header and separator to the six-row copulative-compound index; no linguistic content changed.",
     "limits": [
       "Document-level cross-audit against existing source audits and recorded page-verification notes, not fresh source-page or corpus verification",
+      "No new PDF image inspection, corpus transcript/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
+      "Harsini of Harsin only; glossary remains pre-draft index/checklist; V4.11 remains Sorani teacher/research prose",
+      "WF01-WF12 assessment coverage gap remains open"
+    ]
+  },
+  "course2HarsiniGlossaryTableStructureAndRowCountCorrectionQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Glossary_TableStructure_And_RowCount_Correction_QA_v1_0_2026-12-15.md",
+    "status": "pass-after-repair-of-two-missing-table-headers-and-row-count-reconciliation; teacher-research-only; Harsin-only; publication-hold",
+    "coverage": {
+      "section1MorphologyRows": 35,
+      "section1CopulativeCompoundRows": 6,
+      "section1Total": 41,
+      "section2DiminutiveRows": 15,
+      "section2CoreLexicalRows": 68,
+      "section2_1AdditionalRows": 27,
+      "coreCategories": {
+        "derivationalSuffixExamples": 17,
+        "prefixDerivedForms": 9,
+        "lexicalReduplicationAndSoundSymbolic": 10,
+        "distributiveRepeatedWord": 5,
+        "copulativeCompounds": 5,
+        "determinativeCompounds": 22
+      }
+    },
+    "editorialChange": "Added missing five-column headers and separators to the §1 six-row copulative-compound table and the §2 68-row core lexical table. No lexical forms, glosses or linguistic analyses changed.",
+    "limits": [
+      "Structural/accounting QA only; not a new linguistic source-page review",
       "No new PDF image inspection, corpus transcript/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
       "Harsini of Harsin only; glossary remains pre-draft index/checklist; V4.11 remains Sorani teacher/research prose",
       "WF01-WF12 assessment coverage gap remains open"
