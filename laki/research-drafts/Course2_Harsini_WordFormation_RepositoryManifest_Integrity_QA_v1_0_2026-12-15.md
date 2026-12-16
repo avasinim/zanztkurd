@@ -150,3 +150,13 @@ Verified:
 Updated the student C3 prompt, teacher C3 rubric and source locators, cross-variety synthesis and Kakavandi sequence audit. Same surface order does not imply the same grammatical functions. Source alignment and assessment alignment PASS; learner release HOLD.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 14. Harsini clitic evidence provenance QA — §302 — 2026-12-16
+
+Added:
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EvidenceProvenance_QA_v1_0_2026-12-16.md`
+
+Recorded Mohammadirad (2020)'s statement that no natural data were compiled for Laki Harsini in the dissertation; Harsini data come mainly from published sources and/or elicitation. Added this limitation to the student C3 evidence card and teacher moderation instructions. The individual provenance of examples (1022)–(1023) remains unverified and must not be guessed.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
