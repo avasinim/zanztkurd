@@ -2744,3 +2744,10 @@ Added hypothetical anchor responses to the teacher assessment bank for each shor
 The anchors are explicitly labeled as constructed marker-training examples, not learner responses or pilot evidence. The teacher copy was updated; the student copy remains unchanged. QA and curriculum manifest record the calibration materials and preserve the outstanding requirement for independent double-marking of real pilot responses. No inter-rater reliability statistic is claimed. No canonical lesson ID, `lessons/index.json`, production data, `main`, deployment or merge changed. PR #144 remains Draft/open; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 270. Q11 marker-anchor scoring consistency repair — 2026-12-16
+
+Audited the Q9–Q12 constructed calibration anchors against the teacher bank's three independent 1-point criteria. The prior Q11 partial-credit anchor gave a 1–2/3 range without mapping the response to specific criteria. Rewrote it as an explicit 2/3 response: it identifies the uncertainty in `daspā (?)` and the two possible analyses of `-e-` in `düredür`, but omits why source uncertainty must be preserved. The weak bare-list response remains 0/3. Updated the teacher bank, QA and curriculum manifest; student copy remains unchanged. This improves scoring reproducibility but is not empirical inter-rater evidence. No lesson catalog, `lessons/index.json`, production data, `main`, deployment or merge changed. PR #144 remains Draft/open; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
