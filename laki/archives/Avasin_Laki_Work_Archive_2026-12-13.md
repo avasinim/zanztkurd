@@ -2522,3 +2522,18 @@ One lesson gloss was narrowed for source fidelity: `bīčāra` had been rendered
 Limitations: accessible full-text rendering used; no fresh printed PDF page-image inspection, corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 255. Reduplication on Belelli pp.218–220 — 2026-12-16
+
+Audited §4.2 against V4.11, glossary V1.5 and the existing boundary audit. Confirmed the source distinctions among direct repetition (`töntön`, `zīzī)); echoic forms (`taktak`, `čiřčiř`, `wāpwāp`, `qwitqwit`, `myowmyow)); internal linker `-a-` (`kizakiz)); conjoining clitic `=ö` (`qwitöqāt)); uncertain medial `-e-` in `düredür); broken-plural second member (`řasmřosüm)); vowel/initial-consonant alternation with generic-plural readings (`taɫāmaɫā`, `zařömař`, `ʕaxdömaxd`, `qāčāqömāčāq`, `jaŋimaŋ)); echoic neologisms (`xiftilīxiftān`, `nāzīlīnāzān)); and distributive repeated-word constructions with `=a). The single Harsini corpus example `xana va xana` [1:99] is kept distinct from Fattah's `žīr va žīr` (2000:749), cited secondarily by Belelli.
+
+A source-boundary problem was corrected: V4.11 had placed `xitīmitī` ‘tickle’ under the vowel/initial-consonant alternation discussion. The source gives no base-to-output relation or segmentation for it there; the book's lexicon independently lists it as a noun meaning ‘tickle’ (printed p.452). The lesson now explicitly treats it as an adjacent lexical form of unresolved relevance, not as evidence for /ā/ or /m/ alternation. `kišmiš (?)` remains uncertain and unsegmented.
+
+Glossary V1.5 gained a supplementary §2.2 table indexing the additional source examples, including broken plural, alternation, echoic neologisms, and the `va)-between-repeated-terms examples. The historical 68-row core table count remains unchanged. Two inline-code formatting errors in the new supplement were repaired and read back.
+
+New QA artifact: `laki/research-drafts/Course2_Harsini_Reduplication_p218_220_SourceLessonGlossary_Concordance_QA_v1_0_2026-12-16.md`; registered in `laki/curriculum-status.json`.
+
+Limitations: accessible full-text rendering used; no fresh printed PDF page-image inspection, new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. [1:99] is retained as cited by Belelli. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
