@@ -258,3 +258,9 @@ Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_Elicitatio
 Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_TokenSpeakerAttribution_Audit_QA_v1_0_2026-12-16.md`. The source-level audit confirms two explicit Harsini CG tokens: (1007), locator 6, p.384; and (1017), locator 1, p.385. It preserves the exact distinction between additive `ow=š` (`3SG=ADD`) and possessive final `=ē` (`3SG:POS`). Neither token is a modal response. The thesis's general minimum-three-speaker methodology does not identify the individual consultant, session or whether both tokens came from the same retelling. The August 2017 date is the general Harsini fieldwork period, not an exact Chore Girl session date. Full retelling, item-level modality and learner release remain HOLD.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 27. Public data discoverability audit — §315 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PublicDataDiscoverability_Audit_QA_v1_0_2026-12-16.md`. The author's public Data page currently lists a Proclitics resource based on thesis appendix paradigms and examples, plus archived Hewramî recordings; it does not list a full 2017 Harsini Chore Girl audio/transcript dataset or speaker/session key. This is a public-search result only, not evidence that private, offline or unpublished records do not exist. The full response remains HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
