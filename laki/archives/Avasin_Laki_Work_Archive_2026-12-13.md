@@ -3241,3 +3241,23 @@ A source-grounded synthesis was completed across Mohammadirad (2020) for Kakavan
 PASS for a bounded three-variety comparative research synthesis. HOLD for learner release pending independent Laki linguistic review and pedagogical adaptation. No blended Laki paradigm is proposed; no lesson, quiz, canonical lesson ID, production data or lessons/index.json entry changed. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 291. Course 2 — Pronominal clitics instructional blueprint — 2026-12-16
+
+Created laki/research-drafts/Course2_Laki_PronominalClitics_InstructionalBlueprint_VarietySeparated_v1_0_2026-12-16.md and registered `course2LakiPronominalCliticsInstructionalBlueprint`.
+
+### Pedagogical design
+
+A short unit structure was drafted with:
+- shared terminology (clitic, host, possessor, O, R, A-past, verbal person affix);
+- three independent case studies: Kakavandi/Kakevandi, Harsini of Harsin, and Češin;
+- a contrastive matrix focused on function, host placement and tense-sensitive alignment;
+- a proposed 16-mark assessment blueprint with source-attribution requirements;
+- release gates for independent linguistic review, speaker review, complete learner-facing Laki prose, teacher/student parity and canonical lesson-sequence approval.
+
+### Decision
+
+Pedagogical structure PASS; learner release HOLD. No canonical lesson ID assigned. No Laki learner lesson or quiz published. No production data or `lessons/index.json` changed. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
