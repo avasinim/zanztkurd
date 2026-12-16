@@ -40,7 +40,7 @@ The existing item is answerable from the current V4.11 and concordance records. 
 - affectionate nickname `mama(d) → mamüla`;
 - a diminutive example `qālī → qālīča`;
 - lexicalized concrete form `činjik` ‘core, kernel’;
-- `pāča` ‘valley’, which must not be reinterpreted as ‘small foot’; the neighboring `pāčik/pāčka) forms are the source's ‘small animal foot’ examples.
+- `pāča` ‘valley’, which must not be reinterpreted as ‘small foot’; the neighboring `pāčik/pāčka forms are the source's ‘small animal foot’ examples.
 
 The existing lexicalization QA also lists other concrete forms whose endings must not be mechanically segmented. No WF04 prompt, expected-answer or marking change is needed.
 
