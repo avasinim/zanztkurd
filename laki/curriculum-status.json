@@ -5187,5 +5187,24 @@
       "Teacher blueprint remains separate from the learner student-copy assessment; no learner release"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniWF01WF12CrossItemRubricConsistencyQA": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course2_Harsini_WF01_WF12_CrossItem_Rubric_Consistency_QA_v1_0_2026-12-16.md",
+    "status": "cross-item-review-pass-after-WF02-WF05-WF06-rubric-clarification; teacher-research-only; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §§4.1–4.3, pp.213–225",
+    "findings": "All 12 items align with their stated outcomes and total 24 points; planning bands cover 0–24 without gaps; WF02, WF05 and WF06 marking rules were made explicit about every requested function/example.",
+    "corrections": "WF02 now requires one example per distinct -ī function; WF05 explicitly assesses -gar/-čī origin/function and -(a)vān low productivity/secondary provenance; WF06 requires all four named prefixes with meanings/examples and preserves the dual bī-/bā- analysis.",
+    "safeguards": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "12-item/24-point teacher blueprint remains separate from the 18-question/26-point student copy",
+      "no learner prose, canonical lesson ID or lessons/index.json change",
+      "no production data, deployment, merge or main change"
+    ],
+    "limits": [
+      "No fresh corpus transcription PDF/WAV review",
+      "No independent Harsini speaker/linguist review, learner pilot or psychometric validation"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
