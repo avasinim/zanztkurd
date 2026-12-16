@@ -5581,7 +5581,7 @@
   "course2LakiPronominalCliticsHarsiniELElicitationSourceTagQA": {
     "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_Elicitation_SourceTag_QA_v1_0_2026-12-16.md",
     "date": "2026-12-16",
-    "status": "nine-EL-tags-inventoried; elicitation-category-reading-strongly-supported; formal-code-expansion-HOLD; exact-task-mapping-HOLD; learner-release-HOLD",
+    "status": "nine-EL-tags-inventoried; all-nine-filling-gap-task-items-mapped; numeric-locators-confirmed-as-database-situation-IDs; formal-EL-expansion-HOLD; learner-release-HOLD",
     "source": "Mohammadirad 2020, Chapter 1 §§1.5.1–1.5.3 pp.31–47; Appendix 3 §8.3.1.7 pp.384–387",
     "examples": [
       1008,
@@ -5595,20 +5595,32 @@
       1023
     ],
     "findings": [
-      "Nine Harsini appendix examples carry EL[LakH]",
-      "Chapter 1 §1.5.2 documents three elicitation tasks: picture-story narration, filling-the-gap situations and conjugation tables",
-      "The Harsini appendix introduction identifies August 2017 fieldwork and supplementation from Belelli 2016",
-      "These data support an elicitation-related interpretation of EL but the abbreviation itself is not explicitly expanded in the available abbreviation list",
-      "No item-level mapping identifies which of the three tasks produced each EL-tagged example",
-      "EL examples must remain distinct from CG-tagged picture-story examples and explicit Belelli citations",
-      "Do not interpret numerals after tags as task IDs without direct evidence"
+      "All nine EL[LakH] examples map to corresponding numbered speech situations in Appendix 2 §8.2.1, pp.332–341",
+      "The numeric values following EL tags are filling-the-gap database situation IDs, not footnote markers",
+      "Chapter 1 §1.5.2.2 describes the 80-item filling-the-gap task and explicitly refers to a numbered database situation",
+      "Formal expansion of EL remains unverified because the abbreviation is not explicitly expanded in the available abbreviation list",
+      "Example (1013), item 73, has a retained source translation/context discrepancy: example translation 'Bring it' vs task prompt 'bring him'",
+      "EL examples remain distinct from CG picture-story items and explicit Belelli citations"
     ],
     "actions": [
-      "created dedicated EL source-tag QA",
-      "updated Harsini evidence provenance QA, archive §306 and manifest section 18",
+      "created exact nine-item filling-the-gap crosswalk",
+      "updated EL source-tag QA and evidence provenance QA",
+      "appended archive §307 and manifest section 19",
       "left assessment wording, source transcriptions and live lesson content unchanged",
       "no production data, merge or deployment"
     ],
-    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
+    "crosswalkArtifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_FillingGap_ItemNumber_Crosswalk_QA_v1_0_2026-12-16.md",
+    "taskItemMap": {
+      "1008": 64,
+      "1009": 37,
+      "1011": 78,
+      "1013": 73,
+      "1014": 68,
+      "1018": 36,
+      "1021": 75,
+      "1022": 67,
+      "1023": 44
+    }
   }
 }
