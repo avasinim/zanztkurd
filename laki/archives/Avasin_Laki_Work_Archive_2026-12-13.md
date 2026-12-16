@@ -2448,3 +2448,16 @@ Updated the earlier §245 core-table QA wording and §247 index-concordance QA c
 Limitations: structural and accounting audit only, not a fresh linguistic source-page review. No new PDF image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. Glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 249. Glossary archive-ledger count reconciliation QA — 2026-12-15
+
+Compared current glossary V1.5, §245 core-table QA, §247 §1 concordance QA, §248 structural correction record and the curriculum manifest. Current counts are: §1 = 35 morphology entries + 6 copulative-compound entries = 41; §2 = 15 diminutive rows plus a separate 68-row core lexical table; §2.1 = 27 additional-example rows. The 68-row core categories are 17 derivational suffix examples, 9 prefix-derived forms, 10 lexical reduplication/sound-symbolic forms, 5 distributive repeated-word constructions, 5 copulative compounds and 22 determinative compounds.
+
+The current §245 QA body/title and manifest correctly report 68, while the historical filename retains “66Lexeme”. The current §247 QA body/title and manifest correctly report 41, while the historical filename/key retain “39Entry”. The archive's original §§245 and 247 narrative entries preserve the first-pass counts 66 and 39. §248's statement that prior wording had been updated applied to the QA artifacts and manifest, not to those historical archive paragraphs. This §249 addendum makes that distinction explicit; the historical entries are retained as audit history rather than silently rewritten.
+
+New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_ArchiveLedger_Count_Reconciliation_QA_v1_0_2026-12-15.md`; registered in `laki/curriculum-status.json`.
+
+No lexical forms, glosses, segmentations, source citations, productivity claims or lesson content changed. No new printed-page image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only; glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose; WF01–WF12 assessment coverage gap remains open. No learner publication, canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
