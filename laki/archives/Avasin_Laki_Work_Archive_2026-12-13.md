@@ -2036,3 +2036,20 @@ Updated artifacts:
 **Source:** Belelli (2021), §4.3.1 pp.220–222; §4.3.2 pp.222–225; §3.1.5.2 p.85; §3.1.6.2 p.87. An accessible full-text rendering of the published work was inspected; no new page-image check, corpus transcription retrieval, or WAV listening was done. No learner lesson, student quiz, answer key or lessons/index.json entry created. No changes to main, production data, merge or deployment. Publication remains HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 225. Compounding example inventory concordance — 2026-12-15
+
+Compared the current Chapter 4 compounding boundary audit against the legacy page-specific correction note `Harsini_Compounding_Source_Verification_2026-12-09.md` and consolidated glossary `Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md`. This was a cross-artifact completeness and editorial consistency check, not a fresh independent page-image or corpus-audio review.
+
+The boundary audit now includes additional copulative examples: `taktanyā` ‘all alone’, `kamkwitī` ‘in part, partially’, `fitöfāmīl` ‘(whole) family, relatives’, and `qāčöqwil` ‘(whole) leg’. It adds dependent determinative examples: `hāɫužin`, `mamužin`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `sarčupī`, `sarā`, `sā māɫ`, and `sāhib ʕazā`, retaining source glosses and head/qualifier functions. It also adds exact-form controls for descriptive compounds: `kaɫašer) is the printed compound form with emphatic `ɫ) although the first member is `kala); `māŋašöw) and `pīražin) are not to be mechanically segmented with a linker not marked by the source; `dasabirā) must not acquire an unsupported ‘sister’ gloss; `zuwān) means body-part ‘tongue’ in `zuwān gwij(i)ra), whose final `-a) remains tentative.
+
+The glossary v1.5 is retained as a pre-draft checklist only, not as an independent source or normative learner standard. The published Belelli work and page-specific source-verification record remain the evidence base. All evidence remains restricted to Harsini of Harsin.
+
+Updated artifacts:
+- `laki/research-drafts/Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12-15.md`
+- `laki/research-drafts/Course2_Harsini_WordFormation_ThreeProcess_Consistency_QA_v1_0_2026-12-15.md`
+- `laki/curriculum-status.json`
+
+No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main), production data, merge or deployment. No new corpus WAV or page-image verification in this pass; publication remains HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
