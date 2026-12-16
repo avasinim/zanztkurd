@@ -4946,5 +4946,32 @@
       "No independent Laki-language review or learner pilot"
     ],
     "release": "Teacher/research-only. No lessons/index.json change, production data change, main merge or deployment."
+  },
+  "course2TwentyFourThemeResearchCoverageStatusRefresh": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course2_24Theme_ResearchCoverage_StatusRefresh_v1_0_2026-12-16.md",
+    "status": "proposed-24-theme-coverage-refresh; teacher-research-only; unnumbered; Harsini-dominant; no-learner-release",
+    "findings": "Updated all 24 proposed themes against current registered research audits and assessment blueprints. Theme 19 has a focused complex-verbs source audit; Theme 22 has syntax and argument-structure/alignment/information-structure audits but no complete dedicated corpus-based word-order analysis; Theme 20 category flexibility is documented but zero-derivation/conversion is not established; Theme 21 has bounded source/lesson/glossary concordance and a cross-artifact consistency pass.",
+    "safeguards": [
+      "The 24 themes remain a proposed unnumbered teaching architecture, not a recovered official sequence",
+      "Historical lessons 35–40 conflict remains unresolved",
+      "Harsini of Harsin is the dominant primary-source track and must not be generalized to all Laki",
+      "The 671–695 nominal-derivation strand remains supplementary, not canonical numbering",
+      "No learner-facing Laki prose is approved by this refresh",
+      "No learner lesson is added to lessons/index.json"
+    ],
+    "limits": [
+      "No independent seven-text corpus transcription PDF or WAV audit in this workstream",
+      "Some OCR-sensitive page images and paradigms remain to be rechecked",
+      "No independent Laki expert review or learner pilot",
+      "No empirical assessment statistics or inter-rater reliability dataset"
+    ],
+    "correctedCoverage": [
+      "Theme 19 focused complex verbs and verbal particles audit now exists; earlier 'needs focused source audit' wording is superseded",
+      "Theme 22 has argument-structure/alignment/information-structure research in addition to the syntax audit; dedicated corpus-based word-order analysis remains incomplete",
+      "Theme 20 conversion audit does not establish zero-derivation and no separate recovered Conversion lesson was found in the repository",
+      "Theme 21 source-text concordance and selected page checks exist, but no new full page-image or corpus-audio audit was completed in the 16 Dec cross-artifact pass"
+    ],
+    "release": "Research coverage refresh only. No lessons/index.json, production data, main merge, deployment or learner release."
   }
 }
