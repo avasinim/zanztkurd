@@ -44,3 +44,10 @@ Until then, the two published tokens remain usable only for the limited clitic/p
 No source transcription, gloss, translation, task example, learner assessment or live lesson was changed. No production data, main branch, merge or deployment was changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 12. Independent corpus boundary — §317 — 2026-12-16
+
+The §317 audit distinguishes Belelli's public 2014 Harsini connected-speech corpus from Mohammadirad's CG picture-story elicitation. Belelli provides seven WAV/PDF texts and identifies speakers within that separate corpus; no cross-study speaker or session mapping to CG[LakH] examples (1007)/(1017) was found. Do not treat the corpus as a substitute CG recording or as evidence of the missing modality responses. It remains a valid independent source for separately attributed Harsini examples.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
