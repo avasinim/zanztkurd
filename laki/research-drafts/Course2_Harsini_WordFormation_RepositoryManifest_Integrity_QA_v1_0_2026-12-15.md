@@ -276,3 +276,9 @@ Added the §316 audit. The thesis says the first informant performed all three e
 Added laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_SeparateCorpus_IdentityBoundary_QA_v1_0_2026-12-16.md. Belelli's seven 2014 Harsini natural-speech texts and their WAV/PDF materials have their own speaker/session metadata. No published mapping links those consultants or recordings to Mohammadirad's Chore Girl elicitation examples. Keep these corpora separate; use Belelli only for independent, explicitly attributed Harsini evidence. CG response and learner release remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 30. Belelli corpus clitic evidence micro-audit — §318 — 2026-12-16
+
+Added laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusToken_CliticEvidence_MicroAudit_QA_v1_0_2026-12-16.md. The audit records seven-text Harsini locators and separates them from the DoBeS laki_conv_1 example. It preserves source transcriptions, glosses, locators and category distinctions for conjunction =ö and pronominal clitic reduction. Audio alignment remains unchecked; no source or learner content changed.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
