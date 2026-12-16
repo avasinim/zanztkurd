@@ -2902,3 +2902,31 @@ The archive already contains a superseding correction at §79 (2026-12-14) stati
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
 
+
+
+## 278. Course 2 WF03–WF04 assessment answerability review — 2026-12-16
+
+Created `laki/research-drafts/Course2_Harsini_WF03_WF04_Assessment_Answerability_QA_v1_0_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniWF03WF04AssessmentAnswerabilityQA`.
+
+### WF03 — printed p.214 and answer-key refinement
+
+Visually inspected Belelli (2021), printed p.214. The page confirms the separate relational `-ī` examples (`harsīn → harsīnī`; `maša(d) → mašey`), the material/colour series described as `-ī(n)` and also related by the source to `-īn`, and the separate `-in` examples.
+
+The source explicitly notes material/colour forms both with and without final `n`. Its five printed examples are `zař → zařī`, `taɫā → taɫāʔī`, `nama(d) → nameyn`, `ču → čuwī(n)`, and `saŋ → sangīn`. The `-in` group remains `bān → bānin` and `čirk → čirkin`.
+
+The prior WF03 expected answer was accurate in broad classification but relied primarily on the parenthetical form `čuwī(n)` and did not explicitly articulate the source's final-`n` contrast. It now includes the unambiguous printed pair `taɫā → taɫāʔī` (non-nasal) and `saŋ → sangīn` (nasal), retains `ču → čuwī(n)`, and preserves the contextual note for `maša(d) → mašey`. The prompt, score and marking structure remain unchanged. No free-allomorphy or general productive paradigm is inferred.
+
+### WF04 — existing concordance retained
+
+The existing diminutive/affectionate inventory and lexicalization concordance already supports WF04. The seven suffix groups, nickname example `mama(d) → mamüla`, diminutive example `qālī → qālīča), lexicalized `činjik` ‘core/kernel’, and the distinct gloss `pāča` ‘valley’ remain in the expected answer. The neighboring `pāčik/pāčka` forms are retained as ‘small animal foot’. No WF04 or lesson/glossary correction was needed.
+
+### Verification and limits
+
+- Printed p.214 was visually inspected in the primary source PDF.
+- Printed pp.215–216 were not newly image-verified in this pass; WF04 relies on its existing document-level source/lesson/glossary concordance.
+- No corpus transcription PDF or WAV was newly inspected/listened to.
+- No independent Harsini speaker/linguist review, learner pilot, item-difficulty/discrimination analysis, inter-rater reliability estimate or psychometric validation was performed.
+- All claims remain Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; the 12-item/24-point blueprint remains teacher-facing and separate from the 18-question/26-point student copy.
+- No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
