@@ -2146,3 +2146,27 @@ The derivation inventory cross-audit and six-item assessment alignment QA remain
 No change to `lessons/index.json`, production data, canonical lesson IDs, or release state. PR #144 remains open, Draft, and unmerged at the latest check.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 232. Full Harsini word-formation cross-artifact consistency QA — 2026-12-15
+
+Completed a full document-level pass across V4.11, glossary V1.5, the teacher assessment bank, student copy, and the latest Chapter 4 source-boundary/derivation audits. The three word-formation processes, compounding hierarchy, source-form inventory, uncertainty markers, and all 18 assessment targets are aligned at the draft-document level. Q1–Q12 total 20 points; Q13–Q18 add 6; the 18-item form totals 26 points. The extension key remains B, A, B, A, A, A. This is separate from the 12-item/24-point teacher blueprint.
+
+Two editorial corrections were made:
+- In V4.11, subgroup 8 on outer derivational -ī in dasgīrānī and nāmzadī was mistakenly formatted as a level-two heading inside §4.2.1. It is now a paragraph-level subgroup label, preserving the eight-subgroup structure and the following §4.2.2 heading. No linguistic content changed.
+- The required Avasin project credit was appended to glossary V1.5; the lesson and both assessment artifacts already contained it.
+
+Historical reconciliation: Archive §73 had earlier stated that pīražin's analysis includes internal -a-. That statement is superseded by the later p.225 source correction recorded in §228 and by the current lesson/glossary/cross-audit: retain printed pīražin, but do not separately segment -a- because the source does not do so for this example. The historical note is not erased; this addendum records its superseded status.
+
+New artifact:
+- laki/research-drafts/Course2_Harsini_WordFormation_Full_CrossArtifact_Consistency_QA_v1_0_2026-12-15.md
+
+Changed artifacts:
+- laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md — heading hierarchy corrected; read-back SHA 2096fed51d402917fef47c9b0c174893c3a4048d.
+- laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md — required credit added; read-back SHA ba06eac1e9fce99aaa95ffd74f54e13c05465025.
+- laki/curriculum-status.json — QA registered; valid JSON and read-back SHA f198898cb33c15ea577bdd848e6cdad4000600cc.
+- New QA artifact read-back SHA cfa9c0d20f20b2b8d1a76f5b79a51214e126b3d8.
+
+The student copy and teacher bank were read and checked for item coverage, extension options/key and scoring; neither required a content change. The existing page-image verification record for printed pp.213–225 is relied on; no new page-image review, corpus transcript retrieval, WAV listening, expert/speaker review, learner pilot or psychometric analysis was performed. V4.11 remains Sorani teacher/research prose, not learner-facing Laki. All evidence remains Harsini-of-Harsin only. No canonical lesson ID, lessons/index.json entry, production data, deployment or main change. Publication HOLD remains.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
