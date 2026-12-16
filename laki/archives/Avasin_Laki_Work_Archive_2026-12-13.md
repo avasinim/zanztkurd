@@ -1959,3 +1959,15 @@ Evidence remains Harsini-of-Harsin specific. Fattah citations are not reclassifi
 **Source:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 4 §4.1, pp.213–218; related footnote p.316.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 220. Direct PDF verification of Harsini derivation — 2026-12-15
+
+Reopened the published Belelli (2021) PDF through the University of Naples repository and checked Chapter 4 §4.1, printed pp.213–218, alongside the transcription note (pp.ix–x). Expanded the audit at `laki/research-drafts/Course2_Harsini_Derivation_Productivity_MorphemeSegmentation_Audit_v1_0_2026-12-15.md` and updated its manifest record `course2HarsiniDerivationProductivitySegmentationAudit`.
+
+Verified clarifications: `-a` also attaches to verbal stems to form action nouns and to complex lexemes with verbal-origin elements; `-gar/-čī` are explicitly Turkic-origin and can derive trade/profession or agent nouns from nouns or verbal stems; `-(a)vān` is “almost unproductive” with examples cited secondarily to Fattah; `-(i)ssān`, `-dā(n)`, `-man`, `-sān`, `-wāna/-wānik`, `-ar/-ān`, `-(y)atī`, `-āna` and `-akī` have their source functions retained without invented productivity. The source's phrase calling `ham-` a Persian-like variant “of this suffix” after discussing prefix `hām-` is recorded as source wording inconsistency, not silently repaired.
+
+The published book explicitly says its transcription orthography is provisional and minor inconsistencies may remain. Therefore forms are preserved as printed; they are not silently regularized to Avasin spelling. This verifies the book text, not the separate corpus PDF/WAV, and does not generalize Harsini evidence to all Laki. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source:** Belelli (2021), Chapter 4 §4.1, pp.213–218; transcription note pp.ix–x. PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
