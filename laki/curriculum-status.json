@@ -5534,17 +5534,19 @@
   "course2LakiPronominalCliticsHarsiniEvidenceProvenanceQA": {
     "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EvidenceProvenance_QA_v1_0_2026-12-16.md",
     "date": "2026-12-16",
-    "status": "dissertation-level-provenance-caveat-recorded; individual-example-provenance-HOLD; learner-release-HOLD",
+    "status": "example-level-EL-tag-confirmed; elicitation-reading-supported; exact-task-provenance-HOLD; learner-release-HOLD",
     "source": "Mohammadirad 2020, Chapter 1, Table 2 and corpus description; Appendix 3 §8.3.1.7.5 p.387",
     "findings": [
       "No natural data were compiled for Laki Harsini in the dissertation",
-      "Harsini data are mainly from published sources and/or elicitation",
-      "The individual provenance of examples (1022)-(1023) is not established by the current assessment record"
+      "Harsini subsection says material was collected during August 2017 fieldwork and supplemented with Belelli 2016",
+      "Examples (1022)-(1023) are both tagged EL[LakH]",
+      "The available abbreviation list does not explicitly expand EL; exact elicitation task remains unidentified"
     ],
     "actions": [
       "student C3 evidence card given explicit corpus-status caution",
       "teacher moderation key warns against calling examples natural-corpus tokens",
-      "no source transcription, gloss, translation or example locator changed"
+      "no source transcription, gloss, translation or example locator changed",
+      "student and teacher assessment now preserve EL tag and task-level uncertainty"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
