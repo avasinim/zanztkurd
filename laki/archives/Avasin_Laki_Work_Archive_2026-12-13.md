@@ -2461,3 +2461,16 @@ New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_ArchiveLedger_Co
 No lexical forms, glosses, segmentations, source citations, productivity claims or lesson content changed. No new printed-page image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only; glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose; WF01–WF12 assessment coverage gap remains open. No learner publication, canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 250. Glossary and V4.11 lesson lexical-presence crosswalk — 2026-12-15
+
+Ran an exact-form string-presence check across the glossary V1.5 §2 separate 15-row diminutive/epithet table and 68-row core lexical table against V4.11. Four diminutive forms are not explicitly printed as exact strings in the lesson body: `sarik`, `sarka`, `pāčik`, and `pāčka`. The lesson discusses the suffix group and includes the bases `sar` and `pā), but not those four derived surface forms. This is recorded as a documentation gap, not a confirmed linguistic omission; string presence alone does not establish semantic or pedagogical equivalence.
+
+The source distinctions remain: `pāča` means ‘valley’, not ‘little foot’; `sarik/sarka` retain the source's gloss/classifier note; no forms were added, normalized or resegmented. A source-page check should precede any editorial addition.
+
+New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_Lesson_LexicalPresence_Crosswalk_QA_v1_0_2026-12-15.md`; registered in `laki/curriculum-status.json`.
+
+No new printed-page image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. Glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
