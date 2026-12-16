@@ -5473,5 +5473,24 @@
       "16-mark total retained"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsTenseHostFunctionAlignmentQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_TenseHostFunction_Alignment_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "internal-consistency-and-answerability-PASS; independent-specialist-review-HOLD; not-approved-for-release",
+    "changes": [
+      "expanded C3 evidence card with tense-sensitive O/R/A-past contrast",
+      "aligned teacher rubric",
+      "harmonized A/O/R source definitions",
+      "clarified Part B host/function mark allocation"
+    ],
+    "checks": [
+      "student/teacher C3 alignment",
+      "host and function scored independently",
+      "blueprint terminology aligned with Mohammadirad 2020 p.29 n.21",
+      "example-selection rubric aligned",
+      "16-mark total retained"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
