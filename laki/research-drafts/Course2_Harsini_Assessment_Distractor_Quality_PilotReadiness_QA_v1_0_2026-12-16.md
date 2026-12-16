@@ -26,7 +26,7 @@ Option order was first rebalanced in both copies. In this follow-up, the wording
 
 ### Q1–Q8
 
-- **Q1–Q2:** Distractors now use nearby source taxonomy labels. Q1 distinguishes the two formal §4.3 headings from subtype pairs or other word-formation processes; Q2 tests the two Determinative subtypes against mixed-level taxonomy pairs. The items still assess adjacent taxonomy knowledge, so possible overlap remains a pilot question.
+- **Q1–Q2:** Distractors now use nearby source taxonomy labels. Q1 distinguishes the two formal §4.3 headings from subtype pairs or other word-formation processes; Q2 tests the two Determinative subtypes against mixed-level taxonomy pairs. The distractor pairs are now distinct, although the two items still assess adjacent taxonomy knowledge; possible overlap in the underlying learning objective remains a pilot question.
 - **Q3–Q4:** The options are reasonably tied to neighboring compound classes and lexical examples. These are stronger classification items, though the actual discrimination remains untested.
 - **Q5:** Strong conceptual distinction between internal `-a-` and clitic `=a`; alternatives test suffix/number/interchangeability misconceptions.
 - **Q6:** The stem now asks which source-listed onomatopoeic form represents a dog's barking. All four choices are source-listed sound-imitative forms (`taktak`, `čiřčiř`, `qwitqwit`, `wāpwāp`), so the distractors are in the same semantic class and differ by their documented sound meanings.
