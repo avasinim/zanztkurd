@@ -1889,3 +1889,15 @@ Three earlier research summaries dated 2026-12-13 were retained, received the re
 **Source record:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §§3.9–3.12, pp.126–144; §3.14.1, pp.195–197. DOI: 10.20378/irb-51703.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 214. Corpus retrieval recheck — Harsini seven-text corpus and word-order sampling readiness — 2026-12-15
+
+Revisited `laki/research-drafts/Course2_Harsini_Corpus_WordOrder_Access_Audit_2026-12-13.md` and refreshed its evidence record. The official legacy FD-Repo page remains public, labels the dataset Open, and lists the transcription PDF, WAV archive ZIP and overview PDF with published MD5 values. It describes seven Harsini texts recorded in Harsin in 2014. The exact transcription PDF download endpoint was followed again and remains inaccessible to the retrieval service. The University of Bamberg's current language/corpus hub lists replacement DOI `10.48564/unibafd-5ny05-56352`, but the DOI target could not be opened in this session; the hub table currently labels the Zenodo counterpart TBA.
+
+This confirms metadata and a public file listing, not possession of the files. No bytes were downloaded, no local MD5 was computed, no transcription or WAV was inspected, and no token, timecode, locator or word-order count was independently checked. The pre-existing sampling protocol remains a plan only; no categorical SOV or other constituent-order generalization is added. The audit received the required Avasin credit and the `corpusAccessAudit` entry in `laki/curriculum-status.json` was updated with the fresh result, exact endpoint and explicit non-verification flags.
+
+**Source record:** University of Bamberg FD-Repo, *The Laki variety of Harsin*, https://fd-repo.uni-bamberg.de/records/53x0k-zxv69; current corpus hub https://extern.fis.uni-bamberg.de/en/entities/researchdata/a32bba66-44ea-4a4b-aaff-92e00d7b32c8/; replacement DOI 10.48564/unibafd-5ny05-56352.
+
+No email was sent. No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
