@@ -2373,3 +2373,20 @@ New QA: `laki/research-drafts/Course2_Harsini_Glossary_Assessment_LexicalConcord
 Scope remains focused: this is not a full lexical audit of every glossary entry and does not close the WF01–WF12 assessment coverage gap. No new printed-page image, corpus transcription/WAV, independent Harsini speaker/teacher review, learner pilot or psychometric analysis was performed. Harsini of Harsin only; V4.11 remains Sorani teacher/research prose. No learner publication, canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 244. Glossary and lesson table-structure concordance QA — 2026-12-15
+
+Compared the derivational inventory in glossary V1.5 with lesson V4.11, matched 17 corresponding suffix inventory entries, and checked all Markdown table rows in both files for consistent cell counts.
+
+Repairs made: (1) glossary V1.5 §2.1 additional-example table is four columns; the `māŋašöw` and `kwiř pādišā` rows had an extra fifth cell, so their evidence notes were joined to the fourth type/note cell; (2) lesson V4.11 suffix table is three columns; the diminutive/affectionate suffix row and `-āna` row each had an extra fourth cell, so their cautionary notes were joined to the examples cell. Earlier glossary `-wāna/-wānik` row repair remains in place. No linguistic content was changed.
+
+All five glossary tables now have consistent row widths (5, 5, 5, 5 and 4 columns respectively); both lesson tables have consistent row widths (3 columns each). The 17-entry derivational crosswalk showed core example and category alignment.
+
+Intentional distinctions retained: the lesson includes `tawānā → tawānāy` under `-ī`, while the glossary keeps `tawānāy` in a cautionary note rather than treating it as transparent productive segmentation; the glossary indexes additional `-a` outputs treated in separate later lesson subsections. `-ī`, `-ī(n)/-īn`, `-in`, `-a`, `-a-`, `=a`, `=ö` and the distinct `-man` / `-ī` examples remain differentiated.
+
+New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_Lesson_TableStructure_Concordance_QA_v1_0_2026-12-15.md`; registered in `laki/curriculum-status.json`.
+
+Scope limitation: not a fresh line-by-line audit of all 66 lexical rows, all compounding/reduplication analyses or printed source pages. No new corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No learner publication, canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
