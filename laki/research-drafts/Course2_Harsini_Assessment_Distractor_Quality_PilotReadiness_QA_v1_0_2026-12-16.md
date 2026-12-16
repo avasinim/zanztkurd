@@ -46,13 +46,13 @@ Option order was first rebalanced in both copies. In this follow-up, the wording
 
 ## 4. Short-answer items Q9–Q12
 
-These items have no A–D distractors. Their quality should be evaluated through prompt clarity and scoring consistency:
-- Q9: accept the source's analysis of `hāmsā` as the author's explanation, not independently established etymology.
-- Q10: accept equivalent answers that identify Harsin/Harsini scope and the need for comparative evidence before wider Laki generalization.
-- Q11: require both an example and an explanation of what is uncertain; a bare word list should not earn full credit.
-- Q12: distinguish the source's general linker rule from evidence for segmentation in each individual form.
+These items have no A–D distractors. Their quality is assessed through prompt clarity and scoring consistency. The teacher bank's analytic rubric was refined into three independently scored 1-point criteria for each item, with operational marker instructions:
+- Q9: score the gloss of `sā`, the contribution of `hām-`, and the link to the source's “shared shade” explanation separately. Do not treat “neighbour” alone as proof of the internal analysis.
+- Q10: score identification of the Harsini variety/locality, recognition that the evidence does not cover all Laki varieties, and the need for independent comparative evidence separately.
+- Q11: award one point for each of two source-grounded examples only when the specific uncertainty is identified; the third point requires explaining why the source's uncertainty must be preserved. A bare word list is insufficient.
+- Q12: score recognition of both printed forms, the distinction between listed components and unproven `-a-` segmentation, and the difference between a general linker rule and evidence for each individual form.
 
-The existing analytic rubric should be checked for inter-rater agreement during pilot.
+Marker instructions require integer points against each criterion, accept equivalent scientific wording, prohibit style-based deductions, and require evidence-based reconciliation when two markers disagree. This improves rubric transparency but does not demonstrate actual inter-rater agreement; that still requires independent double-marking of pilot responses.
 
 ## 5. Recommended pre-pilot repairs
 
@@ -68,7 +68,7 @@ The present audit cannot establish item difficulty or discrimination. A small pi
 - option selection frequencies for each MC item;
 - proportion correct and item discrimination (interpreted cautiously with a small sample);
 - response time and skipped-item rate;
-- short-answer rubric agreement between at least two markers;
+- independent double-marking of Q9–Q12 and criterion-level agreement between at least two markers;
 - learner comments on ambiguous wording and unfamiliar terminology.
 
 Distractors that are never selected, attract high-performing learners disproportionately, or are selected for reasons unrelated to the target misconception should be reviewed. Do not claim psychometric validation from a small informal pilot.
