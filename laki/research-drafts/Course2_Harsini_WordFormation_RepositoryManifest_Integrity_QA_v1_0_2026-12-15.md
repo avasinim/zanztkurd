@@ -252,3 +252,9 @@ Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_FullStoryb
 Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ElicitationProtocol_Reconciliation_QA_v1_0_2026-12-16.md`. Mohammadirad (2020) §1.5.2.1 documents Persian-subtitled story exposure followed by a subtitle-less picture retelling after a 2–3 minute pause, described as self-production in a roughly controlled setting. This is not identical to the official TFS instruction to explain the whole story in English and then request a retelling. Table 3 identifies Chore Girl as CG/TFS Working Group (2011b). Harsini was among the first 2017 fieldwork languages; the individual CG session date is not given. Since natural Harsini data were not compiled, the CG-tagged tokens are elicitation evidence, not the separate Belelli 2014 natural-text corpus. Full retelling remains unlocated; no response-level modality is inferred.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 26. Chore Girl token/speaker attribution audit — §314 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_TokenSpeakerAttribution_Audit_QA_v1_0_2026-12-16.md`. The source-level audit confirms two explicit Harsini CG tokens: (1007), locator 6, p.384; and (1017), locator 1, p.385. It preserves the exact distinction between additive `ow=š` (`3SG=ADD`) and possessive final `=ē` (`3SG:POS`). Neither token is a modal response. The thesis's general minimum-three-speaker methodology does not identify the individual consultant, session or whether both tokens came from the same retelling. The August 2017 date is the general Harsini fieldwork period, not an exact Chore Girl session date. Full retelling, item-level modality and learner release remain HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
