@@ -77,3 +77,5 @@ The searchable text of the book PDF was inspected for this audit. The separate c
 ## 6. Status
 
 **Source-audited research note; not a completed learner lesson.** Before learner-facing use, compare the paradigms against printed page images, inspect corpus transcription/audio, and prepare a reviewed Laki-language explanation. This audit is specifically about Harsini.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
