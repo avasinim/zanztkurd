@@ -2586,3 +2586,18 @@ Limitations: published PDF full-text rendering and existing source-verification 
 **Final cross-document consistency correction:** a read-back comparison found that glossary V1.5 still had the older Sorani gloss in both the lexical entry and the concordance entry for `šīrxwar`, even though the lesson had already been corrected. Both glossary entries now read ‘منداڵی تازە لەدایکبوو/شیرخۆر’ and retain the source's English ‘newborn, nursling’. The determinative-compounds QA artifact and manifest record were updated to reflect this actual glossary edit. This closes the lesson–glossary gloss mismatch; it does not alter the morphological analysis or publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 258. Compounding cross-artifact consistency audit — 2026-12-16
+
+Compared the V4.11 lesson, glossary V1.5, the compounding source-verification note, and the copulative/determinative-compounds QA artifacts. The page-221 source note in both V4.11 and glossary V1.5 used stale `=ō`; both were normalized to `=ö`, matching the attested examples and the consistent transcription elsewhere. No segmentation or grammatical analysis was changed.
+
+Confirmed that `=ö`, internal `-a-`, suffix `-a`, and the separately analysed `=a` markers remain distinct; `bar` in `(gwiɫ) baraftāw` remains prepositional in origin. Dependent versus descriptive determinatives, uncertain forms, kinship `zā-`, old oblique `-r`, and outer derivation remain properly bounded.
+
+One discrepancy remains open: lesson/glossary give `sarā` as ‘water source/source of water’, while the source-verification note gives ‘spring(head)’ and the determinative QA says ‘spring/headwater’. No gloss was silently replaced; recheck the printed lexicon/page image before harmonizing.
+
+New QA artifact: `laki/research-drafts/Course2_Harsini_Compounding_CrossArtifact_Consistency_Audit_v1_0_2026-12-16.md`; registered in `laki/curriculum-status.json`.
+
+Limits: document-to-document editorial audit only; no fresh page-image or corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric validation. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
