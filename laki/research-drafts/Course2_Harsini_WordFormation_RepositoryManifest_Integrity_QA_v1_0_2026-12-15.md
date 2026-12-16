@@ -11,7 +11,7 @@ Rechecked the active research branch recursively after the WF01–WF12 cross-ite
 
 **PASS — repository-path and curriculum-register integrity.**
 
-- Recursive branch tree: **589 entries**, `truncated=false`.
+- Recursive branch tree: **590 entries**, `truncated=false`.
 - Filtered Course 2 Harsini word-formation/derivation/reduplication/compounding/assessment QA references: **53**.
 - Missing artifact paths: **0**.
 - Blank artifact paths: **0**.
