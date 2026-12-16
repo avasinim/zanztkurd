@@ -4673,16 +4673,17 @@
   },
   "course2HarsiniGlossaryLessonLexicalPresenceCrosswalkQA": {
     "artifact": "laki/research-drafts/Course2_Harsini_Glossary_Lesson_LexicalPresence_Crosswalk_QA_v1_0_2026-12-15.md",
-    "status": "bounded-lexical-presence-check-pass-with-four-diminutive-form-gaps; teacher-research-only; Harsin-only; publication-hold",
+    "status": "corrected-pass-four-forms-present-in-V4.11-and-source-confirmed; teacher-research-only; Harsin-only; publication-hold",
     "sourceVersions": {
       "glossaryBlob": "32ef7fdae15f221d4b6f6e2e7d3905834ad46629",
-      "lessonBlob": "0c79bc4495a65ba8892a624080b71e2f6e519530"
+      "lessonBlob": "0c79bc4495a65ba8892a624080b71e2f6e519530",
+      "primarySource": "Belelli 2021, Chapter 4 §4.1, printed p.215"
     },
-    "findings": "Exact-form string check across the §2 separate 15-row diminutive inventory and 68-row core lexical inventory found four diminutive forms not explicitly printed in V4.11: sarik, sarka, pāčik, pāčka. This is a documentation gap, not a confirmed linguistic omission; no form was added.",
+    "findings": "The earlier negative lexical-presence result was an extraction/matching error. All four forms sarik, sarka, pāčik, pāčka are explicitly present in the V4.11 diminutive inventory row and confirmed in Belelli 2021:215. sarik/sarka mean small animal head and also function as a classifier for small vegetables; pāčik/pāčka mean small animal foot; pāča is separately glossed valley.",
+    "correction": "Withdraw the §250 claim that these four forms are absent from V4.11. No lesson or glossary content change is required.",
     "limits": [
-      "String presence is not semantic/morphological/pedagogical equivalence",
-      "No new source-page image, corpus transcription/WAV or independent Harsini speaker/teacher review",
-      "No learner pilot or psychometric analysis",
+      "Document/source-text check, not independent speaker validation",
+      "No new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
       "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; glossary remains pre-draft index/checklist",
       "WF01-WF12 assessment coverage gap remains open",
       "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
