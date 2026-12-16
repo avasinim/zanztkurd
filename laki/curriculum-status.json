@@ -228,6 +228,12 @@
     "section": "4.1 nominal derivation",
     "caution": "Use the source's exact transliteration and glosses; do not extend productivity claims beyond the evidence."
   },
+  "course2HarsiniPersonalPronounsCliticsSourceAudit": {
+    "path": "laki/research-drafts/Course2_Harsini_PersonalPronouns_Clitics_SourceAudit_2026-12-13.md",
+    "status": "teacher-facing-source-audit; Harsin-only; not-learner-lesson",
+    "source": "Belelli 2021, Chapter 3, §3.3, pp.93–102",
+    "scope": "Independent and bound personal pronouns, enclitic functions and allomorphy, reflexive wiž, reciprocal evidence, and variety-specific cautions."
+  },
   "integration": {
     "landingPage": "laki.html",
     "catalogRoute": "lessons/catalog.html → ../laki.html",
