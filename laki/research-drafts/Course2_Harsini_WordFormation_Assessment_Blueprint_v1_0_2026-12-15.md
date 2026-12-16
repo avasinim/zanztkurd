@@ -20,7 +20,7 @@ A future learner-facing lesson should enable learners to distinguish derivation,
 ### WF02 — Nominalizing -ī (2 points)
 **Prompt:** Describe two functions of -ī reported in §4.1 and give an example for each.
 **Expected answer:** It forms abstract or concrete nouns from nouns/adjectives (e.g. döz → dözī ‘theft’; xwaš → xwašī ‘happiness’), and can form activity nouns from occupational nouns (kwilfat → kwilfatī ‘housekeeping’). It can also attach to a compound (döwɫaman → döwɫamanī ‘richness’).
-**Marking:** 1 point for two distinct functions; 1 for examples and appropriate qualification.
+**Marking:** 1 point for identifying two distinct functions of `-ī`; 1 point for a source example for each function and appropriate qualification. Do not award full example credit if both examples illustrate only one function.
 
 ### WF03 — Relational and material adjectives (2 points)
 **Prompt:** Distinguish the reported adjective-forming patterns -ī, -ī(n) and -in. Give one example of each and explain why they should not be collapsed into one suffix.
@@ -35,12 +35,12 @@ A future learner-facing lesson should enable learners to distinguish derivation,
 ### WF05 — Low-productivity and borrowed suffixes (2 points)
 **Prompt:** Explain how the source treats -gar, -čī and -(a)vān, including provenance and productivity limits.
 **Expected answer:** -gar and -čī are identified as Turkish-origin suffixes used in occupational/agent nouns, with examples zař → zargar ‘goldsmith’ and qāčāq → qāčāxčī ‘smuggler’. -(a)vān is described as almost unproductive and linked to ‘protect/guard’; gāvān and bāqavān are cited secondarily from Fattah (2000:814) by Belelli. Do not claim free productivity from these examples.
-**Marking:** 1 point for suffix functions/origin; 1 for productivity and secondary-source qualification.
+**Marking:** 1 point for the occupational/agent function and Turkish-origin identification of `-gar` and `-čī`; 1 point for the `-(a)vān` guard/protection association, its almost-unproductive status, and explicit secondary attribution of its examples to Fattah as cited by Belelli.
 
 ### WF06 — Prefixes and competing analyses (2 points)
 **Prompt:** Give the source-reported meanings of hām-, nā-, bī- and bā-. Why should bī-/bā- forms not be forced into only one analysis?
 **Expected answer:** hām- expresses shared possession of the quality named by the base (e.g. sā ‘shadow’ → hāmsā ‘neighbour’, literally ‘one who shares the same shadow’); the source also records a Persian-like form ham- in borrowed words such as hamsāda and hamsāya ‘neighbour’, without establishing free or productive alternation. nā- has a negative/opposite sense (e.g. xwaš ‘good, happy’ → nāxwaš ‘sick’). bī- means ‘without’ (kār ‘work’ → bīkār ‘unemployed’); bā- means ‘with’ (huš ‘mind, intelligence’ → bāhuš ‘intelligent’). For bī-/bā- forms, the source describes a prepositional element attached to a nominal base, while also allowing the whole complex lexeme to be analyzed as a copulative compound. Preserve both analyses rather than imposing one.
-**Marking:** 1 point for meanings/examples; 1 for competing analyses.
+**Marking:** 1 point for correctly matching all four requested prefixes (`hām-`, `nā-`, `bī-`, `bā-`) with their source-reported meanings and examples; 1 point for retaining the source's competing analyses of `bī-/bā-` and not treating borrowed-word `ham-` as freely alternating with `hām-`.
 
 ### WF07 — Reduplication and meaning (2 points)
 **Prompt:** Identify three reduplication patterns or semantic effects documented in §4.2.
