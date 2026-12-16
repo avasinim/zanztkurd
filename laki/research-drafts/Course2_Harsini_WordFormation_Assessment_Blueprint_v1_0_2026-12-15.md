@@ -49,7 +49,7 @@ A future learner-facing lesson should enable learners to distinguish derivation,
 
 ### WF08 — Uncertainty in reduplication analysis (2 points)
 **Prompt:** What uncertainty does the source preserve in düredür, and why should an editor not silently normalize it?
-**Expected answer:** The base is printed as dūr. The source offers two analyses for -e-: Persian-like ezāfe =e, or an occasional variant of the reduplication linker -a- possibly conditioned by phonology. §3.1.5.1 separately treats Persian-like =e as fixed and non-productive in its cited occurrences. Preserve both qualifications; do not invent a categorical rule.
+**Expected answer:** The base is printed as dür. The source offers two analyses for -e-: Persian-like ezāfe =e, or an occasional variant of the reduplication linker -a- possibly conditioned by phonology. §3.1.5.1 separately treats Persian-like =e as fixed and non-productive in its cited occurrences. Preserve both qualifications; do not invent a categorical rule.
 **Marking:** 1 point for identifying the uncertainty; 1 for source-faithful editorial treatment.
 
 ### WF09 — Copulative compounds (2 points)
