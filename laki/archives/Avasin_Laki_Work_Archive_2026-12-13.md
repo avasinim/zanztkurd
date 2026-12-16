@@ -3195,3 +3195,28 @@ The dissertation has separate Kakavandi subsections for restrictions on multiple
 PASS for VP-domain classification and the noun/indefinite vs noun/definite placement contrast. HOLD for multiple-clitic restrictions and clitic-affix templates pending full-text extraction. No learner lesson, quiz, canonical lesson ID, production data or lessons/index.json entry changed. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 289. Course 2 — Full-text completion of Kakavandi multiple-clitic and clitic–affix audit — 2026-12-16
+
+Created laki/research-drafts/Course2_Laki_Kakavandi_MultipleCliticization_CliticAffixSequences_FullTextAudit_2026-12-16.md and registered it as course2LakiKakavandiMultipleCliticizationCliticAffixAudit.
+
+### Full-source findings
+
+The exact dissertation sections §8.3.1.6.4–.5 (printed pp.382–384), examples (996)–(1006), and Table 52 were extracted directly from Mohammadirad (2020).
+
+- Present tense: two or more clitics may occur in one VP, but do not form a clitic sequence/cluster; example (996) has recipient =it and object =ē on separate hosts.
+- Past transitive: A-past is obligatorily indexed by a clitic; non-subject arguments O/R/POS are indexed by verbal affix PMs. Examples (997)–(1002) show the split across distinct hosts.
+- Table 52 Vaff PMs: 1SG -m / 1PL -īm/-īmin; 2SG -īn / 2PL -īn/-inān; 3SG -ē/-Ø / 3PL -in. Source alternatives and zero retained.
+- Present tense clitic-affix sequences: object clitic and 3SG adpositional-complement clitic follow the Vaff PM, examples (1003)–(1004).
+- Past tense: same linear Vaff=clitic order, but Vaff marks O (or in the stated 3SG A-past context R) while the clitic marks A-past, examples (1005)–(1006).
+
+### Earlier evidence boundary resolved
+
+The open extraction item recorded in §288 is now resolved by this full-text audit. This does not imply that the entire Kakevandi clitic system is universally categorical; it remains a bounded fieldwork dataset. No rule is transferred to Harsini or other Laki varieties.
+
+### Decision
+
+PASS for direct source extraction of both requested subsections. HOLD for learner release pending independent variety-specific review and pedagogical adaptation. No lesson, quiz, canonical lesson ID, production data or lessons/index.json entry changed. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
