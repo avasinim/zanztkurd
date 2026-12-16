@@ -4109,5 +4109,13 @@
     "scope": "Infinitive and Past Participle as Past-stem-based non-finite forms; conditional -(i)n realization; nominal/adjectival functions; secondary Fattah attribution; low-frequency and corpus-verification cautions.",
     "relatedAssessment": "laki/research-drafts/Course2_Harsini_NonFiniteVerbalForms_Assessment_Blueprint_v1_0_2026-12-15.md",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniProgressivePeriphrasisSourceAudit": {
+    "path": "laki/research-drafts/Course2_Harsini_Progressive_Periphrasis_SourceAudit_2026-12-13.md",
+    "status": "teacher-facing-source-audit; Harsin-only; not-learner-lesson",
+    "source": "Belelli 2021, §3.13.12, pp.189–190",
+    "scope": "Imperfect progressive/durative/habitual uses; finite Present and Past progressive periphrases with dāštin; negation restriction; har iterative constructions; imminent want + Subjunctive; tentative inchoative serialization.",
+    "relatedAssessment": "laki/research-drafts/Course2_Harsini_Progressive_Periphrasis_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
