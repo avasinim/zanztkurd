@@ -140,3 +140,10 @@ No student/teacher assessment wording, original source transcription, gloss, tra
 The official Chore Girl storyboard is designed to elicit deontic possibility (permission), circumstantial possibility (ability), deontic necessity (obligation), and modality/negation interactions. That is a task-level design, not a claim that every response is modal. The two Harsini CG-tagged tokens already crosswalked in §308 are not themselves modal examples: (1007), “Her friends came over” (story item 6), is used for 3SG possessor indexing on `dūs-al`; (1017), “This is Mary, and that is her mother” (item 1), is used for clitic placement/possessor indexing. In (1017), the source gloss distinguishes `ow=š` (`3SG=ADD`) from final `=ē` (`3SG:POS`); do not label `=š` as possessive. These two selected examples cannot establish Harsini's modal system or absence of modal forms in the full retelling. Dedicated target-vs-evidence QA created; no assessment or live lesson text changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 10. Item 6 modal-context qualification — §309 follow-up — 2026-12-16
+
+TFS lists Chore Girl item 6 among possible permission and ability contexts. The complete story-text item includes the friends' question whether Mary can come out to play. Harsini example (1007), however, records only “Her friends came over”; it matches the arrival event, not the modal question. Thus item 6 is a modal-target context, but the selected example token is non-modal. Do not treat this excerpt as evidence that the full retelling lacked a modal response. The thesis excerpt is selected for clitic analysis, not a complete modal-response transcript.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
