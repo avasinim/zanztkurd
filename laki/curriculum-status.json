@@ -5227,5 +5227,19 @@
       "Harsini of Harsin only"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniAssessmentFullCopyParityQA": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course2_Harsini_Assessment_FullCopy_Parity_QA_v1_0_2026-12-16.md",
+    "status": "pass-document-level-parity-and-score-arithmetic; teacher-research-only; Harsin-only; publication-HOLD",
+    "findings": "All 14 MC option sets match exactly between student and teacher copies; Q9-Q12 prompts match exactly; teacher-only keys/rationales/rubrics remain out of student copy; no answer-key markers remain in student copy; 8+12+6=26 points.",
+    "safeguards": [
+      "No assessment copy content changed in this audit",
+      "Student copy remains key-free; teacher bank retains key and scoring criteria",
+      "No learner pilot, psychometric validity or independent expert approval claimed",
+      "Harsini of Harsin only",
+      "No lessons/index.json, production data, deployment, merge or main change"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
