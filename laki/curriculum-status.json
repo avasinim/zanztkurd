@@ -4101,5 +4101,13 @@
       "https://fd-repo.uni-bamberg.de/records/53x0k-zxv69"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniNonFiniteVerbalFormsSourceAudit": {
+    "path": "laki/research-drafts/Course2_Harsini_NonFiniteVerbalForms_SourceAudit_2026-12-13.md",
+    "status": "teacher-facing-source-audit; Harsin-only; not-learner-lesson",
+    "source": "Belelli 2021, §3.13.9, pp.176–177; broader stem framework §3.13, p.144",
+    "scope": "Infinitive and Past Participle as Past-stem-based non-finite forms; conditional -(i)n realization; nominal/adjectival functions; secondary Fattah attribution; low-frequency and corpus-verification cautions.",
+    "relatedAssessment": "laki/research-drafts/Course2_Harsini_NonFiniteVerbalForms_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
