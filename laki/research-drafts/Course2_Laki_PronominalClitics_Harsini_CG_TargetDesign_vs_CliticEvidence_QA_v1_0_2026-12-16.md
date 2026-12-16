@@ -56,3 +56,10 @@ Accordingly:
 No learner assessment wording, original source transcription, gloss, translation or example number was changed. No live lesson index, production data, merge or deployment was changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 5. Item 6 is a modal context; the cited response is not a modal clause
+
+The TFS page lists story-text item 6 among possible permission and ability contexts. The full item says that the friends come over and ask whether Mary can come out to play. The Harsini example (1007), however, is only `dūs-al=ī hāt-in`, “Her friends came over.” It corresponds to the arrival event in item 6, but it does not include the embedded question/request about Mary's ability or permission. This is a useful distinction: item 6 is a potential modal-elicitation context, while the particular extracted clause is non-modal. Since the thesis excerpt is selected for clitic analysis, its brevity cannot be treated as evidence that the speaker failed to produce, or that Harsini lacks, a modal expression elsewhere in the full retelling.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
