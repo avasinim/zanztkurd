@@ -4133,5 +4133,13 @@
     "scope": "Subject agreement and independent pronouns; left/right dislocation; object and adpositional roles; construction-specific Experiencer clitics; qualified past-transitive alignment; evidence limits on constituent order and SOV claims.",
     "relatedAssessment": "laki/research-drafts/Course2_Harsini_ArgumentStructure_Alignment_InformationStructure_Assessment_Blueprint_v1_0_2026-12-15.md",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniSyntaxCoordinationSubordinationSourceAudit": {
+    "path": "laki/research-drafts/Course2_Harsini_Syntax_Coordination_Subordination_SourceAudit_2026-12-13.md",
+    "status": "teacher-facing-source-audit; Harsin-only; not-learner-lesson",
+    "source": "Belelli 2021, Chapter 3 §3.14, pp.195–212",
+    "scope": "Coordination and discourse linkage; parataxis; ki/ka/gi/ga complementizer variants; complement clauses and semantic mood selection; restrictive/non-restrictive/cleft/indefinite relatives; temporal, purpose, consequence, causal, concessive and comparative adverbial clauses; conditionals and unresolved ambiguity.",
+    "relatedAssessment": "laki/research-drafts/Course2_Harsini_Syntax_Coordination_Subordination_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
