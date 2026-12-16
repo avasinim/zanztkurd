@@ -75,3 +75,15 @@ Recursive branch tree after additions: **601 entries; truncated=false**. Automat
 Canonical `lessons/index.json` remains unchanged (SHA `31fbda7326cc32b66b021430cb92ea00e75ae9ec`). No production data, merge or deployment was changed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 8. Terminology source-audit inventory update — 2026-12-16
+
+Added source audit:
+- `laki/research-drafts/Course2_Laki_PronominalClitics_TerminologyGlossKey_SourceAudit_QA_v1_0_2026-12-16.md`
+
+Updated full 16-mark student and teacher assessment drafts to use Mohammadirad's source-specific definitions for A, O and R. The terminology source is Chapter 1, printed p.29 and footnote 21 of Mohammadirad (2020). Recursive branch tree expected to increase by one entry from 601 after this addition; verify actual count on read-back.
+
+No canonical lesson or production entry changed; PR #144 remains draft/unmerged.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
