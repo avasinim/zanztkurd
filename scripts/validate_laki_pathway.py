@@ -70,7 +70,7 @@ def main() -> int:
         fail(errors, "laki.html must declare its current Kurdish RTL interface metadata")
     if 'https://avasinim.github.io/zanztkurd/laki.html' not in landing:
         fail(errors, "laki.html is missing its canonical URL")
-    if not re.search(r'هێشتا وانەکان وەک پەڕەی خوێندنەوەی تەواو بڵاونەکراونەوە', landing):
+    if "هێشتا وانەکان وەک پەڕەی خوێندنەوەی تەواو بڵاونەکراونەتەوە" not in landing:
         fail(errors, "The Laki landing page must disclose that full lesson pages are not yet published")
     for title in ("ڕێنووسی سەرەتاییی لەکی", "ڕێزمان و مۆرفۆلۆژیی لەکی"):
         if title not in landing:
