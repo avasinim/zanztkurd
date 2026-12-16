@@ -5523,5 +5523,12 @@
     "resolution": "Mohammadirad 2020 Appendix 3 §8.3.1.7.2 p.384 explicitly states Harsini A-past clitic indexing is absent; §8.3.1.7.5 p.387 examples (1022)-(1023) show A on verbal affix and O on clitic; Figure24 p.184 and Chapter5 §5.5.1 p.234 n.87 agree; Rasekh-Mahand 2024 pp.241-242 agrees.",
     "remainingIssue": "Figure17 p.162 appears inconsistent with the detailed Harsini section; cause not verified.",
     "assessment": "C1 rewritten to assess best-supported classification and identify map inconsistency."
+  },
+  "course2LakiPronominalCliticsVaffCliticCrossVarietyRoleAssignmentQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_VaffClitic_CrossVariety_RoleAssignment_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "source-alignment-PASS; student-teacher-assessment-alignment-PASS; learner-release-HOLD",
+    "finding": "Kakavandi present Vaff indexes A and following clitic O or R; Kakavandi past Vaff indexes O or R and clitic indexes A-past. Harsini examples 1022-1023 show Vaff indexes A and clitic indexes O in both present and past. Same surface Vaff=clitic order does not imply the same role assignment across tense and variety.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
