@@ -84,3 +84,9 @@ The new 19-item TFS crosswalk records the source's exact target groups: permissi
 Added the dedicated §313 protocol QA. The official TFS instructions call for an English whole-story explanation followed by a retelling. Mohammadirad (2020) §1.5.2.1 instead documents a Persian-subtitled version, followed by the subtitle-less picture version, a 2–3 minute pause, and a retelling in the speaker's language. The thesis calls this self-production but notes its roughly controlled, potentially translational nature. It lists Chore Girl as CG/TFS Working Group (2011b), includes Harsini among the first 2017 fieldwork languages, and states that natural data were not compiled for Harsini. Thus CG[LakH] examples are elicitation data, not Belelli's separate 2014 corpus. The exact individual CG session date and complete retelling remain unverified/unlocated. Do not claim exact protocol identity or infer the missing speaker response.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 9. CG token and speaker-attribution audit — §314 — 2026-12-16
+
+Added the dedicated §314 token/speaker audit. The two explicit CG[LakH] tokens are (1007), locator 6, and (1017), locator 1. Source glosses distinguish the possessor clitic from the additive clitic: in (1017), `ow=š` is `3SG=ADD` and final `=ē` is `3SG:POS`. Neither token encodes a modal response. The thesis's general minimum-three-native-speaker methodology does not identify the consultant or session for either example and does not establish that they belong to the same retelling. Exact CG session date, full retelling and response-level modality remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
