@@ -5782,5 +5782,35 @@
       "no production data, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsHarsiniCGTokenSpeakerAttributionAuditQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_TokenSpeakerAttribution_Audit_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "two-CG-LakH-tokens-verified; item-locators-6-and-1-confirmed; ADD-vs-POS-gloss-distinguished; neither-token-modal; speaker-session-attribution-HOLD; full-retelling-HOLD; learner-release-HOLD",
+    "source": "Mohammadirad 2020 Chapter 1 §§1.5.1–1.5.2.1; Appendix 3 §8.3.1.7.2–.3, printed pp.384–385",
+    "examples": [
+      1007,
+      1017
+    ],
+    "itemMap": {
+      "1007": 6,
+      "1017": 1
+    },
+    "findings": [
+      "Only two explicit CG[LakH] tokens occur in the inspected Harsini Appendix 3 section: (1007) and (1017)",
+      "Example (1007), locator 6, is an adnominal possessor example and does not encode modality",
+      "Example (1017), locator 1, distinguishes ow=š glossed 3SG=ADD from final =ē glossed 3SG:POS",
+      "Neither published CG token supplies a permission, ability, obligation or modality-negation response",
+      "The thesis's general minimum-three-native-speaker interview methodology (rarely two) does not identify the consultant or session for either token, nor establish they belong to the same retelling",
+      "August 2017 is the general Harsini fieldwork period, not a verified date for an individual Chore Girl session",
+      "Complete retelling and item-level modality remain unverified; no absence of modal responses is inferred"
+    ],
+    "actions": [
+      "created dedicated token and speaker-attribution QA",
+      "updated response availability, protocol reconciliation, evidence provenance, archive and repository manifest",
+      "no learner assessment, source examples, glosses, live lesson index or production data changed",
+      "no merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
