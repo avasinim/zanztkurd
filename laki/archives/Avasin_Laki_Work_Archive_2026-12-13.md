@@ -3517,3 +3517,10 @@ However, EL is not explicitly expanded in the thesis abbreviation list (pp. XI�
 No student/teacher assessment wording or example transcription was changed. No live lesson index, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 307. Harsini EL numeric locators mapped to filling-the-gap items — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_FillingGap_ItemNumber_Crosswalk_QA_v1_0_2026-12-16.md` and updated the EL source-tag QA. The nine `EL[LakH]` examples carry numeric locators 64, 37, 78, 73, 68, 36, 75, 67 and 44. All nine map to the corresponding numbered speech situations in Appendix 2 §8.2.1, pp.332–341. Chapter 1 §1.5.2.2, pp.41–44, describes the 80-item filling-the-gap task and explicitly refers to database situation numbers. Thus exact task provenance is now PASS: all nine examples are outputs associated with filling-the-gap elicitation; the numerals are item IDs, not footnotes. EL itself remains formally unexpanded in the abbreviation list. Example (1013)/item 73 has a small source translation/context discrepancy (“Bring it” vs. “bring him”), retained without normalization. Learner release remains HOLD pending independent linguistic review, complete Laki teaching prose and piloting. No assessment text, live lesson index, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
