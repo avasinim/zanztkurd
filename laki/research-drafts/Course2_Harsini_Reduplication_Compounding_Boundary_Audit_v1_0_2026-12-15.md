@@ -95,7 +95,7 @@ Dependent compounds can take further derivational affixes, so a word may have bo
 2. Open-compound marker `=a) (§3.1.5.2) links a head noun to its modifier in an NP construction (e.g. `dit=a büčk-aɫ-a)); its triggering conditions are not fully clear. It is not the same as the internal lexical linker.
 3. Demonstrative particle `=a) (§3.1.6.2) is formally homophonous but has a different function.
 4. Distributive repeated-word `=a) (§4.2) is usually interpretable as a directional particle in repeated expressions such as `māɫa māɫ) and `yaka yak); do not automatically identify it with the NP compound marker.
-5. Coordination clitic `=ö) means ‘and’ and may join copulative compound members; in some cases the form with `=ö) alternates freely with simple juxtaposition (e.g. `damřü ~ damöřü)).
+5. Coordination clitic `=ö) means ‘and’ and may join copulative compound members; in some cases the form with `=ö) alternates freely with simple juxtaposition (e.g. `damřü ~ damöřü`.
 6. The element `bar) ‘in front of/towards’ in `(gwiɫ) baraftāw) ‘sunflower’ is a prepositional-origin element inside a small number of compounds, not the general compound linker.
 
 Belelli's source explicitly states that no verbal-origin members are attested among the copulative compounds in the available material. This restriction applies to that subclass; verbal-origin elements do occur in dependent determinative compounds.
