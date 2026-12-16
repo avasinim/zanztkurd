@@ -282,3 +282,9 @@ Added laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_SeparateCor
 Added laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusToken_CliticEvidence_MicroAudit_QA_v1_0_2026-12-16.md. The audit records seven-text Harsini locators and separates them from the DoBeS laki_conv_1 example. It preserves source transcriptions, glosses, locators and category distinctions for conjunction =ö and pronominal clitic reduction. Audio alignment remains unchecked; no source or learner content changed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 31. Belelli conjunction corpus-locator audit — §319 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusConjunctions_SourceLocator_Audit_QA_v1_0_2026-12-16.md`. Records examples (294), (295), (297), (300) as seven-text corpus examples and (296), (298), (299) as separate `laki_conv_1` DoBeS examples. Preserves source categories and forms; audio alignment and learner release remain HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
