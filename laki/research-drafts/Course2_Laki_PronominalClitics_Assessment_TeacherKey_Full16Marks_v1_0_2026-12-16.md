@@ -42,11 +42,11 @@ Source: Rasekh-Mahand (2024), printed p.243, example (30).
 
 Each answer receives 0, 1 or 2 marks. Award 2 only when both the contrast and the variety/source qualification are clear.
 
-### C1. A-past — source disagreement
+### C1. A-past — detailed description versus map inconsistency
 
-- **2 marks:** identifies Kakavandi/Kakevandi's attested A-past clitic pattern; explicitly identifies the Harsini source conflict (Mohammadirad 2020 Figure 17 p.162 vs Figure 24 p.184, alongside Rasekh-Mahand 2024's reading of Belelli); notes that Rasekh-Mahand reports no A-past clitic use in Češin; concludes that Harsini classification must remain unresolved until the discrepancy is checked.
-- **1 mark:** identifies that the Harsini sources disagree but omits one of the exact source positions, or gives the variety contrast without explaining why the conclusion remains unresolved.
-- **0 marks:** presents Harsini as unambiguously having or lacking A-past clitics without acknowledging the source conflict, generalizes Kakavandi to all Laki, or gives no source-based comparison.
+- **2 marks:** states that the best-supported detailed analysis is that Harsini does not use A-past clitics, citing Appendix 3 §8.3.1.7.2 p.384 and/or Chapter 5 §5.5.1 p.234 n.87; recognizes that Figure 24 p.184 agrees, while Figure 17 p.162 appears inconsistent; distinguishes this from obligatory A-past clitic indexing in Kakavandi/Kakevandi and the absence of A-past clitics in the Češin account.
+- **1 mark:** gives the correct Harsini conclusion but does not identify the Figure 17 inconsistency or omits the cross-variety contrast.
+- **0 marks:** treats Figure 17 alone as definitive, claims Harsini A-past clitic indexing is established, generalizes the Kakavandi pattern to all Laki, or gives no source-based comparison.
 
 ### C2. `ben` host
 
