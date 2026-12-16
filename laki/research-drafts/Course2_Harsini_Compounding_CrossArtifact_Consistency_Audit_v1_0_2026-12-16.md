@@ -20,24 +20,24 @@
 
 ## 3. Open discrepancy — `sarā`
 
-The lesson and glossary gloss `sarā` as ‘water source/source of water’; the compounding source-verification note gives ‘spring(head)’, while the determinative-compounds concordance describes it as ‘spring/headwater’. These glosses overlap but are not textually identical. This pass does **not** silently choose one or broaden the gloss. Keep the discrepancy flagged until the exact printed entry and page image are rechecked. The source's segmentation `sar + āw/āv → sarā` remains unchanged.
+The lesson and glossary gloss `sarā` as ‘water source/source of water’; the compounding source-verification note gives ‘spring(head)’, while the determinative-compounds concordance describes it as ‘spring/headwater’. These glosses overlap but are not textually identical. This pass does **not** silently choose one or broaden the gloss. Keep the discrepancy flagged until the correct printed lexical entry and page image are located. A direct inspection of printed p.452 (PDF page 473, zero-indexed screenshot page 472) shows the `x`-section entries, including `xwar` ‘sun’; it does not contain `sarā`. Therefore p.452 is not valid evidence for this lexical gloss. The segmentation `sar + āw/āv → sarā` is retained only as a previously recorded analysis, not independently confirmed by the inspected image.
 
 ## 4. Changes made
 
 1. V4.11 page-221 source note: `=ō` → `=ö`.
 2. Glossary V1.5 page-221 source note: `=ō` → `=ö`.
-3. No change to lexical rows, learner lesson index, or the `sarā` gloss pending source-image verification.
+3. No change to lexical rows, learner lesson index, or the `sarā` gloss. The inspected p.452 image rules out that page as the cited lexical evidence; the correct entry page remains to be located.
 
 ## 5. Limits and release decision
 
-- This is a document-to-document editorial audit, not a new linguistic field study or independent source-page-image verification.
+- This is a document-to-document editorial audit plus a targeted printed-page image check. The checked p.452 image does not show `sarā`; the correct lexical entry image has not yet been identified.
 - Evidence remains limited to Harsini of Harsin; do not generalize to all Laki varieties.
 - V4.11 remains Sorani teacher/research prose; glossary V1.5 remains a pre-draft index/checklist.
 - No independent Harsini speaker/teacher review, learner pilot or psychometric validation was performed.
 - WF01–WF12 assessment coverage gap remains open.
 - No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
 
-**Decision:** transcription consistency corrected; `sarā` gloss discrepancy remains open for page-image verification; publication HOLD remains.
+**Decision:** transcription consistency corrected; `sarā` gloss discrepancy remains open; the previously assumed p.452 is not its lexical entry page; publication HOLD remains.
 
 ## 6. Academic source
 
