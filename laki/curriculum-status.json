@@ -5510,7 +5510,7 @@
   "course2LakiPronominalCliticsHarsiniAPastSourceDisagreementQA": {
     "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_APast_SourceDisagreement_QA_v1_0_2026-12-16.md",
     "date": "2026-12-16",
-    "status": "source-disagreement-documented; assessment-corrected; linguistic-resolution-HOLD; learner-release-HOLD",
+    "status": "detailed-source-classification-supported; Figure17-map-inconsistency-flagged; independent-specialist-review-and-learner-release-HOLD",
     "issue": "Mohammadirad 2020 Figure 17 p.162 maps LakH as obligatory clitic A-past; Figure 24 p.184 places LakH with verbal-inflection A-past; Rasekh-Mahand 2024 pp.241-242 reads Belelli 2021 as not using Harsini clitics for A-past.",
     "actions": [
       "student C1 rewritten to assess source conflict",
@@ -5519,6 +5519,9 @@
       "example-selection QA updated",
       "teacher key given exact figure locators"
     ],
-    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
+    "resolution": "Mohammadirad 2020 Appendix 3 §8.3.1.7.2 p.384 explicitly states Harsini A-past clitic indexing is absent; §8.3.1.7.5 p.387 examples (1022)-(1023) show A on verbal affix and O on clitic; Figure24 p.184 and Chapter5 §5.5.1 p.234 n.87 agree; Rasekh-Mahand 2024 pp.241-242 agrees.",
+    "remainingIssue": "Figure17 p.162 appears inconsistent with the detailed Harsini section; cause not verified.",
+    "assessment": "C1 rewritten to assess best-supported classification and identify map inconsistency."
   }
 }
