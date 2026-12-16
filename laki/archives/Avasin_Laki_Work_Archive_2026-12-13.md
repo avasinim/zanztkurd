@@ -2170,3 +2170,18 @@ Changed artifacts:
 The student copy and teacher bank were read and checked for item coverage, extension options/key and scoring; neither required a content change. The existing page-image verification record for printed pp.213–225 is relied on; no new page-image review, corpus transcript retrieval, WAV listening, expert/speaker review, learner pilot or psychometric analysis was performed. V4.11 remains Sorani teacher/research prose, not learner-facing Laki. All evidence remains Harsini-of-Harsin only. No canonical lesson ID, lessons/index.json entry, production data, deployment or main change. Publication HOLD remains.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 233. Word-formation source citation span and provenance QA — 2026-12-15
+
+A citation-span mismatch was found between the V4.11 lesson's detailed source list and the full cross-artifact QA. The lesson identifies the open-compound marker section §3.1.5.2 on p.85 and the demonstrative-particle section §3.1.6.2 on pp.87–88. The QA had compressed the combined Chapter 3 cross-reference to pp.85–87. Corrected the QA and curriculum manifest to pp.85–88. This is a page-range correction only; the two homonymous `=a` forms remain functionally distinct.
+
+Provenance clarification: the teacher bank cites Fattah (2000) examples as reported by Belelli (2021:216). This is secondary attribution, not evidence that Fattah was independently consulted in this QA. The V4.11 lesson's primary bibliography correctly lists the directly consulted Belelli volume; the Fattah examples remain explicitly labelled secondary.
+
+Updated:
+- `laki/research-drafts/Course2_Harsini_WordFormation_Full_CrossArtifact_Consistency_QA_v1_0_2026-12-15.md` — citation span corrected and provenance note added; read-back SHA e4d252d2ae2865c20a396ddb3d55bb5998689a8d.
+- `laki/curriculum-status.json` — source span and editorial follow-up registered; final read-back SHA 5bdbfd38fe25551165ca7771d651d1eaf6fea1cf.
+
+No lesson examples, quiz questions, answer keys, scores, canonical lesson IDs or learner content changed. No new PDF page-image, corpus transcript, WAV, expert/speaker review or learner pilot was performed. `lessons/index.json`, production data and `main` remain untouched. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
