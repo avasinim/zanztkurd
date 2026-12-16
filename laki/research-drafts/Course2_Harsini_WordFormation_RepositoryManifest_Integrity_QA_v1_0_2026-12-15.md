@@ -232,3 +232,10 @@ Refined the §309 QA to distinguish the complete TFS item 6 (a potential permiss
 Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_Modality_IndependentGrammarInventory_QA_v1_0_2026-12-16.md`. Belelli (2021) §3.13.13, printed pp.191–193, examples (390)–(403), independently documents obligation/necessity, possibility, capability, volition and letting/permission constructions in Harsini, including negative capability examples (394) and (396). This establishes variety-level modal resources relevant to Chore Girl's semantic domains, but none of the examples is attributed to Chore Girl. Do not infer the elicited consultant's exact forms from this independent grammar inventory. Full Chore Girl response attribution and learner release remain HOLD.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 23. Harsini Chore Girl response-record retrieval boundary QA — §311 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ResponseRecord_Availability_QA_v1_0_2026-12-16.md`. The published thesis describes Harsini picture-story elicitation including Chore Girl and August 2017 fieldwork, but its inspected Harsini appendix contains only two CG-tagged examples, not the complete retelling. Mohammadirad says natural data were not compiled for Harsini. The separate public Belelli corpus comprises seven texts recorded in 2014. Therefore the full 2017 Chore Girl response is not located in the publicly inspected materials, but its existence in private or other archives is unknown. Further modal analysis requires authorized access to the original recording/transcript/notebook/item-response sheet. Do not infer absence of modal responses.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
