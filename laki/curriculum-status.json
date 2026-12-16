@@ -5257,5 +5257,19 @@
     ],
     "relatedSourceAccess": "Belelli 2024 Laki nominal morphology comparative article identified; abstract only inspected; full article access restricted; no claims from it imported.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiNominalMorphology2024ComparativeSourceAccessQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_NominalMorphology_2024_ComparativeSource_AccessAndEvidenceGate_QA_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "bibliographic-and-abstract-scope-verified; full-text-not-inspected; no-paradigms-extracted; learner-release-HOLD",
+    "source": "Sara Belelli, Laki Nominal Morphology in Historical and Comparative Perspective, Studia Iranica 53(1), 2024, pp.7-37, DOI 10.2143/SI.53.1.3295459",
+    "findings": "Publisher metadata and abstract verified. Full text not retrieved. Academia page includes unrelated aggregated abstracts; Češin Laki paragraph and other snippets must not be attributed to Belelli's article.",
+    "controls": [
+      "Retain Belelli 2021 noun morphology as Harsini of Harsin only",
+      "Do not infer universal Laki rules from abstract",
+      "Do not use unrelated Academia page snippets as article evidence",
+      "Require page-level variety attribution, segmentation, glosses, comparative explanation and uncertainty before teaching adaptation"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
