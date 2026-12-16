@@ -2673,3 +2673,18 @@ Added teacher-only section 11 to `Harsini_Word_Formation_Assessment_Bank_v1_0_20
 No question, option, answer key or student-copy text was changed. No learner release, `lessons/index.json` change, production-data change, deployment, merge or `main` change. No independent Laki expert review, learner pilot or psychometric validation. Harsini of Harsin only. Publication HOLD remains.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 265. Assessment answer-position rebalancing and parity verification — 2026-12-16
+
+Reordered the A–D options in both teacher and student copies for all 14 multiple-choice items (Q1–Q8 and Q13–Q18). The option wording and keyed linguistic content were preserved; only option positions/labels changed. The new correct-answer key is Q1 C, Q2 D, Q3 A, Q4 B, Q5 C, Q6 D, Q7 A, Q8 B, Q13 C, Q14 D, Q15 A, Q16 B, Q17 C, Q18 D.
+
+**New answer-position distribution:** A=3, B=3, C=4, D=4 (14 items). All four positions are represented, with no position dominant. Teacher bank answer labels and the compact Q13–Q18 key were updated; the teacher distractor-analysis table was remapped to the new labels and section 11.5 records the old-to-new mapping.
+
+**Read-back verification:** all 14 questions have exact A–D option-text parity between teacher and student copies. Each teacher answer label resolves to an existing option. The Q13–Q18 compact key matches the answer label in each teacher question. lessons/index.json remains unchanged (SHA 31fbda7326cc32b66b021430cb92ea00e75ae9ec). Student copy has no answer key exposed.
+
+QA artifact Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md and curriculum manifest were updated. The answer-position repair does not resolve all design risks: Q16 and Q18 keyed options remain longer/more detailed; Q15 specificity and some remote distractors remain concerns. No psychometric or learner pilot has been conducted.
+
+No question stem, option wording, keyed linguistic content, lesson ID, learner release, production data, deployment, merge or main change. PR #144 remains Draft/open/unmerged. Harsin-only evidence; no generalization to all Laki. Publication HOLD remains.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
