@@ -60,3 +60,42 @@ Mohammadirad, Masoud. 2020. *Pronominal clitics in Western Iranian languages: De
 Belelli, Sara. 2021. *The Laki variety of Harsin: Grammar, texts, lexicon*. §3.6, p.118, example (210); §3.11.2, p.138, example (259), both with text locator [1:68]. https://doi.org/10.20378/irb-51703
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 7. Example-by-example crosswalk — §305 — 2026-12-16
+
+A complete scan of the Harsini appendix subsection (§8.3.1.7, pp.384–387) distinguishes **two actual CG-tagged examples** from three examples that have explicit Belelli citations. Do not group these five examples under one provenance label.
+
+| Mohammadirad (2020) item | Source tag/citation in thesis | Belelli 2021 comparison | Provenance decision |
+|---|---|---|---|
+| (1007), `dūs-al=ī hāt-in`, p.384 | `CG[LakH]` | No exact matching token located in the searchable seven-text corpus/book text. | Chore girl picture-story elicitation; no published-token match established. |
+| (1012), `deŋ=yān-e ma-ka-n`, p.384–385 | Explicit `(Belelli 2016:225)`; **not** tagged CG | Text 1, item [1:63], chapter 6 glossed text, printed p.354: `daŋ=yān=a ma-ka-n`, “They invite them.” | Published-source attribution is explicit in the thesis; a corresponding utterance occurs in Belelli’s 2021 text corpus. Preserve the source’s transcription differences (`deŋ` vs `daŋ`; `-e` vs `=a`) rather than silently harmonizing them. |
+| (1016), `kam-ī xamīr-a bin=ī-a ma-sīn-ī`, p.385 | Explicit `(Belelli 2016:225)`; **not** tagged CG | Example (210), §3.6, p.118, and repeated as (259), §3.11.2, p.138; Text 1 [1:68]. | Explicit published-source attribution; same lexical/utterance material independently present in the 2021 book. Retain transcription/segmentation differences as printed. |
+| (1017), `ya Marī-a ow=š dā-a-s=ē`, p.385 | `CG[LakH]` | No exact matching token located in the searchable seven-text corpus/book text. | Chore girl picture-story elicitation; no published-token match established. |
+| (1020), `ni-ma-zān-im ča bin=ī hāt`, p.386 | Explicit `(Belelli 2016:186)`; **not** tagged CG | Text 4, item [4:124], chapter 6 glossed text, printed p.294: `nimazānim ča binī hāt`, “I don’t know what happened to her (or) when she came back here.” | Explicit published-source attribution; corresponding utterance is present in Belelli’s 2021 text corpus. Preserve source-specific spacing and segmentation. |
+
+### 7.1 What this crosswalk establishes
+
+1. In the complete inspected Harsini Appendix 3 subsection, the actual `CG[LakH]` tags occur on (1007) and (1017). They are picture-story elicitation examples under the code defined in Chapter 1 Table 3.
+2. Examples (1012), (1016) and (1020) are not CG-tagged. The thesis explicitly cites Belelli (2016:225, 225, 186), respectively.
+3. Belelli’s 2021 revised book supplies corresponding text-corpus evidence for the three explicitly cited examples: [1:63], [1:68], and [4:124]. These are cross-source correspondences, not grounds for rewriting the original 2020 transcription.
+4. No exact token match was located for the two CG-tagged examples (1007) and (1017) in the searchable 2021 book/corpus text. This negative search result is limited to the accessible searchable text; it is not proof that no related token exists anywhere in Belelli’s 2016 dissertation or source materials.
+5. The 2021 book is a revised and updated version of Belelli’s dissertation defended in 2016. The bibliographic identity of the dissertation/book is verified, but a page-number equivalence between the 2016 dissertation pages cited by Mohammadirad and the 2021 book pages must not be assumed.
+
+### 7.2 QA decision
+
+**PASS — source-tag inventory:** the two CG-tagged examples are isolated correctly: (1007) and (1017).
+
+**PASS — explicit published-source links:** (1012), (1016) and (1020) are directly attributed by Mohammadirad to Belelli (2016), and corresponding material is located in Belelli’s 2021 book/corpus at [1:63], [1:68] and [4:124].
+
+**PARTIAL PASS — CG-to-Belelli crosswalk:** no exact 2021 corpus match located for (1007) or (1017); no claim of nonexistence or of a matching 2016 page is made.
+
+**HOLD — final provenance of CG items and learner release:** retain the elicitation provenance; do not relabel either as a Belelli corpus token without direct evidence. Independent variety-specific review, full learner-facing Laki prose and piloting remain required.
+
+### 7.3 Source locators
+
+- Mohammadirad (2020), Appendix 3 §8.3.1.7.2–.3, pp.384–386, examples (1007), (1012), (1016), (1017), (1020).
+- Belelli (2021), Chapter 6, Text 1 [1:63], printed p.354; Text 1 [1:68], §3.6 example (210) p.118 and §3.11.2 example (259) p.138; Chapter 6, Text 4 [4:124], printed p.294.
+- Belelli (2021), acknowledgements, p.ii (PDF front matter): revised and updated version of the 2016 doctoral dissertation.
+
+No student/teacher assessment wording, original source transcription, gloss, translation or example number was changed.
