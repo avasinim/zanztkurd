@@ -3609,3 +3609,10 @@ Created laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusToken_Clitic
 Created `laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusConjunctions_SourceLocator_Audit_QA_v1_0_2026-12-16.md`. Audited Belelli (2021) §3.12, printed pp.143–144, examples (294)–(300). The numeric locators (294), (295), (297), (300) identify Texts 7, 7, 1 and 5 in the seven-text corpus; examples (296), (298), (299) explicitly belong to the separate DoBeS conversation `laki_conv_1`. Kept clitic conjunction `=ö`, additive `=īš`, paired forms `(h)am …(=ö) (h)am`, `či …(=ö) či`, `na …(=ö) na`, and disjunctive `yā …(=ö) yā` distinct. Audio alignment, cross-variety generalization and learner release remain HOLD. No learner content, main branch, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 320. Belelli Harsini 3SG bound-pronoun allomorphy audit — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_Harsini_3SG_BoundPronoun_Allomorphy_Audit_QA_v1_0_2026-12-16.md`. Audited Belelli (2021) §3.3.2, printed pp.97–98: after consonants the 3SG bound pronoun has attested `=ī` and `=e` variants; after /ā/ it is normally `=y`; after /a/ `=e` supersedes the final vowel; after other vowels `=e` is not reported to change. Preserved examples (107)–(110) and locators [6:72], [2:102], [1:79], [2:45]. Explicitly separated BP from clitic copula `=as`, directional/indicative `=a`, and additive `=īš`. The proposed gender explanation for post-consonantal variants remains unresolved. Audio alignment, cross-variety generalization and learner release remain HOLD. No learner content, production data, main branch, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
