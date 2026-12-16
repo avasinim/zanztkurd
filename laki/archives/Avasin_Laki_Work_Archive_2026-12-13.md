@@ -1807,3 +1807,17 @@ The existing source audit received the required Avasin credit and is registered 
 **Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; Chapter 3, §3.3, pp.93–102; official repository record https://unora.unior.it/handle/11574/204065.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 208. Preservation, registration and evidence-limit review — Harsini non-finite verbal forms — 2026-12-15
+
+Reviewed the existing source audit `laki/research-drafts/Course2_Harsini_NonFiniteVerbalForms_SourceAudit_2026-12-13.md` and its 12-item teacher assessment blueprint `laki/research-drafts/Course2_Harsini_NonFiniteVerbalForms_Assessment_Blueprint_v1_0_2026-12-15.md`. The source audit covers Belelli (2021), §3.13.9, printed pp.176–177, with the two-stem framework in §3.13, p.144.
+
+The review preserves the distinction between the Infinitive and Past Participle, both based on the Past stem. The Infinitive is formed with `-(i)n`, whose vowel is realized after consonant-final Past stems rather than being mechanically pronounced after every stem. It behaves as a verbal noun, can take nominal suffixes and possessive bound pronouns, occupy nominal argument positions, and occur with complements. Its reported use as the main verb of purpose adverbial clauses remains qualified as an observation that it “seems” to occur.
+
+The Past Participle is normally adjectival but may function as a noun and can take complements. Its suffix distribution (`-ī/-e` after consonant-final stems, `-ā` after /y/-final stems, and zero after vowel-final stems) is explicitly attributed to Fattah (2000:385ff.) as cited by Belelli, not presented as a fully independently established Harsini paradigm. The source's warning that Past Participles are infrequent is retained. The Present-Gerund-like use in example (355) remains an exceptional, rare occurrence, not a general rule. Example (354) remains attributed to Fattah (2000:513), not newly audio-verified.
+
+The source audit received the required Avasin credit and is registered in `laki/curriculum-status.json` as `course2HarsiniNonFiniteVerbalFormsSourceAudit`. The related 12-item blueprint remains teacher-only. The separate Bamberg corpus transcription PDF and WAV files were not independently inspected/listened to in this audit. No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; §3.13.9, pp.176–177; official book record https://unora.unior.it/handle/11574/204065.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
