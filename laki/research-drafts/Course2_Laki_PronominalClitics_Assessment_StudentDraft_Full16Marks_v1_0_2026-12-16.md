@@ -82,8 +82,8 @@ Use the evidence cards and answer each prompt in 2–4 sentences. Each prompt is
 
 ### Evidence card 3 — Clitics with verbal affixes
 
-- In Kakavandi/Kakevandi, Mohammadirad reports sequences in which a verbal person affix is followed by a clitic.
-- The grammatical roles indexed by the verbal affix and the clitic differ across present and past examples.
+- In Kakavandi/Kakevandi present-tense examples, a verbal person affix may be followed by a clitic indexing O or 3SG:R.
+- In the described past-transitive pattern, the verbal affix indexes O (or, in the stated 3SG A-past context, R), while the clitic indexes A-past.
 
 **C3.** Why is it unsafe to infer the grammatical function of a marker from the sequence order alone? Include the importance of tense/context in your answer.
 
