@@ -2500,3 +2500,14 @@ New QA artifact: `laki/research-drafts/Course2_Harsini_Diminutive_Hypocoristic_L
 Limitations: accessible full-text rendering used; no fresh PDF page-image inspection, corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 253. Additional derivational suffixes on Belelli p.217 — 2026-12-16
+
+Audited the continuation of Chapter 4 §4.1 on printed p.217 against V4.11 and glossary V1.5. The four additional suffix entries are `-ānī` (noun from noun; `lifānī` ‘twin’), `-(y)atī` (a small number of nouns; `āzīyatī` ‘mourning’), `-āna` (nouns and adjective-adverbs; `čaqāna` ‘finger snapping’, and the first element of `šabānaruz`), and `-akī` (adjectives or adverbs; `šöwakī` ‘at night’). Both documents preserve the examples, output categories and the source's qualifications. The following occasional-borrowing paragraph separately lists `-ā` (adjective), `-īya` (Arabic-origin noun) and `-an` (Arabic-origin adverb), described as unproductive in Harsini. This qualification is not generalized to all preceding suffixes.
+
+The bounded source-text/document concordance passed; no V4.11 or glossary content change was necessary. The earlier low-frequency-suffix QA contained malformed inline-code delimiters around several suffix labels; these were corrected as a presentation-only repair. New QA artifact: `laki/research-drafts/Course2_Harsini_Section4_1_AdditionalSuffixes_p217_SourceLesson_Glossary_Concordance_QA_v1_0_2026-12-16.md`, registered in `laki/curriculum-status.json`.
+
+Limitations: accessible full-text rendering used, no fresh printed PDF page-image inspection; no corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
