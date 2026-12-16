@@ -2185,3 +2185,28 @@ Updated:
 No lesson examples, quiz questions, answer keys, scores, canonical lesson IDs or learner content changed. No new PDF page-image, corpus transcript, WAV, expert/speaker review or learner pilot was performed. `lessons/index.json`, production data and `main` remain untouched. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 234. Derivation morpheme-entry concordance QA — 2026-12-15
+
+Compared the V4.11 lesson, consolidated glossary V1.5, derivation inventory cross-audit, productivity/morpheme-segmentation audit and Q13–Q18 assessment alignment. One concrete coverage mismatch was found: the lesson and source audit distinguish three functions of derivational -ī, while the glossary's short entry recorded nominal formation only.
+
+Corrected glossary V1.5's -ī row to index:
+- abstract/concrete nouns from nouns and adjectives;
+- activity nouns after occupational nouns;
+- relational/ethnic adjectives.
+
+The strong productivity statement is explicitly restricted to relational-adjective use; it is not generalized to every function of -ī. The updated row indexes the lesson examples dözī, ʕarusī, xwašī, dirīžī, xubī, kwilfatī, döwɫamanī, harsīnī and mašey. Parenthetical source forms xu(b) and maša(d) remain preserved; tawānāy is separately flagged as a printed form not to normalize or resegment as assumed -āy.
+
+No new morpheme, allomorph, productivity claim or lexical item was introduced. Other high-risk distinctions remain intact: -ī vs -ī(n)/-īn vs -in; word-final -a vs internal -a- vs clitic =a; derivational suffixes vs complete compound lexemes; lexical prefixes vs verbal inflectional prefixes; primary Belelli examples vs secondary Fattah citations.
+
+New artifact:
+- laki/research-drafts/Course2_Harsini_Derivation_Morpheme_Entry_Concordance_QA_v1_0_2026-12-15.md — read-back SHA b1237c08b3ea1293d394d55021c728e5d705d9a5.
+
+Updated:
+- laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md — -ī row expanded; exact parenthetical xu(b) restored and verified; final read-back SHA 56da3bbf7ea26844e9508b933cfcc244eaa9afb8.
+- laki/curriculum-status.json — QA registered; valid JSON; final read-back SHA de6bb82695aaf3f030b263c00bbb8d753f6423ad.
+
+No new printed-page image, corpus transcript, WAV, qualified Harsini review or learner pilot was performed. The glossary remains a pre-draft index, not an independent evidence authority. V4.11 remains Sorani teacher/research prose. Evidence is Harsini-of-Harsin only. No canonical lesson ID, lessons/index.json entry, production data, deployment or main change. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
