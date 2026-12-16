@@ -99,3 +99,10 @@ The formal expansion of the abbreviation EL itself remains unverified because it
 ## 11. CG Chore Girl storyboard locator resolution — §308 — 2026-12-16
 
 The two CG[LakH] examples map directly to the official TFS Working Group (2011) Chore Girl storyboard: (1007) `dūs-al=ī hāt-in`, “Her friends came over,” carries locator 6 and matches story-text item 6 (“At 2pm her friends come over again and ask if she can come out to play”); (1017) `ya Marī-a ow=š dā-a-s=ē`, “This is Mary, and that is her mother,” carries locator 1 and matches item 1 (“This is Mary and her mother”). The storyboard has 19 numbered story-text items and instructs the fieldworker to have the speaker recount the whole story. Thus the numeric suffixes are storyboard item locators, not footnotes. The correspondence is event/referent-level, not a word-for-word translation. Dedicated CG locator crosswalk created; no assessment or live lesson content changed.
+
+
+## 12. Chore Girl semantic target is not token-level modality evidence — §309 — 2026-12-16
+
+The TFS Chore Girl storyboard targets permission, ability, obligation and modality/negation interactions at the level of the elicitation design. The two Harsini examples tagged CG[LakH] in Mohammadirad (2020), (1007) and (1017), are selected in the thesis's clitic analysis and do not themselves instantiate modal expressions. Example (1007) is a friends-arrival clause used for possessor indexing; example (1017) is an identification/possessive clause used for clitic placement. In (1017), `ow=š` is glossed `3SG=ADD`, while the final `=ē` is `3SG:POS`; only the latter is the possessor marker. This distinction prevents a task-level modality target from being misreported as token-level modal evidence. It does not imply that the full Harsini story contains no modal forms. Harsini modality conclusions remain HOLD pending a dedicated response-level audit.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
