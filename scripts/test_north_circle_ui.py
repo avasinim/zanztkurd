@@ -132,15 +132,28 @@ class NorthCircleBrowserTests(unittest.TestCase):
         self.assertTrue(page.url.endswith("/laki.html"))
         self.assertTrue(page.get_by_role("heading", name="ڕێڕەوی ئەکادێمیکی زمانی لەکی").is_visible())
 
-    def test_laki_course_entries_open_their_overviews(self):
+    def test_laki_course_entries_open_their_public_preview_pages(self):
         page = self.page
         page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
-        page.locator('a[href="#course1-details"]').click()
-        self.assertTrue(page.locator("#course1-details").is_visible())
-        self.assertIn("دۆخی کۆرسی ١", page.locator("#course1-details").inner_text())
-        page.locator('a[href="#course2-details"]').click()
-        self.assertTrue(page.locator("#course2-details").is_visible())
-        self.assertIn("ڕێزمان و مۆرفۆلۆژیی لەکی", page.locator("#course2-details").inner_text())
+        page.locator('a[href="laki-course-1.html"]').click()
+        self.assertTrue(page.url.endswith("/laki-course-1.html"))
+        self.assertTrue(page.get_by_role("heading", name="ڕێنووسی سەرەتاییی لەکی").is_visible())
+        self.assertIn("هێشتا بڵاونەکراوەتەوە", page.locator("main").inner_text())
+        page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
+        page.locator('a[href="laki-course-2.html"]').click()
+        self.assertTrue(page.url.endswith("/laki-course-2.html"))
+        self.assertTrue(page.get_by_role("heading", name="ڕێزمان و مۆرفۆلۆژیی لەکی").is_visible())
+        self.assertIn("٢٤ بابەتی پێشنیارکراو", page.locator("main").inner_text())
+
+    def test_laki_course_preview_pages_mobile_layout(self):
+        page = self.page
+        page.set_viewport_size({"width": 390, "height": 844})
+        for path in ("laki-course-1.html", "laki-course-2.html"):
+            page.goto(f"{BASE_URL}/{path}", wait_until="domcontentloaded")
+            sizes = page.evaluate(
+                "() => ({width: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth})"
+            )
+            self.assertLessEqual(sizes["scroll"], sizes["width"] + 1, f"{path} mobile overflow: {sizes}")
 
     def test_laki_landing_page_responsive_layout(self):
         page = self.page
