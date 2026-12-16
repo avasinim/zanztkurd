@@ -17,7 +17,7 @@ The glossary V1.5's core table already covered direct repetition, echoic forms, 
 | Source pattern | Attested forms/examples | Lesson treatment and evidence boundary |
 |---|---|---|
 | Direct juxtaposition | `tön → töntön` ‘very quickly’; `zü/zī → zīzī` ‘very early’. | Correctly presented as direct repetition. These meanings are not generalized to all repeated forms. |
-| Echoic/ononatopoeic repetition | `taktak` ‘knock’; `čiřčiř` ‘drip’; `wāpwāp` ‘bow-wow’; `qwitqwit` ‘cluck-a-luck’; `myowmyow` ‘meow-meow’. | Correctly distinguished from other patterns. The source's strong productivity statement is limited to echoic reduplication. |
+| Echoic/onomatopoeic repetition | `taktak` ‘knock’; `čiřčiř` ‘drip’; `wāpwāp` ‘bow-wow’; `qwitqwit` ‘cluck-a-luck’; `myowmyow` ‘meow-meow’. | Correctly distinguished from other patterns. The source's strong productivity statement is limited to echoic reduplication. |
 | Linking material | `kiz → kizakiz` with `-a-`; `qwit → qwitöqāt` with conjunction `=ö`. | Correctly distinguishes the internal linking vowel from the conjoining clitic. Do not treat `qwitqwit` and `qwitöqāt` as the same form. |
 | Uncertain linker | `dūr → düredür`; medial `-e-`. | Correctly retains the two source alternatives: Persian-like ezāfe `=e` or occasional variant of `-a-`, possibly phonologically conditioned. No productive `-e-` rule is inferred. |
 | Broken plural as second member | `řasm → řasmřosüm` ‘customs and traditions’. | Correctly identifies the second term as the Arabic broken plural of the base. |
