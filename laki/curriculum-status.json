@@ -4320,5 +4320,26 @@
     ],
     "limits": "No new page-image/corpus/WAV verification, qualified speaker review or learner pilot; no lessons/index.json or production data change; assessment remains internal draft; newer 12-item/24-point blueprint is separate.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniDerivationInventoryLessonGlossaryCrossAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Derivation_Inventory_Lesson_Glossary_CrossAudit_v1_0_2026-12-15.md",
+    "status": "editorial-source-boundary-QA; teacher-research-draft; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §4.1, pp.213–218; cross-reference §§4.3.2 and 3.1",
+    "compared": [
+      "laki/research-drafts/Course2_Harsini_Derivation_Productivity_MorphemeSegmentation_Audit_v1_0_2026-12-15.md",
+      "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
+      "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md"
+    ],
+    "correction": "Lesson note now explicitly preserves Belelli's use of the term suffix for ham- within the prefix discussion; no silent normalization.",
+    "keyBoundaries": [
+      "affix existence vs productivity",
+      "direct Harsini forms vs secondary Fattah citations",
+      "derivational suffix vs whole compound",
+      "printed form vs inferred segmentation",
+      "lexical prefixes vs verbal inflectional prefixes"
+    ],
+    "limits": "No new source-page image/corpus/WAV verification, independent speaker review or learner pilot; no lessons/index.json or production-data change.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
