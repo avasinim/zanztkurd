@@ -164,3 +164,9 @@ Added laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_SeparateCor
 The §318 micro-audit distinguishes seven-text corpus locators from the separate DoBeS laki_conv_1 locator. It classifies =ö as conjunction, =īš as additive, and BP pronominal clitics/person markers separately from direct marker/copula forms. Source forms and optional /i/ notation are preserved. No audio alignment was performed; do not infer cross-variety distribution or CG modality answers.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 21. Belelli §3.12 conjunction inventory and locator split — §319 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusConjunctions_SourceLocator_Audit_QA_v1_0_2026-12-16.md`. It records the seven-text locators [7:12], [7:10], [1:89], [5:29] separately from the DoBeS `laki_conv_1` locators for (296), (298), (299). Keep clitic conjunction =ö, additive =īš, paired conjunction patterns and disjunction yā distinct. No cross-variety generalization or CG response inference is permitted.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
