@@ -4807,13 +4807,14 @@
     "artifact": "laki/research-drafts/Course2_Harsini_Compounding_CrossArtifact_Consistency_Audit_v1_0_2026-12-16.md",
     "status": "bounded editorial consistency pass; teacher/research only; Harsin-only; publication HOLD",
     "scope": "Cross-artifact comparison of V4.11 lesson, glossary V1.5, compounding source-verification note, and copulative/determinative compounding QA.",
-    "findings": "Corrected stale =ō to =ö in the page-221 source notes in lesson and glossary. The =ö copulative clitic, internal -a-, suffix -a, and distinct =a markers remain differentiated. bar in (gwiɫ) baraftāw remains prepositional-origin. sarā gloss mismatch (water source vs spring/headwater) remains open pending printed-page image verification.",
+    "findings": "Corrected stale =ō to =ö in the page-221 source notes in lesson and glossary. The =ö copulative clitic, internal -a-, suffix -a, and distinct =a markers remain differentiated. bar in (gwiɫ) baraftāw remains prepositional-origin. sarā gloss mismatch (water source vs spring/headwater) remains open pending printed-page image verification. A targeted image check of printed p.452 (PDF screenshot page 472) shows the x-section, including xwar ‘sun’, not sarā; p.452 is not the lexical evidence page. The correct sarā entry page remains to be located.",
     "limits": [
       "Document-to-document audit only; no new printed source page-image verification or corpus WAV/transcription review",
       "No independent Harsini speaker/teacher review, learner pilot or psychometric validation",
       "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist",
       "WF01-WF12 assessment coverage gap remains open",
-      "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
+      "No learner release, lessons/index.json change, production-data change, deployment, merge or main change",
+      "The inspected printed p.452 image rules out that page as the sarā lexical entry; exact entry page still unlocated."
     ]
   }
 }
