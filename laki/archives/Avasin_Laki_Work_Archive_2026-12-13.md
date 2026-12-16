@@ -2050,6 +2050,6 @@ Updated artifacts:
 - `laki/research-drafts/Course2_Harsini_WordFormation_ThreeProcess_Consistency_QA_v1_0_2026-12-15.md`
 - `laki/curriculum-status.json`
 
-No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main), production data, merge or deployment. No new corpus WAV or page-image verification in this pass; publication remains HOLD.
+No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment. No new corpus WAV or page-image verification in this pass; publication remains HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
