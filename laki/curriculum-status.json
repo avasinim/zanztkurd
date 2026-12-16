@@ -4438,5 +4438,19 @@
     "boundary": "Keep -in examples bānin and čirkin separate; keep subsequent concrete-noun -a in čuwīna/nameyna separate.",
     "limits": "No new PDF image, corpus transcript, WAV, speaker/expert review, learner pilot or psychometric validation; Harsini-of-Harsin only; no lesson registration or production change.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniDiminutiveAffectionateSuffixLexicalizationConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Diminutive_Affectionate_Suffixes_Lexicalization_Concordance_QA_v1_0_2026-12-15.md",
+    "status": "pass-document-level-concordance; teacher-research-only; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §4.1, pp.213–218; existing page-specific source audit",
+    "compared": [
+      "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Productivity_MorphemeSegmentation_Audit_v1_0_2026-12-15.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Inventory_Lesson_Glossary_CrossAudit_v1_0_2026-12-15.md"
+    ],
+    "finding": "Lesson and glossary align on the listed suffix inventory, six directly illustrated forms, nine lexicalized concrete forms, and the pāča ‘valley’ exception. No edits required.",
+    "limits": "No new PDF page-image inspection, corpus transcript, WAV, speaker/expert review, learner pilot or psychometric validation; Harsini-of-Harsin only; V4.11 remains Sorani teacher/research prose.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
