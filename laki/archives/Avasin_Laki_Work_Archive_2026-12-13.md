@@ -2487,3 +2487,16 @@ The initial §250 archive entry is retained as audit history; this §251 addendu
 Limitations: document/source-text check only; no new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose, not learner-facing Laki lesson text; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 252. Diminutive, hypocoristic and lexicalized-form source/lesson concordance — 2026-12-15
+
+Audited Belelli (2021), Chapter 4 §4.1, printed pp.215–216, against the V4.11 lesson and glossary V1.5. The p.215 inventory lists `-aɫa`, `-üla`, `-ik/-ka`, `-ak`, `-ča`, `-čik/-čka`, `-jik`; source examples are `büčik → büčkaɫa`, `mama(d) → mamüla`, `sar → sarik/sarka`, `pā → pāčik/pāčka`, `pā → pāča` (‘valley’), and `qālī → qālīča`. The source also lists nine concrete lexicalized forms (`činjik`, `malüčik`, `tütik`, `mārmülik`, `xirtīnik`, `tatik`, `qomqomak`, `žīržīrnak`, `mamak`) and cautions that many bases may not occur independently and the resulting forms may have little diminutive connotation.
+
+V4.11 and glossary V1.5 preserve the seven suffix groups, all six explicit source examples and all nine lexicalized forms. No missing form or bounded source/lesson mismatch was identified. The p.216 warning that many *other* derivational suffixes are scarcely productive or occasional borrowings is kept distinct from the p.215 diminutive/hypocoristic inventory; do not generalize it to every suffix in that inventory. No lesson or glossary changes were warranted.
+
+New QA artifact: `laki/research-drafts/Course2_Harsini_Diminutive_Hypocoristic_Lexicalization_SourceLesson_Concordance_QA_v1_0_2026-12-15.md`; registered in `laki/curriculum-status.json`.
+
+Limitations: accessible full-text rendering used; no fresh PDF page-image inspection, corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
