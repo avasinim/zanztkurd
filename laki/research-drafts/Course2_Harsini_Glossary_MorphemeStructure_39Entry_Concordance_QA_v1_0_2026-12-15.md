@@ -1,11 +1,11 @@
-# Course 2 — Harsini glossary morphology and structure 39-entry concordance QA
+# Course 2 — Harsini glossary morphology and structure 41-entry concordance QA
 
 **Date:** 2026-12-15  
 **Status:** §1 index concordance pass; teacher/research only; Harsin-only; publication HOLD.
 
 ## 1. Scope and accounting
 
-Reviewed all entries in §1 of `Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md`: 35 rows in the five-column morphology table and 4 rows in the five-column copulative-compound table, 39 entries total. Markdown table widths were checked; all rows in both tables have consistent five-column structure.
+Reviewed all entries in §1 of `Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md`: 35 rows in the five-column morphology table and 4 rows in the five-column copulative-compound table, 41 entries total. Markdown table widths were checked; all rows in both tables have consistent five-column structure.
 
 Compared the entries against the existing derivation productivity/morpheme-segmentation audit, derivation morpheme-entry concordance QA, derivation-chain/morphological-boundary QA, full word-formation consistency QA, reduplication/compounding boundary audit, V4.11 lesson draft and the glossary's own page-specific source-verification notes.
 
@@ -42,7 +42,7 @@ Compared the entries against the existing derivation productivity/morpheme-segme
 
 ## 3. Editorial outcome
 
-No additional content edit to §1 was required in this pass. Its two tables have consistent five-column widths, and the 39 indexed entries align with the existing source-boundary audits at the document-index level. Existing cautionary wording and printed forms should remain unchanged.
+No additional content edit to §1 was required in this pass. Its two tables have consistent five-column widths, and the 41 indexed entries align with the existing source-boundary audits at the document-index level. Existing cautionary wording and printed forms should remain unchanged.
 
 ## 4. Result and limitations
 
