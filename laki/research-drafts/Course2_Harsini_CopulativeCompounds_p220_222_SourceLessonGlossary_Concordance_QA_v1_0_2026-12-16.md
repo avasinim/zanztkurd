@@ -10,8 +10,8 @@
 
 The source/lesson/glossary concordance is **PASS after two bounded editorial clarifications**.
 
-1. V4.11 already contained the source's noun+noun and adjective+adjective examples, the clitic conjunction `=ö), the optional alternation `damřü ~ damöřü), the uncertain `daspā) gloss, and the special `(gwiɫ) baraftāw` form. Its definition, however, only said that two elements of the same class occur together. That omitted the key diagnostic in Belelli: both members are semantic heads, often synonymous or complementary, and the whole tends to express unity or totality. V4.11 now states this explicitly and contrasts it with head–qualifier relations in determinative compounds.
-2. The glossary already recorded `(gwiɫ) baraftāw) under a mixed “copulative/prepositional-origin” label. The source presents it at the end of §4.3.1, but explicitly describes `bar` as a prepositional-origin element. The glossary row now states its section placement and its special prepositional character without equating it with `=ö` or a general compound linker.
+1. V4.11 already contained the source's noun+noun and adjective+adjective examples, the clitic conjunction `=ö`, the optional alternation `damřü ~ damöřü`,  the uncertain `daspā` gloss, and the special `(gwiɫ) baraftāw` form. Its definition, however, only said that two elements of the same class occur together. That omitted the key diagnostic in Belelli: both members are semantic heads, often synonymous or complementary, and the whole tends to express unity or totality. V4.11 now states this explicitly and contrasts it with head–qualifier relations in determinative compounds.
+2. The glossary already recorded `(gwiɫ) baraftāw` under a mixed “copulative/prepositional-origin” label. The source presents it at the end of §4.3.1, but explicitly describes `bar` as a prepositional-origin element. The glossary row now states its section placement and its special prepositional character without equating it with `=ö` or a general compound linker.
 
 No new lexical item, segmentation, productivity rule or learner lesson ID was introduced.
 
