@@ -57,10 +57,11 @@ prep=2sg see.pst-1sg
 ## 3. Source-interpretation marking key (2 marks per example)
 
 For each selected example:
-- **1 mark — variety, form and host:** correctly name the variety, identify the clitic and its phonological host.
-- **1 mark — function and context:** correctly identify the grammatical function and the clause context, and state the variety-specific qualification.
+- **1 mark — host:** identify the word/constituent to which the clitic attaches.
+- **1 mark — function/person:** identify the clitic's grammatical function and person value as shown in the source gloss.
+- The variety is supplied in the item heading; the source qualification is assessed in Part C and is not an additional Part B mark.
 
-No full credit if the form is assigned to the wrong variety. No function mark if the learner infers grammatical function from host position alone.
+Do not award the host mark for naming only the clitic's function, or the function mark for naming only its host. The example's variety is supplied in the question heading; do not double-count it in the 2-mark item.
 
 ## 4. Important distinctions for the teacher key
 
