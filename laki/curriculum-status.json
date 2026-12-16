@@ -5435,5 +5435,25 @@
       "Independent linguistic and speaker review still required"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsFull16MarkAssessmentParityQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Full16Mark_Assessment_StudentTeacher_Parity_QA_v1_0_2026-12-16.md",
+    "studentDraft": "laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_StudentDraft_Full16Marks_v1_0_2026-12-16.md",
+    "teacherKey": "laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_TeacherKey_Full16Marks_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "marks": {
+      "partA": 4,
+      "partB": 6,
+      "partC": 6,
+      "total": 16
+    },
+    "status": "internal-structural-parity-and-answerability-PASS; independent-linguistic-review-HOLD; not-approved-for-release",
+    "checks": [
+      "4+6+6=16",
+      "three variety-specific examples aligned with key",
+      "student answer leakage check PASS",
+      "evidence cards and contrastive rubric present"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
