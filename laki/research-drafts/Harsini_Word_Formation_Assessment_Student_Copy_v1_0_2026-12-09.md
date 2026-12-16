@@ -15,9 +15,9 @@
 لە دابەشکردنی فەرمیی §4.3دا، کام دوو بەشی سەرەکیی Compounding لە ژێر ناونیشانی بەشەکاندا هاتوون؟
 
 A. Dependent و Descriptive  
-B. Derivation و Reduplication  
+B. Copulative و Dependent  
 C. Copulative و Determinative  
-D. Noun و Adjective    
+D. Derivation و Reduplication  
 
   
 
@@ -30,9 +30,9 @@ D. Noun و Adjective
 
 کام هەڵبژاردە دروستە؟
 
-A. Copulative و Agentive  
-B. Simple و Echoic  
-C. Prefixal و Suffixal  
+A. Copulative و Dependent  
+B. Dependent و Reduplication  
+C. Copulative و Descriptive  
 D. Dependent و Descriptive    
 
   
@@ -92,12 +92,12 @@ D. هیچ جیاوازییەکیان نییە.
 
 ### پرسیاری 6 — نموونەی Onomatopoeia
 
-کام نموونە لە دووبارەکردنەوەی دەنگ‌وەکەکانە؟
+لە لیستی وشە دەنگ‌لێکچووەکانی سەرچاوەدا، کام فۆرم بە هاوهاوی سەگ دەگونجێت؟
 
-A. `hāmsā`  
-B. `bīkār`  
-C. `hāɫuzā`  
-D. `wāpwāp`    
+A. `taktak`  
+B. `čiřčiř`  
+C. `qwitqwit`  
+D. `wāpwāp`  
 
   
 
@@ -200,12 +200,12 @@ D. ناوی قاپ
 
 ### پرسیاری 14 — کارکردی -sān
 
-لە نموونەی ʕarus → ʕarusān، پاشگری -sān چ پەیوەندییەک دەردەخات؟
+کام هاوتاکردنەوە کارکردی -sān لەگەڵ نموونەی سەرچاوە بە دروستی دەردەخات؟
 
-A. خاوەندارێتیی بنەڕەت  
-B. شوێنی دانانی شت  
-C. ناوی پیشە  
-D. هاوشێوەیی لەگەڵ بنەڕەت    
+A. خاوەندارێتی/خاسیەتی بنەڕەت؛ `döwla(t) → döwlaman`  
+B. ناوی شوێن/ناوچە؛ `lakissān`  
+C. ناوی قاپ؛ `āyl → āyldā(n)`  
+D. هاوشێوەیی لەگەڵ بنەڕەت؛ `ʕarus → ʕarusān`  
 
   
 
@@ -242,7 +242,7 @@ D. هاوشێوەیی دەردەبڕێت؛ نموونەی ʕarusān بۆ ئەم 
 A. kilik → kilkawānik «ئەڵقە»؛ mil → milwāna «ملوانکە»  
 B. kilik → kilkawāna «ملوانکە»؛ mil → milwānik «ئەڵقە»  
 C. kilik → kilkawāna «ئەڵقە»؛ mil → milwānik «ملوانکە»  
-D. kilik → kilkawāna «شوێن»؛ mil → milwānik «قاپ»    
+D. kilik → kilkawānik «ملوانکە»؛ mil → milwāna «ئەڵقە»  
 
   
 
