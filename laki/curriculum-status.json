@@ -5455,5 +5455,23 @@
       "evidence cards and contrastive rubric present"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsTerminologyGlossKeySourceAuditQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_TerminologyGlossKey_SourceAudit_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "source-specific-A-O-R-correction-PASS; independent-specialist-review-HOLD; not-approved-for-release",
+    "correctedTerms": {
+      "A": "subject of past transitive constructions",
+      "O": "direct object",
+      "R": "complement of an adposition / non-flagged indirect object",
+      "source": "Mohammadirad 2020, printed p.29 and footnote 21"
+    },
+    "checks": [
+      "student question identifies source convention",
+      "teacher key corrected A/O/R definitions",
+      "Crystal 2008:80 clitic definition citation",
+      "16-mark total retained"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
