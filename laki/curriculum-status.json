@@ -5241,5 +5241,21 @@
       "No lessons/index.json, production data, deployment, merge or main change"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiVerbalParticlesCrossVarietySourceAudit": {
+    "artifact": "laki/research-drafts/Course2_Laki_VerbalParticles_CrossVariety_SourceAudit_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "teacher-facing-source-audit; open-access-chapter-inspected; mixed-variety-provenance-separated; not-learner-lesson",
+    "source": "Sara Bellelli, Laki Verbal Particles, in Studi di linguistica e filologia iranica / Studies in Iranian Linguistics and Philology (2022), pp.43-65, ISBN 978-88-66872-24-5",
+    "scope": "Four verbal particles ör, ēr, (i)rā and ā; main Kākāvandi oral corpus with Aleshtar, L-Ker. Harsin and Sarmāje-Hosseinkhāni examples; neighboring SK, Gorani-Hawrami and Northern Lori comparisons.",
+    "controls": [
+      "Keep each variety label attached to examples",
+      "Separate =PSTV from bound nominal =PSTP",
+      "Do not infer universal Laki distribution or productivity from lexicographic lists",
+      "Keep (i)rā 'around' evidence as single L-Ker. token",
+      "No learner prose, quiz, paradigms or lessons/index entry created"
+    ],
+    "relatedSourceAccess": "Belelli 2024 Laki nominal morphology comparative article identified; abstract only inspected; full article access restricted; no claims from it imported.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
