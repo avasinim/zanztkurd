@@ -3504,3 +3504,16 @@ Examples (1012), (1016) and (1020) are **not CG-tagged**. Mohammadirad explicitl
 This corrects the earlier broad “crosswalk partial” note: the three explicitly published-source items are cross-referenced; only the two CG-tagged elicitation examples lack a located 2021 corpus counterpart. No assessment transcription or learner-facing content was changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 306. Harsini EL source-tag and elicitation provenance audit — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_Elicitation_SourceTag_QA_v1_0_2026-12-16.md`.
+
+The full Harsini Appendix 3 §8.3.1.7 inventory contains nine `EL[LakH]` examples: (1008), (1009), (1011), (1013), (1014), (1018), (1021), (1022), and (1023). Chapter 1 §1.5.2, pp.37–45, defines three elicitation streams—picture-story narration, filling-the-gap situations, and conjugation tables—and explains their self-production/translation methods. Together with the Harsini appendix introduction describing August 2017 fieldwork, this strongly supports an elicitation-related interpretation of the EL tag.
+
+However, EL is not explicitly expanded in the thesis abbreviation list (pp. XI–XIII), and the appendix does not map each of the nine examples to a particular elicitation task. Therefore the exact code expansion and item-level task assignment remain HOLD. Do not equate EL with CG, assign the examples to a specific task, or treat them as natural corpus tokens or Belelli quotations. The numbers appearing after some tags in extracted text are not interpreted as task IDs without direct typographic/database evidence.
+
+No student/teacher assessment wording or example transcription was changed. No live lesson index, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
