@@ -18,26 +18,26 @@
 - Kinship `zā-` remains the Past stem ‘give birth’; old oblique `-r` is not treated as a productive suffix. Outer derivational `-a` and `-ī` do not erase compound structure.
 - Source uncertainties remain visible: `daspā (?)`, `kišmiš (?)`, apparently suffixed final `-a` in `zuwān gwij(i)ra`, and other source-qualified segmentations.
 
-## 3. Open discrepancy — `sarā`
+## 3. Resolved lexical-gloss distinction — `sarā`
 
-The lesson and glossary gloss `sarā` as ‘water source/source of water’; the compounding source-verification note gives ‘spring(head)’, while the determinative-compounds concordance describes it as ‘spring/headwater’. These glosses overlap but are not textually identical. This pass does **not** silently choose one or broaden the gloss. Keep the discrepancy flagged until the correct printed lexical entry and page image are located. A direct inspection of printed p.452 (PDF page 473, zero-indexed screenshot page 472) shows the `x`-section entries, including `xwar` ‘sun’; it does not contain `sarā`. Therefore p.452 is not valid evidence for this lexical gloss. The segmentation `sar + āw/āv → sarā` is retained only as a previously recorded analysis, not independently confirmed by the inspected image.
+The official Bamberg PDF was searched and the exact lexical entry located. In the glossary, `sarā` is listed as a noun meaning ‘spring’ and also as the name of a neighbourhood in Harsin; its example `maču ařā sarā` is translated ‘She goes to the spring’. The entry is on printed p.437 (PDF page 458 in one-based viewer numbering; zero-based page index 457). Separately, §4.3.2, printed p.223, analyzes `sar + āw/āv → sarā` and glosses the compound as ‘spring(head)’. These are compatible at different levels: the lexical entry gives the standalone noun ‘spring’, while the word-formation section gives the compositional gloss ‘spring(head)’. The earlier assumed p.452 was incorrect and is not the lexical evidence page. The discrepancy is resolved without collapsing lexical and compositional glosses.
 
 ## 4. Changes made
 
 1. V4.11 page-221 source note: `=ō` → `=ö`.
 2. Glossary V1.5 page-221 source note: `=ō` → `=ö`.
-3. No change to lexical rows, learner lesson index, or the `sarā` gloss. The inspected p.452 image rules out that page as the cited lexical evidence; the correct entry page remains to be located.
+3. Lesson and glossary glosses updated to distinguish the lexical meaning ‘spring’ from the compound analysis ‘spring(head)’, based on the located printed entry p.437 and §4.3.2 p.223.
 
 ## 5. Limits and release decision
 
-- This is a document-to-document editorial audit plus a targeted printed-page image check. The checked p.452 image does not show `sarā`; the correct lexical entry image has not yet been identified.
+- This is a cross-artifact audit with direct search/inspection of the official PDF lexical entry and the §4.3.2 compound analysis.
 - Evidence remains limited to Harsini of Harsin; do not generalize to all Laki varieties.
 - V4.11 remains Sorani teacher/research prose; glossary V1.5 remains a pre-draft index/checklist.
 - No independent Harsini speaker/teacher review, learner pilot or psychometric validation was performed.
 - WF01–WF12 assessment coverage gap remains open.
 - No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
 
-**Decision:** transcription consistency corrected; `sarā` gloss discrepancy remains open; the previously assumed p.452 is not its lexical entry page; publication HOLD remains.
+**Decision:** transcription consistency corrected; `sarā` lexical/compositional gloss distinction resolved against the official PDF (printed pp.437 and 223); publication HOLD remains for the wider course.
 
 ## 6. Academic source
 
