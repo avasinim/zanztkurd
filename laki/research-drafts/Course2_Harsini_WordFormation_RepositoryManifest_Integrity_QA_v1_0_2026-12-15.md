@@ -38,3 +38,12 @@ The core paths present are V4.11 lesson draft, glossary V1.5, teacher assessment
 - `lessons/index.json` SHA: `31fbda7326cc32b66b021430cb92ea00e75ae9ec`.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 5. Follow-up inventory update — 2026-12-16
+
+Subsequent research artifacts registered after the earlier 589-entry inventory include the §290–§293 clitic comparison, instructional blueprint, scoring rubric QA and three-variety example-selection QA. The recursive research branch tree was re-read after these additions: **595 entries; truncated=false**. The §293 artifact exists at `laki/research-drafts/Course2_Laki_PronominalClitics_ThreeVariety_AssessmentExampleSelection_QA_v1_0_2026-12-16.md`. This is an inventory update, not a fresh line-by-line linguistic validation of every artifact.
+
+The canonical `lessons/index.json` remains unchanged (SHA `31fbda7326cc32b66b021430cb92ea00e75ae9ec`). PR #144 remains Draft/open/unmerged; no production data, merge, or deployment was changed.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
