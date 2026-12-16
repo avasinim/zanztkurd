@@ -29,7 +29,7 @@ The introductory §4.3 wording ideally contrasts “copulative” and “descrip
 | Uncertain noun + noun | `das` ‘hand, arm’ + `pā` ‘foot, leg’ → `daspā` ‘arms and legs, hands and feet’ (?) | V4.11 and glossary preserve uncertainty. Do not silently drop `(?)` or select one gloss as certain. |
 | Adjective + adjective | `tak` ‘single, alone’ + `tanyā` ‘alone’ → `taktanyā` ‘all alone’; `kam` ‘little’ + `kwitī` ‘piecemeal’ → `kamkwitī` ‘in part, partially’. | Both present in lesson and glossary; no unsupported productivity generalization added. |
 | Clitic conjunction | `fit` ‘numerous, many’ + `fāmīl` ‘relatives’ → `fitöfāmīl` ‘(whole) family, relatives’; `qāč` ‘foot, leg’ + `qwil` ‘leg’ → `qāčöqwil` ‘(whole) leg’. | Both present with segmentation `=ö`.  The lesson correctly calls it a clitic conjunction, not a morphological linker. |
-| Optional conjunction | `damřü) ~ `damöřü) ‘face’. | Lesson correctly preserves the two forms and explains that in at least some cases the clitic can be absent without significant meaning change. Do not turn optionality into a universal rule. |
+| Optional conjunction | `damřü` ~ `damöřü` ‘face’. | Lesson correctly preserves the two forms and explains that in at least some cases the clitic can be absent without significant meaning change. Do not turn optionality into a universal rule. |
 | Prepositional-origin element | `(gwiɫ) baraftāw` ‘sunflower’; `bar` ‘in front of, towards’. | The source places this at the end of §4.3.1 but identifies `bar` as prepositional in origin. Lesson now explicitly says it is not the `=ö` conjunction and not a general compound linker. Glossary row clarifies this special status. |
 
 ## 4. Important boundaries
@@ -47,6 +47,7 @@ The introductory §4.3 wording ideally contrasts “copulative” and “descrip
 - V4.11: expanded the definition of copulative compounds to include both semantic heads, synonymy/complementarity, unity/totality, and the contrast with determinative head–qualifier structure.
 - V4.11: clarified that `bar` in `(gwiɫ) baraftāw` is prepositional-origin, not `=ö` and not a general compound linker.
 - Glossary V1.5: clarified the `(gwiɫ) baraftāw` classification as a compound with a prepositional-origin element, located by the source at the end of §4.3.1.
+- Glossary V1.5: added the two omitted §4.3.1 copulative examples `darpeykar` and `šöso`, with source glosses and their semantic-head analysis.
 - Existing source verification and boundary audit were not changed; their relevant findings remain consistent with the new clarifications.
 
 ## 6. Limits
