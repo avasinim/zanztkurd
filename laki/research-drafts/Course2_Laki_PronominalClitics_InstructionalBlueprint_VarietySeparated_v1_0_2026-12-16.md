@@ -74,7 +74,7 @@ Teach separately:
 2. The documented phonological environments for 1SG =m, 2SG =t and 3SG variants.
 3. The source's explicit uncertainty about why 3SG =ī and =e alternate after consonants.
 4. Functions such as possession, direct-object use, adpositional complements and limited experiencer/benefactive uses.
-5. The fact that this account does not use Harsini clitics to index A-past NPs.
+5. Belelli's §3.3.2 does not list A-past among the bound-pronoun functions; Rasekh-Mahand (2024: 241–242) explicitly interprets this as no Harsini A-past clitic use. However, Mohammadirad (2020) is internally inconsistent: Figure 17 (p.162) maps LakH as obligatory clitic A-past, while Figure 24 (p.184) places LakH among varieties using inflectional morphology for A-past. Keep this discrepancy visible; do not state a settled Harsini classification without resolving it.
 
 Required caution: preserve the source's qualifiers “usually,” “seem,” and unresolved distribution. Do not turn attested variants into categorical rules.
 
@@ -95,7 +95,7 @@ Required caution: ben-hosting is a reported Češin-specific development, not a 
 
 | Question | Kakavandi/Kakevandi | Harsini of Harsin | Češin |
 |---|---|---|---|
-| A-past clitic? | Yes; described as obligatory for A-past NPs in the relevant system. | No, in Belelli's analysis. | Not reported as a clitic function in the chapter. |
+| A-past clitic? | Yes; described as obligatory for A-past NPs in the relevant system. | Unresolved source conflict: Mohammadirad Fig.17 p.162 vs Fig.24 p.184; Rasekh-Mahand reads Belelli as no A-past clitic use. | Rasekh-Mahand reports no A-past clitic use. |
 | O clitic? | Yes; present O and past alignment must be distinguished. | Direct-object use attested; not an obligatory O-agreement system in the account. | Yes, but explicitly non-obligatory. |
 | Placement focus | VP-internal first eligible host; exceptional 3SG; multiple hosts and Vaff=clitic sequences. | Phonological allomorphy and host-conditioned forms. | Object clitic on dummy host ben in the reported examples. |
 | Main warning | Do not transfer tense-sensitive alignment to other varieties. | Do not infer A-past from another variety's system. | Do not generalize ben or non-obligatory O marking to all Laki. |
@@ -129,7 +129,7 @@ Give learners three short, fully cited examples (one per variety) selected from 
 No example should be used until its transcription, gloss and translation have been checked against the source page.
 
 ### Part C — contrastive reasoning (6 marks)
-- Explain why Kakavandi A-past clitic indexing cannot be generalized to Harsini and Češin.
+- Compare the conflicting source accounts of Harsini A-past marking and explain why the classification remains unresolved; distinguish this from the Kakavandi and Češin evidence.
 - Explain why Češin ben-hosting is not evidence for a pan-Laki host rule.
 - Explain why Vaff=clitic order does not imply identical grammatical functions across tenses.
 
