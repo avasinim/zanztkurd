@@ -198,3 +198,10 @@ Added `laki/research-drafts/Course2_Laki_Harsini_PastCopula_vs_LexicalBin_Audit_
 Added `laki/research-drafts/Course2_Laki_Harsini_Bin_Negative_Modal_Prefix_Interaction_QA_v1_0_2026-12-16.md`. Belelli distinguishes `ni-` with `ma-` in Present Indicative/Imperfect from `na-` in other tenses/moods; `na-` excludes `bi-` and has `n-` before vowels/semivowels. Harsini `bīn` negative Present Indicative includes `nimowim/nimow(t)`; negative Present Subjunctive includes `nowim/now(t)`. Surface paradigms (including examples 361–366) are separated from reconstructed/intermediate `wī-/ *wu-`; unattested cells and contraction remain uncertain. Harsini only; native-speaker/audio and learner release HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 26. Harsini bīn audio corpus alignment feasibility — §324 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_Harsini_Bin_AudioCorpus_Access_Alignment_Feasibility_QA_v1_0_2026-12-16.md`. Bamberg repository metadata confirms seven Harsini texts, WAV audio ZIP (514 MB), all-text PDF (1.4 MB), and overview PDF (132.2 kB), recorded 10 Jan–27 Feb 2014. Belelli reports 58:53 total duration and 44 kHz WAV. No token-level time alignment is exposed in the landing-page metadata inspected; text locators are not timestamps. No audio or PDF was retrieved or listened to in this audit. Acoustic verification and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
