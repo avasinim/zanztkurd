@@ -99,3 +99,15 @@ Updated the student evidence card C3, teacher C3 rubric, variety-separated instr
 No canonical lesson, `lessons/index.json`, production data, merge or deployment changed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 10. Three-variety clitic assessment source transcription audit — 2026-12-16
+
+Added:
+- `laki/research-drafts/Course2_Laki_PronominalClitics_ThreeExample_SourceTranscription_Gloss_Translation_Audit_v1_0_2026-12-16.md`
+
+Verified source forms, glosses, translations and printed locators for Kakavandi/Kakevandi (972), Harsini (107), and Češin (30). Corrected the student draft to preserve the original lowercase Češin gloss `prep=2sg see.pst-1sg`. Updated the example-selection QA to distinguish project source verification from the still-required independent specialist review.
+
+Recursive branch tree count must be refreshed after this addition. No canonical lesson, `lessons/index.json`, production data, merge or deployment changed.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
