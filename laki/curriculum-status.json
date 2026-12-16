@@ -4749,5 +4749,23 @@
       "WF01-WF12 assessment coverage gap remains open",
       "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
     ]
+  },
+  "course2HarsiniReduplicationP218P220SourceLessonGlossaryConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Reduplication_p218_220_SourceLessonGlossary_Concordance_QA_v1_0_2026-12-16.md",
+    "status": "pass-bounded-source-text-lesson-glossary-concordance-after-xitimitī-boundary-correction-and-glossary-supplement; teacher-research-only; Harsin-only; publication-hold",
+    "source": "Belelli 2021, Chapter 4 §4.2, printed pp.218-220; §3.9.1; lexicon p.452; accessible full-text rendering",
+    "findings": "V4.11 represents the major reduplication patterns and boundaries. xitīmitī was removed as a claimed example of vowel/initial-consonant alternation because no derivation or segmentation is given; it is independently listed as a noun meaning tickle in the lexicon. Glossary V1.5 gained a supplemental §2.2 table indexing broken-plural, vowel/initial-consonant alternation, echoic neologism and va-between-repeated-terms examples. The 68-row core table count remains unchanged.",
+    "changes": [
+      "V4.11 §3.5 now treats xitīmitī as an adjacent lexical form of unresolved relevance, not as evidence for /ā/ or /m/ alternation",
+      "Glossary V1.5 §2.2 added source examples řasmřosüm, taɫāmaɫā, zařömař, ʕaxdömaxd, qāčāqömāčāq, jaŋimaŋ, xiftilīxiftān, nāzīlīnāzān, xana va xana and Fattah's žīr va žīr"
+    ],
+    "limits": [
+      "Accessible full-text rendering used; no fresh printed PDF page-image inspection",
+      "No new corpus WAV/transcription review; [1:99] retained as cited by the book",
+      "No independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
+      "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist",
+      "WF01-WF12 assessment coverage gap remains open",
+      "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
+    ]
   }
 }
