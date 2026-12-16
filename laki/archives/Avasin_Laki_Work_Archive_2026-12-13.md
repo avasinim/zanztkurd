@@ -2773,3 +2773,31 @@ The protocol preserves both original ratings and requires evidence-based adjudic
 This is instrument design only. No learner response has been scored; no independent double-marking or inter-rater agreement statistic exists. Constructed calibration anchors are not learner data. Independent Laki expert review and a real pilot remain outstanding. Evidence remains Harsini of Harsin only. Student copy, learner lesson catalogue and `lessons/index.json` remain unchanged; no production data, `main`, deployment, merge or release action was taken. PR #144 remains Draft/open; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 273. Course 1 introductory module — source alignment for variety, locality and corpus method — 2026-12-16
+
+Completed a bounded source-alignment audit for the recovered unnumbered introductory module **زمان، شێوەزار و شێوازی توێژینەوە**.
+
+**New QA artifact:** `laki/research-drafts/Course1_Intro_LanguageVariety_Corpus_Methodology_SourceAlignment_QA_v1_0_2026-12-16.md`.
+
+**Dossier updated:** `laki/research-drafts/Course1_Intro_Language_Dialect_ResearchMethod_LessonPlan_v1_0_2026-12-15.md`.
+
+Key source work:
+- Added Grieve et al. (2025), *The sociolinguistic foundations of language modeling*, *Frontiers in Artificial Intelligence* 7:1472411, DOI `10.3389/frai.2024.1472411`, §2, after inspecting the full open-access text. It supports a neutral concept of variety, the distinction between dialect-related and register-related dimensions, time as a further dimension, the definition of a corpus as a sample, and the warning that representativeness depends on sample quality, size and internal-variety identification.
+- Added Penny (2000), “Dialect, language, variety: definitions and relationships,” Chapter 2, pp.9–36, as supplementary literature. Only the publisher's chapter summary was inspected; the full chapter remains uninspected and is not paraphrased in detail.
+- Reconfirmed Belelli (2021) as a Harsini/Harsin monograph from the institutional record; exact Part I subsection/pages remain pending.
+- Inspected the Magiran abstract for Geravand et al. (2021): the study is separately scoped to Kuhdasht and reports analytic-descriptive field recordings, a native-speaker author's intuition and written sources, with IPA transcription. The full article remains inaccessible in this audit.
+- Reconfirmed the official Bamberg corpus metadata: seven Harsini texts recorded in Harsin from 10 January to 27 February 2014. The listed PDF/audio files have not been downloaded, checksum-verified or listened to.
+- Preserved the Fampolitic interview as a published written-text source only, not an audio corpus or a definitive single-locality dialect sample.
+
+The teacher dossier now distinguishes variety, dialect-related variation, register, time, corpus sample, representativeness and source type. A source-provenance exercise blueprint compares the Harsini monograph, Kuhdasht article, Harsini dataset and published interview, with positive claims and explicit evidence limits.
+
+**Result:** partial pass for the teacher-facing source framework only. This is not a learner-facing Laki lesson, does not resolve the historical 25-topic sequence, and does not authorize a lesson number or publication. Remaining gates: exact Belelli Part I pages, full Geravand article, corpus file verification, learner-facing Laki prose and independent language review, student quiz/key, Avasin orthography QA and lesson-page testing.
+
+Manifest updated: `laki/curriculum-status.json`, keys `course1RecoveredIntroductoryModule` and `course1IntroLanguageVarietyCorpusMethodologySourceAlignmentQA`.
+
+No `lessons/index.json`, student-facing lesson catalogue, production data, `main`, website deployment or merge was changed. PR #144 remains Draft/open and is not being merged as part of this work.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
