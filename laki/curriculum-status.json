@@ -5530,5 +5530,22 @@
     "status": "source-alignment-PASS; student-teacher-assessment-alignment-PASS; learner-release-HOLD",
     "finding": "Kakavandi present Vaff indexes A and following clitic O or R; Kakavandi past Vaff indexes O or R and clitic indexes A-past. Harsini examples 1022-1023 show Vaff indexes A and clitic indexes O in both present and past. Same surface Vaff=clitic order does not imply the same role assignment across tense and variety.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsHarsiniEvidenceProvenanceQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EvidenceProvenance_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "dissertation-level-provenance-caveat-recorded; individual-example-provenance-HOLD; learner-release-HOLD",
+    "source": "Mohammadirad 2020, Chapter 1, Table 2 and corpus description; Appendix 3 §8.3.1.7.5 p.387",
+    "findings": [
+      "No natural data were compiled for Laki Harsini in the dissertation",
+      "Harsini data are mainly from published sources and/or elicitation",
+      "The individual provenance of examples (1022)-(1023) is not established by the current assessment record"
+    ],
+    "actions": [
+      "student C3 evidence card given explicit corpus-status caution",
+      "teacher moderation key warns against calling examples natural-corpus tokens",
+      "no source transcription, gloss, translation or example locator changed"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
