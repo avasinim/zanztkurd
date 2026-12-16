@@ -92,7 +92,7 @@ def main() -> int:
             fail(errors, f"{path.name} is missing its canonical course title")
         if "وانەی فێرخواز" not in html or "هێشتا بڵاونەکراوەتەوە" not in html:
             fail(errors, f"{path.name} must disclose that full learner lessons are not yet published")
-        if not re.search(r'<html\\b[^>]*\\blang=["\\']ckb["\\'][^>]*\\bdir=["\\']rtl["\\']', html, re.I):
+        if not re.search(r'<html\b[^>]*\blang=["\\']ckb["\\'][^>]*\bdir=["\\']rtl["\\']', html, re.I):
             fail(errors, f"{path.name} must declare the Kurdish RTL interface metadata")
     if not re.search(r'٢٤ بابەتی پێشنیارکراو', landing) or not re.search(r'ژمارەی کۆرسی فەرمی نین', landing):
         fail(errors, "The Course 2 outline and supplementary 671–695 strand must be distinguished from canonical lesson numbering")
