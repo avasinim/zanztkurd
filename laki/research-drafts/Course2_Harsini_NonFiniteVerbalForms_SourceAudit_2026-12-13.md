@@ -104,3 +104,5 @@ Belelli translates it as: “that one who laughs and flowers come out from her m
 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §3.13.9, pp. 176–177; broader verbal-system context §3.13, p. 144. DOI: 10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. Cited secondarily in Belelli (2021: 176–177), specifically pp. 513 and 385ff. Full bibliographic details should be taken from Belelli's bibliography rather than reconstructed from this excerpt.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
