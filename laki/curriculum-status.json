@@ -4233,5 +4233,13 @@
       "verified": "Expanded -a functions; confirmed -gar/-čī bases and source origin; confirmed secondary attribution and productivity qualification for -(a)vān; clarified suffix inventory and ham-/hām- wording; recorded provisional orthography.",
       "sourceLimit": "Published book text verified; this does not independently verify separate corpus PDF/WAV or establish generalization beyond Harsini of Harsin."
     }
+  },
+  "course2HarsiniReduplicationCompoundingBoundaryAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12-15.md",
+    "status": "teacher-research-cross-audit; Harsin-only; not-learner-lesson; not-canonical-unit",
+    "source": "Belelli (2021), Chapter 4 §§4.2–4.3, pp.218–225; cross-references §§3.1.5–3.1.6 and §3.13.2",
+    "scope": "Distinguishes lexical reduplication, distributive repetition with =a, copulative/determinative compounds, internal -a-, clitic =a, coordination =ö, and complex verbs.",
+    "limits": "Based on existing source audit and previously recorded text verification; PDF endpoint not reopened in this pass; no new page-image/audio check; no learner prose, quiz, answer key or lessons/index.json entry.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
