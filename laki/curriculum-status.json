@@ -6119,5 +6119,28 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsiniBinAudioCorpusAccessAlignmentFeasibilityQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_Bin_AudioCorpus_Access_Alignment_Feasibility_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "public-corpus-metadata-PASS; corpus-size-and-format-PASS; text-audio-time-alignment-HOLD; acoustic-verification-HOLD; native-speaker-review-HOLD; learner-release-HOLD",
+    "corpus": {
+      "doi": "10.48564/unibafd-53x0k-zxv69",
+      "texts": 7,
+      "recordingWindow": "2014-01-10 to 2014-02-27",
+      "transcriptionPdfMB": 1.4,
+      "audioZipMB": 514,
+      "overviewPdfKB": 132.2,
+      "reportedTotalDuration": "58:53",
+      "recordingFormat": "WAV 44 kHz"
+    },
+    "caveat": "No audio/PDF retrieved or played in this audit; [text:line] locators are not audio timestamps; no token-level alignment established",
+    "actions": [
+      "created corpus access and alignment feasibility QA",
+      "updated archive, evidence provenance and curriculum status",
+      "no learner assessment or live lesson changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
