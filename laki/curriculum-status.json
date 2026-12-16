@@ -4849,7 +4849,7 @@
     "artifact": "laki/research-drafts/Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md",
     "status": "qualitative-audit-pass; answer-position-balanced; Q1-Q2-Q6-Q14-Q17-and-Q15-Q16-Q18-revised; teacher-student-parity-pass; not-ready-for-formal-assessment; Harsin-only; publication-hold",
     "scope": "14 MC items Q1-Q8 and Q13-Q18; short-answer Q9-Q12 reviewed separately",
-    "findings": "All 14 MC items have exact teacher/student parity and teacher keys resolve to the keyed options. Current answer distribution A3/B3/C4/D4. Q15/Q16/Q18 options were parallelized; Q1/Q2 taxonomy distractors brought closer; Q6 uses four source-listed onomatopoeic forms and asks for the documented dog-barking form; Q14 choices pair nearby suffix functions with source examples; Q17 uses source-listed forms with suffix/gloss swaps. Q1/Q2 possible taxonomy overlap remains. The QA narrative was reconciled with the completed stem change in Q6 and with the final Q18 key D. Q1 and Q2 distractor pairs were further differentiated to reduce repeated cross-item pairings; conceptual objective overlap remains to be tested.",
+    "findings": "All 14 MC items have exact teacher/student parity and teacher keys resolve to the keyed options. Current answer distribution A3/B3/C4/D4. Q15/Q16/Q18 options were parallelized; Q1/Q2 taxonomy distractors brought closer; Q6 uses four source-listed onomatopoeic forms and asks for the documented dog-barking form; Q14 choices pair nearby suffix functions with source examples; Q17 uses source-listed forms with suffix/gloss swaps. Q1/Q2 possible taxonomy overlap remains. The QA narrative was reconciled with the completed stem change in Q6 and with the final Q18 key D. Q1 and Q2 distractor pairs were further differentiated to reduce repeated cross-item pairings; conceptual objective overlap remains to be tested. The Q1/Q2 distractor pairs are distinct; possible overlap in the underlying taxonomy learning objective remains to be tested.",
     "repairs": "Q1/Q2 use closer source taxonomy categories; Q6 asks specifically for the documented dog-barking form with all four choices drawn from onomatopoeic examples; Q14 choices pair nearby suffix functions with source examples; Q17 uses source-listed forms with suffix/gloss swaps. Earlier Q15/Q16/Q18 parallelism repairs retained. Q18 correct option D.",
     "recommendations": [
       "Preserve answer-position distribution A3/B3/C4/D4 and recheck all keys after future option edits",
@@ -4868,7 +4868,7 @@
     "teacherBankSha": "ec7d655b62f8de993ee792324d31cd773094c603",
     "studentCopy": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
     "studentCopySha": "fb542f2fa64a155e1490f38dfbbc3e5383a81989",
-    "qaSha": "e71db3388d9c577aa535f6bb388a224ea02b4733",
+    "qaSha": "a35b9b5effd9efef298743fbff10dd5b05954bdf",
     "answerPositions": {
       "A": 3,
       "B": 3,
