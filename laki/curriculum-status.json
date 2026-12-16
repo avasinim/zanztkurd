@@ -4212,5 +4212,13 @@
     "scope": "Aligns nominal-group structure, verbal morphology and complex predicates, valency, argument structure, and clause syntax; proposes non-duplicative planning blocks without a rigid NP/VP template.",
     "limits": "No universal Laki generalization; Harsini-only; no independent corpus PDF/WAV verification; no learner prose, quiz, answer key or lessons/index.json entry.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniWordFormationNPBoundaryCrossAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_WordFormation_NP_Predicate_Boundary_CrossAudit_v1_0_2026-12-15.md",
+    "status": "teacher-research-boundary-cross-audit; Harsin-only; not-learner-lesson; not-canonical-unit",
+    "source": "Belelli (2021), Chapter 4 §§4.1–4.3; Chapter 3 §§3.1–3.2, 3.9, 3.13",
+    "scope": "Separates derivation from nominal inflection and verbal inflection; reduplication from distributive phrases; compounding from complex verbs and free NPs; category flexibility from conversion.",
+    "limits": "No fourth conversion process established; no independent corpus audio/PDF verification; exact historical conversion lesson unrecovered; no learner prose, quiz, answer key or lessons/index.json entry.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
