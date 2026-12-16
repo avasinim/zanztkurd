@@ -2735,3 +2735,12 @@ Added marker instructions: three integer 1-point criteria per question; accept e
 Teacher bank updated; student copy unchanged. QA and curriculum manifest updated. This is a rubric-design repair only: no learner data, double-marking or inter-rater statistic exists yet. Independent double-marking, criterion-level agreement analysis and a learner pilot remain required. No canonical lesson ID, `lessons/index.json`, production data, `main`, deployment or merge changed. PR #144 remains Draft/open; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 269. Q9–Q12 marker calibration anchors — 2026-12-16
+
+Added hypothetical anchor responses to the teacher assessment bank for each short-answer item: full-credit (3/3), partial-credit (2/3) and weak (0–1/3) examples. The examples operationalize the distinctions required by the rubric: source analysis versus gloss (Q9), local variety scope versus comparative generalization (Q10), two separate uncertainties and their preservation (Q11), and general linker rules versus attested item-specific segmentation (Q12).
+
+The anchors are explicitly labeled as constructed marker-training examples, not learner responses or pilot evidence. The teacher copy was updated; the student copy remains unchanged. QA and curriculum manifest record the calibration materials and preserve the outstanding requirement for independent double-marking of real pilot responses. No inter-rater reliability statistic is claimed. No canonical lesson ID, `lessons/index.json`, production data, `main`, deployment or merge changed. PR #144 remains Draft/open; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
