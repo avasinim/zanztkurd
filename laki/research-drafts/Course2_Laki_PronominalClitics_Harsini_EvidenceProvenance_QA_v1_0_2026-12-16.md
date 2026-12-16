@@ -30,7 +30,7 @@ Added a provenance note to the student C3 evidence card and a corresponding mode
 
 - Harsini examples (1022)–(1023) must not be described as natural-corpus tokens.
 - The thesis's broad statement is that Harsini data are mainly from published sources and/or elicitation.
-- The individual provenance of examples (1022)–(1023) remains unverified in this assessment material; do not guess which route applies to each example.
+- The appendix tags both examples `EL[LakH]`, consistent with elicitation. The abbreviation `EL` is not explicitly expanded in the available abbreviation list, and the particular elicitation task remains unidentified; do not guess which task produced either example.
 
 No source transcription, gloss, translation, example number or printed locator was changed.
 
@@ -38,7 +38,7 @@ No source transcription, gloss, translation, example number or printed locator w
 
 **PASS — source-level provenance qualification:** the dissertation's stated Harsini data limitation is now visible in the assessment and teacher moderation controls.
 
-**HOLD — example-level provenance:** verify the source note or underlying citation attached specifically to examples (1022)–(1023) before assigning them an exact elicited/published provenance.
+**PARTIAL PASS — example-level source tag:** examples (1022)–(1023) are both marked `EL[LakH]`, supporting an elicitation-source reading rather than natural-corpus status. **HOLD — exact task-level provenance:** the available abbreviation list does not expand `EL`, and the precise elicitation task for each example remains unidentified.
 
 **HOLD — learner release:** independent variety-specific linguistic review, full learner-facing Laki prose and learner piloting remain required.
 
@@ -49,3 +49,15 @@ No canonical lesson ID, live `lessons/index.json` entry, production data change,
 Mohammadirad, Masoud. 2020. *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*. Chapter 1, Table 2 and accompanying corpus description; Appendix 3 §8.3.1.7.5, p.387, examples (1022)–(1023). https://masoudmohammadirad.github.io/Mohammadirad_PHD_thesis.pdf
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 6. Follow-up source check: example-level tags
+
+The full thesis text now available through the author's hosted thesis copy confirms:
+- §8.3.1.7 introduction, p.384: Harsini material was collected during fieldwork in August 2017 and supplemented with Belelli (2016).
+- §8.3.1.7.5, p.387: both (1022) and (1023) carry the tag `EL[LakH]`.
+- Chapter 1 §1.5, pp.30–32: the thesis distinguishes natural data, elicitation tasks and published sources; it explicitly says no natural data were compiled for Laki Harsini.
+- The available abbreviation list (pp.XII–XIII) does not explicitly expand `EL`. Accordingly, the tag is consistent with elicitation but the exact task is not established. Do not label the examples as spontaneous/natural-corpus data, and do not infer which elicitation task generated them.
+
+This refines the earlier blanket "individual provenance unverified" note: the source-level tag is present, while task-level provenance remains open.
+
