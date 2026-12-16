@@ -114,3 +114,26 @@ A further source-wide caution is important for teaching and transcription: Belel
 **Direct source:** Belelli (2021), Chapter 4 §4.1, pp.213–218, PDF hosted by the University of Naples repository: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf. See also the source's transcription note, printed pp.ix–x, for the provisional status of its orthography.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 10. Legacy glossary example concordance — 2026-12-15
+
+The derivation inventory was compared row-by-row with `Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md` and the page-specific Chapter 4 source audit. This is a coverage and editorial consistency check, not a new independent printed-page image review. The glossary remains a pre-draft index/checklist; the published Belelli text and page-specific audit remain the evidence authority.
+
+### 10.1 Examples to carry into any future lesson adaptation
+
+- **Nominal `-ī`:** retain the separate source examples `dözī`, `ʕarusī`, `xwašī`, `dirīžī`, `xubī`, `tawānāy`, `kwilfatī`, `döwɫamanī`; relational `harsīnī` and context-sensitive `mašey` belong to distinct functions. Do not silently rewrite printed `tawānāy` as `tawānāī` or segment an unverified `-āy).
+- **Material/colour `-ī(n)` and adjective `-in`:** preserve `zařī`, `taɫāʔī`, `nameyn`, `čuwī(n)`, `sangīn` separately from `bānin`, `čirkin`. The glossary's shorthand `-ī(n) / -īn` is an index notation; retain Belelli's printed notation and each example rather than imposing a normalized allomorphy rule.
+- **Concrete-noun `-a`:** add `zardīna xā` ‘egg yolk’ alongside `sifīda xā`, `čil(l)a`, `čuwīna`, `nameyna`, `xana`. Keep `qwitqwitkara` and `(māɫ)hāɫunīšāndara` as later suffixation on complex verbal-origin forms, not as evidence that every compound takes `-a`.
+- **Diminutive/affectionate inventory:** retain `büčkaɫa`, `mamüla`, `sarik/sarka`, `pāčik/pāčka`, `qālīča`; preserve `pāča` ‘valley’ as a lexicalized form whose gloss does not mean ‘small foot’. Keep the listed concrete lexemes `činjik`, `malüčik`, `tütik`, `mārmülik`, `xirtīnik`, `tatik`, `qomqomak`, `žīržīrnak`, `mamak` unsegmented where the source does not establish independent bases or a clear diminutive meaning.
+- **Occupation/agent suffixes:** retain `zargar` and `qāčāxčī` for `-gar/-čī`; the source calls these Turkic-origin and says they form trade/profession or agent nouns from nouns or verbal stems. It does not assign an individual productivity rating to either suffix. Keep `gāvān`, `bāqavān` marked as secondary Fattah examples under almost-unproductive `-(a)vān), not primary Harsin corpus tokens.
+- **Place, container, possession, similarity and accessory formations:** preserve `bīmārissān`, `lakissān`, `lořissān`, `zim(is)sān`, `tāw(is)sān`; `āyldā(n)); `döwla(t) → döwlaman`; `ʕarusān`; `kilkawāna`; `milwānik`. For `-man), the source's one direct example is an adjective ‘rich’ from `döwla(t)` ‘richness’; do not replace this with a free productive paradigm. Distinguish it from `döwɫaman → döwɫamanī`, where the latter `-ī` attaches to an already complex base.
+- **Low-frequency forms:** retain `lifānī`, `āzīyatī`, `čaqāna`, source analysis of `šabānaruz`, and `šöwakī` with their limited source scope. Preserve borrowed/unproductive `dānā`, `höseynīya`, `asɫan` as occasional lexical evidence, not productive templates.
+- **Prefixes:** retain `hāmsā`, `hāmzāmā`, `hāmböwī`; `nāxwaš`, `nāřāhat`; limited `lāaqaɫ); and `bīkār`, `bīčāra`, `bāxavar`, `bāhuš`. For the last group, preserve the source's alternative analyses as prefixation or copulative compounds.
+
+### 10.2 Editorial reconciliation and release caution
+
+The core derivation audit already preserves the principal morpheme distinctions and evidence classes. This concordance supplements the example coverage and makes several exact examples and cautions easier to retrieve; it does not add morphemes or alter the source's productivity judgments. The earlier glossary must not be used as an independent authority. Harsini-of-Harsin scope, secondary-source attribution, lexicalization and source uncertainty remain explicit.
+
+No learner-facing lesson, quiz, answer key or `lessons/index.json` entry is created by this concordance. Printed-page image and qualified Harsini review remain release gates.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
