@@ -20,7 +20,7 @@ Option order was first rebalanced in both copies. In this follow-up, the wording
 | All 14 (after position repair; before Q18 wording refinement) | 3 | 3 | 4 | 4 | 14 |
 | All 14 (current key) | 3 | 3 | 4 | 4 | 14 |
 
-**Finding and repair:** The original key had no correct C or D positions. Options were reordered in both copies without changing any option wording or keyed linguistic content. The current distribution remains A=3, B=3, C=4, D=4. The teacher answer key, Q13–Q18 compact key, and distractor-label mapping were updated after Q18's correct option moved to C. The student copy exposes no answer key. Read-back confirmed exact A–D option-text parity for all 14 items and that each teacher answer label points to the intended option.
+**Finding and repair:** The original key had no correct C or D positions. Options were reordered in both copies without changing any option wording or keyed linguistic content. The current distribution remains A=3, B=3, C=4, D=4. The teacher answer key, Q13–Q18 compact key, and distractor-label mapping were updated after Q18's correct option was moved to D to preserve the balanced answer-position distribution. The student copy exposes no answer key. Read-back confirmed exact A–D option-text parity for all 14 items and that each teacher answer label points to the intended option.
 
 ## 3. Item-level distractor review
 
@@ -42,7 +42,7 @@ Option order was first rebalanced in both copies. In this follow-up, the wording
 | Q15 | Revised options now use parallel “function + source example” structure; distractors draw on `-man`, `-sān` and `-dā(n)` functions from the same derivation discussion. | Retain provisionally; confirm that learners distinguish the suffix functions rather than relying on example recognition. |
 | Q16 | Revised options now have similar length and parallel function/example structure; the correct `-dā(n)` option no longer uniquely carries a long caveat. | Retain provisionally; preserve the evidence limit in the teacher rationale and assess it in short-answer discussion, not as a keyed-option length cue. |
 | Q17 | B swaps the suffix forms; C swaps the glosses; both are useful. D is an obviously distant semantic mismatch. | Keep the swap-based distractors; replace D only with a source-grounded, plausible confusion. |
-| Q18 | All four options now use parallel two-group classifications. Distractors test reversal of agent/action categories or substitution of other derivational functions. Correct key is C. | Retain provisionally; preserve the distinction between the source's classification of listed forms and claiming five equivalent productive suffixes. |
+| Q18 | All four options now use parallel two-group classifications. Distractors test reversal of agent/action categories or substitution of other derivational functions. Correct key is D. | Retain provisionally; preserve the distinction between the source's classification of listed forms and claiming five equivalent productive suffixes. |
 
 ## 4. Short-answer items Q9–Q12
 
