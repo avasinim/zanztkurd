@@ -61,3 +61,17 @@ Recursive branch tree after these additions: **598 entries; truncated=false**. T
 Canonical `lessons/index.json` remains unchanged (SHA `31fbda7326cc32b66b021430cb92ea00e75ae9ec`). No production data, merge or deployment was changed; PR #144 remains Draft/open/unmerged.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 7. Follow-up inventory update — 2026-12-16
+
+Full 16-mark assessment draft files added:
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_StudentDraft_Full16Marks_v1_0_2026-12-16.md`
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_TeacherKey_Full16Marks_v1_0_2026-12-16.md`
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Full16Mark_Assessment_StudentTeacher_Parity_QA_v1_0_2026-12-16.md`
+
+Recursive branch tree after additions: **601 entries; truncated=false**. Automated parity and answerability checks passed. Independent variety-specific linguistic review and learner validation remain outstanding.
+
+Canonical `lessons/index.json` remains unchanged (SHA `31fbda7326cc32b66b021430cb92ea00e75ae9ec`). No production data, merge or deployment was changed.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
