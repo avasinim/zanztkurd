@@ -54,3 +54,10 @@ These statements establish the broad research design and Harsini data-collection
 No source transcription, gloss, translation, quiz, answer key or live lesson was changed. No production data, main branch, merge or deployment was changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 10. Public source-data discoverability — §315 — 2026-12-16
+
+The author's public Data page lists a Proclitics resource based on the thesis's appendix paradigms and numbered examples, not a complete Harsini Chore Girl recording or transcript. The listed archived recordings are Hewramî collections. No separate public 2017 Harsini CG recording, full item transcript or speaker/session metadata was found in the checked materials. This is not proof that private or unpublished records do not exist. Full response and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
