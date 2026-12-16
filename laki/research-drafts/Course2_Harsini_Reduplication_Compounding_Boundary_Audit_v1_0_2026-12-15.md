@@ -129,7 +129,7 @@ The legacy source-verification note (`Harsini_Compounding_Source_Verification_20
 
 Keep these apart in transcription, segmentation and teaching:
 
-1. **Internal `-a-`**: a linking vowel in certain compound lexemes, e.g. `māŋašöw`, `pīražin`.
+1. **Internal `-a-`**: a linking vowel described for certain compound lexemes. Do not cite `māŋašöw` or `pīražin` as confirmed segmentations: although both printed forms contain medial `a`, the source does not separately segment an internal `-a-` in either example.
 2. **Open-compound marker `=a`** (§3.1.5.2): links a head noun to a modifier in an NP; the triggering conditions remain unclear. Keep separate from the distributive repeated-word `=a` (§4.2), usually interpreted as directional, and the demonstrative particle `=a` (§3.1.6.2).
 3. **Clitic `=ö`**: coordination ‘and’; it can join copulative-compound members and may alternate with juxtaposition. It is not the internal `-a-` linker.
 
