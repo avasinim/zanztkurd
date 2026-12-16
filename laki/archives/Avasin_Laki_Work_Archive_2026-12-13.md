@@ -2710,7 +2710,7 @@ Revised the specified question stems/options identically in teacher and student 
 
 - **Q1:** Replaced remote Noun/Adjective distractors with nearby taxonomy/process alternatives. The keyed pair remains Copulative + Determinative (C); the distractors test confusion between main headings, Determinative subtypes and the broader word-formation processes.
 - **Q2:** Replaced remote Prefixal/Suffixal and Simple/Echoic labels with nearby mixed-level taxonomy pairs. The keyed subtypes remain Dependent + Descriptive (D).
-- **Q6:** Narrowed the stem to the documented sound meaning (dog barking). All four options are source-listed onomatopoeic forms: takt ak, chirchir, qw it qw it, wāpwāp. The correct option remains D. This avoids treating qwitqwit and wāpwāp as though only one were onomatopoeic.
+- **Q6:** Narrowed the stem to the documented sound meaning (dog barking). All four options are source-listed onomatopoeic forms: taktak, čiřčiř, qwitqwit, wāpwāp. The correct option remains D. This avoids treating qwitqwit and wāpwāp as though only one were onomatopoeic.
 - **Q14:** Rebuilt all choices as suffix-function + source-example pairs: -man/döwlaman, -(i)ssān/lakissān, -dā(n)/āyldā(n), and -sān/ʕarusān. Correct option remains D.
 - **Q17:** Replaced the remote semantic mismatch with a fourth plausible mapping error made from the two source-listed forms and their attested glosses. The distractors now separately test suffix swapping, gloss swapping, and both together. Correct option remains C.
 
