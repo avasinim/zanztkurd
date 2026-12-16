@@ -4341,5 +4341,20 @@
     ],
     "limits": "No new source-page image/corpus/WAV verification, independent speaker review or learner pilot; no lessons/index.json or production-data change.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniDerivationExtensionAssessmentAlignmentQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Derivation_Extension_Assessment_Alignment_QA_v1_0_2026-12-15.md",
+    "status": "document-level-alignment; teacher-research-draft; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §4.1, pp.213–218; §4.3.2",
+    "items": 6,
+    "key": "B,A,B,A,A,A",
+    "scoring": "Q13-Q18=6 points; Q1-Q12=20 points; Q1-Q18=26 points",
+    "compared": [
+      "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md"
+    ],
+    "limits": "Six items sample selected derivation patterns only; no learner pilot, psychometric review, new page-image/corpus/audio check or independent speaker review.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
