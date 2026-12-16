@@ -2821,3 +2821,23 @@ The updated map also records source-audit coverage across the other proposed the
 **Release boundary:** all 24 themes remain proposed and unnumbered. Harsini remains the dominant primary-source track and must not be generalized to all Laki. The seven-text corpus transcription PDF and WAV files have not been independently checked in this workstream. No independent Laki expert review, learner pilot or empirical assessment statistics exist. No learner-facing Laki prose was approved; no `lessons/index.json`, production data, `main`, deployment, merge or release changed. PR #144 remains Draft/open and publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 275. Course 2 complex-verbs assessment/source alignment QA — 2026-12-16
+
+Created `laki/research-drafts/Course2_Harsini_ComplexVerbs_Assessment_SourceAlignment_QA_v1_0_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniComplexVerbsAssessmentSourceAlignmentQA`.
+
+Compared the 12-item/24-point teacher assessment blueprint with both the expanded 2026-12-15 primary-source audit and the earlier 2026-12-13 companion source note. All twelve items align with Belelli (2021), §§3.13.2–3.13.2.2, printed pp.152–157.
+
+Repairs:
+- The blueprint's source-audit pointer now names the expanded 2026-12-15 page-level audit and retains the 2026-12-13 note for the explicit conditioned nominal-component `=a` distribution and postverbal placement after personal endings.
+- CV10 now distinguishes the semantic tendency of `=(i)rā/=(a)rā` from its evidence: example (307) is cited from Fattah (2000:448), not the primary Harsini narrative corpus.
+- The single `=ow` example (310) remains identified as one Harsini corpus occurrence, not evidence of a productive or usual particle.
+- Global safeguards explicitly preserve the secondary status of Fattah examples, the single-token status of `=ow`, and the distinction between outward-motion `=(e)r` and `=(a)r` ‘hit/strike’.
+
+**Result:** bounded source/assessment alignment pass. The 12 items remain a teacher blueprint, not a student quiz. No learner response data, pilot, psychometric statistics, independent speaker review or corpus PDF/WAV inspection exists. The blueprint does not authorize a lesson number or learner release.
+
+No `lessons/index.json`, production data, `main`, deployment or merge changed. PR #144 remains Draft/open and publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
