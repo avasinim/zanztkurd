@@ -2315,3 +2315,22 @@ Updated:
 Evidence remains Harsini of Harsin only. Existing notes record earlier printed-page image verification; no new page-image inspection, corpus transcription, WAV listening, expert/speaker review, learner pilot or psychometric validation was performed. V4.11 remains Sorani teacher/research prose, not learner-facing Laki text. No canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 240. Derivation-chain and morphological-boundary final QA — 2026-12-15
+
+Final document-level comparison of V4.11, glossary V1.5, the derivation productivity/morpheme-segmentation audit, the derivation inventory cross-audit, §239 agent/action suffix QA and the existing reduplication/compounding audits returned PASS. The reviewed materials consistently distinguish affixal derivation, compounding, reduplication, inflection, lexicalized forms and category/function transpositions.
+
+The source introduction notes category transpositions (adjectives used as nouns, nouns as adjectives, nouns/adjectives adverbialized), but the reviewed Chapter 4 organizes word formation through derivation, reduplication and compounding. No separately systematized productive zero-derivation/conversion paradigm is established. Decision: retain supported category flexibility as an observation; do not add a fourth conversion unit, invent zero morphemes or assign lesson IDs.
+
+Layered examples remain distinct: `čuwīn → čuwīna` and `nameyn → nameyna` (material adjective plus concrete-noun `-a`); `xan- → xana` (action noun); `qwitqwitkara` and `(māɫ)hāɫunīšāndara` (compound plus later `-a`); `dasgīrānī` (action-noun `-gīrān` plus outer `-ī`); `döwla(t) → döwlaman` vs `döwɫaman → döwɫamanī`; and `šīrxwar`, where a source-listed derivational suffix occurs inside a complete dependent compound. Lexical prefixes remain distinct from verbal inflectional prefixes.
+
+New artifact:
+- `laki/research-drafts/Course2_Harsini_DerivationChain_MorphologicalBoundary_Final_QA_v1_0_2026-12-15.md` — created; read-back verification pending.
+
+Updated:
+- `laki/curriculum-status.json` — QA registered; JSON parsed successfully.
+
+No lesson or glossary edit was required. Evidence remains Harsini of Harsin only. No new source-page image inspection, corpus transcription retrieval, WAV listening, independent speaker/expert review, learner pilot or psychometric validation was performed in this pass. V4.11 remains Sorani teacher/research prose, not learner-facing Laki text. No canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
