@@ -45,3 +45,7 @@ Kind regards,
 ---
 
 **Sending note:** This is a prepared draft only. Replace `[Your name]` and review the recipients before sending. No message has been sent.
+
+---
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
