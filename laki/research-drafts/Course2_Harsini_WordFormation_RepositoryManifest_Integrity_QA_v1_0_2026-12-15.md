@@ -123,3 +123,16 @@ Identified conflicting source positions: Mohammadirad (2020) Figure 17 p.162 map
 Recursive branch tree count must be refreshed after this addition. No canonical lesson, `lessons/index.json`, production data, merge or deployment changed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 12. Harsini A-past detailed-source verification — §300 — 2026-12-16
+
+Refined the earlier source-disagreement finding using the dedicated Laki Harsini entry in Mohammadirad (2020):
+- Appendix 3 §8.3.1.7.2, p.384: A-past clitic indexing is explicitly absent.
+- Appendix 3 §8.3.1.7.5, p.387, examples (1022)–(1023): verbal affix indexes A, clitic indexes O in present and past.
+- Figure 24 p.184 and Chapter 5 §5.5.1 p.234 n.87 agree; Rasekh-Mahand (2024:241–242) independently agrees.
+- Figure 17 p.162 remains an apparent map-level inconsistency, with cause unverified.
+
+Updated student C1, teacher key, variety-separated blueprint, comparison matrix and example-selection QA. Harsini's detailed-source classification is supported; Figure 17 explanation, independent specialist review and learner release remain HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
