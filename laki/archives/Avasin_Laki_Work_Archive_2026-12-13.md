@@ -3491,3 +3491,16 @@ Cross-checked a similar Harsini sentence in Belelli (2021), examples (210) p.118
 No student/teacher assessment wording or source transcription was changed because the assessed Harsini examples (1022)–(1023) carry `EL[LakH]`, not `CG[LakH]`. No live lesson index, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 305. Harsini clitic examples: CG and published-source crosswalk — 2026-12-16
+
+Updated `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PictureStory_SourceTag_QA_v1_0_2026-12-16.md` with an item-by-item audit of the full Appendix 3 §8.3.1.7 section.
+
+The audit establishes that only (1007) and (1017) carry the tag `CG[LakH]`; both are Chore girl picture-story elicitation items. No exact matching token was located for either in the searchable text of Belelli’s 2021 book/corpus, but this limited search does not prove that no related 2016 source item exists.
+
+Examples (1012), (1016) and (1020) are **not CG-tagged**. Mohammadirad explicitly attributes them to Belelli (2016:225, 225, 186), respectively. Corresponding material is located in Belelli (2021): Text 1 [1:63], printed p.354; Text 1 [1:68], also examples (210) p.118 and (259) p.138; and Text 4 [4:124], printed p.294. Source-specific spelling/segmentation differences are preserved and not normalized.
+
+This corrects the earlier broad “crosswalk partial” note: the three explicitly published-source items are cross-referenced; only the two CG-tagged elicitation examples lack a located 2021 corpus counterpart. No assessment transcription or learner-facing content was changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
