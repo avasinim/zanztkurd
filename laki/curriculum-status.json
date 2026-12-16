@@ -5403,5 +5403,22 @@
       "No learner assessment or canonical lesson ID approved"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsThreeVarietyAssessmentExampleSelectionQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_ThreeVariety_AssessmentExampleSelection_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "three-variety-example-selection-complete; Kakavandi-page-independent-recheck-HOLD; learner-release-HOLD",
+    "examples": {
+      "kakavandi": "Mohammadirad 2020, Appendix 3 §8.3.1.6, p.378, example (972), māhī-a=m; 1SG A-past clitic",
+      "harsini": "Belelli 2021, §3.3.2, pp.97–98, example (107), bin=ī; 3SG adpositional complement",
+      "cesin": "Rasekh-Mahand 2024, pp.242–243, example (30), ben=et; 2SG direct object"
+    },
+    "controls": [
+      "Preserve original transcription, gloss and translation",
+      "No pan-Laki generalization",
+      "Independent linguistic review and speaker review remain required",
+      "No student assessment or canonical lesson ID approved"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
