@@ -25,7 +25,7 @@ Recorded examples include:
 - sound-symbolic forms `taktak` ‘knock’, `čiřčiř` ‘drip’, `wāpwāp` ‘bow-wow’, `qwitqwit` ‘cluck-a-luck’, `myowmyow` ‘meow-meow’;
 - forms with linking material such as `kiz → kizakiz` ‘(continuous or intense) burning sensation’ and `qwit → qwitöqāt` ‘(continuous or intense) cackling’.
 
-Teaching control: these are not one uniform semantic rule. Repetition may signal intensity, continuity, sound imitation or lexicalized meaning. Do not assign one gloss (“very”) to all reduplicated forms.
+Teaching control: these are not one uniform semantic rule. Repetition may signal intensity, continuity, sound imitation or lexicalized meaning. Do not assign one gloss (“very”) to all reduplicated forms. Belelli explicitly describes echoic reduplication as very productive, including neologisms and wordplay in the Harsini texts; this productivity claim applies to echoic reduplication, not automatically to every reduplication pattern.
 
 ### 2.2 Repetition with sound alternation
 
@@ -33,7 +33,7 @@ The source includes `řasm → řasmřosüm` ‘customs and traditions’, with 
 
 ### 2.3 Uncertain internal material
 
-For `dūr → düredür` ‘afar, far away’, the source leaves open whether the medial `-e-` is related to Persian ezāfe or is a special change in this particular reduplicated form. Retain the uncertainty; do not teach `-e-` as a productive reduplication linker.
+For `dūr → düredür` ‘afar, far away’, the source leaves open two analyses: `-e-` may be assimilable to Persian ezāfe `=e`, or it may be an occasional variant of the reduplication linker `-a-`, perhaps conditioned by the phonological context. In §3.1.5.1 the author separately treats the Persian-like `=e` as a fixed, non-productive element in the two cited cases; preserve this cross-section nuance rather than forcing one categorical analysis. Retain both source alternatives; do not teach `-e-` as a productive reduplication linker.
 
 ### 2.4 Reduplication vs distributive phrase construction
 
@@ -44,11 +44,13 @@ A separate construction repeats a noun or other lexical item with `=a`, expressi
 
 This is not identical to lexicalized reduplicated words such as `töntön` or `taktak`. The construction `xana va xana` ‘from smile to smile’ is recorded in the Harsin corpus; Belelli notes that the role of `va` may be connected with the final `-a` of the repeated word. Do not treat this tentative observation as a general rule for `va`.
 
+Echoic reduplication is explicitly described by Belelli as very productive, with new formations and wordplay in the Harsini texts. The source also groups the repeated-word `=a` construction under distributive reduplication; forms such as `yaka yak` can additionally be discussed as distributive reduplicated adverbials in §3.9.1. Keep the descriptive classification of the construction and its discourse/semantic reading separate.
+
 ## 3. Compounding: distinguish the two principal types
 
 ### 3.1 Copulative compounds (§4.3.1)
 
-The source characterizes these as combinations where both members contribute as semantic heads, often synonymous or complementary, producing a combined/collective meaning. Examples recorded in the source audit:
+The source characterizes these as combinations where both members contribute as semantic heads, often synonymous or complementary, producing a combined/collective meaning. Belelli describes compounding overall as the most productive mechanism of lexical innovation in Harsini. Examples recorded in the source audit:
 - `dam` ‘mouth’ + `řü` ‘face’ → `damřü` ‘face’;
 - `žin` ‘wife’ + `šü` ‘husband’ → `žinšü` ‘wife and husband, married couple’;
 - `dar` ‘door’ + `peykar` ‘shape, frame’ → `darpeykar` ‘whole door, whole house’;
