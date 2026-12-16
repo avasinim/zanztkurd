@@ -3039,3 +3039,27 @@ WF08's base `dür` and unresolved medial `-e-` are consistent with the V4.11 sou
 - No canonical lesson ID, learner release, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 282. Course 2 Q13–Q18 key reconciliation and student-copy answer-leak repair — 2026-12-16
+
+Re-audited the live teacher assessment bank and student copy against the Q13–Q18 parity record.
+
+### Finding
+
+The compact key list in the previous Q13–Q18 parity QA was stale and did not match the live teacher-bank answer table. The verified teacher keys are **Q13 C, Q14 D, Q15 A, Q16 B, Q17 C, Q18 D**. The teacher-bank rationale and distractor audit corroborate these positions. The previous parity QA's listed sequence (B, A, B, A, A, A) is superseded.
+
+The student copy also inadvertently exposed the answer and rationale for Q15, Q16 and Q18. Those three answer/rationale blocks were removed from the student copy; all question stems and A–D options were preserved. The teacher answer key and rationales remain in the teacher bank.
+
+### Verification and controls
+
+- The updated parity QA now records the live key sequence and this correction.
+- The student copy was edited only to remove the three exposed answer/rationale blocks; no stem, option, scoring or question order was changed.
+- The teacher bank was not changed.
+- The 12-item/24-point WF blueprint and its separate rubric QA remain independent from this 18-item/26-point assessment.
+- No learner pilot, psychometric validation, independent Laki expert review or formal testing approval is claimed.
+- Evidence remains Harsini of Harsin only.
+- No canonical lesson ID, live `lessons/index.json` entry, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
