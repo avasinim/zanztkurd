@@ -1,27 +1,27 @@
-# Course 2 — Harsini glossary 66-lexeme source-boundary cross-audit
+# Course 2 — Harsini glossary 68-lexeme source-boundary cross-audit
 
 **Date:** 2026-12-15  
 **Status:** core lexical-table cross-audit; teacher/research only; Harsini of Harsin; publication HOLD.
 
 ## 1. Scope and method
 
-Reviewed all 66 data rows in §2 of `Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md` against the existing Chapter 4 source audit, derivation productivity/segmentation audit, and reduplication/compounding boundary audit. This is a document-to-document evidence-boundary check, not a new independent reading of printed page images. The separate 27-row §2.1 additional-example table is outside this 66-row count.
+Reviewed all 68 data rows in §2 of `Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md` against the existing Chapter 4 source audit, derivation productivity/segmentation audit, and reduplication/compounding boundary audit. This is a document-to-document evidence-boundary check, not a new independent reading of printed page images. The separate 27-row §2.1 additional-example table is outside this 68-row count.
 
 ## 2. Coverage accounting
 
-| Category in the 66-row table | Rows | Audit control |
+| Category in the 68-row table | Rows | Audit control |
 |---|---:|---|
-| Derivational suffix examples | 15 | Keep `-ī`, `-ī(n)/-īn`, `-in`, and `-a` functions distinct; preserve source forms and the limits on productivity. |
+| Derivational suffix examples | 17 | Keep `-ī`, `-ī(n)/-īn`, `-in`, and `-a` functions distinct; preserve source forms and the limits on productivity. |
 | Prefix-derived forms | 9 | Keep lexical `hām-`, `nā-`, `bī-`, `bā-` separate from verbal inflectional prefixes; preserve alternative analyses for `bī-/bā-`. |
 | Lexical reduplication and sound-symbolic forms | 10 | Separate direct repetition, echoic forms, linking material and uncertain forms. |
 | Distributive repeated-word constructions | 5 | Preserve printed forms; do not insert `=a` where it is not printed or infer a universal linker. |
 | Copulative compounds | 5 | Preserve semantic coordination, `=ö` where printed, and the source's uncertain gloss for `daspā`. |
 | Determinative compounds | 22 | Preserve dependent/descriptive subtypes, head/qualifier order and source-specific lexical meanings. |
-| **Total** | **66** | **All 66 rows accounted for.** |
+| **Total** | **68** | **All 66 rows accounted for.** |
 
 ## 3. Cross-audit finding and correction
 
-A wording inconsistency was found in the boundary audit, not in the glossary's lexical rows. In §4.1, the audit had listed `māŋašöw` and `pīražin` as examples of internal `-a-`, while §3.3.2 and §3.4, the glossary and the full cross-artifact QA correctly state that Belelli does not separately segment an internal `-a-` in either form.
+A structural defect and a counting error were found in this audit pass. The 68-row lexical block beginning `dözī` lacked its own Markdown header and separator; a five-column header and separator have now been inserted. The first 15-row diminutive table remains a separate table. The prior 66-row count also omitted two derivational suffix examples (`bānin`, `čirkin`), so the suffix category is corrected from 15 to 17. The source-boundary wording correction below remains in force. In §4.1, the audit had listed `māŋašöw` and `pīražin` as examples of internal `-a-`, while §3.3.2 and §3.4, the glossary and the full cross-artifact QA correctly state that Belelli does not separately segment an internal `-a-` in either form.
 
 Corrected `Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12-15.md` §4.1: internal `-a-` is described generally, and `māŋašöw`/`pīražin` are explicitly excluded as confirmed segmentations. Their printed forms remain unchanged. This removes the contradiction without inventing a morpheme boundary.
 
@@ -47,9 +47,9 @@ Corrected `Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12
 
 ## 5. Decision
 
-**PASS** for accounting and source-boundary consistency of the 66-row core lexical table after the boundary-audit wording correction. No lexical row or printed form in the glossary was changed in this pass.
+**PASS** for accounting and source-boundary consistency of the 68-row core lexical table after correcting the table structure, the two omitted `-in` examples, and the boundary-audit wording. No lexical form, gloss or source analysis was changed in this pass; only the missing table header/separator was added.
 
-Limitations: the 27-row §2.1 additional-example table was not included in the 66-row accounting; no new printed-page image inspection was possible because the repository PDF endpoint remained inaccessible to the retrieval service; no corpus transcript/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis was performed. Evidence remains Harsini of Harsin only. The glossary remains a pre-draft index/checklist, and V4.11 remains Sorani teacher/research prose, not learner-facing Laki lesson text. The WF01–WF12 assessment coverage gap remains open.
+Limitations: the 27-row §2.1 additional-example table was not included in the 68-row accounting; no new printed-page image inspection was possible because the repository PDF endpoint remained inaccessible to the retrieval service; no corpus transcript/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis was performed. Evidence remains Harsini of Harsin only. The glossary remains a pre-draft index/checklist, and V4.11 remains Sorani teacher/research prose, not learner-facing Laki lesson text. The WF01–WF12 assessment coverage gap remains open.
 
 No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
