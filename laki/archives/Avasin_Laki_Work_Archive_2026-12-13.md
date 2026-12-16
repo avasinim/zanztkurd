@@ -2561,3 +2561,26 @@ New QA artifact: `laki/research-drafts/Course2_Harsini_CopulativeCompounds_p220_
 Limitations: accessible full-text rendering used; no fresh printed PDF page-image inspection, new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 257. Determinative compounds on Belelli pp.222–225 — 2026-12-16
+
+Audited §4.3.2 against V4.11, glossary V1.5, the compounding source-verification note and the existing boundary audit. Formal §4.3.2 divides determinative compounds into dependent and descriptive types. Dependent compounds express a case relation, usually genitive, between a qualified semantic head (noun, adjective or verbal stem) and a qualifier (noun, adjective or adverb); qualifier/head order varies, and vocalic linkers `-a-` or `-ā-` are very rare. Descriptive compounds have a head noun accompanied by an appositional noun or qualifying adjective; `-a-` may link the elements or be absent, and order varies.
+
+Concordance covered all source groups:
+- Dependent, qualifier before head: `šübirā`, `birāžin`, `bowažin`, `hāɫužin`, `mamužin`.
+- Dependent, head before qualifier: `kwiř pādišā`, `kaf köwš`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `pišt čam`, `žīr baqaɫ`, `sarčupī`, `sarā).
+- Owner-head subgroup: `sā māɫ`, less integrated `sāhib ʕazā).
+- Place/house elements: `tafrīgā(h)`, `mirdašurxāna); preserve the source's note that `gā(h)` and `xāna` may elsewhere be analysed as derivational suffixes.
+- Verbal-origin second members: `šīrxwar`, `fātakar`, `xanabanān`, `ziɫatirik). The lesson's `šīrxwar) Sorani gloss was refined to include both ‘newborn’ and ‘nursling’.
+- Kinship forms with Past stem `zā-): `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, `kwiřarzā), plus source-mentioned `nöwzā(d)). Preserve the old oblique `-r) on some first members; do not treat `zā-) as a productive suffix or segment `nöwzā(d)) without evidence.
+- Later derivation on compound lexemes: `qwitqwitkara`, `(māɫ)hāɫunīšāndara), `dasgīrānī), `nāmzadī).
+- Descriptive compounds: `dasabirā`, `māŋašöw`, `kaɫašer), `dā kaɫiŋ`, `bowa kaɫiŋ`, `zuwān gwij(i)ra), `kalāsyāw`, `bīvažin`, `pīramard`, `pīražin`, `kamdas`, `xwiš(h)āɫ`, `badbaxt`, `řīčarmī), `lampiř).
+
+Boundaries retained: no universal head/qualifier order; `-a-) is not separately segmented in `māŋašöw) or `pīražin); final `-a) in `zuwān gwij(i)ra) remains only “apparently” suffixed; old `-r) is not a productive suffix; `zā-) is the Past stem ‘give birth’; compound members such as `-xwar), `-kar), `-banān) and `-gīrān) must be understood at the relevant morphological level, not used to erase compound structure. Outer `-a) and `-ī) are subsequent derivational operations.
+
+V4.11's dependent-compound opening definition now explicitly states the case relation (usually genitive), the possible head categories and qualifier categories. Glossary V1.5 already indexed the source forms and cautions, so it was not changed. New QA artifact: `laki/research-drafts/Course2_Harsini_DeterminativeCompounds_p222_225_SourceLessonGlossary_Concordance_QA_v1_0_2026-12-16.md`; registered in `laki/curriculum-status.json`.
+
+Limitations: published PDF full-text rendering and existing source-verification materials used; no new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
