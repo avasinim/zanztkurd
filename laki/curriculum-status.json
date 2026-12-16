@@ -4416,5 +4416,27 @@
     ],
     "limits": "No new PDF image, corpus transcript, WAV, speaker/expert review, learner pilot or psychometric validation; Harsini-of-Harsin only; no lesson registration or production change.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniMaterialAdjectiveSuffixConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_MaterialAdjectiveSuffix_ī_n_in_Concordance_QA_v1_0_2026-12-15.md",
+    "status": "editorial-source-concordance-QA; teacher-research-only; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §4.1, pp.213–218",
+    "compared": [
+      "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Productivity_MorphemeSegmentation_Audit_v1_0_2026-12-15.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Inventory_Lesson_Glossary_CrossAudit_v1_0_2026-12-15.md"
+    ],
+    "finding": "Glossary previously indexed only two of five material/colour adjective examples. Updated glossary and lesson to preserve all five printed forms and clarify that -ī(n) / -īn is an index shorthand, not a proven unified allomorphy rule.",
+    "examples": [
+      "zař → zařī",
+      "taɫā → taɫāʔī",
+      "nama(d) → nameyn",
+      "ču → čuwī(n)",
+      "saŋ → sangīn"
+    ],
+    "boundary": "Keep -in examples bānin and čirkin separate; keep subsequent concrete-noun -a in čuwīna/nameyna separate.",
+    "limits": "No new PDF image, corpus transcript, WAV, speaker/expert review, learner pilot or psychometric validation; Harsini-of-Harsin only; no lesson registration or production change.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
