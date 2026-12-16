@@ -140,3 +140,9 @@ The official TFS Working Group (2011) page was checked in full (19 story-text it
 The new §314 audit verifies the two explicit CG[LakH] examples (1007) and (1017), their item locators (6 and 1), and their source glosses. In (1017), `ow=š` is additive and final `=ē` is possessive. Neither token supplies a modal response. The thesis's statement that at least three native speakers (rarely two) were interviewed for each language is general methodology only; it does not attribute these tokens to a named/coded speaker or a particular session. No same-speaker assumption is made. Full response-level modality and learner release remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 18. Public-data discoverability — §315 — 2026-12-16
+
+Checked the author's current public Data page and archive list. The Proclitics dataset contains thesis-derived paradigms and numbered examples, not the full Harsini Chore Girl recording or item-by-item transcript. The public archived audio collections listed are Hewramî recordings. No separate public 2017 Harsini CG audio, transcript or speaker/session metadata was identified. This does not rule out private or unpublished records. Keep response-level modality and learner release on HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
