@@ -4141,5 +4141,35 @@
     "scope": "Coordination and discourse linkage; parataxis; ki/ka/gi/ga complementizer variants; complement clauses and semantic mood selection; restrictive/non-restrictive/cleft/indefinite relatives; temporal, purpose, consequence, causal, concessive and comparative adverbial clauses; conditionals and unresolved ambiguity.",
     "relatedAssessment": "laki/research-drafts/Course2_Harsini_Syntax_Coordination_Subordination_Assessment_Blueprint_v1_0_2026-12-15.md",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniAdpositionsAdverbsConjunctionsCrossAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Adpositions_Adverbs_Conjunctions_CrossAudit_v1_0_2026-12-15.md",
+    "status": "teacher-facing-category-boundary-cross-audit; Harsin-only; not-learner-lesson",
+    "source": "Belelli 2021, §§3.9–3.12 and §3.14.1",
+    "scope": "Cross-checks adverb/adposition overlap, va/=a construction, conjunction versus discourse-particle status, word/phrase coordination versus clause-level syntax, evidence provenance and curriculum redundancy.",
+    "relatedAudits": [
+      "laki/research-drafts/Course2_Belelli_Harsini_Adverbs_SourceAudit_2026-12-15.md",
+      "laki/research-drafts/Course2_Belelli_Harsini_Adpositions_SourceAudit_2026-12-15.md",
+      "laki/research-drafts/Course2_Belelli_Harsini_Conjunctions_SourceAudit_2026-12-15.md"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LegacyHarsiniAdpositionsAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Adpositions_SourceAudit_2026-12-13.md",
+    "status": "legacy-teacher-research-audit; Harsin-only; retained-not-learner-lesson",
+    "scope": "Earlier teacher/research summary; retained for continuity; detailed 2026-12-15 page-level audit is the primary working reference.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LegacyHarsiniAdverbsDiscourseParticlesAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Adverbs_DiscourseParticles_SourceAudit_2026-12-13.md",
+    "status": "legacy-teacher-research-audit; Harsin-only; retained-not-learner-lesson",
+    "scope": "Earlier teacher/research summary; retained for continuity; detailed 2026-12-15 page-level audit is the primary working reference.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LegacyHarsiniConjunctionsAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Conjunctions_SourceAudit_2026-12-13.md",
+    "status": "legacy-teacher-research-audit; Harsin-only; retained-not-learner-lesson",
+    "scope": "Earlier teacher/research summary; retained for continuity; detailed 2026-12-15 page-level audit is the primary working reference.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
