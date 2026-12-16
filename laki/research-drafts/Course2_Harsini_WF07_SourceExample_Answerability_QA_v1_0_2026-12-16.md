@@ -3,7 +3,7 @@
 **Date:** 2026-12-16  
 **Status:** bounded assessment-blueprint refinement; teacher/research only; Harsin-only; publication HOLD.  
 **Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 4 §4.2, printed pp.218–220.  
-**Compared:** Course 2 WF01–WF12 assessment blueprint; V4.11 word-formation lesson draft §3.5; red uplication source/lesson/glossary concordance QA.  
+**Compared:** Course 2 WF01–WF12 assessment blueprint; V4.11 word-formation lesson draft §3.5; reduplication source/lesson/glossary concordance QA.  
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
 
 ## 1. Finding
