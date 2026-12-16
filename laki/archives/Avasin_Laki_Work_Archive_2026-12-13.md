@@ -2854,6 +2854,8 @@ Compared WF07 in the separate 12-item/24-point Course 2 word-formation teacher b
 
 **Result:** bounded source-example and assessment-answerability correction. This is not a new linguistic analysis, a new transcription, or empirical validation of the test.
 
+**Repository-integrity follow-up:** refreshed `Course2_Harsini_WordFormation_RepositoryManifest_Integrity_QA_v1_0_2026-12-15.md` and its curriculum-register entry after adding the WF07 QA artifact. Recursive branch tree contains 579 entries (`truncated=false`); all 22 filtered Course 2 Harsini word-formation/derivation/reduplication/compounding/assessment QA artifact references resolve, with zero missing or blank paths. The six core lesson/glossary/assessment/index paths are present. `lessons/index.json` remains unchanged at SHA `31fbda7326cc32b66b021430cb92ea00e75ae9ec`.
+
 **Limits:** the accessible published full-text rendering and existing source/lesson concordance were used; no fresh printed PDF page-image inspection, corpus transcription/WAV review, independent Harsini speaker/linguist review, learner pilot, difficulty/discrimination analysis, inter-rater reliability estimate or psychometric validation was performed. All claims remain Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; the blueprint remains teacher-facing and separate from the 18-question/26-point student copy. The previously documented coverage gap between these assessment forms remains open.
 
 No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged.
