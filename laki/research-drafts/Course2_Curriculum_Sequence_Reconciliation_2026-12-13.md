@@ -129,3 +129,21 @@ The following Course 2 topic audits are registered in `laki/curriculum-status.js
 - Belelli, Sara. 2024. “Laki Nominal Morphology in Historical and Comparative Perspective.” *Studia Iranica* 53(1): 7–37. DOI: 10.2143/SI.53.1.3295459.
 - Geravand et al. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2): 295–314.
 - Rasekh-Mahand, Mohammad. 2024. “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features.” DOI: 10.1515/9783111168852-007.
+
+
+
+## 8. Research coverage refresh — 2026-12-16
+
+The original 24-theme table above records the state of the evidence map on 2026-12-13. Its coverage notes for themes 19, 20, 21 and 22 have since been updated by the separate dated status refresh:
+
+`laki/research-drafts/Course2_24Theme_ResearchCoverage_StatusRefresh_v1_0_2026-12-16.md`.
+
+Important corrections:
+- Theme 19 now has a focused primary-source audit of complex predicates and verbal particles (Belelli §3.13.2, pp.152–157). It remains teacher-only and Harsini-specific.
+- Theme 20 has a conversion/category-flexibility audit. The source supports category flexibility but does not establish a productive zero-derivation process; the historical “conversion” label remains unresolved.
+- Theme 21 has bounded source/lesson/glossary concordance and a cross-artifact consistency pass for reduplication and compounding. This does not amount to a fresh full page-image or corpus-audio audit.
+- Theme 22 has an argument-structure/alignment/information-structure audit in addition to the syntax audit. A dedicated corpus-based word-order analysis remains incomplete; no categorical SOV rule is asserted.
+
+The 24 themes remain proposed and unnumbered. The historical lessons 35–40 conflict remains unresolved. Harsini evidence remains Harsini-specific. No learner-facing Laki prose, canonical lesson numbering, `lessons/index.json` entry, production change, merge or release is authorized by this refresh.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
