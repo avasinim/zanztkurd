@@ -2928,7 +2928,7 @@
     ]
   },
   "course2WordFormationAssessmentBlueprint": {
-    "status": "teacher-assessment-blueprint-drafted; WF03 refined from printed p.214; WF06 clarified against printed p.218; not learner-ready",
+    "status": "teacher-assessment-blueprint-drafted; WF03 refined from printed p.214; WF06 clarified against printed p.218; WF09-WF11 rubric/terminology refined against printed pages; not learner-ready",
     "file": "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md",
     "source": "Belelli (2021), Chapter 4 §§4.1–4.3, pp.213–225",
     "itemCount": 12,
@@ -2982,6 +2982,13 @@
         "finding": "WF05 already matched printed pp.215–216. WF06 omitted the source's Persian-like ham- borrowed-word form and compressed the bī-/bā- analysis.",
         "correction": "WF06 now records ham- in hamsāda/hamsāya without free-alternation claims and describes bī-/bā- as prepositional elements attached to a nominal base with an alternative copulative-compound analysis.",
         "sourceImages": "Belelli (2021), printed pp.215–218 visually inspected."
+      },
+      {
+        "date": "2026-12-16",
+        "item": "WF09-WF12",
+        "finding": "Printed-source image review confirmed content, but three rubric/terminology precision issues were present: WF09 did not explicitly require two examples; WF10 did not operationalize one example per subtype and head-qualifier direction; WF11 used non-source 'open-NP' label and compressed distinct =a functions.",
+        "correction": "WF09 marking now requires two source examples; WF10 marking requires one dependent and one descriptive example with their head-qualifier relation; WF11 now uses open/free compound terminology, explains head+determiner, distinguishes compound =a, demonstrative =a and distributive repeated-word =a, and separates =ö and final -a.",
+        "sourceImages": "Belelli (2021), printed pp.220–225, 85 and 87 visually inspected."
       }
     ]
   },
@@ -5154,6 +5161,29 @@
       "No corpus transcription PDF or WAV reinspection/listening",
       "No independent Harsini speaker/linguist review, learner pilot or psychometric validation",
       "WF05/WF06 blueprint remains teacher-facing, not learner-ready"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniWF09WF12AssessmentAnswerabilityQA": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course2_Harsini_WF09_WF12_Assessment_Answerability_QA_v1_0_2026-12-16.md",
+    "status": "WF09-WF12-source-answerability-pass-after-rubric-and-WF11-terminology-refinement; teacher-research-only; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §§4.2–4.3, printed pp.218–225; Chapter 3 §§3.1.5.2 and 3.1.6.2, printed pp.85 and 87",
+    "findings": "WF09 source definition/examples verified; WF10 dependent/descriptive distinction and both constituent orders verified; WF11 marker/particle/suffix distinctions confirmed; WF12 remains answerable as a two-caution source-criticism item.",
+    "corrections": "WF09 marking requires two source examples; WF10 marking requires one example per determinative subtype and correct head-qualifier relation; WF11 replaces non-source 'open-NP' terminology with 'open/free compound', states canonical head+determiner structure, distinguishes three =a functions, =ö and final -a, and preserves tentative -a in zuwān gwij(i)ra.",
+    "sourceImages": "Printed pp.220–225, 85 and 87 visually inspected.",
+    "safeguards": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "both copulative members are semantic heads; determinatives remain head-qualifier relations",
+      "preserve dependent/descriptive subtype hierarchy and variable order",
+      "keep -a-, open/free compound =a, demonstrative =a, distributive repeated-word =a, coordination =ö and final -a distinct",
+      "preserve the tentative status of final -a in zuwān gwij(i)ra",
+      "WF12 remains source criticism, not empirical assessment validation"
+    ],
+    "limits": [
+      "No corpus transcription PDF or WAV reinspection/listening",
+      "No independent Harsini speaker/linguist review, learner pilot or psychometric validation",
+      "Teacher blueprint remains separate from the learner student-copy assessment; no learner release"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
