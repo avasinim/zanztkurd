@@ -3478,3 +3478,16 @@ Chapter 1 §1.5, pp.30–32, distinguishes natural data, elicitation tasks and p
 Decision: PASS for confirming the example-level `EL[LakH]` source tag and excluding natural-corpus attribution; HOLD for the exact expansion/task provenance and learner release. No source form, gloss, translation or example locator changed. No live lesson index, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 304. Harsini CG picture-story source-tag clarification — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PictureStory_SourceTag_QA_v1_0_2026-12-16.md`.
+
+Mohammadirad (2020), Chapter 1 §1.5.2.1, Table 3, p.38, explicitly defines **CG** as the **Chore girl** picture-story task and places the picture stories within elicitation methodology. Thus a Harsini example tagged `CG[LakH]` is a picture-story elicitation item, not a published-grammar citation. This must remain distinct from the separate Belelli (2016) supplementary-source channel and from `EL[LakH]` tags whose abbreviation is not explicitly expanded in the available list.
+
+Cross-checked a similar Harsini sentence in Belelli (2021), examples (210) p.118 and (259) p.138, text locator `[1:68]`. This establishes an independently corpus-attested sentence in Belelli’s book but does not prove token identity with any Mohammadirad CG-tagged example. Full example-by-example crosswalk remains partial.
+
+No student/teacher assessment wording or source transcription was changed because the assessed Harsini examples (1022)–(1023) carry `EL[LakH]`, not `CG[LakH]`. No live lesson index, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
