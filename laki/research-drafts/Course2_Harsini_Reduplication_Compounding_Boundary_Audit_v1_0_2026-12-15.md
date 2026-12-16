@@ -117,11 +117,11 @@ The legacy source-verification note (`Harsini_Compounding_Source_Verification_20
 - Existing examples `šübirā`, `birāžin`, `bowažin`, `kwiř pādišā`, `kaf köwš`, `pišt čam`, `žīr baqaɫ`, `šīrxwar`, `fātakar`, `xanabanān`, `ziɫatirik`, and the `zā-` kinship group remain included in the detailed source-verification note; preserve its printed segmentation and glosses.
 
 **Descriptive determinatives — exact form/segmentation controls**
-- `kaɫašer) is the printed compound form with emphatic `ɫ); its first member is `kala) ‘head’. Do not normalize the compound back to `kal`.
-- `māŋašöw) and `pīražin) are source forms; the source does not separately segment an internal `-a-` in either example. Do not insert linker segmentation solely because the broad compound description mentions a linker.
-- `dasabirā) means ‘half-brother, best friend’; do not add ‘sister’ to the gloss.
-- `zuwān) in `zuwān gwij(i)ra) means ‘tongue’ as a body part, not ‘language’; preserve the tentative status of final `-a).
-- `pīražin) ‘old woman/lady’, `bīvažin) ‘widow’, and `pīramard) ‘old man’ must not be conflated.
+- `kaɫašer` is the printed compound form with emphatic `ɫ); its first member is `kala` ‘head’. Do not normalize the compound back to `kal`.
+- `māŋašöw` and `pīražin` are source forms; the source does not separately segment an internal `-a-` in either example. Do not insert linker segmentation solely because the broad compound description mentions a linker.
+- `dasabirā` means ‘half-brother, best friend’; do not add ‘sister’ to the gloss.
+- `zuwān` in `zuwān gwij(i)ra` means ‘tongue’ as a body part, not ‘language’; preserve the tentative status of final `-a).
+- `pīražin` ‘old woman/lady’, `bīvažin) ‘widow’, and `pīramard) ‘old man’ must not be conflated.
 
 **Editorial outcome:** the older glossary is explicitly a pre-draft and not a normative lesson source. Use the published Belelli source and the page-specific source-verification note for examples; use the glossary only as an index/checklist, never as independent evidence. The source forms and glosses above are retained as Harsini-of-Harsin data, not generalized to all Laki.
 
