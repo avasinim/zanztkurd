@@ -1971,3 +1971,15 @@ The published book explicitly says its transcription orthography is provisional 
 **Source:** Belelli (2021), Chapter 4 §4.1, pp.213–218; transcription note pp.ix–x. PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 221. Harsini reduplication and compounding boundary audit — 2026-12-15
+
+Added `laki/research-drafts/Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12-15.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniReduplicationCompoundingBoundaryAudit`.
+
+The audit separates direct lexical repetition, sound-symbolic forms, repetition with linking material, vowel/initial-sound alternation, and distributive repeated-word constructions. It preserves the unresolved medial `-e-` in `düredür`. It distinguishes copulative compounds (two semantic heads) from determinative compounds (qualifier/head relation), including both attested orders and noun/adjective combinations. It also distinguishes internal linker `-a-`, clitic `=a`, and coordination clitic `=ö`, and keeps nominal compounds separate from complex verbs in §3.13.2.
+
+Examples and glosses are kept as recorded in the source audit, including uncertainty markers. The artifact is Harsini-of-Harsin specific and teacher/research only. It is based on the existing page-specific source audit and previously recorded text verification; the PDF endpoint could not be reopened through web retrieval in this pass, so no new visual page-image, corpus WAV or transcription verification is claimed. No learner-facing prose, quiz, answer key, canonical lesson number or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source:** Belelli (2021), Chapter 4 §§4.2–4.3, pp.218–225; cross-references Chapter 3 §§3.1.5–3.1.6 and §3.13.2.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
