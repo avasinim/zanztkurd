@@ -5902,5 +5902,41 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsiniBelelli2014CorpusTokenCliticEvidenceMicroAuditQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusToken_CliticEvidence_MicroAudit_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "source-located-seven-text-corpus-tokens-audited; DoBeS-conversation-token-separated; category-boundaries-preserved; audio-alignment-HOLD; cross-variety-generalization-HOLD; CG-response-HOLD; learner-release-HOLD",
+    "source": "Belelli 2021 §2.5.3 p.68 examples (20)-(23); §3.12 pp.143-144 examples (294)-(296)",
+    "corpusLocators": [
+      "[7:12]",
+      "[7:10]",
+      "[1:120]",
+      "[6:168]",
+      "[2:24]",
+      "[2:76]"
+    ],
+    "separateDoBeSLocator": "[laki_conv_1, 4:19-4:21]",
+    "categories": [
+      "=ö coordinating conjunction",
+      "=īš additive particle (separate DoBeS example)",
+      "BP pronominal clitics/person markers",
+      "direct marker =a",
+      "clitic copula"
+    ],
+    "decisions": [
+      "preserve optional/unstable /i/ notation and source morpheme boundaries",
+      "do not count laki_conv_1 as one of the seven corpus texts",
+      "do not infer universal Laki distribution from Harsini-only examples",
+      "do not use these tokens as Chore Girl modal response evidence"
+    ],
+    "audioDownloadedOrListened": false,
+    "actions": [
+      "created token-level clitic evidence micro-audit",
+      "updated archive, curriculum status, evidence provenance, corpus identity boundary and manifest",
+      "no source examples, learner assessment or live lesson changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
