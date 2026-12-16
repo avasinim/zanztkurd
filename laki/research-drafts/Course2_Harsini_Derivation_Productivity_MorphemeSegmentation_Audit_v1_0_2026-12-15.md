@@ -93,3 +93,24 @@ This is a teaching-design proposal only. No lesson numbers are assigned; histori
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. Chapter 4 §4.1, pp.213–218; related footnote p.316. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 9. Direct publication-text verification — 2026-12-15
+
+The open University of Naples repository PDF was reopened and the published Chapter 4 derivation text was checked against the inventory in this audit. The relevant pages are printed pp.213–218 (Chapter 4 begins at p.213). The source's exact distinctions support the following clarifications:
+
+- The opening of Chapter 4 recognizes lexical-category transpositions (adjectives nominalized, nouns adjectivized, nouns/adjectives adverbialized) separately from new lexical items formed through affixation and compounding. The cross-audit's decision not to invent a fourth “conversion” process remains: these transpositions are documented category/function changes, not a separately systematized productive zero-derivation paradigm.
+- The suffix `-a` has a broader source description than “concrete nouns”: it forms concrete nouns from nouns, adjectives and numerals; it can follow `-īn` forms; it can attach to verbal stems to form action nouns (e.g. `xan-` ‘laugh’ → `xana` ‘laughter, smile’); and it can follow complex lexemes with verbal-origin elements to form descriptive concrete words. The previous table's short description is therefore expanded here; do not reduce `-a` to a single base class or function.
+- `-gar` and `-čī` are explicitly described as Turkic-origin suffixes forming trade/profession or agent nouns from nouns or verbal stems. This source statement does not itself assign a productivity rating to each suffix.
+- The source calls `-(a)vān` “almost unproductive” and explicitly attributes the cited forms to Fattah (2000:814); these must remain secondary citations.
+- `-(i)ssān` is related to a verbal base meaning ‘place, set’; the source gives both place/region nouns and season names. The printed forms `zim(is)sān` and `tāw(is)sān` are retained.
+- `-dā(n)` forms container nouns; `-man` marks possession of the base's item/quality; `-sān` indicates similarity; `-wāna/-wānik` are related to ‘bind, tie’ and form a limited number of accessory/jewellery nouns.
+- `-ar/-ān` form agent and action nouns from Present verbal stems; the resulting items generally participate in further suffixation and/or composition. The source says the Persian origin of `-ān` is probable, not certain.
+- `-(y)atī` forms a small number of nouns; `-āna` forms both nouns and adjective-adverbs; `-akī` forms adjectives/adverbs from nouns, adjectives or adverbs.
+- The text literally describes `ham-` as a Persian-like variant “of this suffix” immediately after the prefix discussion of `hām-`. The audit records this as a source wording/terminology inconsistency; it does not silently rewrite the printed sentence.
+
+A further source-wide caution is important for teaching and transcription: Belelli states that the chosen orthography remains provisional and minor inconsistencies may persist, with further research needed to settle issues. Thus printed source forms and the author's analyses must be preserved as cited evidence, not silently regularized into the Avasin orthography or promoted to universal Laki rules.
+
+**Direct source:** Belelli (2021), Chapter 4 §4.1, pp.213–218, PDF hosted by the University of Naples repository: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf. See also the source's transcription note, printed pp.ix–x, for the provisional status of its orthography.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
