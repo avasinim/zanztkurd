@@ -4543,5 +4543,17 @@
       "Harsini of Harsin only",
       "No learner release or lessons/index.json change"
     ]
+  },
+  "course2HarsiniGlossaryAssessmentLexicalConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Glossary_Assessment_LexicalConcordance_QA_v1_0_2026-12-15.md",
+    "status": "Q13-Q18-lexical-concordance-pass; glossary-table-row-repaired; assessment-blueprint-coverage-gap-remains; teacher-research-only; Harsin-only; publication-hold",
+    "findings": "Q13-Q18 derivational forms/examples align across glossary, teacher bank and student copy. Repaired malformed five-column glossary row for -wāna/-wānik without changing linguistic content.",
+    "limits": [
+      "Focused on six assessed derivational outcomes and primary morphology table structure; not exhaustive lexical audit of entire glossary",
+      "Does not close WF01-WF12 assessment coverage gap",
+      "No new source page-image, corpus transcription/WAV, independent speaker/teacher review, learner pilot or psychometric validation",
+      "Harsini of Harsin only",
+      "No learner release or lessons/index.json change"
+    ]
   }
 }
