@@ -264,3 +264,9 @@ Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_TokenSpeak
 Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PublicDataDiscoverability_Audit_QA_v1_0_2026-12-16.md`. The author's public Data page currently lists a Proclitics resource based on thesis appendix paradigms and examples, plus archived Hewramî recordings; it does not list a full 2017 Harsini Chore Girl audio/transcript dataset or speaker/session key. This is a public-search result only, not evidence that private, offline or unpublished records do not exist. The full response remains HOLD.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 11. Harsini CG speaker/task attribution constraint — §316 — 2026-12-16
+
+Added the §316 audit. The thesis says the first informant performed all three elicitation task types, whereas the next two speakers completed one task or a random combination. This allocation does not disclose which informant narrated Chore Girl or whether each completed all eight stories. The two CG[LakH] examples have no published speaker/session identifiers. The public Proclitics dataset contains thesis-derived paradigms/examples, not raw Harsini CG media or task metadata. No speaker attribution or complete retelling is inferred; learner release remains HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
