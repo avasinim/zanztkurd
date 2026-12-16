@@ -42,11 +42,11 @@ Source: Rasekh-Mahand (2024), printed p.243, example (30).
 
 Each answer receives 0, 1 or 2 marks. Award 2 only when both the contrast and the variety/source qualification are clear.
 
-### C1. A-past
+### C1. A-past — source disagreement
 
-- **2 marks:** states that Kakavandi/Kakevandi has the described A-past clitic indexing, while Belelli's Harsini account does not use bound pronouns for A-past and the Češin chapter does not report a general A-past clitic paradigm; explicitly concludes the rule cannot be generalized across Laki.
-- **1 mark:** recognizes that the varieties differ but omits one of the source qualifications or fails to name the relevant varieties.
-- **0 marks:** claims all Laki varieties have the Kakavandi pattern, reverses the evidence, or offers no source-based distinction.
+- **2 marks:** identifies Kakavandi/Kakevandi's attested A-past clitic pattern; explicitly identifies the Harsini source conflict (Mohammadirad 2020 Figure 17 p.162 vs Figure 24 p.184, alongside Rasekh-Mahand 2024's reading of Belelli); notes that Rasekh-Mahand reports no A-past clitic use in Češin; concludes that Harsini classification must remain unresolved until the discrepancy is checked.
+- **1 mark:** identifies that the Harsini sources disagree but omits one of the exact source positions, or gives the variety contrast without explaining why the conclusion remains unresolved.
+- **0 marks:** presents Harsini as unambiguously having or lacking A-past clitics without acknowledging the source conflict, generalizes Kakavandi to all Laki, or gives no source-based comparison.
 
 ### C2. `ben` host
 
