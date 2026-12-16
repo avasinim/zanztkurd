@@ -1863,3 +1863,17 @@ The separate seven-text Harsini transcription PDF and WAV archive were not indep
 **Source record:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; Rasekh-Mahand (2024), DOI 10.1515/9783111168852-007.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 212. Preservation, registration and evidence-limit review — Harsini coordination, subordination and conditional clauses — 2026-12-15
+
+Reviewed the existing source audit `laki/research-drafts/Course2_Harsini_Syntax_Coordination_Subordination_SourceAudit_2026-12-13.md` and its 12-item, 24-point teacher assessment blueprint `laki/research-drafts/Course2_Harsini_Syntax_Coordination_Subordination_Assessment_Blueprint_v1_0_2026-12-15.md`. The audit is based on Belelli (2021), Chapter 3 §3.14, printed pp.195–212, with examples (411)–(463).
+
+The review preserves coordination versus subordination versus parataxis; narrow coordinating conjunctions versus discourse particles; and the reported complementizer variants `ki/ka/gi/ga` without normalizing quoted forms. Mood selection is expressed as semantic tendencies (eventuality/contingency/uncertainty, reality, irreality), not mechanical tense concord. Relative clauses remain divided into restrictive, non-restrictive, cleft/intermediate and indefinite types. Finite Subjunctive purpose clauses remain distinct from the few apparent/limited Infinitive examples. Temporal, consequence, causal and concessive constructions are not flattened into one generic adverbial pattern.
+
+The source reports no adverbial comparison clauses in the available Harsini material; this is non-attestation, not proof of impossibility. Conditional example (460) remains ambiguous between real past and counterfactual readings, and the author’s uncertainty about Imperfect in the protasis is retained. Examples attributed to Fattah (2000) remain secondary citations, not primary corpus examples. The cited corpus locators/timecodes have not been independently checked against the separate transcription PDF or WAV archive.
+
+The source audit received the required Avasin credit and is registered in `laki/curriculum-status.json` as `course2HarsiniSyntaxCoordinationSubordinationSourceAudit`. The 12-item assessment blueprint remains teacher-only. No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 3 §3.14, pp.195–212. DOI: 10.20378/irb-51703; official record https://unora.unior.it/handle/11574/204065.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
