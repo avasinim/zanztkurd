@@ -5302,5 +5302,28 @@
       "No learner lesson or canonical lesson ID created"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsKakavandiHarsinCesinAudit": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Kakavandi_Harsin_Cesin_ComparativeAudit_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "full-text-comparative-audit-complete; research-only; learner-release-HOLD",
+    "sources": [
+      "Mohammadirad 2020 PhD dissertation Appendix 3 §8.3.1.6 pp.377-383",
+      "Belelli 2021 §3.3.2 pp.96-100",
+      "Rasekh-Mahand 2024 pp.241-243"
+    ],
+    "findings": [
+      "Kakavandi clitic paradigm and A-past function directly inspected in Mohammadirad 2020",
+      "Harsini allomorphy and non-A-past clitic distribution directly inspected in Belelli 2021",
+      "Cesin clitic paradigm and functions directly inspected in Rasekh-Mahand 2024",
+      "Three varieties differ in 3SG and 3PL forms and in A-past indexing"
+    ],
+    "controls": [
+      "Keep Kakavandi/Kakevandi, Harsini of Harsin and Cesin separate",
+      "Preserve optionality and allomorphy",
+      "Do not conflate clitics with verbal agreement suffixes",
+      "No learner lesson or canonical lesson ID created"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
