@@ -32,9 +32,9 @@ D. Derivation و Reduplication
 
 کام هەڵبژاردە دروستە؟
 
-A. Copulative و Dependent  
+A. Copulative و Descriptive  
 B. Dependent و Reduplication  
-C. Copulative و Descriptive  
+C. Determinative و Derivation  
 D. Dependent و Descriptive    
 
   
@@ -242,9 +242,9 @@ Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude ling
 | 1 | A | Dependent و Descriptive دوو ژێرپۆلەکانی Determinative ـن؛ وەڵامەکە ئاستی ژێرپۆل لەگەڵ پۆلی سەرەکی تێکەڵ دەکات. |
 | 1 | B | Copulative لەگەڵ Dependent دەهێنێت؛ یەکێک پۆلی سەرەکی و ئەوی تر ژێرپۆلی Determinative ـە. |
 | 1 | D | Derivation و Reduplication دوو پرۆسەی وشەسازیین، نەک دوو بەشی Compounding؛ ئاستی پرۆسەی گشتی لەگەڵ بەشەکانی Compounding تێکەڵ دەکات. |
-| 2 | A | Copulative و Dependent لە دوو ئاستی پۆلێنکردندان؛ Copulative پۆلی سەرەکییە، بەڵام Dependent ژێرپۆلی Determinative ـە. |
+| 2 | A | Copulative و Descriptive لە دوو ئاستی پۆلێنکردندان؛ Descriptive ژێرپۆلی Determinative ـە، نەک هاوپۆلی Copulative. |
 | 2 | B | Dependent لەگەڵ Reduplication دەهێنێت؛ یەکێک ژێرپۆلی Compounding و ئەوی تر پرۆسەیەکی جیاوازی وشەسازییە. |
-| 2 | C | Copulative و Descriptive لە دوو ئاستی پۆلێنکردندان؛ Descriptive ژێرپۆلی Determinative ـە، نەک هاوپۆلی Copulative. |
+| 2 | C | Determinative و Derivation دوو پۆلی جیاوازن؛ یەکێک جۆری Compounding و ئەوی تر پرۆسەی پاشگر/پێشگرسازییە. |
 | 3 | B | `birāžin` لە پەیوەندیی qualifier + qualified ـی dependent ـدایە، نەک هاوتەریبیی Copulative؛ تێکەڵکردنی دوو جۆری Compounding دەستنیشان دەکات. |
 | 3 | C | Descriptive determinative جۆرێکی جیاوازە؛ پەیوەندیی ناوەڕۆکی `birāžin` لەگەڵ ئەو جۆرە ناگونجێت. |
 | 3 | D | Reduplicative پێویستی بە دووبارەکردنەوەی فۆرم/بنە هەیە؛ `birāžin` ئەو پێکهاتەیە نییە. |
