@@ -15,7 +15,7 @@ The current lesson and glossary are substantially aligned with the detailed deri
 - source-printed forms and analyst-inferred segmentation;
 - lexical prefixes and verbal inflectional prefixes.
 
-One terminology caveat was insufficiently explicit in the learner-facing draft: Belelli describes `ham-` as a Persian-like variant of `hām-` but uses the word “suffix” in that sentence, even though the discussion is in the prefix section and the forms are placed before borrowed lexical bases. The lesson note was amended to preserve and explain this source inconsistency rather than silently normalize the author's wording.
+One terminology caveat was insufficiently explicit in the Sorani teacher/research lesson draft: Belelli describes `ham-` as a Persian-like variant of `hām-` but uses the word “suffix” in that sentence, even though the discussion is in the prefix section and the forms are placed before borrowed lexical bases. The lesson note was amended to preserve and explain this source inconsistency rather than silently normalize the author's wording.
 
 ## 2. Inventory crosswalk
 
