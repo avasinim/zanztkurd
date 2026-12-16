@@ -3083,3 +3083,25 @@ No assessment copy text needed changing in this audit. This is a document-level 
 No learner lesson, canonical lesson ID, `lessons/index.json`, production data, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 284. Course 2 Laki verbal particles cross-variety source audit — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_VerbalParticles_CrossVariety_SourceAudit_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2LakiVerbalParticlesCrossVarietySourceAudit`.
+
+### Source and findings
+
+Directly inspected Sara Bellelli's open-access 2022 chapter “Laki Verbal Particles,” pp.43–65, in *Studi di linguistica e filologia iranica / Studies in Iranian Linguistics and Philology*. The chapter documents four particles: `ör`, `ēr`, `(i)rā` and `ā`. Its main evidence is a small Kākāvandi Laki oral corpus, supplemented by Aleshtar materials, L-Ker. Harsin and Sarmāje-Hosseinkhāni examples, and lexicographic sources.
+
+The audit separates each variety's examples, records the context-sensitive semantic ranges, distinguishes verbal `=PSTV` clitics from bound nominal `=PSTP` postpositions, and preserves the author's warning that the evidence is fragmentary and sometimes contradictory. It explicitly prevents Kākāvandi, Aleshtar and L-Ker. evidence from being collapsed into a single Harsini or universal-Laki paradigm.
+
+A second relevant source was identified: Belelli 2024, “Laki Nominal Morphology in Historical and Comparative Perspective,” *Studia Iranica* 53(1):7–37, DOI 10.2143/SI.53.1.3295459. Only the abstract and publisher access page were inspected; the full article is behind subscriber/purchase access. No substantive claims from that article were added to the audit.
+
+### Controls
+
+This is a teacher-facing source audit, not a learner lesson. No new learner examples, paradigms, quizzes, lesson IDs or `lessons/index.json` entries were created. The chapter supplements the separate Harsini-specific complex-verbs and adpositions audits; it does not replace them. The 2022 source is not used to modify the Harsini word-formation lesson.
+
+No production data, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
