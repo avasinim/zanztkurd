@@ -2075,3 +2075,17 @@ Updated artifacts:
 - `laki/curriculum-status.json`
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 227. Word-formation assessment alignment QA — 2026-12-15
+
+Compared the legacy 18-question student copy and teacher answer bank with the newer 12-item/24-point teacher assessment blueprint and the current source-consistency QA. The teacher bank contained stale shorthand for Q11: it described the medial `-e-` in `düredür` as “Persian Ezafe or a variant of `-a-)”. This was refined to preserve the published source's alternatives precisely: Persian-like Ezafe `=e`, or an occasional variant of the reduplication linker `-a-`, possibly phonologically conditioned; §3.1.5.1 separately describes the cited `=e` occurrences as fixed/non-productive. No single analysis is imposed.
+
+The teacher bank also labelled the 20-point Q1–Q12 subtotal as the total, despite the separate Q13–Q18 extension. It now explicitly records Q1–Q12 = 20 points, Q13–Q18 = 6 points, and the combined 18-question student-copy version = 26 points. The newer WF01–WF12 blueprint remains a distinct 12-item/24-point teacher design; the two assessment architectures must not be conflated.
+
+Updated artifacts:
+- `laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md` — Q11 refinement, clear subtotal/full-total labels, required project credit.
+- `laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Alignment_QA_v1_0_2026-12-15.md` — new cross-artifact QA.
+
+The student copy was not changed. The 18-item form remains draft/internal-use only; the 12-item blueprint is not a validated test. No learner pilot, psychometric analysis, page-image review, corpus transcription check or WAV listening was performed. No learner lesson, published quiz, answer-key release or `lessons/index.json` entry created. Evidence remains Harsini of Harsin only. Publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
