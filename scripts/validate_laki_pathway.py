@@ -33,10 +33,12 @@ def main() -> int:
     learning_path = ROOT / "learning.html"
     catalog_path = ROOT / "lessons" / "catalog.html"
     landing_path = ROOT / "laki.html"
+    course1_path = ROOT / "laki-course-1.html"
+    course2_path = ROOT / "laki-course-2.html"
     index_path = ROOT / "lessons" / "index.json"
     sitemap_path = ROOT / "sitemap.xml"
 
-    required = [learning_path, catalog_path, landing_path, index_path, sitemap_path]
+    required = [learning_path, catalog_path, landing_path, course1_path, course2_path, index_path, sitemap_path]
     for path in required:
         if not path.is_file():
             fail(errors, f"Required integration file is missing: {path.relative_to(ROOT)}")
@@ -47,6 +49,8 @@ def main() -> int:
     learning = learning_path.read_text(encoding="utf-8")
     catalog = catalog_path.read_text(encoding="utf-8")
     landing = landing_path.read_text(encoding="utf-8")
+    course1 = course1_path.read_text(encoding="utf-8")
+    course2 = course2_path.read_text(encoding="utf-8")
 
     if not re.search(r'data-learning-choice=["\']laki["\']', learning):
         fail(errors, "learning.html is missing the South Ring Laki choice")
@@ -56,6 +60,9 @@ def main() -> int:
         learning,
     ):
         fail(errors, "The South Ring Laki choice does not navigate directly to laki.html")
+
+    if 'href="laki-course-1.html"' not in landing or 'href="laki-course-2.html"' not in landing:
+        fail(errors, "The Laki landing page must link to both separate course overview pages")
 
     if not re.search(r'data-language=["\']laki["\']', catalog):
         fail(errors, "lessons/catalog.html is missing the Laki language choice")
@@ -75,11 +82,22 @@ def main() -> int:
     for title in ("ڕێنووسی سەرەتاییی لەکی", "ڕێزمان و مۆرفۆلۆژیی لەکی"):
         if title not in landing:
             fail(errors, f"Canonical Laki course title is missing: {title}")
-    for target in ("course1-details", "course2-details"):
-        if f'href="#{target}"' not in landing or f'id="{target}"' not in landing:
-            fail(errors, f"The Laki course entry does not link to its course overview: {target}")
-    if not re.search(r'٢٤ بابەتی پێشنیارکراو', landing) or not re.search(r'ژمارەی کۆرسی فەرمی نین', landing):
-        fail(errors, "The Course 2 outline and supplementary 671–695 strand must be distinguished from canonical lesson numbering")
+    for name, page, canonical, title, disclosure in (
+        ("Course 1", course1, "https://avasinim.github.io/zanztkurd/laki-course-1.html", "ڕێنووسی سەرەتاییی لەکی", "دەقی وانەی فێرخواز هێشتا تەواو نییە"),
+        ("Course 2", course2, "https://avasinim.github.io/zanztkurd/laki-course-2.html", "ڕێزمان و مۆرفۆلۆژیی لەکی", "زنجیرەی فەرمی و وانەی لەکی هێشتا پەسەند نەکراون"),
+    ):
+        if '<html lang="ckb" dir="rtl">' not in page:
+            fail(errors, f"{name} page must declare Kurdish RTL metadata")
+        if canonical not in page or title not in page:
+            fail(errors, f"{name} page is missing its canonical URL or official course title")
+        if disclosure not in page:
+            fail(errors, f"{name} page must state the current learner-lesson publication boundary")
+    if len(re.findall(r'class="ld-item"', course1)) != 9:
+        fail(errors, "Course 1 must expose exactly the nine documented teacher-facing research pilots")
+    if len(re.findall(r'class="ld-item"', course2)) != 24:
+        fail(errors, "Course 2 must expose the 24 proposed curriculum themes")
+    if "٦٧١–٦٩٥" not in course2 or "نەک ژمارەی وانەی فەرمی" not in course2:
+        fail(errors, "Course 2 supplementary 671–695 strand must remain separate from canonical course numbering")
 
     try:
         live_index = json.loads(index_path.read_text(encoding="utf-8"))
@@ -108,12 +126,17 @@ def main() -> int:
     try:
         sitemap = ET.parse(sitemap_path).getroot()
         sitemap_text = ET.tostring(sitemap, encoding="unicode")
-        if "https://avasinim.github.io/zanztkurd/laki.html" not in sitemap_text:
-            fail(errors, "The Laki landing page canonical URL is missing from sitemap.xml")
+        for url in (
+            "https://avasinim.github.io/zanztkurd/laki.html",
+            "https://avasinim.github.io/zanztkurd/laki-course-1.html",
+            "https://avasinim.github.io/zanztkurd/laki-course-2.html",
+        ):
+            if url not in sitemap_text:
+                fail(errors, f"A public Laki pathway page is missing from sitemap.xml: {url}")
     except ET.ParseError as exc:
         fail(errors, f"sitemap.xml is invalid XML: {exc}")
 
-    for page_path, html in ((landing_path, landing),):
+    for page_path, html in ((landing_path, landing), (course1_path, course1), (course2_path, course2)):
         for raw, target in local_targets(page_path, html):
             if not target.is_relative_to(ROOT.resolve()):
                 fail(errors, f"Local link escapes repository root: {page_path.name} -> {raw}")
@@ -125,8 +148,9 @@ def main() -> int:
         return 1
 
     print(
-        "OK: both Laki entry routes, course overviews, evidence/status disclosures, "
-        "sitemap, local assets, and live lesson-index separation passed."
+        "OK: both Laki entry routes, two course overviews, all 9 Course 1 research pilots, "
+        "24 proposed Course 2 themes, publication disclosures, sitemap, local assets, "
+        "and live lesson-index separation passed."
     )
     return 0
 

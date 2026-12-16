@@ -135,12 +135,29 @@ class NorthCircleBrowserTests(unittest.TestCase):
     def test_laki_course_entries_open_their_overviews(self):
         page = self.page
         page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
-        page.locator('a[href="#course1-details"]').click()
-        self.assertTrue(page.locator("#course1-details").is_visible())
-        self.assertIn("دۆخی کۆرسی ١", page.locator("#course1-details").inner_text())
-        page.locator('a[href="#course2-details"]').click()
-        self.assertTrue(page.locator("#course2-details").is_visible())
-        self.assertIn("ڕێزمان و مۆرفۆلۆژیی لەکی", page.locator("#course2-details").inner_text())
+        page.locator('a[href="laki-course-1.html"]').click()
+        self.assertTrue(page.url.endswith("/laki-course-1.html"))
+        self.assertTrue(page.get_by_role("heading", name="کۆرسی ١ — ڕێنووسی سەرەتاییی لەکی").is_visible())
+        self.assertEqual(page.locator(".ld-item").count(), 9)
+        self.assertIn("دەقی وانەی فێرخواز", page.locator(".ld-status").inner_text())
+
+        page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
+        page.locator('a[href="laki-course-2.html"]').click()
+        self.assertTrue(page.url.endswith("/laki-course-2.html"))
+        self.assertTrue(page.get_by_role("heading", name="کۆرسی ٢ — ڕێزمان و مۆرفۆلۆژیی لەکی").is_visible())
+        self.assertEqual(page.locator(".ld-item").count(), 24)
+        self.assertIn("وانەی لەکی", page.locator(".ld-status").inner_text())
+
+    def test_laki_course_overviews_have_mobile_layout_without_overflow(self):
+        page = self.page
+        for path in ("laki-course-1.html", "laki-course-2.html"):
+            page.set_viewport_size({"width": 390, "height": 844})
+            page.goto(f"{BASE_URL}/{path}", wait_until="domcontentloaded")
+            sizes = page.evaluate(
+                "() => ({width: document.documentElement.clientWidth, scroll: document.documentElement.scrollWidth, columns: getComputedStyle(document.querySelector('.ld-list, .ld-grid')).gridTemplateColumns.split(' ').length})"
+            )
+            self.assertLessEqual(sizes["scroll"], sizes["width"] + 1, f"{path} mobile horizontal overflow: {sizes}")
+            self.assertEqual(sizes["columns"], 1, f"{path} should stack into one column on mobile: {sizes}")
 
     def test_laki_landing_page_responsive_layout(self):
         page = self.page
