@@ -2758,3 +2758,18 @@ Audited the Q9–Q12 constructed calibration anchors against the teacher bank's 
 Compared learner prompts, teacher expected answers, the three analytic 1-point criteria and constructed calibration anchors. Q9's 2/3 anchor meets the `sā` gloss and `hām-` contribution criteria but omits the full shared-shade link. Q10's 2/3 anchor identifies Harsini of Harsin and limits generalization, omitting independent comparative evidence. The weak Q10 anchor “dialects differ” previously allowed 0–1/3 without operational criteria; it is now exactly 0/3 because it names neither the studied variety/locality, the evidence boundary nor comparative evidence. Q11 remains the explicit 2/3 anchor repaired in §270. Q12's 2/3 anchor recognizes both printed forms and the lack of explicit `-a-` segmentation but omits the distinction between the general linker rule and item-specific evidence. No learner prompt or student copy changed. Updated teacher bank, QA, manifest and archive. This is qualitative design alignment, not observed inter-rater reliability. No `lessons/index.json`, production data, `main`, deployment or merge changed; PR #144 remains Draft/open and publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 272. Q9–Q12 independent double-marking record form — 2026-12-16
+
+Created a blank independent double-marking record form for the four short-answer items Q9–Q12 in the Harsini word-formation assessment. The form maps the existing three binary 1-point criteria for each item and provides separate blind records for Marker A and Marker B, criterion-level evidence excerpts, item totals, a comparison table, and documented consensus, third-rater or unresolved outcomes.
+
+The protocol preserves both original ratings and requires evidence-based adjudication; it explicitly rejects mechanical averaging. It uses anonymized response codes, excludes direct learner identifiers, and distinguishes an administratively unavailable/not-administered response (NA) from a blank answer to an administered item (0). A pilot-level summary section is reserved for real double-marked responses and requires denominators, missingness and limitations before any agreement statistic is reported.
+
+**Artifact:** `laki/research-drafts/Course2_Harsini_Q9_Q12_DoubleMarking_Record_Form_v1_0_2026-12-16.md`  
+**Manifest:** `laki/curriculum-status.json`, key `course2HarsiniAssessmentDoubleMarkingProtocol`.  
+**QA:** `laki/research-drafts/Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md`.
+
+This is instrument design only. No learner response has been scored; no independent double-marking or inter-rater agreement statistic exists. Constructed calibration anchors are not learner data. Independent Laki expert review and a real pilot remain outstanding. Evidence remains Harsini of Harsin only. Student copy, learner lesson catalogue and `lessons/index.json` remain unchanged; no production data, `main`, deployment, merge or release action was taken. PR #144 remains Draft/open; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
