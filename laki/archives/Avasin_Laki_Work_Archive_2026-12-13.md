@@ -2930,3 +2930,40 @@ The existing diminutive/affectionate inventory and lexicalization concordance al
 - No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 279. Course 2 WF05–WF06 assessment answerability review — 2026-12-16
+
+Created `laki/research-drafts/Course2_Harsini_WF05_WF06_Assessment_Answerability_QA_v1_0_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniWF05WF06AssessmentAnswerabilityQA`.
+
+### WF05 — low-productivity and borrowed suffixes
+
+Fresh visual inspection of Belelli (2021), printed pp.215–216, confirms that `-gar` and `-čī` are presented as Turkic-origin suffixes forming trade/profession or agent nouns from nouns or verbal stems. The examples on p.216 are `zař → zargar` ‘goldsmith’ and `qāčāq → qāčāxčī` ‘smuggler’.
+
+The same page explicitly attributes the almost-unproductive `-(a)vān` suffix and its analysis to Fattah (2000:814), cited by Belelli. The forms `gāvān` ‘cattle breeder’ and `bāqavān` ‘gardener’ remain secondary citations, not independently verified Harsini corpus forms.
+
+**Result:** WF05 expected answer and 2-point marking rule already preserve the source's origin, function, productivity and secondary-source limits. No change was required.
+
+### WF06 — prefix inventory and competing analyses
+
+Fresh visual inspection of printed pp.217–218 confirms:
+- `hām-` expresses shared possession of the quality named by the base; `hāmsā` is ‘neighbour’, literally ‘one who shares the same shadow’.
+- The source records Persian-like `ham-` in borrowed `hamsāda` and `hamsāya`, also ‘neighbour’. This is retained as a lexical/source-specific observation, not generalized into unrestricted productive alternation.
+- `nā-` expresses a negative/opposite sense; `lā-` is an occasional, highly lexicalized Arabic-origin prefix in borrowings.
+- `bī-` ‘without’ and `bā-` ‘with’ are described as prepositional elements attaching to nominal bases in complex lexemes shaped like prepositional phrases; the source also explicitly allows these to be analyzed as copulative compounds.
+
+The previous WF06 expected answer omitted the `ham-` borrowed-word variant and compressed the `bī-/bā-` analysis into “prefix formation vs copulative compound”, losing the author's more precise prepositional-phrase description.
+
+**Correction:** WF06 now records `hamsāda`/`hamsāya` as source examples of Persian-like `ham-`, without inferring free allomorphy, and describes `bī-/bā-` as prepositional elements attached to nominal bases while retaining the source's alternative copulative-compound analysis. The prompt, score and 2-point marking structure remain unchanged. The source's `lā-` forms remain documented in the lesson inventory and were not added as a new demand to this item.
+
+### Verification and limits
+
+- Printed pp.215, 216, 217 and 218 were visually inspected in the PDF.
+- V4.11 lesson and glossary were not changed; their current inventory already preserves `hām-`, `ham-`, `nā-`, `lā-`, `bī-` and `bā-` and the source terminology note.
+- The 18-question/26-point student copy and `lessons/index.json` were not changed.
+- No corpus transcription PDF or WAV was newly inspected/listened to.
+- No independent Harsini speaker/linguist review, learner pilot, item-difficulty/discrimination analysis, inter-rater reliability estimate or psychometric validation was performed.
+- All claims remain Harsini of Harsin only. The teacher blueprint is not a learner-ready Laki lesson or approved student quiz.
+- No canonical lesson ID, learner release, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
