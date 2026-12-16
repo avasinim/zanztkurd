@@ -4517,5 +4517,18 @@
       "V4.11 remains Sorani teacher/research prose, not learner-facing Laki lesson text"
     ],
     "publication": "No canonical lesson ID or lessons/index.json entry; no production-data change, deployment, merge or main change."
+  },
+  "course2HarsiniWordFormationRepositoryManifestIntegrityQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_WordFormation_RepositoryManifest_Integrity_QA_v1_0_2026-12-15.md",
+    "status": "repository-path-manifest-integrity-pass; teacher-research-only; Harsini-of-Harsin; publication-hold",
+    "method": "Recursive active-branch tree check (554 entries; not truncated), parsed curriculum-status.json, matched 12 relevant word-formation/derivation/reduplication/compounding artifact references, and checked six core paths.",
+    "result": "12/12 manifest references exist; zero missing or blank artifact references; six core paths exist.",
+    "limits": [
+      "Path integrity only; not a fresh line-by-line linguistic/content re-review",
+      "V4.11 remains Sorani teacher/research prose, not learner-facing Laki lesson text",
+      "Harsini of Harsin only",
+      "No learner lesson registration or lessons/index.json change",
+      "No production data, deployment, merge or main change"
+    ]
   }
 }
