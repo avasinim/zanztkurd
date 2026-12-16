@@ -4728,5 +4728,26 @@
       "WF01-WF12 assessment coverage gap remains open",
       "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
     ]
+  },
+  "course2HarsiniDerivationalPrefixesP217P218SourceLessonGlossaryQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Section4_1_DerivationalPrefixes_p217_218_SourceLessonGlossary_QA_v1_0_2026-12-16.md",
+    "status": "pass-bounded-source-lesson-glossary-concordance-after-bichara-gloss-alignment; teacher-research-only; Harsin-only; publication-hold",
+    "source": "Belelli 2021, Chapter 4 §4.1, printed pp.217-218; accessible full-text rendering; no fresh page-image inspection",
+    "coverage": [
+      "hām-",
+      "ham-",
+      "nā-",
+      "lā-",
+      "bī-",
+      "bā-"
+    ],
+    "findings": "All listed lexical prefixes and examples are represented in V4.11 and glossary V1.5. Source terminology inconsistency for ham- and alternative prefixation/copulative-compound analyses for bī-/bā- are retained. The V4.11 bīčāra gloss was narrowed from «بێچارە/دڵتەنگ» to «بێچارە» with the source gloss ‘hopeless, miserable’ preserved parenthetically.",
+    "limits": [
+      "Accessible full-text rendering used; no fresh printed PDF page-image inspection",
+      "No new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
+      "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist",
+      "WF01-WF12 assessment coverage gap remains open",
+      "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
+    ]
   }
 }
