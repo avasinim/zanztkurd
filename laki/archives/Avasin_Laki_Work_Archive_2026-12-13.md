@@ -2552,7 +2552,7 @@ Concordance retained:
 
 Two bounded clarifications made:
 1. V4.11's earlier definition only described two elements of the same class. It now states both-semantic-head status, common synonymy/complementarity, unity/totality readings, and contrast with determinative head–qualifier structure.
-2. Glossary V1.5's mixed label for `(gwiɫ) baraftāw) is clarified. The source places the example at the end of §4.3.1, but `bar` is prepositional in origin, not the `=ö` conjunction and not a general compound linker.
+2. Glossary V1.5's mixed label for `(gwiɫ) baraftāw` is clarified. The source places the example at the end of §4.3.1, but `bar` is prepositional in origin, not the `=ö` conjunction and not a general compound linker.
 
 The source's taxonomy nuance remains: introductory §4.3 ideally divides compounds into “copulative” and “descriptive”; formal subsections are §4.3.1 “Copulative compounds” and §4.3.2 “Determinative compounds”, the latter internally divided into dependent and descriptive types. The source's statement that no verbal-origin members occur among copulative examples is restricted to the available copulative material; verbal-origin elements do occur in dependent determinatives. Compounding overall is described as the most productive lexical-innovation mechanism in Harsini, not every subtype or example.
 
