@@ -2862,3 +2862,43 @@ No canonical lesson ID, learner release, `lessons/index.json` entry, production-
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
 
+## 277. Course 2 WF08 — printed-base source-image correction for `düredür` — 2026-12-16
+
+Created `laki/research-drafts/Course2_Harsini_WF08_Duredur_PrintedBase_SourceImage_QA_v1_0_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniWF08DuredurPrintedBaseSourceImageQA`.
+
+### Direct source-image finding
+
+A fresh visual check of Belelli (2021), printed p.219, resolves the base transcription: the source reads `dür` ‘far’ → `düredür` ‘afar, far away’. The earlier `dūr` notation was wrong. A separate visual check of printed p.85 independently confirms `dür` in `va düredür` ‘from afar’. On p.85 the author says the linking morpheme seems to have been borrowed as a fixed unit with its host; the Persian-like ezāfe `=e` is therefore not productive in Harsini.
+
+The p.219 uncertainty is not removed: the author leaves two analyses for medial `-e-` — Persian-like ezāfe `=e`, or an occasional variant of the reduplication linker `-a-`, perhaps conditioned by the specific phonological context. The p.85 cross-reference is retained as a distinct statement; it does not license selecting one of the p.219 alternatives as certain, nor teaching a productive `-e-` linker.
+
+### Corrections applied
+
+The previous base reading `dūr` was replaced with the printed `dür` in:
+- V4.11 lesson draft;
+- consolidated glossary V1.5;
+- teacher assessment bank (Q11 expected answer and source note);
+- WF08 of the separate 12-item/24-point teacher assessment blueprint;
+- Course 2 word-formation source audit;
+- reduplication source/lesson/glossary QA;
+- reduplication/compounding boundary audit;
+- word-formation assessment-alignment QA.
+
+The student copy did not contain the erroneous base notation and was not changed. The older V4.9 lesson snapshot already used `dür`; no change was required there.
+
+### Historical correction trace
+
+The archive already contains a superseding correction at §79 (2026-12-14) stating that the printed p.219 form is `dür`, and a later §103 entry that incorrectly reverted the claim to `dūr`. This §277 entry explicitly supersedes that later erroneous reversion. Historical entries are retained so the correction trail is not silently rewritten.
+
+### Verification and limits
+
+- Read-back verifies the active lesson, glossary, teacher bank, WF08 blueprint, source audit and linked QA records now use `dür`.
+- Both printed page images (pp.219 and 85) were visually inspected.
+- The medial `-e-` remains uncertain; no unsupported segmentation or productive rule has been introduced.
+- No corpus WAV was newly downloaded or independently listened to; the locator [1:124] remains as reported by Belelli.
+- No independent Harsini speaker/linguist review, learner pilot or psychometric validation was performed.
+- All claims remain Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; the assessment blueprint remains teacher-facing and separate from the 18-question/26-point student copy.
+- No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
