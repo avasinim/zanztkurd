@@ -3440,3 +3440,18 @@ Revised the 16-mark student assessment C1, teacher rubric, instructional bluepri
 Decision: PASS for source-grounded Harsini classification; HOLD for explanation of Figure 17 discrepancy, independent specialist review, speaker review where feasible, and learner release. No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 301. Vaff=clitic cross-variety role assignment — student/teacher QA — 2026-12-16
+
+Audited the same verbal-affix-followed-by-clitic order across Kakavandi/Kakevandi and Harsini:
+- Kakavandi present examples (1003)–(1004): Vaff indexes A; clitic indexes O or 3SG:R.
+- Kakavandi past examples (1005)–(1006): Vaff indexes O or R; clitic indexes A-past.
+- Harsini examples (1022)–(1023), in present and past: Vaff indexes A; clitic indexes O. This agrees with the detailed Harsini statement that A-past clitic indexing is absent.
+
+Updated student C3 to require comparison across both varieties; updated teacher C3 rubric and source locators; corrected the cross-variety synthesis and full-text sequence audit. Created:
+`laki/research-drafts/Course2_Laki_PronominalClitics_VaffClitic_CrossVariety_RoleAssignment_QA_v1_0_2026-12-16.md`
+
+Decision: PASS for source alignment and student/teacher assessment alignment. Learner-release HOLD remains pending independent variety-specific linguistic review, speaker review where feasible, full learner-facing Laki prose and piloting. No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
