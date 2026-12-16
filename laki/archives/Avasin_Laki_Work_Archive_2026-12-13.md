@@ -3331,3 +3331,31 @@ Created the separate student draft, teacher key and parity record:
 PASS for internal student/teacher draft parity and answer-leakage checks. HOLD for learner release pending independent Laki linguistic review, speaker review where feasible, and review of learner-facing wording. This is only the 6-mark source-interpretation subsection, not the complete 16-mark assessment. No canonical lesson, `lessons/index.json`, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 295. Course 2 — Full 16-mark pronominal-clitics assessment draft — 2026-12-16
+
+Created a complete student assessment draft and a separate teacher key:
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_StudentDraft_Full16Marks_v1_0_2026-12-16.md`
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_TeacherKey_Full16Marks_v1_0_2026-12-16.md`
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Full16Mark_Assessment_StudentTeacher_Parity_QA_v1_0_2026-12-16.md`
+
+### Assessment structure
+
+- Part A — terminology: 4 marks.
+- Part B — three source examples (Kakavandi/Kakevandi, Harsini of Harsin, Češin): 6 marks.
+- Part C — contrastive reasoning using supplied evidence cards: 6 marks.
+- Total: 16 marks.
+
+### QA results
+
+- 4+6+6 arithmetic and total 16 verified.
+- Each source example aligns with its teacher-key host/function answer.
+- Evidence cards and contrastive scoring anchors are present.
+- Student draft contains no teacher-only answer/rejection/moderation blocks.
+- PASS for internal structural parity and answerability review.
+- HOLD for independent linguistic review, speaker review where feasible, and learner release; no pilot or psychometric validity claimed.
+
+No canonical lesson ID, course catalogue, `lessons/index.json`, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
