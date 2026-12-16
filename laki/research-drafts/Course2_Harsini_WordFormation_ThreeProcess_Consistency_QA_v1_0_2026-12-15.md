@@ -57,11 +57,20 @@ The examples `dasabirā`, `māŋašöw`, `kaɫašer`, `dā kaɫiŋ`, `bowa kaɫi
 
 A compound may receive later derivational morphology; analyze the whole lexeme and its internal morphology at separate levels. Agent/action forms such as `-kar`, `-dar`, `-xwar`, `-gīrān` and `-banān` are not to be flattened into a single operation for the whole compound. Nominal component + light verb and simple verb + verbal particle remain complex-verb patterns under §3.13.2, not automatically Chapter 4 compounds.
 
+
+### 3.5 Direct-source refinement of the `düredür` linker
+
+A fresh search of Belelli's published text recovered the exact §4.2 wording. The earlier wording “a special change in this particular reduplicated form” was too loose. The source's actual alternatives are: (a) assimilation to Persian ezāfe `=e`, or (b) an occasional variant of the reduplication linker `-a-`, perhaps determined by the phonological context. In §3.1.5.1, the author separately describes Persian-like `=e` in the relevant occurrences as a fixed unit with its host and not productive. The source audit, the reduplication/compounding boundary audit, WF08 and the NP/predicate boundary cross-audit have been aligned to retain both discussions without resolving the author's uncertainty.
+
+The same direct-source retrieval confirms that echoic reduplication is explicitly called “very productive” and that it creates neologisms and wordplay in the Harsini texts. The source also classifies the repeated-word clitic `=a` construction as distributive, listing `māɫa māɫ`, `viɫāta viɫāt`, `šara šar`, `sarbāna sarbān`, and `yaka yak`. Section 3.9.1 independently describes `yaka yak` as a reduplicated adverbial expression with a distributive reading. These descriptions are compatible but refer to different analytical levels: word-formation structure and adverbial function.
+
+This correction is grounded in Belelli (2021), Chapter 3 §3.1.5.1, p.85; §3.9.1, p.127; Chapter 4 §4.2, pp.218–220. The accessible source text also states that compounding is the most productive mechanism of lexical innovation in Harsini (§4.3, p.220).
+
 ## 4. Assessment blueprint QA
 
 - WF01–WF06: consistent with the source audit's distinction among derivation, affix evidence, productivity, lexicalization and competing prefix/compound analyses.
 - WF07: revised to distinguish lexical reduplication from distributive `=a` repetition.
-- WF08: retains the unresolved `-e-` analysis in `düredür`.
+- WF08: now records both source alternatives for `-e-` in `düredür`: Persian-like ezāfe `=e`, or an occasional variant of the reduplication linker `-a-`, perhaps phonologically conditioned; §3.1.5.1 separately treats `=e` as fixed/non-productive in its cited occurrences.
 - WF09–WF10: preserve copulative vs determinative classification and the source's variable element order.
 - WF11: revised to distinguish `-a-`, `=a`, `=ö` and final `-a`, including tentative analysis in `zuwān gwij(i)ra`.
 - WF12: retains Harsini scope, productivity, secondary citation and source-uncertainty cautions.
@@ -80,7 +89,7 @@ The 12-item, 24-point blueprint remains a teacher assessment design, not a stude
 
 ## 6. Outcome
 
-**Editorial consistency status:** two specific assessment/source-summary ambiguities corrected; core three-process classification is consistent across the checked artifacts.  
+**Editorial consistency status:** two earlier classification/analysis ambiguities corrected, plus one source-precision refinement for `düredür`; the source's productivity claims for echoic reduplication and compounding are now recorded explicitly.  
 **Publication status:** HOLD — teacher/research material only; not learner-ready.  
 **Repository status:** work remains on the feature branch; no changes to `main`, production data, merge or deployment.
 
