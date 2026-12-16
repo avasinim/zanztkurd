@@ -48,7 +48,7 @@ Belelli's Table 8 and discussion document a bound-pronoun paradigm with nominal 
 - 3SG =ī and =e after consonants seem to alternate freely in the texts; Belelli leaves the reason unresolved.
 - after /ā/, 3SG is normally =y; after /a/, it can supersede the noun-final vowel.
 
-These allomorphy statements are Harsini-specific. The Harsini clitic system does not index A-past NPs in Belelli's analysis. The dissertation's comparison notes that Harsini O-clitics follow A-indexing verbal affixes in present and past examples (1022)–(1023); do not infer Kakavandi's split alignment or clitic functions from this surface order alone.
+These allomorphy statements are Harsini-specific. The Harsini clitic system does not index A-past NPs in Belelli's analysis. The dissertation's §8.3.1.7.5, p.387, examples (1022)–(1023), shows Harsini Vaff=clitic sequences in both present and past: the verbal affix indexes A and the clitic indexes O. This differs from Kakavandi's tense-sensitive role assignment, where past-transitive Vaff indexes O (or R in the stated context) and the clitic indexes A-past. Do not infer the same grammatical functions from the same surface order across varieties.
 
 ### 3.3 Češin
 
@@ -62,7 +62,7 @@ The chapter reports no A-past clitic indexing in its account of Češin and desc
 
 1. **Shared broad functions:** possession and adpositional-complement marking are attested in all three descriptions, though forms, host distribution and details differ.
 2. **Object marking is not equivalent across varieties:** Kakavandi has an attested present O clitic and tense-sensitive past system; Češin O marking is explicitly non-obligatory; Harsini bound pronouns can function as direct objects but are not described as an obligatory O-agreement paradigm.
-3. **A-past indexing is a major diagnostic:** it is explicitly attested and obligatory in the relevant Kakavandi description, but not a Harsini clitic function and not reported as a Češin clitic function in the chapter.
+3. **A-past indexing is a major diagnostic:** it is explicitly attested and obligatory in the relevant Kakavandi description, but explicitly absent from the dedicated Harsini description (Appendix 3 §8.3.1.7.2, p.384) and not reported as a Češin clitic function in the chapter. Figure 17 p.162 appears inconsistent with the detailed Harsini section, Figure 24 p.184 and Chapter 5 p.234 n.87; retain this map-level discrepancy.
 4. **Host placement is variety-specific:** Kakavandi VP-based placement and its exceptional 3SG form, Harsini phonological allomorphy, and Češin ben-hosting must be taught as distinct facts.
 5. **Clitic vs verbal affix distinction matters:** Kakavandi past transitive clauses distribute A-past and non-subject indexing across clitic and verbal-affix exponents. A surface sequence alone does not determine grammatical function.
 
