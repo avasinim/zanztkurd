@@ -87,3 +87,15 @@ Updated full 16-mark student and teacher assessment drafts to use Mohammadirad's
 No canonical lesson or production entry changed; PR #144 remains draft/unmerged.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 9. Tense/host/function alignment audit — 2026-12-16
+
+Added:
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_TenseHostFunction_Alignment_QA_v1_0_2026-12-16.md`
+
+Updated the student evidence card C3, teacher C3 rubric, variety-separated instructional blueprint and example-selection rubric. The changes distinguish clitic host from grammatical function and make the Kakavandi/Kakevandi present/past Vaff=clitic contrast explicit. Recursive branch tree count must be verified after this addition; expected +1 from 602.
+
+No canonical lesson, `lessons/index.json`, production data, merge or deployment changed.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
