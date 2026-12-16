@@ -3637,3 +3637,10 @@ Created `laki/research-drafts/Course2_Laki_Harsini_PastCopula_vs_LexicalBin_Audi
 Created `laki/research-drafts/Course2_Laki_Harsini_Bin_Negative_Modal_Prefix_Interaction_QA_v1_0_2026-12-16.md`. Belelli §3.13.4 distinguishes `ni-` (with `ma-`, Present Indicative/Imperfect) from `na-` (other tenses/moods; excludes `bi-`; n- before vowels/semivowels). In Harsini `bīn`, Present Indicative negative forms include `nimowim/nimow(t)`; Present Subjunctive negative forms include `nowim/now(t)`. Present Indicative normally means ‘becoming’ (also future); Present Subjunctive expresses ‘being’ and ‘becoming’. Examples (361)–(366) preserved. The `wī-/ *wu-` intermediate account is analytical/reconstructed; author warns many paradigm cells unattested and /wī/ contraction uncertain. Native-speaker/audio checks, cross-variety generalization and learner release HOLD. No learner content, production data, main branch, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 324. Harsini bīn audio-corpus access and alignment feasibility — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_Harsini_Bin_AudioCorpus_Access_Alignment_Feasibility_QA_v1_0_2026-12-16.md`. University of Bamberg's open Belelli corpus record lists seven Harsini texts (10 Jan–27 Feb 2014), a 1.4 MB PDF of all texts, a 514.0 MB WAV ZIP and a 132.2 kB corpus overview. Belelli reports 58:53 total audio and 44 kHz WAV recording. Landing-page metadata does not provide a per-token audio timestamp mapping; locators [1:108] etc. are text locators, not timecodes. No audio or PDF was downloaded/listened to in this audit. Acoustic verification remains HOLD; workflow specified for transcript-to-audio mapping and speaker/linguist review. No learner content, production data, main branch, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
