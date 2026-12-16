@@ -1769,3 +1769,16 @@ The Past Subjunctive paradigm is explicitly attributed to Fattah (2000:389) as c
 **Source record:** Sara Belelli (2021), DOI 10.20378/irb-51703; official book record https://unora.unior.it/handle/11574/204065; separately catalogued corpus https://fd-repo.uni-bamberg.de/records/53x0k-zxv69.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 205. Preservation, registration and evidence-limit review — Harsini Perfect and Pluperfect — 2026-12-15
+
+Reviewed the existing source audit `laki/research-drafts/Course2_Harsini_Perfect_Pluperfect_SourceAudit_2026-12-13.md` together with its 12-item teacher assessment blueprint `laki/research-drafts/Course2_Harsini_Perfect_Pluperfect_Assessment_Blueprint_v1_0_2026-12-15.md`. The source audit covers Belelli (2021), §§3.13.8.1–3.13.8.2, printed pp.173–176, with the Past clitic copula paradigm cross-reference in §3.13.11.1, pp.179–182.
+
+The review preserves the Perfect formula (Past stem + personal endings + 3SG Present clitic copula) and Pluperfect formula (Past stem + conjugated Past clitic copula). It keeps the Perfect's present-relevance and general preference for unspecified past-time reference distinct from the Pluperfect's anteriority to a past reference point. Belelli leaves the 3SG Perfect /ī/ morphologically unanalyzed; its possible relationship to the Past Participle-forming morpheme remains tentative. The final /s/ of the 3SG Present copula is conditioned by further suffixation. Contextual Pluperfect forms that translate like Past Subjunctives are not automatically reclassified as such.
+
+The example `kat=ün` ‘they had fallen’ remains attributed to Fattah (2000:379) as cited by Belelli, not represented as a newly audio-verified token. The underlying audit did not independently inspect the separately catalogued corpus transcription PDF or WAV files. The source audit received the required Avasin credit and is registered in `laki/curriculum-status.json` as `course2HarsiniPerfectPluperfectSourceAudit`. The assessment blueprint remains teacher-only. No learner lesson, learner quiz, or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; official book record https://unora.unior.it/handle/11574/204065; separately catalogued corpus https://fd-repo.uni-bamberg.de/records/53x0k-zxv69.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
