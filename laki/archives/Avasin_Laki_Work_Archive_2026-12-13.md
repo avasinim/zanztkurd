@@ -2636,3 +2636,25 @@ One precision improvement was made to Q18 in both the teacher bank and student c
 The teacher/student parity QA, manifest and this archive were updated. Evidence: Belelli (2021), §4.1, printed pp.213–217; full text and official institutional record checked. The source explicitly cautions that only a limited number of Harsini derivational suffixes are productive. This check is Harsini of Harsin only; it is not evidence for every Laki variety. No independent Laki expert review, learner pilot or psychometric validation. No learner release, `lessons/index.json` change, production-data change, deployment, merge or `main` change. Publication HOLD remains.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 263. Source alignment audit of assessment Q1–Q12 — 2026-12-16
+
+Completed a bounded item-by-item comparison of the teacher-bank Q1–Q12 prompts, answer keys and rationales against Belelli (2021), Chapter 4 §§4.1–4.3, pp.213–225, and Chapter 3 §3.1.5.2, p.85. All twelve items align with the cited source material; no answer-key correction was required.
+
+Specific safeguards confirmed:
+- Q1 distinguishes the formal §4.3 subsection headings (Copulative and Determinative) from the introductory ideal division (copulative/descriptive).
+- Q2 preserves Dependent and Descriptive as subtypes of Determinative.
+- Q3 correctly classifies `birāžin` as a dependent qualifier + qualified kinship compound.
+- Q4 uses `qāčöqwil` and `taktanyā` as copulative examples of different internal patterns.
+- Q5 distinguishes internal linker `-a-` from open/free compound marker `=a`.
+- Q6 and Q7 preserve the source's analyses of `wāpwāp`, `qwitqwit`, `qwitöqāt`, and `qāčöqwil`.
+- Q8 keeps `gāvān` and `bāqavān` attributed to Fattah (2000:814), not the direct Harsini corpus.
+- Q9 presents the `hāmsā` analysis as Belelli's analysis, not an independently proven etymology.
+- Q10 keeps Harsin-specific findings separate from claims about all Laki varieties.
+- Q11 preserves the source's uncertainty for `daspā (?)` and `düredür`.
+- Q12 does not infer a medial `-a-` segmentation for `māŋašöw` and `pīražin` where the source does not explicitly segment those forms.
+
+The QA artifact was created at `laki/research-drafts/Course2_Harsini_Assessment_Q1_Q12_SourceAlignment_QA_v1_0_2026-12-16.md` and recorded in the curriculum manifest. The prior 12/12 teacher/student prompt-option parity check remains valid. This is full-text source alignment, not a new page-image or audio/corpus audit. No independent Laki expert review, learner pilot, distractor analysis, reliability or psychometric validation. Harsin-only evidence. V4.11 remains Sorani teacher/research prose; the assessment remains a draft. No learner release, `lessons/index.json` change, production-data change, deployment, merge or `main` change. Publication HOLD remains.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
