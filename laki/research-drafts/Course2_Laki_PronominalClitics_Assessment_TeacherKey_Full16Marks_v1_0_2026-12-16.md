@@ -6,10 +6,10 @@
 
 ## Part A — Key terms (4 marks)
 
-1. **Clitic (1):** a grammatical element phonologically dependent on a neighbouring word (its host). Accept equivalent definitions that mention phonological dependence; do not require a particular theoretical framework.
+1. **Clitic (1):** for this unit, following Mohammadirad (2020: 28, citing Crystal 2008: 80), a form phonologically dependent on a neighbouring word (its host). Accept an equivalent definition that states this dependence; do not require a broader theoretical position about all clitic types.
 2. **Host (1):** the word to which the clitic is phonologically attached. Do not accept “the word whose meaning the clitic changes” unless attachment is also stated.
 3. **Host versus function (1):** host is the attachment site; grammatical function is the role/participant/relation indexed or expressed by the clitic. Full mark requires the distinction, not merely two examples.
-4. **A, O, R (1):** A = transitive agent; O = direct object; R = recipient/adpositional complement in the relevant source usage. Award 1 only if all three are correctly identified. If a local marking scheme permits partial credit, define it before administration; this draft specifies whole marks only.
+4. **A, O, R in Mohammadirad's glossing convention (1):** A = subject of a past transitive construction (A-past); O = direct object; R = complement of an adposition / non-flagged indirect object. These are the author's functional labels for clitic person markers; the same labels are also used when the relevant functions are expressed by verbal-affix person markers (Mohammadirad 2020: 29 and n.21). Award 1 only if all three are correctly identified. If a local marking scheme permits partial credit, define it before administration; this draft specifies whole marks only.
 
 ## Part B — Source interpretation (6 marks)
 
@@ -81,7 +81,7 @@ Each answer receives 0, 1 or 2 marks. Award 2 only when both the contrast and th
 
 ## Source locators
 
-1. Mohammadirad, Masoud. 2020. *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*. Appendix 3 §8.3.1.6, pp.377–384, especially p.378, example (972). https://masoudmohammadirad.github.io/Mohammadirad_PHD_thesis.pdf
+1. Mohammadirad, Masoud. 2020. *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*. Chapter 1, glossing conventions, pp.28–29 and n.21; Appendix 3 §8.3.1.6, pp.377–384, especially p.378, example (972). https://masoudmohammadirad.github.io/Mohammadirad_PHD_thesis.pdf
 2. Belelli, Sara. 2021. *The Laki variety of Harsin: Grammar, texts, lexicon*. Chapter 3 §3.3.2, pp.96–100, especially pp.97–98, example (107). https://doi.org/10.20378/irb-51703
 3. Rasekh-Mahand, Mohammad. 2024. “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features.” In *Gorani in its Historical and Linguistic Context*, pp.231–248, especially pp.242–243, example (30). https://doi.org/10.1515/9783111168852-007
 
