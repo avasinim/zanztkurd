@@ -190,3 +190,10 @@ Updated `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PictureS
 - Preserve source transcription/segmentation differences; do not assume 2016 and 2021 page-number equivalence. No assessment wording changed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 18. Harsini EL source-tag inventory — §306 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_Elicitation_SourceTag_QA_v1_0_2026-12-16.md`. Inventory: EL[LakH] on (1008), (1009), (1011), (1013), (1014), (1018), (1021), (1022), (1023). Mohammadirad (2020) Chapter 1 §1.5.2 documents three elicitation tasks (picture stories, filling-the-gap, conjugation tables), strongly supporting an elicitation-related interpretation. EL itself is not expanded in the abbreviation list and item-level task mapping remains unresolved. Keep separate from CG and explicit Belelli (2016) citations. No assessment or live lesson content changed.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
