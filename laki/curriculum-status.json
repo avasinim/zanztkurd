@@ -5843,5 +5843,36 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsHarsiniCGSpeakerTaskSamplingAttributionConstraintQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_SpeakerTaskSampling_Attribution_Constraint_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "speaker-sampling-protocol-verified; CG-token-speaker-attribution-not-possible-from-public-record; raw-CG-dataset-not-publicly-listed; evidence-request-specification-recorded; no-contact-made; full-response-HOLD; learner-release-HOLD",
+    "source": "Mohammadirad 2020 §1.5.2 printed p.37; public Data page Proclitics and Archived collections",
+    "findings": [
+      "At least three native speakers were consulted per language",
+      "First informant completed all three task types",
+      "Next two informants completed one task or a random combination of tasks",
+      "The sampling description is not a per-speaker eight-story completion matrix",
+      "Examples (1007) and (1017) have no published anonymous speaker/session ID or story completion metadata",
+      "The public Proclitics dataset exposes thesis-derived paradigms/examples, not raw Harsini CG media or informant/task metadata",
+      "No token-to-speaker, same-speaker, session or complete-retelling attribution is inferred"
+    ],
+    "evidenceRequest": [
+      "anonymous informant code for each token",
+      "same or different Chore Girl session",
+      "session date/identifier",
+      "eight-story completion matrix",
+      "full Chore Girl transcript/audio with item mapping",
+      "elicitation version and consent/educational reuse terms"
+    ],
+    "contactMade": false,
+    "actions": [
+      "created speaker/task sampling attribution QA",
+      "updated archive, curriculum status, response availability, evidence provenance, token attribution QA and manifest",
+      "no learner assessment or source example changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
