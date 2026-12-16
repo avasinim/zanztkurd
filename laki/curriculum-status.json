@@ -2016,19 +2016,31 @@
   },
   "course1RecoveredIntroductoryModule": {
     "title": "زمان، شێوەزار و شێوازی توێژینەوە",
-    "status": "recovered-early-plan-expanded-as-unnumbered-teacher-dossier; learner-facing-Laki-text-not-yet-written",
+    "status": "recovered-early-plan-expanded-as-unnumbered-teacher-dossier; partial-source-framework-pass; learner-facing-Laki-text-not-yet-written",
     "sourceRecord": "laki/research-drafts/Avasin_Laki_Research_Log_v0.3.md §6",
     "dossier": "laki/research-drafts/Course1_Intro_Language_Dialect_ResearchMethod_LessonPlan_v1_0_2026-12-15.md",
+    "sourceAlignmentQA": "laki/research-drafts/Course1_Intro_LanguageVariety_Corpus_Methodology_SourceAlignment_QA_v1_0_2026-12-16.md",
     "numbering": "Unnumbered until original 25-topic sequence is reconciled; do not assume it remained Lesson 1 in every revision.",
-    "remainingGates": [
-      "select and verify a general-linguistics terminology source with exact pages",
-      "verify Belelli (2021) Part I exact subsection/pages",
-      "directly inspect Geravand et al. (2021) exact sections/pages",
-      "write learner-facing Laki prose and obtain language review",
-      "prepare source-provenance exercise, quiz and separate teacher key",
-      "apply Avasin orthography/reference/credit checks and test page"
+    "newlyVerifiedSources": [
+      "Grieve et al. 2025, Frontiers in Artificial Intelligence 7:1472411, §2: full-text source for variety, dialect/register dimensions, corpus sampling and representativeness.",
+      "Penny 2000, Variation and Change in Spanish, Chapter 2, pp.9–36: publisher summary only; full chapter not inspected."
     ],
-    "evidenceLimit": "No new corpus or audio token was verified by this dossier."
+    "regionalEvidence": [
+      "Belelli 2021: Harsini/Harsin monograph identity and broad scope confirmed from institutional record/abstract; exact Part I pages pending.",
+      "Geravand et al. 2021: Kuhdasht study methodology and scope confirmed from abstract only; full text and exact section/page locators pending.",
+      "Bamberg corpus DOI 10.48564/unibafd-53x0k-zxv69: official metadata confirms seven Harsini texts recorded in Harsin 2014; file bytes/checksums/audio not independently verified.",
+      "Fampolitic 2026 interview: published written text only; not audio-verified and not a definitive single-locality dialect sample."
+    ],
+    "remainingGates": [
+      "verify exact Belelli 2021 Part I subsection/page range",
+      "inspect full Geravand et al. 2021 article and exact page locators",
+      "download and checksum-verify the corpus transcription PDF; audio verification is separate",
+      "write learner-facing Laki prose and obtain independent language review",
+      "prepare student exercise, quiz and separate teacher key after the Laki wording is stable",
+      "apply Avasin orthography/reference/credit checks and test page",
+      "resolve Course 1 historical sequence before assigning a canonical lesson number"
+    ],
+    "evidenceLimit": "Teacher-facing conceptual and source-provenance framework only. No learner-facing Laki prose, corpus/audio token verification or speaker review was completed by this audit."
   },
   "course2NounMorphologyTeachingPackage": {
     "status": "teacher-package-expanded-to-cover-section-3.1.1-through-3.1.6; not learner-ready",
@@ -4912,5 +4924,27 @@
     "studentCopy": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
     "relatedQA": "laki/research-drafts/Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md",
     "verification": "Blank instrument only. No learner response has been scored; independent double-marking and criterion-level agreement analysis remain outstanding."
+  },
+  "course1IntroLanguageVarietyCorpusMethodologySourceAlignmentQA": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course1_Intro_LanguageVariety_Corpus_Methodology_SourceAlignment_QA_v1_0_2026-12-16.md",
+    "status": "partial-pass-teacher-source-framework; not-learner-facing; unnumbered-module; publication-hold",
+    "findings": "Added full-text Grieve et al. 2025 §2 for variety, dialect/register/time dimensions, corpus sampling and representativeness. Added Penny 2000 Chapter 2 as supplementary language/dialect discussion with publisher-summary-only status. Confirmed Belelli Harsini/Harsin scope, Geravand Kuhdasht abstract-level method, official seven-text Harsini corpus metadata, and the published Fampolitic interview as written text only.",
+    "safeguards": [
+      "Do not treat language/dialect as a simple purely linguistic binary",
+      "Do not generalize Harsini evidence to all Laki",
+      "Do not use Kuhdasht evidence to fill Harsini gaps",
+      "Do not treat a seven-text dataset as automatically representative",
+      "No audio-verified token is claimed",
+      "No learner-facing Laki prose or canonical lesson numbering approved"
+    ],
+    "limits": [
+      "Penny full chapter not inspected",
+      "Belelli Part I exact subsection/pages pending",
+      "Geravand full article not inspected",
+      "Bamberg corpus files not downloaded/checksum-verified/listened to",
+      "No independent Laki-language review or learner pilot"
+    ],
+    "release": "Teacher/research-only. No lessons/index.json change, production data change, main merge or deployment."
   }
 }
