@@ -4361,5 +4361,27 @@
       "correction": "Fixed malformed inline-code delimiters; clarified V4.11 is a Sorani teacher/research draft, not learner-facing Laki prose.",
       "status": "read-back-verified"
     }
+  },
+  "course2HarsiniWordFormationFullCrossArtifactConsistencyQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_WordFormation_Full_CrossArtifact_Consistency_QA_v1_0_2026-12-15.md",
+    "status": "document-level-cross-artifact-QA; teacher-research-only; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §§4.1–4.3, pp.213–225; Chapter 3 §§3.1.5–3.1.6, pp.85–87",
+    "compared": [
+      "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
+      "laki/research-drafts/Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12-15.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Inventory_Lesson_Glossary_CrossAudit_v1_0_2026-12-15.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Extension_Assessment_Alignment_QA_v1_0_2026-12-15.md"
+    ],
+    "corrections": [
+      "Corrected the V4.11 dependent-compound subgroup 8 from a level-two heading to a paragraph-level subgroup label; no linguistic content changed.",
+      "Added the required Avasin project credit to glossary V1.5.",
+      "Recorded that archive §73's earlier pīražin -a- segmentation statement is superseded by the later source-page correction and current artifacts."
+    ],
+    "assessment": "Student Q1-Q18 and teacher key align at document level; Q1-Q12=20 points, Q13-Q18=6 points, Q1-Q18=26 points; extension key B,A,B,A,A,A.",
+    "limits": "No new source-page image, corpus transcript, WAV, speaker/expert review, learner pilot or psychometric validation; Sorani teacher/research draft only; Harsini of Harsin only; no lessons/index.json or production-data change.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
