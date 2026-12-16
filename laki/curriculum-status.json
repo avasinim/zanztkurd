@@ -5369,5 +5369,22 @@
       "No pan-Laki clitic rule or blended paradigm asserted"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsInstructionalBlueprint": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_InstructionalBlueprint_VarietySeparated_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "pedagogical-blueprint-complete; learner-release-HOLD",
+    "canonicalLessonId": null,
+    "scoreProposed": 16,
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
+    "gates": [
+      "independent variety-specific linguist review",
+      "speaker review where feasible",
+      "source-page verification",
+      "full learner-facing Laki prose",
+      "teacher/student assessment parity",
+      "canonical sequence reconciliation",
+      "explicit release approval"
+    ]
   }
 }
