@@ -2684,9 +2684,9 @@
     ]
   },
   "course2ComplexVerbsLightVerbsParticlesAssessmentBlueprint": {
-    "status": "teacher-assessment-blueprint-drafted; not learner-ready",
+    "status": "teacher-assessment-blueprint; bounded-source-alignment-QA-pass-after-particle-evidence-tier-clarification; not-learner-ready; Harsini-only; publication-hold",
     "file": "laki/research-drafts/Course2_Harsini_ComplexVerbs_LightVerbs_VerbalParticles_Assessment_Blueprint_v1_0_2026-12-15.md",
-    "source": "Belelli (2021), §§3.13.2–3.13.2.2, pp.152–157",
+    "source": "Belelli 2021, §§3.13.2–3.13.2.2, pp.152–157",
     "itemCount": 12,
     "itemCodes": [
       "CV01",
@@ -2722,6 +2722,20 @@
       "native-speaker and independent linguistic/teacher review",
       "complete learner-facing Laki lesson text",
       "resolve Course 2 canonical sequence before assigning lesson ID"
+    ],
+    "artifact": "laki/research-drafts/Course2_Harsini_ComplexVerbs_LightVerbs_VerbalParticles_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "relatedSourceAudits": [
+      "laki/research-drafts/Course2_Belelli_Harsini_ComplexVerbs_SourceAudit_2026-12-15.md",
+      "laki/research-drafts/Course2_Harsini_ComplexVerbs_LightVerbs_VerbalParticles_SourceAudit_2026-12-13.md"
+    ],
+    "alignmentQA": "laki/research-drafts/Course2_Harsini_ComplexVerbs_Assessment_SourceAlignment_QA_v1_0_2026-12-16.md",
+    "findings": "12 teacher-facing items/24 points aligned to the two complex-verb structures, nominal-component categories, light-verb semantics/inflection/valency, conditioned nominal-component =a, optional bi- omission, verbal-particle structure/semantic tendencies, postverbal placement and variety/evidence boundaries. CV10 now distinguishes Fattah-only example (307) for =(i)rā/=(a)rā and the single corpus occurrence of =ow.",
+    "limits": [
+      "No learner pilot or response dataset",
+      "No empirical item difficulty/discrimination or reliability estimate",
+      "No independent speaker review",
+      "Corpus transcription PDF and WAV not independently inspected",
+      "Teacher blueprint only; not a student quiz or canonical lesson"
     ]
   },
   "course2StemAlternationsCausativesPassivesAssessmentBlueprint": {
@@ -4973,5 +4987,26 @@
       "Theme 21 source-text concordance and selected page checks exist, but no new full page-image or corpus-audio audit was completed in the 16 Dec cross-artifact pass"
     ],
     "release": "Research coverage refresh only. No lessons/index.json, production data, main merge, deployment or learner release."
+  },
+  "course2HarsiniComplexVerbsAssessmentSourceAlignmentQA": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course2_Harsini_ComplexVerbs_Assessment_SourceAlignment_QA_v1_0_2026-12-16.md",
+    "status": "bounded-source-assessment-alignment-pass-after-CV10-evidence-tier-clarification; teacher-only; Harsini-only; publication-hold",
+    "scope": "12 teacher-facing items, 24 points, CV01–CV12",
+    "findings": "All 12 items align with Belelli 2021 §§3.13.2–3.13.2.2, pp.152–157. Corrected stale source-audit pointer to include the 2026-12-15 expanded page-level audit and retain the 2026-12-13 companion note. CV10 now states that example (307) for =(i)rā/=(a)rā is a secondary Fattah citation, while =ow example (310) is a single Harsini corpus occurrence.",
+    "safeguards": [
+      "Keep nominal-component + light-verb structures distinct from simple verb + verbal-particle structures",
+      "Keep =ör, =(e)r, =(i)rā/=(a)rā, =ā and =ow evidence tiers distinct",
+      "Do not treat =ow as productive or usual",
+      "Keep =(a)r 'hit/strike' distinct from outward-motion =(e)r",
+      "Harsini of Harsin only; do not generalize to all Laki"
+    ],
+    "limits": [
+      "No learner pilot or psychometric evidence",
+      "No independent speaker review",
+      "No corpus PDF/WAV independent inspection",
+      "No learner-facing Laki prose or lesson index entry"
+    ],
+    "release": "Teacher-assessment QA only; publication HOLD."
   }
 }
