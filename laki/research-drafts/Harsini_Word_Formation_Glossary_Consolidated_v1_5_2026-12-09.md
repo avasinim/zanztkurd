@@ -244,7 +244,7 @@ Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude ling
 ## تێبینیی پشکنینی وێنەی چاپکراو — لاپەڕەکانی ٢٢٠–٢٢٣
 
 - p.220: دابەشکاری بە `=a` لە دووبارەکردنەوەدا، و نموونەی `xana va xana` «from smile to smile» جیاواز تۆمار کراون.
-- p.221: `daspā` بە نیشانەی گومان `(?)` هاتووە؛ `=ō` لە هەندێک لێکدراوی هاوتەریبدا بەکاردێت و دەتوانێت نەبێت.
+- p.221: `daspā` بە نیشانەی گومان `(?)` هاتووە؛ `=ö` لە هەندێک لێکدراوی هاوتەریبدا بەکاردێت و دەتوانێت نەبێت.
 - p.222: dependent compound پەیوەندیی head/qualifier هەیە؛ linker ـی `-a-` و `-ā-` کەمە؛ `gā(h)` و `xāna` لە هەندێک وشەدا وەک suffix شیکراونەتەوە.
 - p.223: gloss ـی `fātakar` لە سەرچاوەدا «person who celebrates a funeral» ـە؛ `xanabanān` «henna-ing ceremony» ـە و footnote 139 شێوەی فارسی-ئاسای `hanābandān` لە DoBeS Archive تۆمار دەکات.
 
