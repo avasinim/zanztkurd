@@ -3424,3 +3424,19 @@ Corrected the student C1 evidence card and question so learners identify the sou
 QA PASS for transparent representation of the discrepancy. HOLD for specialist resolution of the underlying Harsini evidence, speaker review where feasible, and learner piloting. No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 300. Harsini A-past — dedicated appendix verification and assessment correction — 2026-12-16
+
+Continued the §299 investigation into Mohammadirad (2020)'s full dissertation and located the dedicated Harsini entry:
+- Appendix 3 §8.3.1.7.2, printed p.384, explicitly states that A-past clitic indexing is absent in Laki Harsini.
+- §8.3.1.7.5, printed p.387, examples (1022)–(1023), shows A indexed by verbal-affix morphology and O by clitics in both present and past examples.
+- Figure 24 p.184 and Chapter 5 §5.5.1 p.234 n.87 support the same classification.
+- Rasekh-Mahand (2024), pp.241–242, independently says Harsini clitics do not index A-past.
+- Figure 17 p.162 appears inconsistent with this detailed analysis. Its cause is not established; it is retained as a map-level discrepancy, not treated as stronger than the dedicated dialect description.
+
+Revised the 16-mark student assessment C1, teacher rubric, instructional blueprint, comparison matrix and example-selection QA. The earlier §299 QA now records the supported dialect conclusion and residual map inconsistency.
+
+Decision: PASS for source-grounded Harsini classification; HOLD for explanation of Figure 17 discrepancy, independent specialist review, speaker review where feasible, and learner release. No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
