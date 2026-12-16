@@ -2511,3 +2511,14 @@ The bounded source-text/document concordance passed; no V4.11 or glossary conten
 Limitations: accessible full-text rendering used, no fresh printed PDF page-image inspection; no corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 254. Derivational prefixes on Belelli pp.217–218 — 2026-12-16
+
+Compared the source's prefixation discussion with V4.11, glossary V1.5 and the existing derivation audits. The source-listed forms `hām-`, `ham-`, `nā-`, `lā-`, `bī-` and `bā-` and their examples are represented. The source's terminology inconsistency calling `ham-` a “suffix” in the prefix discussion is retained rather than silently corrected. The source's alternative analyses of `bī-`/`bā-` lexemes as prefixation or copulative compounds are also preserved. Lexical derivational prefixes remain distinct from verbal inflectional prefixes; `bīvažin` remains analyzed as `bīva + žin`, not `bī- + važin`.
+
+One lesson gloss was narrowed for source fidelity: `bīčāra` had been rendered «بێچارە/دڵتەنگ», while Belelli's gloss is ‘hopeless, miserable’. V4.11 now uses «بێچارە» and retains the source gloss parenthetically. Glossary V1.5 required no change. New QA artifact: `laki/research-drafts/Course2_Harsini_Section4_1_DerivationalPrefixes_p217_218_SourceLessonGlossary_QA_v1_0_2026-12-16.md`; registered in `laki/curriculum-status.json`.
+
+Limitations: accessible full-text rendering used; no fresh printed PDF page-image inspection, corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
