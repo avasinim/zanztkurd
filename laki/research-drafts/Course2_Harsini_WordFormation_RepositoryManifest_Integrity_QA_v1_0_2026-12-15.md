@@ -211,3 +211,10 @@ Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_FillingGap
 Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ChoreGirl_StoryboardLocator_Crosswalk_QA_v1_0_2026-12-16.md`. Mohammadirad (2020) Appendix 3 §8.3.1.7 uses CG[LakH] on (1007) and (1017), with numeric locators 6 and 1. Both map to the official TFS Working Group (2011) Chore Girl storyboard: (1007) “Her friends came over” → story item 6; (1017) “This is Mary, and that is her mother” → item 1. Numeric suffixes are storyboard item locators, not footnotes. Matches are contextual rather than verbatim translations. Both CG items' task provenance is mapped; learner release remains HOLD.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 21. Chore Girl target-versus-token evidence QA — §309 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_TargetDesign_vs_CliticEvidence_QA_v1_0_2026-12-16.md`. Verified the official storyboard's overall targets (permission, ability, obligation, modality/negation) and distinguished them from the two individual Harsini CG responses, which are non-modal clitic examples. Example (1007) evidences 3SG possessor indexing on `dūs-al`; example (1017) is used for clitic placement/possessor indexing, with `ow=š` glossed `3SG=ADD` and final `=ē` glossed `3SG:POS`. No learner assessment or live lesson content changed; modality conclusions for Harsini remain HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
