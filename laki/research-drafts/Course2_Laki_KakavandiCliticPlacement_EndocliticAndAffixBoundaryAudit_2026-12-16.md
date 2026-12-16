@@ -78,3 +78,8 @@ This is an explicit evidence boundary, not evidence that multiple cliticization 
 Mohammadirad, Masoud. 2020. *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*. PhD dissertation, Université Sorbonne Nouvelle – Paris 3. Appendix 3 §8.3.1.6, pp.377–383; Chapter 3 §3.4.4, p.129. https://masoudmohammadirad.com/Mohammadirad_PHD_thesis.pdf
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## Addendum — 2026-12-16: extraction completed
+
+The previously open extraction task for §§8.3.1.6.4–.5 is resolved in the separate full-text audit Course2_Laki_Kakavandi_MultipleCliticization_CliticAffixSequences_FullTextAudit_2026-12-16.md. Directly verified: present-tense multiple clitics in one VP do not form clusters; past A-past clitic indexing coexists with Vaff indexing of non-subject arguments; present O and 3SG:R clitics follow Vaff PMs; past Vaff=clitic sequences retain the order but change functional roles. The full Table 52 paradigm is transcribed there. The HOLD on learner release remains.
