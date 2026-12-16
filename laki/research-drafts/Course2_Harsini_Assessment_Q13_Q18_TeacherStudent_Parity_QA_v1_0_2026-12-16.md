@@ -30,7 +30,7 @@ The six added teacher prompts were compared against the student copy:
 - Q15 `-(i)ssān`: B
 - Q16 `-dā(n)`: A
 - Q17 `-wāna/-wānik`: A
-- Q18 agent-noun versus action-noun suffixes: A
+- Q18 source classification of the listed agent-noun versus action-noun forms: A
 
 All six prompt texts and A–D option sets now match the student copy. The answer keys and rationales match the existing teacher answer-key table.
 
@@ -49,7 +49,7 @@ The student copy and teacher bank both state the 26-point total. The six-questio
 - Q15 preserves the source's `-(i)ssān` form and the printed seasonal examples.
 - Q16 distinguishes the source's stated container-noun function of `-dā(n)` from the single cited example; no productivity claim is inferred.
 - Q17 retains the distinct `kilik → kilkawāna` ‘ring’ and `mil → milwānik` ‘necklace’ pair as bounded examples.
-- Q18 distinguishes the suffixes' listed functions (agent nouns versus action nouns) from the analysis of whole lexical compounds containing them. A suffix's inventory status does not mean every whole word containing it is merely suffixation.
+- Q18 distinguishes the source's labels for the listed forms (-kar, -dar, -xwar as agent-noun forms; -gīrān, -banān as action-noun forms) from the analysis of whole lexical compounds containing them. In §4.1, the source first describes -ar/-ān as forming agent and action nouns from present stems, then lists these resulting forms as elements that commonly enter further suffixation and/or composition. The revised wording therefore avoids overcalling all five items simple derivational suffixes.
 
 No new Laki form, segmentation, paradigm, etymology, productivity claim, or learner-facing Laki prose was created.
 
