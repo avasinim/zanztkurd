@@ -137,7 +137,7 @@ class NorthCircleBrowserTests(unittest.TestCase):
         page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
         page.locator('a[href="#course1-details"]').click()
         self.assertTrue(page.locator("#course1-details").is_visible())
-        self.assertIn("ڕێنووسی سەرەتاییی لەکی", page.locator("#course1-details").inner_text())
+        self.assertIn("دۆخی کۆرسی ١", page.locator("#course1-details").inner_text())
         page.locator('a[href="#course2-details"]').click()
         self.assertTrue(page.locator("#course2-details").is_visible())
         self.assertIn("ڕێزمان و مۆرفۆلۆژیی لەکی", page.locator("#course2-details").inner_text())
