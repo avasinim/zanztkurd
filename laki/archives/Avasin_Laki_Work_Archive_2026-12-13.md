@@ -2231,3 +2231,22 @@ Updated:
 No canonical lesson ID, `lessons/index.json` entry, production-data change, deployment or `main` change. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 236. Diminutive/affectionate suffixes and lexicalization concordance QA — 2026-12-15
+
+Document-level comparison of V4.11, glossary V1.5, the derivation productivity/morpheme-segmentation audit and the derivation inventory cross-audit returned PASS. The lesson and glossary agree on the source-listed inventory: -aɫa, -üla, -ik/-ka, -ak, -ča, -čik/-čka, -jik; and the same six directly illustrated forms: büčik → büčkaɫa, mama(d) → mamüla, sar → sarik/sarka, pā → pāčik/pāčka, pā → pāča, qālī → qālīča.
+
+Both artifacts preserve nine source-listed concrete/lexicalized forms without unsupported segmentation: činjik, malüčik, tütik, mārmülik, xirtīnik, tatik, qomqomak, žīržīrnak, mamak. The source warns that many apparent bases are not independently used and diminutive force may be weak or bleached. The special form pāča remains glossed ‘valley’, not ‘small foot’; pāčik/pāčka remain the small-animal-foot forms.
+
+No content edit was necessary. No individual productivity rating was invented, and no blanket claim that all endings are productive was added. This QA is limited to Harsini of Harsin and does not establish a universal Laki diminutive system.
+
+New artifact:
+- laki/research-drafts/Course2_Harsini_Diminutive_Affectionate_Suffixes_Lexicalization_Concordance_QA_v1_0_2026-12-15.md — read-back SHA c8cacee16da702e07b37822e7d9626aa9fcc0266.
+
+Updated:
+- laki/curriculum-status.json — valid JSON; QA registered; read-back SHA 52dca12ef03606b6b51ab887d909b2fdf9081def.
+
+No new PDF page-image inspection, corpus transcript, WAV, expert/speaker review, learner pilot or psychometric validation was performed. V4.11 remains Sorani teacher/research prose. No canonical lesson ID, lessons/index.json entry, production-data change, deployment or main change. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
