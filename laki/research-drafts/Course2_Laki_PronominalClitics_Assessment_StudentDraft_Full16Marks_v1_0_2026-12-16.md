@@ -71,6 +71,8 @@ Use the evidence cards and answer each prompt in 2–4 sentences. Each prompt is
 - Belelli's description of Harsini does not use bound pronouns to index A-past NPs.
 - Rasekh-Mahand's Češin chapter does not report a general A-past clitic paradigm.
 
+Sources: Mohammadirad (2020), §8.3.1.6.2, p.378; Belelli (2021), §3.3.2, pp.96–100; Rasekh-Mahand (2024), pp.241–242.
+
 **C1.** Explain why the Kakavandi/Kakevandi A-past pattern must not be presented as a rule for all Laki varieties.
 
 ### Evidence card 2 — The host `ben`
@@ -78,12 +80,16 @@ Use the evidence cards and answer each prompt in 2–4 sentences. Each prompt is
 - Rasekh-Mahand reports Češin examples in which a direct-object clitic attaches to the dummy preposition `ben`.
 - The author describes this as an independent development, apparently not observed in Harsin or other Laki dialects in the region.
 
+Source: Rasekh-Mahand (2024), pp.242–243, examples (29)–(32), especially (30).
+
 **C2.** What does the Češin `ben` example show about the relation between a clitic's host and its grammatical function? Why should this pattern remain variety-labelled?
 
 ### Evidence card 3 — Clitics with verbal affixes
 
 - In Kakavandi/Kakevandi present-tense examples, a verbal person affix may be followed by a clitic indexing O or 3SG:R.
 - In the described past-transitive pattern, the verbal affix indexes O (or, in the stated 3SG A-past context, R), while the clitic indexes A-past.
+
+Source: Mohammadirad (2020), Appendix 3 §8.3.1.6.5, printed pp.383–384, examples (1003)–(1006).
 
 **C3.** Why is it unsafe to infer the grammatical function of a marker from the sequence order alone? Include the importance of tense/context in your answer.
 
