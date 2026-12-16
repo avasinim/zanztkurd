@@ -5577,5 +5577,38 @@
       "no live lessons/index.json entry, production data, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsHarsiniELElicitationSourceTagQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_EL_Elicitation_SourceTag_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "nine-EL-tags-inventoried; elicitation-category-reading-strongly-supported; formal-code-expansion-HOLD; exact-task-mapping-HOLD; learner-release-HOLD",
+    "source": "Mohammadirad 2020, Chapter 1 §§1.5.1–1.5.3 pp.31–47; Appendix 3 §8.3.1.7 pp.384–387",
+    "examples": [
+      1008,
+      1009,
+      1011,
+      1013,
+      1014,
+      1018,
+      1021,
+      1022,
+      1023
+    ],
+    "findings": [
+      "Nine Harsini appendix examples carry EL[LakH]",
+      "Chapter 1 §1.5.2 documents three elicitation tasks: picture-story narration, filling-the-gap situations and conjugation tables",
+      "The Harsini appendix introduction identifies August 2017 fieldwork and supplementation from Belelli 2016",
+      "These data support an elicitation-related interpretation of EL but the abbreviation itself is not explicitly expanded in the available abbreviation list",
+      "No item-level mapping identifies which of the three tasks produced each EL-tagged example",
+      "EL examples must remain distinct from CG-tagged picture-story examples and explicit Belelli citations",
+      "Do not interpret numerals after tags as task IDs without direct evidence"
+    ],
+    "actions": [
+      "created dedicated EL source-tag QA",
+      "updated Harsini evidence provenance QA, archive §306 and manifest section 18",
+      "left assessment wording, source transcriptions and live lesson content unchanged",
+      "no production data, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
