@@ -4865,7 +4865,7 @@
       "No learner release, lessons/index.json change, production data change, deployment, merge or main change"
     ],
     "teacherBank": "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
-    "teacherBankSha": "aa07f6bb32284d48ba0e87949a31534c5807ecfb",
+    "teacherBankSha": "142557244525654ce8a86b395301deb4eb4f263c",
     "studentCopy": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
     "studentCopySha": "125d6aa82a722af1a5f10b889e5f37416239b6b5",
     "qaSha": "f26120c58d63963197be5690e871642b2d5136ea",
@@ -4891,7 +4891,7 @@
       "17": "C",
       "18": "D"
     },
-    "verification": "Read-back verified exact A-D option-text parity for all 14 items; teacher answer labels resolve to the intended option; compact key matches inline key; current distribution A3/B3/C4/D4. Q18 correct option D.",
+    "verification": "Final read-back: exact A-D option-text parity for all 14 items; teacher inline keys and compact Q13-Q18 key match; Q18 correct option D; answer distribution A3/B3/C4/D4. lessons/index.json SHA remains 31fbda7326cc32b66b021430cb92ea00e75ae9ec.",
     "remaining": "Q14 and Q17 distractors still need review; Q1, Q2 and Q6 may include remote distractors. Independent expert review, learner pilot and psychometric analysis remain outstanding."
   }
 }
