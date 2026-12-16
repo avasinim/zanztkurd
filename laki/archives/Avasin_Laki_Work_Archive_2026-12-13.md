@@ -1931,3 +1931,17 @@ A six-block planning map is proposed (noun morphology; NP construction; verb mor
 **Source record:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 3, §§3.1–3.14. DOI: 10.20378/irb-51703; https://unora.unior.it/handle/11574/204065.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 218. Word-formation / NP / predicate boundary cross-audit — 2026-12-15
+
+Added `laki/research-drafts/Course2_Harsini_WordFormation_NP_Predicate_Boundary_CrossAudit_v1_0_2026-12-15.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniWordFormationNPBoundaryCrossAudit`. The review aligns Belelli Chapter 4 word formation with Chapter 3 nominal morphology, category flexibility, complex verbs and clause structure.
+
+The curriculum decision is to retain the three Chapter 4 processes only: derivation, reduplication and compounding. The available primary-source pass does not establish a separate conversion/zero-derivation process. Category flexibility (adjectives used nominally/adverbially, nouns used adjectivally, and adverb-nouns) is documented elsewhere and should be taught as contextual grammatical function, not automatically as lexical conversion.
+
+The audit separates lexical derivation from nominal inflection and verbal prefixes; lexical reduplication from distributive repeated-word constructions with =a or va; and nominal compounds from free NPs and complex verbs. It also preserves the source's competing/uncertain analyses (including hām-/ham-, bī-/bā-, and düredür) rather than imposing a single analysis. A seven-step planning sequence is proposed as a non-canonical teaching map only.
+
+Evidence remains Harsini-of-Harsin specific. Corpus, elicited and secondary-source examples remain separate. Printed-page images and corpus PDF/WAV have not been independently rechecked; the historical conversion lesson remains unrecovered. No learner-facing Laki text, quiz, answer key, canonical lesson number or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 3 §§3.1–3.2, 3.9, 3.13; Chapter 4 §§4.1–4.3. DOI: 10.20378/irb-51703.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
