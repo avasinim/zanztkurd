@@ -30,14 +30,14 @@ The introductory §4.3 wording ideally contrasts “copulative” and “descrip
 | Adjective + adjective | `tak` ‘single, alone’ + `tanyā` ‘alone’ → `taktanyā` ‘all alone’; `kam` ‘little’ + `kwitī` ‘piecemeal’ → `kamkwitī` ‘in part, partially’. | Both present in lesson and glossary; no unsupported productivity generalization added. |
 | Clitic conjunction | `fit` ‘numerous, many’ + `fāmīl` ‘relatives’ → `fitöfāmīl` ‘(whole) family, relatives’; `qāč` ‘foot, leg’ + `qwil` ‘leg’ → `qāčöqwil` ‘(whole) leg’. | Both present with segmentation `=ö`.  The lesson correctly calls it a clitic conjunction, not a morphological linker. |
 | Optional conjunction | `damřü) ~ `damöřü) ‘face’. | Lesson correctly preserves the two forms and explains that in at least some cases the clitic can be absent without significant meaning change. Do not turn optionality into a universal rule. |
-| Prepositional-origin element | `(gwiɫ) baraftāw) ‘sunflower’; `bar) ‘in front of, towards’. | The source places this at the end of §4.3.1 but identifies `bar) as prepositional in origin. Lesson now explicitly says it is not the `=ö) conjunction and not a general compound linker. Glossary row clarifies this special status. |
+| Prepositional-origin element | `(gwiɫ) baraftāw` ‘sunflower’; `bar` ‘in front of, towards’. | The source places this at the end of §4.3.1 but identifies `bar) as prepositional in origin. Lesson now explicitly says it is not the `=ö` conjunction and not a general compound linker. Glossary row clarifies this special status. |
 
 ## 4. Important boundaries
 
 1. **Semantic heads vs head–qualifier:** in a copulative compound both members are semantic heads. In dependent determinatives, one member is the head and the other qualifies it. Do not classify by which word appears more salient in a free translation.
 2. **`=ö` vs `-a-`:** `=ö` is a clitic conjunction meaning ‘and’; it coordinates members. It is not the internal vocalic linker discussed in determinative compounds.
 3. **`=ö` vs `=a`:** do not conflate the copulative conjunction with the distributive/directional clitic in repeated-word constructions or the distinct nominal markers/particles also written `=a`.
-4. **`bar) vs `=ö):** `bar` in `(gwiɫ) baraftāw` is a prepositional-origin element in a smaller number of compounds, not the general compound coordinator.
+4. **`bar` vs `=ö`:** `bar` in `(gwiɫ) baraftāw` is a prepositional-origin element in a smaller number of compounds, not the general compound coordinator.
 5. **No verbal-origin members:** the source says that no members of verbal origin (participles, infinitives or verbal stems) occur in the available copulative-compound material. This is a bounded statement about this subclass and available data only. It must not be extended to dependent determinative compounds, where verbal-origin elements are attested.
 6. **Productivity:** Belelli describes compounding overall as the most productive mechanism of lexical innovation in Harsini. This is not a claim that every copulative pattern, every conjunction variant or every example is independently productive.
 7. **Taxonomy:** preserve the difference between the introductory “copulative/descriptive” wording and formal §4.3.1/§4.3.2 headings; within determinative compounds, dependent and descriptive remain subtypes.
@@ -45,7 +45,7 @@ The introductory §4.3 wording ideally contrasts “copulative” and “descrip
 ## 5. Changes made
 
 - V4.11: expanded the definition of copulative compounds to include both semantic heads, synonymy/complementarity, unity/totality, and the contrast with determinative head–qualifier structure.
-- V4.11: clarified that `bar) in `(gwiɫ) baraftāw) is prepositional-origin, not `=ö` and not a general compound linker.
+- V4.11: clarified that `bar` in `(gwiɫ) baraftāw` is prepositional-origin, not `=ö` and not a general compound linker.
 - Glossary V1.5: clarified the `(gwiɫ) baraftāw` classification as a compound with a prepositional-origin element, located by the source at the end of §4.3.1.
 - Existing source verification and boundary audit were not changed; their relevant findings remain consistent with the new clarifications.
 
