@@ -113,3 +113,10 @@ The TFS Chore Girl storyboard targets permission, ability, obligation and modali
 The official Chore Girl story-text item 6 is among the storyboard's possible permission and ability contexts because the friends ask whether Mary can come out to play. The Harsini token (1007), “Her friends came over,” captures only the friends' arrival event, not the embedded modal question. It is therefore non-modal evidence in a potentially modal context. The selected Appendix 3 example cannot establish what the speaker said about the request in the complete retelling or whether Harsini marks permission/ability. This qualification is added to prevent a false inference from excerpted clitic data.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 14. Independent grammar evidence for Harsini modality — §310 — 2026-12-16
+
+Belelli (2021), §3.13.13, printed pp.191–193, examples (390)–(403), documents Harsini constructions for obligation/necessity (`bāad/bās`, fixed `me`), possibility (`šāad`, impersonal `bīn`), capability (`tünis(t)-` and `bīn`), volition (`xā-`, `eyt-/e-`, `xās(t)-`) and letting/permission (`bīlā` / `hīšt-`). Examples (394) and (396) provide negative capability/possibility constructions. This is independent grammar/text evidence, not Chore Girl elicitation and not a source for the two CG-tagged tokens (1007), (1017). It establishes that Harsini has relevant modal resources, but cannot establish the forms selected by the Chore Girl consultant or the scope judgements elicited in that task. Full response-level attribution remains HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
