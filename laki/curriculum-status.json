@@ -1756,7 +1756,34 @@
       "Keep Avasin orthographic renderings separate from source transcription.",
       "Appendix index 386 is not canonical lesson numbering; Course 2 numbering conflict remains unresolved."
     ],
-    "nextSection": "§4.3 Compounding, printed p.220 onward"
+    "nextSection": "§4.3 Compounding, printed p.220 onward",
+    "latestPrintedImageCorrection": {
+      "date": "2026-12-16",
+      "printedPages": [
+        219,
+        85
+      ],
+      "correctedForm": "dür → düredür",
+      "previousMistakenReading": "dūr → düredür",
+      "findings": [
+        "Printed p.219 visibly reads dür ‘far’ → düredür ‘afar, far away’.",
+        "Printed p.85 independently identifies the adjective as dür in va düredür ‘from afar’.",
+        "The p.219 medial -e- remains uncertain: Persian-like ezāfe =e or occasional variant of -a-, perhaps phonologically conditioned.",
+        "The p.85 discussion says the linking morpheme seems fixed with its host and that Persian-like =e is not productive in Harsini."
+      ],
+      "artifactsCorrected": [
+        "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+        "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
+        "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
+        "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md",
+        "laki/research-drafts/Course2_Harsini_WordFormation_SourceAudit_2026-12-13.md",
+        "laki/research-drafts/Course2_Harsini_Reduplication_p218_220_SourceLessonGlossary_Concordance_QA_v1_0_2026-12-16.md",
+        "laki/research-drafts/Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12-15.md",
+        "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Alignment_QA_v1_0_2026-12-15.md"
+      ],
+      "auditArtifact": "laki/research-drafts/Course2_Harsini_WF08_Duredur_PrintedBase_SourceImage_QA_v1_0_2026-12-16.md",
+      "status": "printed-page-image-verified; Harsin-only; teacher-research-only; learner-publication-hold"
+    }
   },
   "sourceAuditCompounding": {
     "source": "Belelli 2021, The Laki Variety of Harsin: Grammar, Texts, Lexicon, Chapter 4 §4.3, printed pp.220–225",
@@ -4317,7 +4344,7 @@
     ],
     "limits": "Harsini only; teacher/research only; no new corpus WAV/token verification; accessible text rendering checked, not page-image verified; publication HOLD.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
-    "latestRefinement": "2026-12-15 direct-source refinement: düredür -e- alternatives corrected to Persian-like ezāfe =e versus occasional phonologically conditioned reduplication linker -a-; §3.1.5.1 separately describes =e as fixed/non-productive in cited occurrences. Echoic reduplication explicitly very productive; compounding most productive lexical-innovation mechanism. Source: Belelli (2021), §§3.1.5.1, 3.9.1, 4.2–4.3, pp.85, 127, 218–220. Additional 2026-12-15 page-level compounding audit: formal hierarchy §4.3.1 copulative / §4.3.2 determinative; dependent vs descriptive determinatives; zā- is Past stem 'give birth', some first-member -r old oblique marker; open-NP =a, demonstrative =a and distributive repeated-word =a are context-distinct; =ö coordination; bar prepositional-origin element. Source §§4.3.1–4.3.2 pp.220–225, §3.1.5.2 p.85, §3.1.6.2 p.87. Audit and WF10/WF11 revised; accessible text rendering checked, no page-image/audio verification. Additional 2026-12-15 example-inventory concordance: compared the compounding boundary audit with legacy Harsini_Compounding_Source_Verification_2026-12-09.md and Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md. Added omitted copulative examples (taktanyā, kamkwitī, fitöfāmīl, qāčöqwil), dependent examples (hāɫužin, mamužin, kaf das, mič das, kwinā pit, ban kilik, sarčupī, sarā, sā māɫ, sāhib ʕazā), and descriptive-form controls (kaɫašer, māŋašöw, pīražin, dasabirā, zuwān gwij(i)ra). Explicitly prohibit unlicensed -a- segmentation and preserve source forms/glosses. Glossary remains a pre-draft checklist, not evidence authority. Cross-artifact check only; no new page image/audio verification. Added derivation glossary concordance: row-by-row coverage check against glossary v1.5, including -a example zardīna xā, -gar/-čī examples, one attested -man form, accessory/similarity/place/low-frequency suffix examples, and prefix examples. Preserved evidence limits, secondary attribution and exact source forms. No new page-image review."
+    "latestRefinement": "2026-12-15 direct-source refinement: düredür -e- alternatives corrected to Persian-like ezāfe =e versus occasional phonologically conditioned reduplication linker -a-; §3.1.5.1 separately describes =e as fixed/non-productive in cited occurrences. Echoic reduplication explicitly very productive; compounding most productive lexical-innovation mechanism. Source: Belelli (2021), §§3.1.5.1, 3.9.1, 4.2–4.3, pp.85, 127, 218–220. Additional 2026-12-15 page-level compounding audit: formal hierarchy §4.3.1 copulative / §4.3.2 determinative; dependent vs descriptive determinatives; zā- is Past stem 'give birth', some first-member -r old oblique marker; open-NP =a, demonstrative =a and distributive repeated-word =a are context-distinct; =ö coordination; bar prepositional-origin element. Source §§4.3.1–4.3.2 pp.220–225, §3.1.5.2 p.85, §3.1.6.2 p.87. Audit and WF10/WF11 revised; accessible text rendering checked, no page-image/audio verification. Additional 2026-12-15 example-inventory concordance: compared the compounding boundary audit with legacy Harsini_Compounding_Source_Verification_2026-12-09.md and Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md. Added omitted copulative examples (taktanyā, kamkwitī, fitöfāmīl, qāčöqwil), dependent examples (hāɫužin, mamužin, kaf das, mič das, kwinā pit, ban kilik, sarčupī, sarā, sā māɫ, sāhib ʕazā), and descriptive-form controls (kaɫašer, māŋašöw, pīražin, dasabirā, zuwān gwij(i)ra). Explicitly prohibit unlicensed -a- segmentation and preserve source forms/glosses. Glossary remains a pre-draft checklist, not evidence authority. Cross-artifact check only; no new page image/audio verification. Added derivation glossary concordance: row-by-row coverage check against glossary v1.5, including -a example zardīna xā, -gar/-čī examples, one attested -man form, accessory/similarity/place/low-frequency suffix examples, and prefix examples. Preserved evidence limits, secondary attribution and exact source forms. No new page-image review. Additional 2026-12-16 printed-page image correction: printed p.219 reads dür ‘far’ → düredür, not dūr; p.85 independently shows dür in va düredür and describes the linker as fixed with its host/non-productive. Lesson V4.11, glossary V1.5, teacher bank, WF08 blueprint and linked source/consistency audits corrected. The two p.219 analyses for medial -e- remain unresolved. See Course2_Harsini_WF08_Duredur_PrintedBase_SourceImage_QA_v1_0_2026-12-16.md."
   },
   "course2HarsiniWordFormationAssessmentAlignmentQA": {
     "artifact": "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Alignment_QA_v1_0_2026-12-15.md",
@@ -4327,7 +4354,8 @@
     "corrections": [
       "Teacher Q11 now preserves the two source alternatives for düredür medial -e-: Persian-like Ezafe =e or occasional reduplication linker -a-, possibly phonologically conditioned; §3.1.5.1 separately describes cited =e occurrences as fixed/non-productive.",
       "Teacher bank now labels Q1–Q12 as 20-point subtotal, Q13–Q18 as 6-point extension, and the combined 18-question form as 26 points.",
-      "Explicitly distinguishes the legacy 18-question/26-point form from the separate WF01–WF12 12-item/24-point teacher blueprint."
+      "Explicitly distinguishes the legacy 18-question/26-point form from the separate WF01–WF12 12-item/24-point teacher blueprint.",
+      "2026-12-16 printed-page image recheck corrected Q11 and WF08 base notation from dūr to source-printed dür; see Course2_Harsini_WF08_Duredur_PrintedBase_SourceImage_QA_v1_0_2026-12-16.md."
     ],
     "limits": "Student copy remains internal draft; no learner pilot or psychometric validation; no new page-image/corpus/WAV verification; no lessons/index.json change; Harsini of Harsin only.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
@@ -4792,7 +4820,13 @@
       "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist",
       "WF01-WF12 assessment coverage gap remains open",
       "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
-    ]
+    ],
+    "followUpPrintedImageCorrection": {
+      "date": "2026-12-16",
+      "artifact": "laki/research-drafts/Course2_Harsini_WF08_Duredur_PrintedBase_SourceImage_QA_v1_0_2026-12-16.md",
+      "finding": "A later direct image check of printed pp.219 and 85 corrected the base in the active lesson/glossary and linked QA records from dūr to dür. The earlier bounded concordance document records its state at the time and is not rewritten as though it performed this later image check.",
+      "status": "superseding-source-image-correction-registered"
+    }
   },
   "course2HarsiniCopulativeCompoundsP220P222SourceLessonGlossaryConcordanceQA": {
     "artifact": "laki/research-drafts/Course2_Harsini_CopulativeCompounds_p220_222_SourceLessonGlossary_Concordance_QA_v1_0_2026-12-16.md",
@@ -5027,6 +5061,35 @@
       "No new corpus transcription or WAV review; no independent Harsini speaker/linguist review",
       "No learner pilot, item-difficulty/discrimination analysis, inter-rater reliability estimate or psychometric validation",
       "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; assessment remains a teacher blueprint"
+    ],
+    "release": "No canonical lesson ID, learner release, lessons/index.json entry, production-data change, deployment, merge or main change. PR #144 remains Draft/open/unmerged."
+  },
+  "course2HarsiniWF08DuredurPrintedBaseSourceImageQA": {
+    "date": "2026-12-16",
+    "artifact": "laki/research-drafts/Course2_Harsini_WF08_Duredur_PrintedBase_SourceImage_QA_v1_0_2026-12-16.md",
+    "status": "pass-direct-printed-image-base-correction-and-cross-artifact-alignment; teacher-research-only; Harsin-only; publication-hold",
+    "source": "Belelli 2021, Chapter 4 §4.2 printed p.219 and Chapter 3 §3.1.5.1 printed p.85; direct visual inspection of both page images",
+    "finding": "Printed p.219 reads dür ‘far’ → düredür ‘afar, far away’; the former dūr reading was wrong. Printed p.85 independently identifies dür in va düredür and says the linker appears fixed with its host and Persian-like =e is not productive in Harsini.",
+    "safeguards": [
+      "Retain both p.219 alternatives for medial -e-: Persian-like ezāfe =e or occasional variant of -a-, perhaps phonologically conditioned",
+      "Retain the p.85 fixed-unit/non-productivity statement without forcing it to resolve the p.219 uncertainty",
+      "Do not teach -e- as a productive linker or impose extra segmentation",
+      "All claims remain Harsini of Harsin only"
+    ],
+    "correctedArtifacts": [
+      "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
+      "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Blueprint_v1_0_2026-12-15.md",
+      "laki/research-drafts/Course2_Harsini_WordFormation_SourceAudit_2026-12-13.md",
+      "laki/research-drafts/Course2_Harsini_Reduplication_p218_220_SourceLessonGlossary_Concordance_QA_v1_0_2026-12-16.md",
+      "laki/research-drafts/Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12-15.md",
+      "laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Alignment_QA_v1_0_2026-12-15.md"
+    ],
+    "limits": [
+      "Printed pages 219 and 85 visually checked; no new corpus WAV listening or transcription-PDF audit",
+      "No independent Harsini speaker/linguist review, learner pilot or psychometric validation",
+      "V4.11 remains Sorani teacher/research prose; learner release remains on hold"
     ],
     "release": "No canonical lesson ID, learner release, lessons/index.json entry, production-data change, deployment, merge or main change. PR #144 remains Draft/open/unmerged."
   }
