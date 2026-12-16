@@ -4017,5 +4017,43 @@
       "https://fd-repo.uni-bamberg.de/records/53x0k-zxv69"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniPerfectPluperfectSourceAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Perfect_Pluperfect_SourceAudit_2026-12-13.md",
+    "status": "teacher-only-source-audit; Harsini-specific; perfect-and-pluperfect-distinguished; corpus-audio-not-independently-verified; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "perfect": "§3.13.8.1, printed pp.173–175",
+      "pluperfect": "§3.13.8.2, printed pp.175–176",
+      "pastCliticCopula": "§3.13.11.1, printed pp.179–182",
+      "personalEndings": "§3.13.5"
+    },
+    "coreFindings": [
+      "Perfect: Past stem plus personal endings and the 3SG Present clitic copula",
+      "Pluperfect: Past stem plus conjugated Past clitic copula",
+      "Perfect commonly marks past events whose consequences remain relevant in the present and is generally preferred over Preterite for unspecified past-time reference in Harsini",
+      "The 3SG Perfect /ī/ between consonant-final Past stem and Present clitic copula is observed but its morphological status is not analyzed",
+      "Final /s/ of the 3SG Present clitic copula is realized only when further suffixation follows",
+      "Pluperfect locates an event before a past reference point expressed or implied by a Preterite",
+      "Some Pluperfect forms can translate similarly to Past Subjunctives in context without sharing their morphology"
+    ],
+    "caveats": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "Keep Perfect's 3SG Present copula distinct from Pluperfect's conjugated Past copula",
+      "Do not assign a settled morpheme analysis to the 3SG Perfect /ī/",
+      "Preserve the conditional realization of final /s/ in the Present clitic copula",
+      "Attribute kat=ün ‘they had fallen’ to Fattah (2000:379) as cited by Belelli",
+      "Do not automatically relabel contextually subjunctive-like Pluperfects as Past Subjunctives",
+      "Source audit did not independently inspect corpus transcription PDF or listen to WAV recordings",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "relatedAssessment": "laki/research-drafts/Course2_Harsini_Perfect_Pluperfect_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "sourceLocators": [
+      "https://unora.unior.it/handle/11574/204065",
+      "https://doi.org/10.20378/irb-51703",
+      "https://fd-repo.uni-bamberg.de/records/53x0k-zxv69"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
