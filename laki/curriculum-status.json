@@ -5325,5 +5325,22 @@
       "No learner lesson or canonical lesson ID created"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiKakavandiCliticPlacementEndocliticAudit": {
+    "artifact": "laki/research-drafts/Course2_Laki_KakavandiCliticPlacement_EndocliticAndAffixBoundaryAudit_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "source-focused-audit-complete; multiple-clitic-and-clitic-affix-sections-open; learner-release-HOLD",
+    "source": "Mohammadirad 2020, Appendix 3 §8.3.1.6 pp.377-383; Chapter 3 §3.4.4 p.129",
+    "findings": [
+      "Kakavandi placement classified as VP-based; 3SG =ē described as grammaticalized on verb",
+      "NP endoclitic example kor=m-ē interrupts noun and following indefinite marker whose clitic/affix status remains unresolved",
+      "Definite form kor-a=m places clitic after definite suffix",
+      "A-past function distinguished from NP-level placement"
+    ],
+    "openEvidence": [
+      "No categorical multiple-clitic limit inferred",
+      "No clitic-clitic ordering rule or clitic-verbal-affix template asserted without complete local evidence"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
