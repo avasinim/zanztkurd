@@ -2420,3 +2420,16 @@ New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_Additional27Exam
 Limitations: document-level cross-audit against existing source notes, not a fresh page-image or corpus verification. No new PDF image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. Glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 247. Glossary morphology and structure 39-entry concordance QA — 2026-12-15
+
+Reviewed all 39 entries in glossary V1.5 §1: 35 morphology-table entries and 4 copulative-compound entries. Both tables have consistent five-column widths. Compared the entries with existing derivation productivity/segmentation, morpheme-entry concordance, derivation-chain, word-formation consistency, reduplication/compounding audits, V4.11 and page-specific source-verification notes.
+
+Findings: the three functions of `-ī` and its restricted productivity claim remain correct; `-ī(n)/-īn` stays separate from `-in`; `-a`, `-a-` and `=a` remain distinct. The prefix `ham-` source terminology inconsistency is retained; `bī-/bā-` keep both source-allowed analyses. Agent/action suffixes remain distinguishable from whole compound lexemes; `gā(h)` and `xāna` retain their source's mixed analyses; `zā-` remains a Past stem, and `tirik-` a Present stem. `=ö` remains a coordination clitic in copulative compounds.
+
+No further content edit to §1 was required. New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_MorphemeStructure_39Entry_Concordance_QA_v1_0_2026-12-15.md`; registered in `laki/curriculum-status.json`.
+
+Limitations: document-level cross-audit against existing source audits and recorded page-verification notes, not new source-page or corpus verification. No new PDF image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. Glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
