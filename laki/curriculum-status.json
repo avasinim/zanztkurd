@@ -5621,5 +5621,26 @@
       "1022": 67,
       "1023": 44
     }
+  },
+  "course2LakiPronominalCliticsHarsiniCGTargetDesignVsCliticEvidenceQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_TargetDesign_vs_CliticEvidence_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "storyboard-modality-target-confirmed; two-CG-token-nonmodal-clitic-evidence; 1017-ADD-vs-POS-gloss-distinguished; Harsini-modality-conclusions-HOLD; learner-release-HOLD",
+    "source": "TFS Working Group 2011 Chore Girl; Mohammadirad 2020 Chapter 1 §1.5.2.1 Table 3 p.38; Appendix 3 §8.3.1.7.2–.3 pp.384–385",
+    "findings": [
+      "Chore Girl targets permission, ability, obligation and modality/negation interactions at task level",
+      "Example (1007), item 6, is a friends-arrival clause used for 3SG possessor indexing on dūs-al, not a modal token",
+      "Example (1017), item 1, is an identification/possessive clause used for clitic placement and possessor indexing, not a modal token",
+      "In (1017), ow=š is glossed 3SG=ADD; final =ē is glossed 3SG:POS",
+      "These two selected tokens cannot establish whether the complete Harsini retelling contains modal forms"
+    ],
+    "actions": [
+      "created dedicated target-design versus token-evidence QA",
+      "updated CG source-tag QA and evidence provenance QA",
+      "appended archive §309 and manifest section 21",
+      "left student/teacher assessment wording, source transcriptions and live lesson content unchanged",
+      "no production data, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
