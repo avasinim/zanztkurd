@@ -5812,5 +5812,36 @@
       "no merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsHarsiniCGPublicDataDiscoverabilityAuditQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PublicDataDiscoverability_Audit_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "public-data-page-checked; no-separate-public-2017-Harsini-CG-recording-or-full-transcript-listed; private-unpublished-existence-unknown; full-response-HOLD; learner-release-HOLD",
+    "checked": [
+      "Mohammadirad 2020 thesis",
+      "Mohammadirad public homepage",
+      "Mohammadirad public Data page",
+      "Mohammadirad public publications page"
+    ],
+    "findings": [
+      "Author's Data page lists a Proclitics dataset based on thesis appendix paradigms and numbered examples, not raw CG audio/full transcript",
+      "Archived recordings listed on the page are Hewramî collections",
+      "No separate public Harsini Chore Girl recording, full item transcript or speaker/session metadata was identified",
+      "Public non-discovery does not prove private/offline/unpublished data do not exist"
+    ],
+    "nextEvidence": [
+      "authorized original audio/video",
+      "complete transcript with item mapping",
+      "anonymous speaker/session codes and recording date",
+      "actual storyboard/instructions used",
+      "consent and educational-use permission"
+    ],
+    "actions": [
+      "created public discoverability QA",
+      "updated response availability, evidence provenance, archive and repository manifest",
+      "no learner assessment or source example changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
