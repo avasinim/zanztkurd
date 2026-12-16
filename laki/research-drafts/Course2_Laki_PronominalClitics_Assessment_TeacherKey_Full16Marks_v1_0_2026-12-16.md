@@ -56,9 +56,9 @@ Each answer receives 0, 1 or 2 marks. Award 2 only when both the contrast and th
 
 ### C3. Vaff=clitic order
 
-- **2 marks:** explains that sequence order alone does not determine grammatical role; in the described present examples the clitic can index O or 3SG:R after a verbal person affix, whereas in the described past-transitive pattern the verbal affix indexes O (or R in the stated 3SG A-past context) and the clitic indexes A-past. Learner must connect the interpretation to tense and clause context.
-- **1 mark:** notes that tense/context matters but omits the role contrast, or gives part of the role contrast without explaining why order alone is insufficient.
-- **0 marks:** assumes a fixed role from linear order alone or gives an unsupported universal rule.
+- **2 marks:** contrasts Kakavandi/Kakevandi present (Vaff indexes A; following clitic indexes O or 3SG:R) with Kakavandi/Kakevandi past transitive (Vaff indexes O, or R in the stated context; clitic indexes A-past), and notes that Harsini Vaff=clitic examples (1022)–(1023) have Vaff indexing A and clitic indexing O in both present and past. Explicitly concludes that order alone does not determine function; tense and variety matter.
+- **1 mark:** gives the Kakavandi tense contrast correctly but omits the Harsini comparison, or notes variety/tense without assigning the marker functions accurately.
+- **0 marks:** assumes a fixed function from linear order, transfers Kakavandi's past pattern to Harsini, or gives an unsupported universal rule.
 
 ## Mark summary
 
