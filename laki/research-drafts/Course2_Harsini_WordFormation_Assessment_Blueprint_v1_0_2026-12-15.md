@@ -39,7 +39,7 @@ A future learner-facing lesson should enable learners to distinguish derivation,
 
 ### WF06 — Prefixes and competing analyses (2 points)
 **Prompt:** Give the source-reported meanings of hām-, nā-, bī- and bā-. Why should bī-/bā- forms not be forced into only one analysis?
-**Expected answer:** hām- expresses sharing of a property/relationship (e.g. hāmsā ‘neighbour’); nā- expresses negation/privation or opposite (nāxwaš ‘sick’); bī- ‘without’ (bīkār ‘unemployed’); bā- ‘with’ (bāhuš ‘intelligent’). Belelli notes bī-/bā- forms can be analyzed as prefix formations but may also be analyzed as copulative compounds; preserve both possible analyses.
+**Expected answer:** hām- expresses shared possession of the quality named by the base (e.g. sā ‘shadow’ → hāmsā ‘neighbour’, literally ‘one who shares the same shadow’); the source also records a Persian-like form ham- in borrowed words such as hamsāda and hamsāya ‘neighbour’, without establishing free or productive alternation. nā- has a negative/opposite sense (e.g. xwaš ‘good, happy’ → nāxwaš ‘sick’). bī- means ‘without’ (kār ‘work’ → bīkār ‘unemployed’); bā- means ‘with’ (huš ‘mind, intelligence’ → bāhuš ‘intelligent’). For bī-/bā- forms, the source describes a prepositional element attached to a nominal base, while also allowing the whole complex lexeme to be analyzed as a copulative compound. Preserve both analyses rather than imposing one.
 **Marking:** 1 point for meanings/examples; 1 for competing analyses.
 
 ### WF07 — Reduplication and meaning (2 points)
