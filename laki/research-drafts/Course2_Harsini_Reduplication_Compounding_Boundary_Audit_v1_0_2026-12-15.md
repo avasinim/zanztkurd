@@ -1,0 +1,130 @@
+# Course 2 — Harsini reduplication and compounding: boundary and evidence audit
+
+**Date:** 2026-12-15  
+**Status:** teacher/research cross-audit; Harsini of Harsin only; not learner-facing lesson text; not a canonical unit.  
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 4 §§4.2–4.3, printed pp.218–225; cross-references §§3.1.5–3.1.6 and §3.13.2.  
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 1. Purpose and evidence policy
+
+This audit isolates the boundary between lexical reduplication, distributive repeated-word constructions, copulative compounds, determinative compounds, open nominal constructions and complex verbs. It uses the existing page-specific source audit and the previously recorded text verification of Belelli's Chapter 4. The PDF endpoint could not be independently reopened through the web retrieval service in this pass; therefore this is a cross-audit of already recorded source evidence, not a new visual inspection of page images or an audio/corpus recheck.
+
+Keep separate:
+- printed source examples and glosses;
+- corpus-located examples (including time/location labels where recorded);
+- forms cited secondarily by Belelli;
+- author's uncertain analyses;
+- Avasin teaching proposals, which are not source claims.
+
+## 2. Reduplication: patterns must not be collapsed
+
+### 2.1 Direct repetition and sound-symbolic forms
+
+Recorded examples include:
+- `tön → töntön` ‘very quickly’ and `zü/zī → zīzī` ‘very early’;
+- sound-symbolic forms `taktak` ‘knock’, `čiřčiř` ‘drip’, `wāpwāp` ‘bow-wow’, `qwitqwit` ‘cluck-a-luck’, `myowmyow` ‘meow-meow’;
+- forms with linking material such as `kiz → kizakiz` ‘(continuous or intense) burning sensation’ and `qwit → qwitöqāt` ‘(continuous or intense) cackling’.
+
+Teaching control: these are not one uniform semantic rule. Repetition may signal intensity, continuity, sound imitation or lexicalized meaning. Do not assign one gloss (“very”) to all reduplicated forms.
+
+### 2.2 Repetition with sound alternation
+
+The source includes `řasm → řasmřosüm` ‘customs and traditions’, with vowel and/or initial-sound alternation. Preserve the printed form; do not generate a general vowel-harmony or consonant-substitution rule from this one example.
+
+### 2.3 Uncertain internal material
+
+For `dūr → düredür` ‘afar, far away’, the source leaves open whether the medial `-e-` is related to Persian ezāfe or is a special change in this particular reduplicated form. Retain the uncertainty; do not teach `-e-` as a productive reduplication linker.
+
+### 2.4 Reduplication vs distributive phrase construction
+
+A separate construction repeats a noun or other lexical item with `=a`, expressing distribution:
+- `māɫa māɫ` ‘from house to house’;
+- `viɫāta viɫāt` ‘from village to village’;
+- other listed patterns include `šara šar`, `sarbāna sarbān`, `yaka yak`.
+
+This is not identical to lexicalized reduplicated words such as `töntön` or `taktak`. The construction `xana va xana` ‘from smile to smile’ is recorded in the Harsin corpus; Belelli notes that the role of `va` may be connected with the final `-a` of the repeated word. Do not treat this tentative observation as a general rule for `va`.
+
+## 3. Compounding: distinguish the two principal types
+
+### 3.1 Copulative compounds (§4.3.1)
+
+The source characterizes these as combinations where both members contribute as semantic heads, often synonymous or complementary, producing a combined/collective meaning. Examples recorded in the source audit:
+- `dam` ‘mouth’ + `řü` ‘face’ → `damřü` ‘face’;
+- `žin` ‘wife’ + `šü` ‘husband’ → `žinšü` ‘wife and husband, married couple’;
+- `dar` ‘door’ + `peykar` ‘shape, frame’ → `darpeykar` ‘whole door, whole house’;
+- `šöw` ‘night’ + `so` ‘morning’ → `šöso` ‘(early) morning, the next day/morning, tomorrow’;
+- `das` ‘hand, arm’ + `pā` ‘foot, leg’ → `daspā` ‘arms and legs, hands and feet’. The source marks uncertainty in the gloss; preserve that marker.
+
+Do not reclassify these as determinative merely because one member is semantically more salient in translation. The source's defining contrast is the relation between the two semantic members.
+
+### 3.2 Determinative compounds (§4.3.2)
+
+One member qualifies/describes the other. The source records both qualifier–head and head–qualifier orders, and both nominal and adjectival members. Examples:
+- noun + noun, qualifier + head: `dasabirā` ‘half-brother, best friend’; `māŋašöw` ‘moonlight night’; `kaɫašer` ‘rooster [lit. lion-head]’;
+- noun + adjective: `dā kaɫiŋ` ‘grandmother’; `bowa kaɫiŋ` ‘grandfather’;
+- noun + adjective, head + qualifier: `zuwān gwij(i)ra` ‘uvula [lit. small tongue]’;
+- adjective + noun, qualifier + head: `kalāsyāw` ‘old mill’; `bīvažin` ‘widow’; `pīramard` ‘old man’; `pīražin` ‘old woman, old lady’;
+- further lexicalized examples include `kamdas` ‘poor’, `xwiš(h)āɫ` ‘happy’, `badbaxt` ‘poor, miserable’, `řīčarmī` ‘old man’, and `lampiř` ‘pregnant’.
+
+The source does not license a single fixed order for all determinative compounds. Do not infer universal head-final or head-initial syntax from this inventory.
+
+## 4. Three different linking/coordination forms
+
+Keep these apart in transcription, segmentation and teaching:
+
+1. **Internal `-a-`**: a linking vowel in certain compound lexemes, e.g. `māŋašöw`, `pīražin`.
+2. **Clitic `=a`**: occurs in open nominal/distributive constructions; it is not the same morpheme as the compound-internal linker.
+3. **Clitic `=ö`**: coordination ‘and’ in lists/coordination; it is not a compound linker.
+
+The source contrasts compounds containing `-a-` with open constructions using `=a`. Do not normalize these forms into one generic “a” element.
+
+## 5. Compounds vs complex verbs
+
+Belelli §3.13.2 treats complex verbs as a separate verbal construction:
+- nominal component + simple/light verb;
+- simple verb + preverb or postverbal particle.
+
+A nominal component inside a complex verb is not automatically a free NP argument or a Chapter 4 compound. Conversely, a full compound may contain a verbal-origin element or derivational agent/action suffix. Analyze at two levels where needed: internal word formation and the status of the whole construction.
+
+Examples already recorded in the word-formation source audit include `šīrxwar`, `fātakar`, `xanabanān`, and `(māɫ)hāɫunīšāndara`. Their component morphology should not be collapsed into a claim that the entire expression is merely one suffixation process.
+
+## 6. Common classification errors blocked
+
+- Treating all repetition as intensification.
+- Treating sound-symbolic forms as ordinary productive adjective reduplication.
+- Treating `düredür` medial `-e-` as a proven general linker.
+- Treating distributive `=a` repetition as the same operation as lexical reduplication.
+- Calling every two-member compound copulative; test whether both members are semantic heads or one qualifies the other.
+- Assuming one fixed order for all determinative compounds.
+- Merging internal `-a-`, clitic `=a` and coordination `=ö`.
+- Treating nominal components of complex verbs as free NPs or nominal compounds without checking the verbal construction.
+- Promoting lexicalized examples, secondary citations or a single token to productive rules.
+- Generalizing Harsini evidence to all Laki varieties.
+
+## 7. Recommended non-canonical teaching architecture
+
+1. Recognizing repetition: direct, sound-symbolic and alternant forms.
+2. Meaning in context: intensity, continuity, imitation and lexicalized meanings.
+3. Distributive repeated-word constructions with `=a`, contrasted with lexical reduplication.
+4. Copulative compounds: two semantic heads and collective meaning.
+5. Determinative compounds: qualifier/head relation, both orders, noun/adjective combinations.
+6. Internal linker `-a-` vs clitic `=a` vs coordination `=ö`.
+7. Compound lexemes vs complex verbs and free phrases.
+8. Integrated classification exercises with evidence labels and unresolved cases.
+
+This is a teacher-facing design proposal, not a canonical sequence or approved learner lesson. No lesson number is assigned.
+
+## 8. Source limitations and publication gate
+
+- Evidence is specifically Harsini of Harsin.
+- This cross-audit draws on the existing source audit and its previously recorded page-level verification. The PDF URL could not be reopened through the web retrieval service in this pass.
+- No new visual page-image check, corpus WAV listening, token-count study or independent transcription check was performed.
+- No student-facing Laki prose, quiz, answer key or `lessons/index.json` entry created.
+- Before learner publication: recheck the printed page images, preserve exact source spellings and uncertainty markers, compare any corpus-located examples against their transcription/audio, and obtain qualified Laki linguistic review.
+- Keep the source's orthography caveat in force: printed forms are evidence as published, not automatically a finalized Avasin orthographic standard.
+
+## 9. Academic source
+
+Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. Chapter 4 §§4.2–4.3, pp.218–225; cross-references Chapter 3 §§3.1.5–3.1.6 and §3.13.2. DOI: https://doi.org/10.20378/irb-51703. Official record: https://unora.unior.it/handle/11574/204065.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
