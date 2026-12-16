@@ -2594,10 +2594,21 @@ Compared the V4.11 lesson, glossary V1.5, the compounding source-verification no
 
 Confirmed that `=ö`, internal `-a-`, suffix `-a`, and the separately analysed `=a` markers remain distinct; `bar` in `(gwiɫ) baraftāw` remains prepositional in origin. Dependent versus descriptive determinatives, uncertain forms, kinship `zā-`, old oblique `-r`, and outer derivation remain properly bounded.
 
-One discrepancy remains open: lesson/glossary give `sarā` as ‘water source/source of water’, while the source-verification note gives ‘spring(head)’ and the determinative QA says ‘spring/headwater’. A direct check of printed p.452 (PDF screenshot page 472) shows the `x`-section entries, including `xwar` ‘sun’, not `sarā`; p.452 is therefore not the lexical evidence page. No gloss was silently replaced; locate the correct lexical entry page before harmonizing.
+The `sarā` discrepancy is resolved from the official PDF. The lexical entry on printed p.437 (PDF viewer page 458) lists `sarā` as ‘spring’ and also a Harsin neighbourhood name, with the example `maču ařā sarā` ‘She goes to the spring’. §4.3.2, printed p.223, separately analyzes `sar + āw/āv → sarā` ‘spring(head)’. Lesson and glossary now distinguish the standalone lexical gloss from the compositional gloss. The earlier assumed p.452 was not the lexical entry page.
 
 New QA artifact: `laki/research-drafts/Course2_Harsini_Compounding_CrossArtifact_Consistency_Audit_v1_0_2026-12-16.md`; registered in `laki/curriculum-status.json`.
 
 Limits: document-to-document editorial audit only; no fresh page-image or corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric validation. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 260. Resolution of the `sarā` lexical/compositional gloss — 2026-12-16
+
+Located the exact entry in the official University of Bamberg PDF of Belelli (2021). The glossary entry `sarā` on printed p.437 (PDF viewer page 458, one-based) gives the noun ‘spring’ and also notes it as the name of a neighbourhood in Harsin; its example `maču ařā sarā` is translated ‘She goes to the spring’. Separately, §4.3.2 on printed p.223 analyzes `sar + āw/āv → sarā` and gives the compound gloss ‘spring(head)’. The two renderings are compatible at different analytical levels: standalone lexical meaning versus compositional compound gloss.
+
+Updated V4.11 lesson and glossary V1.5 to state the distinction rather than retain the overly broad ‘water source’ gloss. Updated the cross-artifact QA and manifest. The earlier p.452 assumption was incorrect and is superseded by the located p.437 entry.
+
+Limits: source text and official PDF entry checked; no independent Harsini speaker/teacher review, learner pilot or psychometric validation. Evidence remains Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. Publication HOLD remains.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
