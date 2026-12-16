@@ -5644,5 +5644,29 @@
       "added item-6 context-versus-token qualification after checking the complete storyboard text"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsHarsiniModalityIndependentGrammarInventoryQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_Modality_IndependentGrammarInventory_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "independent-Harsini-modal-inventory-confirmed; obligation-possibility-capability-volition-letting-documented; negative-modal-examples-confirmed; ChoreGirl-response-attribution-HOLD; learner-release-HOLD",
+    "source": "Belelli 2021, The Laki variety of Harsin, §3.13.13, printed pp.191–193, examples (390)–(403)",
+    "findings": [
+      "bāad/bās and fixed me express obligation/necessity",
+      "šāad and impersonal 3SG bīn construction express possibility; bīn construction may also express capability",
+      "tünis(t)- expresses capability",
+      "xā-, eyt-/e- and past xās(t)- express volition",
+      "bīlā and conjugated hīšt- express letting/permission or hortative meaning",
+      "examples (394) and (396) attest negative modal/capability constructions",
+      "these examples belong to Belelli's independent Harsini grammar/text materials, not Chore Girl elicitation",
+      "no exact form used by the Chore Girl consultant is established by this inventory"
+    ],
+    "actions": [
+      "created dedicated independent Harsini modality inventory QA",
+      "updated CG target-versus-token QA and evidence provenance QA",
+      "appended archive §310 and manifest section 22",
+      "left CG examples, student/teacher assessment, source transcriptions and live lesson content unchanged",
+      "no production data, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
