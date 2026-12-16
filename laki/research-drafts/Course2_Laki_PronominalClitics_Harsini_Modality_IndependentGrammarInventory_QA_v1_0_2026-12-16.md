@@ -74,3 +74,10 @@ No one-to-one mapping between the TFS storyboard items and Belelli's examples is
 No source transcription, gloss, translation or example number in the learner assessment was changed. No live lesson index, production data, merge or deployment was changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 7. Harsini response-record availability boundary — §311 — 2026-12-16
+
+The public thesis establishes that Harsini was among the languages elicited with picture stories, including Chore Girl, and that the Harsini clitic fieldwork took place in August 2017. The inspected Harsini Appendix 3 section publishes two CG[LakH] tokens, (1007) and (1017), not a complete story transcript. Mohammadirad also states that natural data were not compiled for Harsini. Belelli's public corpus record describes a separate set of seven texts recorded in 2014. These facts do not prove that the 2017 Chore Girl recording is nonexistent; they establish only that it has not been located in the public materials inspected. Full response-level modality analysis remains HOLD pending authorized access to the original recording/transcript/notebook.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
