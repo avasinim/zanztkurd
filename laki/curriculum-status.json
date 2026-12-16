@@ -4767,5 +4767,25 @@
       "WF01-WF12 assessment coverage gap remains open",
       "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
     ]
+  },
+  "course2HarsiniCopulativeCompoundsP220P222SourceLessonGlossaryConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_CopulativeCompounds_p220_222_SourceLessonGlossary_Concordance_QA_v1_0_2026-12-16.md",
+    "status": "pass-bounded-source-text-lesson-glossary-concordance-after-definition-and-baraftāw-clarifications; teacher-research-only; Harsin-only; publication-hold",
+    "source": "Belelli 2021, Chapter 4 §4.3.1, printed pp.220-222",
+    "findings": "Copulative compounds have two semantic heads, often synonymous or complementary, with unity/totality readings. This contrasts with dependent determinatives, which have a head and qualifier. Lesson V4.11 previously listed examples and =ö but its definition omitted this diagnostic; it now states it. Glossary V1.5 clarified (gwiɫ) baraftāw: the source places it at the end of §4.3.1 but bar is prepositional-origin, not =ö and not a general compound linker.",
+    "examples": [
+      "Noun+noun: damřü, žinšü, darpeykar, šöso",
+      "Uncertain daspā gloss retains (?)",
+      "Adjective+adjective: taktanyā, kamkwitī",
+      "Conjoining clitic =ö: fitöfāmīl, qāčöqwil; optional alternation damřü ~ damöřü",
+      "Prepositional-origin bar in (gwiɫ) baraftāw"
+    ],
+    "limits": [
+      "Accessible full-text rendering used; no fresh printed PDF page-image inspection",
+      "No new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric validation",
+      "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist",
+      "WF01-WF12 assessment coverage gap remains open",
+      "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
+    ]
   }
 }
