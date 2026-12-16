@@ -160,3 +160,16 @@ Added:
 Recorded Mohammadirad (2020)'s statement that no natural data were compiled for Laki Harsini in the dissertation; Harsini data come mainly from published sources and/or elicitation. Added this limitation to the student C3 evidence card and teacher moderation instructions. The individual provenance of examples (1022)–(1023) remains unverified and must not be guessed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 15. Harsini example-level source-tag follow-up — §303 — 2026-12-16
+
+Refined the §302 provenance finding:
+- Harsini subsection introduction, p.384: fieldwork in August 2017 supplemented with Belelli (2016).
+- Examples (1022)–(1023), p.387: both tagged `EL[LakH]`.
+- Chapter 1 §1.5, pp.30–32: no natural data were compiled for Harsini; methodology distinguishes natural, elicited and published material.
+- Available abbreviation list does not explicitly expand `EL`; exact elicitation task remains unverified.
+
+Updated student evidence card, teacher moderation instruction and provenance QA. Do not describe the examples as natural-corpus tokens or infer their precise elicitation task.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
