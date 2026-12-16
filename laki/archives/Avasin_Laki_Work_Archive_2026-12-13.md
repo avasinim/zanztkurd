@@ -3288,3 +3288,22 @@ The 16-mark plan was made operational:
 PASS for scoring arithmetic and rubric allocation. HOLD for actual learner items and release pending page-level example verification, independent variety-specific linguistic review, full learner-facing Laki prose and course-sequence approval. No canonical lesson ID, student assessment, `lessons/index.json`, production data, merge or deployment changed. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 293. Course 2 — Pronominal clitics: three-variety assessment example selection — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_PronominalClitics_ThreeVariety_AssessmentExampleSelection_QA_v1_0_2026-12-16.md` and registered `course2LakiPronominalCliticsThreeVarietyAssessmentExampleSelectionQA`.
+
+### Selected source examples
+
+- **Kakavandi/Kakevandi:** Mohammadirad (2020), Appendix 3 §8.3.1.6, printed p.378, example (972), `māhī-a=m`; 1SG A-past clitic attached to the definite object NP. The source locator and analysis are recorded in the existing full-text comparative audit; an independent page-level recheck remains a release gate.
+- **Harsini of Harsin:** Belelli (2021), §3.3.2, printed pp.97–98, example (107), `bin=ī`; 3SG adpositional-complement clitic hosted by the preposition `bin`. The source also qualifies the 3SG allomorphy as unresolved.
+- **Češin:** Rasekh-Mahand (2024), printed pp.242–243, example (30), `ben=et`; 2SG object clitic hosted by dummy preposition `ben`. The author describes this as an independent development apparently not observed in Harsin or other regional Laki dialects.
+
+### QA decision
+
+PASS for a bounded set of source-attested examples and contrastive coverage. The three examples represent different functions and hosts; they must not be used to imply one shared paradigm. The proposed 2-mark-per-example scoring anchor is specified.
+
+HOLD for learner release pending independent verification of the Kakavandi printed-page example, independent variety-specific linguistic review, speaker review where feasible, full learner-facing Laki prose and final course-sequence approval. No student assessment, answer key, canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
