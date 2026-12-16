@@ -4849,14 +4849,14 @@
     "artifact": "laki/research-drafts/Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md",
     "status": "qualitative-audit-pass; answer-position-balanced; Q1-Q2-Q6-Q14-Q17-and-Q15-Q16-Q18-revised; teacher-student-parity-pass; not-ready-for-formal-assessment; Harsin-only; publication-hold",
     "scope": "14 MC items Q1-Q8 and Q13-Q18; short-answer Q9-Q12 reviewed separately",
-    "findings": "All 14 MC items have exact teacher/student parity and teacher keys resolve to the keyed options. Current answer distribution A3/B3/C4/D4. Q15/Q16/Q18 options were parallelized; Q1/Q2 taxonomy distractors brought closer; Q6 uses four source-listed onomatopoeic forms and asks for the documented dog-barking form; Q14 choices pair nearby suffix functions with source examples; Q17 uses source-listed forms with suffix/gloss swaps. Q1/Q2 possible taxonomy overlap remains.",
+    "findings": "All 14 MC items have exact teacher/student parity and teacher keys resolve to the keyed options. Current answer distribution A3/B3/C4/D4. Q15/Q16/Q18 options were parallelized; Q1/Q2 taxonomy distractors brought closer; Q6 uses four source-listed onomatopoeic forms and asks for the documented dog-barking form; Q14 choices pair nearby suffix functions with source examples; Q17 uses source-listed forms with suffix/gloss swaps. Q1/Q2 possible taxonomy overlap remains. The QA narrative was reconciled with the completed stem change in Q6 and with the final Q18 key D.",
     "repairs": "Q1/Q2 use closer source taxonomy categories; Q6 asks specifically for the documented dog-barking form with all four choices drawn from onomatopoeic examples; Q14 choices pair nearby suffix functions with source examples; Q17 uses source-listed forms with suffix/gloss swaps. Earlier Q15/Q16/Q18 parallelism repairs retained. Q18 correct option D.",
     "recommendations": [
-      "Preserve the balanced A3/B3/C4/D4 distribution and independently recheck the key after future edits",
-      "Make option length, grammar and specificity parallel, especially Q15/Q16/Q18",
-      "Improve weak distractors only with source-grounded lesson examples",
-      "Maintain teacher/student parity",
-      "Pilot option frequencies, difficulty/discrimination cautiously, response times, skipped items and short-answer inter-rater agreement"
+      "Preserve answer-position distribution A3/B3/C4/D4 and recheck all keys after future option edits",
+      "Review possible taxonomy overlap between Q1 and Q2 with a language/assessment expert",
+      "Pilot the revised distractors in Q6, Q14 and Q17 and inspect option-selection frequencies",
+      "Maintain exact teacher/student parity and source-grounded distractors",
+      "Record response times, skipped items, short-answer rubric agreement and cautious item statistics"
     ],
     "limits": [
       "Qualitative design audit only; no learner response dataset or measured difficulty/discrimination",
@@ -4868,7 +4868,7 @@
     "teacherBankSha": "eb5b0e55d85f23a5cb629044521be9aaadff4068",
     "studentCopy": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
     "studentCopySha": "e16eea8fee97adca88e644b4709cadfb23af2e6c",
-    "qaSha": "ba7b200690046ff561fe2011dead5310f786bc6e",
+    "qaSha": "e71db3388d9c577aa535f6bb388a224ea02b4733",
     "answerPositions": {
       "A": 3,
       "B": 3,
