@@ -33,7 +33,7 @@ The source includes `řasm → řasmřosüm` ‘customs and traditions’, with 
 
 ### 2.3 Uncertain internal material
 
-For `dūr → düredür` ‘afar, far away’, the source leaves open two analyses: `-e-` may be assimilable to Persian ezāfe `=e`, or it may be an occasional variant of the reduplication linker `-a-`, perhaps conditioned by the phonological context. In §3.1.5.1 the author separately treats the Persian-like `=e` as a fixed, non-productive element in the two cited cases; preserve this cross-section nuance rather than forcing one categorical analysis. Retain both source alternatives; do not teach `-e-` as a productive reduplication linker.
+For `dür → düredür` ‘afar, far away’, the source leaves open two analyses: `-e-` may be assimilable to Persian ezāfe `=e`, or it may be an occasional variant of the reduplication linker `-a-`, perhaps conditioned by the phonological context. In §3.1.5.1 the author separately treats the Persian-like `=e` as a fixed, non-productive element in the two cited cases; preserve this cross-section nuance rather than forcing one categorical analysis. Retain both source alternatives; do not teach `-e-` as a productive reduplication linker.
 
 ### 2.4 Reduplication vs distributive phrase construction
 
