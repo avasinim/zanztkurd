@@ -5938,5 +5938,43 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsiniBelelli2014CorpusConjunctionLocatorAuditQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusConjunctions_SourceLocator_Audit_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "source-text-audit-PASS; corpus-vs-DoBeS-locator-boundary-PASS; audio-alignment-HOLD; cross-variety-generalization-HOLD; learner-release-HOLD",
+    "source": "Belelli 2021 §3.12 pp.143-144 examples (294)-(300)",
+    "sevenTextCorpusLocators": [
+      "[7:12]",
+      "[7:10]",
+      "[1:89]",
+      "[5:29]"
+    ],
+    "separateDoBeSLocators": [
+      "[laki_conv_1, 4:19-4:21]",
+      "[laki_conv_1, 18:34-18:35]",
+      "[laki_conv_1, 5:15-5:18]"
+    ],
+    "categories": [
+      "=ö coordinating conjunction",
+      "=īš additive particle",
+      "(h)am…(=ö)(h)am paired conjunction",
+      "či…(=ö)či paired conjunction",
+      "na…(=ö)na paired conjunction",
+      "yā disjunction / yā…(=ö)yā either-or"
+    ],
+    "decisions": [
+      "retain printed transcriptions and numeric locators",
+      "do not merge DoBeS laki_conv_1 with seven-text corpus",
+      "do not classify conjunctions as pronominal clitics",
+      "do not generalize Harsini pattern to all Laki varieties",
+      "no Chore Girl response inference"
+    ],
+    "actions": [
+      "created source-locator conjunction QA",
+      "updated archive, curriculum status, evidence provenance and manifest",
+      "no learner content, production data, main branch, merge or deployment changed"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
