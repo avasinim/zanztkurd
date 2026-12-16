@@ -23,16 +23,16 @@ The subsection heading was also changed so it no longer groups all items under a
 | Form | Source-supported statement | Editorial boundary |
 |---|---|---|
 | `-gar`, `-čī` | Turkish-origin suffixes; occupational/agent nouns from nouns or verbal stems; examples `zargar`, `qāčāxčī` | No individual productivity rating supplied; two examples do not prove free productivity. |
-| `-(a)vān) | “Almost unproductive”; examples `gāvān`, `bāqavān` cited from Fattah (2000:814) by Belelli | Secondary citations, not independently verified Harsini corpus tokens. |
-| `-ā) | Occasional borrowed suffix, unproductive in Harsini; adjective example `dānā` | Do not assert an Arabic etymology for this suffix; no productive template. |
-| `-īya) | Arabic-origin occasional borrowing, unproductive in Harsini; noun `höseynīya` | Keep its noun function distinct from other borrowed suffixes. |
-| `-an) | Arabic-origin occasional borrowing, unproductive in Harsini; adverb `asɫan` | Keep its adverb function distinct; do not merge with `-īn) or `-in). |
+| `-(a)vān` | “Almost unproductive”; examples `gāvān`, `bāqavān` cited from Fattah (2000:814) by Belelli | Secondary citations, not independently verified Harsini corpus tokens. |
+| `-ā` | Occasional borrowed suffix, unproductive in Harsini; adjective example `dānā` | Do not assert an Arabic etymology for this suffix; no productive template. |
+| `-īya` | Arabic-origin occasional borrowing, unproductive in Harsini; noun `höseynīya` | Keep its noun function distinct from other borrowed suffixes. |
+| `-an` | Arabic-origin occasional borrowing, unproductive in Harsini; adverb `asɫan` | Keep its adverb function distinct; do not merge with `-īn` or `-in`. |
 
 ## 3. Other distinctions retained
 
-- `-gar/-čī) are not conflated with `-(a)vān); only the latter receives the explicit “almost unproductive” label and secondary-source attribution.
+- `-gar/-čī` are not conflated with `-(a)vān`; only the latter receives the explicit “almost unproductive” label and secondary-source attribution.
 - The source-wide statement about many suffixes being unproductive or occasional transfers is retained as a general statement, not converted into per-suffix judgments.
-- The lesson and glossary retain the different word classes for `-ā), `-īya) and `-an).
+- The lesson and glossary retain the different word classes for `-ā`, `-īya` and `-an`.
 - No new suffix, etymology, productivity rating, example or paradigm was introduced.
 - The glossary's existing caution that `-gar/-čī) have no individually established productivity rating remains accurate.
 
