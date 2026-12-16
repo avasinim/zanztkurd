@@ -85,3 +85,5 @@ The source also tentatively analyses pragmatic forms such as yöwš/öwš as 3SG
 ## References
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §§3.9–3.10.1, pp.126–130. DOI: 10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Cited secondarily by Belelli for zim(is)sānal; not independently rechecked in this audit.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
