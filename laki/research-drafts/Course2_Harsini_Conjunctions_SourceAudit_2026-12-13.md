@@ -48,3 +48,5 @@ After a noticeable pause, clauses and sentences can also be linked by discourse 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.12, pp.143–144; §3.14.1, p.195. DOI: 10.20378/irb-51703.
 - Official open-access record: https://unora.unior.it/handle/11574/204065
 - Harsini corpus and sound files: Belelli 2021, DOI 10.48564/unibafd-53x0k-zxv69; seven recorded texts from Harsin. The corpus files were not independently inspected in this audit.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
