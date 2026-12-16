@@ -2405,3 +2405,18 @@ New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_66Lexeme_SourceB
 Limitations: the separate 27-row §2.1 table is not included; no new printed-page image inspection (PDF retrieval endpoint inaccessible), corpus transcript/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis was performed. Harsini of Harsin only. Glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 246. Glossary additional 27 examples source-boundary QA — 2026-12-15
+
+Reviewed all 27 rows in glossary V1.5 §2.1 against the existing Chapter 4 source audit, reduplication/compounding boundary audit and page-specific source-verification notes already recorded in the glossary. Accounting: 8 kinship/`zā`-adjacent forms; 8 verbal-origin compounds and layered forms; 11 descriptive/determinative and owner-headed compounds.
+
+Key boundaries retained: kinship `zā-` is the Past stem ‘give birth’, not a productive suffix; `mīmzā` retains `mīmī` as its base; `āmu` is borrowed; `-r` is not automatically segmented as a productive morpheme; `nöwzā(d)` remains internally unsegmented. `fātakar` and `xanabanān` retain source glosses and whole-compound status; `qwitqwitkara`, `(māɫ)hāɫunīšāndara`, `dasgīrānī` and `nāmzadī` retain layered analyses. `māŋašöw` has no separately segmented `-a-`; `řīčarmī` remains a proposed segmentation; `sarā` preserves the printed form and source's `sar + āw/āv` note.
+
+One conservative clarification was made in glossary V1.5: `nöwzā(d)` is no longer treated as evidence for the `zā-` morpheme or a productive kinship pattern because its internal segmentation is unspecified. No printed form, gloss or source citation was changed.
+
+New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_Additional27Examples_SourceBoundary_QA_v1_0_2026-12-15.md`; registered in `laki/curriculum-status.json`.
+
+Limitations: document-level cross-audit against existing source notes, not a fresh page-image or corpus verification. No new PDF image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. Glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
