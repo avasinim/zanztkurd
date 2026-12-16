@@ -5758,12 +5758,29 @@
       "no merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsHarsiniCGElicitationProtocolReconciliationQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ElicitationProtocol_Reconciliation_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "TFS-protocol-distinguished-from-Mohammadirad-operational-procedure; Persian-subtitle-to-picture-retelling-protocol-confirmed; Harsini-2017-fieldwork-period-confirmed; exact-CG-session-date-unknown; full-response-not-located; response-level-modality-HOLD; learner-release-HOLD",
+    "source": "TFS Working Group 2011 Chore Girl Instructions; Mohammadirad 2020 Chapter 1 §1.5.2.1 pp.37–41, Table 3 and Appendix 3 §8.3.1.7",
+    "findings": [
+      "TFS recommends explaining the whole story in English before a whole-story retelling",
+      "Mohammadirad documents Persian-subtitled story exposure followed by the same subtitle-less picture story",
+      "A 2–3 minute pause is inserted before the subtitle-less retelling",
+      "The thesis characterizes the task as self-production in a roughly controlled setting and acknowledges possible translation effects",
+      "Table 3 lists Chore Girl as CG and attributes it to TFS Working Group 2011b",
+      "Harsini is included among languages investigated during the June–August 2017 first fieldwork period, but the exact Chore Girl session date is not stated",
+      "The thesis says natural data were not compiled for Harsini; its CG-tagged examples are elicitation data",
+      "The full Chore Girl response remains unlocated in inspected public materials; no modal response or absence is inferred"
+    ],
+    "actions": [
+      "created dedicated protocol reconciliation QA",
+      "updated response-record availability QA, archive and repository manifest",
+      "registered protocol reconciliation in curriculum-status.json",
+      "no source examples, glosses, translations, learner assessments or live lesson content changed",
+      "no production data, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
-
-
-## 313. Chore Girl protocol reconciliation QA — 2026-12-16
-
-Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ElicitationProtocol_Reconciliation_QA_v1_0_2026-12-16.md`. The official TFS instructions (explain whole story in English, then request retelling) are distinguished from Mohammadirad (2020) §1.5.2.1 (Persian-subtitled story, subtitle-less picture version, 2–3 minute pause, then retelling). The thesis describes the latter as self-production but roughly controlled and potentially translation-influenced. Chore Girl is listed as CG/TFS Working Group (2011b). Harsini is among the first 2017 fieldwork languages; the precise CG session date is not specified. The thesis says natural data were not compiled for Harsini, so the two CG[LakH] tokens are elicitation examples. Full retelling and response-level modality remain HOLD.
-
-**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
