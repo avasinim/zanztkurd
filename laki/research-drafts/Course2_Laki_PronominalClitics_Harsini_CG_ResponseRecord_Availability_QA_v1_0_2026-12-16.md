@@ -78,3 +78,9 @@ No lesson text, quiz, answer key, source transcription, gloss or translation was
 The new 19-item TFS crosswalk records the source's exact target groups: permission (2,3,4,6,7,9,10,13,18); ability (3,4,6,7,9,10,19); obligation (4,7,10); modality/negation (2,4,7,10,19). It separately records embedded speech (2,18), embedded yes-no questions (3,18) and contrasting “but” (15). A dash in the matrix means the TFS notes do not list that item for that target; it is not negative evidence about Harsini. Item 6 is a modal elicitation context, while published Harsini example (1007) captures only friends arriving. The complete Harsini response remains unlocated in inspected public sources; no speaker response or absence is inferred.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 8. Harsini Chore Girl elicitation-protocol reconciliation — §313 — 2026-12-16
+
+Added the dedicated §313 protocol QA. The official TFS instructions call for an English whole-story explanation followed by a retelling. Mohammadirad (2020) §1.5.2.1 instead documents a Persian-subtitled version, followed by the subtitle-less picture version, a 2–3 minute pause, and a retelling in the speaker's language. The thesis calls this self-production but notes its roughly controlled, potentially translational nature. It lists Chore Girl as CG/TFS Working Group (2011b), includes Harsini among the first 2017 fieldwork languages, and states that natural data were not compiled for Harsini. Thus CG[LakH] examples are elicitation data, not Belelli's separate 2014 corpus. The exact individual CG session date and complete retelling remain unverified/unlocated. Do not claim exact protocol identity or infer the missing speaker response.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
