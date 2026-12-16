@@ -2210,3 +2210,24 @@ Updated:
 No new printed-page image, corpus transcript, WAV, qualified Harsini review or learner pilot was performed. The glossary remains a pre-draft index, not an independent evidence authority. V4.11 remains Sorani teacher/research prose. Evidence is Harsini-of-Harsin only. No canonical lesson ID, lessons/index.json entry, production data, deployment or main change. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 235. Material-adjective suffix concordance QA — 2026-12-15
+
+Compared V4.11, glossary V1.5, the derivation productivity/morpheme-segmentation audit and the inventory cross-audit. Found that the lesson/source audit preserved five material/colour adjective examples, but the glossary indexed only two. Expanded the glossary row to include all five printed forms: `zař → zařī`, `taɫā → taɫāʔī`, `nama(d) → nameyn`, `ču → čuwī(n)`, `saŋ → sangīn`.
+
+Clarified that `-ī(n) / -īn` is an index shorthand for the source forms, not a proven unified allomorphy rule. The V4.11 lesson row was also revised so the examples do not imply free/general /n/ alternation. The separate `-in` forms `bānin`, `čirkin` remain distinct. The later concrete-noun `-a` in `čuwīna`, `nameyna` is treated as a separate operation.
+
+No new morpheme, allomorph, productivity claim, lexical item or paradigm was introduced. No new printed-page image, corpus transcript, WAV, expert/speaker review or learner pilot was performed. Harsini-of-Harsin only; V4.11 remains Sorani teacher/research prose; publication HOLD.
+
+New artifact:
+- `laki/research-drafts/Course2_Harsini_MaterialAdjectiveSuffix_ī_n_in_Concordance_QA_v1_0_2026-12-15.md` — read-back SHA `5256836d021c7aff9949bc1ab370cf411fd47f77`.
+
+Updated:
+- `laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md` — read-back SHA `a671aab4ed0d2a7d839b70cc6830d64b6da04613`.
+- `laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md` — read-back SHA `99396a4c03bddd909a6e766d420831ae7fdeeab4`.
+- `laki/curriculum-status.json` — valid JSON; read-back SHA `6961a2b7b421030ba6f3b7097db8957d7bdf7113`.
+
+No canonical lesson ID, `lessons/index.json` entry, production-data change, deployment or `main` change. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
