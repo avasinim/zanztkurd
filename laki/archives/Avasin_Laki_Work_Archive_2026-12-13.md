@@ -2104,3 +2104,19 @@ Updated:
 All three changed files were read back. The lesson's source examples and uncertainty labels were otherwise retained. No canonical lesson ID or course sequence assigned; no `lessons/index.json` or production data changed. No new page-image review, corpus transcription verification, WAV listening, qualified speaker review or learner pilot performed. The assessment remains internal draft; the 12-item/24-point blueprint is a separate instrument. Harsini of Harsin only. Publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 229. Harsini derivation inventory, lesson and glossary cross-audit — 2026-12-15
+
+Compared the detailed derivation source audit with lesson V4.11, consolidated glossary V1.5 and the 12-item/24-point teacher blueprint. The inventories are substantially aligned. The audit preserves the distinctions between attested forms and productivity, direct Harsini examples and secondary Fattah citations, derivational suffixes and full compounds, printed forms and inferred segmentation, and lexical prefixes vs verbal inflectional prefixes.
+
+One terminology caveat was made more explicit in the lesson: Belelli describes `ham-` as a Persian-like form of `hām-` but uses the word “suffix” in that sentence while the discussion is within the prefix section. The lesson now retains this inconsistency explicitly rather than silently correcting the author's wording. No other lesson content was changed.
+
+Updated:
+- `laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md` — clarified source terminology caveat for `ham-`.
+- `laki/research-drafts/Course2_Harsini_Derivation_Inventory_Lesson_Glossary_CrossAudit_v1_0_2026-12-15.md` — new 18-row inventory crosswalk and cross-level boundary review.
+
+The cross-audit records the source's limited evidence for `-dā(n)`, `-man`, `-sān`, `-wāna/-wānik), and `-ānī); the explicit “small number” statement for `-(y)atī); both noun and adjective-adverb functions of `-āna); the full category range of `-akī); tentative Persian origin of `-ān); and the secondary-source status of `gāvān` and `bāqavān). It also preserves the distinction between `-kar/-dar/-xwar/-gīrān/-banān` as source-listed suffixes and whole compounds containing them.
+
+All changed artifacts were read back. No new source-page image, corpus transcript, WAV, independent speaker review or learner pilot was performed. No `lessons/index.json`, production data, canonical lesson ID or release state changed. Harsini of Harsin only. Publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
