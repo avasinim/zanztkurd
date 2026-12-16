@@ -57,3 +57,10 @@ No request has been sent to the author. No third-party data or personal informat
 No source transcription, gloss, translation, task example, learner assessment or live lesson was changed. No production data, main branch, merge or deployment was changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 20. Independent Harsini corpus identity boundary — §317 — 2026-12-16
+
+Added laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_SeparateCorpus_IdentityBoundary_QA_v1_0_2026-12-16.md. Belelli's seven 2014 Harsini texts have WAV recordings, transcripts and speaker/session descriptions within that corpus. No crosswalk maps those speakers or recordings to Mohammadirad's CG[LakH] examples. The independent corpus may support separate Harsini connected-speech checks but not the missing Chore Girl response or 2017 modality evidence. Full CG response remains HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
