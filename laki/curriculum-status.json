@@ -5692,5 +5692,71 @@
       "no production data, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsHarsiniCGFullStoryboardSemanticTargetCrosswalkQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_FullStoryboard_SemanticTarget_Crosswalk_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "official-19-item-target-matrix-verified; permission-ability-obligation-modality-negation-targets-mapped; additional-syntax-targets-separated; elicitation-design-only; Harsini-response-attribution-HOLD; learner-release-HOLD",
+    "source": "TFS Working Group 2011 Chore Girl Version 1.0, story text items 1–19, Instructions, Goals for Linguists and Notes",
+    "targets": {
+      "permission": [
+        2,
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        13,
+        18
+      ],
+      "ability": [
+        3,
+        4,
+        6,
+        7,
+        9,
+        10,
+        19
+      ],
+      "obligation": [
+        4,
+        7,
+        10
+      ],
+      "modalityNegation": [
+        2,
+        4,
+        7,
+        10,
+        19
+      ],
+      "embeddedSpeech": [
+        2,
+        18
+      ],
+      "embeddedYesNoQuestion": [
+        3,
+        18
+      ],
+      "contrastingBut": [
+        15
+      ]
+    },
+    "findings": [
+      "All 19 story-text items are listed in the dedicated crosswalk",
+      "The target sets reproduce the official TFS notes rather than inferred language-specific responses",
+      "A dash in the matrix means the TFS notes do not list that item for a target, not that Harsini cannot express it",
+      "Example (1007) is a non-modal arrival clause within potentially modal-targeted item 6",
+      "No Harsini item-level modal form or speaker judgement is attributed"
+    ],
+    "actions": [
+      "created dedicated 19-item semantic-target crosswalk QA",
+      "updated Chore Girl target-versus-token QA, response-record availability QA, independent modality inventory QA and evidence provenance QA",
+      "appended archive §312 and manifest section 24",
+      "no learner assessment, source transcription, live lesson index or production data changed",
+      "no merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
