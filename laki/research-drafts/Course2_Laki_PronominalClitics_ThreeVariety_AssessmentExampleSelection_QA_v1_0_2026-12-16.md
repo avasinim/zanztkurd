@@ -77,7 +77,7 @@ Do not award the host mark for naming only the clitic's function, or the functio
 
 **PASS — contrastive coverage:** the examples illustrate three different functions and host configurations; they do not falsely suggest that the same form or function is shared by all varieties.
 
-**Additional caution:** the original C1 prompt overstated the certainty of the Harsini A-past classification. Mohammadirad (2020) Figure 17 (p.162) maps Laki Harsini as having obligatory A-past clitic indexing, but Figure 24 (p.184) places LakH among varieties where A-past is indexed by verbal inflection; Rasekh-Mahand (2024: 241–242) explicitly says Harsini clitics do not perform this function, citing Belelli. C1 must therefore test recognition of the source disagreement, not require a settled yes/no answer.
+**Additional source correction:** the dedicated Harsini section in Mohammadirad (2020), Appendix 3 §8.3.1.7.2 (p.384), explicitly states that A-past clitic indexing is absent; §8.3.1.7.5 (p.387) shows A-past on the verbal affix and O on the clitic in a past example. Figure 24 (p.184), Chapter 5 §5.5.1 p.234 n.87, and Rasekh-Mahand (2024:241–242) agree. Figure 17 (p.162) appears inconsistent with this detailed analysis and should be flagged as a map-level discrepancy. C1 now tests the best-supported dialect analysis and the map inconsistency.
 
 **PASS — project-level source-page verification:** the three examples, printed locators, source glosses and translations have now been checked against the accessible primary source text. The Češin gloss's original lowercase form (`prep=2sg see.pst-1sg`) is preserved in the student draft.
 
