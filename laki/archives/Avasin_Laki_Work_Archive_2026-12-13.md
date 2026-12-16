@@ -2250,3 +2250,29 @@ Updated:
 No new PDF page-image inspection, corpus transcript, WAV, expert/speaker review, learner pilot or psychometric validation was performed. V4.11 remains Sorani teacher/research prose. No canonical lesson ID, lessons/index.json entry, production-data change, deployment or main change. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 237. Low-frequency suffix productivity/evidence concordance QA — 2026-12-15
+
+A wording risk was identified in the V4.11 lesson's `-gar/-čī` row and subsection layout. The row could be read as assigning the source's broad comment about many low-productivity/occasional morphological transfers specifically to the two Turkish-origin suffixes. The source and prior cross-audit do not assign an individual productivity rating to either `-gar` or `-čī`.
+
+Corrected the lesson:
+- `-gar/-čī` remain Turkish-origin occupational/agent suffixes; source function and examples are retained, but no individual productivity rating is assigned.
+- The broad source comment about many suffixes in the section remains a general statement and is not mechanically attached to these two.
+- The subsection heading was narrowed to “borrowed suffixes and productivity limits.”
+- `-(a)vān` remains “almost unproductive,” with `gāvān` and `bāqavān` identified as secondary Fattah (2000:814) citations.
+- `-ā` remains an occasional borrowed suffix, unproductive in Harsini, with `dānā`; no Arabic etymology is asserted for it.
+- `-īya` and `-an` remain Arabic-origin occasional borrowings, unproductive in Harsini, with different word classes: noun `höseynīya` and adverb `asɫan`.
+
+No new suffix, etymology, productivity rating, example or paradigm was introduced. The glossary and existing cross-audits required no change.
+
+New artifact:
+- `laki/research-drafts/Course2_Harsini_LowFrequencySuffixes_ProductivityEvidence_Concordance_QA_v1_0_2026-12-15.md` — read-back SHA `b0aad4c008c149d3b939c7878bf66b6d11f2f765`.
+
+Updated:
+- `laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md` — read-back SHA `8475ca4116972ea15bb03b0f7994ec10ac36d5cd`.
+- `laki/curriculum-status.json` — valid JSON; QA registered; read-back SHA `d7515c0eba22f0f6a7324145ef05781387d55dc3`.
+
+No new PDF page-image inspection, corpus transcript, WAV, expert/speaker review, learner pilot or psychometric validation was performed. Harsini-of-Harsin only; V4.11 remains Sorani teacher/research prose. No canonical lesson ID, `lessons/index.json` entry, production-data change, deployment or `main` change. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
