@@ -4125,5 +4125,13 @@
     "scope": "Lexical possibility šāad; impersonal possibility/capability with 3SG bīn; personal ability tünis(t)-; Present and Past volition stems xā-, eyt-/e-, xās(t)-; necessity me; permission/hortative bīlā and īl-; dependent Subjunctive patterns and evidence limits.",
     "relatedAssessment": "laki/research-drafts/Course2_Harsini_Modality_Assessment_Blueprint_v1_0_2026-12-15.md",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniArgumentStructureAlignmentInformationStructureSourceAudit": {
+    "path": "laki/research-drafts/Course2_Harsini_ArgumentStructure_Alignment_InformationStructure_SourceAudit_2026-12-13.md",
+    "status": "teacher-facing-source-audit; Harsin-only-with-explicit-comparison-boundaries; not-learner-lesson",
+    "source": "Belelli 2021, §§2.2–2.3, 3.3.2, 3.4, 3.13.2.2, 3.13.14; Rasekh-Mahand 2024, pp.236–243",
+    "scope": "Subject agreement and independent pronouns; left/right dislocation; object and adpositional roles; construction-specific Experiencer clitics; qualified past-transitive alignment; evidence limits on constituent order and SOV claims.",
+    "relatedAssessment": "laki/research-drafts/Course2_Harsini_ArgumentStructure_Alignment_InformationStructure_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
