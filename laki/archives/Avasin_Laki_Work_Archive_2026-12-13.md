@@ -3395,3 +3395,17 @@ PASS for internal consistency, answerability and arithmetic (4+6+6=16). HOLD for
 No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 298. Three-variety clitic assessment — source transcription, gloss and translation audit — 2026-12-16
+
+Checked the three Part B examples against primary source text:
+- Kakavandi/Kakevandi: Mohammadirad (2020), p.378, example (972); `=m` attaches to the definite object NP but indexes 1SG:A-past.
+- Harsini of Harsin: Belelli (2021), pp.97–98, example (107); `=ī` attaches to `bin` and is a 3SG bound adpositional complement; the =ī/=e alternation remains unresolved.
+- Češin: Rasekh-Mahand (2024), pp.242–243, example (30); `=et` attaches to dummy `ben` but functions as a 2SG direct-object clitic.
+
+Corrected the student draft's Češin gloss capitalization from `PREP=2SG see.PST-1SG` to the source's exact lowercase `prep=2sg see.pst-1sg`. Source transcription, gloss, translation and printed locator checks PASS. Independent specialist review, speaker review where feasible, full learner-facing Laki prose and piloting remain HOLD.
+
+No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
