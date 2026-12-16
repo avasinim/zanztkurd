@@ -72,6 +72,7 @@ Each answer receives 0, 1 or 2 marks. Award 2 only when both the contrast and th
 ## Moderation and release controls
 
 - Keep the three variety labels visible in the student copy and any adapted version.
+- For Harsini examples (1022)–(1023), distinguish the source's grammatical analysis from data provenance: Mohammadirad (2020) says no natural Harsini data were compiled for the dissertation and that Harsini data are mainly from published sources and/or elicitation. Do not label these examples natural-corpus attestations unless their individual source history is independently traced.
 - Award Part B host and function marks independently.
 - Do not penalize a learner for not knowing a qualification that is absent from the evidence card or supplied materials.
 - The student version's evidence cards are part of the assessment; do not remove them without rechecking answerability.
