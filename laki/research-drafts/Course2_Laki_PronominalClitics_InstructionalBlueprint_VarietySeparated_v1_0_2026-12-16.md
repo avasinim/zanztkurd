@@ -14,7 +14,7 @@ This document is a blueprint only. It does not assign a canonical lesson number,
 
 By the end of the unit, a learner should be able to:
 
-1. Explain the terms *clitic*, *host*, *possessor*, *direct object (O)*, *recipient/adpositional complement (R)*, *past transitive agent (A-past)* and *verbal person affix*.
+1. Explain the terms *clitic*, *host*, *possessor*, *direct object (O)*, *adpositional complement/non-flagged indirect object (R)*, *A* as used in Mohammadirad's glossing convention, and *verbal person affix*.
 2. Distinguish a clitic's grammatical function from the word to which it is phonologically attached.
 3. Identify the source variety for a cited form and avoid transferring a rule from one variety to another.
 4. Describe the documented Kakavandi/Kakevandi A-past clitic pattern and distinguish it from the Harsini and Češin accounts.
@@ -40,14 +40,14 @@ Never infer the function solely from the host's lexical meaning or from the clit
 Retain the source abbreviations and explain them in a key:
 - 1SG / 2SG / 3SG: first/second/third person singular.
 - 1PL / 2PL / 3PL: first/second/third person plural.
-- A: agent of a transitive clause.
+- A: subject of a past transitive construction (A-past), in Mohammadirad's glossing convention.
 - O: direct object.
-- R: recipient or adpositional complement (as used in the relevant source).
+- R: complement of an adposition / non-flagged indirect object, in Mohammadirad's glossing convention.
 - POS: possessor.
 - PST: past; PRS: present.
 - Vaff PM: verbal-affix person marker.
 
-A glossary must state that glossing conventions can differ by source; never silently harmonize labels.
+A glossary must state that glossing conventions can differ by source; never silently harmonize labels. See Mohammadirad (2020: 29 and n.21) for these source-specific functional labels.
 
 ## 4. Case study A — Kakavandi/Kakevandi
 
@@ -60,7 +60,7 @@ Teach the following sequence:
 3. **Host inventory:** examples include verbal adverbs, object NPs, non-verbal parts of complex predicates, prepositions and verb stems. Verbal prefixes themselves are not hosts.
 4. **Exceptions and qualifications:** 3SG =ē shows exceptional verb attachment and is described by the author as having acquired affixal status. Adpositional-complement clitics may be hosted by an earlier VP element, not necessarily adjacent to their logical preposition.
 5. **Multiple clitics:** more than one clitic can occur in a present-tense VP without forming a contiguous clitic cluster.
-6. **Clitic–affix sequences:** Vaff=clitic order is attested in present and past examples, but the roles indexed by the two markers change with tense.
+6. **Clitic–affix sequences:** Vaff=clitic order is attested in present and past examples, but the roles indexed by the two markers change with tense: in the described present examples, the clitic can index O or 3SG:R after a verbal person affix; in the described past-transitive pattern, the verbal affix indexes O (or R in the stated 3SG A-past context), while the clitic indexes A-past.
 7. **NP endocliticization:** the source reports an example with =m between a noun and following indefinite marker -ē, while leaving the marker's clitic/affix status unresolved.
 
 Required teaching caution: preserve examples (969)–(1006), Tables 50 and 52, source glosses, translations and page references exactly in the source companion. Do not create new paradigms from isolated forms.
