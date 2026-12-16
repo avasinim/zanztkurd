@@ -3538,3 +3538,10 @@ Created `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ChoreGir
 Created `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_TargetDesign_vs_CliticEvidence_QA_v1_0_2026-12-16.md`. The official Chore Girl storyboard targets deontic possibility (permission), circumstantial possibility (ability), deontic necessity (obligation), and modality/negation interactions. However, the two Harsini CG-tagged tokens already mapped in §308 are not themselves modal evidence: (1007), “Her friends came over” (item 6), is used for 3SG possessor indexing on `dūs-al`; (1017), “This is Mary, and that is her mother” (item 1), is used for clitic placement and possessor indexing. Crucially, (1017)'s gloss distinguishes `ow=š` = `3SG=ADD` from final `=ē` = `3SG:POS`; do not misidentify `=š` as possessive. These selected tokens do not establish the presence or absence of modal forms in the complete retelling. Updated the CG source-tag QA and evidence-provenance QA. Learner release remains HOLD; no assessment, live lesson content, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 309.1. Chore Girl item 6 context qualification — 2026-12-16
+
+Refined the §309 interpretation after checking the official storyboard's complete item text and target notes. Item 6 is listed as a possible permission and ability context: friends come over and ask whether Mary can come out to play. Harsini example (1007), “Her friends came over,” matches only the arrival event and does not encode the embedded modal request. The correct conclusion is therefore not that item 6 is non-modal as a whole, but that the selected clause (1007) is non-modal within a potentially modal-elicitation context. The Appendix 3 excerpt cannot tell us whether the speaker produced a modal response elsewhere in the full retelling. Updated the dedicated QA and both provenance notes; no assessment or live lesson text changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
