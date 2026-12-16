@@ -87,3 +87,10 @@ Nine examples in Mohammadirad (2020), Appendix 3 §8.3.1.7, carry `EL[LakH]`: (1
 But EL is not explicitly expanded in the available abbreviation list (pp. XI–XIII), and no item-by-item link assigns these nine examples to one of the three tasks. Formal expansion and exact task identity remain HOLD. Do not equate EL with CG, assign a task based on content, treat them as natural-corpus tokens, or reclassify them as Belelli citations. Numbers following some tags in extracted text remain uninterpreted until the original typographic layout/database is checked.
 
 The dedicated EL source-tag QA was added. No assessment transcription or learner-facing item changed.
+
+
+## 10. EL task-item locator resolution — §307 — 2026-12-16
+
+The nine Harsini `EL[LakH]` examples carry numeric locators 64, 37, 78, 73, 68, 36, 75, 67 and 44. These map one-to-one to numbered speech situations in Mohammadirad (2020), Appendix 2 §8.2.1, pp.332–341. Chapter 1 §1.5.2.2, pp.41–44, describes the 80-item filling-the-gap task and explicitly refers to a numbered database situation (“n. 30 in the database”). The matching prompt contexts confirm that the nine Harsini examples are outputs from filling-the-gap elicitation. The numbers are task-item locators, not footnote markers.
+
+The formal expansion of the abbreviation EL itself remains unverified because it is not explicitly expanded in the available abbreviation list. Example (1013)/item 73 has a minor translation/context mismatch (“Bring it” in the example vs. “bring him” in the task prompt); retain the discrepancy without harmonizing. Dedicated item crosswalk QA created. No assessment wording or live lesson data changed.
