@@ -2703,3 +2703,19 @@ Updated teacher answer key, Q13–Q18 compact key (Q18=D), teacher distractor-an
 No lesson or learner catalog entry changed. lessons/index.json, production data and main remain untouched. No deployment, merge or learner release. Independent Laki expert review, pilot and psychometric analysis remain outstanding; evidence remains Harsini of Harsin only. Publication HOLD remains.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 267. Q1–Q2–Q6–Q14–Q17 source-grounded distractor refinement — 2026-12-16
+
+Revised the specified question stems/options identically in teacher and student assessment copies, using only taxonomy labels, examples and glosses already documented in the Harsini lesson/source.
+
+- **Q1:** Replaced remote Noun/Adjective distractors with nearby taxonomy/process alternatives. The keyed pair remains Copulative + Determinative (C); the distractors test confusion between main headings, Determinative subtypes and the broader word-formation processes.
+- **Q2:** Replaced remote Prefixal/Suffixal and Simple/Echoic labels with nearby mixed-level taxonomy pairs. The keyed subtypes remain Dependent + Descriptive (D).
+- **Q6:** Narrowed the stem to the documented sound meaning (dog barking). All four options are source-listed onomatopoeic forms: takt ak, chirchir, qw it qw it, wāpwāp. The correct option remains D. This avoids treating qwitqwit and wāpwāp as though only one were onomatopoeic.
+- **Q14:** Rebuilt all choices as suffix-function + source-example pairs: -man/döwlaman, -(i)ssān/lakissān, -dā(n)/āyldā(n), and -sān/ʕarusān. Correct option remains D.
+- **Q17:** Replaced the remote semantic mismatch with a fourth plausible mapping error made from the two source-listed forms and their attested glosses. The distractors now separately test suffix swapping, gloss swapping, and both together. Correct option remains C.
+
+Updated teacher distractor-analysis rows and the pilot-readiness QA. No answer key position was changed; the target distribution remains A=3, B=3, C=4, D=4. Exact teacher/student parity and compact-key synchronization are to be verified by read-back.
+
+No learner lesson text, canonical lesson IDs, lessons/index.json, production data or main changed. No deployment, merge or learner release. Expert review, learner pilot and psychometric validation remain outstanding; evidence remains Harsini of Harsin only. Publication HOLD remains.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
