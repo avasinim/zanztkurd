@@ -47,7 +47,7 @@ The supplement does not change the historical 68-row core table count. `xitīmit
 ## 5. Boundaries retained
 
 1. Lexical reduplication is not the same operation as distributive repeated-word constructions with `=a`.
-2. Internal `-a-`, conjunction/clitic `=ö`, distributive/directional `=a`, open-compound marker `=a` (§3.1.5.2), and demonstrative particle `=a) (§3.1.6.2) must not be collapsed.
+2. Internal `-a-`, conjunction/clitic `=ö`, distributive/directional `=a`, open-compound marker `=a` (§3.1.5.2), and demonstrative particle `=a` (§3.1.6.2) must not be collapsed.
 3. `düredür)'s medial `-e-) remains a one-attestation uncertainty, not a productive linker.
 4. Echoic reduplication is the pattern explicitly described as very productive; this does not license a blanket productivity claim for all reduplication patterns.
 5. The source's generic-plural description is a semantic tendency for forms involving initial /m/ change, not a categorical rule for every reduplicated word.
@@ -62,7 +62,7 @@ The supplement does not change the historical 68-row core table count. `xitīmit
 
 ## 7. Limits
 
-- Used the accessible full-text rendering of Belelli (2021), including the §4.2 passage and the dictionary entry for `xitīmitī); no fresh inspection of the printed PDF page images was performed in this pass.
+- Used the accessible full-text rendering of Belelli (2021), including the §4.2 passage and the dictionary entry for `xitīmitī`; no fresh inspection of the printed PDF page images was performed in this pass.
 - No corpus WAV or transcription PDF was newly downloaded or independently reviewed; the corpus locator [1:99] is retained as reported by the book.
 - No independent Harsini speaker/linguist review, learner pilot or psychometric validation was performed.
 - All findings are limited to Harsini of Harsin, not every Laki variety.
