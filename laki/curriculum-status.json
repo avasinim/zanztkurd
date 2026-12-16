@@ -4355,6 +4355,11 @@
       "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md"
     ],
     "limits": "Six items sample selected derivation patterns only; no learner pilot, psychometric review, new page-image/corpus/audio check or independent speaker review.",
-    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
+    "editorialFollowup": {
+      "artifact": "laki/research-drafts/Course2_Harsini_Derivation_Inventory_Lesson_Glossary_CrossAudit_v1_0_2026-12-15.md",
+      "correction": "Fixed malformed inline-code delimiters; clarified V4.11 is a Sorani teacher/research draft, not learner-facing Laki prose.",
+      "status": "read-back-verified"
+    }
   }
 }
