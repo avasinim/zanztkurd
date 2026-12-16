@@ -4390,5 +4390,31 @@
       "status": "read-back-verified",
       "correction": "Chapter 3 cross-reference range pp.85–88; distinguishes open-compound =a (§3.1.5.2, p.85) from demonstrative =a (§3.1.6.2, pp.87–88), and labels Fattah as secondary attribution."
     }
+  },
+  "course2HarsiniDerivationMorphemeEntryConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Derivation_Morpheme_Entry_Concordance_QA_v1_0_2026-12-15.md",
+    "status": "editorial-concordance-QA; teacher-research-only; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §4.1, pp.213–218",
+    "compared": [
+      "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Inventory_Lesson_Glossary_CrossAudit_v1_0_2026-12-15.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Productivity_MorphemeSegmentation_Audit_v1_0_2026-12-15.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Extension_Assessment_Alignment_QA_v1_0_2026-12-15.md"
+    ],
+    "finding": "Glossary -ī row previously summarized nominal formation only; updated to include abstract/concrete nouns, activity nouns after occupational nouns, and relational/ethnic adjectives. Source productivity claim restricted to relational-adjective function.",
+    "examples": [
+      "döz → dözī",
+      "ʕarus → ʕarusī",
+      "xwaš → xwašī",
+      "dirīž → dirīžī",
+      "xu(b) → xubī",
+      "kwilfat → kwilfatī",
+      "döwɫaman → döwɫamanī",
+      "harsīn → harsīnī",
+      "maša(d) → mašey"
+    ],
+    "limits": "No new PDF image, corpus transcript, WAV, speaker/expert review, learner pilot or psychometric validation; Harsini-of-Harsin only; no lesson registration or production change.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
