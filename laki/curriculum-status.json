@@ -4847,7 +4847,7 @@
   },
   "course2HarsiniAssessmentDistractorQualityPilotReadinessQA": {
     "artifact": "laki/research-drafts/Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md",
-    "status": "pass-qualitative-design-audit; not-ready-for-formal-assessment; teacher-research-only; Harsin-only; publication-hold",
+    "status": "qualitative-audit-pass; answer-position-rebalanced; teacher-student-parity-pass; not-ready-for-formal-assessment; Harsin-only; publication-hold",
     "scope": "14 MC items Q1-Q8 and Q13-Q18; short-answer Q9-Q12 reviewed separately",
     "findings": "Correct-answer position distribution: Q1-Q8 A4/B4/C0/D0; Q13-Q18 A4/B2/C0/D0; total A8/B6/C0/D0. Strong position imbalance: no correct C or D. Q16 and Q18 have longer/more detailed keyed answers, creating answer-length cues. Q15 options lack parallel specificity; Q14/Q17/Q18 contain remote distractors. Q1/Q2 partially overlap; Q6 distractors are from visibly different processes. Q3/Q4/Q5/Q7/Q8 are comparatively stronger conceptual/provenance items. Q9-Q12 are short-answer; rubric clarity and inter-rater agreement need pilot.",
     "repairs": "Added teacher-only section 11 to the assessment bank documenting findings and pre-pilot recommendations. No prompts, options, keys or student copy changed.",
@@ -4863,6 +4863,35 @@
       "No independent Laki expert review, learner pilot or psychometric validation",
       "Harsini of Harsin only; no generalization to all Laki",
       "No learner release, lessons/index.json change, production data change, deployment, merge or main change"
-    ]
+    ],
+    "teacherBank": "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
+    "teacherBankSha": "acbb3e2b65114429cb8ae62cee92e488adb534ba",
+    "studentCopy": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
+    "studentCopySha": "c54ca226cb25f46c609056e2930a75eeb105ef9c",
+    "qaSha": "540f252d9b3db8ebef6f53add52eee55e2840723",
+    "answerPositions": {
+      "A": 3,
+      "B": 3,
+      "C": 4,
+      "D": 4
+    },
+    "answerKey": {
+      "1": "C",
+      "2": "D",
+      "3": "A",
+      "4": "B",
+      "5": "C",
+      "6": "D",
+      "7": "A",
+      "8": "B",
+      "13": "C",
+      "14": "D",
+      "15": "A",
+      "16": "B",
+      "17": "C",
+      "18": "D"
+    },
+    "verification": "All 14 questions: teacher/student option text and labels match exactly; teacher answer labels resolve to the keyed option. Correct-answer distribution verified as A3/B3/C4/D4. Teacher distractor label map and Q13-Q18 compact key updated. Option wording and keyed linguistic content unchanged.",
+    "remaining": "Q16 and Q18 keyed options remain longer/more detailed than distractors; Q15 specificity and some weak distractors remain design risks. Pilot and independent expert review still required."
   }
 }
