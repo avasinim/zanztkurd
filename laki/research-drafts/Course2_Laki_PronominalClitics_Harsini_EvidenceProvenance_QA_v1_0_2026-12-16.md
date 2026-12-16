@@ -61,3 +61,10 @@ The full thesis text now available through the author's hosted thesis copy confi
 
 This refines the earlier blanket "individual provenance unverified" note: the source-level tag is present, while task-level provenance remains open.
 
+
+
+## 7. CG tag clarification — §304 — 2026-12-16
+
+A separate source-tag audit confirms that Mohammadirad (2020), Chapter 1 §1.5.2.1, Table 3, p.38, defines `CG` as the **Chore girl** picture-story task. Since Table 3 explicitly lists picture stories as elicitation tasks, a Harsini tag `CG[LakH]` denotes picture-story elicitation, not a published-grammar citation. Keep this separate from Belelli (2016) as a supplementary published source and from `EL[LakH]`, whose abbreviation remains unexpanded in the available list.
+
+Belelli (2021) examples (210) p.118 and (259) p.138 independently attest a similar `kam-ī xamīr=a bin=ī=a ma-sīn-ī` sentence in the Harsini text corpus [1:68]. Similarity does not establish that it is the same token as a Mohammadirad CG-tagged item. Full item-by-item crosswalk remains partial.
