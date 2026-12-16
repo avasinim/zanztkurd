@@ -4227,6 +4227,11 @@
     "source": "Belelli (2021), Chapter 4 §4.1, pp.213–218; related p.316",
     "scope": "Classifies derivational affixes by reported function and evidence strength; distinguishes explicit productivity claims, sparse examples, borrowed/unproductive forms, secondary citations and uncertain segmentation.",
     "limits": "No new morphemes or productivity rules inferred; no independent acoustic/corpus verification; no learner prose, quiz, answer key or lessons/index.json entry.",
-    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
+    "directSourceCheck": {
+      "checked": "Belelli (2021), Chapter 4 §4.1, printed pp.213–218, and transcription note pp.ix–x; PDF accessed through University of Naples repository",
+      "verified": "Expanded -a functions; confirmed -gar/-čī bases and source origin; confirmed secondary attribution and productivity qualification for -(a)vān; clarified suffix inventory and ham-/hām- wording; recorded provisional orthography.",
+      "sourceLimit": "Published book text verified; this does not independently verify separate corpus PDF/WAV or establish generalization beyond Harsini of Harsin."
+    }
   }
 }
