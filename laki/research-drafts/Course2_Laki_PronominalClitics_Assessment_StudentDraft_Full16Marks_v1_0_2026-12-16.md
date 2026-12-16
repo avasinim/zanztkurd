@@ -87,12 +87,13 @@ Source: Rasekh-Mahand (2024), pp.242–243, examples (29)–(32), especially (30
 
 ### Evidence card 3 — Clitics with verbal affixes
 
-- In Kakavandi/Kakevandi present-tense examples, a verbal person affix may be followed by a clitic indexing O or 3SG:R.
-- In the described past-transitive pattern, the verbal affix indexes O (or, in the stated 3SG A-past context, R), while the clitic indexes A-past.
+- In Kakavandi/Kakevandi present-tense examples, a verbal person affix is followed by a clitic indexing O or 3SG:R: examples (1003)–(1004).
+- In Kakavandi/Kakevandi past-transitive examples, the same Vaff=clitic order has different functions: the verbal affix indexes O (or, in the stated 3SG A-past context, R), while the clitic indexes A-past: examples (1005)–(1006).
+- Harsini also has Vaff=clitic sequences in present and past, but its detailed examples (1022)–(1023) show A indexed by the verbal affix and O by the clitic in both tenses. Harsini does not use clitics to index A-past.
 
-Source: Mohammadirad (2020), Appendix 3 §8.3.1.6.5, printed pp.383–384, examples (1003)–(1006).
+Sources: Mohammadirad (2020), Appendix 3 §8.3.1.6.5, pp.383–384, examples (1003)–(1006); §8.3.1.7.5, p.387, examples (1022)–(1023); §8.3.1.7.2, p.384.
 
-**C3.** Why is it unsafe to infer the grammatical function of a marker from the sequence order alone? Include the importance of tense/context in your answer.
+**C3.** Compare the Vaff=clitic sequences in Kakavandi/Kakevandi and Harsini. Why can the same linear order not be assigned one fixed grammatical interpretation? Include the role of tense and variety.
 
 ---
 
