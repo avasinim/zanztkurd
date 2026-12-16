@@ -2751,3 +2751,10 @@ The anchors are explicitly labeled as constructed marker-training examples, not 
 Audited the Q9–Q12 constructed calibration anchors against the teacher bank's three independent 1-point criteria. The prior Q11 partial-credit anchor gave a 1–2/3 range without mapping the response to specific criteria. Rewrote it as an explicit 2/3 response: it identifies the uncertainty in `daspā (?)` and the two possible analyses of `-e-` in `düredür`, but omits why source uncertainty must be preserved. The weak bare-list response remains 0/3. Updated the teacher bank, QA and curriculum manifest; student copy remains unchanged. This improves scoring reproducibility but is not empirical inter-rater evidence. No lesson catalog, `lessons/index.json`, production data, `main`, deployment or merge changed. PR #144 remains Draft/open; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 271. Q9–Q12 prompt-to-calibration alignment audit — 2026-12-16
+
+Compared learner prompts, teacher expected answers, the three analytic 1-point criteria and constructed calibration anchors. Q9's 2/3 anchor meets the `sā` gloss and `hām-` contribution criteria but omits the full shared-shade link. Q10's 2/3 anchor identifies Harsini of Harsin and limits generalization, omitting independent comparative evidence. The weak Q10 anchor “dialects differ” previously allowed 0–1/3 without operational criteria; it is now exactly 0/3 because it names neither the studied variety/locality, the evidence boundary nor comparative evidence. Q11 remains the explicit 2/3 anchor repaired in §270. Q12's 2/3 anchor recognizes both printed forms and the lack of explicit `-a-` segmentation but omits the distinction between the general linker rule and item-specific evidence. No learner prompt or student copy changed. Updated teacher bank, QA, manifest and archive. This is qualitative design alignment, not observed inter-rater reliability. No `lessons/index.json`, production data, `main`, deployment or merge changed; PR #144 remains Draft/open and publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
