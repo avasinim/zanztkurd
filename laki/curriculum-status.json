@@ -4847,10 +4847,10 @@
   },
   "course2HarsiniAssessmentDistractorQualityPilotReadinessQA": {
     "artifact": "laki/research-drafts/Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md",
-    "status": "qualitative-audit-pass; answer-position-balanced; Q15-Q16-Q18-option-parallelism-revised; teacher-student-parity-pass; not-ready-for-formal-assessment; Harsin-only; publication-hold",
+    "status": "qualitative-audit-pass; answer-position-balanced; Q1-Q2-Q6-Q14-Q17-and-Q15-Q16-Q18-revised; teacher-student-parity-pending-final-readback; not-ready-for-formal-assessment; Harsin-only; publication-hold",
     "scope": "14 MC items Q1-Q8 and Q13-Q18; short-answer Q9-Q12 reviewed separately",
     "findings": "Before repair the key distribution was Q1-Q8 A4/B4/C0/D0 and Q13-Q18 A4/B2/C0/D0. After synchronized reordering of the options, the distribution is A3/B3/C4/D4. All 14 items have exact teacher/student option-text parity; teacher keys and distractor-label mapping were updated. No option wording or keyed linguistic content changed. Q16 and Q18 keyed options remain longer/more detailed; Q15 specificity and some weak distractors remain risks.",
-    "repairs": "Q15 options rewritten as parallel function-plus-example choices using -man, -sān, -dā(n), and -(i)ssān; Q16 options now parallel function/example choices and the productivity-evidence caveat remains in rationale; Q18 options now use parallel two-group classifications, with correct key C. Teacher/student copies revised identically. Teacher inline key, compact Q13-Q18 key and distractor analysis updated.",
+    "repairs": "Q1/Q2 use closer source taxonomy categories; Q6 asks specifically for the documented dog-barking form with all four choices drawn from onomatopoeic examples; Q14 choices pair nearby suffix functions with source examples; Q17 uses source-listed forms with suffix/gloss swaps. Earlier Q15/Q16/Q18 parallelism repairs retained. Q18 correct option D.",
     "recommendations": [
       "Preserve the balanced A3/B3/C4/D4 distribution and independently recheck the key after future edits",
       "Make option length, grammar and specificity parallel, especially Q15/Q16/Q18",
@@ -4865,10 +4865,10 @@
       "No learner release, lessons/index.json change, production data change, deployment, merge or main change"
     ],
     "teacherBank": "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
-    "teacherBankSha": "142557244525654ce8a86b395301deb4eb4f263c",
+    "teacherBankSha": "e2c0f8dafe01987b91dd12e0adde5a42eb796a12",
     "studentCopy": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
-    "studentCopySha": "125d6aa82a722af1a5f10b889e5f37416239b6b5",
-    "qaSha": "f26120c58d63963197be5690e871642b2d5136ea",
+    "studentCopySha": "e16eea8fee97adca88e644b4709cadfb23af2e6c",
+    "qaSha": "ba7b200690046ff561fe2011dead5310f786bc6e",
     "answerPositions": {
       "A": 3,
       "B": 3,
@@ -4891,7 +4891,7 @@
       "17": "C",
       "18": "D"
     },
-    "verification": "Final read-back: exact A-D option-text parity for all 14 items; teacher inline keys and compact Q13-Q18 key match; Q18 correct option D; answer distribution A3/B3/C4/D4. lessons/index.json SHA remains 31fbda7326cc32b66b021430cb92ea00e75ae9ec.",
-    "remaining": "Q14 and Q17 distractors still need review; Q1, Q2 and Q6 may include remote distractors. Independent expert review, learner pilot and psychometric analysis remain outstanding."
+    "verification": "Pending final read-back of exact teacher/student parity and answer-key distribution.",
+    "remaining": "Potential Q1/Q2 taxonomy overlap; revised distractors require learner pilot and expert review. No psychometric validation."
   }
 }
