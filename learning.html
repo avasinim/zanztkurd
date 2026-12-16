@@ -191,6 +191,10 @@ body.content-page{--ink:#17231f;--muted:#65716b;--green:#315344;--green2:#476b59
     status.hidden=true;
     return;
    }
+   if(choice==="laki"){
+    window.location.href="laki.html";
+    return;
+   }
    document.querySelectorAll("[data-learning-choice]").forEach(function(other){other.setAttribute("aria-pressed",String(other===button));});
    if(choice==="central-course"){
     status.hidden=true;
