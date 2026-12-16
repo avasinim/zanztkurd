@@ -15,11 +15,11 @@ Option order and answer labels were updated in both teacher and student copies; 
 
 | Item set | A | B | C | D | Total |
 |---|---:|---:|---:|---:|---:|
-| Q1–Q8 | 4 | 4 | 0 | 0 | 8 |
-| Q13–Q18 | 4 | 2 | 0 | 0 | 6 |
-| Total MC items | 8 | 6 | 0 | 0 | 14 |
+| Q1–Q8 (before repair) | 4 | 4 | 0 | 0 | 8 |
+| Q13–Q18 (before repair) | 4 | 2 | 0 | 0 | 6 |
+| All 14 (after repair) | 3 | 3 | 4 | 4 | 14 |
 
-**Finding: clear position imbalance.** None of the 14 MC items currently has C or D as the keyed answer. This creates a strong test-wise cue and should be corrected by reordering options before a final assessment version, while preserving answer content and teacher/student parity. The final key should be checked independently after any shuffle.
+**Finding and repair:** The original key had no correct C or D positions. Options were reordered in both copies without changing any option wording or keyed linguistic content. The new distribution is A=3, B=3, C=4, D=4. The teacher answer key, Q13–Q18 compact key, and distractor-label mapping were updated. The student copy exposes no answer key. Read-back confirmed exact A–D option-text parity for all 14 items and that each teacher answer label points to the intended option.
 
 ## 3. Item-level distractor review
 
