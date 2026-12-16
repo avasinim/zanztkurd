@@ -158,6 +158,7 @@ function applyLanguageView(language){
  if(language==="kurmanji-course-1"){window.location.href="../kurmanji-course-1.html";return;}
  if(language==="kurmanji-course-2"){window.location.href="../kurmanji-course-2.html";return;}
  if(language==="kurmanji-dengnasi"){window.location.href="../kurmanji-dengnasi-course.html";return;}
+ if(language==="laki"){window.location.href="../laki.html";return;}
  activeLanguage=language;
  document.querySelectorAll(".language-choice[data-region]").forEach(btn=>btn.setAttribute("aria-pressed",String(btn.dataset.region===language)));
  document.querySelectorAll(".language-choice[data-language]").forEach(btn=>btn.setAttribute("aria-pressed",String(btn.dataset.language===language)));
