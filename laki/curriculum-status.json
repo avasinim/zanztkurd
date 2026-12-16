@@ -4865,10 +4865,10 @@
       "No learner release, lessons/index.json change, production data change, deployment, merge or main change"
     ],
     "teacherBank": "laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md",
-    "teacherBankSha": "c7072ad4c4efcd11ea3da2a04f921cd1a298e7b2",
+    "teacherBankSha": "4a13830c087eaba3eb34ca4f9d0d74c806389dcc",
     "studentCopy": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
     "studentCopySha": "fb542f2fa64a155e1490f38dfbbc3e5383a81989",
-    "qaSha": "57c62b97b659c2af2d618fc5223e866ed9b3a523",
+    "qaSha": "e35e496f0b92bef95a100a2f4122f3443979ee00",
     "answerPositions": {
       "A": 3,
       "B": 3,
@@ -4892,7 +4892,8 @@
       "18": "D"
     },
     "verification": "Final read-back confirmed exact A-D option-text parity for all 14 items; teacher inline keys and compact key match; Q18 correct option D; answer-position distribution A3/B3/C4/D4. Q1/Q2 distractor pairs are distinct. lessons/index.json SHA remains 31fbda7326cc32b66b021430cb92ea00e75ae9ec.",
-    "remaining": "Independent double-marking and criterion-level agreement analysis on pilot responses remain outstanding; no learner pilot or psychometric validation.",
-    "shortAnswerRubric": "Q9-Q12 analytic rubric operationalized with three independent 1-point criteria per item; Q11 awards separate points for each example only when its specific uncertainty is explained, plus a point for preserving source uncertainty; marker protocol requires integer scoring, equivalent scientific wording, no style deductions, and evidence-based reconciliation. No inter-rater agreement measured yet."
+    "remaining": "Independent double-marking and criterion-level agreement analysis on actual pilot responses remain outstanding; no learner pilot or psychometric validation.",
+    "shortAnswerRubric": "Q9-Q12 analytic rubric operationalized with three independent 1-point criteria per item; Q11 awards separate points for each example only when its specific uncertainty is explained, plus a point for preserving source uncertainty; marker protocol requires integer scoring, equivalent scientific wording, no style deductions, and evidence-based reconciliation. No inter-rater agreement measured yet.",
+    "shortAnswerCalibration": "Teacher bank includes hypothetical full (3/3), partial (2/3), and weak (0–1/3) anchor responses for Q9–Q12, with item-specific scoring cautions. Anchors are training examples, not learner data; independent marker scoring of anchors can calibrate interpretation but does not establish inter-rater reliability."
   }
 }
