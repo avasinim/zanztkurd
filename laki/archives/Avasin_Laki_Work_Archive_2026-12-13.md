@@ -3220,3 +3220,24 @@ The open extraction item recorded in §288 is now resolved by this full-text aud
 PASS for direct source extraction of both requested subsections. HOLD for learner release pending independent variety-specific review and pedagogical adaptation. No lesson, quiz, canonical lesson ID, production data or lessons/index.json entry changed. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 290. Course 2 — Cross-variety clitic placement and alignment synthesis — 2026-12-16
+
+Created laki/research-drafts/Course2_Laki_CliticPlacement_Alignment_CrossVarietyComparison_Kakavandi_Harsin_Cesin_2026-12-16.md and registered it as course2LakiCliticPlacementAlignmentCrossVarietyComparison.
+
+### Comparative result
+
+A source-grounded synthesis was completed across Mohammadirad (2020) for Kakavandi/Kakevandi, Belelli (2021) for Harsini of Harsin, and Rasekh-Mahand (2024) for Češin.
+
+- Possession and adpositional-complement clitics are attested in all three descriptions, but host distributions and allomorphy differ.
+- Kakavandi A-past clitic indexing is a diagnostic difference: the source describes it as obligatory for A-past NPs, with non-subject O/R/POS indexed by verbal person affixes. This is not the Harsini or Češin clitic analysis.
+- Kakavandi has VP-based placement, NP-level endocliticization, a special 3SG =ē and tense-sensitive Vaff=clitic sequences.
+- Harsini has its own phonological allomorphy (=im/=m, =it/=t, 3SG =ī/=e/=y) and does not use clitics for A-past indexing in Belelli's account.
+- Češin has non-obligatory object clitics, experiencer uses and the distinctive dummy-preposition host ben in the reported examples; these are not general Laki rules.
+
+### Decision
+
+PASS for a bounded three-variety comparative research synthesis. HOLD for learner release pending independent Laki linguistic review and pedagogical adaptation. No blended Laki paradigm is proposed; no lesson, quiz, canonical lesson ID, production data or lessons/index.json entry changed. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
