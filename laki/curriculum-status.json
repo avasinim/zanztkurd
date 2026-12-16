@@ -5386,5 +5386,22 @@
       "canonical sequence reconciliation",
       "explicit release approval"
     ]
+  },
+  "course2LakiPronominalCliticsAssessmentScoringRubricQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_AssessmentBlueprint_ScoringRubric_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "scoring-arithmetic-and-rubric-QA-complete; teacher-facing-only; learner-release-HOLD",
+    "scoreTotal": 16,
+    "allocation": {
+      "terminology": 4,
+      "sourceInterpretation": 6,
+      "contrastiveReasoning": 6
+    },
+    "controls": [
+      "Three exact source examples, one per variety, must be page-verified before student items are written",
+      "Teacher key and student copy must remain separate",
+      "No learner assessment or canonical lesson ID approved"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
