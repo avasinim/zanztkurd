@@ -191,3 +191,10 @@ Added `laki/research-drafts/Course2_Laki_Harsini_CliticCopula_vs_BoundPronoun_Au
 Added `laki/research-drafts/Course2_Laki_Harsini_PastCopula_vs_LexicalBin_Audit_QA_v1_0_2026-12-16.md`. Past clitic copula `=üm, =üt, =ü(t), =ümin, =ütin, =ün` forms Pluperfect; example (333) [laki_conv_1, 20:51–21:01] has `dāšt=ü`. The available material does not attest past clitic copula as main predicate in past copula clauses; full Preterite forms of lexical `bīn` are used. Lexical `bīn` has PST `bī-`, PRS `bu-`, with lenition after modal/negative morphemes; forms are partly reconstructed and require native-speaker verification. Examples (361)–(366) retained with source caveats. Harsini only; audio and learner release remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 25. Harsini bīn negative/modal prefixes — §323 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_Harsini_Bin_Negative_Modal_Prefix_Interaction_QA_v1_0_2026-12-16.md`. Belelli distinguishes `ni-` with `ma-` in Present Indicative/Imperfect from `na-` in other tenses/moods; `na-` excludes `bi-` and has `n-` before vowels/semivowels. Harsini `bīn` negative Present Indicative includes `nimowim/nimow(t)`; negative Present Subjunctive includes `nowim/now(t)`. Surface paradigms (including examples 361–366) are separated from reconstructed/intermediate `wī-/ *wu-`; unattested cells and contraction remain uncertain. Harsini only; native-speaker/audio and learner release HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
