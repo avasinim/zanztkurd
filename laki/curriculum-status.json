@@ -4241,5 +4241,16 @@
     "scope": "Distinguishes lexical reduplication, distributive repetition with =a, copulative/determinative compounds, internal -a-, clitic =a, coordination =ö, and complex verbs.",
     "limits": "Based on existing source audit and previously recorded text verification; PDF endpoint not reopened in this pass; no new page-image/audio check; no learner prose, quiz, answer key or lessons/index.json entry.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniWordFormationThreeProcessConsistencyQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_WordFormation_ThreeProcess_Consistency_QA_v1_0_2026-12-15.md",
+    "status": "editorial-cross-artifact-QA; teacher-research-only; Harsin-only; publication-HOLD",
+    "scope": "Cross-checked source audit, derivation audit, word-formation boundary cross-audit, reduplication/compounding boundary audit and 12-item assessment blueprint.",
+    "corrections": [
+      "Clarified lexical reduplication versus distributive repeated-word construction with =a in source-audit summary and WF07.",
+      "Clarified internal -a-, clitic =a, coordination =ö and word-final suffix -a in WF11; retained tentative final -a analysis in zuwān gwij(i)ra."
+    ],
+    "limits": "No new PDF page-image or corpus audio/transcription verification; no learner lesson, student quiz, answer key or lessons/index.json entry.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
