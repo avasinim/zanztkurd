@@ -44,7 +44,7 @@ A future learner-facing lesson should enable learners to distinguish derivation,
 
 ### WF07 — Reduplication and meaning (2 points)
 **Prompt:** Identify three reduplication patterns or semantic effects documented in §4.2.
-**Expected answer:** Full repetition can intensify manner/time (tön → töntön ‘very quickly’; zīzī ‘very early’); sound-symbolic repetition (taktak ‘knock’, myowmyow ‘meow-meow’); partial repetition with linking material (kizakiz, qwitöqāt); initial consonant replacement by /m/ can yield a generalizing ‘X and similar things’ meaning; repeated forms with =a can express distributive meaning (māɫa māɫ ‘from house to house’).
+**Expected answer:** Lexical reduplication includes direct repetition that can intensify manner/time (tön → töntön ‘very quickly’; zīzī ‘very early’), sound-symbolic repetition (taktak ‘knock’, myowmyow ‘meow-meow’), repetition with linking material (kizakiz, qwitöqāt), and initial-consonant replacement by /m/ with a generalizing ‘X and similar things’ meaning. The repeated-word construction with clitic =a (e.g. māɫa māɫ ‘from house to house’) is a related distributive construction discussed in §4.2, but it must be distinguished from lexical reduplication rather than counted as the same word-formation operation.
 **Marking:** 1 point for three accurate patterns; 1 for semantic interpretation.
 
 ### WF08 — Uncertainty in reduplication analysis (2 points)
@@ -64,7 +64,7 @@ A future learner-facing lesson should enable learners to distinguish derivation,
 
 ### WF11 — Do not conflate -a-, =a, =ö and final -a (2 points)
 **Prompt:** Explain the differences among medial linker -a-, open-compound marker =a, conjoining clitic =ö and final suffix -a. Why is this distinction important?
-**Expected answer:** -a- is a medial linking element in some compounds; =a can mark an open/free compound in §3.1.5.2 (a distinct use from demonstrative particle =a in §3.1.6.2); =ö is the coordinating clitic ‘and’; final -a is a suffix in certain derived lexical forms (e.g. apparently in zuwān gwij(i)ra, or final -a in a larger derived form). These are not one morpheme and must not be conflated.
+**Expected answer:** Internal -a- is a compound linker described for some compounds, but do not segment every printed compound with an -a- sequence unless the source supports it; =a marks an open/free compound in §3.1.5.2 and is distinct from the demonstrative clitic =a in §3.1.6.2; =ö is the coordinating clitic ‘and’; word-final derivational -a is a separate suffix (e.g. the source's analysis of qwitqwitkara and (māɫ)hāɫunīšāndara). In zuwān gwij(i)ra, final -a is proposed only tentatively (‘apparently’) and must not be stated as certain. These forms and functions are not one morpheme and must not be conflated.
 **Marking:** 1 point for at least three distinctions; 1 for explaining why segmentation and function matter.
 
 ### WF12 — Evidence, productivity and source criticism (2 points)
@@ -73,7 +73,7 @@ A future learner-facing lesson should enable learners to distinguish derivation,
 **Marking:** 1 point per valid caution, up to 2.
 
 ## Marking guidance
-Total: 24 points. Suggested teacher planning bands: 21–24 secure, 16–20 developing, 0–15 review required; these are not validated psychometric cut scores. Accept only source-supported forms and analyses. Do not reward invented paradigms, suffix productivity or segmentation. Keep the four strings -a-, =a, =ö and final -a distinct. Preserve all source uncertainties and secondary-citation labels.
+Total: 24 points. Suggested teacher planning bands: 21–24 secure, 16–20 developing, 0–15 review required; these are not validated psychometric cut scores. Accept only source-supported forms and analyses. Do not reward invented paradigms, suffix productivity or segmentation. Keep internal -a-, clitic =a, coordination =ö and word-final suffix -a distinct; preserve the tentative status of -a in zuwān gwij(i)ra. Preserve all source uncertainties and secondary-citation labels.
 
 ## Completion gates before learner use
 1. Verify all examples and glosses against printed-page images pp.213–225.
