@@ -2688,3 +2688,18 @@ QA artifact Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0
 No question stem, option wording, keyed linguistic content, lesson ID, learner release, production data, deployment, merge or main change. PR #144 remains Draft/open/unmerged. Harsin-only evidence; no generalization to all Laki. Publication HOLD remains.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 266. Q15–Q16–Q18 distractor parallelism repair — 2026-12-16
+
+Revised the option wording for Q15, Q16 and Q18 in both teacher and student assessment copies. The edits preserve the source-backed keyed classifications while making the answer choices more parallel in structure, length and specificity.
+
+- **Q15 (-(i)ssān):** All choices now follow a function-plus-example pattern. The correct option identifies place/region naming and the source's place/season examples. Distractors use other suffix functions and examples from the same derivation discussion: -man (quality/possession), -sān (similarity), and -dā(n) (container).
+- **Q16 (-dā(n)):** Choices now use parallel function/example statements. Correct option B identifies container nouns and āyl → āyldā(n). The caution that one cited example does not establish general productivity remains in the rationale, not uniquely inside the correct option.
+- **Q18 (agent/action noun forms):** All choices now classify the two groups in parallel. Correct option is C: -kar/-dar/-xwar are associated with agent nouns and -gīrān/-banān with action nouns. The distractors test reversal or substitution of other derivational functions; the item does not claim that all five forms are equivalent productive suffixes.
+
+Updated teacher answer key, Q13–Q18 compact key (Q18=C), teacher distractor-analysis rows, and pilot-readiness QA. Answer-position distribution remains A=3, B=3, C=4, D=4. Exact teacher/student parity must be read-back verified after this revision.
+
+No lesson or learner catalog entry changed. lessons/index.json, production data and main remain untouched. No deployment, merge or learner release. Independent Laki expert review, pilot and psychometric analysis remain outstanding; evidence remains Harsini of Harsin only. Publication HOLD remains.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
