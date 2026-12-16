@@ -84,3 +84,8 @@ Q1, Q2, Q6, Q14 and Q17 distractors/stems were revised identically in teacher an
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. Chapter 4 §§4.1–4.3, pp.213–225; Chapter 3 §3.1.5.2, p.85. DOI: https://doi.org/10.20378/irb-51703.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+### Marker calibration anchors
+
+Added hypothetical anchor responses for Q9–Q12 to the teacher bank: full-credit (3/3), partial-credit (2/3) and weak (0–1/3) examples, with item-specific cautions. The anchors distinguish gloss from internal analysis in Q9, scope from comparative evidence in Q10, the two distinct uncertainties in Q11, and general linker rules from item-specific segmentation in Q12. These are authored training examples, not learner responses or pilot evidence. Markers should independently score the anchors and discuss criterion-level differences; this exercise does not establish inter-rater reliability.
