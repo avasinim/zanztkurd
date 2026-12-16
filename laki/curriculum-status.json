@@ -6043,5 +6043,39 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsiniPastCopulaVsLexicalBinAuditQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_PastCopula_vs_LexicalBin_Audit_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "paradigm-and-functional-distinction-PASS; attested-pluperfect-token-PASS; reconstructed-bīn-forms-native-speaker-check-HOLD; acoustic-verification-HOLD; cross-variety-generalization-HOLD; learner-release-HOLD",
+    "source": "Belelli 2021 §3.13.8.2 pp.175-176 example (333); §3.13.11.1-.2 pp.179-183 examples (361)-(366)",
+    "pastCopula": [
+      "=üm",
+      "=üt",
+      "=ü(t)",
+      "=ümin",
+      "=ütin",
+      "=ün"
+    ],
+    "pluperfectExample": "(333) dāšt=ü, have.PST=COP.PST.3SG, [laki_conv_1, 20:51–21:01]",
+    "lexicalBin": {
+      "pastStem": "bī-",
+      "presentStem": "bu-",
+      "lenition": "PST wī-/PRS wu- after modal and negative morphemes; assimilation described"
+    },
+    "boundaries": [
+      "past clitic copula forms Pluperfect with past stem",
+      "past clitic copula not attested as main predicate in available past copula clauses",
+      "full Preterite of lexical bīn used for affirmative and negative past copula clauses",
+      "many bīn forms reconstructed or unattested; contraction wī > ü uncertain",
+      "no cross-variety generalization"
+    ],
+    "actions": [
+      "created past copula vs lexical bīn audit",
+      "updated archive, evidence provenance and curriculum status",
+      "no learner assessment or live lesson changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
