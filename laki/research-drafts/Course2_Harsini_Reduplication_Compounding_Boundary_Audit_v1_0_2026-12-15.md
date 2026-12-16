@@ -100,6 +100,31 @@ Dependent compounds can take further derivational affixes, so a word may have bo
 
 Belelli's source explicitly states that no verbal-origin members are attested among the copulative compounds in the available material. This restriction applies to that subclass; verbal-origin elements do occur in dependent determinative compounds.
 
+
+## 3.4 Cross-artifact example concordance: source-verification note and glossary
+
+The legacy source-verification note (`Harsini_Compounding_Source_Verification_2026-12-09.md`) and consolidated glossary v1.5 were compared with the current boundary audit. This is an editorial coverage check, not a new independent source reading. The older source-verification note contains several attested examples that were not yet represented in the shorter boundary-audit inventory. They are added here to prevent accidental omission from later lesson planning.
+
+**Copulative compounds — additional examples to retain**
+- Adjective + adjective: `taktanyā` ‘all alone’; `kamkwitī` ‘in part, partially’.
+- Coordinated with clitic `=ö`: `fitöfāmīl` ‘(whole) family, relatives’; `qāčöqwil` ‘(whole) leg’. The clitic may be optional in some cases: `damřü ~ damöřü`.
+- Preserve the source's uncertain gloss for `daspā`; do not remove its question mark/uncertainty.
+
+**Dependent determinatives — additional examples and subgroups**
+- Kinship: `hāɫužin` ‘aunt (maternal uncle’s wife)’; `mamužin` ‘aunt (paternal uncle’s wife)’.
+- Head + qualifier anatomical/relational compounds: `kaf das` ‘palm’; `mič das` ‘wrist’; `kwinā pit` ‘nostril’; `ban kilik` ‘knuckle’; `sarčupī` ‘person who leads a row of dancers’; `sarā` ‘spring/head of water’.
+- Owner-headed expressions: `sā māɫ` ‘owner of the house/master of the house’; `sāhib ʕazā` ‘relative of the deceased in charge of organizing the funeral’. The source describes `sāhib` as a less integrated variant of `sā` ‘owner’.
+- Existing examples `šübirā`, `birāžin`, `bowažin`, `kwiř pādišā`, `kaf köwš`, `pišt čam`, `žīr baqaɫ`, `šīrxwar`, `fātakar`, `xanabanān`, `ziɫatirik`, and the `zā-` kinship group remain included in the detailed source-verification note; preserve its printed segmentation and glosses.
+
+**Descriptive determinatives — exact form/segmentation controls**
+- `kaɫašer) is the printed compound form with emphatic `ɫ); its first member is `kala) ‘head’. Do not normalize the compound back to `kal`.
+- `māŋašöw) and `pīražin) are source forms; the source does not separately segment an internal `-a-` in either example. Do not insert linker segmentation solely because the broad compound description mentions a linker.
+- `dasabirā) means ‘half-brother, best friend’; do not add ‘sister’ to the gloss.
+- `zuwān) in `zuwān gwij(i)ra) means ‘tongue’ as a body part, not ‘language’; preserve the tentative status of final `-a).
+- `pīražin) ‘old woman/lady’, `bīvažin) ‘widow’, and `pīramard) ‘old man’ must not be conflated.
+
+**Editorial outcome:** the older glossary is explicitly a pre-draft and not a normative lesson source. Use the published Belelli source and the page-specific source-verification note for examples; use the glossary only as an index/checklist, never as independent evidence. The source forms and glosses above are retained as Harsini-of-Harsin data, not generalized to all Laki.
+
 ## 4. Linking, coordination and homonymous clitics
 
 Keep these apart in transcription, segmentation and teaching:
