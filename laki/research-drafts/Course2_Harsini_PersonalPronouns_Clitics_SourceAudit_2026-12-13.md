@@ -103,3 +103,5 @@ Rasekh-Mahand, Mohammad. “The Laki of the Ahl-e Haqq community in Češin: Som
 
 Official book repository: https://unora.unior.it/handle/11574/204065
 Full text preview: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
