@@ -3,7 +3,7 @@
 **Date:** 2026-12-15  
 **Status:** document-level editorial QA; teacher/research-only; Harsin-specific; publication HOLD.  
 **Compared:** V4.11 lesson draft, consolidated glossary V1.5, teacher assessment bank V1.0, student assessment copy V1.0, and the latest Chapter 4 source-boundary and derivation cross-audits.  
-**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 4 §§4.1–4.3, pp.213–225; cross-references Chapter 3 §§3.1.5–3.1.6, pp.85–87.  
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 4 §§4.1–4.3, pp.213–225; cross-references Chapter 3 §§3.1.5–3.1.6, pp.85–88.  
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
 
 ## 1. Decision
@@ -67,5 +67,17 @@ Archive §73 contains an earlier statement that the morphological analysis of `p
 ## 8. Academic source
 
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. Chapter 4 §§4.1–4.3, pp.213–225; Chapter 3 §§3.1.5–3.1.6, pp.85–87. DOI: https://doi.org/10.20378/irb-51703.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 9. Citation-span correction — §233
+
+The earlier summary compressed the Chapter 3 cross-reference to pp.85–87. The lesson's detailed source list gives the exact spans separately: §3.1.5.2 (open-compound marker `=a`) on p.85 and §3.1.6.2 (demonstrative particle `=a`) on pp.87–88. The summary range is therefore corrected to pp.85–88. This is a bibliographic range correction only; it does not merge the two formally homonymous forms or alter their analysis.
+
+The teacher bank's Fattah entry is retained as a **secondary-source attribution** (“as cited in Belelli 2021:216”); it must not be read as a claim that the Fattah monograph was independently consulted for this QA. The lesson's bibliography lists the directly consulted Belelli volume as its primary source, while the text identifies the Fattah examples as secondary.
+
+No learner assessment item, key, score, source transcription or lesson content changed in this correction.
+
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
