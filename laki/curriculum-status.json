@@ -4305,5 +4305,20 @@
     ],
     "limits": "Student copy remains internal draft; no learner pilot or psychometric validation; no new page-image/corpus/WAV verification; no lessons/index.json change; Harsini of Harsin only.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniWordFormationLessonAssessmentAlignmentQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_WordFormation_Lesson_Assessment_Alignment_QA_v1_0_2026-12-15.md",
+    "status": "editorial-coverage-QA; teacher-research-draft; Harsin-only; publication-HOLD",
+    "lesson": "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+    "assessment": "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
+    "coverage": "All 18 assessment items have corresponding lesson coverage at draft-document level.",
+    "correction": "Clarified that Belelli does not separately segment internal -a- in māŋašöw or pīražin; preserve printed forms and components without inferred linker segmentation.",
+    "changedArtifacts": [
+      "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Assessment_Student_Copy_v1_0_2026-12-09.md",
+      "laki/research-drafts/Course2_Harsini_WordFormation_Lesson_Assessment_Alignment_QA_v1_0_2026-12-15.md"
+    ],
+    "limits": "No new page-image/corpus/WAV verification, qualified speaker review or learner pilot; no lessons/index.json or production data change; assessment remains internal draft; newer 12-item/24-point blueprint is separate.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
