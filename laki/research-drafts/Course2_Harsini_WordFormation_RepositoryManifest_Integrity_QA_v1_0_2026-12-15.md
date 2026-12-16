@@ -136,3 +136,17 @@ Refined the earlier source-disagreement finding using the dedicated Laki Harsini
 Updated student C1, teacher key, variety-separated blueprint, comparison matrix and example-selection QA. Harsini's detailed-source classification is supported; Figure 17 explanation, independent specialist review and learner release remain HOLD.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 13. Vaff=clitic cross-variety role assignment QA — §301 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_VaffClitic_CrossVariety_RoleAssignment_QA_v1_0_2026-12-16.md`.
+
+Verified:
+- Kakavandi present (1003)–(1004): Vaff=A; clitic=O or 3SG:R.
+- Kakavandi past (1005)–(1006): Vaff=O/R; clitic=A-past.
+- Harsini present and past (1022)–(1023): Vaff=A; clitic=O.
+
+Updated the student C3 prompt, teacher C3 rubric and source locators, cross-variety synthesis and Kakavandi sequence audit. Same surface order does not imply the same grammatical functions. Source alignment and assessment alignment PASS; learner release HOLD.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
