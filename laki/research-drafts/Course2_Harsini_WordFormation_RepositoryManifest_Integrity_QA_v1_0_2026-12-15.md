@@ -246,3 +246,9 @@ Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ResponseRe
 Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_FullStoryboard_SemanticTarget_Crosswalk_QA_v1_0_2026-12-16.md`. The 19-item matrix records the exact TFS target sets: permission 2,3,4,6,7,9,10,13,18; ability 3,4,6,7,9,10,19; obligation 4,7,10; modality/negation 2,4,7,10,19. Additional embedded speech, embedded yes-no question and contrasting “but” are kept separate. The crosswalk maps elicitation design only; it does not identify any Harsini speaker response. Item 6 remains a possible permission/ability context while example (1007) itself only reports friends' arrival. Full response attribution and learner release remain HOLD.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 25. Chore Girl elicitation protocol reconciliation — §313 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ElicitationProtocol_Reconciliation_QA_v1_0_2026-12-16.md`. Mohammadirad (2020) §1.5.2.1 documents Persian-subtitled story exposure followed by a subtitle-less picture retelling after a 2–3 minute pause, described as self-production in a roughly controlled setting. This is not identical to the official TFS instruction to explain the whole story in English and then request a retelling. Table 3 identifies Chore Girl as CG/TFS Working Group (2011b). Harsini was among the first 2017 fieldwork languages; the individual CG session date is not given. Since natural Harsini data were not compiled, the CG-tagged tokens are elicitation evidence, not the separate Belelli 2014 natural-text corpus. Full retelling remains unlocated; no response-level modality is inferred.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
