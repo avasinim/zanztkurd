@@ -4220,5 +4220,13 @@
     "scope": "Separates derivation from nominal inflection and verbal inflection; reduplication from distributive phrases; compounding from complex verbs and free NPs; category flexibility from conversion.",
     "limits": "No fourth conversion process established; no independent corpus audio/PDF verification; exact historical conversion lesson unrecovered; no learner prose, quiz, answer key or lessons/index.json entry.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniDerivationProductivitySegmentationAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Derivation_Productivity_MorphemeSegmentation_Audit_v1_0_2026-12-15.md",
+    "status": "teacher-research-audit; Harsin-only; not-learner-lesson; not-canonical-unit",
+    "source": "Belelli (2021), Chapter 4 §4.1, pp.213–218; related p.316",
+    "scope": "Classifies derivational affixes by reported function and evidence strength; distinguishes explicit productivity claims, sparse examples, borrowed/unproductive forms, secondary citations and uncertain segmentation.",
+    "limits": "No new morphemes or productivity rules inferred; no independent acoustic/corpus verification; no learner prose, quiz, answer key or lessons/index.json entry.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
