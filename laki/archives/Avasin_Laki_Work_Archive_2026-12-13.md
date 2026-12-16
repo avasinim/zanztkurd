@@ -1849,3 +1849,17 @@ The separate corpus transcription PDF and WAV recordings were not independently 
 **Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; §3.13.13, pp.190–193; official book record https://unora.unior.it/handle/11574/204065.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 211. Preservation, registration and evidence-limit review — Harsini argument structure, alignment and information structure — 2026-12-15
+
+Reviewed the existing source audit `laki/research-drafts/Course2_Harsini_ArgumentStructure_Alignment_InformationStructure_SourceAudit_2026-12-13.md` and its 12-item teacher assessment blueprint `laki/research-drafts/Course2_Harsini_ArgumentStructure_Alignment_InformationStructure_Assessment_Blueprint_v1_0_2026-12-15.md`. The audit draws on Belelli (2021), §§2.2–2.3, 3.3.2, 3.4, 3.13.2.2 and 3.13.14, and a comparative chapter by Rasekh-Mahand (2024), pp.236–243.
+
+The review preserves the distinction between verbal agreement suffixes, independent pronouns and pronominal clitics. Harsini subject agreement is reported on the verb; overt independent subject pronouns can be redundant and often add emphasis or contrast. Left and right dislocation examples show that a rigid surface constituent template cannot be inferred from these examples alone. Direct objects are distinguished from Instrument, Comitative, Source, Goal and Recipient roles. Experiencer clitics remain construction-specific, not a general rule for all arguments.
+
+Alignment claims remain carefully delimited: Belelli reports ergative properties in Harsini past transitive constructions, but this is not conflated with the roles of pronominal clitics or with Kakavandi alignment. The comparative source reports that pronominal clitics are not A-past markers in Harsini or Češin, unlike the described Kakavandi pattern; this does not erase other past-transitive alignment properties. No productive nominal ergative-absolutive case paradigm is inferred. A categorical SOV rule is not established by the small set of examples; broad OV/head-initial typology is not presented as a Harsini corpus count.
+
+The separate seven-text Harsini transcription PDF and WAV archive were not independently inspected, and corpus timecodes were not checked against audio in this audit. Harsini, Češin and Kakavandi evidence remain separate. The source audit received the required Avasin credit and is registered in `laki/curriculum-status.json` as `course2HarsiniArgumentStructureAlignmentInformationStructureSourceAudit`. The related 12-item blueprint remains teacher-only. No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; Rasekh-Mahand (2024), DOI 10.1515/9783111168852-007.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
