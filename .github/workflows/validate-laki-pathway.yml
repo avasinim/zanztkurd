@@ -1,0 +1,16 @@
+name: Validate Avasin Laki pathway integration
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  validate-laki-pathway:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Validate Laki pathway routes and publication gate
+        run: python scripts/validate_laki_pathway.py
