@@ -178,3 +178,5 @@ The author is uncertain whether Imperfect can also occur in the protasis instead
 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. Chapter 3, §3.14, pp. 195–212. DOI: 10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. Examples cited secondarily in Belelli (2021), including pp. 701, 710, 714, 735–738. Full bibliographic details should be taken from Belelli's references.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
