@@ -54,3 +54,10 @@ It cannot by itself resolve the CG item 6/1 speaker attribution, full picture-st
 No source transcription, gloss, translation, task example, learner assessment or live lesson was changed. No third-party data was altered or downloaded. No production data, main branch, merge or deployment was changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 7. Harsini corpus token-level evidence — §318 — 2026-12-16
+
+Added a token-level micro-audit of Belelli's seven-text Harsini corpus. Examples (294)/(295) are corpus text 7 conjunction data; examples (20)–(23) are corpus-located phonological reduction examples. Example (296) is separately located in DoBeS laki_conv_1, not the seven-text corpus. This independent Harsini corpus cannot be used as Chore Girl response evidence. Audio alignment and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
