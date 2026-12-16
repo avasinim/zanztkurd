@@ -90,7 +90,7 @@ Source: Rasekh-Mahand (2024), pp.242–243, examples (29)–(32), especially (30
 - In Kakavandi/Kakevandi present-tense examples, a verbal person affix is followed by a clitic indexing O or 3SG:R: examples (1003)–(1004).
 - In Kakavandi/Kakevandi past-transitive examples, the same Vaff=clitic order has different functions: the verbal affix indexes O (or, in the stated 3SG A-past context, R), while the clitic indexes A-past: examples (1005)–(1006).
 - Harsini also has Vaff=clitic sequences in present and past, but its detailed examples (1022)–(1023) show A indexed by the verbal affix and O by the clitic in both tenses. Harsini does not use clitics to index A-past.
-- **Evidence-provenance caution:** Mohammadirad (2020) states that no natural data were compiled for Laki Harsini in this dissertation; its Harsini data come mainly from published sources and/or elicitation. Do not describe examples (1022)–(1023) as natural-corpus tokens. The individual provenance of these two examples is not specified in this assessment card.
+- **Evidence-provenance caution:** Mohammadirad (2020) states that no natural data were compiled for Laki Harsini in this dissertation; its Harsini data come mainly from published sources and/or elicitation. Do not describe examples (1022)–(1023) as natural-corpus tokens. Both examples carry the source tag `EL[LakH]`. This is consistent with the thesis's elicitation-data stream, but the available abbreviation list does not explicitly expand `EL`, and the specific elicitation task for either example is not identified here.
 
 Sources: Mohammadirad (2020), Appendix 3 §8.3.1.6.5, pp.383–384, examples (1003)–(1006); §8.3.1.7.5, p.387, examples (1022)–(1023); §8.3.1.7.2, p.384.
 
