@@ -11,12 +11,12 @@ Rechecked the active research branch recursively after the WF07, WF08, WF03–WF
 
 **PASS — repository-path and curriculum-register integrity.**
 
-- Recursive branch tree: **583 entries**, `truncated=false`.
-- Filtered Course 2 Harsini word-formation/derivation/reduplication/compounding/assessment QA references: **28**.
+- Recursive branch tree: **584 entries**, `truncated=false`.
+- Filtered Course 2 Harsini word-formation/derivation/reduplication/compounding/assessment QA references: **29**.
 - Missing artifact paths: **0**.
 - Blank artifact paths: **0**.
 - Core paths checked: **6**; missing paths: **0**.
-- The registered WF07, WF08, WF03–WF04, WF05–WF06 and WF09–WF12 answerability QA entries resolve to their matching QA artifacts.
+- The registered WF07, WF08, WF03–WF04, WF05–WF06, WF09–WF12 and WF01–WF12 cross-item QA entries resolve to their matching QA artifacts.
 
 The core paths present are V4.11 lesson draft, glossary V1.5, teacher assessment bank, student assessment copy, 12-item assessment blueprint, and `lessons/index.json`.
 
@@ -32,8 +32,8 @@ The core paths present are V4.11 lesson draft, glossary V1.5, teacher assessment
 
 ## 4. Verification evidence
 
-- Recursive branch tree: 583 entries; `truncated=false`.
-- Filtered research artifact references: 28; missing references: 0; blank references: 0.
+- Recursive branch tree: 584 entries; `truncated=false`.
+- Filtered research artifact references: 29; missing references: 0; blank references: 0.
 - Core paths checked: 6; missing paths: 0.
 - `lessons/index.json` SHA: `31fbda7326cc32b66b021430cb92ea00e75ae9ec`.
 
