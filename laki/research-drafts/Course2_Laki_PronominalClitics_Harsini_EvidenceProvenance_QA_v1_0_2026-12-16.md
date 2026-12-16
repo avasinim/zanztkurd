@@ -68,3 +68,13 @@ This refines the earlier blanket "individual provenance unverified" note: the so
 A separate source-tag audit confirms that Mohammadirad (2020), Chapter 1 §1.5.2.1, Table 3, p.38, defines `CG` as the **Chore girl** picture-story task. Since Table 3 explicitly lists picture stories as elicitation tasks, a Harsini tag `CG[LakH]` denotes picture-story elicitation, not a published-grammar citation. Keep this separate from Belelli (2016) as a supplementary published source and from `EL[LakH]`, whose abbreviation remains unexpanded in the available list.
 
 Belelli (2021) examples (210) p.118 and (259) p.138 independently attest a similar `kam-ī xamīr=a bin=ī=a ma-sīn-ī` sentence in the Harsini text corpus [1:68]. Similarity does not establish that it is the same token as a Mohammadirad CG-tagged item. Full item-by-item crosswalk remains partial.
+
+
+## 8. Full subsection example provenance crosswalk — §305 — 2026-12-16
+
+The full Harsini Appendix 3 §8.3.1.7 scan refines the provenance record:
+- Only examples (1007) and (1017) carry `CG[LakH]`; CG is the Chore girl picture-story elicitation code. No exact corresponding token was located for either in the searchable 2021 Belelli corpus/book text. This is a bounded negative search result, not proof of absence from the 2016 dissertation or all source materials.
+- Examples (1012), (1016) and (1020) are **not CG-tagged**. Mohammadirad explicitly cites Belelli (2016:225, 225, 186), respectively. Corresponding utterances/material are located in Belelli (2021) at Text 1 [1:63] (printed p.354), Text 1 [1:68] (example (210), p.118; repeated as (259), p.138), and Text 4 [4:124] (printed p.294).
+- The 2021 book is a revised and updated version of the 2016 dissertation. Do not assume equivalence between the 2016 page numbers and 2021 book pages. Preserve transcription and segmentation variants as printed.
+
+The earlier provenance caution remains applicable: Harsini natural data were not compiled for Mohammadirad’s thesis; CG items are elicitation; examples 1022–1023 carry EL[LakH] with exact task still unexpanded/unidentified. No student/teacher assessment wording or source example was altered.
