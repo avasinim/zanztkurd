@@ -30,9 +30,9 @@ D. Derivation و Reduplication
 
 کام هەڵبژاردە دروستە؟
 
-A. Copulative و Dependent  
+A. Copulative و Descriptive  
 B. Dependent و Reduplication  
-C. Copulative و Descriptive  
+C. Determinative و Derivation  
 D. Dependent و Descriptive    
 
   
