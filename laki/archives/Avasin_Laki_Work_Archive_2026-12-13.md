@@ -1901,3 +1901,11 @@ This confirms metadata and a public file listing, not possession of the files. N
 No email was sent. No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 215. Revised corpus-access request draft — University of Bamberg — 2026-12-15
+
+Revised the existing draft `laki/research-drafts/Bamberg_Harsini_Corpus_Access_Request_Draft_2026-12-13.md` using the latest corpus endpoint checks recorded in §214. The request now addresses the central Research Data Management service at `fdm@uni-bamberg.de` and copies the FD-Repo technical support address `fdm.its@uni-bamberg.de`. It includes the current corpus hub, legacy record, exact inaccessible PDF endpoint, three file names, published MD5 values, and explicit statement that no bytes or local checksums have been obtained. It asks for the canonical replacement record, working PDF/WAV links, access conditions and citation guidance.
+
+The draft is registered in `laki/curriculum-status.json` as `harsiniCorpusAccessRequestDraft`, with status `revised-email-draft; not-sent`. The user must review it and replace `[Your name]` before sending. No email was sent and no external contact was initiated. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
