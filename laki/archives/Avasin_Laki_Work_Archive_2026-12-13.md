@@ -1983,3 +1983,17 @@ Examples and glosses are kept as recorded in the source audit, including uncerta
 **Source:** Belelli (2021), Chapter 4 §§4.2–4.3, pp.218–225; cross-references Chapter 3 §§3.1.5–3.1.6 and §3.13.2.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 222. Harsini word-formation three-process consistency QA — 2026-12-15
+
+Added `laki/research-drafts/Course2_Harsini_WordFormation_ThreeProcess_Consistency_QA_v1_0_2026-12-15.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniWordFormationThreeProcessConsistencyQA`.
+
+Cross-artifact QA compared the Chapter 4 source audit, derivation productivity/segmentation audit, word-formation boundary cross-audit, reduplication/compounding boundary audit and the 12-item teacher assessment blueprint. Two editorial ambiguities were corrected:
+1. The source-audit opening and assessment WF07 now distinguish lexical reduplication from the separate distributive repeated-word construction with `=a`.
+2. WF11 now distinguishes internal `-a-`, open-compound clitic `=a`, coordination clitic `=ö` and word-final derivational `-a`; it preserves the tentative analysis of final `-a` in `zuwān gwij(i)ra` and names more firmly recorded suffix examples `qwitqwitkara` and `(māɫ)hāɫunīšāndara`.
+
+Copulative vs determinative compounds, dependent vs descriptive subtypes, flexible member order, compounds vs complex verbs, and the absence of a separately established productive conversion process remain consistent across the reviewed artifacts. The assessment blueprint remains teacher-facing and not learner-ready.
+
+Evidence limitations remain: no new page-image, corpus transcription or WAV verification was performed in this pass; all grammatical generalizations remain Harsini-of-Harsin specific. No learner lesson, quiz, answer key, canonical lesson ID or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
