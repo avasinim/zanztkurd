@@ -2136,3 +2136,13 @@ Formatting repair:
 All new/changed files were read back. No learner pilot, psychometric review, new PDF page-image check, corpus transcript check, audio review or independent speaker review was performed. No canonical lesson ID, `lessons/index.json`, production data or deployment state changed. Harsini of Harsin only. Publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 231. Derivation QA wording and archive reconciliation — 2026-12-15
+
+Follow-up read-back caught two editorial issues in the new derivation inventory cross-audit: malformed inline-code delimiters around `döwla(t) → döwlaman` and its source-form boundary note, plus an inaccurate description of V4.11 as learner-facing. Both were corrected. The artifact now correctly identifies V4.11 as a Sorani teacher/research lesson draft, not learner-facing Laki prose. The underlying source analysis and assessment findings are unchanged.
+
+The derivation inventory cross-audit and six-item assessment alignment QA remain registered in `laki/curriculum-status.json`; both have been read back. The archive sections §229–§230 record the substantive work. This correction addendum records the final wording/formatting verification.
+
+No change to `lessons/index.json`, production data, canonical lesson IDs, or release state. PR #144 remains open, Draft, and unmerged at the latest check.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
