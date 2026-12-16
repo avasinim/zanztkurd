@@ -3261,3 +3261,30 @@ A short unit structure was drafted with:
 Pedagogical structure PASS; learner release HOLD. No canonical lesson ID assigned. No Laki learner lesson or quiz published. No production data or `lessons/index.json` changed. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 292. Course 2 — Pronominal clitics assessment scoring and answerability QA — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_PronominalClitics_AssessmentBlueprint_ScoringRubric_QA_v1_0_2026-12-16.md` and registered `course2LakiPronominalCliticsAssessmentScoringRubricQA`.
+
+### QA result
+
+The 16-mark plan was made operational:
+- Part A terminology: four items × 1 mark = 4.
+- Part B source interpretation: three examples × 2 marks = 6. Each example scores 1 for variety/form/host and 1 for function/tense/qualification.
+- Part C contrastive reasoning: three prompts × 2 marks = 6, with explicit 0/1/2 scoring anchors.
+- Total: 16 marks; arithmetic reconciles.
+
+### Answerability and release controls
+
+- One exact page-verified example per variety is still required; none was invented or inserted by this QA.
+- Preserve transcription, segmentation, gloss, translation, example number and printed page.
+- A correct form assigned to the wrong variety cannot receive full credit.
+- Teacher key and student copy must remain separate; parity and answer-leakage QA is required after both exist.
+- No pilot or psychometric validity is claimed.
+
+### Decision
+
+PASS for scoring arithmetic and rubric allocation. HOLD for actual learner items and release pending page-level example verification, independent variety-specific linguistic review, full learner-facing Laki prose and course-sequence approval. No canonical lesson ID, student assessment, `lessons/index.json`, production data, merge or deployment changed. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
