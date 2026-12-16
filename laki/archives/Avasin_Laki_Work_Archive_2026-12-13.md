@@ -3173,3 +3173,25 @@ The full 2020 doctoral dissertation by Masoud Mohammadirad, *Pronominal clitics 
 PASS for direct source evidence and the three-way comparative audit; HOLD for learner release. No universal Laki clitic paradigm is asserted. No learner lesson, quiz, answer key, canonical lesson ID or lessons/index.json entry was created. No production data, deployment, merge or main change was made. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 288. Course 2 — Kakavandi clitic placement and NP-level endocliticization audit — 2026-12-16
+
+Created laki/research-drafts/Course2_Laki_KakavandiCliticPlacement_EndocliticAndAffixBoundaryAudit_2026-12-16.md and registered it as course2LakiKakavandiCliticPlacementEndocliticAudit.
+
+### Verified findings
+
+- Mohammadirad (2020) classifies Kakavandi clitic placement as VP-based, while noting that 3SG =ē has reached the endpoint of rightward drift and is grammaticalized on the verb.
+- The dissertation's p.129 example (201), kor=m-ē ‘I saw a boy’, places the A-past clitic between the noun and following indefinite marker. The author leaves the morphophonological status of that marker as clitic vs affix unresolved.
+- The contrast kor-a=m ‘I saw the boy’ places the clitic after the definite suffix. The source describes the former as NP-level endocliticization.
+- The clitic's A-past function and its phonological placement within the NP are distinct analytical dimensions.
+
+### Evidence boundary
+
+The dissertation has separate Kakavandi subsections for restrictions on multiple cliticization (p.382) and clitic-affix sequences (p.383). The available extracted text was not sufficient to verify their full examples and rules. No universal cluster order, one-clitic-per-domain rule, or verbal clitic-affix template has been invented. This is an open extraction task, not evidence of absence.
+
+### Decision
+
+PASS for VP-domain classification and the noun/indefinite vs noun/definite placement contrast. HOLD for multiple-clitic restrictions and clitic-affix templates pending full-text extraction. No learner lesson, quiz, canonical lesson ID, production data or lessons/index.json entry changed. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
