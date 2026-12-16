@@ -2841,3 +2841,22 @@ Repairs:
 No `lessons/index.json`, production data, `main`, deployment or merge changed. PR #144 remains Draft/open and publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 276. Course 2 Harsini WF07 source-example and answerability refinement — 2026-12-16
+
+Created `laki/research-drafts/Course2_Harsini_WF07_SourceExample_Answerability_QA_v1_0_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniWF07SourceExampleAnswerabilityQA`.
+
+Compared WF07 in the separate 12-item/24-point Course 2 word-formation teacher blueprint with V4.11 §3.5 and the existing Belelli (2021) §4.2 source/lesson/glossary concordance.
+
+**Finding:** the previous expected answer named initial-consonant replacement by /m/ and the qualified generalizing meaning, but it gave no direct source-listed form for that pattern. This made one tested pattern less directly answerable and harder to mark consistently.
+
+**Correction:** WF07 now includes the source-listed alternation forms `taɫāmaɫā`, `zařömař`, `ʕaxdömaxd`, `qāčāqömāčāq` and `jaŋimaŋ`. The answer preserves the source's qualified description of vowel change (often to /ā/) and/or initial-consonant change (often to /m/), sometimes with linking material. It does not impose unverified base/output segmentations or claim a categorical productive rule for every form. The marking rule now requires at least three source-supported patterns/effects with matching examples and a source-supported semantic interpretation. The distributive repeated-word construction with `=a` remains distinct from lexical reduplication; `-a-` remains distinct from conjoining `=ö`.
+
+**Result:** bounded source-example and assessment-answerability correction. This is not a new linguistic analysis, a new transcription, or empirical validation of the test.
+
+**Limits:** the accessible published full-text rendering and existing source/lesson concordance were used; no fresh printed PDF page-image inspection, corpus transcription/WAV review, independent Harsini speaker/linguist review, learner pilot, difficulty/discrimination analysis, inter-rater reliability estimate or psychometric validation was performed. All claims remain Harsini of Harsin only. V4.11 remains Sorani teacher/research prose; the blueprint remains teacher-facing and separate from the 18-question/26-point student copy. The previously documented coverage gap between these assessment forms remains open.
+
+No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
