@@ -170,3 +170,10 @@ The §318 micro-audit distinguishes seven-text corpus locators from the separate
 Added `laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusConjunctions_SourceLocator_Audit_QA_v1_0_2026-12-16.md`. It records the seven-text locators [7:12], [7:10], [1:89], [5:29] separately from the DoBeS `laki_conv_1` locators for (296), (298), (299). Keep clitic conjunction =ö, additive =īš, paired conjunction patterns and disjunction yā distinct. No cross-variety generalization or CG response inference is permitted.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 22. Harsini 3SG bound-pronoun allomorphy — §320 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_Harsini_3SG_BoundPronoun_Allomorphy_Audit_QA_v1_0_2026-12-16.md`. Belelli §3.3.2 (pp.97–98) documents post-consonantal `=ī/=e`, post-/ā/ `=y`, post-/a/ `=e` replacing the final vowel, and unmodified `=e` after other vowels. Examples (107)–(110) retain locators [6:72], [2:102], [1:79], [2:45]. The possible gender distinction remains explicitly unresolved. BP is kept separate from clitic copula, directional/indicative `=a`, and additive `=īš`. This is Harsini evidence only; audio verification and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
