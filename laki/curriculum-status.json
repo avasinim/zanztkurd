@@ -4055,5 +4055,45 @@
       "https://fd-repo.uni-bamberg.de/records/53x0k-zxv69"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniCopulaExistentialsSourceAudit": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Copula_Existentials_SourceAudit_2026-12-13.md",
+    "status": "teacher-only-source-audit; Harsini-specific; clitic-copula-b-in-and-locative-existentials-distinguished; reconstructed-forms-qualified; no-learner-lesson",
+    "source": "Sara Belelli (2021), The Laki Variety of Harsin: Grammar, Texts, Lexicon",
+    "doi": "10.20378/irb-51703",
+    "sections": {
+      "verbalSystemSummary": "§3.13.10",
+      "cliticCopula": "§3.13.11.1",
+      "verbBin": "§3.13.11.2",
+      "locativeExistentials": "§3.13.11.3",
+      "printedPages": "pp.178–188"
+    },
+    "coreFindings": [
+      "Present clitic copula functions as present copular be and as the 3SG copula in the Perfect",
+      "Negative Present copula forms are independent rather than enclitic",
+      "Past clitic copula forms the Pluperfect but is not attested as the main predicate in past copular clauses in the available material",
+      "Past copular clauses use full Preterite forms of bīn in the described Harsini data",
+      "bīn has Past stem bī- and Present stem bu- and expresses be/become",
+      "The bīn paradigm is partly reconstructed from sparse Harsini evidence and secondary information from Fattah",
+      "hā- forms express Present locative-existential meaning and require a postverbal location in the described construction",
+      "Negative Present hā- existentials use the independent negative Present copula; other tenses and moods use bīn with a locative expression"
+    ],
+    "caveats": [
+      "Harsini of Harsin only; do not generalize to all Laki",
+      "Keep clitic copula distinct from full verb bīn",
+      "Preserve independent status of negative Present copula",
+      "Do not present every bīn paradigm cell as directly corpus-attested",
+      "Preserve uncertainty for =ya?, reconstructed *wu-, and tentative analyses",
+      "The postverbal location constraint belongs to the described hā- construction, not all existentials",
+      "The separate corpus transcription PDF and WAV files were not independently inspected",
+      "No learner lesson, quiz, answer key or lessons/index.json entry created"
+    ],
+    "relatedAssessment": "laki/research-drafts/Course2_Harsini_Copula_Existentials_Assessment_Blueprint_v1_0_2026-12-15.md",
+    "sourceLocators": [
+      "https://unora.unior.it/handle/11574/204065",
+      "https://doi.org/10.20378/irb-51703",
+      "https://fd-repo.uni-bamberg.de/records/53x0k-zxv69"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
