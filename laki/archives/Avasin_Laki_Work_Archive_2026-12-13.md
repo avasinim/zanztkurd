@@ -3105,3 +3105,25 @@ This is a teacher-facing source audit, not a learner lesson. No new learner exam
 No production data, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 285. Course 2 — Belelli 2024 Laki nominal morphology: comparative-source access and evidence gate — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_NominalMorphology_2024_ComparativeSource_AccessAndEvidenceGate_QA_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2LakiNominalMorphology2024ComparativeSourceAccessQA`.
+
+### Verified facts
+
+The Peeters publisher record confirms Sara Belelli, “Laki Nominal Morphology in Historical and Comparative Perspective,” *Studia Iranica* 53(1), 2024, pp.7–37, DOI 10.2143/SI.53.1.3295459. Its abstract identifies a historical-comparative study of Laki nominal morphosyntax and explicitly frames possible shared retention, areal convergence and contact-induced change, with Southern Kurdish, Gorani-Hawrami and Northern Lori as neighbouring comparison areas.
+
+### Access and attribution warning
+
+The complete article was not retrieved. The Academia landing page exposes the abstract and a download control, but its accessible preview says unavailable; the PDF icon link resolves only to a generic icon asset. The page also aggregates unrelated abstracts, including a separate Češin Laki study and work on Silemani Kurdish, Boldaji Turkic and Iranian case marking. These are not part of Belelli's article and must not be attributed to it.
+
+No suffix paradigms, examples, dialect distributions or historical claims were extracted from the 2024 paper. The existing Belelli 2021 Chapter 3 §3.1 baseline remains specifically Harsini of Harsin. Abstract-level relevance does not justify generalizing its forms to all Laki.
+
+### Decision
+
+PASS for bibliographic identity and abstract scope; HOLD for full comparative evidence. A detailed page-level comparison matrix is specified for use after full text access. No learner prose, quiz, canonical lesson ID or `lessons/index.json` entry was created. No production data, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
