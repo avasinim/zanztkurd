@@ -3359,3 +3359,20 @@ Created a complete student assessment draft and a separate teacher key:
 No canonical lesson ID, course catalogue, `lessons/index.json`, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 296. Course 2 — Pronominal clitics: terminology and gloss-key source audit — 2026-12-16
+
+Rechecked the terminology in Part A of the full 16-mark assessment against Mohammadirad (2020), Chapter 1, printed p.29 and footnote 21. Corrected the teacher key's overgeneralized A definition and imprecise R definition; the student prompt now names Mohammadirad's glossing convention.
+
+Source-specific labels:
+- A = subject of past transitive constructions.
+- O = direct object.
+- R = complement of an adposition / non-flagged indirect object.
+- The same labels are also used when the relevant functions are expressed by verbal-affix person markers (footnote 21).
+
+The general clitic definition is attributed to Crystal (2008:80), as quoted in Mohammadirad (2020). The exact source locators are recorded in the teacher key and the audit note.
+
+QA PASS for the terminology correction and source locator. Learner release remains HOLD pending independent variety-specific linguistic review, speaker review where feasible, and learner validation. No lesson catalogue, `lessons/index.json`, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
