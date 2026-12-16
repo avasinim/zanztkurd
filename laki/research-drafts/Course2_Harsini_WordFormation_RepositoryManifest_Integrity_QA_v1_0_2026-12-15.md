@@ -180,3 +180,13 @@ Updated student evidence card, teacher moderation instruction and provenance QA.
 Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PictureStory_SourceTag_QA_v1_0_2026-12-16.md`. Verified from Mohammadirad (2020), Chapter 1 §1.5.2.1, Table 3, p.38, that CG is the Chore girl picture-story elicitation code. CG-tagged Harsini examples are elicitation data, not published-grammar citations. Belelli (2021) examples (210) and (259) independently attest a similar corpus sentence at [1:68], but token identity with a Mohammadirad CG-tagged example is not established. The full example-by-example crosswalk remains partial; no student/teacher assessment content was changed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 17. Harsini clitic CG/published-source example crosswalk — §305 — 2026-12-16
+
+Updated `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PictureStory_SourceTag_QA_v1_0_2026-12-16.md` with a full Appendix 3 §8.3.1.7 example inventory:
+- CG-tagged: (1007), (1017) only; both Chore girl picture-story elicitation items. No exact 2021 corpus-text counterpart located; negative search is bounded and does not prove absence from the 2016 dissertation/source archive.
+- Explicit Belelli (2016) citations, not CG: (1012) p.225, (1016) p.225, (1020) p.186. Corresponding items located in Belelli (2021) at Text 1 [1:63] p.354, Text 1 [1:68] / examples (210) p.118 and (259) p.138, and Text 4 [4:124] p.294, respectively.
+- Preserve source transcription/segmentation differences; do not assume 2016 and 2021 page-number equivalence. No assessment wording changed.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
