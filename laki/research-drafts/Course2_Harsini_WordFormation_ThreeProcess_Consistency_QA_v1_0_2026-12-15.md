@@ -77,6 +77,13 @@ The descriptive subtype's appositional noun/qualifying adjective structure, opti
 
 Direct-source locations: Belelli (2021), §4.3.1 pp.220–222 and §4.3.2 pp.222–225; cross-reference §3.1.5.2 p.85 and §3.1.6.2 p.87. The full source text was inspected in an accessible text rendering; no new page-image check or corpus audio verification was performed.
 
+
+### 3.7 Example inventory concordance against legacy source note and glossary
+
+The current compounding boundary audit was compared with `Harsini_Compounding_Source_Verification_2026-12-09.md` and `Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md`. This was a cross-artifact completeness check, not a new independent reading of printed source pages. The boundary audit now records additional copulative examples (`taktanyā`, `kamkwitī`, `fitöfāmīl`, `qāčöqwil)); dependent examples (`hāɫužin`, `mamužin`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `sarčupī`, `sarā`, `sā māɫ`, `sāhib ʕazā)); and source-form controls for descriptive compounds (`kaɫašer), `māŋašöw), `pīražin), `dasabirā), `zuwān gwij(i)ra)). It also explicitly warns against inserting `-a-` segmentation into `māŋašöw) or `pīražin) when the source does not mark it, normalizing `kaɫašer) to `kal-), or changing the source glosses of kinship and age/description terms.
+
+The consolidated glossary remains labelled a pre-draft and a checklist, not an independent authority or normative lesson source. Published Belelli text and page-specific source verification remain the evidence base. All examples remain Harsini-of-Harsin; no generalization to all Laki.
+
 ## 4. Assessment blueprint QA
 
 - WF01–WF06: consistent with the source audit's distinction among derivation, affix evidence, productivity, lexicalization and competing prefix/compound analyses.
