@@ -4378,10 +4378,17 @@
     "corrections": [
       "Corrected the V4.11 dependent-compound subgroup 8 from a level-two heading to a paragraph-level subgroup label; no linguistic content changed.",
       "Added the required Avasin project credit to glossary V1.5.",
-      "Recorded that archive §73's earlier pīražin -a- segmentation statement is superseded by the later source-page correction and current artifacts."
+      "Recorded that archive §73's earlier pīražin -a- segmentation statement is superseded by the later source-page correction and current artifacts.",
+      "Corrected the QA's Chapter 3 cross-reference range from pp.85–87 to pp.85–88 to match the lesson's precise section-level references: §3.1.5.2 p.85 and §3.1.6.2 pp.87–88."
     ],
     "assessment": "Student Q1-Q18 and teacher key align at document level; Q1-Q12=20 points, Q13-Q18=6 points, Q1-Q18=26 points; extension key B,A,B,A,A,A.",
     "limits": "No new source-page image, corpus transcript, WAV, speaker/expert review, learner pilot or psychometric validation; Sorani teacher/research draft only; Harsini of Harsin only; no lessons/index.json or production-data change.",
-    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو",
+    "sourceCitationPolicy": "Fattah (2000) examples are secondary citations as reported by Belelli (2021:216); no independent consultation of Fattah is claimed. Belelli is the directly consulted primary source for this lesson.",
+    "editorialFollowup": {
+      "artifact": "laki/research-drafts/Course2_Harsini_WordFormation_Full_CrossArtifact_Consistency_QA_v1_0_2026-12-15.md",
+      "status": "read-back-verified",
+      "correction": "Chapter 3 cross-reference range pp.85–88; distinguishes open-compound =a (§3.1.5.2, p.85) from demonstrative =a (§3.1.6.2, pp.87–88), and labels Fattah as secondary attribution."
+    }
   }
 }
