@@ -2658,3 +2658,18 @@ Specific safeguards confirmed:
 The QA artifact was created at `laki/research-drafts/Course2_Harsini_Assessment_Q1_Q12_SourceAlignment_QA_v1_0_2026-12-16.md` and recorded in the curriculum manifest. The prior 12/12 teacher/student prompt-option parity check remains valid. This is full-text source alignment, not a new page-image or audio/corpus audit. No independent Laki expert review, learner pilot, distractor analysis, reliability or psychometric validation. Harsin-only evidence. V4.11 remains Sorani teacher/research prose; the assessment remains a draft. No learner release, `lessons/index.json` change, production-data change, deployment, merge or `main` change. Publication HOLD remains.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 264. Distractor quality and pilot-readiness audit — 2026-12-16
+
+Completed a qualitative design audit of all 14 multiple-choice items (Q1–Q8 and Q13–Q18) and separately reviewed short-answer Q9–Q12. No student-response dataset was available; this is not an empirical difficulty/discrimination study.
+
+**Answer-position imbalance found:** Q1–Q8: A=4, B=4, C=0, D=0. Q13–Q18: A=4, B=2, C=0, D=0. Across all 14 MC items: A=8, B=6, C=0, D=0. None of the correct answers is C or D. This is a concrete test-wise cue; answer options should be reordered before final assessment, then teacher/student parity and key independently rechecked.
+
+**Item design risks:** Q16's correct A option is notably longer and uniquely includes the caveat that one example does not prove productivity; Q18's correct A is more detailed and nuanced than B–D. Q15 options are not fully parallel in specificity. Q14, Q17 and Q18 contain some remote distractors. Q1/Q2 partially overlap in taxonomy recall; Q6 alternatives come from visibly different processes. Q3/Q4/Q5/Q7/Q8 are comparatively stronger classification or provenance items. Q9–Q12 have no distractors; pilot should focus on prompt clarity and inter-rater scoring consistency.
+
+Added teacher-only section 11 to `Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md` and created `laki/research-drafts/Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md`. The QA and manifest record the recommendations: balance answer positions without altering keyed content, parallelize option length/form/specificity, improve only source-grounded distractors, preserve teacher/student parity, and run a pilot measuring option frequencies, response time, skipped items, short-answer rubric agreement and cautious difficulty/discrimination indicators.
+
+No question, option, answer key or student-copy text was changed. No learner release, `lessons/index.json` change, production-data change, deployment, merge or `main` change. No independent Laki expert review, learner pilot or psychometric validation. Harsini of Harsin only. Publication HOLD remains.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
