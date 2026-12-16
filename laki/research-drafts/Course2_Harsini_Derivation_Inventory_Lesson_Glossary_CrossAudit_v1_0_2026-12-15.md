@@ -26,7 +26,7 @@ One terminology caveat was insufficiently explicit in the learner-facing draft: 
 | `-(a)vān` | Almost unproductive; `gāvān`, `bāqavān` | These examples are secondary Fattah (2000:814) citations as reported by Belelli, not primary Harsini corpus tokens. |
 | `-(i)ssān` | Place/region nouns and season names | Preserve `bīmārissān`, `lakissān`, `lořissān`, `zim(is)sān`, `tāw(is)sān`; do not invent extra internal segmentation in the seasonal forms. |
 | `-dā(n)` | Container/receptacle noun; `āyldā(n)` | Source's general description and the single direct example are separate facts; one example does not establish a productive paradigm. |
-| `-man` | `döwla(t) → döwlaman) | Keep separate from `döwɫaman → döwɫamanī), where `-ī` attaches to a complex base. Do not harmonize the printed forms. |
+| `-man` | `döwla(t) → döwlaman` | Keep separate from `döwɫaman → döwɫamanī`, where `-ī` attaches to a complex base. Do not harmonize the printed forms. |
 | `-sān` | Similarity noun; `ʕarusān` | One example; no general productivity claim. Preserve literal ‘bride-like’ relation in the gloss. |
 | `-wāna`, `-wānik` | Limited accessory/jewellery nouns; `kilkawāna`, `milwānik` | Related to ‘bind/tie’; do not merge with place/container suffixes. |
 | `-ar`, `-ān` | Agent/action nouns from Present verbal stems | Preserve the source's tentative statement that Persian origin of `-ān` is probable, not certain. |
@@ -46,7 +46,7 @@ One terminology caveat was insufficiently explicit in the learner-facing draft: 
 2. **Suffix vs internal linker:** word-final derivational `-a` in forms such as `qwitqwitkara` and `(māɫ)hāɫunīšāndara` is not the internal compound linker `-a-`.
 3. **Lexical prefix vs verbal inflection:** `bī-`, `bā-`, `nā-`, and `hām-` must not be confused with verbal mood/negative prefixes `bi-`, `ma-`, `ni-`, and `na-`. Host and construction determine the analysis.
 4. **Secondary citation vs primary evidence:** `gāvān` and `bāqavān` remain secondary Fattah examples; do not count them as independently verified Harsini corpus tokens.
-5. **Source spelling vs normalization:** retain parenthetical source forms such as `zim(is)sān`, `tāw(is)sān`, `āyldā(n)`, and `döwla(t)); do not regularize them by intuition.
+5. **Source spelling vs normalization:** retain parenthetical source forms such as `zim(is)sān`, `tāw(is)sān`, `āyldā(n)`, and `döwla(t)`; do not regularize them by intuition.
 
 ## 4. Editorial change made
 
