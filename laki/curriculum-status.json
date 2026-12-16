@@ -4844,5 +4844,25 @@
       "V4.11 remains Sorani teacher/research prose; assessment remains draft",
       "No lessons/index.json change, learner release, production data change, deployment, merge or main change"
     ]
+  },
+  "course2HarsiniAssessmentDistractorQualityPilotReadinessQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Assessment_Distractor_Quality_PilotReadiness_QA_v1_0_2026-12-16.md",
+    "status": "pass-qualitative-design-audit; not-ready-for-formal-assessment; teacher-research-only; Harsin-only; publication-hold",
+    "scope": "14 MC items Q1-Q8 and Q13-Q18; short-answer Q9-Q12 reviewed separately",
+    "findings": "Correct-answer position distribution: Q1-Q8 A4/B4/C0/D0; Q13-Q18 A4/B2/C0/D0; total A8/B6/C0/D0. Strong position imbalance: no correct C or D. Q16 and Q18 have longer/more detailed keyed answers, creating answer-length cues. Q15 options lack parallel specificity; Q14/Q17/Q18 contain remote distractors. Q1/Q2 partially overlap; Q6 distractors are from visibly different processes. Q3/Q4/Q5/Q7/Q8 are comparatively stronger conceptual/provenance items. Q9-Q12 are short-answer; rubric clarity and inter-rater agreement need pilot.",
+    "repairs": "Added teacher-only section 11 to the assessment bank documenting findings and pre-pilot recommendations. No prompts, options, keys or student copy changed.",
+    "recommendations": [
+      "Reorder options to remove position pattern and represent C/D while preserving answer content",
+      "Make option length, grammar and specificity parallel, especially Q15/Q16/Q18",
+      "Improve weak distractors only with source-grounded lesson examples",
+      "Maintain teacher/student parity and independently verify key after shuffling",
+      "Pilot option frequencies, difficulty/discrimination cautiously, response times, skipped items and short-answer inter-rater agreement"
+    ],
+    "limits": [
+      "Qualitative design audit only; no learner response dataset or measured difficulty/discrimination",
+      "No independent Laki expert review, learner pilot or psychometric validation",
+      "Harsini of Harsin only; no generalization to all Laki",
+      "No learner release, lessons/index.json change, production data change, deployment, merge or main change"
+    ]
   }
 }
