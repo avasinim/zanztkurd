@@ -70,3 +70,10 @@ The TFS page lists story-text item 6 among possible permission and ability conte
 A separate check of Belelli (2021), §3.13.13, printed pp.191–193, examples (390)–(403), confirms that Harsini has independently documented constructions for obligation/necessity (`bāad/bās`, fixed `me`), possibility (`šāad`; impersonal `bīn`), capability (`tünis(t)-` and the `bīn` construction), volition (`xā-`, `eyt-/e-`, past `xās(t)-`) and letting/permission (`bīlā` / `hīšt-`). Negative capability/possibility examples include (394) “Dolls can’t eat” and (396) “cannot kill this dragon.” These are Belelli's independent Harsini grammar/text examples, **not** Chore Girl responses and not `CG[LakH]` tokens. They establish variety-level modal resources but do not identify which form the Chore Girl consultant used. Dedicated modality inventory QA created; the two CG clitic tokens and learner assessment remain unchanged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 7. Public response-record availability boundary — §311 — 2026-12-16
+
+A dedicated retrieval-boundary audit was added. Mohammadirad (2020) §1.5.2.1 describes the eight-picture-story elicitation method and lists Chore Girl; the Harsini Appendix 3 section identifies August 2017 fieldwork and exposes only two CG[LakH]-tagged examples in the inspected published text: (1007) item 6 and (1017) item 1. The thesis separately says natural data were not compiled for Harsini. Belelli (2021)'s public Harsin corpus is a distinct dataset of seven texts recorded in Jan–Feb 2014, not identified by its repository record as the 2017 elicitation archive. Therefore the complete Chore Girl response is not located in the publicly inspected materials; do not claim it does not exist or infer absence of modal responses. The next valid route is an authorized copy of the original 2017 recording, transcript, notebook or item-level response sheet. No learner assessment or live lesson changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
