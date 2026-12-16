@@ -25,12 +25,12 @@ The first twelve question stems and A–D options were compared programmatically
 Added a teacher-facing section to the assessment bank containing the full Q13–Q18 prompts, all A–D options, the keyed correct answer, and a concise rationale for each. The existing Q13–Q18 answer-key table was retained and renumbered as section 10; it remains a compact key/reference.
 
 The six added teacher prompts were compared against the student copy:
-- Q13 `-man`: B
-- Q14 `-sān`: A
-- Q15 `-(i)ssān`: B
-- Q16 `-dā(n)`: A
-- Q17 `-wāna/-wānik`: A
-- Q18 source classification of the listed agent-noun versus action-noun forms: A
+- Q13 `-man`: C
+- Q14 `-sān`: D
+- Q15 `-(i)ssān`: A
+- Q16 `-dā(n)`: B
+- Q17 `-wāna/-wānik`: C
+- Q18 source classification of the listed agent-noun versus action-noun forms: D
 
 All six prompt texts and A–D option sets now match the student copy. The answer keys and rationales match the existing teacher answer-key table.
 
@@ -61,7 +61,26 @@ No independent Laki expert/teacher review, learner pilot, item-difficulty analys
 
 No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge, or change to `main` was made. PR #144 remains Draft/open/unmerged. Publication HOLD remains.
 
-## 6. Academic source
+
+
+## 7. Follow-up correction — live key and student-copy leakage check (2026-12-16)
+
+A fresh read-back of the current teacher bank and student copy found that the earlier compact key list in this QA record was stale. The live teacher-bank key table is the controlling key and reads:
+
+| Item | Current teacher key |
+|---|---|
+| Q13 | C |
+| Q14 | D |
+| Q15 | A |
+| Q16 | B |
+| Q17 | C |
+| Q18 | D |
+
+The six teacher-bank answer labels and the correct option contents were checked against the student stems/options. The student copy had also inadvertently retained an answer label and rationale after Q15, Q16 and Q18. Those three answer/rationale blocks have now been removed from the student copy; the question stems and A–D options remain unchanged. A read-back check confirms that the student copy contains no inline `وەڵامی ڕاست` or `هۆکار:` answer-key blocks. The teacher bank retains its answer key and rationales.
+
+This supersedes the stale Q13–Q18 key list in §2 above. The previously reported exact option-text parity remains the intended control; the removal was limited to answer disclosure, not question wording or options. No learner pilot or psychometric validation is implied.
+
+## 8. Academic source
 
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. Chapter 4 §§4.1–4.3, pp.213–225. DOI: https://doi.org/10.20378/irb-51703.
 
