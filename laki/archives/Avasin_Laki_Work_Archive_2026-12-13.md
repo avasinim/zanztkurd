@@ -3559,3 +3559,11 @@ Created `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_Modality_In
 Created `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ResponseRecord_Availability_QA_v1_0_2026-12-16.md`. The thesis describes the picture-story elicitation method, lists Chore Girl, and identifies Harsini clitic fieldwork in August 2017; the inspected Harsini Appendix 3 section publishes only two `CG[LakH]` examples, (1007) and (1017), not a full retelling transcript. Mohammadirad explicitly states that natural data were not compiled for Harsini. Belelli's public Harsin corpus record describes a distinct dataset of seven texts recorded in Jan–Feb 2014. The complete Chore Girl response is therefore not located in the publicly inspected materials; its existence in private research files or another archive remains unknown. The next evidence needed is an authorized 2017 recording, transcript, notebook or item-level response sheet. Do not infer that no modal response occurred. Learner release remains HOLD; no assessment or live lesson changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 312. Full Chore Girl storyboard semantic-target crosswalk — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_FullStoryboard_SemanticTarget_Crosswalk_QA_v1_0_2026-12-16.md`. Checked the complete official TFS Working Group (2011) Chore Girl Version 1.0 page, including its 19 numbered story-text items, instructions, goals and notes. Recorded the source-defined target sets: permission (2,3,4,6,7,9,10,13,18); ability (3,4,6,7,9,10,19); obligation (4,7,10); modality/negation (2,4,7,10,19). Kept additional embedded-speech (2,18), embedded yes-no-question (3,18) and contrasting “but” (15) targets separate. Updated the Chore Girl target/token QA, response-record availability QA, independent Harsini modality inventory QA and evidence provenance QA. This is an elicitation-design crosswalk, not a response transcript. Example (1007) remains non-modal evidence for friends' arrival in potentially modal-targeted item 6. Full Harsini response attribution and learner release remain HOLD. No learner assessment, source transcription, live lesson index, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
