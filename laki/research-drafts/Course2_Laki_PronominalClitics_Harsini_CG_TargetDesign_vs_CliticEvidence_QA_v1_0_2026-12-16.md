@@ -63,3 +63,10 @@ No learner assessment wording, original source transcription, gloss, translation
 The TFS page lists story-text item 6 among possible permission and ability contexts. The full item says that the friends come over and ask whether Mary can come out to play. The Harsini example (1007), however, is only `dūs-al=ī hāt-in`, “Her friends came over.” It corresponds to the arrival event in item 6, but it does not include the embedded question/request about Mary's ability or permission. This is a useful distinction: item 6 is a potential modal-elicitation context, while the particular extracted clause is non-modal. Since the thesis excerpt is selected for clitic analysis, its brevity cannot be treated as evidence that the speaker failed to produce, or that Harsini lacks, a modal expression elsewhere in the full retelling.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 6. Independent Harsini modality baseline — §310 — 2026-12-16
+
+A separate check of Belelli (2021), §3.13.13, printed pp.191–193, examples (390)–(403), confirms that Harsini has independently documented constructions for obligation/necessity (`bāad/bās`, fixed `me`), possibility (`šāad`; impersonal `bīn`), capability (`tünis(t)-` and the `bīn` construction), volition (`xā-`, `eyt-/e-`, past `xās(t)-`) and letting/permission (`bīlā` / `hīšt-`). Negative capability/possibility examples include (394) “Dolls can’t eat” and (396) “cannot kill this dragon.” These are Belelli's independent Harsini grammar/text examples, **not** Chore Girl responses and not `CG[LakH]` tokens. They establish variety-level modal resources but do not identify which form the Chore Girl consultant used. Dedicated modality inventory QA created; the two CG clitic tokens and learner assessment remain unchanged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
