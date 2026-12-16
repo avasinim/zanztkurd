@@ -114,3 +114,17 @@ Recommended escalation, not yet performed:
 4. Ask whether the replacement DOI points to a new record containing the files or is only a catalogue-level redirect.
 
 The seven-text Harsini corpus description and file listing remain visible on the legacy public record. No PDF/audio bytes have been retrieved; no local checksum or content verification has been performed. No email has been sent.
+
+## 10. Fresh access-status recheck — 2026-12-15
+
+A fresh web inspection of the official legacy FD-Repo record confirms that the dataset page remains publicly accessible and labels the dataset Open. It still lists the transcription PDF, audio ZIP and corpus overview, including the published MD5 values. The page describes seven Harsini texts recorded in Harsin in 2014. However, following the exact PDF Download link again returns an inaccessible file endpoint in the retrieval service. The replacement DOI `10.48564/unibafd-5ny05-56352` is listed by the University of Bamberg's current language/corpus hub, but its DOI target remains inaccessible in this retrieval session; the hub table labels its Zenodo counterpart TBA. This is not evidence that the files have been retrieved or mirrored elsewhere.
+
+Freshly verified public pages:
+- Legacy record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69
+- University of Bamberg corpus hub: https://extern.fis.uni-bamberg.de/en/entities/researchdata/a32bba66-44ea-4a4b-aaff-92e00d7b32c8/
+- Replacement DOI: https://doi.org/10.48564/unibafd-5ny05-56352
+- Exact PDF endpoint tested: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69/files/laki-harsin_all-texts.pdf?download=1
+
+**Updated conclusion:** metadata and public file listing are confirmed; PDF/audio bytes remain unavailable in this workflow. No local checksum, transcription, WAV, token, locator or acoustic event has been independently verified. Therefore no word-order counts or new word-order generalizations are licensed. The earlier sampling protocol remains valid and should be executed only after obtaining the transcription PDF.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
