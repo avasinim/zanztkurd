@@ -5420,5 +5420,20 @@
       "No student assessment or canonical lesson ID approved"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsStudentTeacherSourceInterpretationParityQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_StudentTeacher_SourceInterpretation_Parity_QA_v1_0_2026-12-16.md",
+    "studentDraft": "laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_StudentDraft_SourceInterpretation_v1_0_2026-12-16.md",
+    "teacherKey": "laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_TeacherKey_SourceInterpretation_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "internal-draft-parity-and-answer-leakage-PASS; independent-linguistic-review-HOLD; not-approved-for-release",
+    "marks": 6,
+    "checks": [
+      "Q1-Q3 student/teacher correspondence PASS",
+      "No teacher-only answers or scoring commentary in student draft",
+      "All three source locators present",
+      "Independent linguistic and speaker review still required"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
