@@ -2714,7 +2714,7 @@ Revised the specified question stems/options identically in teacher and student 
 - **Q14:** Rebuilt all choices as suffix-function + source-example pairs: -man/döwlaman, -(i)ssān/lakissān, -dā(n)/āyldā(n), and -sān/ʕarusān. Correct option remains D.
 - **Q17:** Replaced the remote semantic mismatch with a fourth plausible mapping error made from the two source-listed forms and their attested glosses. The distractors now separately test suffix swapping, gloss swapping, and both together. Correct option remains C.
 
-Updated teacher distractor-analysis rows and the pilot-readiness QA. No answer key position was changed; the target distribution remains A=3, B=3, C=4, D=4. Exact teacher/student parity and compact-key synchronization are to be verified by read-back.
+Updated teacher distractor-analysis rows and the pilot-readiness QA. No answer key position was changed; the target distribution remains A=3, B=3, C=4, D=4. Final read-back verified exact teacher/student parity for all 14 MC items, synchronized teacher inline/compact keys, and answer-position distribution A=3, B=3, C=4, D=4; Q18's correct option is D.
 
 No learner lesson text, canonical lesson IDs, lessons/index.json, production data or main changed. No deployment, merge or learner release. Expert review, learner pilot and psychometric validation remain outstanding; evidence remains Harsini of Harsin only. Publication HOLD remains.
 
