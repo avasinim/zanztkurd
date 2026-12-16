@@ -17,7 +17,7 @@ Reviewed all 68 data rows in §2 of `Harsini_Word_Formation_Glossary_Consolidate
 | Distributive repeated-word constructions | 5 | Preserve printed forms; do not insert `=a` where it is not printed or infer a universal linker. |
 | Copulative compounds | 5 | Preserve semantic coordination, `=ö` where printed, and the source's uncertain gloss for `daspā`. |
 | Determinative compounds | 22 | Preserve dependent/descriptive subtypes, head/qualifier order and source-specific lexical meanings. |
-| **Total** | **68** | **All 66 rows accounted for.** |
+| **Total** | **68** | **All 68 rows accounted for.** |
 
 ## 3. Cross-audit finding and correction
 
