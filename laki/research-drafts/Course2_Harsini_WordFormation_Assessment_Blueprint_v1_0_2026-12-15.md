@@ -24,7 +24,7 @@ A future learner-facing lesson should enable learners to distinguish derivation,
 
 ### WF03 — Relational and material adjectives (2 points)
 **Prompt:** Distinguish the reported adjective-forming patterns -ī, -ī(n) and -in. Give one example of each and explain why they should not be collapsed into one suffix.
-**Expected answer:** -ī forms relational/ethnic adjectives (harsīn → harsīnī); -ī(n) forms material/colour adjectives (ču → čuwī(n), ‘wooden’; zař → zařī, ‘golden’); -in forms adjectives such as bān → bānin ‘upper’ or čirk → čirkin ‘dirty’. The source keeps these forms distinct; their functions and forms are not interchangeable.
+**Expected answer:** -ī forms relational adjectives (harsīn → harsīnī, ‘pertaining to Harsin’; maša(d) → mašey, ‘pertaining to Mashhad’, also used for someone returned from the pilgrimage); the material/colour pattern is printed as -ī(n) and also referred to as a variant of -īn, with both nasal and non-nasal outputs (e.g. taɫā → taɫāʔī ‘golden’, saŋ → sangīn ‘made of stone, heavy’; the source also prints ču → čuwī(n) ‘wooden’); -in forms adjectives from nouns, adjectives or adverbs (e.g. bān → bānin ‘upper’, čirk → čirkin ‘dirty’). Keep the source's labels, functions and example spellings separate; do not infer free allomorphy or one unified productive suffix from the similar forms.
 **Marking:** 1 point for distinctions; 1 for examples and caution.
 
 ### WF04 — Diminutive, affectionate and lexicalized forms (2 points)
