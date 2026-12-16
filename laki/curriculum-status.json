@@ -4610,5 +4610,21 @@
       "Harsini of Harsin only; glossary remains pre-draft index/checklist; V4.11 remains Sorani teacher/research prose",
       "WF01-WF12 assessment coverage gap remains open"
     ]
+  },
+  "course2HarsiniGlossaryMorphemeStructure39EntryConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Glossary_MorphemeStructure_39Entry_Concordance_QA_v1_0_2026-12-15.md",
+    "status": "39-entry-section1-index-concordance-pass; teacher-research-only; Harsin-only; publication-hold",
+    "coverage": {
+      "fiveColumnMorphologyRows": 35,
+      "fiveColumnCopulativeCompoundRows": 4,
+      "total": 39
+    },
+    "editorialChange": "No further §1 content edit required; both tables have consistent five-column widths.",
+    "limits": [
+      "Document-level cross-audit against existing source audits and recorded page-verification notes, not fresh source-page or corpus verification",
+      "No new PDF image inspection, corpus transcript/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
+      "Harsini of Harsin only; glossary remains pre-draft index/checklist; V4.11 remains Sorani teacher/research prose",
+      "WF01-WF12 assessment coverage gap remains open"
+    ]
   }
 }
