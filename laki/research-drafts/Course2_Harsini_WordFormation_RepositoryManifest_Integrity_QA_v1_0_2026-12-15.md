@@ -270,3 +270,9 @@ Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PublicData
 Added the §316 audit. The thesis says the first informant performed all three elicitation task types, whereas the next two speakers completed one task or a random combination. This allocation does not disclose which informant narrated Chore Girl or whether each completed all eight stories. The two CG[LakH] examples have no published speaker/session identifiers. The public Proclitics dataset contains thesis-derived paradigms/examples, not raw Harsini CG media or task metadata. No speaker attribution or complete retelling is inferred; learner release remains HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 12. Belelli corpus / CG identity separation — §317 — 2026-12-16
+
+Added laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_SeparateCorpus_IdentityBoundary_QA_v1_0_2026-12-16.md. Belelli's seven 2014 Harsini natural-speech texts and their WAV/PDF materials have their own speaker/session metadata. No published mapping links those consultants or recordings to Mohammadirad's Chore Girl elicitation examples. Keep these corpora separate; use Belelli only for independent, explicitly attributed Harsini evidence. CG response and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
