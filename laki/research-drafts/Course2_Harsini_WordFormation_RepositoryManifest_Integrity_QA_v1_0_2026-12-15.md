@@ -5,18 +5,18 @@
 
 ## 1. Scope and method
 
-Rechecked the active research branch recursively after the WF07 source-example/answerability correction. Parsed `laki/curriculum-status.json`, filtered Course 2 Harsini word-formation, derivation, reduplication, compounding and assessment QA artifact references, and matched each reference to an actual repository-tree path. Also checked the core lesson, glossary, teacher assessment, student assessment, blueprint and live lesson-index paths.
+Rechecked the active research branch recursively after the WF07, WF08 and WF03–WF04 assessment-answerability updates. Parsed `laki/curriculum-status.json`, filtered Course 2 Harsini word-formation, derivation, reduplication, compounding and assessment QA artifact references, and matched each reference to an actual repository-tree path. Also checked the core lesson, glossary, teacher assessment, student assessment, blueprint and live lesson-index paths.
 
 ## 2. Result
 
 **PASS — repository-path and curriculum-register integrity.**
 
-- Recursive branch tree: **579 entries**, `truncated=false`.
-- Filtered Course 2 Harsini word-formation/derivation/reduplication/compounding/assessment QA references: **22**.
+- Recursive branch tree: **581 entries**, `truncated=false`.
+- Filtered Course 2 Harsini word-formation/derivation/reduplication/compounding/assessment QA references: **26**.
 - Missing artifact paths: **0**.
 - Blank artifact paths: **0**.
 - Core paths checked: **6**; missing paths: **0**.
-- The new `course2HarsiniWF07SourceExampleAnswerabilityQA` entry resolves to `laki/research-drafts/Course2_Harsini_WF07_SourceExample_Answerability_QA_v1_0_2026-12-16.md`.
+- The registered `course2HarsiniWF07SourceExampleAnswerabilityQA`, `course2HarsiniWF08DuredurPrintedBaseSourceImageQA`, and `course2HarsiniWF03WF04AssessmentAnswerabilityQA` entries resolve to their matching QA artifacts.
 
 The core paths present are V4.11 lesson draft, glossary V1.5, teacher assessment bank, student assessment copy, 12-item assessment blueprint, and `lessons/index.json`.
 
@@ -32,8 +32,8 @@ The core paths present are V4.11 lesson draft, glossary V1.5, teacher assessment
 
 ## 4. Verification evidence
 
-- Recursive branch tree: 579 entries; `truncated=false`.
-- Filtered research artifact references: 22; missing references: 0; blank references: 0.
+- Recursive branch tree: 581 entries; `truncated=false`.
+- Filtered research artifact references: 26; missing references: 0; blank references: 0.
 - Core paths checked: 6; missing paths: 0.
 - `lessons/index.json` SHA: `31fbda7326cc32b66b021430cb92ea00e75ae9ec`.
 
