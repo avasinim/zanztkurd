@@ -5668,5 +5668,29 @@
       "no production data, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiPronominalCliticsHarsiniCGResponseRecordAvailabilityQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_ResponseRecord_Availability_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "public-thesis-elicitation-method-confirmed; only-two-CG-LakH-tokens-in-inspected-appendix; Harsini-natural-corpus-not-compiled-in-Mohammadirad; Belelli-seven-text-2014-corpus-distinguished; full-2017-response-not-located-in-inspected-public-materials; existence-elsewhere-unknown; learner-release-HOLD",
+    "source": "Mohammadirad 2020 Chapter 1 §§1.5.1–1.5.2.1 and Appendix 3 §8.3.1.7; Belelli 2021 Harsin corpus repository DOI 10.48564/unibafd-53x0k-zxv69",
+    "findings": [
+      "Chore Girl is one of eight picture-story elicitation tasks described in Mohammadirad 2020",
+      "Harsini clitic fieldwork is identified as August 2017",
+      "Only examples (1007) and (1017) are tagged CG[LakH] in the inspected Harsini Appendix 3 section",
+      "Mohammadirad states natural data were not compiled for Harsini; Harsini evidence mainly comes from published sources or elicited data",
+      "Belelli 2021 public Harsin corpus describes seven texts recorded between 10 January and 27 February 2014, a separate dataset",
+      "The complete 2017 Chore Girl retelling is not located in the publicly inspected materials; existence in private research files or another archive remains unknown",
+      "No conclusion can be drawn about whether the complete retelling contained modal responses"
+    ],
+    "actions": [
+      "created dedicated public response-record availability QA",
+      "updated Chore Girl target-versus-token QA and independent modality inventory QA",
+      "updated evidence provenance QA",
+      "appended archive §311 and manifest section 23",
+      "no learner assessment, source examples, glosses, translations or live lesson text changed",
+      "no production data, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
