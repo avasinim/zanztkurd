@@ -47,3 +47,17 @@ Subsequent research artifacts registered after the earlier 589-entry inventory i
 The canonical `lessons/index.json` remains unchanged (SHA `31fbda7326cc32b66b021430cb92ea00e75ae9ec`). PR #144 remains Draft/open/unmerged; no production data, merge, or deployment was changed.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 6. Follow-up inventory update — 2026-12-16
+
+Additional files created for the pronominal-clitic source-interpretation assessment draft and parity review:
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_StudentDraft_SourceInterpretation_v1_0_2026-12-16.md`
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_TeacherKey_SourceInterpretation_v1_0_2026-12-16.md`
+- `laki/research-drafts/Course2_Laki_PronominalClitics_StudentTeacher_SourceInterpretation_Parity_QA_v1_0_2026-12-16.md`
+
+Recursive branch tree after these additions: **598 entries; truncated=false**. The parity QA is an internal draft consistency check only; it is not an independent linguistic validation or release approval.
+
+Canonical `lessons/index.json` remains unchanged (SHA `31fbda7326cc32b66b021430cb92ea00e75ae9ec`). No production data, merge or deployment was changed; PR #144 remains Draft/open/unmerged.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
