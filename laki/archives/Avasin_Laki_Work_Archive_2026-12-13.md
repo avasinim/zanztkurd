@@ -2360,3 +2360,16 @@ New artifact: `laki/research-drafts/Course2_Harsini_WordFormation_Assessment_Cov
 No new printed-page image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis was performed. Harsini of Harsin only; V4.11 remains Sorani teacher/research prose. No learner publication, canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 243. Harsini glossary and assessment lexical concordance QA — 2026-12-15
+
+Compared glossary V1.5, lesson V4.11, teacher assessment bank and student copy for Q13–Q18. All six tested derivational outcomes align in form, example and intended classification: `-man` (`döwla(t) → döwlaman`), `-sān` (`ʕarus → ʕarusān`), `-(i)ssān` (five place/season forms), `-dā(n)` (`āyl → āyldā(n)`), `-wāna/-wānik` (ring/necklace examples), and agent `-kar/-dar/-xwar` versus action-noun `-gīrān/-banān`.
+
+Found and repaired one formatting defect in the glossary's five-column morphology table: the `-wāna/-wānik` row had only four cells, shifting examples and notes. The repaired row now explicitly separates type, function, examples and scope note. No linguistic content or source forms were changed.
+
+New QA: `laki/research-drafts/Course2_Harsini_Glossary_Assessment_LexicalConcordance_QA_v1_0_2026-12-15.md`; registered in `laki/curriculum-status.json`. Glossary V1.5 was updated in the active feature branch.
+
+Scope remains focused: this is not a full lexical audit of every glossary entry and does not close the WF01–WF12 assessment coverage gap. No new printed-page image, corpus transcription/WAV, independent Harsini speaker/teacher review, learner pilot or psychometric analysis was performed. Harsini of Harsin only; V4.11 remains Sorani teacher/research prose. No learner publication, canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
