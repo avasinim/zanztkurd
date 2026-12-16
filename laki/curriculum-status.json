@@ -4821,13 +4821,14 @@
     "artifact": "laki/research-drafts/Course2_Harsini_Assessment_Q13_Q18_TeacherStudent_Parity_QA_v1_0_2026-12-16.md",
     "status": "pass-bounded-document-parity-after-teacher-bank-completion; teacher-research-only; Harsin-only; publication-hold",
     "source": "Belelli 2021, Chapter 4 §§4.1–4.3, pp.213–225",
-    "findings": "Teacher bank previously contained Q1–Q12 prompts and the Q13–Q18 answer key, but lacked the Q13–Q18 question stems/options that were present in the student copy. Added all six Q13–Q18 teacher prompts, A–D options, correct answers and rationales to the teacher bank; retained and renumbered the existing compact key. Q1–Q12 prompts/options match exactly across both copies (12/12); Q13–Q18 prompts/options now match (6/6). Answer sequence B,A,B,A,A,A aligns with the existing key. Score arithmetic is 8+12+6=26 points across 18 questions.",
+    "findings": "Teacher bank previously contained Q1–Q12 prompts and the Q13–Q18 answer key, but lacked the Q13–Q18 question stems/options that were present in the student copy. Added all six Q13–Q18 teacher prompts, A–D options, correct answers and rationales to the teacher bank; retained and renumbered the existing compact key. Q1–Q12 prompts/options match exactly across both copies (12/12); Q13–Q18 prompts/options now match (6/6). Answer sequence B,A,B,A,A,A aligns with the existing key. Score arithmetic is 8+12+6=26 points across 18 questions. A source-level terminology refinement was applied to Q18 in both teacher and student copies: it now asks how the source classifies the listed forms, rather than calling all five forms derivational suffixes. The source first describes -ar/-ān as forming agent/action nouns from present stems, then lists -kar/-dar/-xwar and -gīrān/-banān as forms that commonly enter further suffixation and/or composition. Q18 now reflects that hierarchy.",
     "coverage": "Q13 -man; Q14 -sān; Q15 -(i)ssān; Q16 -dā(n); Q17 -wāna/-wānik; Q18 agent-noun vs action-noun suffixes. Morphological safeguards and non-productivity cautions retained.",
     "limits": [
       "Document-level parity/key audit only; no fresh page-image or corpus audit",
       "No independent Laki expert/teacher review, learner pilot, item-difficulty analysis, reliability estimate or psychometric validation",
       "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist",
-      "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
+      "No learner release, lessons/index.json change, production-data change, deployment, merge or main change",
+      "The Q18 wording refinement is based on the source's exact §4.1 presentation (printed p.217), distinguishing the derivational process from the resulting forms that enter compounds."
     ]
   }
 }
