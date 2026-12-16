@@ -2698,7 +2698,7 @@ Revised the option wording for Q15, Q16 and Q18 in both teacher and student asse
 - **Q16 (-dā(n)):** Choices now use parallel function/example statements. Correct option B identifies container nouns and āyl → āyldā(n). The caution that one cited example does not establish general productivity remains in the rationale, not uniquely inside the correct option.
 - **Q18 (agent/action noun forms):** All choices now classify the two groups in parallel. Correct option is C: -kar/-dar/-xwar are associated with agent nouns and -gīrān/-banān with action nouns. The distractors test reversal or substitution of other derivational functions; the item does not claim that all five forms are equivalent productive suffixes.
 
-Updated teacher answer key, Q13–Q18 compact key (Q18=C), teacher distractor-analysis rows, and pilot-readiness QA. Answer-position distribution remains A=3, B=3, C=4, D=4. Exact teacher/student parity must be read-back verified after this revision.
+Updated teacher answer key, Q13–Q18 compact key (Q18=D), teacher distractor-analysis rows, and pilot-readiness QA. Answer-position distribution remains A=3, B=3, C=4, D=4. After the final Q18 option swap, exact teacher/student parity was read-back verified; correct position distribution remains A=3, B=3, C=4, D=4.
 
 No lesson or learner catalog entry changed. lessons/index.json, production data and main remain untouched. No deployment, merge or learner release. Independent Laki expert review, pilot and psychometric analysis remain outstanding; evidence remains Harsini of Harsin only. Publication HOLD remains.
 
