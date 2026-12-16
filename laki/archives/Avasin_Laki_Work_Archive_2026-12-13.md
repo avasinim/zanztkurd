@@ -2390,3 +2390,18 @@ New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_Lesson_TableStru
 Scope limitation: not a fresh line-by-line audit of all 66 lexical rows, all compounding/reduplication analyses or printed source pages. No new corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No learner publication, canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 245. Glossary 66-lexeme source-boundary cross-audit — 2026-12-15
+
+Reviewed all 66 data rows in §2 of glossary V1.5 against the existing Chapter 4 source audit, derivation productivity/segmentation audit and reduplication/compounding boundary audit. Coverage accounting: 15 derivational suffix examples, 9 prefix-derived forms, 10 lexical reduplication/sound-symbolic forms, 5 distributive repeated-word constructions, 5 copulative compounds and 22 determinative compounds. The separate 27-row §2.1 additional-example table is outside this count.
+
+Found and corrected a cross-audit wording inconsistency: boundary audit §4.1 had listed `māŋašöw` and `pīražin` as confirmed internal `-a-` examples, while its §3.3/§3.4 and the glossary correctly state that Belelli does not separately segment `-a-` in either. §4.1 now describes the linker generally and explicitly excludes those two forms as confirmed segmentations. No glossary lexical row or printed form was changed.
+
+High-risk distinctions rechecked include `tawānāy`, `mašey`, `-ī(n)/-īn` vs `-in`, `bīvažin`, `düredür`, uncertain `kišmiš (?)`, `qwitöqāt`/`=ö`, distributive repeated-word forms, `daspā (?)`, `kaɫašer`, `dasabirā`, `zuwān gwij(i)ra`, kinship compounds with Past-stem `zā-`, and layered forms `qwitqwitkara`, `(māɫ)hāɫunīšāndara`, `dasgīrānī`, `nāmzadī`.
+
+New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_66Lexeme_SourceBoundary_CrossAudit_QA_v1_0_2026-12-15.md`; registered in `laki/curriculum-status.json`.
+
+Limitations: the separate 27-row §2.1 table is not included; no new printed-page image inspection (PDF retrieval endpoint inaccessible), corpus transcript/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis was performed. Harsini of Harsin only. Glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
