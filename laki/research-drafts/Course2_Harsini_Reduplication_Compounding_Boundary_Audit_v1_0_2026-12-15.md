@@ -70,15 +70,45 @@ One member qualifies/describes the other. The source records both qualifier–he
 
 The source does not license a single fixed order for all determinative compounds. Do not infer universal head-final or head-initial syntax from this inventory.
 
-## 4. Three different linking/coordination forms
+
+## 3.3 Direct page-level refinement: determinative compounds (pp.222–225)
+
+The formal hierarchy must be stated precisely. The introductory paragraph of §4.3 says compounds can ideally be divided into **copulative** and **descriptive** compounds. The formal subsections are §4.3.1 **Copulative compounds** and §4.3.2 **Determinative compounds**; determinative compounds are then divided into **dependent** and **descriptive** types. These labels operate at different levels and should not be flattened into a two-item list of “copulative vs determinative” without noting the author's introductory wording.
+
+**Dependent determinative compounds** express a case relation, usually genitival, between a qualified semantic head (noun, adjective or verbal stem) and a qualifier (noun, adjective or adverb). The qualifier can precede or follow the head; the elements are hardly ever joined by a vocalic linker such as -a- or -ā-. Examples:
+- qualifier + head: `šübirā` ‘brother-in-law (husband’s brother)’, `birāžin` ‘sister-in-law’, `bowažin` ‘stepmother’;
+- head + qualifier: `kwiř pādišā` ‘prince’, `kaf köwš` ‘sole (of shoe)’, `pišt čam` ‘eyelid’, `žīr baqaɫ` ‘armpit’;
+- verbal-origin second members: `šīrxwar`, `fātakar`, `xanabanān`, `ziɫatirik`. These remain compound lexemes, not automatically complex verbs or simple suffixation.
+- kinship formations with second member `zā-`: this is the **Past stem** ‘give birth’, not a productive suffix. Some first members carry `-r`, described as an old oblique marker on relationship terms: `hāɫuzā`, `birārzā`, `ditarzā`, `kwiřarzā`. `āmu` in `āmuzā` is a borrowed form; the usual Harsini word for ‘paternal uncle’ is `mamu`. Do not replace `mīmī` with an unattested base `mīm` in `mīmzā`.
+- compounds with `gā(h)` ‘place’ and `xāna` ‘house’ as heads are treated here as compounds, although often analyzed elsewhere as derivational suffixes: `tafrīgā(h)`, `mirdašurxāna`.
+
+Dependent compounds can take further derivational affixes, so a word may have both compound-internal structure and later derivational morphology.
+
+**Descriptive determinative compounds** have a head noun accompanied by an appositional noun or qualifying adjective. They may or may not contain the internal compound linker `-a-`; qualifier/head order varies:
+- qualifier + head: `dasabirā` ‘half-brother, best friend’, `māŋašöw` ‘moonlight night’, `kaɫašer` ‘rooster’;
+- noun + adjective: `dā kaɫiŋ` ‘grandmother’, `bowa kaɫiŋ` ‘grandfather’;
+- head + qualifier: `kalāsyāw`, `bīvažin`, `pīramard`, `pīražin`, `kamdas`, `xwiš(h)āɫ`, `badbaxt`, `řīčarmī`, `lampiř`.
+- `zuwān gwij(i)ra` ‘uvula’ has a final `-a) analyzed only “apparently” as a suffix. Preserve that qualification.
+
+**Do not collapse these boundary cases:**
+1. Compound-internal `-a-) links some descriptive compounds; it is rare in dependent compounds.
+2. Open-compound marker `=a) (§3.1.5.2) links a head noun to its modifier in an NP construction (e.g. `dit=a büčk-aɫ-a)); its triggering conditions are not fully clear. It is not the same as the internal lexical linker.
+3. Demonstrative particle `=a) (§3.1.6.2) is formally homophonous but has a different function.
+4. Distributive repeated-word `=a) (§4.2) is usually interpretable as a directional particle in repeated expressions such as `māɫa māɫ) and `yaka yak); do not automatically identify it with the NP compound marker.
+5. Coordination clitic `=ö) means ‘and’ and may join copulative compound members; in some cases the form with `=ö) alternates freely with simple juxtaposition (e.g. `damřü ~ damöřü)).
+6. The element `bar) ‘in front of/towards’ in `(gwiɫ) baraftāw) ‘sunflower’ is a prepositional-origin element inside a small number of compounds, not the general compound linker.
+
+Belelli's source explicitly states that no verbal-origin members are attested among the copulative compounds in the available material. This restriction applies to that subclass; verbal-origin elements do occur in dependent determinative compounds.
+
+## 4. Linking, coordination and homonymous clitics
 
 Keep these apart in transcription, segmentation and teaching:
 
 1. **Internal `-a-`**: a linking vowel in certain compound lexemes, e.g. `māŋašöw`, `pīražin`.
-2. **Clitic `=a`**: occurs in open nominal/distributive constructions; it is not the same morpheme as the compound-internal linker.
-3. **Clitic `=ö`**: coordination ‘and’ in lists/coordination; it is not a compound linker.
+2. **Open-compound marker `=a`** (§3.1.5.2): links a head noun to a modifier in an NP; the triggering conditions remain unclear. Keep separate from the distributive repeated-word `=a` (§4.2), usually interpreted as directional, and the demonstrative particle `=a` (§3.1.6.2).
+3. **Clitic `=ö`**: coordination ‘and’; it can join copulative-compound members and may alternate with juxtaposition. It is not the internal `-a-` linker.
 
-The source contrasts compounds containing `-a-` with open constructions using `=a`. Do not normalize these forms into one generic “a” element.
+The source contrasts internal lexical `-a-` with the open-NP compound marker `=a`; it also documents formally homonymous demonstrative and directional uses of `=a`. Do not normalize these into one generic “a” element.
 
 ## 5. Compounds vs complex verbs
 
