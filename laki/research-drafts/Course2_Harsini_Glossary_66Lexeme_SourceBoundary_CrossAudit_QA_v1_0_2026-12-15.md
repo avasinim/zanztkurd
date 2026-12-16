@@ -5,7 +5,7 @@
 
 ## 1. Scope and method
 
-Reviewed all 68 data rows in §2 of `Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md` against the existing Chapter 4 source audit, derivation productivity/segmentation audit, and reduplication/compounding boundary audit. This is a document-to-document evidence-boundary check, not a new independent reading of printed page images. The separate 27-row §2.1 additional-example table is outside this 68-row count.
+Reviewed all 68 data rows in the second lexical table of §2 of `Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md` against the existing Chapter 4 source audit, derivation productivity/segmentation audit, and reduplication/compounding boundary audit. This is a document-to-document evidence-boundary check, not a new independent reading of printed page images. The separate 15-row diminutive table earlier in §2 and the 27-row §2.1 additional-example table are both outside this 68-row count.
 
 ## 2. Coverage accounting
 
@@ -21,7 +21,7 @@ Reviewed all 68 data rows in §2 of `Harsini_Word_Formation_Glossary_Consolidate
 
 ## 3. Cross-audit finding and correction
 
-A structural defect and a counting error were found in this audit pass. The 68-row lexical block beginning `dözī` lacked its own Markdown header and separator; a five-column header and separator have now been inserted. The first 15-row diminutive table remains a separate table. The prior 66-row count also omitted two derivational suffix examples (`bānin`, `čirkin`), so the suffix category is corrected from 15 to 17. The source-boundary wording correction below remains in force. In §4.1, the audit had listed `māŋašöw` and `pīražin` as examples of internal `-a-`, while §3.3.2 and §3.4, the glossary and the full cross-artifact QA correctly state that Belelli does not separately segment an internal `-a-` in either form.
+A structural defect and a counting error were found in this audit pass. The 68-row lexical block beginning `dözī` lacked its own Markdown header and separator; a five-column header and separator have now been inserted. The separate 15-row diminutive table remains a distinct table earlier in §2. The prior 66-row count omitted two `-in` derivational suffix examples (`bānin`, `čirkin`), so the suffix category is corrected from 15 to 17. The corrected category counts sum to 68. The source-boundary wording correction below remains in force. In §4.1, the audit had listed `māŋašöw` and `pīražin` as examples of internal `-a-`, while §3.3.2 and §3.4, the glossary and the full cross-artifact QA correctly state that Belelli does not separately segment an internal `-a-` in either form.
 
 Corrected `Course2_Harsini_Reduplication_Compounding_Boundary_Audit_v1_0_2026-12-15.md` §4.1: internal `-a-` is described generally, and `māŋašöw`/`pīražin` are explicitly excluded as confirmed segmentations. Their printed forms remain unchanged. This removes the contradiction without inventing a morpheme boundary.
 
