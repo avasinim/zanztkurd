@@ -115,3 +115,5 @@ These may contribute additional **inchoative** aspectual meaning (the beginning 
 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §3.13.12, pp. 189–190. DOI: 10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. Cited secondarily in Belelli (2021: 190), p. 505, for examples (385) and (386). Full bibliographic details should be taken from Belelli's bibliography.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
