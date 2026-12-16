@@ -3063,3 +3063,23 @@ The student copy also inadvertently exposed the answer and rationale for Q15, Q1
 - No canonical lesson ID, live `lessons/index.json` entry, production-data change, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 283. Course 2 full 18-item assessment copy parity and scoring QA — 2026-12-16
+
+Created `laki/research-drafts/Course2_Harsini_Assessment_FullCopy_Parity_QA_v1_0_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniAssessmentFullCopyParityQA`.
+
+### Results
+
+- Compared all fourteen multiple-choice items (Q1–Q8 and Q13–Q18): all four A–D options in each item match between student copy and teacher bank.
+- Compared Q9–Q12: all four short-answer prompts match exactly.
+- Teacher-only answer labels, rationales, item-specific three-point rubrics and marker guidance remain in the teacher bank, not the student copy.
+- Full-text search of the student copy returned zero occurrences of `وەڵامی ڕاست`, `هۆکار:` and `وەڵامی چاوەڕوانکراو`. The Q15, Q16 and Q18 answer disclosure repair remains effective.
+- Score arithmetic is consistent: Q1–Q8 = 8; Q9–Q12 = 12; Q13–Q18 = 6; total = 26.
+
+No assessment copy text needed changing in this audit. This is a document-level parity and arithmetic PASS only. It does not establish item validity, learner comprehension, expert approval, reliability, psychometric validity or formal assessment readiness. Evidence remains Harsini of Harsin only.
+
+No learner lesson, canonical lesson ID, `lessons/index.json`, production data, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
