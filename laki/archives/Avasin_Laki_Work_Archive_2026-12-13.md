@@ -2334,3 +2334,14 @@ Updated:
 No lesson or glossary edit was required. Evidence remains Harsini of Harsin only. No new source-page image inspection, corpus transcription retrieval, WAV listening, independent speaker/expert review, learner pilot or psychometric validation was performed in this pass. V4.11 remains Sorani teacher/research prose, not learner-facing Laki text. No canonical lesson ID, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 241. Word-formation repository and manifest integrity QA — 2026-12-15
+
+Recursive active-branch tree check returned 554 entries (`truncated=false`). Parsed `laki/curriculum-status.json` and matched all 12 relevant Course 2 word-formation/derivation/reduplication/compounding manifest artifact references to repository paths: 12/12 present, zero missing or blank references. Six core paths were also confirmed present: V4.11 lesson draft, glossary V1.5, teacher assessment bank, student assessment copy, 12-item assessment blueprint and `lessons/index.json`.
+
+New artifact: `laki/research-drafts/Course2_Harsini_WordFormation_RepositoryManifest_Integrity_QA_v1_0_2026-12-15.md` — created. Manifest entry registered in `laki/curriculum-status.json`.
+
+Scope limitation: this is path/manifest integrity, not a fresh line-by-line linguistic re-review or a certification of every example, gloss, source locator, answer key or scoring item. V4.11 remains Sorani teacher/research prose, not learner-facing Laki text. Harsini of Harsin only. No learner lesson registration, `lessons/index.json` change, production-data change, deployment, merge or `main` change. PR #144 remains Draft/open/unmerged; publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
