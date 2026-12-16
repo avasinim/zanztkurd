@@ -132,3 +132,5 @@ The material should be split across lessons only after the historical numbering 
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. §§2.2–2.3, 3.3.2, 3.4, 3.13.2.2, 3.13.14. DOI: 10.20378/irb-51703.
 - Rasekh-Mahand, Mohammad. 2024. “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features.” In *The Oxford Handbook of Kurdish Linguistics*. DOI: 10.1515/9783111168852-007.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
