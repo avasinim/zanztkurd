@@ -4701,5 +4701,32 @@
       "WF01-WF12 assessment coverage gap remains open",
       "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
     ]
+  },
+  "course2HarsiniAdditionalSuffixesP217SourceLessonGlossaryConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Section4_1_AdditionalSuffixes_p217_SourceLesson_Glossary_Concordance_QA_v1_0_2026-12-16.md",
+    "status": "pass-bounded-p217-source-text-v4.11-glossary-concordance; teacher-research-only; Harsin-only; publication-hold",
+    "source": "Belelli 2021, Chapter 4 §4.1, printed p.217; accessible full-text rendering; no fresh page-image inspection",
+    "coverage": {
+      "additionalSuffixes": [
+        "-ānī",
+        "-(y)atī",
+        "-āna",
+        "-akī"
+      ],
+      "occasionalBorrowedSuffixes": [
+        "-ā",
+        "-īya",
+        "-an"
+      ]
+    },
+    "findings": "V4.11 and glossary V1.5 preserve all four additional suffix entries, their examples and output-category distinctions. The following occasional-borrowing paragraph is represented separately; its unproductivity statement is not generalized to all preceding suffixes. No lesson or glossary content change was needed.",
+    "correction": "Malformed inline-code delimiters in the existing low-frequency-suffix QA were repaired; presentation-only correction.",
+    "limits": [
+      "Accessible full-text rendering used; no fresh printed PDF page-image inspection",
+      "No new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
+      "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist",
+      "WF01-WF12 assessment coverage gap remains open",
+      "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
+    ]
   }
 }
