@@ -82,7 +82,7 @@ Each answer receives 0, 1 or 2 marks. Award 2 only when both the contrast and th
 ## Source locators
 
 1. Crystal, David. 2008. *A Dictionary of Linguistics and Phonetics*. 6th ed., p.80.
-2. Mohammadirad, Masoud. 2020. *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*. Chapter 1, p.29 and n.21 (functional gloss labels); Figure 17, p.162, and Figure 24, p.184 (conflicting Harsini A-past classifications); Appendix 3 §8.3.1.6.2, p.378, example (972), and §8.3.1.6.5, pp.383–384, examples (1003)–(1006). https://masoudmohammadirad.github.io/Mohammadirad_PHD_thesis.pdf
+2. Mohammadirad, Masoud. 2020. *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*. Chapter 1, p.29 and n.21 (functional gloss labels); Figure 17, p.162 (apparent map inconsistency), Figure 24, p.184, Appendix 3 §8.3.1.6.2, p.378, example (972), §8.3.1.6.5, pp.383–384, examples (1003)–(1006), §8.3.1.7.2, p.384, and §8.3.1.7.5, p.387, examples (1022)–(1023). https://masoudmohammadirad.github.io/Mohammadirad_PHD_thesis.pdf
 3. Belelli, Sara. 2021. *The Laki variety of Harsin: Grammar, texts, lexicon*. Chapter 3 §3.3.2, pp.96–100, especially pp.97–98, example (107). https://doi.org/10.20378/irb-51703
 4. Rasekh-Mahand, Mohammad. 2024. “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features.” In *Gorani in its Historical and Linguistic Context*, pp.231–248, especially pp.242–243, example (30). https://doi.org/10.1515/9783111168852-007
 
