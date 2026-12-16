@@ -25,11 +25,13 @@ After the learner-facing version has been independently written and reviewed in 
 ## 3. Lesson structure — teacher-facing
 
 ### Part A. Basic terminology
-**Purpose:** establish a careful vocabulary for language, variety, locality, corpus, transcription and orthography.
+**Purpose:** establish a careful vocabulary for variety, dialect-related variation, register, locality, corpus, sample representativeness, transcription and orthography.
 
-**Current evidence:** the Research Log v0.3 proposes this part but does not identify a specific general-linguistics textbook or exact page locator.
+**Source now identified:** Grieve et al. (2025), §2, provides a full-text, open-access sociolinguistic framework. It treats variety as a neutral umbrella term; distinguishes dialect-related variation by users' social background from register-related variation by communicative context; recognizes time as a further dimension; and defines a corpus as a sample of texts from a larger population. It also cautions that boundaries need not be sharp and that corpus generalization depends on sample quality, size and accurate identification of internal sub-varieties.
 
-**Required before teaching:** select and verify an authoritative introductory linguistics source; record exact chapter/pages; draft terminology in Laki; obtain independent language/editorial review. Do not invent a language/dialect definition or present a contested classification as settled.
+**Language/dialect caution:** Penny (2000), Chapter 2, pp.9–36, is added as a supplementary scholarly discussion. Only the publisher's chapter summary was inspected; do not teach detailed claims from that chapter until the full text is accessed. Do not present “language” and “dialect” as a simple binary or decide Laki's status within this introductory module.
+
+**Still required before learner teaching:** verify the Laki terminology in actual Laki usage, draft the definitions in Laki, and obtain independent language/editorial review. The sources establish a methodological framework; they do not classify Laki varieties.
 
 ### Part B. Harsini and Harsin as a named research scope
 **Verified source identity:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Bamberg Studies in Kurdish Linguistics 2, University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703.
@@ -56,9 +58,13 @@ Teach the difference between:
 - translation and interpretation;
 - Avasin educational spelling proposal.
 
-The available Research Log records that the Harsini corpus metadata describes seven texts recorded in Harsin between 10 January and 27 February 2014. It lists the transcription PDF, audio ZIP and corpus overview. The files were not successfully downloaded or independently checksum-verified in the documented audit. Thus this metadata is not evidence that any particular word or token has been audio-verified.
+The official Bamberg dataset record describes seven Harsini texts recorded in Harsin between 10 January and 27 February 2014. It lists a transcription PDF, an audio ZIP and a corpus-overview PDF, with published MD5 values. The files have not been downloaded and checksum-verified in this workstream. A corpus is a sample from a defined population, not the entire variety; seven texts alone do not establish representativeness across all Harsini speakers, ages, genres or settings.
 
-**Required practice:** do not label a token “audio-verified” unless the exact audio file and timestamp have been checked. Keep genre/performance limitations visible; traditional narratives and recitations are not a substitute for spontaneous conversation.
+The separate Kuhdasht article's abstract reports field recordings from speakers aged 30–70 on average, plus one author's native-speaker intuition and written sources, with IPA transcription. Its full text was not accessible in the current audit. This is a separate regional research design, not an extension of the Harsini dataset.
+
+The published Fampolitic interview is a written text sample, not a recording. Its interviewee's reported birthplace and upbringing do not by themselves determine the dialect identity of every feature in the text.
+
+**Required practice:** do not label a token “audio-verified” unless the exact audio file and timestamp have been checked. Do not infer pronunciation from spelling alone, and do not treat a small or narrowly sampled corpus as representative without an explicit sampling argument.
 
 ## 4. Guided activity — source provenance card
 
@@ -90,9 +96,10 @@ The eventual quiz may assess:
 
 ## 6. Required completion work
 
-- [ ] Select a reliable general-linguistics source for language/variety terminology; verify exact pages.
+- [x] Identify a full-text scholarly source for variety, dialect/register dimensions, corpus and representativeness (Grieve et al. 2025, §2).
+- [x] Identify a supplementary scholarly discussion of the language/dialect distinction (Penny 2000, Chapter 2; publisher summary only).
 - [ ] Re-open Belelli (2021) Part I and record the precise subsection and page range relevant to Harsini and research method.
-- [ ] Inspect Geravand et al. (2021) directly and record the exact scope, locality, methodology and page locators to be taught.
+- [ ] Inspect Geravand et al. (2021) full text and record the exact sections/pages to be taught; the current evidence is abstract-level only.
 - [ ] Draft the complete lesson in Laki, not Sorani, using reviewed terminology.
 - [ ] Keep Harsini and Kuhdasht examples in separate labelled panels.
 - [ ] Create one source-provenance exercise with fully verified source material.
@@ -103,13 +110,21 @@ The eventual quiz may assess:
 
 ## 7. Bibliography — current verified references
 
+Grieve, Jack, Sara Bartl, Matteo Fuoli, Jason Grafmiller, Weihang Huang, Alejandro Jawerbaum, Akira Murakami, Marcus Perlman, Dana Roemling, & Bodo Winter. (2025). “The sociolinguistic foundations of language modeling.” *Frontiers in Artificial Intelligence, 7*, 1472411. DOI: https://doi.org/10.3389/frai.2024.1472411. See §2, “Defining varieties of language” (full text inspected).
+
+Penny, Ralph. (2000). “Dialect, language, variety: definitions and relationships.” In *Variation and Change in Spanish*, Chapter 2, pp. 9–36. Cambridge University Press. DOI: https://doi.org/10.1017/CBO9781139164566.003. **Locator status:** publisher summary inspected; full chapter not inspected.
+
 Belelli, Sara. (2021). *The Laki Variety of Harsin: Grammar, Texts, Lexicon.* Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703.  
-**Locator status:** Part I is identified in the Research Log as beginning on p.1; the exact subsection/page span for this lesson still requires direct verification.
+**Locator status:** institutional record and abstract confirm the Harsini/Harsin scope; exact Part I subsection/page span for this lesson still requires direct verification.
 
 Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami, & Omid Varzandeh. (2021). “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics, 5*(2), 295–314. DOI: https://doi.org/10.22099/jill.2021.39390.1229.  
-**Locator status:** article page range is known; exact sections/pages for any example used in the lesson must be recorded before teaching it.
+**Locator status:** abstract inspected; full text and exact sections/pages for any taught result remain unverified.
 
-**General-linguistics terminology source:** not selected yet. Do not fabricate a bibliographic entry or page number.
+Belelli, Sara. (2021). *The Laki Variety of Harsin: Corpus and Sound Files.* Bamberg: Otto-Friedrich-Universität Bamberg. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.  
+**Locator status:** official dataset metadata inspected; seven Harsini texts and listed file metadata confirmed; no file bytes or audio tokens independently checked.
+
+Fampolitic. (2026). “لەکی پەل گەورا ئەژ زوان کوردی.” Interview with Dr. Behrouz Eftekharnia. 18 July 2026. https://www.fampolitic.com/home/detail/2140.  
+**Locator status:** published written text only; not audio-verified.
 
 ## 8. Publication and sequence status
 
