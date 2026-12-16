@@ -9,17 +9,18 @@
 
 Reviewed all 14 multiple-choice items (Q1–Q8 and Q13–Q18) for distractor plausibility, conceptual proximity, option parallelism, cueing by length/detail, and correct-answer position. Reviewed Q9–Q12 separately as short-answer items, for which distractor analysis does not apply. This is a qualitative, document-level design audit; no student response dataset was available.
 
-Option order and answer labels were updated in both teacher and student copies; option wording and keyed linguistic content were not changed. The teacher key and distractor-label mapping were revised to match.
+Option order was first rebalanced in both copies. In this follow-up, the wording of Q15, Q16 and Q18 options was revised in parallel in both copies using suffix functions and examples already documented in the source. The keyed classifications remain source-aligned; the Q18 correct position changed from D to C. The teacher key, compact key and distractor-label analysis were updated.
 
 ## 2. Correct-answer position audit
 
 | Item set | A | B | C | D | Total |
 |---|---:|---:|---:|---:|---:|
 | Q1–Q8 (before repair) | 4 | 4 | 0 | 0 | 8 |
-| Q13–Q18 (before repair) | 4 | 2 | 0 | 0 | 6 |
-| All 14 (after repair) | 3 | 3 | 4 | 4 | 14 |
+| Q13–Q18 (before position repair) | 4 | 2 | 0 | 0 | 6 |
+| All 14 (after position repair; before Q18 wording refinement) | 3 | 3 | 4 | 4 | 14 |
+| All 14 (current key) | 3 | 3 | 4 | 4 | 14 |
 
-**Finding and repair:** The original key had no correct C or D positions. Options were reordered in both copies without changing any option wording or keyed linguistic content. The new distribution is A=3, B=3, C=4, D=4. The teacher answer key, Q13–Q18 compact key, and distractor-label mapping were updated. The student copy exposes no answer key. Read-back confirmed exact A–D option-text parity for all 14 items and that each teacher answer label points to the intended option.
+**Finding and repair:** The original key had no correct C or D positions. Options were reordered in both copies without changing any option wording or keyed linguistic content. The current distribution remains A=3, B=3, C=4, D=4. The teacher answer key, Q13–Q18 compact key, and distractor-label mapping were updated after Q18's correct option moved to C. The student copy exposes no answer key. Read-back confirmed exact A–D option-text parity for all 14 items and that each teacher answer label points to the intended option.
 
 ## 3. Item-level distractor review
 
@@ -38,10 +39,10 @@ Option order and answer labels were updated in both teacher and student copies; 
 |---|---|---|
 | Q13 | A, C and D correspond to other suffix functions tested nearby; conceptual cross-confusion is useful. | Retain concept; avoid generalizing productivity from the single cited example. |
 | Q14 | A/B distinction against Q13 is meaningful; C/D are broad and remote. | Consider closer, source-grounded alternatives only if the lesson teaches them. |
-| Q15 | B is much more specific than the other options; distractors are not fully parallel in semantic category. | Make option wording and level of specificity more parallel. |
-| Q16 | A is substantially longer and contains the unique caveat about one example not proving productivity. | Remove this test-wise cue: place the evidence-limit instruction in the stem/general directions, and make all four options similar in length and structure. |
+| Q15 | Revised options now use parallel “function + source example” structure; distractors draw on `-man`, `-sān` and `-dā(n)` functions from the same derivation discussion. | Retain provisionally; confirm that learners distinguish the suffix functions rather than relying on example recognition. |
+| Q16 | Revised options now have similar length and parallel function/example structure; the correct `-dā(n)` option no longer uniquely carries a long caveat. | Retain provisionally; preserve the evidence limit in the teacher rationale and assess it in short-answer discussion, not as a keyed-option length cue. |
 | Q17 | B swaps the suffix forms; C swaps the glosses; both are useful. D is an obviously distant semantic mismatch. | Keep the swap-based distractors; replace D only with a source-grounded, plausible confusion. |
-| Q18 | A is longer and more nuanced; B–D are conspicuously remote categories. | Make options parallel and use only source-supported distinctions; preserve the distinction between source classification of listed forms and claiming five equivalent productive suffixes. |
+| Q18 | All four options now use parallel two-group classifications. Distractors test reversal of agent/action categories or substitution of other derivational functions. Correct key is C. | Retain provisionally; preserve the distinction between the source's classification of listed forms and claiming five equivalent productive suffixes. |
 
 ## 4. Short-answer items Q9–Q12
 
@@ -56,8 +57,8 @@ The existing analytic rubric should be checked for inter-rater agreement during 
 ## 5. Recommended pre-pilot repairs
 
 1. Answer positions have been rebalanced (A=3, B=3, C=4, D=4); retain this balanced order and recheck the key if options are edited.
-2. Make options more parallel in length, grammatical form, and specificity, especially Q15, Q16 and Q18.
-3. Improve only clearly weak distractors (notably Q14, Q17 and Q18) using examples and categories already taught and supported by the source.
+2. Q15, Q16 and Q18 option-parallelism repairs have been completed; retain the revised forms for expert review.
+3. Reassess remaining weaker distractors in Q14 and Q17 using only examples and categories already taught and supported by the source.
 4. Keep each distractor tied to a diagnosable misconception; avoid invented forms, unsupported productivity claims, or options that depend on obscure details not taught.
 5. Preserve teacher/student exact parity and independently verify the answer key after option reordering.
 
@@ -74,9 +75,9 @@ Distractors that are never selected, attract high-performing learners disproport
 
 ## 7. Decision and limits
 
-**PASS — qualitative design audit and answer-position repair completed; NOT READY for formal learner assessment.** Q16 and Q18 contain answer-length/detail cues; several distractors in Q1, Q2, Q6, Q14, Q17 and Q18 may be too remote. These are design risks, not measured difficulty findings.
+**PASS — qualitative design audit, answer-position balancing and Q15/Q16/Q18 parallelism repair completed; NOT READY for formal learner assessment.** Remaining design risks include potentially remote distractors in Q1, Q2, Q6, Q14 and Q17. These are qualitative concerns, not measured difficulty findings.
 
-No question stems, option wording, keyed linguistic content, lesson IDs, or `lessons/index.json` entries were changed. Option order and answer labels changed identically in teacher and student copies. No learner release, production-data change, deployment, merge or `main` change. No independent Laki expert review, learner pilot or psychometric validation. The evidence remains Harsini of Harsin only.
+Q15, Q16 and Q18 option wording was revised identically in teacher and student copies; keyed linguistic content was preserved. Q18's correct answer is now C and the teacher key was updated. No question stem, lesson ID, or `lessons/index.json` entry changed. No learner release, production-data change, deployment, merge or `main` change. No independent Laki expert review, learner pilot or psychometric validation. The evidence remains Harsini of Harsin only.
 
 ## 8. Academic source
 
