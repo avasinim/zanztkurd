@@ -1909,3 +1909,13 @@ Revised the existing draft `laki/research-drafts/Bamberg_Harsini_Corpus_Access_R
 The draft is registered in `laki/curriculum-status.json` as `harsiniCorpusAccessRequestDraft`, with status `revised-email-draft; not-sent`. The user must review it and replace `[Your name]` before sending. No email was sent and no external contact was initiated. No learner lesson, quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 216. Noun-phrase internal structure cross-audit — 2026-12-15
+
+Created `laki/research-drafts/Course2_Harsini_NounPhrase_InternalStructure_CrossAudit_v1_0_2026-12-15.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniNounPhraseInternalStructureCrossAudit`. The cross-audit consolidates Belelli (2021) Chapter 3, §§3.1–3.8 and §3.14.2.2 (printed pp.71–125 and 199–202), cross-checking existing noun morphology, adjectives, demonstratives, interrogatives, indefinites, numerals/classifiers and relative-clause audits.
+
+Main result: the book does not present a single rigid, exhaustive NP template. The evidence supports a cautious functional map of left-edge determiners, nominal head, post-head modifiers, number/definiteness morphology, phrase-edge clitics and relative-clause extension. Modifier linking is not one uniform ezafe rule: simple juxtaposition, ezafe `=i`, open-compound marker `=a`, and the separately described linking vowel construction must remain distinct. Demonstrative `=a`, compound `=a`, definite `-a`, copular/indicative/directional homonyms, relative `=ī`, indefinite `-ī` and bound-pronoun `=ī` must not be collapsed. The source's optionality, speaker variation, counterexamples and ambiguous example (68) remain explicit.
+
+The cross-audit is teacher/research-only, Harsini-specific, and not a learner lesson or canonical course unit. No learner quiz, answer key or `lessons/index.json` entry was created. Separate corpus PDF/WAV files have not been independently retrieved or audio-verified; book locators do not imply that check. No edits to `main`, production data, merge or deployment.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
