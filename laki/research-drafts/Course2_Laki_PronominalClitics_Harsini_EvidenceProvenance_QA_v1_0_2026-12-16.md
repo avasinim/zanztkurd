@@ -152,3 +152,9 @@ Checked the author's current public Data page and archive list. The Proclitics d
 Added the §316 sampling constraint audit. The thesis states the first informant completed all three task types and the next two completed one or a random combination; it does not identify which informant completed which picture stories. The two Harsini CG tokens lack speaker/session identifiers and an eight-story completion matrix. The public Proclitics resource is paradigm/example data, not a raw elicitation corpus. No token is assigned to a speaker or complete Chore Girl retelling. Full response and learner release remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 29. Independent Harsini corpus boundary — §317 — 2026-12-16
+
+Added laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_SeparateCorpus_IdentityBoundary_QA_v1_0_2026-12-16.md. Records that the open Belelli corpus consists of seven Harsini natural-speech texts from 2014, with WAV audio, PDF transcriptions and corpus-specific speaker metadata. It is not linked by any documented crosswalk to Mohammadirad's CG[LakH] speakers or sessions. The corpus may be used for separately attributed grammar checks, not as Chore Girl response evidence.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
