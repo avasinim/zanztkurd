@@ -30,7 +30,7 @@ The introductory §4.3 wording ideally contrasts “copulative” and “descrip
 | Adjective + adjective | `tak` ‘single, alone’ + `tanyā` ‘alone’ → `taktanyā` ‘all alone’; `kam` ‘little’ + `kwitī` ‘piecemeal’ → `kamkwitī` ‘in part, partially’. | Both present in lesson and glossary; no unsupported productivity generalization added. |
 | Clitic conjunction | `fit` ‘numerous, many’ + `fāmīl` ‘relatives’ → `fitöfāmīl` ‘(whole) family, relatives’; `qāč` ‘foot, leg’ + `qwil` ‘leg’ → `qāčöqwil` ‘(whole) leg’. | Both present with segmentation `=ö`.  The lesson correctly calls it a clitic conjunction, not a morphological linker. |
 | Optional conjunction | `damřü) ~ `damöřü) ‘face’. | Lesson correctly preserves the two forms and explains that in at least some cases the clitic can be absent without significant meaning change. Do not turn optionality into a universal rule. |
-| Prepositional-origin element | `(gwiɫ) baraftāw` ‘sunflower’; `bar` ‘in front of, towards’. | The source places this at the end of §4.3.1 but identifies `bar) as prepositional in origin. Lesson now explicitly says it is not the `=ö` conjunction and not a general compound linker. Glossary row clarifies this special status. |
+| Prepositional-origin element | `(gwiɫ) baraftāw` ‘sunflower’; `bar` ‘in front of, towards’. | The source places this at the end of §4.3.1 but identifies `bar` as prepositional in origin. Lesson now explicitly says it is not the `=ö` conjunction and not a general compound linker. Glossary row clarifies this special status. |
 
 ## 4. Important boundaries
 
