@@ -10,9 +10,9 @@
 
 **PASS after one bounded clarification and one gloss refinement.** The lesson and glossary cover the source's dependent and descriptive determinative-compound inventories and preserve the main morphological boundaries. The source defines dependent determinatives more precisely than the lesson's previous opening sentence: they express a case relation, usually genitive, between a qualified semantic head (noun, adjective or verbal stem) and a qualifier (noun, adjective or adverb). The lesson's opening definition now includes this relation and the constituent classes.
 
-A second small refinement aligns the Sorani gloss of `šīrxwar` with the source's paired English gloss ‘newborn, nursling’; the lesson now says ‘منداڵی تازە لەدایکبوو/شیرخۆر’ rather than only ‘منداڵی شیرخۆر’.
+A second refinement aligns the Sorani gloss of `šīrxwar` with the source's paired English gloss ‘newborn, nursling’; both the lesson and glossary now say ‘منداڵی تازە لەدایکبوو/شیرخۆر’. The glossary's lexical row and concordance row were both updated.
 
-No new lexical item, segmentation, canonical lesson ID or productivity rule was introduced. Glossary V1.5 already indexes the source examples and required cautions; no glossary content change was needed.
+No new lexical item, segmentation, canonical lesson ID or productivity rule was introduced. Glossary V1.5 indexes the source examples and required cautions; its two `šīrxwar` gloss entries were aligned with the source.
 
 ## 2. Source taxonomy and diagnostic
 
@@ -40,13 +40,13 @@ Taxonomy caution retained: the introductory paragraph of §4.3 ideally divides c
 |---|---|---|
 | Noun + noun, qualifier before qualified | `dasabirā` ‘half-brother, best friend’; `māŋašöw` ‘moonlight night’; `kaɫašer` ‘rooster’ (literally ‘lion-head’). | All represented. Preserve emphatic `ɫ` in the compound `kaɫašer`, although the source's first member is `kala`. `dasabirā` must not acquire an unsupported ‘sister’ gloss. |
 | Noun + adjective, first group | `dā kaɫiŋ` ‘grandmother’; `bowa kaɫiŋ` ‘grandfather’; `zuwān gwij(i)ra` ‘uvula’ (literally ‘small tongue’), with final `-a` only apparently suffixed. | All represented. The tentative status of final `-a` is retained; `zuwān` means ‘tongue’ as a body part here, not ‘language’. |
-| Adjective + noun, qualified + qualifier | `kalāsyāw` ‘old mill’; `bīvažin` ‘widow’; `pīramard` ‘old man’; `pīražin` ‘old woman/lady’; `kamdas` ‘poor’; `xwiš(h)āɫ` ‘happy’; `badbaxt` ‘poor, miserable’; `řīčarmī` ‘old man’; `lampiř` ‘pregnant’. | All represented. Preserve the source forms and gloss distinctions. `pīražin) is not `bīvažin); `pīramard) is not either of them. The suggested segmentation of `řīš + čarmī) remains identified as a proposal. |
+| Adjective + noun, qualified + qualifier | `kalāsyāw` ‘old mill’; `bīvažin` ‘widow’; `pīramard` ‘old man’; `pīražin` ‘old woman/lady’; `kamdas` ‘poor’; `xwiš(h)āɫ` ‘happy’; `badbaxt` ‘poor, miserable’; `řīčarmī` ‘old man’; `lampiř` ‘pregnant’. | All represented. Preserve the source forms and gloss distinctions. `pīražin` is not `bīvažin`; `pīramard` is not either of them. The suggested segmentation of `řīš + čarmī` remains identified as a proposal. |
 
 ## 5. Boundaries that must remain explicit
 
 1. **Dependent vs descriptive:** dependent compounds express a case relation, usually genitive, between head and qualifier; descriptive compounds have a head noun with an appositional noun or qualifying adjective. Both may vary in order, but their definitions are not interchangeable.
 2. **No fixed universal order:** source examples include qualifier-before-head and head-before-qualifier patterns. Do not infer a single head-final or head-initial rule for all determinative compounds.
-3. **Rare vocalic linkers in dependent compounds:** `-a-) and `-ā-) are said to be hardly ever used in dependent compounds. No productive rule or unlisted example is inferred.
+3. **Rare vocalic linkers in dependent compounds:** `-a-` and `-ā-` are said to be hardly ever used in dependent compounds. No productive rule or unlisted example is inferred.
 4. **Descriptive linker:** `-a-` may link descriptive compound members or be absent. Although `māŋašöw` and `pīražin` contain medial `a`, the source does not separately segment `-a-` in either word. Keep the forms `māŋ + šöw` and `pīr + žin` without inserting a confirmed linker.
 5. **Final `-a) in `zuwān gwij(i)ra):** the source says it is “apparently” suffixed. Keep the uncertainty; do not present it as certain.
 6. **Old oblique `-r):** this is a historical form on some relationship terms, not a general productive compound suffix. `zā-) remains the Past stem ‘give birth’.
@@ -58,7 +58,7 @@ Taxonomy caution retained: the introductory paragraph of §4.3 ideally divides c
 
 - V4.11 dependent-compound opening definition now explicitly states the case relation (usually genitive), the possible head categories (noun, adjective, verbal stem), and qualifier categories (noun, adjective, adverb).
 - V4.11 `šīrxwar` gloss now reflects both source glosses ‘newborn, nursling’.
-- Glossary V1.5 was checked against the complete example inventory; no content change was necessary. It already preserves the relevant forms, classifications and uncertainty notes.
+- Glossary V1.5 was checked against the complete example inventory; its two `šīrxwar` entries were updated to match the source's paired gloss ‘newborn, nursling’. It preserves the relevant forms, classifications and uncertainty notes.
 - Existing compounding source-verification and boundary-audit files were checked; their boundaries are consistent with this pass.
 - The QA artifact records bounded concordance; it does not certify learner readiness.
 
