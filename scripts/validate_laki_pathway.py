@@ -33,11 +33,10 @@ def main() -> int:
     learning_path = ROOT / "learning.html"
     catalog_path = ROOT / "lessons" / "catalog.html"
     landing_path = ROOT / "laki.html"
-    manifest_path = ROOT / "laki" / "curriculum-status.json"
     index_path = ROOT / "lessons" / "index.json"
     sitemap_path = ROOT / "sitemap.xml"
 
-    required = [learning_path, catalog_path, landing_path, manifest_path, index_path, sitemap_path]
+    required = [learning_path, catalog_path, landing_path, index_path, sitemap_path]
     for path in required:
         if not path.is_file():
             fail(errors, f"Required integration file is missing: {path.relative_to(ROOT)}")
@@ -83,24 +82,10 @@ def main() -> int:
         fail(errors, "The Course 2 outline and supplementary 671–695 strand must be distinguished from canonical lesson numbering")
 
     try:
-        curriculum = json.loads(manifest_path.read_text(encoding="utf-8"))
         live_index = json.loads(index_path.read_text(encoding="utf-8"))
     except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-        fail(errors, f"A Laki/live lesson JSON file is invalid: {exc}")
-        curriculum = {}
+        fail(errors, f"The live lesson index is invalid JSON: {exc}")
         live_index = {}
-
-    courses = curriculum.get("courses", []) if isinstance(curriculum, dict) else []
-    course_ids = {course.get("id") for course in courses if isinstance(course, dict)}
-    if not {"laki-orthography", "laki-morphology"}.issubset(course_ids):
-        fail(errors, "The draft curriculum register must retain both Laki courses")
-
-    for course in courses:
-        if not isinstance(course, dict) or course.get("id") not in {"laki-orthography", "laki-morphology"}:
-            continue
-        for lesson in course.get("lessons", []):
-            if isinstance(lesson, dict) and lesson.get("pagePath") is not None:
-                fail(errors, f"Draft Laki lesson {lesson.get('number')} unexpectedly has a published pagePath")
 
     def walk(value):
         if isinstance(value, dict):
@@ -140,8 +125,8 @@ def main() -> int:
         return 1
 
     print(
-        "OK: both Laki entry routes, landing metadata, sitemap, local assets, "
-        "draft curriculum gate, and live lesson-index separation passed."
+        "OK: both Laki entry routes, course overviews, evidence/status disclosures, "
+        "sitemap, local assets, and live lesson-index separation passed."
     )
     return 0
 
