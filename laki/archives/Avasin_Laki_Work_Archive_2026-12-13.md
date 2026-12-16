@@ -2625,3 +2625,14 @@ Morphological evidence safeguards retained: Q13 and Q14 do not infer productivit
 Created `laki/research-drafts/Course2_Harsini_Assessment_Q13_Q18_TeacherStudent_Parity_QA_v1_0_2026-12-16.md` and recorded the result in `laki/curriculum-status.json`. This was a document parity audit, not a fresh page-image or corpus audit. No independent Laki expert review, learner pilot, item-difficulty/reliability analysis or psychometric validation. Harsin-only evidence. V4.11 remains Sorani teacher/research prose; glossary remains a pre-draft index/checklist. No canonical learner lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change. Publication HOLD remains.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 262. Source-level terminology check for assessment Q13–Q18 — 2026-12-16
+
+Rechecked all six supplementary Derivation items against Belelli (2021), Chapter 4 §4.1, printed pp.213–217, using the full-text rendering of the published book. The six target claims are supported by the source: -man possession/quality (p.216); -sān similarity (p.216); -(i)ssān place names and seasonal examples (p.216); -dā(n) container nouns and āyl → āyldā(n) (p.216); -wāna/-wānik with kilik → kilkawāna ‘ring’ and mil → milwānik ‘necklace’ (p.217); and the listed agent/action-noun forms (p.217).
+
+One precision improvement was made to Q18 in both the teacher bank and student copy. The prior wording called all five items (-kar, -dar, -xwar, -gīrān, -banān) “suffixes”. The source's hierarchy is more specific: it first says -ar and -ān form agent and action nouns from present stems; it then lists -kar ‘doer’, -dar ‘giver’, -xwar ‘eater’, -gīrān ‘taking’, and -banān ‘application, blockage’ as resulting forms that commonly enter further suffixation and/or composition. Q18 now asks how the source classifies the listed forms, and the keyed distinction is agent-noun forms versus action-noun forms. This avoids overclaiming their status as five equivalent productive derivational suffixes.
+
+The teacher/student parity QA, manifest and this archive were updated. Evidence: Belelli (2021), §4.1, printed pp.213–217; full text and official institutional record checked. The source explicitly cautions that only a limited number of Harsini derivational suffixes are productive. This check is Harsini of Harsin only; it is not evidence for every Laki variety. No independent Laki expert review, learner pilot or psychometric validation. No learner release, `lessons/index.json` change, production-data change, deployment, merge or `main` change. Publication HOLD remains.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
