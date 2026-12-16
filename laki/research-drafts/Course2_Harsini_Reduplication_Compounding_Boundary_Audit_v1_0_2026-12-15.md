@@ -92,7 +92,7 @@ Dependent compounds can take further derivational affixes, so a word may have bo
 
 **Do not collapse these boundary cases:**
 1. Compound-internal `-a-` links some descriptive compounds; it is rare in dependent compounds.
-2. Open-compound marker `=a` (§3.1.5.2) links a head noun to its modifier in an NP construction (e.g. `dit=a büčk-aɫ-a)); its triggering conditions are not fully clear. It is not the same as the internal lexical linker.
+2. Open-compound marker `=a` (§3.1.5.2) links a head noun to its modifier in an NP construction (e.g. `dit=a büčk-aɫ-a`); its triggering conditions are not fully clear. It is not the same as the internal lexical linker.
 3. Demonstrative particle `=a` (§3.1.6.2) is formally homophonous but has a different function.
 4. Distributive repeated-word `=a` (§4.2) is usually interpretable as a directional particle in repeated expressions such as `māɫa māɫ` and `yaka yak`; do not automatically identify it with the NP compound marker.
 5. Coordination clitic `=ö` means ‘and’ and may join copulative compound members; in some cases the form with `=ö` alternates freely with simple juxtaposition (e.g. `damřü ~ damöřü`.
