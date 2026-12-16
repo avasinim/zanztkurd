@@ -4830,5 +4830,19 @@
       "No learner release, lessons/index.json change, production-data change, deployment, merge or main change",
       "The Q18 wording refinement is based on the source's exact §4.1 presentation (printed p.217), distinguishing the derivational process from the resulting forms that enter compounds."
     ]
+  },
+  "course2HarsiniAssessmentQ1Q12SourceAlignmentQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Assessment_Q1_Q12_SourceAlignment_QA_v1_0_2026-12-16.md",
+    "status": "pass-bounded-source-alignment; teacher-research-only; Harsin-only; publication-hold",
+    "source": "Belelli 2021, Chapter 4 §§4.1–4.3, pp.213–225; Chapter 3 §3.1.5.2, p.85",
+    "findings": "Reviewed Q1–Q12 prompts, keys and rationales against the published full-text rendering. All twelve items align with the cited source passages; no answer-key correction required. Key safeguards: formal §4.3 headings vs introductory taxonomy (Q1); dependent/descriptive subtype level (Q2); birāžin (Q3); copulative examples (Q4); -a- vs =a (Q5); onomatopoeic wāpwāp (Q6); qwitqwit/qwitöqāt/qāčöqwil analyses (Q7); Fattah provenance for -(a)vān examples (Q8); author's analysis of hāmsā (Q9); Harsini-only scope (Q10); preserve uncertainty in daspā and düredür (Q11); no unsupported segmentation of māŋašöw and pīražin (Q12).",
+    "parity": "Q1–Q12 prompts/options previously confirmed 12/12 exact match between teacher and student copies.",
+    "limits": [
+      "Full-text source alignment only; no new page-image or corpus-audio audit",
+      "No independent Laki expert/teacher review, learner pilot, distractor analysis, reliability estimate or psychometric validation",
+      "Harsini of Harsin only; no generalization to all Laki",
+      "V4.11 remains Sorani teacher/research prose; assessment remains draft",
+      "No lessons/index.json change, learner release, production data change, deployment, merge or main change"
+    ]
   }
 }
