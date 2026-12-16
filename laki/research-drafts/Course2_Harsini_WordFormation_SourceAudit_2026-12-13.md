@@ -47,7 +47,7 @@
 - `bī-` ‘without’ و `bā-` ‘with’: `kār` ‘work, job’ → `bīkār` ‘unemployed’; `čāra` ‘solution, remedy’ → `bīčāra` ‘hopeless, miserable’; `xavar` ‘news’ → `bāxavar` ‘informed’; `huš` ‘mind, intelligence’ → `bāhuš` ‘intelligent, smart, clever’. نووسەر دەڵێت ئەم جۆرە lexeme ـە ئاڵۆزانە دەتوانرێن وەک پێشگرسازی شیکرابنەوە، بەڵام هەروەها لەوانەیە وەک copulative compounds شیکرابنەوە؛ بۆیە هەردوو ئاستی شیکردنەوە دەپارێزرێت و یەکێک بە زۆر ناسەپێنرێت.
 
 ## 3. Reduplication — دووبارەکردنەوە
-دووبارەکردنەوە لە هەرسینی هەرسین زۆرجار لە هاوەڵناو و ئاوەڵکاردا، هەروەها لە ناودا دەبینرێت. واتاکانی تۆمارکراو بریتین لە دووبارەبوونەوە، دابەشبوون یان توندی.
+دووبارەکردنەوەی وشەیی لە هەرسینی هەرسین زۆرجار لە هاوەڵناو و ئاوەڵکاردا، هەروەها لە ناودا دەبینرێت؛ نموونەکان دەتوانن توندی، بەردەوامی، دەنگ‌وەک‌کردن یان واتای وشەیی‌بوو پیشان بدەن. پێکهاتەی دووبارەی دابەشکەر بە `=a` لەم بەشەدا باس کراوە، بەڵام دەبێت لە دووبارەکردنەوەی وشەیی جیا بکرێتەوە و نابێت بە هەمان پرۆسە پۆلێن بکرێت.
 - دووبارەکردنەوەی ڕاستەوخۆ: tön → töntön ‘very quickly’; zü/zī → zīzī ‘very early’.
 - وشەی دەنگ‌وەک: taktak ‘knock’; čiřčiř ‘drip’; wāpwāp ‘bow-wow’; qwitqwit ‘cluck-a-luck’; myowmyow ‘meow-meow’.
 - بە بەستەر: kiz → kizakiz ‘(continuous or intense) burning sensation’; qwit → qwitöqāt ‘(continuous or intense) cackling’.
