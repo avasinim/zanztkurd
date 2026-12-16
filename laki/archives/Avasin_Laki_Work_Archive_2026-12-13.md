@@ -1795,3 +1795,15 @@ The special Present locative-existential `hā-` construction is kept distinct: t
 **Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; official book record https://unora.unior.it/handle/11574/204065; separately catalogued corpus https://fd-repo.uni-bamberg.de/records/53x0k-zxv69.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 207. Preservation, registration and evidence-limit review — Harsini personal pronouns, clitics and reflexives — 2026-12-15
+
+Reviewed the existing source audit `laki/research-drafts/Course2_Harsini_PersonalPronouns_Clitics_SourceAudit_2026-12-13.md`, covering Belelli (2021), Chapter 3, §3.3, printed pp.93–102. The audit distinguishes independent personal pronouns from bound/enclitic forms; records person/number paradigms, phonologically conditioned allomorphy, syntactic functions, possessive and object uses, and the reflexive `wiž` construction.
+
+The review preserves the evidence boundary between Harsin, Kakavandi and Češin. It does not generalize Harsini forms to all Laki. The reported reciprocal form `yaktir(ik)ī` remains attributed to Fattah (2000) and is not represented as attested in Belelli's Harsini corpus; the corpus use of `yak` ‘each other’ remains a separate observation. The audit also retains uncertainty about the distribution of 3SG enclitic allomorphs and the exceptional reflexive examples.
+
+The existing source audit received the required Avasin credit and is registered in `laki/curriculum-status.json` as `course2HarsiniPersonalPronounsCliticsSourceAudit`. No learner lesson, learner quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; Chapter 3, §3.3, pp.93–102; official repository record https://unora.unior.it/handle/11574/204065.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
