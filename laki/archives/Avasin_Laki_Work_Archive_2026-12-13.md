@@ -3127,3 +3127,25 @@ No suffix paradigms, examples, dialect distributions or historical claims were e
 PASS for bibliographic identity and abstract scope; HOLD for full comparative evidence. A detailed page-level comparison matrix is specified for use after full text access. No learner prose, quiz, canonical lesson ID or `lessons/index.json` entry was created. No production data, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged; publication HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 286. Course 2 — Laki nominal morphology across Harsin, Češin and Kuhdasht; Kakavandi evidence boundary — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_NominalMorphology_Harsin_Cesin_Kuhdasht_ComparativeEvidenceAudit_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2LakiNominalMorphologyHarsinCesinKuhdashtComparativeEvidenceAudit`.
+
+### New source evidence inspected
+
+1. **Češin:** Mohammad Rasekh-Mahand (2024), “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features,” *Gorani in its Historical and Linguistic Context*, pp.231–248, DOI 10.1515/9783111168852-007. The open chapter directly documents definiteness, indefiniteness, plural marking, noun linking, demonstrative =a and clitics. It reports that Češin indefinite markers are identical to those in Harsin, but its definite plural -ela/-la and its sampled absence of Ezafe differ from the Harsin description.
+2. **Kuhdasht:** Sahar Taghipour (2021), “Definiteness in Laki: Its interaction with demonstratives and number,” *Canadian Journal of Linguistics* 66(4), pp.548–575, DOI 10.1017/cnj.2021.32. Footnote 1 explicitly identifies the dataset as Kuhdasht. Number placement differs between modified indefinite, anaphoric definite and deictic demonstrative DPs in the author's analysis.
+3. **Kakavandi:** Mirdehghan & Moradkhani (2010), “Personal Pronouns in the Kakavandi Laki Dialect of Harsin,” *Iranian Studies* 43(4), pp.513–531, DOI 10.1080/00210862.2010.495569. Publisher abstract and citation inspected; full text not available. The evidence supports a narrow clitic/pronoun comparison, not a complete nominal inflection paradigm.
+
+### Core result
+
+The audit compares Harsini of Harsin, Češin and Kuhdasht feature-by-feature and explicitly labels the Kakavandi nominal evidence gap. It preserves the distinction between Kakavandi Laki and Harsini of Harsin rather than conflating them. It also distinguishes nominal -a/=a functions by source analysis and warns against transferring Taghipour's Kuhdasht DP analysis to other localities without evidence.
+
+### Release decision
+
+Comparative research audit complete; learner-release HOLD. No universal Laki noun paradigm is claimed. No learner-facing lesson, quiz, canonical lesson ID or `lessons/index.json` entry was created. No production data, deployment, merge or `main` change was made. PR #144 remains Draft/open/unmerged.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
