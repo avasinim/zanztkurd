@@ -3623,3 +3623,10 @@ Created `laki/research-drafts/Course2_Laki_Harsini_3SG_BoundPronoun_Allomorphy_A
 Created `laki/research-drafts/Course2_Laki_Harsini_CliticCopula_vs_BoundPronoun_Audit_QA_v1_0_2026-12-16.md`. Audited Belelli §3.13.11.1, pp.179–180: present clitic copula paradigm by person; 3SG `=sa` is attested after /a/, while `=ya` after /ā/ remains explicitly tentative and lacks conclusive examples. Example (356) [5:13] and (357) [2:106] preserve `=sa` and `=as` as 3SG copulas. In (357), final `=e` is the bound personal pronoun, not another copula. Also separated present copula main-predicate use, perfect auxiliary, past clitic copula in the pluperfect, and non-enclitic negative copula. Acoustic verification, cross-variety generalization and learner release remain HOLD. No learner content, production data, main branch, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 322. Harsini past clitic copula vs lexical bīn — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_Harsini_PastCopula_vs_LexicalBin_Audit_QA_v1_0_2026-12-16.md`. Belelli §3.13.11.1 lists past clitic copula `=üm, =üt, =ü(t), =ümin, =ütin, =ün`, used to form Pluperfect; available Harsini data do not attest it as the main predicate of past copula clauses. Example (333), [laki_conv_1, 20:51–21:01], has `dāšt=ü` ‘have.PST=COP.PST.3SG’. Past affirmative/negative copula clauses instead use full Preterite forms of lexical `bīn` ‘be, become’. §3.13.11.2 gives PST `bī-` and PRS `bu-`, with stem-initial /b/ lenition after modal/negative morphemes; examples (361)–(366) illustrate indicative and subjunctive uses. Full conjugation is partly reconstructed; many forms remain unattested and native-speaker verification is HOLD. Acoustic verification, cross-variety generalization and learner release remain HOLD. No learner content, production data, main branch, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
