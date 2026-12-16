@@ -127,3 +127,10 @@ Belelli (2021), §3.13.13, printed pp.191–193, examples (390)–(403), documen
 The thesis describes picture-story elicitation, lists Chore Girl in Table 3, and states that Harsini clitic data were collected in August 2017. Its inspected Harsini Appendix 3 section publishes two `CG[LakH]` examples, (1007) and (1017), but not a full story transcript. The thesis explicitly states that natural data were not compiled for Harsini. Belelli's public 2021 corpus repository record describes seven Harsini texts recorded in Jan–Feb 2014, a distinct dataset not identified as Mohammadirad's 2017 elicitation archive. Conclusion: the complete Harsini Chore Girl response is not located in the publicly inspected materials. Do not infer non-existence, destruction or absence of modal forms. An authorized original 2017 recording, transcript, field notebook or item-response sheet is required for item-level modality analysis.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 16. Chore Girl complete storyboard target inventory — §312 — 2026-12-16
+
+The official TFS Working Group (2011) page was checked in full (19 story-text items, Instructions, Goals for Linguists and Notes). Its target sets are permission 2,3,4,6,7,9,10,13,18; ability 3,4,6,7,9,10,19; obligation 4,7,10; and modality/negation 2,4,7,10,19. Additional targets are embedded speech 2/18, embedded yes-no question 3/18, and contrasting “but” 15. The item-by-item map is stored in the dedicated §312 QA. It refines task design only: it supplies no Harsini response tokens. The full response record remains unlocated in inspected public materials, and no absence of modal responses is inferred.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
