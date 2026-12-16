@@ -1919,3 +1919,15 @@ Main result: the book does not present a single rigid, exhaustive NP template. T
 The cross-audit is teacher/research-only, Harsini-specific, and not a learner lesson or canonical course unit. No learner quiz, answer key or `lessons/index.json` entry was created. Separate corpus PDF/WAV files have not been independently retrieved or audio-verified; book locators do not imply that check. No edits to `main`, production data, merge or deployment.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 217. Cross-audit — noun phrase, predicate and clause boundaries — 2026-12-15
+
+Added `laki/research-drafts/Course2_Harsini_NounPhrase_VerbPhrase_ClauseBoundary_CrossAudit_v1_0_2026-12-15.md` and registered it in `laki/curriculum-status.json` as `course2HarsiniNounPhraseVerbPhraseClauseBoundaryCrossAudit`. The review aligns the existing Harsini noun-phrase audit and noun-morphology teaching package with the verbal-stem, complex-verb, causative/passive, argument-structure and coordination/subordination audits.
+
+The central curriculum decision is to keep three interacting domains distinct: (1) nominal-group structure and nominal morphology; (2) predicate/verb morphology, complex predicates and valency; and (3) clause structure, argument realization, information structure and sentence combining. A nominal component inside a complex verb is not automatically a free NP argument; phrase-edge clitics must be interpreted with their host and clause context; and relative-head marking is distinct from the relative clause itself. The source does not establish a rigid universal NP/VP template, and the current evidence does not establish a categorical Harsini SOV rule.
+
+A six-block planning map is proposed (noun morphology; NP construction; verb morphology; complex predicates/valency; clause structure; sentence combining). This is not a canonical numbered sequence. Harsini evidence remains separate from other Laki varieties; primary corpus, elicitation and secondary citations remain distinct. The separate seven-text corpus PDF/WAV files have not been independently retrieved/listened to. No learner-facing lesson, quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 3, §§3.1–3.14. DOI: 10.20378/irb-51703; https://unora.unior.it/handle/11574/204065.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
