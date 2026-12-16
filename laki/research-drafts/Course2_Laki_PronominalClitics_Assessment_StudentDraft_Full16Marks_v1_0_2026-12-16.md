@@ -1,0 +1,92 @@
+# Course 2 — Pronominal clitics in three Laki varieties
+## Student assessment draft — 16 marks
+
+**Status:** internal draft for linguistic and learner review; not approved for distribution.  
+**Time suggestion:** 25–30 minutes.  
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+### Instructions
+
+Answer all questions. Keep each variety attached to its own evidence. A clitic's host (the word it attaches to) and its grammatical function (the participant or relation it marks) are two different things. Do not assume that a pattern documented in one variety applies to all Laki.
+
+## Part A — Key terms (4 marks)
+
+Answer briefly. Each question is worth 1 mark.
+
+1. What is a *clitic*?
+2. In a source example, what is meant by the *host* of a clitic?
+3. Explain the difference between a clitic's host and its grammatical function.
+4. In the gloss labels used in this assessment, what do **A**, **O** and **R** refer to?
+
+## Part B — Interpret the source examples (6 marks)
+
+For each example, answer both questions. Each item is worth 2 marks: 1 for the host, 1 for the function/person.
+
+### B1. Kakavandi/Kakevandi (2 marks)
+
+```
+min   māhī-a=m   hwārd
+1SG   fish-DEF=1SG:A   eat.PST
+‘I ate the fish.’
+```
+
+Source: Mohammadirad (2020), Appendix 3 §8.3.1.6, printed p.378, example (972).
+
+a. Which element hosts `=m`?  
+b. What person and grammatical function does `=m` mark here?
+
+### B2. Harsini of Harsin (2 marks)
+
+```
+xišt   tiɫā-ka   dā-m=as=a   bin=ī
+ingot  gold-DEF  give.PST-1SG=COP.PRS.3SG=DRCT  to=BP.3SG
+‘I gave him the gold ingot.’
+```
+
+Source: Belelli (2021), Chapter 3 §3.3.2, printed pp.97–98, example (107).
+
+a. Which word hosts `=ī`?  
+b. What person and grammatical function does `=ī` express here?
+
+### B3. Laki of Češin (2 marks)
+
+```
+ben=et   di-m
+PREP=2SG see.PST-1SG
+‘I saw you.’
+```
+
+Source: Rasekh-Mahand (2024), printed p.243, example (30).
+
+a. Which element hosts `=et`?  
+b. What person and grammatical function does `=et` mark here?
+
+## Part C — Compare without generalizing (6 marks)
+
+Use the evidence cards and answer each prompt in 2–4 sentences. Each prompt is worth 2 marks.
+
+### Evidence card 1 — A-past
+
+- Mohammadirad's description of Kakavandi/Kakevandi documents clitic indexing of A-past NPs and describes it as obligatory in the relevant past-transitive pattern.
+- Belelli's description of Harsini does not use bound pronouns to index A-past NPs.
+- Rasekh-Mahand's Češin chapter does not report a general A-past clitic paradigm.
+
+**C1.** Explain why the Kakavandi/Kakevandi A-past pattern must not be presented as a rule for all Laki varieties.
+
+### Evidence card 2 — The host `ben`
+
+- Rasekh-Mahand reports Češin examples in which a direct-object clitic attaches to the dummy preposition `ben`.
+- The author describes this as an independent development, apparently not observed in Harsin or other Laki dialects in the region.
+
+**C2.** What does the Češin `ben` example show about the relation between a clitic's host and its grammatical function? Why should this pattern remain variety-labelled?
+
+### Evidence card 3 — Clitics with verbal affixes
+
+- In Kakavandi/Kakevandi, Mohammadirad reports sequences in which a verbal person affix is followed by a clitic.
+- The grammatical roles indexed by the verbal affix and the clitic differ across present and past examples.
+
+**C3.** Why is it unsafe to infer the grammatical function of a marker from the sequence order alone? Include the importance of tense/context in your answer.
+
+---
+
+**End of student draft.** This is a research-based assessment draft, not an approved learner instrument. Its examples, glosses and translations must remain unchanged unless the cited source is rechecked and the change is documented.
