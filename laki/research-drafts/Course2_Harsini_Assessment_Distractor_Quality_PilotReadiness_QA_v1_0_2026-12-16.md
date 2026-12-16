@@ -99,3 +99,12 @@ Reviewed the Q9–Q12 calibration anchors against the three independent 1-point 
 ### Q9–Q12 prompt-to-anchor consistency check — §271
 
 Compared each student prompt, teacher expected answer, three 1-point criteria and calibration examples. Q9's prompt elicits the internal relation; its 2/3 anchor meets the `sā` gloss and `hām-` contribution criteria but omits the full shared-shade link. Q10's 2/3 anchor identifies Harsini of Harsin and limits generalization, omitting the need for independent comparative evidence. The former Q10 weak anchor (“dialects differ”) had a 0–1/3 range that was not operational; revised it to exactly 0/3 because it identifies neither the studied variety/locality, the evidence boundary, nor comparative evidence. Q11's §270 anchor is criterion-explicit at 2/3. Q12's 2/3 anchor recognizes both printed forms and the lack of explicit `-a-` segmentation but omits the general-rule versus item-specific-evidence distinction. No prompt or student copy changed. This is a qualitative alignment audit, not empirical reliability evidence.
+
+
+### Q9–Q12 independent double-marking record form — §272
+
+Created a blank teacher/research record form at `laki/research-drafts/Course2_Harsini_Q9_Q12_DoubleMarking_Record_Form_v1_0_2026-12-16.md`. It provides criterion-level records for two independent markers, evidence excerpts for every 0/1 judgement, blind scoring before comparison, a disagreement table, documented consensus/third-rater/unresolved outcomes, and a pilot-level agreement summary to be completed only after real responses exist.
+
+The protocol preserves both original ratings and prohibits mechanical averaging. NA is reserved for administrative nonavailability or non-administration; a blank answer to an administered item remains 0. The form requires anonymized response codes and excludes direct learner identifiers. It maps all twelve existing criteria across Q9–Q12 without changing the rubric, prompts, answer anchors or student copy.
+
+**Status:** instrument design and repository registration only. No learner response has been scored; no independent double-marking, agreement rate, Cohen's kappa or other reliability statistic exists. Constructed calibration anchors remain training examples, not learner evidence. Independent Laki expert review and a real pilot remain outstanding. Evidence remains Harsini of Harsin only; publication HOLD.
