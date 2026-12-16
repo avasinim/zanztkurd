@@ -3467,3 +3467,14 @@ Added a provenance caution to the student C3 evidence card and a matching modera
 Decision: PASS for adding the dissertation-level corpus limitation; HOLD for the individual provenance of examples (1022)–(1023), independent variety-specific review, full learner-facing Laki prose and learner piloting. No canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 303. Harsini clitic examples (1022)–(1023): source-tag follow-up — 2026-12-16
+
+Reopened the thesis source through the author's hosted full-text copy. Confirmed the Harsini subsection says its material was collected during August 2017 fieldwork and supplemented by Belelli (2016). More specifically, both clitic-affix examples (1022) and (1023) in §8.3.1.7.5, p.387, carry the source tag `EL[LakH]`.
+
+Chapter 1 §1.5, pp.30–32, distinguishes natural data, elicitation tasks and published sources, and states that no natural corpus data were compiled for Harsini. The available abbreviation list does not explicitly expand `EL`; therefore the tag is consistent with an elicitation-source label, but the exact task behind each example remains unverified. Corrected the student evidence card, teacher moderation control and §302 provenance QA to preserve this distinction.
+
+Decision: PASS for confirming the example-level `EL[LakH]` source tag and excluding natural-corpus attribution; HOLD for the exact expansion/task provenance and learner release. No source form, gloss, translation or example locator changed. No live lesson index, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
