@@ -43,7 +43,7 @@ A separate repeated-word construction with clitic =a (and, in one corpus example
 - the open-compound marker =a in nominal syntax;
 - unrelated homonymous =a clitics elsewhere in the grammar.
 
-The form düredür retains the source's uncertainty about -e-; do not promote one proposed ezafe analysis to a general rule.
+The form düredür retains two source alternatives for -e-: Persian-like ezāfe =e, or an occasional phonologically conditioned variant of the reduplication linker -a-. §3.1.5.1 separately treats Persian-like =e as fixed/non-productive in the cited occurrences. Do not promote either analysis to a general productive rule.
 
 ## 5. Compounding versus complex verbs and ordinary phrases
 
