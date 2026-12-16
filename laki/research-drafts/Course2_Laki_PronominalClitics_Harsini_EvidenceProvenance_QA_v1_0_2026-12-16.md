@@ -134,3 +134,9 @@ The thesis describes picture-story elicitation, lists Chore Girl in Table 3, and
 The official TFS Working Group (2011) page was checked in full (19 story-text items, Instructions, Goals for Linguists and Notes). Its target sets are permission 2,3,4,6,7,9,10,13,18; ability 3,4,6,7,9,10,19; obligation 4,7,10; and modality/negation 2,4,7,10,19. Additional targets are embedded speech 2/18, embedded yes-no question 3/18, and contrasting “but” 15. The item-by-item map is stored in the dedicated §312 QA. It refines task design only: it supplies no Harsini response tokens. The full response record remains unlocated in inspected public materials, and no absence of modal responses is inferred.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 17. Harsini CG speaker-attribution control — §314 — 2026-12-16
+
+The new §314 audit verifies the two explicit CG[LakH] examples (1007) and (1017), their item locators (6 and 1), and their source glosses. In (1017), `ow=š` is additive and final `=ē` is possessive. Neither token supplies a modal response. The thesis's statement that at least three native speakers (rarely two) were interviewed for each language is general methodology only; it does not attribute these tokens to a named/coded speaker or a particular session. No same-speaker assumption is made. Full response-level modality and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
