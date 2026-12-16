@@ -26,7 +26,7 @@ The teacher answer bank described the medial `-e-` as either “Persian Ezafe”
 1. Persian-like Ezafe `=e`; or
 2. an occasional variant of the reduplication linker `-a-`, possibly conditioned by phonological context.
 
-It also records the separate §3.1.5.1 statement that the relevant Persian-like `=e` occurrences are fixed/non-productive. The two discussions are retained without forcing a single analysis. The source base remains printed `dūr`; no normalized `düredür` segmentation is imposed.
+It also records the separate §3.1.5.1 statement that the relevant Persian-like `=e` occurrences are fixed/non-productive. The two discussions are retained without forcing a single analysis. The source base remains printed `dür`; no normalized `düredür` segmentation is imposed.
 
 ### 2.2 Score total — legacy subtotal was mistaken for the full assessment
 
