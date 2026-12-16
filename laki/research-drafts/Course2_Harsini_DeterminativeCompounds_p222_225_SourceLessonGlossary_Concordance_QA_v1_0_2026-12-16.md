@@ -48,10 +48,10 @@ Taxonomy caution retained: the introductory paragraph of §4.3 ideally divides c
 2. **No fixed universal order:** source examples include qualifier-before-head and head-before-qualifier patterns. Do not infer a single head-final or head-initial rule for all determinative compounds.
 3. **Rare vocalic linkers in dependent compounds:** `-a-` and `-ā-` are said to be hardly ever used in dependent compounds. No productive rule or unlisted example is inferred.
 4. **Descriptive linker:** `-a-` may link descriptive compound members or be absent. Although `māŋašöw` and `pīražin` contain medial `a`, the source does not separately segment `-a-` in either word. Keep the forms `māŋ + šöw` and `pīr + žin` without inserting a confirmed linker.
-5. **Final `-a` in `zuwān gwij(i)ra`: ** the source says it is “apparently” suffixed. Keep the uncertainty; do not present it as certain.
-6. **Old oblique `-r`:** this is a historical form on some relationship terms, not a general productive compound suffix. `zā-) remains the Past stem ‘give birth’.
+5. **Final `-a` in `zuwān gwij(i)ra`:** the source says it is “apparently” suffixed. Keep the uncertainty; do not present it as certain.
+6. **Old oblique `-r`:** this is a historical form on some relationship terms, not a general productive compound suffix. `zā-` remains the Past stem ‘give birth’.
 7. **Compound vs derivational suffix:** `gā(h)`,  `xāna`,  `-xwar`,  `-kar`,  `-banān` and `-gīrān` can be discussed at more than one morphological level depending on the source section and the complete word. Do not collapse the whole compound into suffixation merely because a member is separately listed in §4.1.
-8. **Outer derivation:** `-a) in `qwitqwitkara` and `(māɫ)hāɫunīšāndara`, and `-ī) in `dasgīrānī` and `nāmzadī`, are later derivational operations on complex forms; they do not erase the compound structure.
+8. **Outer derivation:** `-a` in `qwitqwitkara` and `(māɫ)hāɫunīšāndara`, and `-ī` in `dasgīrānī` and `nāmzadī`, are later derivational operations on complex forms; they do not erase the compound structure.
 9. **Taxonomy:** preserve the difference between the introductory “copulative/descriptive” phrasing and the formal “copulative/determinative” section headings, with dependent/descriptive as determinative subtypes.
 
 ## 6. Changes and verification
