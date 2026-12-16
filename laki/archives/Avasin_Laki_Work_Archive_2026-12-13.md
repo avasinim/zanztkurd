@@ -3307,3 +3307,27 @@ PASS for a bounded set of source-attested examples and contrastive coverage. The
 HOLD for learner release pending independent verification of the Kakavandi printed-page example, independent variety-specific linguistic review, speaker review where feasible, full learner-facing Laki prose and final course-sequence approval. No student assessment, answer key, canonical lesson ID, `lessons/index.json`, production data, merge or deployment changed. PR #144 remains Draft/open/unmerged.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 294. Course 2 — Pronominal clitics: student/teacher source-interpretation parity QA — 2026-12-16
+
+Created the separate student draft, teacher key and parity record:
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_StudentDraft_SourceInterpretation_v1_0_2026-12-16.md`
+- `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_TeacherKey_SourceInterpretation_v1_0_2026-12-16.md`
+- `laki/research-drafts/Course2_Laki_PronominalClitics_StudentTeacher_SourceInterpretation_Parity_QA_v1_0_2026-12-16.md`
+
+### Results
+
+- Q1 Kakavandi, Q2 Harsini and Q3 Češin student prompts correspond to the respective teacher-key explanations.
+- All three source example numbers and printed locators are present.
+- Student draft contains no teacher-only answer blocks or scoring commentary.
+- Three items × 2 marks = 6 marks.
+- The Kakavandi example was independently rechecked against the accessible thesis text: Mohammadirad (2020), printed p.378, example (972), `min māhī-a=m hwārd`; the clitic is glossed 1SG:A and attaches to the definite object NP. Do not confuse host with grammatical function.
+- Harsini example (107) is printed pp.97–98 in Belelli (2021); `=ī` attaches to `bin` and is glossed BP.3SG. The source retains uncertainty over `=ī/=e` alternation.
+- Češin example (30) is printed p.243 in Rasekh-Mahand (2024); `ben=et` is the dummy-preposition host plus 2SG object clitic.
+
+### Decision
+
+PASS for internal student/teacher draft parity and answer-leakage checks. HOLD for learner release pending independent Laki linguistic review, speaker review where feasible, and review of learner-facing wording. This is only the 6-mark source-interpretation subsection, not the complete 16-mark assessment. No canonical lesson, `lessons/index.json`, production data, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
