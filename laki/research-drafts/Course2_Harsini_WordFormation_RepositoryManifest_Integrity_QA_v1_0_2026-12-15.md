@@ -173,3 +173,10 @@ Refined the §302 provenance finding:
 Updated student evidence card, teacher moderation instruction and provenance QA. Do not describe the examples as natural-corpus tokens or infer their precise elicitation task.
 
 **Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 16. Harsini CG picture-story provenance clarification — §304 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_PronominalClitics_Harsini_CG_PictureStory_SourceTag_QA_v1_0_2026-12-16.md`. Verified from Mohammadirad (2020), Chapter 1 §1.5.2.1, Table 3, p.38, that CG is the Chore girl picture-story elicitation code. CG-tagged Harsini examples are elicitation data, not published-grammar citations. Belelli (2021) examples (210) and (259) independently attest a similar corpus sentence at [1:68], but token identity with a Mohammadirad CG-tagged example is not established. The full example-by-example crosswalk remains partial; no student/teacher assessment content was changed.
+
+**Required credit:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
