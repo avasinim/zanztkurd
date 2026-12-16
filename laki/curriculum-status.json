@@ -4487,5 +4487,20 @@
     "finding": "All five groups align: -(i)ssān place/region and season names; -dā(n) source-described container noun with one direct example; -man one adjective example döwla(t)→döwlaman, kept separate from döwɫaman→döwɫamanī; -sān one resemblance example; -wāna/-wānik limited accessory/jewellery nouns related to bind/tie.",
     "limits": "No new PDF page-image inspection, corpus transcript, WAV, expert/speaker review, learner pilot or psychometric validation; Harsini-of-Harsin only; V4.11 remains Sorani teacher/research prose.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniAgentActionSuffixCompoundBoundaryConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_AgentActionSuffix_CompoundBoundary_Concordance_QA_v1_0_2026-12-15.md",
+    "status": "document-level-concordance-pass; Harsini-of-Harsin; teacher-research-only; publication-hold",
+    "source": "Belelli (2021), Chapter 4 §4.1, pp.216–217; §4.3.2, pp.223–224",
+    "finding": "The source-listed suffixes -ar, -ān, -kar, -dar, -xwar, -gīrān and -banān retain their derivational suffix status in §4.1; their occurrence inside complete compounds in §4.3.2 is a separate analytical level. Distinguish agent forms from action nouns and later outer suffixation.",
+    "edits": "No lesson or glossary content edit required; QA artifact added.",
+    "limitations": [
+      "Harsini of Harsin only",
+      "No new printed-page image inspection in this pass",
+      "No independent corpus transcription or WAV listening",
+      "No expert/speaker review, learner pilot or psychometric validation",
+      "V4.11 remains Sorani teacher/research prose, not learner-facing Laki lesson text"
+    ],
+    "publication": "No canonical lesson ID or lessons/index.json entry; no production-data change, deployment, merge or main change."
   }
 }
