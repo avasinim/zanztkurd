@@ -1835,3 +1835,17 @@ The source audit received the required Avasin credit and is registered in `laki/
 **Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; §3.13.12, pp.189–190; official repository record https://unora.unior.it/handle/11574/204065.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 210. Preservation, registration and evidence-limit review — Harsini modality — 2026-12-15
+
+Reviewed the existing source audit `laki/research-drafts/Course2_Harsini_Modality_SourceAudit_2026-12-13.md` and its 12-item, 24-point teacher assessment blueprint `laki/research-drafts/Course2_Harsini_Modality_Assessment_Blueprint_v1_0_2026-12-15.md`. The source audit covers Belelli (2021), §3.13.13, printed pp.190–193.
+
+The review preserves distinct constructions: lexical possibility `šāad` ‘maybe/perhaps’; impersonal possibility/capability with conjugated 3SG `bīn`; personal ability with `tünis(t)-` (Present stem `tün-`); volition with two reported Present stems `xā-` and `eyt-/e-`, and Past `xās(t)-`; necessity/obligation with fixed `me`; and permission/letting or hortative uses with fixed `bīlā` or conjugated `īl-`. Dependent Subjunctive predicates are retained where attested, without extending them into unsupported general rules.
+
+Evidence qualifications remain explicit: `xā-` is reported only once in the available corpus described, while `eyt-/e-` appears in the other cited cases; `xās(t)-` is the only Past stem attested in the discussed material, not proof that no other form exists. The impersonal 3SG `bīn` construction is not converted into an invented personal ‘can’ paradigm. `šāad` remains a lexical item, not a finite paradigm. Fixed `me` is distinguished from its imminent-event function in §3.13.12; fixed `bīlā` is distinguished from conjugated `īl-`. Forms `bāad` and `bās` are not added without independent Harsini evidence.
+
+The separate corpus transcription PDF and WAV recordings were not independently inspected/listened to in this audit. The source audit received the required Avasin credit and is registered in `laki/curriculum-status.json` as `course2HarsiniModalitySourceAudit`. The related 12-item assessment blueprint remains teacher-only. No learner lesson, student quiz, answer key or `lessons/index.json` entry created. No changes to `main`, production data, merge or deployment.
+
+**Source record:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, DOI 10.20378/irb-51703; §3.13.13, pp.190–193; official book record https://unora.unior.it/handle/11574/204065.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
