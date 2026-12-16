@@ -2474,3 +2474,16 @@ New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_Lesson_LexicalPr
 No new printed-page image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. Glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 251. Correction to §250: source-verified lexical presence in V4.11 — 2026-12-15
+
+A recheck of the full V4.11 diminutive-inventory row and Belelli (2021), Chapter 4 §4.1, printed p.215, found that §250's negative result was an extraction/matching error. All four forms are explicitly present in the V4.11 row: `sar → sarik/sarka` and `pā → pāčik/pāčka). Belelli (2021:215) glosses `sarik/sarka` as ‘small (animal) head’ and notes their classifier use for small vegetables; `pāčik/pāčka` mean ‘small (animal) foot’; `pāča` is separately glossed ‘valley’. Thus there is no lexical-presence gap for these four forms. The §250 claim of absence is withdrawn.
+
+The corrected QA artifact is `laki/research-drafts/Course2_Harsini_Glossary_Lesson_LexicalPresence_Crosswalk_QA_v1_0_2026-12-15.md`, updated in place, and the manifest status/findings are corrected. No glossary or lesson content change was necessary. The source PDF is openly available at https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+
+The initial §250 archive entry is retained as audit history; this §251 addendum is the controlling correction. The previous finding was a text-extraction/matching mistake, not a linguistic discrepancy.
+
+Limitations: document/source-text check only; no new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. V4.11 remains Sorani teacher/research prose, not learner-facing Laki lesson text; glossary remains a pre-draft index/checklist. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
