@@ -4688,5 +4688,18 @@
       "WF01-WF12 assessment coverage gap remains open",
       "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
     ]
+  },
+  "course2HarsiniDiminutiveHypocoristicLexicalizationSourceLessonConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Diminutive_Hypocoristic_Lexicalization_SourceLesson_Concordance_QA_v1_0_2026-12-15.md",
+    "status": "pass-bounded-source-text-glossary-and-V4.11-concordance; teacher-research-only; Harsin-only; publication-hold",
+    "source": "Belelli 2021, Chapter 4 §4.1, printed pp.215-216; accessible full-text rendering; no fresh page-image inspection",
+    "findings": "V4.11 and glossary V1.5 preserve all seven listed suffix groups, six explicit derivational/hypocoristic examples, and nine concrete lexicalized forms. Source distinctions and lexicalization caveat are retained; no missing forms or bounded inventory mismatch identified.",
+    "limits": [
+      "No fresh PDF page-image inspection; accessible full-text rendering used",
+      "No new corpus WAV/transcription review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis",
+      "Harsini of Harsin only; V4.11 remains Sorani teacher/research prose; glossary remains pre-draft index/checklist",
+      "WF01-WF12 assessment coverage gap remains open",
+      "No learner release, lessons/index.json change, production-data change, deployment, merge or main change"
+    ]
   }
 }
