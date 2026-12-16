@@ -87,7 +87,11 @@ The immediately preceding placement section (§8.3.1.6.3, pp.379–381) gives im
 
 These placement facts are analytically distinct from the Vaff–clitic order on the verb.
 
-## 8. Comparison boundary: Kakevandi vs Harsini
+## 8. Direct comparison boundary: Kakevandi vs Harsini
+
+Harsini §8.3.1.7.5, printed p.387, examples (1022)–(1023), also has Vaff=clitic sequences in present and past. In both, the verbal affix indexes A and the clitic indexes O. This is not the Kakavandi past-transitive pattern: Kakavandi past Vaff indexes O (or R in the stated context) and clitic indexes A-past. The shared linear order does not imply shared alignment or marker functions.
+
+## 9. Comparison boundary: Kakevandi vs Harsini
 
 Do not generalize this system to Harsini of Harsin. In the same dissertation's §8.3.1.7:
 - Harsini clitics do not index A-past NPs.
@@ -96,7 +100,7 @@ Do not generalize this system to Harsini of Harsin. In the same dissertation's �
 
 Keep the local labels and paradigms separate.
 
-## 9. Editorial and curriculum controls
+## 10. Editorial and curriculum controls
 
 1. Preserve all numbered examples (996)–(1006), forms, glosses and translations as source evidence.
 2. Preserve Table 52's variants and zero form.
@@ -108,7 +112,7 @@ Keep the local labels and paradigms separate.
 
 **Finding:** PASS — full-text evidence retrieved for both requested subsections, examples (996)–(1006), and Table 52. Learner-release HOLD remains pending expert variety review and pedagogical adaptation.
 
-## 10. Reference
+## 11. Reference
 
 Mohammadirad, Masoud. 2020. *Pronominal clitics in Western Iranian languages: Description, mapping, and typological implications*. Doctoral dissertation, Université Sorbonne Nouvelle – Paris 3. Appendix 3 §8.3.1.6.4–.5, printed pp.382–384. https://masoudmohammadirad.github.io/Mohammadirad_PHD_thesis.pdf
 
