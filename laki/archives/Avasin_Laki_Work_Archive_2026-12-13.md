@@ -3630,3 +3630,10 @@ Created `laki/research-drafts/Course2_Laki_Harsini_CliticCopula_vs_BoundPronoun_
 Created `laki/research-drafts/Course2_Laki_Harsini_PastCopula_vs_LexicalBin_Audit_QA_v1_0_2026-12-16.md`. Belelli §3.13.11.1 lists past clitic copula `=üm, =üt, =ü(t), =ümin, =ütin, =ün`, used to form Pluperfect; available Harsini data do not attest it as the main predicate of past copula clauses. Example (333), [laki_conv_1, 20:51–21:01], has `dāšt=ü` ‘have.PST=COP.PST.3SG’. Past affirmative/negative copula clauses instead use full Preterite forms of lexical `bīn` ‘be, become’. §3.13.11.2 gives PST `bī-` and PRS `bu-`, with stem-initial /b/ lenition after modal/negative morphemes; examples (361)–(366) illustrate indicative and subjunctive uses. Full conjugation is partly reconstructed; many forms remain unattested and native-speaker verification is HOLD. Acoustic verification, cross-variety generalization and learner release remain HOLD. No learner content, production data, main branch, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 323. Harsini bīn negative and modal prefix interaction — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_Harsini_Bin_Negative_Modal_Prefix_Interaction_QA_v1_0_2026-12-16.md`. Belelli §3.13.4 distinguishes `ni-` (with `ma-`, Present Indicative/Imperfect) from `na-` (other tenses/moods; excludes `bi-`; n- before vowels/semivowels). In Harsini `bīn`, Present Indicative negative forms include `nimowim/nimow(t)`; Present Subjunctive negative forms include `nowim/now(t)`. Present Indicative normally means ‘becoming’ (also future); Present Subjunctive expresses ‘being’ and ‘becoming’. Examples (361)–(366) preserved. The `wī-/ *wu-` intermediate account is analytical/reconstructed; author warns many paradigm cells unattested and /wī/ contraction uncertain. Native-speaker/audio checks, cross-variety generalization and learner release HOLD. No learner content, production data, main branch, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
