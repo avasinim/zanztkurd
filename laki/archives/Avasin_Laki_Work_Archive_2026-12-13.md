@@ -2433,3 +2433,18 @@ No further content edit to §1 was required. New QA artifact: `laki/research-dra
 Limitations: document-level cross-audit against existing source audits and recorded page-verification notes, not new source-page or corpus verification. No new PDF image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. Glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 248. Glossary table-structure and row-count correction QA — 2026-12-15
+
+Structural recheck of glossary V1.5 §§1, 2 and 2.1 found two missing Markdown header/separator pairs: the six-row §1 copulative-compound index and the 68-row §2 core lexical table beginning `dözī`. Both received five-column headers and separators. No lexical forms, glosses, proposed segmentations, source citations or productivity claims were changed.
+
+Corrected inventories: §1 morphology table 35 rows + copulative-compound table 6 rows = 41 index entries (the previous §247 QA mistakenly reported 39 because it treated the first two compound rows as header/separator). §2 contains a separate 15-row diminutive table and a 68-row core lexical table. §2.1 contains a separate 27-row additional-example table.
+
+The previous §245 66-row count omitted `bānin` and `čirkin` from the `-in` derivational suffix category. Correct category counts for the 68-row core table: 17 derivational suffix examples, 9 prefix-derived forms, 10 lexical reduplication/sound-symbolic forms, 5 distributive repeated-word constructions, 5 copulative compounds, and 22 determinative compounds. Total 68. `daspā` is included among the five copulative/coordinate compounds; `sarčupī` is included among the 22 determinative compounds.
+
+Updated the earlier §245 core-table QA wording and §247 index-concordance QA counts. New QA artifact: `laki/research-drafts/Course2_Harsini_Glossary_TableStructure_And_RowCount_Correction_QA_v1_0_2026-12-15.md`; manifest updated.
+
+Limitations: structural and accounting audit only, not a fresh linguistic source-page review. No new PDF image inspection, corpus transcription/WAV review, independent Harsini speaker/teacher review, learner pilot or psychometric analysis. Harsini of Harsin only. Glossary remains a pre-draft index/checklist; V4.11 remains Sorani teacher/research prose. WF01–WF12 assessment coverage gap remains open. No canonical lesson ID, learner release, `lessons/index.json` entry, production-data change, deployment, merge or `main` change.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
