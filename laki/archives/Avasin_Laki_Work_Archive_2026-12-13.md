@@ -2801,3 +2801,23 @@ Manifest updated: `laki/curriculum-status.json`, keys `course1RecoveredIntroduct
 No `lessons/index.json`, student-facing lesson catalogue, production data, `main`, website deployment or merge was changed. PR #144 remains Draft/open and is not being merged as part of this work.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 274. Course 2 proposed 24-theme research coverage refresh — 2026-12-16
+
+Created `laki/research-drafts/Course2_24Theme_ResearchCoverage_StatusRefresh_v1_0_2026-12-16.md` and registered it in `laki/curriculum-status.json` as `course2TwentyFourThemeResearchCoverageStatusRefresh`.
+
+The refresh rechecked the proposed 24-theme map against the current research-audit and assessment-blueprint registry. It preserves the 24 themes as an unnumbered proposal and does not resolve the historical 35–40 conflict.
+
+Key corrections to the 2026-12-13 map:
+- **Theme 19 — complex predicates and verbal particles:** a focused primary-source audit now exists for Belelli §3.13.2, printed pp.152–157. It distinguishes nominal component + light verb constructions from simple verbs with preverbs/postverbal particles and separates primary Harsini examples from secondary citations. The old “needs focused source audit” statement is superseded; the material remains teacher-only.
+- **Theme 20 — word formation/conversion:** the category-flexibility audit finds examples of functional category flexibility but does not establish a productive zero-derivation process. No separate Conversion lesson was recovered in the repository. Keep the historical syllabus label unresolved rather than adding an unsupported fourth word-formation process.
+- **Theme 21 — reduplication and compounding:** source/lesson/glossary concordance and a cross-artifact consistency pass exist, including correction of stale `=ō` to `=ö` and separation of `=ö`, internal `-a-`, suffix `-a` and distinct `=a` functions. This bounded document-level work is not a new complete page-image or corpus-audio audit.
+- **Theme 22 — sentence structure and word order:** the argument-structure/alignment/information-structure audit supplements the syntax audit. It documents agreement, dislocation, object/oblique roles and construction-specific Experiencer clitics, but does not provide a complete corpus-based word-order analysis. No categorical SOV rule is asserted.
+
+The updated map also records source-audit coverage across the other proposed themes and keeps teacher assessment blueprints separate from learner-ready lessons.
+
+**Release boundary:** all 24 themes remain proposed and unnumbered. Harsini remains the dominant primary-source track and must not be generalized to all Laki. The seven-text corpus transcription PDF and WAV files have not been independently checked in this workstream. No independent Laki expert review, learner pilot or empirical assessment statistics exist. No learner-facing Laki prose was approved; no `lessons/index.json`, production data, `main`, deployment, merge or release changed. PR #144 remains Draft/open and publication HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
