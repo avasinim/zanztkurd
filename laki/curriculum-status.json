@@ -5342,5 +5342,19 @@
       "No clitic-clitic ordering rule or clitic-verbal-affix template asserted without complete local evidence"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiKakavandiMultipleCliticizationCliticAffixAudit": {
+    "artifact": "laki/research-drafts/Course2_Laki_Kakavandi_MultipleCliticization_CliticAffixSequences_FullTextAudit_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "full-source-extraction-complete; research-only; learner-release-HOLD",
+    "source": "Mohammadirad 2020 Appendix 3 §8.3.1.6.4-.5 pp.382-384; examples 996-1006; Table 52",
+    "findings": [
+      "Present tense permits multiple clitics in one VP but not clitic clusters",
+      "Past transitive clauses use obligatory A-past clitic and verbal affix PMs for non-subject arguments",
+      "Present tense O and 3SG:R clitics follow verbal affix PMs",
+      "Past tense Vaff PM indexes O or, in specified 3SG A-past context, R; clitic indexes A-past",
+      "Vaff paradigm Table 52 transcribed with variants preserved"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
