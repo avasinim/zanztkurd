@@ -62,3 +62,10 @@ The published Harsini Appendix 3 examples are selected clitic examples, not a co
 No source transcription, gloss, translation, task example, learner assessment or live lesson was changed. No production data, merge or deployment was changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 9. Chore Girl token/speaker attribution — §314 — 2026-12-16
+
+Added the §314 source-level audit. The two CG[LakH] examples are (1007), item locator 6, and (1017), item locator 1. The source distinguishes `ow=š` as additive (`3SG=ADD`) from final `=ē` as possessive (`3SG:POS`). Neither token is modal evidence. Although the thesis says at least three native speakers (rarely two) were interviewed per language, it does not identify the speaker/session for these examples or establish that they belong to the same speaker's Chore Girl retelling. The general August 2017 Harsini fieldwork date is not an exact CG session date. Full response and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
