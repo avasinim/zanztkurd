@@ -177,3 +177,10 @@ Added `laki/research-drafts/Course2_Laki_Harsini_Belelli2014_CorpusConjunctions_
 Added `laki/research-drafts/Course2_Laki_Harsini_3SG_BoundPronoun_Allomorphy_Audit_QA_v1_0_2026-12-16.md`. Belelli §3.3.2 (pp.97–98) documents post-consonantal `=ī/=e`, post-/ā/ `=y`, post-/a/ `=e` replacing the final vowel, and unmodified `=e` after other vowels. Examples (107)–(110) retain locators [6:72], [2:102], [1:79], [2:45]. The possible gender distinction remains explicitly unresolved. BP is kept separate from clitic copula, directional/indicative `=a`, and additive `=īš`. This is Harsini evidence only; audio verification and learner release remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 23. Harsini present clitic copula vs BP — §321 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_Harsini_CliticCopula_vs_BoundPronoun_Audit_QA_v1_0_2026-12-16.md`. Belelli §3.13.11.1 lists the present copula paradigm; 3SG `=sa` after /a/ is attested, while `=ya` after /ā/ is only tentative and lacks conclusive examples. Examples (356) [5:13] and (357) [2:106] contain 3SG copula forms `=sa/=as`; final `=e` in (357) is BP, not copula. The audit also distinguishes present copula predicate use, perfect auxiliary, past copula in Pluperfect and non-enclitic negative copula. Harsini only; acoustic verification and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
