@@ -84,6 +84,15 @@ The current compounding boundary audit was compared with `Harsini_Compounding_So
 
 The consolidated glossary remains labelled a pre-draft and a checklist, not an independent authority or normative lesson source. Published Belelli text and page-specific source verification remain the evidence base. All examples remain Harsini-of-Harsin; no generalization to all Laki.
 
+
+### 3.8 Derivation example concordance against legacy glossary
+
+The derivation audit was cross-checked against `Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md`. This was a row-by-row inventory comparison, not a new independent printed-page image review. The derivation audit now explicitly preserves the additional example set: `zardīna xā` for concrete-noun `-a`; `zargar` and `qāčāxčī` for Turkic-origin `-gar/-čī); `döwla(t) → döwlaman` as the one direct `-man` example; `ʕarusān`, `kilkawāna`, `milwānik`, `lifānī`, `āzīyatī`, `čaqāna`, `šabānaruz`, `šöwakī`; and the source examples for `hām-`, `nā-`, `lā-`, `bī-` and `bā-`.
+
+The comparison preserves the contrast between `döwla(t) → döwlaman` and `döwɫaman → döwɫamanī`; the latter is `-ī) suffixation on an already complex base. It also retains the distinct `-ī(n))/`-in) inventories, the exact printed `tawānāy), the non-diminutive lexical gloss of `pāča) ‘valley’, and the secondary-only status of `gāvān` and `bāqavān` under `-(a)vān). The source does not assign an individual productivity rating to `-gar` or `-čī`; neither is upgraded to a freely productive rule.
+
+The glossary remains a pre-draft checklist, not an independent authority. No morphemes or productivity rules are added; all evidence remains Harsini of Harsin. No learner lesson, quiz, answer key or index entry is created.
+
 ## 4. Assessment blueprint QA
 
 - WF01–WF06: consistent with the source audit's distinction among derivation, affix evidence, productivity, lexicalization and competing prefix/compound analyses.
