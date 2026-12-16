@@ -4473,5 +4473,19 @@
     },
     "limits": "No new PDF page-image inspection, corpus transcript, WAV, speaker/expert review, learner pilot or psychometric validation; Harsini-of-Harsin only; V4.11 remains Sorani teacher/research prose.",
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2HarsiniPlaceContainerPossessionSimilarityAccessorySuffixesConcordanceQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_PlaceContainerPossessionSimilarityAccessory_Suffixes_Concordance_QA_v1_0_2026-12-15.md",
+    "status": "pass-document-level-concordance; teacher-research-only; Harsin-only; publication-HOLD",
+    "source": "Belelli (2021), Chapter 4 §4.1, pp.213–218",
+    "compared": [
+      "laki/research-drafts/Harsini_Word_Formation_Lesson_Draft_v4_11_2026-12-09.md",
+      "laki/research-drafts/Harsini_Word_Formation_Glossary_Consolidated_v1_5_2026-12-09.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Productivity_MorphemeSegmentation_Audit_v1_0_2026-12-15.md",
+      "laki/research-drafts/Course2_Harsini_Derivation_Inventory_Lesson_Glossary_CrossAudit_v1_0_2026-12-15.md"
+    ],
+    "finding": "All five groups align: -(i)ssān place/region and season names; -dā(n) source-described container noun with one direct example; -man one adjective example döwla(t)→d döwlaman, kept separate from döwɫaman→döwɫamanī; -sān one resemblance example; -wāna/-wānik limited accessory/jewellery nouns related to bind/tie.",
+    "limits": "No new PDF page-image inspection, corpus transcript, WAV, expert/speaker review, learner pilot or psychometric validation; Harsini-of-Harsin only; V4.11 remains Sorani teacher/research prose.",
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
