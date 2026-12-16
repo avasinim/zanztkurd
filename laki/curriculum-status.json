@@ -4571,5 +4571,27 @@
       "WF01-WF12 assessment coverage gap remains open",
       "No learner release or lessons/index.json change"
     ]
+  },
+  "course2HarsiniGlossary66LexemeSourceBoundaryCrossAuditQA": {
+    "artifact": "laki/research-drafts/Course2_Harsini_Glossary_66Lexeme_SourceBoundary_CrossAudit_QA_v1_0_2026-12-15.md",
+    "status": "66-row-core-table-cross-audit-pass-after-boundary-wording-correction; not-full-glossary-audit; teacher-research-only; Harsin-only; publication-hold",
+    "coverage": {
+      "derivationalSuffixExamples": 15,
+      "prefixDerivedForms": 9,
+      "lexicalReduplicationAndSoundSymbolic": 10,
+      "distributiveRepeatedWord": 5,
+      "copulativeCompounds": 5,
+      "determinativeCompounds": 22,
+      "total": 66
+    },
+    "finding": "Boundary audit §4.1 previously cited māŋašöw and pīražin as confirmed internal -a- examples, conflicting with §3.3/§3.4 and the glossary. Corrected §4.1 to state the general linker rule without those unsegmented forms.",
+    "limits": [
+      "Separate 27-row §2.1 additional-example table not included",
+      "No new printed-page image inspection; PDF retrieval endpoint inaccessible",
+      "No corpus transcript/WAV or independent Harsini speaker/teacher review",
+      "No learner pilot or psychometric analysis",
+      "Harsini of Harsin only; glossary remains index/checklist; V4.11 remains Sorani teacher/research prose",
+      "WF01-WF12 assessment coverage gap remains open"
+    ]
   }
 }
