@@ -205,3 +205,10 @@ Added `laki/research-drafts/Course2_Laki_Harsini_Bin_Negative_Modal_Prefix_Inter
 Added `laki/research-drafts/Course2_Laki_Harsini_Bin_AudioCorpus_Access_Alignment_Feasibility_QA_v1_0_2026-12-16.md`. Bamberg repository metadata confirms seven Harsini texts, WAV audio ZIP (514 MB), all-text PDF (1.4 MB), and overview PDF (132.2 kB), recorded 10 Jan–27 Feb 2014. Belelli reports 58:53 total duration and 44 kHz WAV. No token-level time alignment is exposed in the landing-page metadata inspected; text locators are not timestamps. No audio or PDF was retrieved or listened to in this audit. Acoustic verification and learner release remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 27. Harsini bīn transcript/audio start-time crosswalk — §325 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_Harsini_Bin_Transcript_Audio_StartTime_Crosswalk_QA_v1_0_2026-12-16.md`. Belelli Chapter 5 prints start offsets for the six §3.13.11.2 examples: (361) [1:108] 07:11 M.G.; (362) [1:115] 07:50 M.G.; (363) [1:109] 07:26 M.G.; (364) [7:16] 01:10; (365) [6:170] 12:38; (366) [3:49] 02:51. Each annotation unit has a unique corresponding audio segment and parenthesized time is its beginning time. These are start offsets, not full segment intervals. No WAV downloaded or listened to; exact file mapping, offset origin, acoustic verification and native-speaker review remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
