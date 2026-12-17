@@ -6283,5 +6283,33 @@
       "no main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsiniSeeStemSurfaceFormCrossReferenceQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_SeeStem_SurfaceForm_CrossReference_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "source-cross-section-consistency-PASS; reconstructed-vs-corpus-evidence-PASS; provisional-transcription-warning-PASS; audio-verification-HOLD; native-speaker-review-HOLD; cross-variety-generalization-HOLD; learner-release-HOLD",
+    "evidence": {
+      "become": {
+        "past": "bī-",
+        "present": "bu-",
+        "reconstructedPrefixForm": "*wu-",
+        "examples": "(361)-(366)"
+      },
+      "see": {
+        "past": "dī-",
+        "present": "*bīn-",
+        "reconstructedPrefixForm": "*wīn-",
+        "corpusExample": "möünī [1:88]",
+        "derivation": "*ma-bīn-im > *ma-wīn-im > möünim",
+        "complexVerb": "xāw ‘to dream’"
+      }
+    },
+    "actions": [
+      "created cross-section stem and surface-form QA",
+      "updated archive, evidence provenance and curriculum status",
+      "no learner content or quiz changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
