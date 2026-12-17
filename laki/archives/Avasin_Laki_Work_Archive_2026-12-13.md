@@ -3644,3 +3644,10 @@ Created `laki/research-drafts/Course2_Laki_Harsini_Bin_Negative_Modal_Prefix_Int
 Created `laki/research-drafts/Course2_Laki_Harsini_Bin_AudioCorpus_Access_Alignment_Feasibility_QA_v1_0_2026-12-16.md`. University of Bamberg's open Belelli corpus record lists seven Harsini texts (10 Jan–27 Feb 2014), a 1.4 MB PDF of all texts, a 514.0 MB WAV ZIP and a 132.2 kB corpus overview. Belelli reports 58:53 total audio and 44 kHz WAV recording. Landing-page metadata does not provide a per-token audio timestamp mapping; locators [1:108] etc. are text locators, not timecodes. No audio or PDF was downloaded/listened to in this audit. Acoustic verification remains HOLD; workflow specified for transcript-to-audio mapping and speaker/linguist review. No learner content, production data, main branch, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 325. Harsini bīn transcript-to-audio start-time crosswalk — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_Harsini_Bin_Transcript_Audio_StartTime_Crosswalk_QA_v1_0_2026-12-16.md`. Corrected/qualified §324: while the corpus landing page does not list token timecodes, Belelli's Chapter 5 transcription prints each annotation unit's start time. Crosswalk: (361) [1:108] 07:11 M.G.; (362) [1:115] 07:50 M.G.; (363) [1:109] 07:26 M.G.; (364) [7:16] 01:10; (365) [6:170] 12:38; (366) [3:49] 02:51. These are source-provided start offsets only, not complete intervals. No WAV was downloaded or listened to; acoustic verification remains HOLD. Exact WAV mapping, timestamp origin and native-speaker review remain HOLD. No learner content, production data, main branch, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
