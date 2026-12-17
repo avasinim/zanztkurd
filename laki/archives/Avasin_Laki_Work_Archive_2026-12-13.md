@@ -3658,3 +3658,9 @@ Created `laki/research-drafts/Course2_Laki_Harsini_Bin_Transcript_Audio_StartTim
 Created `laki/research-drafts/Course2_Laki_Harsini_Bin_SixExample_AudioPointer_Revalidation_QA_v1_0_2026-12-16.md`. Independently revalidated all six §325 start pointers against Chapter 5: Text 1 [1:108] 07:11 M.G.; [1:109] 07:26 M.G.; [1:115] 07:50 M.G.; Text 7 [7:16] 01:10; Text 6 [6:170] 12:38; Text 3 [3:49] 02:51. Corpus ZIP preview lists WAV files by matching text number (`laki-harsin_text-1.wav` through `-7.wav`). §5.1 says annotation units map uniquely to audio sections and parenthesized time is beginning time. Attempted direct ZIP retrieval failed; no WAV played or acoustically inspected. Acoustic verification remains HOLD. No learner content, production data, main branch, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 327. Harsini homographic verb-stem distinction: bīn ‘be/become’ vs *bīn- ‘see’ — 2026-12-16
+
+Created laki/research-drafts/Course2_Laki_Harsini_Homographic_Bin_Become_vs_See_Stem_Distinction_QA_v1_0_2026-12-16.md. Belelli §3.13.1.2 p.149 distinguishes ‘be/become’ PST bī-, PRS bu- (prefix-conditioned *wu-) from ‘see’ PST dī-, reconstructed PRS *bīn- (prefix-conditioned *wīn-). The latter is explicitly reconstructed and must retain asterisks; its attested example is möünī [1:88]. The ‘be/become’ paradigm and examples (361)–(366) remain separate in §3.13.11.2. No audio or cross-variety claim is added. Learner release remains HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
