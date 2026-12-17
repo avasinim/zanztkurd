@@ -3664,3 +3664,9 @@ Created `laki/research-drafts/Course2_Laki_Harsini_Bin_SixExample_AudioPointer_R
 Created laki/research-drafts/Course2_Laki_Harsini_Homographic_Bin_Become_vs_See_Stem_Distinction_QA_v1_0_2026-12-16.md. Belelli §3.13.1.2 p.149 distinguishes ‘be/become’ PST bī-, PRS bu- (prefix-conditioned *wu-) from ‘see’ PST dī-, reconstructed PRS *bīn- (prefix-conditioned *wīn-). The latter is explicitly reconstructed and must retain asterisks; its attested example is möünī [1:88]. The ‘be/become’ paradigm and examples (361)–(366) remain separate in §3.13.11.2. No audio or cross-variety claim is added. Learner release remains HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 328. Harsini ‘see’ stem and surface-form cross-reference audit — 2026-12-16
+
+Created laki/research-drafts/Course2_Laki_Harsini_SeeStem_SurfaceForm_CrossReference_QA_v1_0_2026-12-16.md. Cross-checked Belelli §3.13.1.2 p.149, §2.3 p.59, §3.13.2.1 p.154, and §3.13.11.2 pp.181–183. ‘See’ has PST dī- and reconstructed PRS *bīn- (> *wīn-); the source gives *ma-bīn-im > *ma-wīn-im > möünim ‘I see’ but explicitly calls the phonetic/graphic interpretation provisional. The complex verb xāw ‘dream’ is listed under PST dī-/PRS bīn- ‘see’. This remains separate from ‘be/become’ bī-/bu- and examples (361)–(366). Native-speaker/audio review and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
