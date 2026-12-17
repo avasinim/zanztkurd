@@ -219,3 +219,9 @@ Added `laki/research-drafts/Course2_Laki_Harsini_Bin_Transcript_Audio_StartTime_
 Added `laki/research-drafts/Course2_Laki_Harsini_Bin_SixExample_AudioPointer_Revalidation_QA_v1_0_2026-12-16.md`. Revalidated Chapter 5 offsets: Text 1 [1:108] 07:11 M.G.; [1:109] 07:26 M.G.; [1:115] 07:50 M.G.; Text 7 [7:16] 01:10; Text 6 [6:170] 12:38; Text 3 [3:49] 02:51. Repository ZIP preview lists text-number-matched WAV filenames. §5.1 defines these as audio-section start times. Direct ZIP retrieval failed; no WAV downloaded or played. Acoustic verification and learner release remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 29. Harsini homographic verb-stem distinction — §327 — 2026-12-16
+
+Added laki/research-drafts/Course2_Laki_Harsini_Homographic_Bin_Become_vs_See_Stem_Distinction_QA_v1_0_2026-12-16.md. Belelli §3.13.1.2 p.149 separates ‘be/become’ PST bī-, PRS bu- from ‘see’ PST dī-, reconstructed PRS *bīn- (prefix-conditioned *wīn-). Preserve asterisks and do not conflate with the §3.13.11.2 ‘be/become’ paradigm. Acoustic verification and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
