@@ -3651,3 +3651,10 @@ Created `laki/research-drafts/Course2_Laki_Harsini_Bin_AudioCorpus_Access_Alignm
 Created `laki/research-drafts/Course2_Laki_Harsini_Bin_Transcript_Audio_StartTime_Crosswalk_QA_v1_0_2026-12-16.md`. Corrected/qualified §324: while the corpus landing page does not list token timecodes, Belelli's Chapter 5 transcription prints each annotation unit's start time. Crosswalk: (361) [1:108] 07:11 M.G.; (362) [1:115] 07:50 M.G.; (363) [1:109] 07:26 M.G.; (364) [7:16] 01:10; (365) [6:170] 12:38; (366) [3:49] 02:51. These are source-provided start offsets only, not complete intervals. No WAV was downloaded or listened to; acoustic verification remains HOLD. Exact WAV mapping, timestamp origin and native-speaker review remain HOLD. No learner content, production data, main branch, merge or deployment changed.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 326. Harsini bīn six-example audio pointer revalidation — 2026-12-16
+
+Created `laki/research-drafts/Course2_Laki_Harsini_Bin_SixExample_AudioPointer_Revalidation_QA_v1_0_2026-12-16.md`. Independently revalidated all six §325 start pointers against Chapter 5: Text 1 [1:108] 07:11 M.G.; [1:109] 07:26 M.G.; [1:115] 07:50 M.G.; Text 7 [7:16] 01:10; Text 6 [6:170] 12:38; Text 3 [3:49] 02:51. Corpus ZIP preview lists WAV files by matching text number (`laki-harsin_text-1.wav` through `-7.wav`). §5.1 says annotation units map uniquely to audio sections and parenthesized time is beginning time. Attempted direct ZIP retrieval failed; no WAV played or acoustically inspected. Acoustic verification remains HOLD. No learner content, production data, main branch, merge or deployment changed.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
