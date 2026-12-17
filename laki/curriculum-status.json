@@ -6197,5 +6197,65 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsiniBinSixExampleAudioPointerRevalidationQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_Bin_SixExample_AudioPointer_Revalidation_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "six-start-pointers-revalidated-PASS; filename-mapping-from-repository-preview-PASS; Text1-speaker-MG-PASS; audio-download-HOLD; acoustic-listening-HOLD; native-speaker-review-HOLD; learner-release-HOLD",
+    "pointers": [
+      {
+        "example": 361,
+        "text": 1,
+        "locator": "[1:108]",
+        "start": "07:11",
+        "file": "laki-harsin_text-1.wav",
+        "speaker": "M.G."
+      },
+      {
+        "example": 362,
+        "text": 1,
+        "locator": "[1:115]",
+        "start": "07:50",
+        "file": "laki-harsin_text-1.wav",
+        "speaker": "M.G."
+      },
+      {
+        "example": 363,
+        "text": 1,
+        "locator": "[1:109]",
+        "start": "07:26",
+        "file": "laki-harsin_text-1.wav",
+        "speaker": "M.G."
+      },
+      {
+        "example": 364,
+        "text": 7,
+        "locator": "[7:16]",
+        "start": "01:10",
+        "file": "laki-harsin_text-7.wav"
+      },
+      {
+        "example": 365,
+        "text": 6,
+        "locator": "[6:170]",
+        "start": "12:38",
+        "file": "laki-harsin_text-6.wav"
+      },
+      {
+        "example": 366,
+        "text": 3,
+        "locator": "[3:49]",
+        "start": "02:51",
+        "file": "laki-harsin_text-3.wav"
+      }
+    ],
+    "access": "Attempted direct ZIP retrieval failed; no WAV downloaded or listened to; times are source start offsets only, not complete intervals.",
+    "actions": [
+      "created six-example audio pointer revalidation QA",
+      "updated archive, evidence provenance and curriculum status",
+      "no learner assessment or live lesson changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
