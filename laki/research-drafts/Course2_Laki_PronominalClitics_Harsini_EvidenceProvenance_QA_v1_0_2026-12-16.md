@@ -225,3 +225,9 @@ Added `laki/research-drafts/Course2_Laki_Harsini_Bin_SixExample_AudioPointer_Rev
 Added laki/research-drafts/Course2_Laki_Harsini_Homographic_Bin_Become_vs_See_Stem_Distinction_QA_v1_0_2026-12-16.md. Belelli §3.13.1.2 p.149 separates ‘be/become’ PST bī-, PRS bu- from ‘see’ PST dī-, reconstructed PRS *bīn- (prefix-conditioned *wīn-). Preserve asterisks and do not conflate with the §3.13.11.2 ‘be/become’ paradigm. Acoustic verification and learner release remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## 30. Harsini ‘see’ stem and surface-form cross-reference — §328 — 2026-12-16
+
+Added laki/research-drafts/Course2_Laki_Harsini_SeeStem_SurfaceForm_CrossReference_QA_v1_0_2026-12-16.md. Belelli §3.13.1.2 p.149 lists ‘see’ PST dī-, reconstructed PRS *bīn- (> *wīn-), with corpus form möünī [1:88]. §2.3 p.59 gives *ma-bīn-im > *ma-wīn-im > möünim but explicitly describes the transcription as provisional. §3.13.2.1 p.154 lists xāw ‘dream’ under the ‘see’ stem family. Keep this separate from ‘be/become’ bī-/bu- and examples (361)–(366). Audio verification, native-speaker review and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
