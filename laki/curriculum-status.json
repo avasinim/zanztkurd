@@ -6257,5 +6257,31 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsiniHomographicBinBecomeVsSeeStemDistinctionQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_Homographic_Bin_Become_vs_See_Stem_Distinction_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "source-lexical-distinction-PASS; reconstructed-vs-attested-separation-PASS; audio-verification-HOLD; native-speaker-review-HOLD; cross-variety-generalization-HOLD; learner-release-HOLD",
+    "distinction": [
+      {
+        "meaning": "be, become",
+        "past": "bī- (> wī-)",
+        "present": "bu- (> *wu-)",
+        "evidence": "§3.13.11.2; examples (361)–(366)"
+      },
+      {
+        "meaning": "see",
+        "past": "dī-",
+        "present": "*bīn- (> *wīn-)",
+        "evidence": "§3.13.1.2; example [1:88]; present stem reconstructed"
+      }
+    ],
+    "actions": [
+      "created lexical-stem distinction QA",
+      "updated archive, evidence provenance and curriculum status",
+      "no learner content, quiz or production data changed",
+      "no main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
