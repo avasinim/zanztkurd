@@ -6142,5 +6142,60 @@
       "no production data, main branch, merge or deployment"
     ],
     "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+  },
+  "course2LakiHarsiniBinTranscriptAudioStartTimeCrosswalkQA": {
+    "artifact": "laki/research-drafts/Course2_Laki_Harsini_Bin_Transcript_Audio_StartTime_Crosswalk_QA_v1_0_2026-12-16.md",
+    "date": "2026-12-16",
+    "status": "six-transcript-locators-crosswalked-PASS; printed-start-offsets-PASS; complete-audio-intervals-not-established; WAV-filename-and-offset-origin-HOLD; acoustic-listening-HOLD; native-speaker-review-HOLD; learner-release-HOLD",
+    "crosswalk": [
+      {
+        "example": 361,
+        "locator": "[1:108]",
+        "start": "07:11",
+        "speaker": "M.G.",
+        "text": 1
+      },
+      {
+        "example": 362,
+        "locator": "[1:115]",
+        "start": "07:50",
+        "speaker": "M.G.",
+        "text": 1
+      },
+      {
+        "example": 363,
+        "locator": "[1:109]",
+        "start": "07:26",
+        "speaker": "M.G.",
+        "text": 1
+      },
+      {
+        "example": 364,
+        "locator": "[7:16]",
+        "start": "01:10",
+        "text": 7
+      },
+      {
+        "example": 365,
+        "locator": "[6:170]",
+        "start": "12:38",
+        "text": 6
+      },
+      {
+        "example": 366,
+        "locator": "[3:49]",
+        "start": "02:51",
+        "text": 3
+      }
+    ],
+    "correction": "Chapter 5 transcript prints start times in parentheses for annotation units; corpus landing page does not separately list token timecodes. Offsets are starts only, not segment end times.",
+    "actions": [
+      "created transcript-to-audio start-time crosswalk QA",
+      "updated archive, evidence provenance and curriculum status",
+      "no WAV was downloaded or listened to",
+      "no learner assessment or live lesson changed",
+      "no production data, main branch, merge or deployment"
+    ],
+    "requiredCredit": "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
   }
 }
