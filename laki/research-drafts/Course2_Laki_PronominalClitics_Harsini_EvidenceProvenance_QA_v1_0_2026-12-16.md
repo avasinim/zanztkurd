@@ -212,3 +212,10 @@ Added `laki/research-drafts/Course2_Laki_Harsini_Bin_AudioCorpus_Access_Alignmen
 Added `laki/research-drafts/Course2_Laki_Harsini_Bin_Transcript_Audio_StartTime_Crosswalk_QA_v1_0_2026-12-16.md`. Belelli Chapter 5 prints start offsets for the six §3.13.11.2 examples: (361) [1:108] 07:11 M.G.; (362) [1:115] 07:50 M.G.; (363) [1:109] 07:26 M.G.; (364) [7:16] 01:10; (365) [6:170] 12:38; (366) [3:49] 02:51. Each annotation unit has a unique corresponding audio segment and parenthesized time is its beginning time. These are start offsets, not full segment intervals. No WAV downloaded or listened to; exact file mapping, offset origin, acoustic verification and native-speaker review remain HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 28. Harsini bīn six-example audio pointer revalidation — §326 — 2026-12-16
+
+Added `laki/research-drafts/Course2_Laki_Harsini_Bin_SixExample_AudioPointer_Revalidation_QA_v1_0_2026-12-16.md`. Revalidated Chapter 5 offsets: Text 1 [1:108] 07:11 M.G.; [1:109] 07:26 M.G.; [1:115] 07:50 M.G.; Text 7 [7:16] 01:10; Text 6 [6:170] 12:38; Text 3 [3:49] 02:51. Repository ZIP preview lists text-number-matched WAV filenames. §5.1 defines these as audio-section start times. Direct ZIP retrieval failed; no WAV downloaded or played. Acoustic verification and learner release remain HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
