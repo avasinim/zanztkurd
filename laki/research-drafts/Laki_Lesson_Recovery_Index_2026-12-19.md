@@ -3931,3 +3931,55 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Resolve the historical Course 2 numbering conflict before assigning an official lesson number.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 76. Course 2 adverbs: Harsini manner, time, place, quantity and degree (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Adverbs_Teacher_Preparation_v0_1.md`.
+
+### 76.1. Category and structure (Belelli 2021, §3.9, p. 126)
+
+- The adverb class is loosely defined and includes adjectives/nouns used adverbially and adverbial expressions; it overlaps formally with prepositions.
+- Adverbs may be simple or compound, function at clause/discourse level, and sometimes modify adjectives or other adverbs.
+- Distinguish adjective-adverbs (often manner) from adverb-nouns with nominal properties (prepositions/demonstratives, Ezafe, plural marking).
+- Harsini adverbs include Persian- and Arabic-origin forms; suffix-like endings must be analyzed item by item, not assumed productive across the board.
+
+### 76.2. Manner (§3.9.1, pp. 126–127)
+
+- Adjective-adverbs include `qašaŋ`, `xās`, `řās`, `amānatī`, `zü`, `nāxwidāgā(h)`.
+- Demonstrative/indefinite forms include `ījürī/ejürī`, `ajürī`, `har nuʕ`.
+- Arabic-origin examples include `hatman`, `ʕamdan`, `kwil(l)an`, `hödudan`.
+- Reduplicated expressions may be intensifying or distributive: `zīzī`, `töntön`, `yaka yak`.
+- Another construction places `va` or clitic `=a` before an abstract noun: `va/=a xwiš(h)āɫī` ‘happily’.
+
+### 76.3. Time (§3.9.2, pp. 127–128)
+
+- Adjective-adverbs: `zü` ‘early’, `dīr` ‘late’.
+- Nominal/deictic forms: `īmšöw`, `īla`, `anjā`, `iska`.
+- Arabic-origin forms include `alʔān`, `hālā`, `avaɫ`, `āxir`, `baʕd`, `baʕdan`, `belaxara`.
+- Other expressions include `pas`, `dī`, `dögila`, `duwāra`, `so/sob(h)`, `šöso`, `ye dafʕa`.
+- `har` has distinct indefinite, intensifying discourse-particle, and repetitive/emphatic adverbial functions; preserve the author's qualification of the repetitive reading.
+- Persian-like `-hā` and Harsini plural `-al` can occur in time adverbs; `zim(is)sānal` is Fattah-cited, not a Belelli corpus example.
+
+### 76.4. Place (§3.9.3, p. 128)
+
+- Mainly noun-adverbs, sometimes demonstrative or indefinite: `īlā`, `alā`, `har je`.
+- Forms include `ařyā/ařya`, `ařer`, `ařetā`, `dīm`, `era`, `vera`, `wira`, and preposition/clitic expressions `va/=a deyšt`, `dimā`, `sar`, `nām`, `nwā`, `xwor`, plus `maqrib`.
+- Plural `-al` can yield approximate-area `wirala`; reduplication yields `va/=a düredür` ‘from afar’.
+- Many place adverbs also function as prepositions or parts of complex predicates; classify by context, not gloss alone.
+
+### 76.5. Quantity and degree (§3.9.4, p. 128)
+
+- Quantity adverbs may precede adjectives to form absolute superlatives.
+- Demonstrative forms: `eqira`, `aqira`; indefinite form: `har čī`.
+- Other forms: `qirī`, `ye zaře`, `fira`; Arabic-origin `lāaqaɫ`, `faqat`.
+
+### 76.6. Publication safeguards
+
+- Preserve the four-part comparison: exact source form, supported morphological segmentation, word-by-word gloss, linguistic analysis.
+- Do not invent clause context for isolated lexical examples or morphology for opaque forms.
+- Separate corpus evidence from Fattah-cited forms and retain Harsini scope.
+- Verify pp. 126–128, text locators/audio and speaker/editor interpretations.
+- Resolve historical Course 2 numbering before assigning an official lesson number.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
