@@ -379,3 +379,54 @@ The table above retains the compact summary's own forms and labels. It does **no
 ### 14.5. Disposition
 
 The source's verbal-system classification and all listed summary forms are now recorded as a separate audit. The table is suitable as a research reference for planning Lesson 39, but **not yet approved learner-facing text**. Remaining work: compare the summary's exact glyphs against the PDF page image, prepare a Sorani explanation that distinguishes stem basis from tense/mood/aspect, review with a Harsini speaker, and keep Harsini evidence distinct from other Laki varieties.
+
+
+## 15. Coordination — primary-source audit (Belelli 2021, §3.14.1, printed pp. 195–196)
+
+**Source checked:** Belelli (2021), §3.14.1. This section describes coordination of clauses and sentences in Harsini. It is the source topic associated with Lesson 40 in the 2026-12-06 checkpoint, but the lesson-number conflict in §9.1 remains unresolved.
+
+### 15.1. Coordinating elements reported by the source
+
+| Form in source | Function / source translation | Source qualification |
+|---|---|---|
+| `=ö` | ‘and’ | Also used to coordinate clauses and sentences, not only words and phrases. |
+| `na ...(=ö) na` | ‘neither ... nor’ | Source example (412), p. 195. |
+| `či ...(=ö) či` | ‘whether ... or’; ‘both ... and’ | Source example (413), pp. 195–196; interpretation depends on construction/context. |
+| `yā` | ‘or’ | Can occur alone. |
+| `yā ...(=ö) yā` | ‘either ... or’ | Repeated disjunctive coordination. |
+| `valī` | ‘but, however’ | Adversative connective joining clauses/sentences of equal rank. |
+
+The source notes that conjunctions already described for word- and phrase-level coordination in §3.12 are also used at clause and sentence level.
+
+### 15.2. Source examples retained for verification
+
+- **(411), p. 195:** `kwič(i)k-a m-e=a dar=ī=ö ma-č-u` — source gloss: ‘stone-DEF IND-give.PRS=DRCT door=BP.3SG=CONJ IND-go.PRS.3SG’; translation: ‘He places the rock at its entrance and goes away’ [4:136].
+- **(412), p. 195:** `na jin=am na āyimīzā-yk=am` — source gloss: ‘neither sprite=COP.PRS.1SG nor human.being-INDF1=COP.PRS.1SG’; translation: ‘I’m neither a sprite nor a human being’ [1:46].
+- **(413), p. 195:** `či bi-gir-in či na-gir-in, ī řasm=a bās dāšt=ün` — the source glosses the paired clauses with ‘what SBJV-get.PRS-3PL what NEG-get.PRS-3PL’; translation: ‘whether they get it [i.e. a medical certificate] or not, they must maintain this [i.e. the pāxasür] tradition’ [laki_conv_1, 6:57–6:59].
+- **(414), p. 196:** `yā da māɫ=in yā dwā(n)za māɫ=in` — translation: ‘they are (composed by) ten or twelve house(hold)s’ [laki_conv_1, 11:08–11:10].
+- **(415), pp. 196–197:** a conditional exchange with `valī` ‘but’; preserve the complete source transcription and its segmentation from the printed page before using it as a learner example. The example is not reproduced here in full because the searchable extraction splits its lines and contains uncertain segmentation.
+
+### 15.3. Clause linking beyond conjunctions
+
+Belelli also reports that clauses and sentences may be joined after a noticeable pause through discourse particles and adverbs, including `=īš` ‘too’, `anü` ‘then’, `faqat` ‘only, just’, `āxir` ‘at last, finally’, `řāsī` ‘by the way’, and `yaʕnī` ‘that is to say’. These are not all coordinating conjunctions; retain the source's distinction between conjunctions and discourse-linking elements.
+
+The source further notes that subordinating elements are often omitted, leaving juxtaposed clauses (parataxis). In such cases, the existence and nature of the relation may only be inferred from context. Do not label every adjacent clause pair as coordination without checking its syntax and discourse context.
+
+### 15.4. Verbal mood and tense in coordinated / linked clauses
+
+The source gives a general semantic tendency: Subjunctive forms occur where there is eventuality, contingency or uncertainty; Indicative forms where reality is expressed; the Imperfect normally expresses irreality. It explicitly cautions that tense choice is semantically motivated rather than governed by rigid agreement rules. Present this as the author's generalization about Harsini, not an exceptionless formula for every Laki variety.
+
+### 15.5. Four-part analysis model — example (412)
+
+1. **Source form:** `na jin=am na āyimīzā-yk=am`.
+2. **Morphological segmentation:** preserve the source segmentation as two coordinated negative nominal predicates: `na jin=am` + `na āyimīzā-yk=am`.
+3. **Word-by-word gloss:** neither + sprite=COP.PRS.1SG + nor + human.being-INDF1=COP.PRS.1SG.
+4. **Linguistic analysis:** the repeated negative coordinator `na ... na` links two nominal predicates, each carrying the 1SG present clitic copula; the construction means ‘I am neither a sprite nor a human being’. The source's English translation is idiomatic and should not be used to infer extra morphology.
+
+### 15.6. Editorial limits and disposition
+
+- This is Harsini evidence from Belelli (2021); it is not automatically a universal Laki coordination inventory.
+- Preserve clitic attachment, parenthesized segments, and source transcription. Do not silently normalize `kwič(i)k-a`, `dwā(n)za`, or other forms.
+- Example (415) requires page-image inspection before full transcription and learner use.
+- The source's discourse particles, parataxis, and mood tendencies belong in distinct explanatory subsections; do not collapse them into a list of conjunctions.
+- A learner-ready Lesson 40 still requires complete visual verification, a Sorani pedagogical rewrite, exercises, and dialect comparison. The lesson number remains provisional until the competing historical sequences are resolved.
