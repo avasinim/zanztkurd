@@ -2903,3 +2903,28 @@ The older appendix v0.1 lists general linguistic references (including Ladefoged
 4. Retain the publication gate: only verified, Laki-language learner content with variety-labeled evidence can enter the learner catalog.
 
 This cross-check updates the research recovery index only. No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
+
+
+## 48. Course 2 Lessons 73–77 audit addendum recovered (2026-12-20)
+
+**File inspected:** `Avasin_Laki_Lessons_73-77_Audit_Addendum_v0.1.docx`. This is a source-audit memorandum, not the original lesson texts and not learner-facing Laki prose. Its evidence is explicitly limited to Harsini in Belelli (2021), especially §§3.13.1–3.13.10, pp.144–178.
+
+### 48.1. Lesson-by-lesson audit findings
+
+| Lesson | Topic | Source-bound finding / editorial restriction |
+|---|---|---|
+| 73 | Present and past stems | The verbal system uses two principal stems. The present stem is not generally predictable from the infinitive/past stem; preserve listed irregularities and do not invent starred/unattested forms. |
+| 74 | Present Indicative and Preterite | Present Indicative uses `ma-` (with the stated vowel-conditioned placement) + present stem + personal ending; in Harsini it may also express future time. Preterite uses past stem + personal ending; 3SG ending is zero. Keep the two stem sets and endings distinct. |
+| 75 | Imperfect | `ma-` + past stem + personal ending. The addendum labels this a feature reported for Kermanshahi Laki varieties; do not generalize to all Laki. Preserve the documented variation around `-ā-`, /y/ and /ī/ rather than formulating an exceptionless rule. |
+| 76 | Present Subjunctive, Imperative, Prohibitive | Present Subjunctive: `bi-` + present stem + personal ending; negation uses `na-`. Imperative is limited to 2SG/2PL; prohibitive uses `na-` + present stem. Some plural imperative/subjunctive distinctions depend on context; irregular verbs such as ‘have’ need separate treatment. |
+| 77 | Past Subjunctive | `bi-` + past stem + past personal ending is reported, especially in past counterfactual conditionals. Evidence in the Harsini corpus is limited and Belelli treats the description as provisional. Do not present a complete productive paradigm as settled. |
+
+### 48.2. Required verification before approval
+
+The addendum itself requires comparing the original lesson texts with Belelli's source pages 159–161 and summary table on p.178, checking every person ending and every example's variety label, page, example number, gloss and confidence. The memo cannot replace the original Lessons 73–77.
+
+### 48.3. Recovery status
+
+The Course 2 audit evidence for Lessons 73–77 is now located and recorded, but the original learner-facing lessons remain unverified. The provisional status of Lesson 77 and the variety restriction on Lesson 75 must remain visible. No new verb forms or paradigms have been added.
+
+This entry updates the internal recovery index only. No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
