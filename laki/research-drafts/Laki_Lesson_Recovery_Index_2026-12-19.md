@@ -2062,3 +2062,76 @@ Belelli identifies six semantic functions for Harsini adverbial clauses: tempora
 6. This is an audit of Harsini data documented by Belelli, not a standardized description of all Laki varieties.
 
 **Disposition:** §3.14.2.3, pp.202–208, has been organized by semantic function and checked against examples (432)–(453). This research section is not an approved learner lesson. The next source unit is §3.14.2.4, Conditional clauses, p.208.
+
+
+## 36. Harsini conditional clauses — source audit
+
+**Primary source:** Sara Belelli (2021), §3.14.2.4, pp.208–210, examples (454)–(459).
+
+### 36.1. Structure and principal marker
+
+- Conditional sentences contain a protasis (the dependent clause expressing the condition) and an apodosis (the main clause expressing the consequence).
+- The most frequent conditional conjunction is `a(ga)r` ‘if’. The source writes the form with parentheses to preserve the attested variation.
+- The choice of verb forms in the protasis and apodosis is determined by the meaning and temporal interpretation of the conditional, not by one mechanical tense-agreement rule.
+- The three patterns explicitly described in this subsection are: realizable/possible present or near-future conditions; realizable conditions whose realization is anterior to the apodosis in a future context; and past counterfactual conditions.
+
+### 36.2. Realizable conditions in the present or immediate future
+
+When the protasis describes a condition that is possible or realizable in the present or immediate future, its verb is normally Present Subjunctive. The apodosis may use Present Indicative with future or habitual value, or an Imperative.
+
+The same pattern can describe a condition whose realization reliably triggers the event in the main clause. A Present Indicative in the protasis is rare but is reported as possible.
+
+**Four-part example analysis — Present Subjunctive in the protasis (454):**
+1. **Source form:** `agar si dit-a=t b-e-y ni-ma-kwiš-(i)m-a=t valī xu dī ar n-e-y ma-xwa-m-a=t`.
+2. **Morphological segmentation:** `agar` (if) + `si dit-a=t` (three daughter-PL=DEF=BP.2SG) + `b-e-y` (SBJV-give.PRS-2SG) + `ni-ma-kwiš-(i)m-a=t` (NEG-IND-kill.PRS-1SG-NA=BP.2SG) + `valī` (but) + `xu` (well) + `dī ar` (then if) + `n-e-y` (NEG-give.PRS-2SG) + `ma-xwa-m-a=t` (IND-eat.PRS-1SG-NA=BP.2SG).
+3. **Word-by-word meaning:** if + your three daughters + you give + I will not kill you + but + well then if + you do not give + I will eat you.
+4. **Linguistic analysis:** the first protasis uses Present Subjunctive `b-e-y`; its apodosis uses Present Indicative with future interpretation. A second conditional is coordinated adversatively with `valī`. The source translation is ‘If you’ll give (me) your three daughters I won’t kill you but, well then, if you won’t give them (to me) I’ll eat you’ [2:18]. Preserve the parentheses in `-(i)m`; they indicate the source's transcription/analysis and must not be silently normalized.
+
+**Four-part example analysis — habitual or predictable consequence (455):**
+1. **Source form:** `agar ʕavaz=ī na-ka-n kišt ni-m-e`.
+2. **Morphological segmentation:** `agar` (if) + `ʕavaz=ī` (change=BP.3SG) + `na-ka-n` (NEG-do.PRS-3PL) + `kišt` (crop) + `ni-m-e` (NEG-IND-give.PRS-3SG).
+3. **Word-by-word meaning:** if + its change + they do not make + crop + it does not yield.
+4. **Linguistic analysis:** the protasis expresses a realizable condition with Present Subjunctive morphology, while the apodosis expresses the resulting general/habitual consequence in the Present Indicative. Source translation: ‘If they don’t change it [i.e. cultivation], it [i.e. the field] does not yield crop’ [laki_conv_1, 10:06–10:11].
+
+**Four-part example analysis — rare Present Indicative in the protasis (456):**
+1. **Source form:** `ar fārsī har_kām=īš=a m-uš-in masxare=a`.
+2. **Morphological segmentation:** `ar` (if) + `fārsī` (Persian) + `har_kām=īš=a` (anyone=ADD=IND) + `m-uš-in` (IND-say.PRS-3PL) + `masxare=a` (ridiculous=COP.PRS.3SG).
+3. **Word-by-word meaning:** if + in Persian + anyone too + says + it is ridiculous.
+4. **Linguistic analysis:** unlike the more usual Present Subjunctive protasis, this example has Present Indicative `m-uš-in`. Belelli explicitly characterizes this pattern as rare but seemingly possible; it must not be taught as the default. Source translation: ‘If anyone, well, tells (it in) Persian, it’s ridiculous’ [laki_conv_1, 2:57–3:00].
+
+### 36.3. Anterior realizable conditions in a future context
+
+When a realizable condition in the protasis is understood as occurring before the event in the apodosis, in a future-oriented context, the protasis may use a Past tense, generally Preterite or Pluperfect. Belelli notes that these forms function in this environment like a Past Subjunctive. This is a semantic interpretation of the conditional construction; it does not mean that every Preterite or Pluperfect is morphologically a Past Subjunctive.
+
+**Four-part example analysis — anterior condition with Preterite (457):**
+1. **Source form:** `agar kas-ī hāt-ø b-öwr-ī vagard ī ču=a, ču bi-n-ī=an=ī ne-yl-ī`.
+2. **Morphological segmentation:** `agar` (if) + `kas-ī` (person-INDF1) + `hāt-ø` (come.PST-3SG) + `b-öwr-ī` (SBJV-take.PRS-3SG) + `vagard` (with) + `ī ču=a` (this wood=DEM) + `ču` (wood/club) + `bi-n-ī=an=ī` (SBJV-put.PRS-3SG=DRCT=BP.3SG) + `ne-yl-ī` (NEG-let.PRS-3SG).
+3. **Word-by-word meaning:** if + someone + had come + to take + with + this stick + (the) stick + he would put/hit him + he would not let (him).
+4. **Linguistic analysis:** the protasis contains the Past form `hāt-ø`, while the apodosis contains Subjunctive forms. The source interprets the Past form in the protasis as anterior to the main event in a future-oriented conditional. Source translation: ‘If someone would have come to take it, with this club, he would hit him with the club and wouldn’t let him (take it)’ [5:39]. The translation's English conditional wording should not be mistaken for the Harsini morphological labels.
+
+**Four-part example analysis — multiple conditional clauses (458):**
+1. **Source form:** `ar mi eʕdām bī-m ar sar-im biřyā-ø ar har_čī=a bin=im kird=ün žin-a māɫ-a nega(h)dārī bi-k-e`.
+2. **Morphological segmentation:** `ar` (if) + `mi` (1SG) + `eʕdām bī-m` (execution become.PST-1PL) + `ar sar-im biřyā-ø` (if head=BP.1SG cut.PST.PASS-3SG) + `ar har_čī=a bin=im kird=ün` (if whatever=DRCT to=BP.1SG do.PST=COP.PST.3PL) + `žin-a māɫ-a` (wife-DEF house-DEF) + `nega(h)dārī bi-k-e` (care SBJV-do.PRS-3SG).
+3. **Word-by-word meaning:** if + I + become executed + if + my head + is cut + if + whatever + they do to me + the wife + the house + takes care.
+4. **Linguistic analysis:** the utterance chains several conditional clauses and ends with a Subjunctive apodosis concerning the speaker's wife's care of the household. The source translation is ‘If I would be executed, if my head would be cut off, whatever they might do to me, at least (my) wife would take care of the house’ [6:166]. Preserve the repeated `ar` clauses rather than compressing them into one simplified conditional.
+
+### 36.4. Past counterfactual conditions
+
+When the condition was possible in the past but did not become true (a counterfactual hypothesis), the protasis uses Past Subjunctive and the apodosis uses Imperfective. Belelli explicitly says that it remains unclear whether Imperfective may replace Past Subjunctive in the protasis, as in Persian. This uncertainty must be retained.
+
+**Four-part example analysis — past counterfactual (459):**
+1. **Source form:** `a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im`.
+2. **Morphological segmentation:** `a(ga)r` (if) + `bi-zānis(t)-ā-m=a` (SBJV-know.PST-PST.SBJV-1SG=IND) + `ma-hāt-im` (IND-come.PST-1SG).
+3. **Word-by-word meaning:** if + I had known + I would have come.
+4. **Linguistic analysis:** the protasis carries the Past Subjunctive and the apodosis the Imperfective, the pattern Belelli gives for an unrealized past condition. Source translation: ‘If I had known, I would have come’ (Fattah 2000:736). The source's parentheses in `a(ga)r` and `zānis(t)` are retained.
+
+### 36.5. Publication limits and disposition
+
+1. Teach the protasis/apodosis distinction explicitly; do not label both clauses simply as ‘if-sentences’.
+2. Present Subjunctive is the normal form for realizable present/immediate-future conditions, but the rare Indicative example (456) must remain documented.
+3. Distinguish past forms functioning as Past Subjunctive in anterior realizable conditions from the morphological Past Subjunctive paradigm itself.
+4. For past counterfactuals, preserve the reported Past Subjunctive + Imperfective pattern and the author's explicit uncertainty about an Imperfective protasis.
+5. Keep the forms `a(ga)r`, parentheses, clitics, and source segmentation intact. Do not normalize the transcription or invent a regular paradigm from these six examples.
+6. This evidence documents Harsini as described by Belelli; it is not sufficient to impose the same conditional system on all Laki varieties.
+
+**Disposition:** §3.14.2.4, pp.208–210, has been audited against examples (454)–(459). The four conditional patterns and the source's uncertainty are recorded. This section is a research audit, not an approved learner lesson. The next stage is to reconcile the whole §3.14 subordination unit and then proceed to Chapter 4 word formation (derivation, reduplication, and compounding), without silently changing the existing course numbering.
