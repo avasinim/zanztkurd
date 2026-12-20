@@ -4358,3 +4358,19 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide comparison, learner-facing adaptation, assessment and final editorial approval remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Teacher-preparation file commit: `6767d429edcd375fd8211c072c863dbe6faafbed`.
+
+
+## 93. Course 2: Harsini possessive verb dāštin / dir- (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Possessive_Verb_Dastin_Dir_Teacher_Preparation_v0_1.md`.
+
+- Prepared Belelli (2021), §3.13.6.1–§3.13.8 and §3.13.12, with possessive examples in §3.1.3.2 and §3.3.2.
+- Recorded the Present stem dir- and Past stem dāšt-, affirmative and negative Present Indicative paradigms, and the Preterite paradigm.
+- Preserved the irregular Present Indicative pattern without ma- and negative ner- forms; kept the source's person syncretism.
+- Recorded the irregular Present Subjunctive based on the Past stem plus Past clitic copula, formally identical to the Pluperfect for this verb only.
+- Added four-part analyses of possessive examples (46), (49), (57), (98) and progressive examples (383)–(385); distinguished possession from progressive auxiliary use.
+- Recorded the past progressive pattern in example (386) and the source's statement that the progressive periphrasis does not permit negation.
+- Kept dāštin ‘have’ separate from hā-/ha- existential forms and the clitic copula; did not treat the English gloss ‘there is/has’ as a morphological analysis.
+- Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide comparison, learner-facing adaptation, assessment and final editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Teacher-preparation file commit: `056527dc9c6bf947c3075d74b92e26fd5d5fbdf4`.
