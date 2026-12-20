@@ -2811,3 +2811,51 @@ The Course 2 2026-11-28 record conflicts with the 2026-12-06 checkpoint for Less
 The closeout snapshot states that most recovered material is Sorani-language research/teaching scaffolding about Harsini, not finished learner prose written in Laki. The final courses must be written in Laki, supported by verified language data, and represent documented varieties without treating Harsini as universal. Lessons 1–34 and other missing texts must be recovered from historical files/conversations rather than reconstructed from memory.
 
 This section is an archival recovery record only. It creates no learner-facing lesson, makes no public catalog change, and does not declare either course complete.
+
+
+## 46. Course 1 source-log and phonology-addendum audit (2026-12-20)
+
+**Files inspected:** `Avasin_Laki_Phonology_Addendum_v0.2.docx` and `Avasin_Laki_Research_Log_v0.3.docx` in the Library. This is a source-record audit, not a reconstruction of missing lesson texts.
+
+### 46.1. Phonology addendum — claims and release constraints
+
+The addendum records three non-equivalent vowel inventories:
+
+| Source | Variety / scope | Reported inventory | Audit status |
+|---|---|---|---|
+| Belelli (2021), pp.39 ff. | Harsini | 9 vowel phonemes | Source attribution recorded; individual inventory and marginal-vowel analysis still require primary-page/audio verification. |
+| Geravand et al. (2021) | Kuhdasht | 9 simple vowels + 6 diphthongs | Keep separate from Harsini; verify the article's definitions and inventory table before teaching. |
+| Ahmadi et al. (2025), Oxford Handbook | Laki data; exact variety/method not resolved in the addendum | 8 vowels | Do not treat as a universal Laki inventory; full chapter and variety scope must be inspected. |
+
+The addendum explicitly warns that phonemes, allophones, diphthongs and marginal sounds must not be conflated. It proposes a comparative vowel lesson, but an IPA chart must wait until each segment is verified against the source and audio. It also says the full PDF reading and audio-file review were not complete when the addendum was written.
+
+**Release decision:** the vowel-inventory lesson remains a comparative research draft, not a final Laki-wide chart. No new IPA symbols, example words, or recordings are authorized by this addendum alone.
+
+### 46.2. Research Log v0.3 — recovered Course 1 teaching plan
+
+The log identifies Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (Bamberg Studies in Kurdish Linguistics 2; 516 pages plus maps; DOI 10.20378/irb-51703; CC BY 4.0) as the primary descriptive source for Harsini. It identifies the seven-text Harsini corpus and records that metadata was checked, but the corpus PDF/audio had not yet been downloaded and aligned at the time of the log. It also identifies Moradi (2015), Taghipour (2017), Belelli (2024), and the Kuhdasht phonology study as supplementary sources with variety-specific scope.
+
+The log's explicit first lesson plan is **“language, variety, and research method”**, not a vowel inventory lesson:
+- distinguish language, dialect, and the geographical scope of a study;
+- introduce Harsini and Harsin using Belelli (2021), Part I;
+- compare Harsin and Kuhdasht only through separately attributed sources;
+- introduce corpus, transcription, and sound-file documentation;
+- require students to record source, locality, page/file, and data type for each example.
+
+The log states that this lesson's theoretical source for general linguistic concepts still needs to be selected. It also states that the lesson's exercises and assessment must use only material actually taught, and no new linguistic examples should be added before page-level checking.
+
+### 46.3. Verified versus pending claims in the log
+
+**Recorded as verified in v0.3:** bibliographic identity of Belelli (2021); general book structure; Harsini corpus metadata, seven texts and recording dates; official abstract/metadata for Moradi (2015) and Taghipour (2017).
+
+**Recorded as pending in v0.3:** full reading of Belelli's PDF; alignment of corpus transcripts with audio; full reading of Moradi and Taghipour; page-by-page verification of the Kuhdasht study and other regional sources.
+
+### 46.4. Consequences for Course 1 recovery
+
+1. Preserve the Course 1 opening lesson plan as a distinct “language, variety, and research method” unit; do not silently relabel it as the vowel lesson.
+2. Keep the 8/9-vowel and 6-diphthong reports attributed to their own sources and varieties.
+3. Do not prepare a definitive Laki-wide IPA chart or learner assessment until the primary pages and recordings have been reviewed.
+4. The v0.3 log does not supply verbatim learner-ready texts for Lessons 1–25 or an exact per-lesson mapping. Recover those from their original lesson files/conversations; do not infer them from the aggregate topic list.
+5. The final course lessons must be written in Laki, while Sorani research notes remain separate scaffolding.
+
+This audit updates the internal evidence register only. No lesson files, learner catalog entries, public pages, production data, or deployment were changed.
