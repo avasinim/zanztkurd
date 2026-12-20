@@ -6285,3 +6285,14 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - ڕاستکردنەوە: `=a` لە (121) نابێت بە دڵنیایی cliticی کەسیی 3SG بژمێردرێت؛ footnote 114 compound marker و نادیاریی ezāfe باس دەکات.
 - نموونەی ڕاستەوخۆی reflexive direct object لەم لیستی (121)–(127)دا نییە؛ نموونەی نوێ دروست نەکراوە.
 - کۆمیتی فایل: `120d3f1645b4ec9c54d9bebd6cd628f34b098c21`.
+
+
+## بەشی ٢٣٥ — reciprocal: `yak` بەرامبەر `yaktir(ik)ī`
+- فایل: `laki/research-drafts/Course2_Harsini_Reciprocal_Yak_vs_Yaktir_Examples_128_129_Section_235_v0_1.md`
+- Belelli (2021), §3.3.3, p.103: Fattah (2000:292) فۆرمی نەگۆڕی `yaktir(ik)ī` بە واتای one another باس دەکات، بەڵام لە corpusی Harsiniی Belelli بەو واتایە نەدۆزراوەتەوە.
+- ژمارەی `yak` بە واتای reciprocal لە DoBeS و corpusی Harsin پشتڕاست کراوەتەوە.
+- (128): `yak` دووجار بە واتای each other؛ تۆماری `laki_conv_1`، 14:57–15:01.
+- (129): `mil yak=arā` = on one another؛ وەرگێڕانی ئازاد “again and again”.
+- (216) `yak-tir-ī` واتای “another one” هەیە و نابێت بە reciprocal تێکەڵ بکرێت؛ footnote 115یش `yaktīrī`ی [7:54] بە indefinite دەزانێت.
+- Transcript و دەقی چاپکراو پشکنراون؛ WAV گوێی لێ نەگیراوە.
+- کۆمیتی فایل: `70e32b875e7699e5d62c8fbff0bd7ddb9dc8d244`.
