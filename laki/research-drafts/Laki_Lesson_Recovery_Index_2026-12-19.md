@@ -4873,3 +4873,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Harsini-specific evidence only. Audio alignment, speaker validation, and cross-dialect comparison remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `6b558a1c2b84f7381abee0635535c801bf7b4e98`.
+
+
+## 127. Course 2: Harsini hardik and har dö — ‘both’ (193)–(195) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Hardik_HarDo_Both_Examples_193_195_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.6, p.115, examples (193)–(195), using the four-field format.
+- Distinguished *hardik* ‘both’, attested both pronominally in (193) and adjectivally in (194), from *har dö*, attested adjectivally only once in (195).
+- Retained the source's caution that the available evidence does not establish whether *har dö* can also be used pronominally.
+- Preserved the source observation that the modified noun is normally singular while the verb shows plural agreement, without forcing every individual example into one agreement pattern.
+- Preserved the gloss uncertainty `POST?` in (194) and the source's COP.PRS.3SG gloss on `=a` in (193).
+- Harsini-specific evidence only. Audio alignment, full syntactic-context check for (195), speaker validation, and cross-dialect comparison remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `8e9770b3025937053569e28f789e0f9b56992d19`.
