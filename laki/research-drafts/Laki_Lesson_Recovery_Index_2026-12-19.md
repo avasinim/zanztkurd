@@ -5700,3 +5700,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - WAV filenames, file-to-text mapping, file-level durations/sample rates, printed Table 15 image inspection, listening, diarization and timestamp alignment remain pending.
 - Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
 - Audit file commit: cd59f6f499a4f71e01e6085f81c0b860ffd0ee10.
+
+
+## 186. Course 2: Harsini Text 1 *Nameyna* — narrative and fully glossed text crosswalk (2026-12-20)
+
+**New audit:** `laki/research-drafts/Course2_Harsini_Nameyna_Text_and_Fully_Glossed_Version_Crosswalk_Section_186_v0_1.md`.
+
+- Opened the complete searchable monograph PDF through the University of Naples L'Orientale repository route; confirmed the book's contents and relevant transcription/glossing conventions.
+- Verified that Chapter 5 Text 1 *Nameyna* begins at printed p.231 and Chapter 6's fully glossed Text 1 is the same narrative beginning at printed p.343. It is not an eighth narrative.
+- Recorded the author's provisional-transcription caveat and the source's use of hyphens, equals signs, periods, underscores, `NA`, and uncertainty markers.
+- Listed grammar cross-reference anchors [1:1], [1:15], [1:19], and [1:132–134] as future collation targets; did not claim they have already been matched line-by-line across both chapters.
+- Defined four-field comparison and explicit alignment statuses: exact match, orthographic variation, segmentation difference, gloss discrepancy, context required, unmatched, and pending image/audio.
+- Full PDF text was searchable in the web source, but local binary download failed. Chapter 5/6 sequential collation, page-image review, official audio ZIP download/listening, filename mapping and timestamps remain pending.
+- Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
+- Audit file commit: b1222cb9624678e2aeb5f08943ee61afe5cb30f2.
