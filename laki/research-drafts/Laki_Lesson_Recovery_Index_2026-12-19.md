@@ -6317,3 +6317,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: c44b894fcc0b27b9ea97478388cebfdcc30941e5
 - Focus: §3.2.1, printed pp.92–93; superlative suffix -tirīn = -tir + -īn; adjective precedes noun without ezāfe; scarce corpus evidence, sole attested corpus occurrence `be(h)tarīn řī`; inherited/irregular forms; absolute intensification with `fira/xeylī` and reduplication.
 - Caveat: `nizīktirīn` and `dürtirīn` are cited forms, while the author explicitly notes scant superlative corpus examples. Do not imply they are corpus sentence attestations.
+
+
+## Section 239 — Inherited and irregular comparatives (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Irregular_Comparatives_Inherited_Bases_xu_beh_bish_Section_239_v0_1.md`
+- Commit: 505f963f4359d65c4456865be93a285528b330c3
+- Focus: §3.2.1, printed p.92; productive-base forms `xutir/xāstir`, `xutirīn/xāstirīn`, `zīyādtir/firatir`; inherited comparative bases `beh` and `bīš` in `be(h)tir/be(h)tirīn` and `bīštir`.
+- Caveat: `beh` and `bīš` do not occur independently in contemporary language according to Belelli; no superlative counterpart for `zīyād/fira` or `bīš` is listed here.
