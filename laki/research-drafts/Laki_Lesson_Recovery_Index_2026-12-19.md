@@ -6097,3 +6097,13 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - gloss ـی `mādar=am` بە BP.1PL لە چاپدا هاتووە، بەڵام وەرگێڕان «my mother» ـە؛ ناکۆکییەکە بۆ پشکنینی دەنگی/قسەکەر پارێزراوە.
 - سنوور: تەنیا یەک نموونەی بەڵگەدار؛ گوێگرتن لە [1:122] و پشتڕاستکردنەوەی قسەکەر هێشتا ماوە.
 - کۆمیتی فایل: `8ff4f81fa780dafff44f26f76d614fce901fa12a`.
+
+
+## بەشی ٢١٧ — خشتەی یەکگرتووی سیستەمی ڕستە مەرجییەکانی هەرسین
+- فایل: `laki/research-drafts/Course2_Harsini_Conditional_System_Synthesis_Section_217_v0_1.md`
+- سەرچاوە: Belelli (2021), §3.14.2.4، لاپەڕەکانی چاپکراوی 208–211، نموونەکانی (454)–(463).
+- خشتەی بەراوردی protasis/apodosis و فۆرمەکانی Present Subjunctive، Present Indicative، Preterite/Pluperfect بە کارکردی Past Subjunctive، Past Subjunctive و Imperfective زیاد کرا.
+- نموونەکانی (455)–(456) وەک بەڵگەی بەکارهێنانی Present Indicative لە protasis پارێزراون؛ بۆیە یاسای «هەموو protasis = Subjunctive» ڕەت کراوەتەوە.
+- جیاوازیی فۆرمی مۆرفۆلۆژی و کارکردی مەرجی ڕوون کراوەتەوە؛ نموونەی (459) دووبارەی (348) و نموونەی (460) دووخوێندنەوەییە.
+- سنوور: گوێگرتن لە دەنگ و پشتڕاستکردنەوەی قسەکەر هێشتا ئەنجام نەدراوە؛ ئەم بەشە تەنیا synthesis ـی نووسراوەییە.
+- کۆمیتی فایل: `0eeab19e07840c39708c7fe354c8ce23a84af609`.
