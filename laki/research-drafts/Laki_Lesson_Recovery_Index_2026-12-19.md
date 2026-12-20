@@ -3009,3 +3009,30 @@ Therefore, the earlier Section 49 warning must be read precisely:
 Update the Lesson 76/77 audit note to preserve this distinction: Present Subjunctive `na-` negation is explicitly described; the negative imperative has one attested `na-` example; the full Prohibitive paradigm is not established by that single token. No unsupported paradigm should be extrapolated.
 
 This is a research-index correction only. No learner-facing lesson, public catalog entry, production data, or deployment was changed.
+
+
+## 51. Course 2 Lessons 73–75: stem inventory and tense distinctions (2026-12-20)
+
+**Primary source:** Belelli (2021), Chapter 3, §§3.13.1–3.13.7, especially pp.144–172. This is a research audit, not a replacement learner lesson.
+
+### 51.1. Two principal stems and their limits
+
+The source distinguishes a Present stem and a Past stem. The Past stem is generally recoverable from the infinitive by removing `-(i)n`; the Present stem is not generally predictable from the Past stem and must be learned lexically. Some verbs show a regular-looking relationship, while many show stem alternations that cannot be reduced to one universal sound rule. Lesson 73 must therefore teach the two-stem distinction and document each verb pair separately, not promise a productive conversion formula.
+
+### 51.2. Present Indicative
+
+The Harsini Present Indicative is built from the Present stem, the personal endings in Table 12, and the present-tense prefix `ma-`. Belelli describes vowel-conditioned placement/realization of the prefix and notes that the tense may also refer to future events in context. The lesson must preserve the conditioning and not mechanically place `ma-` in one fixed position for every verb.
+
+### 51.3. Preterite
+
+The Preterite is built from the Past stem and the past personal endings in Table 14. Third-person singular has zero ending. The source explicitly distinguishes this from the Present endings, while noting that the other person endings are largely shared, with conditioned variants. Lesson 74 must not collapse the two paradigms or omit stem-final vowel conditioning.
+
+### 51.4. Imperfect
+
+The Imperfect is formed with `ma-` and the Past stem, with the Past personal endings. The source discusses this as a Kermanshahi/Harsini pattern; it must not be presented as a universal Laki rule. Preserve the reported vowel behavior and the source's examples, and distinguish its imperfective past meaning from the present indicative.
+
+### 51.5. Verification limits
+
+This audit records the construction-level analysis. Before a learner-ready conjugation chart is approved, every individual cell must be compared with the printed source table and the Harsini corpus, including the verb's exact Present/Past stem, suffix allomorph, phonological conditioning, and citation. The present note does not add reconstructed forms.
+
+No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
