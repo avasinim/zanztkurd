@@ -6274,3 +6274,14 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - footnote 114: لە دوو نموونەدا `=a`ی compound marker بەکارهاتووە، نە ezāfeی `=i`; قبوڵبوونی ezāfe پێویستی بە داتای زیاتر هەیە.
 - WAV گوێی لێ نەگیراوە؛ سنووری گشتاندن تەنیا Harsini.
 - کۆمیتی فایل: `90fb6886b8bb9cde7e0d308a235770c525a17433`.
+
+
+## بەشی ٢٣٤ — جیاوازیی wiž لە BPی ئاسایی
+- فایل: `laki/research-drafts/Course2_Harsini_Reflexive_wiz_vs_Bound_Pronouns_Section_234_v0_1.md`
+- بەراوردی Table 8 (BP) و Table 9 (reflexive): BP کەس/ژمارە دیاری دەکات؛ `wiž` واتای self/own دەهێنێت و زۆرجار بە BP ـەوە دەبەسترێت.
+- BP دەتوانێت بە ناو، نیشانەی خۆبەستە، کردار، پێشگر، ژمارە و quantifier ـەوە ببەسترێت؛ `wiž` لە نموونەکانی (121)–(127)دا تەواوکەری پێشگر، خاوەنداری و هاوئاماژەی بکەر/topic نیشان دەدات.
+- نموونەی بەراورد: (101) `bowa=m` = my father؛ (122) `dāstān wiž=ī` = her own story؛ (127) `ařā wiž=im/it`.
+- یاسای گشتیی reflexive: هاوئاماژە بە بکەر؛ (124) جەختکارانە وەک بکەر، (126)–(127) هاوئاماژەی topic.
+- ڕاستکردنەوە: `=a` لە (121) نابێت بە دڵنیایی cliticی کەسیی 3SG بژمێردرێت؛ footnote 114 compound marker و نادیاریی ezāfe باس دەکات.
+- نموونەی ڕاستەوخۆی reflexive direct object لەم لیستی (121)–(127)دا نییە؛ نموونەی نوێ دروست نەکراوە.
+- کۆمیتی فایل: `120d3f1645b4ec9c54d9bebd6cd628f34b098c21`.
