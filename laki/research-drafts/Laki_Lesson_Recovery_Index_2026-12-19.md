@@ -4830,3 +4830,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Source-page image review, audio/transcript alignment and speaker validation remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `b47d16e99dab42a3f4cc1d751c79ee9391b3ff86`.
+
+
+## 124. Course 2: yak(ī)/yek(ī) ‘one, somebody, someone’ — indefinite and distributive functions (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Yak_Yaki_Indefinite_Distributive_Examples_173_176_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.3.3, p.112, examples (173)–(176), each in the four-field format.
+- Distinguished indefinite/person-reference uses in (173)–(175) from distributive ‘each one’ in (176).
+- Identified two separate expressions in (176): `yak-ī` ‘each one’ and `ye čī` ‘one thing’.
+- Preserved source gloss `INDF1`, the `yak(ī)/yek(ī)` lexical variants, and the clitic sequence `yak-īk=yān=a`.
+- Explicitly did not misclassify (176) as reciprocal; reciprocal `yak` is handled separately in the preceding audit of (128)–(129).
+- Source-page image review, audio/transcript alignment and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `c26ecf81247b281791f748dd8373a8197f5e7171`.
