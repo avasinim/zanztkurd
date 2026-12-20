@@ -5741,3 +5741,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Pending: printed page-image inspection, exact Chapter 5/6 line collation, official audio file mapping and listening. No timestamp or emendation claimed.
 - Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
 - Audit file commit: 786aeed6286c4cc6f92013fb5b55e07f241f3ee1.
+
+
+## 189. Course 2: Harsini *Nameyna* [1:19] — three-way collation (2026-12-20)
+
+**New audit:** `laki/research-drafts/Course2_Harsini_Nameyna_Example_1_19_Three_Way_Collation_Section_189_v0_1.md`.
+
+- Collated Chapter 5 narrative [1:19] (printed p.235), Chapter 6 interlinear [1:19] (p.347), and §3.13.6.2 example (335) (p.167).
+- Chapter 5 form: `muše: «xwidā! ča bikam?»`; speaker M.G., source time label 00:44.
+- Chapter 6 form: `m-uš-e xwidā ča bi-ka-m`; gloss `IND-say.PRS-3SG God what SBJV-do.PRS-1SG`.
+- Grammar example (335) segments `ča bi-ka-m`, glosses `what SBJV-do.PRS-1SG`, and translates ‘What shall I do?’.
+- Found stable lexical/morphological content; Chapter 5 leaves `bikam` unsegmented while Chapter 6 and the grammar example segment it as `bi-ka-m`.
+- Classified as an interrogative Present Subjunctive; did not infer a separate future inflection from English ‘shall’.
+- Preserved differences in punctuation and spelling across text types. The printed 00:44 label is not a newly measured audio timestamp; no audio listening claimed.
+- Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
+- Audit file commit: 6370f2e1777749cbe45f2259bcb9179ebc3e802d.
