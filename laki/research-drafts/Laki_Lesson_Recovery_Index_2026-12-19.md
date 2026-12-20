@@ -1724,13 +1724,13 @@ The source notes that when both `va/=a` and `ařā` (or `vere`) are available in
 - In enumerations, the source describes a general tendency to repeat `=ö` after each coordinated item. A second attested strategy is juxtaposition with pauses, optionally placing the clitic before the final item.
 - The conjunction can be reinforced by the additive clitic `=īš`, ‘too/also’. This additive element does not replace the conjunction's coordinating function.
 
-**Four-part example analysis — repeated conjunction:**
+**Four-part example analysis — repeated conjunction (294):**
 1. **Source form:** `dā_zarā=ö mamüla=ö si gila dit` [7:12].
 2. **Morphological segmentation:** `dā_zarā=ö` (Dā.Zahrā=CONJ) + `mamüla=ö` (Mohammad.DIM=CONJ) + `si` (three) + `gila` (unit) + `dit` (girl).
 3. **Word-by-word meaning:** Dā Zahrā-and + little Mohammad-and + three + unit + girls.
 4. **Linguistic analysis:** `=ö` is repeated after the first two coordinated names/items; the final noun phrase follows without a further conjunction. Source translation: ‘Dā Zahrā, Mohammad and the three girls’.
 
-**Four-part example analysis — conjunction reinforced by additive clitic:**
+**Four-part example analysis — conjunction reinforced by additive clitic (296):**
 1. **Source form:** `žin=ö pyā=yš maxlut=in` [laki_conv_1, 4:19–4:21].
 2. **Morphological segmentation:** `žin=ö` (woman=CONJ) + `pyā=yš` (man=ADD) + `maxlut=in` (mixed=COP.PRS.3PL).
 3. **Word-by-word meaning:** woman-and + man-also + mixed-are.
@@ -1744,13 +1744,13 @@ The source records the following paired constructions for coordinated terms. The
 - `či … (=ö) či`: ‘whether … or’; also reported with the interpretation ‘both … and’.
 - `na … (=ö) na`: ‘neither … nor’.
 
-**Four-part example analysis — ‘both … and’:**
+**Four-part example analysis — ‘both … and’ (297):**
 1. **Source form:** `ham dit ham kwiř` [1:89].
 2. **Morphological segmentation:** `ham` (both) + `dit` (girl) + `ham` (and) + `kwiř` (boy).
 3. **Word-by-word meaning:** both + girl + and + boy.
 4. **Linguistic analysis:** the paired `ham … ham` construction correlates the two nominal conjuncts. No intervening `=ö` is present in this attestation. Source translation: ‘Both the girl and the boy’.
 
-**Four-part example analysis — ‘whether … or’:**
+**Four-part example analysis — ‘whether … or’ (298):**
 1. **Source form:** `či harsīn či sahana` [laki_conv_1, 18:34–18:35].
 2. **Morphological segmentation:** `či` (what/CONJ) + `harsīn` (Harsin) + `či` (what/CONJ) + `sahana` (Sahne).
 3. **Word-by-word meaning:** whether + Harsin + or/whether + Sahne.
@@ -1760,9 +1760,9 @@ The source records the following paired constructions for coordinated terms. The
 
 - `yā` means ‘or’ and can occur once between alternatives.
 - Repetition gives `yā … (=ö) yā`, ‘either … or’.
-- The source examples include both place alternatives and an open-ended alternative ending in `har_če` (‘whatever’).
+- The source examples include both place alternatives (299) and an open-ended alternative (300) ending in `har_če` (‘whatever’).
 
-**Four-part example analysis — disjunctive choice:**
+**Four-part example analysis — disjunctive choice (299):**
 1. **Source form:** `baʕdan=a ma-č-in ařā sahana yā harsin` [laki_conv_1, 5:15–5:18].
 2. **Morphological segmentation:** `baʕdan=a` (then=IND) + `ma-č-in` (IND-go.PRS-3PL) + `ařā` (to) + `sahana` (Sahne) + `yā` (or) + `harsin` (Harsin).
 3. **Word-by-word meaning:** then + they-go + to + Sahne + or + Harsin.
@@ -1777,4 +1777,4 @@ Belelli explicitly directs readers to §3.14 for coordinating and subordinating 
 4. Keep optionality of `=ö` in correlative patterns explicit.
 5. The attested material is Harsini-specific. It is not, without comparative evidence and speaker review, a Laki-wide prescriptive rule.
 
-**Disposition:** the phrase-level Harsini conjunction inventory in §3.12 has been audited against the published source text, including examples (294)–(300). This research section is not an approved learner lesson or a Laki-wide standard.
+**Disposition:** the phrase-level Harsini conjunction inventory in §3.12 has been audited against the published source text, including the inventory and examples (294)–(300); five examples receive four-part close analysis above. This research section is not an approved learner lesson or a Laki-wide standard.
