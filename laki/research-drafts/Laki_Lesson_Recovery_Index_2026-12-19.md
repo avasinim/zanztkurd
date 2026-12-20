@@ -1712,3 +1712,69 @@ The source notes that when both `va/=a` and `ařā` (or `vere`) are available in
 7. These are Harsini-specific data. Cross-variety comparison and speaker review are required before producing a Laki-wide learner standard.
 
 **Disposition:** the Harsini adposition system has been audited at source level. This research section is not an approved learner lesson or a Laki-wide standard.
+
+
+## 31. Harsini conjunctions — source audit
+
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.12, pp.143–144, examples (294)–(300). This section audits conjunctions linking coordinated words and phrases. Clause-level coordination and subordination are treated separately in §3.14 and must not be collapsed into this inventory.
+
+### 31.1. Main coordinating clitic
+
+- The most frequent coordinating element is the enclitic conjunction `=ö`, ‘and’.
+- In enumerations, the source describes a general tendency to repeat `=ö` after each coordinated item. A second attested strategy is juxtaposition with pauses, optionally placing the clitic before the final item.
+- The conjunction can be reinforced by the additive clitic `=īš`, ‘too/also’. This additive element does not replace the conjunction's coordinating function.
+
+**Four-part example analysis — repeated conjunction:**
+1. **Source form:** `dā_zarā=ö mamüla=ö si gila dit` [7:12].
+2. **Morphological segmentation:** `dā_zarā=ö` (Dā.Zahrā=CONJ) + `mamüla=ö` (Mohammad.DIM=CONJ) + `si` (three) + `gila` (unit) + `dit` (girl).
+3. **Word-by-word meaning:** Dā Zahrā-and + little Mohammad-and + three + unit + girls.
+4. **Linguistic analysis:** `=ö` is repeated after the first two coordinated names/items; the final noun phrase follows without a further conjunction. Source translation: ‘Dā Zahrā, Mohammad and the three girls’.
+
+**Four-part example analysis — conjunction reinforced by additive clitic:**
+1. **Source form:** `žin=ö pyā=yš maxlut=in` [laki_conv_1, 4:19–4:21].
+2. **Morphological segmentation:** `žin=ö` (woman=CONJ) + `pyā=yš` (man=ADD) + `maxlut=in` (mixed=COP.PRS.3PL).
+3. **Word-by-word meaning:** woman-and + man-also + mixed-are.
+4. **Linguistic analysis:** the first conjunct bears `=ö`; the second bears the additive clitic `=īš` in its attested allomorph `=yš`. The two clitics have distinct functions. Source translation: ‘Women and men are mixed’.
+
+### 31.2. Correlative conjunctions
+
+The source records the following paired constructions for coordinated terms. The presence of `=ö` between the paired elements is optional where indicated:
+
+- `(h)am … (=ö) (h)am`: ‘both … and’.
+- `či … (=ö) či`: ‘whether … or’; also reported with the interpretation ‘both … and’.
+- `na … (=ö) na`: ‘neither … nor’.
+
+**Four-part example analysis — ‘both … and’:**
+1. **Source form:** `ham dit ham kwiř` [1:89].
+2. **Morphological segmentation:** `ham` (both) + `dit` (girl) + `ham` (and) + `kwiř` (boy).
+3. **Word-by-word meaning:** both + girl + and + boy.
+4. **Linguistic analysis:** the paired `ham … ham` construction correlates the two nominal conjuncts. No intervening `=ö` is present in this attestation. Source translation: ‘Both the girl and the boy’.
+
+**Four-part example analysis — ‘whether … or’:**
+1. **Source form:** `či harsīn či sahana` [laki_conv_1, 18:34–18:35].
+2. **Morphological segmentation:** `či` (what/CONJ) + `harsīn` (Harsin) + `či` (what/CONJ) + `sahana` (Sahne).
+3. **Word-by-word meaning:** whether + Harsin + or/whether + Sahne.
+4. **Linguistic analysis:** the repeated `či … či` frames two alternatives. The source translation is ‘whether it is Harsin or Sahne’. The source also reports a ‘both … and’ interpretation for this correlative pattern; do not erase that semantic range.
+
+### 31.3. Disjunction
+
+- `yā` means ‘or’ and can occur once between alternatives.
+- Repetition gives `yā … (=ö) yā`, ‘either … or’.
+- The source examples include both place alternatives and an open-ended alternative ending in `har_če` (‘whatever’).
+
+**Four-part example analysis — disjunctive choice:**
+1. **Source form:** `baʕdan=a ma-č-in ařā sahana yā harsin` [laki_conv_1, 5:15–5:18].
+2. **Morphological segmentation:** `baʕdan=a` (then=IND) + `ma-č-in` (IND-go.PRS-3PL) + `ařā` (to) + `sahana` (Sahne) + `yā` (or) + `harsin` (Harsin).
+3. **Word-by-word meaning:** then + they-go + to + Sahne + or + Harsin.
+4. **Linguistic analysis:** the single disjunctive conjunction `yā` links two destination alternatives. Source translation: ‘Then, they go to Sahne or (to) Harsin’.
+
+### 31.4. Boundary with clause-level syntax
+
+Belelli explicitly directs readers to §3.14 for coordinating and subordinating conjunctions functioning at clause level. Therefore:
+1. This section's examples support coordination of terms and phrases; they do not by themselves establish the full inventory or syntax of clause-linking devices.
+2. Do not treat every discourse particle, additive clitic, or juxtaposed pause as a conjunction.
+3. Preserve the source's semantic alternatives for `či … či`; do not force a single English equivalent.
+4. Keep optionality of `=ö` in correlative patterns explicit.
+5. The attested material is Harsini-specific. It is not, without comparative evidence and speaker review, a Laki-wide prescriptive rule.
+
+**Disposition:** the phrase-level Harsini conjunction inventory in §3.12 has been audited against the published source text, including examples (294)–(300). This research section is not an approved learner lesson or a Laki-wide standard.
