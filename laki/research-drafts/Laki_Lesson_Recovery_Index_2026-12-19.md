@@ -5686,3 +5686,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Audio filenames, file-to-text mapping, durations at file level and timestamps remain unverified; no audio listening claimed.
 - Audit creation commit: 909916b4190e6249e46cb23a67ea5f78ac1de2cd; source correction commit: 8e273695da38f935e14ff93be44009ebf24ef346.
 - No learner catalog, lessons/index.json, production data, main branch or deployed website changed.
+
+
+## 185. Course 2: Harsini corpus Table 15 — speaker, genre and duration audit (2026-12-20)
+
+**New audit:** `laki/research-drafts/Course2_Harsini_Corpus_Table_15_Speaker_Genre_Duration_Audit_Section_185_v0_1.md`.
+
+- Recorded the seven Table 15 text titles with speaker codes, sex, age, genre and synopsis duration.
+- Preserved the paired `M.G. / S.S.`, `F / F`, `50 / 62` metadata in Text 1 without deciding how the two codes relate to the recorded version.
+- Recalculated the seven listed durations: 58:53, matching the corpus total reported by Belelli.
+- Recorded the author's reported 44 kHz linear WAV / Olympus LS-11 recording setup and post-recording workflow, while distinguishing these statements from uninspected archive file metadata.
+- Kept the seven narrative recordings separate from the additional DoBeS interviews `laki_conv_1` and `laki_conv_2`.
+- WAV filenames, file-to-text mapping, file-level durations/sample rates, printed Table 15 image inspection, listening, diarization and timestamp alignment remain pending.
+- Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
+- Audit file commit: cd59f6f499a4f71e01e6085f81c0b860ffd0ee10.
