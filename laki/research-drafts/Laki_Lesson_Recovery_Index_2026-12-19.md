@@ -594,3 +594,63 @@ An unmarked noun is formally singular in its simplest form, but its interpretati
 7. The source's transcription is provisional and may contain minor inconsistencies; preserve source forms and verify page images before normalization.
 
 **Disposition:** the basic Harsini nominal categories, gender distinction, unmarked nouns, definite/indefinite marking, and plural morphology are now documented as a source audit. A learner-ready lesson still needs a Sorani pedagogical rewrite, page-image checks of every example, carefully graded exercises, review by a Harsini speaker, and independent comparison with other Laki varieties. This section does not certify a Laki-wide nominal grammar or resolve the course's historical lesson-numbering conflict.
+
+
+## 18. Harsini Ezāfe and open-compound construction — source audit
+
+**Primary source:** Belelli (2021), §3.1.5.1–§3.1.5.2, printed pp. 83–85. This audit is specific to Harsini; it is not a universal rule for every Laki variety.
+
+### 18.1. Ezāfe enclitic `=i`
+
+- The ezāfe enclitic attaches to the head of a noun phrase and links it to a following dependent modifier. The dependent may be a noun, adjective, participle, numeral, adverb/adverbial phrase, pronoun, or prepositional phrase.
+- Semantic relations include qualification, possession, affiliation, specification, and location.
+- Simple juxtaposition is the dominant strategy in Harsini; speakers often omit the overt ezāfe even where the relation is clear.
+- The source nevertheless documents a generalized `=i` particle, but reports substantial cross-speaker and within-speaker variation in its realization. Do not teach it as obligatory.
+- Source examples:
+  - `dit=i döwim` — ‘the second daughter’ [2:40].
+  - `kwiř=i pādšā` — ‘the king’s son’ [4:51].
+  - `dit=i kaɫiŋ` — ‘the elder daughter’ [4:102].
+  - `kāwiř=i zīyād` — ‘many sheep’ [5:16].
+  - `xišt=i tiɫā` — ‘a gold ingot’ [6:66].
+- Adnominal modification can be recursive, with multiple modifiers linked by juxtaposition or `=i`: `hökm=i siɫeymān=i peqambar` — ‘Prophet Solomon’s command’ [7:78].
+- The source says the ezāfe particle does not occur with quantity expressions or partitive noun phrases: `dö gila huř birsāq` ‘two saddlebags of fritters’; `ye qāšoq řün` ‘a spoon of butter’.
+- An `=e` form occurs at least once with a borrowed Persian prepositional form (`mese řusarī` ‘like a headscarf’ [2:44]); Belelli treats this as a borrowing/code-mixing instance, not evidence for a productive Harsini `=e` ezāfe.
+
+**Example, four-part analysis — `dit=i döwim`:**
+1. **Source form:** `dit=i döwim` [2:40].
+2. **Morphological segmentation:** `dit=i` (daughter=EZ) + `d öwim` (second); preserve the source spelling in the citation and verify glyphs against the page image before learner use.
+3. **Word-by-word gloss:** daughter=EZ + second.
+4. **Linguistic analysis:** the enclitic links the head noun to the following ordinal modifier; the source translation is ‘the second daughter’. The particle is attested but its spoken realization varies.
+
+### 18.2. Open-compound marker `=a`
+
+- The marker `=a` links a head noun to a following determiner, usually an attributive adjective and more rarely a noun. Belelli describes this as an ‘open’ or ‘free’ compound construction.
+- The definite marker `-a/-ka` follows the resulting noun phrase and gives the whole phrase a definite interpretation.
+- Source example (66): `dit=a büčk-aɫ-a` — `girl=CMPD little-DIM-DEF` — ‘the younger daughter’ [7:20].
+- The construction is also attested with demonstrative adjectives `ī/e` ‘this/these’ and `a` ‘that/those’.
+- Although `=a` links a head and modifier in a way comparable to ezāfe, the semantic and grammatical conditions determining its use instead of `=i` remain unclear. Definiteness may favour it, and degree of semantic integration may also matter; both are hypotheses, not settled rules.
+- Do not confuse this open-compound marker `=a` with the definite suffix `-a/-ka`, the direct-object particle, or other homophonous clitics. Their position, stress, and syntactic function differ.
+
+**Example (66), four-part analysis:**
+1. **Source form:** `dit=a büčk-aɫ-a`.
+2. **Morphological segmentation:** `dit=a` (girl=CMPD) + `büčk-aɫ-a` (little-DIM-DEF).
+3. **Word-by-word gloss:** girl=CMPD + little-DIM-DEF.
+4. **Linguistic analysis:** `=a` joins the head noun to its following adjectival modifier; the final definite marker scopes over the formed phrase. Source translation: ‘the younger daughter’.
+
+### 18.3. Distinguish open compounds from lexical compounds
+
+- The open-compound construction has head-before-modifier order and may take a definite marker after the complete phrase.
+- Lexical compounds formed with the linker `-a-` show a different pattern: the modifier generally precedes the head, and the resulting lexical compound may take an indefinite suffix, unlike the open-compound noun phrase.
+- Belelli's examples include `māŋašöw` ‘moonlight night’ and `pīražin` ‘old woman’. These are lexical compounds, not instances of the productive phrase-level `=a` construction.
+- Preserve the distinction between enclitic `=a` and internal linking vowel/morpheme `-a-`; do not normalize them into one morpheme.
+
+### 18.4. Publication limits and disposition
+
+1. Teach `=i` as an attested but variably realized Harsini linker, alongside juxtaposition; do not make it obligatory.
+2. Teach `=a` only as the documented Harsini open-compound marker, with the source example and the definite marker shown separately.
+3. Do not invent a categorical semantic rule that predicts when `=i` versus `=a` must occur; the source explicitly leaves the conditioning unclear.
+4. Keep Persian-like `=e` separate and label the attestation as borrowing/code-mixing.
+5. Keep lexical compounds with `-a-` distinct from the phrase-level `=a` construction.
+6. Before learner publication, check every cited transcription against the printed page image and obtain Harsini speaker review; compare with other Laki varieties independently.
+
+**Disposition:** the Harsini source audit for ezāfe and open compounds is documented. This is a research section, not yet an approved learner lesson and not proof of a Laki-wide rule. It does not resolve the historical course-numbering conflict.
