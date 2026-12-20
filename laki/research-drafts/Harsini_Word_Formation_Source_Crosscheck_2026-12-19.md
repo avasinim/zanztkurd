@@ -87,3 +87,35 @@ Until the exact Chapter 4 passage and lexical entry are checked line by line, re
 The chapter map is verified, but a contents-page check is not an example-level audit. The complete candidate remains a research draft. No lesson-catalog entry, learner-progress record, or deployment change is authorized by this audit.
 
 The next source-review pass must work directly from the printed Chapter 4 pages and record each example in the project's four fields: source form; morphological segmentation; word-by-word gloss; linguistic analysis. Where the source itself marks uncertainty, preserve it rather than silently normalizing it.
+
+
+## 8. Chapter 4 example-level cross-check — corrections required in V4.11
+
+A searchable copy of the monograph exposes substantial continuous text from pp. 217–225. This permits a first direct comparison of the candidate's classifications and glosses. The findings below are specific to the visible source passage; they are not a full copy-edit or final linguistic approval.
+
+### 8.1. Confirmed source classifications
+
+- Chapter 4 §4.1 lists the derivational suffixes and prefixes. The visible source text confirms the candidate's general descriptions of `hām-`, `nā-`, `lā-`, `bī-`, and `bā-`, and the examples `hāmsā`, `hāmzāmā`, `hāmböwī`, `nāxwaš`, `nāřāhat`, `bīkār`, `bīčāra`, `bāxavar`, and `bāhuš`.
+- §4.2 explicitly places `töntön`, `zīzī`, `taktak`, `čiřčiř`, `wāpwāp`, `qwitqwit`, `myowmyow`, `kizakiz`, `qwitöqāt`, and `düredür` in reduplication / onomatopoeic formation.
+- The source distinguishes the linking vowel `-a-` from the conjunction clitic `=ö`; the `-e-` in `düredür` is explicitly uncertain in its analysis.
+- The source places `qwitqwitkara` and `(māɫ)hāɫunīšāndara` among complex forms with agent-noun elements followed by concrete-noun suffix `-a`.
+
+### 8.2. V4.11 changes required before approval
+
+1. **Move `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, and `kwiřarzā` out of the dependent-compound inventory.** In the source passage they are presented in the reduplication section, under vowel/consonant alteration patterns and relationship terms. The source also identifies the old oblique `-r` on some first elements. They should not be taught as ordinary head–modifier compounds.
+2. **Remove `yaka yak` from the Chapter 4 reduplication taxonomy.** The source discusses it earlier in §3.9.1 as a reduplicated adverb meaning “one by one”; the Chapter 4 examples in the visible passage instead include `töntön` and `zīzī`. It may be mentioned as a cross-reference to §3.9.1, but not presented as an example documented in §4.2.
+3. **Correct the explanation of `qwitqwitkara`.** The source's Chapter 4 gloss is “cackling thing, Cackle-cackle”; the text uses it as a vocative/name in Text 6. The candidate's claim that it is simply a proper name/nickname is too narrow if presented as the sole lexical meaning. Preserve both the source's formation/gloss and its narrative use.
+4. **Correct the `hāɫuzā` gloss.** The source gloss is “cousin (maternal uncle's son or daughter)”; do not generalize it as a broad cousin term without the kinship qualifier. The source notes that `mamu` is the usual Harsini word for paternal uncle, while `āmu` is a borrowed form.
+5. **Keep `qwitqwit` and `qwitöqāt` distinct.** The former is the onomatopoeic base “cluck-a-luck”; the latter is the attested reduplicated adverb “cackling.” Do not conflate the two forms or gloss them interchangeably.
+6. **Keep `=ö` and `-a-` analyses distinct.** The source says the repeated terms can be linked by a linking vowel (usually `-a-`) or a conjunction `=ö`. The candidate should not call both a single generic “linking morpheme.”
+7. **Re-check all examples in the V4.11 dependent-compound list.** The source's visible text explicitly separates kinship reduplication from dependent compounds; each item needs to be restored to the exact §4.3 subsection and printed page before learner use.
+
+### 8.3. Source text versus candidate glosses
+
+The source itself gives `hāɫu` as “maternal uncle” and `hāɫuzā` as “cousin (maternal uncle's son or daughter)”; `āmu` as a borrowed paternal-uncle form and `āmuzā` as the corresponding cousin term; `mīmī` as “(paternal or maternal) aunt” and `mīmzā` as “cousin (aunt's son or daughter).” These kinship meanings must remain precise in the Sorani teaching glosses.
+
+The source also gives `qwitqwitkara` in Text 6 [6:84], [6:89], [6:93], [6:105], and [6:112], while Chapter 4 explains its formation from `qwitqwit` + `-kar` + `-a`. This supports a dual account: morphological formation and narrative vocative/name use.
+
+### 8.4. Release status
+
+This comparison identifies concrete corrections but does not approve the whole V4.11 lesson. The derivation suffix inventory, all compounding examples on pp. 220–225, Sorani glosses, and assessment alignment still require a complete line-by-line review. Keep the candidate in research drafts; do not add it to the learner catalog yet.
