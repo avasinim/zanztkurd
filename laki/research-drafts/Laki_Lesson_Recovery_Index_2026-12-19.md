@@ -4816,3 +4816,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Page-image review, corpus audio/transcript alignment and speaker validation remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `5ce8e7290f83a90de267c23d9d5eeb386b7c5348`.
+
+
+## 123. Course 2: yaktirī/yakītir ‘another one’ versus yaktir(ik)ī ‘one another’ — Harsini evidence audit (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Yaktiri_Complex_Indefinite_vs_Reciprocal_Examples_128_129_216_217_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.3.3, pp.102–103, examples (128)–(129), and §3.6.1, pp.119–120, examples (216)–(217).
+- Established the crucial token distinction: corpus example (216) `yak-tir-ī` means ‘another one’, not ‘one another’.
+- Recorded that Fattah (2000:292) reports reciprocal `yaktir(ik)ī`, but Belelli explicitly says it is unattested in the Harsini corpus.
+- Documented the actually attested reciprocal use of independent `yak` in examples (128)–(129), keeping these constructions separate.
+- Examined variable order `yak-tir-ī` / `yak-ī-tir` and the source's discussion of /ī/ as an indefinite element rather than ezafe; retained analytical caution.
+- Source-page image review, audio/transcript alignment and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `b47d16e99dab42a3f4cc1d751c79ee9391b3ff86`.
