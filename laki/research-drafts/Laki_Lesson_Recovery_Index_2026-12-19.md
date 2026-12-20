@@ -5249,3 +5249,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - PDF page-image review, full corpus contexts, audio alignment, and checks of conjunction scope/segmentation remain pending. Findings limited to Harsini.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: c831cf1a22c7bbf8d61ba4ca8a063bb554717fc7.
+
+
+## 153. Course 2: Harsini concessive adverbial clauses (§3.14.2.3), example (453) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Adverbial_Clauses_Concessive_Section_3_14_2_3_Example_453_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.14.2.3, printed p.207, using the four-field format.
+- Recorded the indefinite relative expression *har čī* ‘whatever, however much, much as’ as the concessive marker; the source says *ki* may optionally follow, but is absent from all attested occurrences.
+- Audited the sole numbered example (453): ‘however much the king might search, (the camel) wouldn’t be found’ [6:136].
+- Preserved the source gloss IND for *ma-gīrd-ī* and flagged its tension with the English ‘might search’ and the following generalization about Subjunctive mood under eventuality.
+- Retained *va gīr* ‘to grab’ and flagged its precise syntactic/lexical contribution for context and audio review.
+- Recorded the source's statement that no adverbial comparison clauses are attested in the available Harsini material, without generalizing this to all Laki varieties.
+- PDF page-image review, full narrative context, audio alignment, and mood/segmentation checks remain pending. Findings limited to Harsini.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: e00d17c8d13bdae03a7a72d04975a31469df3f98.
