@@ -5489,3 +5489,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Kept Fattah's reported yaktir(ik)ī separate: its reciprocal use is not attested in Belelli's Harsini corpus; the single yaktirī [7:54] is interpreted as indefinite ‘another one’, not reciprocal.
 - Page-image/audio verification and direct inspection of Fattah pp.291–292 remain pending. This is a research audit, not learner-facing; no learner catalog, lessons/index.json, production data, or deployment changed.
 - Audit file commit: 4a7b01bd7e9338179f4f94bbf8b2149f003fc313.
+
+
+## 169. Course 2: Harsini demonstratives (§3.4), examples (130)–(145), Belelli (2021), pp.103–107 (2026-12-20)
+
+**New four-field audit:** laki/research-drafts/Course2_Harsini_Demonstratives_Section_3_4_Examples_130_145_Four_Field_Audit_v0_1.md.
+
+- Transcribed Table 10: proximal demonstrative adjectives ī/e, distal a; adjectives are invariable for number and precede the noun phrase.
+- Transcribed Table 11: proximal pronouns ya (SG), yāna/yānala (PL); distal ava (SG), awāna/awānala (PL).
+- Audited examples (130)–(135), showing phrase-final demonstrative particle =a and plural marking on the noun rather than the adjective.
+- Audited examples (136)–(142), distinguishing independent demonstrative pronouns, personal-pronoun overlap (öw/awāna), and Fattah-cited example (141).
+- Audited examples (143)–(145), documenting context-sensitive adjective/pronoun overlap.
+- Revisited §3.1.6.2: distinguished demonstrative =a from homophonous copula, Indicative, and directional particles; retained syntactic/gloss-based analysis.
+- Searchable primary text and exact examples inspected; page-image/audio and cross-variety checks remain pending. Research audit only, not learner-facing; no learner catalog, lessons/index.json, production data, or deployment changed.
+- Audit file commit: 9759b208d4373a3bd557fac5be2a911e704c9c71.
