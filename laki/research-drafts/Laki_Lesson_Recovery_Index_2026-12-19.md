@@ -3640,3 +3640,40 @@ The section begins on p. 96. The teaching scaffold deliberately does not reconst
 - Keep the Course 2 historical lesson-number conflict unresolved until the original syllabus is recovered.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 69. Course 2 adjectives and degrees of comparison: Harsini source-backed outline (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Adjectives_and_Degrees_of_Comparison_Teacher_Preparation_v0_1.md`.
+
+### 69.1. Adjective syntax (Belelli 2021, §3.2, pp. 89–90)
+
+- Harsini adjectives are not inflected for grammatical gender or number.
+- Attributive adjectives generally follow the noun; the relation may be simple juxtaposition, Ezāfe or annexation with compound marker `=a`. In some pre-nominal cases, a linking vowel `-a-` is realized.
+- Predicative adjectives precede the relevant copula or conjugated ‘be/become’ form.
+- Coordinated adjectives may be juxtaposed or joined by Ezāfe or conjunction `=ö`.
+- Adjective/noun category boundaries are permeable; this overlaps with the separate category-transposition topic and should not be double-counted as new evidence.
+
+### 69.2. Comparative and equality constructions (Belelli 2021, §3.2.1, pp. 91–92)
+
+- Comparative suffix: stressed `-tir`; a Harsin-region allomorph `-tirik` is confirmed by DoBeS data.
+- Degree qualifiers include `fira` ‘very’, `xeylī` ‘very’ and `kamī` ‘a little’.
+- Standards of comparison are commonly introduced by `va` or `až` ‘from’; without an expressed standard, comparative forms may be intensive or attenuating.
+- Equality comparison keeps the adjective in its basic form and uses `jür` (possibly `čü`) ‘like, as’.
+- The source flags `čü` as uncertain; do not teach it as an established free variant.
+
+### 69.3. Superlative and intensification
+
+- Superlative suffix: stressed `-tirīn`, analyzed as `-tir` + `-īn`; it precedes the nominal head without Ezāfe.
+- The available superlative examples are scarce. Attested examples include `nizīktirīn`, `dürtirīn` and irregular `be(h)tarīn řī` ‘the best way’.
+- Some lexical items preserve alternative comparative bases, e.g. `xu/xās` and `be(h)`, or `zīyād/fira` and `bīš`; do not infer a productive paradigm for all adjectives.
+- Absolute/intensive meaning can be expressed by a basic adjective preceded by `fira` or `xeylī`; reduplication also yields intensive adverbial forms, which must not be mislabelled as general adjective inflection.
+
+### 69.4. Publication safeguards
+
+- Preserve exact source transcription, clitic boundaries, example numbers and text locators.
+- Verify printed pp. 89–92 and audio for long example (84); keep uncertain forms and limited evidence explicitly marked.
+- Keep Harsini data separate from other Laki varieties.
+- Resolve the historical Course 2 lesson-number conflict before assigning a final number.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
