@@ -5783,3 +5783,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No audio file-to-line mapping or listening claimed; no independent phonetic verification.
 - Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
 - Audit file commit: 07aa4c5cb2cc66669d66239620c16e25fdeebf07.
+
+
+## 192. Course 2: Harsini Pluperfect — Past clitic copula paradigm and examples (351)–(353) (2026-12-20)
+
+**New audit:** `laki/research-drafts/Course2_Harsini_Pluperfect_Past_Clitic_Copula_Paradigm_and_Examples_351_353_Section_192_v0_1.md`.
+
+- Recorded the Pluperfect formation as Past stem + conjugated Past clitic copula, distinct from the Present Perfect's Past stem + personal endings + 3SG Present clitic copula.
+- Transcribed the six-person paradigm for five verbs exactly as printed, retaining parentheses and not inventing morpheme-by-morpheme segmentations for fused forms.
+- Audited (351) `kat=ün`, glossed `fall.PST=COP.PST.3PL`, and retained its Fattah (2000:379) provenance.
+- Audited (352) narrative sequence from `laki_conv_1`, locator 31:19–31:21; retained the source's glosses and did not add segmentation where the extracted layout does not support it.
+- Audited (353) conditional protasis [6:166]; distinguished Pluperfect morphology from its context-sensitive Past-Subjunctive-like translation.
+- Preserved the author's qualification that only some Pluperfect forms in past-time Subjunctive-requiring contexts seem to translate as Past Subjunctives.
+- No audio file mapping/listening claimed. Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
+- Audit file commit: 4d7b47c522bbdc6878a04c28256347b59071f452.
