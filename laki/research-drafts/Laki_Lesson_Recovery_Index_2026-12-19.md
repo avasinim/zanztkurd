@@ -430,3 +430,96 @@ The source gives a general semantic tendency: Subjunctive forms occur where ther
 - Example (415) requires page-image inspection before full transcription and learner use.
 - The source's discourse particles, parataxis, and mood tendencies belong in distinct explanatory subsections; do not collapse them into a list of conjunctions.
 - A learner-ready Lesson 40 still requires complete visual verification, a Sorani pedagogical rewrite, exercises, and dialect comparison. The lesson number remains provisional until the competing historical sequences are resolved.
+
+
+## 16. Subordination — primary-source audit (Belelli 2021, §3.14.2, printed pp. 197–210)
+
+**Primary source checked:** Belelli (2021), §3.14.2 and subsections 3.14.2.1–3.14.2.4. The evidence below describes Harsini. It is an audit and teaching outline, not an approved Laki-wide lesson.
+
+### 16.1. General structure
+
+- The generalized complementizer is `ki`, with variants `ka`, `gi`, and `ga`. It introduces complement clauses, relative clauses, and several types of adverbial clauses; it also combines with other words to form complex subordinating expressions.
+- Subordinating elements may be omitted. The resulting clauses are juxtaposed (parataxis), and the relationship must be inferred from context.
+- The author's generalization for verbal choice is semantic: Subjunctive where eventuality, contingency, or uncertainty is involved; Indicative for expressed reality; Imperfect normally for irreality. Tense choice is not governed by rigid agreement rules.
+- These are Harsini descriptions, not automatic rules for every Laki variety.
+
+### 16.2. Complement clauses (§3.14.2.1)
+
+Complement clauses may function as subject or object. They are introduced by `ki` (or a variant), or occur in parataxis when the complementizer is omitted.
+
+**Indicative tendency:** after verbs of saying, observing, verifying, believing, or feeling, the dependent verb is normally Indicative.
+
+- Example (417): `ma-zān-im (ki) kwil=yān kār=a ma-ka-n` — ‘I know (that) they all work.’ The optional `ki` shows that the complementizer may be absent.
+- Example (419): `šinaft-im=a e dīv-al=a šīša_ʕomr dir-ītin` — ‘I’ve heard from these demons that you have bottles of life.’
+
+**Subjunctive tendency:** preferred after expressions of doubt, necessity, hope, decision, habit, and modality. Impersonal expressions of supposition, necessity, decision, or judgement also normally select the Subjunctive. The Indicative remains possible when the event is treated as accomplished or its certainty is emphasized.
+
+- Example (421): `dī haq n-er-ī b-us-ī era` — ‘You don’t have the right to stay here anymore.’ The dependent verb is Subjunctive.
+- The complementizer can also introduce direct speech after a verb of saying/thinking; the introductory verb may be implicit (example 422).
+
+**Counterfactual complement:** the source reports the Imperfective in dependent clauses with counterfactual value. Keep this distinct from the Past Subjunctive conditional pattern described in §3.14.2.4.
+
+### 16.3. Relative clauses (§3.14.2.2)
+
+- Relative clauses follow their antecedent and are introduced by `ki` or a variant.
+- The antecedent may be cross-referenced inside the relative clause by a personal pronoun or demonstrative.
+- The source distinguishes restrictive (determinative) from non-restrictive (appositive/descriptive) relatives.
+- A restrictive head may optionally carry the relative marker `=ī`; a demonstrative adjective normally excludes that marker, although the source records at least one exceptional combination.
+- The relative marker is formally identical to an indefinite marker or 3SG bound pronoun in some environments; interpretation therefore depends on syntax and context.
+- In restrictive relatives, the complementizer is closely attached in pronunciation to the nominal head and behaves like a clitic. In non-restrictive relatives, a short pause separates the head and clause, and the head is not overtly marked.
+- Cleft constructions with a copula form an intermediate pattern.
+- Indefinite relatives may begin with `har ke/har kī` ‘whoever’, `har čī` ‘whatever/whichever’, `har kām` ‘each one’, or `har je` ‘wherever’; the complementizer is possible but often omitted.
+
+**Examples retained for source checking:**
+- (423): `a kwiř=a ki dī-t=e birā=m=a` — ‘That boy whom you saw is my brother.’
+- (424): `nām qār-al=ī gi dir-in` — ‘into the caves that they have.’
+- (431): `har_kī ma-nīš-ī farār=a ma-k-e` — ‘Whoever sits down runs away.’
+
+The source again ties Indicative/Subjunctive choice to factuality versus contingency or doubt.
+
+### 16.4. Adverbial clauses (§3.14.2.3)
+
+The source describes adverbial clauses expressing time, purpose, consequence, cause, concession, and comparison. They may use simple conjunctions or complex conjunctional phrases built from a nominal element and `ki` (which may be omitted).
+
+**Temporal relations documented in the section include:**
+- `ki` after a nominal/adverbial element, marking concomitance (‘when’): example (432), `šöw ki ma-xaf-e xāw=a mö-ün-ī`, ‘When he sleeps at night, he dreams.’
+- `tā` for ‘until / as long as / while’, and also an extended ‘as much as / as far as’ use (examples 433–434).
+- `iska (ki)` ‘as soon as’ (example 435).
+- `baʕd (a ya) ki` ‘after’ (examples 436–437).
+- `vaxtī (ki)` and `zamānī (ki)` ‘when’ (examples 438–440).
+
+The section also documents causal, purposive, consecutive, concessive, and other conjunctional phrases. Their exact forms and examples must be transcribed from the source pages before turning them into exercises; do not reconstruct an incomplete list from this summary.
+
+**Comparison:** Belelli explicitly states that no adverbial clauses of comparison are attested in the available Harsini material. This is a limit of the available corpus, not proof that Harsini or Laki cannot express comparison by other means.
+
+### 16.5. Conditional clauses (§3.14.2.4)
+
+The most frequent conditional conjunction is `a(ga)r` ‘if’. The form in the protasis (condition) and apodosis (main clause) depends on the semantics of the conditional:
+
+1. **Realizable or possible present / near-future condition:** the protasis normally uses Present Subjunctive; the apodosis uses Present Indicative with future/habitual value or Imperative (examples 454–455).
+2. **Present Indicative in the protasis:** rare but apparently possible in the source material (example 456); do not teach it as the default.
+3. **Condition ideally prior to a future event:** a Past tense, generally Preterite or Pluperfect, may occur in the protasis and function with Past Subjunctive-like interpretation (examples 457–458). This is a contextual function and does not erase the morphological distinction between constructions.
+4. **Past counterfactual condition:** the protasis uses Past Subjunctive and the apodosis Imperfective (example 459).
+
+**Example (459), source form:** `a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im` — ‘If I had known, I would have come.’ This is the same cited example discussed in Section 12 above; cross-reference it rather than counting it as independent corpus evidence. Belelli cites Fattah (2000:736) here; the earlier description of the Past Subjunctive refers to Fattah (2000:389). Keep these source citations distinct and verify the differing page references against the original Fattah publication before final teaching use.
+
+The source says it remains unclear whether the Imperfective can replace the Past Subjunctive in the protasis, as in Persian. Preserve that uncertainty; do not state a categorical rule.
+
+### 16.6. Four-part example analysis — example (423)
+
+1. **Source form:** `a kwiř=a ki dī-t=e birā=m=a`.
+2. **Morphological segmentation:** `a kwiř=a` (DIST boy=DEM) + `ki` (COMPL/REL) + `dī-t=e` (see.PST-2SG=BP.3SG) + `birā=m=a` (brother=BP.1SG=COP.PRS.3SG).
+3. **Word-by-word gloss:** that + boy + REL + see.PST-2SG=him + brother=mine=COP.PRS.3SG.
+4. **Linguistic analysis:** the relative clause follows its nominal antecedent and identifies the boy by the event ‘you saw him’; the bound-pronoun reference inside the clause links back to the antecedent. The whole sentence is translated ‘That boy whom you saw is my brother.’
+
+### 16.7. Publication limits and disposition
+
+- This section is Harsini-specific and must not be presented as a complete Laki-wide syntax system.
+- The complementizer `ki` has several functions; do not assume every occurrence is the same clause type without syntactic analysis.
+- Preserve the source's forms, optional complementizers, clitic boundaries, and parenthesized variants. Do not silently normalize `a(ga)r`, `vaxt=ī`, `zamān=ī`, or other source spellings.
+- The conditional Past Subjunctive example is cross-referenced with Section 12, not counted as a new independent attestation.
+- The source notes uncertainty about Imperfective substitution in counterfactual protases and absence of comparison clauses in the available corpus; retain both qualifications.
+- A learner-ready sequence still requires page-image inspection, full transcription of the remaining conjunctional phrases, a Sorani pedagogical rewrite, exercises, speaker review, and comparison with independent data from other Laki varieties.
+- Lesson numbering remains provisional because the historical conflict between the two recorded 35–40 sequences has not been resolved (see §9.1).
+
+**Disposition:** the four major types of subordination and their principal source-stated patterns are now mapped in this recovery index. This is a research audit, not a published learner lesson.
