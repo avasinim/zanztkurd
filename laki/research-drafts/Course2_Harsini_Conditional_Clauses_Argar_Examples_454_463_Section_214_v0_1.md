@@ -133,3 +133,112 @@
 
 ---
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## پاشکۆی پشکنینی فۆرم و gloss
+
+ئەم پاشکۆیە فۆرمی چاپکراو، دابەشکردنی مۆرفۆلۆژی، gloss و شیکردنەوەی کارکردی لە یەک جیا دەکاتەوە. gloss ـە ئینگلیزییەکان لە سەرچاوە پارێزراون؛ ئەو شوێنانەی gloss ـی تەواو بەردەست نییە، بە زانیاریی گریمانەیی پڕ نەکراونەتەوە.
+
+### نموونە (454)
+**فۆرمی سەرچاوە:**  
+agar si dit-a=t b-e-y  
+ni-ma-kwiš-(i)m-a=t valī xu dī ar n-e-y ma-xwa-m-a=t
+
+**دابەشکردن و gloss:**  
+- b-e-y — SBJV-give.PRS-2SG؛ کردارە مەرجییەکە.
+- ni-ma-kwiš-(i)m-a=t — NEG-IND-kill.PRS-1SG-NA=BP.2SG؛ ئەنجامی مەرجی یەکەم.
+- n-e-y — NEG-give.PRS-2SG؛ مەرجی دووەم.
+- ma-xwa-m-a=t — IND-eat.PRS-1SG-NA=BP.2SG؛ ئەنجامی مەرجی دووەم.
+
+**شیکردنەوە:** نموونەکە دوو مەرجی جیاواز و دوو ئەنجامیان هەیە؛ Present Subjunctive لە مەرجی یەکەمدا و Present Indicative لە ئەنجامەکاندا هاتووە. هەموو کردارەکان نابێت بە یەک مۆد ناوببرێن.
+
+### نموونە (455)
+**فۆرمی سەرچاوە:**  
+agar ʕavaz=ī na-ka-n kišt ni-m-e
+
+**Gloss:**  
+if change=BP.3PL NEG-do.PRS-3PL crop NEG-IND-give.PRS.3SG
+
+**دابەشکردن:** na-ka-n لە protasis؛ ni-m-e لە apodosis.
+
+**شیکردنەوە:** هەردوو کردار نەرێی ئێستای نیشاندەرییە. ئەمە نیشان دەدات هەموو مەرجێک پێویست ناکات لە protasis ـدا Subjunctive بێت.
+
+### نموونە (456)
+**فۆرمی سەرچاوە:**  
+ar fārsī har_kām=īš=a m-uš-in masxare=a
+
+**Gloss:**  
+if Persian anyone=ADD=IND IND-say.PRS-3PL ridiculous=COP.PRS.3SG
+
+**شیکردنەوە:** m-uš-in Present Indicative ـە، بەڵام لە protasis ـدا هاتووە. نووسەر ئەم بەکارهێنانە بە دەگمەن و بە ڕواڵەت ڕێگەپێدراو دەزانێت؛ نابێت ببێتە یاسای سەرەکی.
+
+### نموونە (457)
+**فۆرمی سەرچاوە:**  
+agar kas-ī hāt-ø b-öwr-ī vagard ī ču=a, ču bi-n-ī=an=ī ne-yl-ī
+
+**Gloss:**  
+if person-INDF1 come.PST-3SG SBJV-take.PRS-3SG with PROX wood=DEM wood SBJV-put.PRS-3SG=DRCT=BP.3SG NEG-let.PRS-3SG
+
+**دابەشکردن:** hāt-ø لە protasis؛ کردارەکانی b-öwr-ī، bi-n-ī=an=ī و ne-yl-ī لە بەشی ئەنجام.
+
+**شیکردنەوە:** hāt-ø شێوەی Past ـە، بەڵام کردارەکانی بەشی ئەنجام Present Subjunctive/Present Negative ـن. نابێت hāt-ø بەهۆی کارکردی مەرجییەوە بە Past Subjunctive ناوببرێت.
+
+### نموونە (458)
+**فۆرمی سەرچاوە:**  
+ar mi eʕdām bī-m ar sar-im biřyā-ø ar har_čī=a bin=im kird=ün žin-a māɫ-a nega(h)dārī bi-k-e
+
+**Gloss ـی چاپکراو:**  
+if 1SG execution become.PST-1PL if head=BP.1SG cut.PST.PASS-3SG if whatever=DRCT to=BP.1SG do.PST=COP.PST.3PL wife-DEF house-DEF care SBJV-do.PRS-3SG
+
+**شیکردنەوە:** زنجیرەی ar مەرجەکان بەیەکەوە دەبەستێتەوە و bi-k-e ئەنجامی سەرەکییە. Gloss ـی bī-m بە هەمان شێوەی چاپکراو (become.PST-1PL) پارێزراوە، هەرچەندە ڕوونکردنەوەی کەسی پێویستی بە پشکنینی چاپی سەرەکی هەیە. har_čī=a لێرەدا «هەرچی»یە و تەنیا نیشانەی ڕستەی دژەهۆکاری نییە.
+
+### نموونە (459)
+**فۆرمی سەرچاوە:**  
+a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im
+
+**Gloss:**  
+if SBJV-know.PST-PST.SBJV-1SG=IND IND-come.PST-1SG
+
+**دابەشکردن:** bi-zānis(t)-ā-m=a لە protasis؛ ma-hāt-im لە apodosis.
+
+**شیکردنەوە:** Past Subjunctive لە مەرجی پێچەوانەی ڕاستیی ڕابردوودا و Imperfective لە ئەنجامدا. ئەم ڕستەیە دووبارەی نموونە (348) ـە، نە بەڵگەیەکی سەربەخۆی نوێ.
+
+### نموونە (460)
+**فۆرمی سەرچاوە:**  
+a(ga)r dīr=a ma-xaft-in īme=yš dīr=a ma-xaft-īmin
+
+**Gloss:**  
+if late=IND IND-sleep.PST-3PL 1PL=ADD late=IND IND-sleep.PST-1PL
+
+**دابەشکردن:** ma-xaft-in لە protasis؛ ma-xaft-īmin لە apodosis.
+
+**شیکردنەوە:** هەردوو کردار Imperfective ـن. سەرچاوە دوو خوێندنەوە دەهێنێتەڕوو: ڕووداوی ڕاستەقینەی ڕابردوو یان مەرجی پێچەوانەی ڕاستی. نابێت بەبێ کۆنتێکست یەکێک بسەپێندرێت.
+
+### نموونە (461)
+**فۆرمی سەرچاوە:**  
+ma-č-im va šārt=ī ki tön=īš bi-č-ī
+
+**Gloss:**  
+IND-go.PRS-1SG at condition=REL COMPL 2SG=ADD SBJV-go.PRS-2SG
+
+**شیکردنەوە:** va šartī (ki) «بە مەرجێک کە»؛ ma-č-im ڕستەی سەرەکی و bi-č-ī کردارە لاوەکییەکەی Present Subjunctive ـە.
+
+### نموونە (462)
+فۆرمی چاپکراو بە dī bās b-ar-et=y=ā magar ... دەست پێ دەکات. magar (ya ki) «مەگەر/ئەگەر نا»یە؛ کردارەکانی b-ar-et و b-uš-e بە Present Subjunctive نیشان دراون. چونکە لەم تۆمارەدا gloss ـی تەواوی زنجیرەکە بە تەواوی پشتڕاست نەکراوەتەوە، gloss ـی زیادە دانەنراوە.
+
+### نموونە (463)
+**فۆرمی سەرچاوە:**  
+mi ejāza mādar=am bi-sīn-im arā_na ni-mow
+
+**Gloss:**  
+1SG permission mother=BP.1PL SBJV-get.PRS-1SG if.not NEG-IND-become.PRS.3SG
+
+**دابەشکردن:** bi-sīn-im لە ڕستەی سەرەکی؛ arā_na ni-mow بەشی «ئەگەر نا».
+
+**شیکردنەوە:** arā na ئەڵتەرناتیڤ/ئەنجامی دیکە دەخاتەڕوو؛ ni-mow Present Indicative ـی نەرێیە، نە Subjunctive.
+
+### کۆتایی پشکنین
+- فۆرم و gloss ـی نموونەکان لە §3.14.2.4، لاپەڕەکانی چاپکراوی 208–211 بەراورد کران.
+- لە (459) ژمارەی لاپەڕەی Fattah لە دەقی بێلێلی بە دوو شێوەی 763 و 736 هاتووە؛ ناکۆکییەکە چارەسەر نەکراوە.
+- لە (458) gloss ـی bī-m و ڕوونکردنەوەی کەسی پێویستی بە پشکنینی چاپی سەرەکی هەیە.
+- تۆماری دەنگی، هاوتاکردنی کاتی دەنگ و پشتڕاستکردنەوەی قسەکەری زمان هێشتا ئەنجام نەدراوە؛ ئەمە تەنیا پشکنینی نووسراوەییە.
