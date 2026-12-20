@@ -5673,3 +5673,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Individual PDF and WAV archive contents remain inaccessible/uninspected; no audio listening or alignment claimed.
 - No learner catalog, lessons/index.json, production data, main branch or deployment changed.
 - Audit file commit: a091d5826de51a4d2263ee21944b12f10d73add5.
+
+
+## 184. Course 2: Harsini corpus text titles, pagination and fully glossed text audit (2026-12-20)
+
+**New audit:** laki/research-drafts/Course2_Harsini_Corpus_Text_Titles_Pagination_and_Glossed_Text_Audit_Section_184_v0_1.md.
+
+- Verified the seven text titles and printed start pages in Belelli (2021), Chapter 5: (1) Nameyna p.231; (2) Čuwīna p.253; (3) Šü kačaɫ p.273; (4) Mā(h) pīšānī p.283; (5) Mardi xīyāɫpardāz p.301; (6) Žin līva p.309; (7) Mīmī nařadö p.329.
+- Confirmed Chapter 6 separately presents Text 1, Nameyna, with morpheme-by-morpheme interlinear glossing, starting p.343. This is a second analytical presentation of Text 1, not an eighth narrative.
+- Corrected the initial provisional Text 1 page entry from p.243 to the directly verified p.231; source addendum records the correction.
+- Captured synopsis-level speaker codes, sex, ages, genres and durations, with the dual-code/dual-age entry for Text 1 kept unresolved rather than assigning a single speaker.
+- Audio filenames, file-to-text mapping, durations at file level and timestamps remain unverified; no audio listening claimed.
+- Audit creation commit: 909916b4190e6249e46cb23a67ea5f78ac1de2cd; source correction commit: 8e273695da38f935e14ff93be44009ebf24ef346.
+- No learner catalog, lessons/index.json, production data, main branch or deployed website changed.
