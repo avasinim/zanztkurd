@@ -6539,3 +6539,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Example (354) `āyl āwird-in za(h)mat=a` ‘Delivering a child is hard work’ is cited secondarily from Fattah (2000:513), not an independently presented Harsini corpus token in this subsection.
 - Belelli tentatively notes Infinitives as main verbs in adverbial purpose clauses (§3.14.2.3); this is not a categorical rule.
 - Evidence limits: Harsini-specific; searchable primary source text checked, but no independent audio review, additional field examples, or cross-dialect comparison. Research draft only, not a learner-facing published lesson.
+
+
+## Section 264 — Harsini Past Participle (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Past_Participle_Formation_Section_264_v0_1.md`
+- Commit: 703923a531960e6d811db6e73fc712f9ad2291c6
+- Focus: Belelli (2021), §3.13.9.2, printed p.177, example (355): Past Participle based on Past stem; `-ī/-e` after consonant-final stems, `-ā` after stems ending in /y/, and zero suffix after vowel-final stems.
+- Functions: normally adjectival, sometimes nominal; may occur with complements. Corpus frequency is explicitly low.
+- Example (355) `xanī` is used as an epithet with a Present-Gerend-like interpretation in that context; this does not establish a general progressive meaning for Past Participles.
+- Evidence limits: suffix description is attributed to Fattah (2000:385ff.) by Belelli; exact lexical distribution of `-ī` vs `-e` is not fully specified. Harsini-specific; independent audio review, further lexical examples, visual page inspection, and cross-dialect comparison remain pending. Research draft only.
