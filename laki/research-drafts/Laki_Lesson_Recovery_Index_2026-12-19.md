@@ -4734,3 +4734,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Harsini-specific teacher-preparation research only. Further corpus search, audio/transcript alignment and speaker validation remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `150b9b0ecd182c7aafbea1319e900acf71885979`.
+
+
+## 117. Course 2: Harsini interrogative inventory — contrastive synthesis of examples (146)–(169) (2026-12-20)
+
+**New teacher-preparation synthesis:** `laki/research-drafts/Course2_Harsini_Interrogatives_Inventory_Contrastive_Synthesis_146_169_v0_1.md`.
+
+- Consolidated the individual audits of `kī`, `kām`, `ča`, `če`, `čī`, `čü`, `čijürī`, `čan(ī)`, `key`, `ařā`, spatial interrogative constructions, and `mar`.
+- Distinguished person (`kī`) from selection (`kām`); pronoun (`ča`) from adjective (`če`) and the limited pronominal use of `čī`; manner (`čü/čijürī`) from quantity (`čan(ī)`), time (`key`) and reason (`ařā`).
+- Compared Goal/destination `ařā ku/kura`, Source/Origin `va ku`, person-source `va kī`, directional `vere ku/kura`, and purpose/reason `ařā ča` without treating them as synonyms.
+- Distinguished direct, embedded/indirect, exclamatory and rhetorical contexts where attested.
+- Added a token-sensitive warning about homonymous written `=a` forms with source glosses DEM, IND, DRCT and COP.PRS.3SG; no single-morpheme or allomorphy claim is made.
+- Kept Harsini corpus tokens separate from examples cited by Belelli from Fattah (2000), and marked the one-token limits for `kām` and `mar`.
+- This is a research synthesis, not a learner-facing lesson. Source-page image review, audio/transcript alignment, speaker validation and resolution of Course 2 numbering remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `36b22de25a7911bb5e60509c2a4bdb8ce208220c`.
