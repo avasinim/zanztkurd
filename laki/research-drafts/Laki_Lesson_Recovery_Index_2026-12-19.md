@@ -3111,3 +3111,31 @@ The earlier audit's claim that the conditional-section citation “736” was at
 The Fattah monograph itself has not been located in the accessible Library or retrieved for direct inspection. Consequently, 763 is the page reference printed by Belelli, not an independently verified page in Fattah. Keep the Past Subjunctive's evidence status provisional and Harsini-specific; do not extend the paradigm beyond Belelli's five-verb table.
 
 No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
+
+
+
+## 55. Course 2 Lesson 77: confirmed duplicate example with inconsistent Fattah page references (2026-12-20)
+
+**Primary source:** Belelli (2021), §3.13.7.3, printed p.173, example (348); §3.14.2.4, printed p.210, example (459).
+
+### 55.1. Direct comparison
+
+The full text of both locations has now been inspected. The same Harsini sentence is printed in both:
+
+`a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im`
+
+Both give the English translation “If I had known, I would have come.” However:
+- Example (348), §3.13.7.3, p.173 cites **Fattah (2000:763)**.
+- Example (459), §3.14.2.4, p.210 cites **Fattah (2000:736)**.
+
+This is a confirmed duplicate-example citation discrepancy in Belelli's published text.
+
+### 55.2. Correct editorial status
+
+The previous Section 54 statement that the 736 reference was not independently established is superseded by this inspection. The exact 736 attribution is visible with example (459) on p.210; 763 is visible with example (348) on p.173. Neither page reference can be selected as the correct Fattah source page without inspecting Fattah (2000) itself.
+
+### 55.3. Learner-facing treatment
+
+Do not silently correct either citation. In the teacher/editor notes, record both source locations and both printed references. In a learner-facing lesson, cite Belelli (2021: 173, 210) for the repeated Harsini example and state that Belelli gives inconsistent Fattah page references (736/763), pending direct verification. Keep the Past Subjunctive explicitly provisional and Harsini-specific, as Belelli notes the scarcity of further examples.
+
+No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
