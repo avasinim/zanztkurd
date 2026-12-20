@@ -6556,3 +6556,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: Belelli (2021), §3.13.10, printed p.178: system organized around Present and Past stems; summary of Present Indicative, Present Subjunctive, Imperative, Preterite, Past Subjunctive, Imperfect, Perfect, Pluperfect, Infinitive, and Past Participle, using the source's illustrative 1SG forms and imperative forms.
 - Key contrasts: Present-stem vs Past-stem constructions; Perfect (Past stem + personal endings + 3SG Present clitic copula) vs Pluperfect (Past stem + conjugated Past clitic copula); non-finite Infinitive vs Past Participle.
 - Cautions: summary forms are examples, not full paradigms; Past Subjunctive evidence remains provisional; Past Participle corpus frequency is low; stem alternations, personal endings, and copula allomorphy require dedicated source tables. Harsini-specific; no independent audio review or cross-dialect verification. Research draft only.
+
+
+## Section 266 — Harsini Present Clitic Copula (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Clitic_Copula_Present_Paradigm_Allomorphy_Section_266_v0_1.md`
+- Commit: 186ce2b12dcdbc0795135fc19644e469381eee0b
+- Focus: Belelli (2021), §3.13.11.1, printed pp.179–180, examples (356)–(360): six-person Present clitic copula paradigm; conditioned variants after host-final vowels; 3SG =sa attested after /a/ while =ya after /ā/ remains uncertain; initial-/a/ variants in 1SG and 3PL are reported but not explained.
+- Functions: normally expresses ‘being’; 3SG Present clitic copula also participates in Present Perfect formation. Distinguish copular and auxiliary environments by construction.
+- Four-part source-form/segmentation/gloss/analysis notes are supplied for examples (356)–(360); translation of (357) is flagged for editorial referent checking rather than silently corrected.
+- Evidence limits: Harsini-specific; searchable source text checked, but visual glyph-by-glyph table audit and independent audio review remain pending. Initial-/a/ variation is explicitly under-investigated. Research draft only; not learner-facing publication text.
