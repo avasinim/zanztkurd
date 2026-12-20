@@ -5756,3 +5756,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Preserved differences in punctuation and spelling across text types. The printed 00:44 label is not a newly measured audio timestamp; no audio listening claimed.
 - Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
 - Audit file commit: 6370f2e1777749cbe45f2259bcb9179ebc3e802d.
+
+
+## 190. Course 2: Harsini *Nameyna* [1:132–134] — Present Perfect narrative audit (2026-12-20)
+
+**New audit:** `laki/research-drafts/Course2_Harsini_Nameyna_Example_1_32_Three_Way_Collation_Present_Perfect_Section_190_v0_1.md`.
+
+- Recorded the nine selected fragments cited as Belelli (2021), §3.13.8.1, example (350), pp.174–175, preserving ellipses.
+- Captured the author's Present Perfect formation: Past stem + personal endings + 3SG Present clitic copula.
+- Preserved source glosses, including `PST-NA`; did not infer missing person/morphology.
+- Recorded the author's note on the debatable /ī/ in 3SG forms and the restricted realization of final /s/ under further suffixation.
+- Distinguished the source's Present Perfect analysis from the English simple-past translation.
+- Scope limitation: grammar extract and its analysis are verified; exact Chapter 5 narrative and Chapter 6 interlinear line-by-line alignment, page-image review, WAV mapping and audio listening remain pending. No new timestamp or speaker attribution.
+- Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
+- Audit file commit: c920cae6d3c789301821dd51f2159e8134c614df.
