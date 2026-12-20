@@ -5727,3 +5727,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Chapter 5/6 page-image collation, exact line matching, full interlinear extraction and audio alignment remain pending.
 - Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
 - Audit file commit: 5c85362f7c7c5b249d19be85e267555a0891371a.
+
+
+## 188. Course 2: Harsini *Nameyna* [1:15] — source-form and gloss discrepancy audit (2026-12-20)
+
+**New audit:** `laki/research-drafts/Course2_Harsini_Nameyna_Example_1_15_Form_Gloss_Discrepancy_Audit_Section_188_v0_1.md`.
+
+- Compared Belelli (2021) §3.1.3.1 example (32), pp.75–76, with §3.13.6.1 example (330), p.165; both cite narrative locator [1:15].
+- Recorded the printed/searchable forms separately: `mi šū=a ma-ka-m=a bin=i` versus `mi šü=a ma-ka-m=a hin=ī`.
+- Both source glosses are `1SG husband=IND IND-do.PRS-1SG=DRCT to=BP.3SG` and both translate ‘I will marry him’.
+- Noted that the book's transcription table distinguishes `i` [ə] from `ī` [i], so the vowel difference is not to be normalized away.
+- Preserved the differences `šū/šü`, `bin/hin`, and `i/ī`; did not decide which is correct.
+- Pending: printed page-image inspection, exact Chapter 5/6 line collation, official audio file mapping and listening. No timestamp or emendation claimed.
+- Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
+- Audit file commit: 786aeed6286c4cc6f92013fb5b55e07f241f3ee1.
