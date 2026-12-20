@@ -2763,3 +2763,51 @@ This audit resolves the source-check flag for the Perfect and Pluperfect tables 
 **Neither course is approved for learner-facing publication yet.** Course 1 has a bounded nine-lesson Harsini pilot with incomplete audio and editorial gates. Course 2 has a recovered archival sequence and several topic-level source audits, but unresolved numbering and incomplete course-wide validation. The safe next action is to continue source recovery and validation, not to expose incomplete lesson records in the production catalog.
 
 This register is an internal release-control record only. It does not change public pages, learner progress, `lessons/index.json`, production data, or deployment state.
+
+
+## 45. Historical syllabus recovery from the 2026-11-28 closeout snapshot
+
+**Archive source:** *Avasin Laki Project — Closeout Snapshot*, dated 2026-11-28, four-page Library copy. This section recovers only what that snapshot explicitly records; it does not recreate missing lesson texts or assign unrecorded topics to exact lesson numbers.
+
+### 45.1. Course 1 — recovered scope for the earlier 1–25 draft set
+
+The snapshot confirms that Lessons 1–25 existed as preparatory research notes. It records the following topic inventory for that set, without a lesson-by-lesson mapping:
+
+- phonetic and phonological sound inventories;
+- consonants and vowels;
+- syllable structure and consonant clusters;
+- sound changes and phonological processes;
+- phoneme–grapheme distinctions and sound–grapheme relations;
+- diphthongs and glides;
+- stress and vowel length;
+- word boundaries and writing systems;
+- dialect comparison;
+- morphophonology;
+- orthographic standardization and the proposed Avasin writing framework.
+
+**Evidence boundary:** the snapshot does not contain the verbatim text of each of Lessons 1–25, their exact individual titles, or their source-by-source validation. Therefore this inventory is a recovery aid, not a reconstructed lesson sequence.
+
+The snapshot also records a key variety distinction: Belelli (2021) describes a nine-vowel phonemic inventory for Harsini; a Kuhdasht study reports nine simple vowels plus six diphthongs; another source reports eight vowels. These inventories must remain attributed to their respective sources/varieties and must not be collapsed into one Laki-wide system.
+
+### 45.2. Course 2 — historical sequence recovered from the same snapshot
+
+The 2026-11-28 snapshot records this sequence:
+
+- **Lessons 35–40:** complement clauses; adverbial clauses; conditionals; word formation; conversion; compounds.
+- **Lessons 41–46:** noun number; definiteness/indefiniteness; grammatical gender; unmarked nouns; plural markers; Ezafe and nominal relations.
+- **Lessons 47–54:** adjectives; comparison; independent pronouns; bound pronouns; possession; reflexives/reciprocals; demonstratives; interrogatives.
+- **Lessons 55–60:** indefinites; `-tir` ‘other/another’; numerals; classifiers and measure words; adverbs; discourse particles.
+- **Lessons 61–65:** adpositions; conjunctions; main/subordinate clauses; adverbial clauses; conditional clauses.
+- **Lessons 66–71:** word-formation overview; nouns and noun phrases; Ezafe; reduplication; compounding; derivational affixes.
+- **Lesson 72:** complex words and multi-stage word formation, explicitly described as an analytical/research note, with no unsupported new Laki forms.
+- **Lessons 73–77:** verbal stems and present/past stem alternations; Present Indicative and simple past; Past Imperfective; Present Subjunctive, imperative and prohibitive; Past Subjunctive.
+
+### 45.3. Conflict and recovery rule
+
+The Course 2 2026-11-28 record conflicts with the 2026-12-06 checkpoint for Lessons 35–40. Both dated sequences are now preserved as historical evidence. Neither is silently preferred, deleted, or renumbered. Lesson 41 and later publication sequencing remain blocked until the project owner reconciles the original lesson history and appendices.
+
+### 45.4. Project-level publication constraint reaffirmed
+
+The closeout snapshot states that most recovered material is Sorani-language research/teaching scaffolding about Harsini, not finished learner prose written in Laki. The final courses must be written in Laki, supported by verified language data, and represent documented varieties without treating Harsini as universal. Lessons 1–34 and other missing texts must be recovered from historical files/conversations rather than reconstructed from memory.
+
+This section is an archival recovery record only. It creates no learner-facing lesson, makes no public catalog change, and does not declare either course complete.
