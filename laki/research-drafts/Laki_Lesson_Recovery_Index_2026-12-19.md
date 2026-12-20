@@ -3221,3 +3221,24 @@ The files inspected do not provide complete, approved, Laki-language learner tex
 The current public course overview pages are not proof that the courses' full lesson sequences are ready. A valid activation change requires actual learner-facing lesson files, reviewed content and assessments, and catalog/navigation integration. No such activation is included in this archive audit.
 
 No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
+
+
+
+## 59. Main-branch learner-catalog and public-preview verification (2026-12-20)
+
+### 59.1. Exact main-branch files checked
+
+- `lessons/index.json`: blob `31fbda7326cc32b66b021430cb92ea00e75ae9ec`, 21,725 characters; case-insensitive search for `laki` returns no match.
+- `laki-course-1.html`: blob `c292c4a3733d644b362ada582e651f8a88aabafd`; explicitly states that the course preview is published but learner lessons are not yet published.
+- `laki-course-2.html`: blob `979405c9da44014a574dec44ecbe9698e3a8f099`; explicitly states that the course preview is published but learner-ready lessons are not yet published.
+- Repository code search found no separate Laki learner lesson implementation; relevant matches were the public preview pages, navigation tests, and the pathway validator.
+
+### 59.2. Confirmed production status
+
+Both public course overview pages are live as previews, but neither course is activated in the learner catalog. The catalog has no Laki course or lesson registration. The repository's own UI test expects the preview page to display the not-yet-published status.
+
+### 59.3. Safe next implementation boundary
+
+Do not change the production catalog merely to make the courses appear active. First create and review real learner-facing lesson content, then add a separate catalog integration change with tests. This verification is consistent with the pathway validator's safeguard against registering draft Laki lessons in the live catalog.
+
+No learner-facing lesson files, public catalog entries, production data, or deployment were changed by this audit.
