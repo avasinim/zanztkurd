@@ -4802,3 +4802,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Page-image review, corpus audio/transcript alignment and speaker validation remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `a52f061983e32d7633ee597f6b7616ba06cb12e1`.
+
+
+## 122. Course 2: Harsini indefinite -tir/-tirik ‘other, another, elsewhere’ — examples (211)–(217) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Tir_Other_Another_Indefinite_Examples_211_217_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.6.1, pp.139–140, examples (211)–(217), in the four-field format.
+- Distinguished indefinite ‘other/another/else’ `-tir/-tirik` from comparative `-tir` by meaning and host.
+- Preserved examples with singular, plural, quantified and complex-pronominal uses, including the variant order `yak-tir-ī` / `yak-ī-tir`.
+- Recorded the unresolved analysis: Fattah's enclitic interpretation versus Belelli's tentative stressed phrasal-affix analysis; did not present either as settled.
+- Kept source uncertainty markers such as `INDF1?` and separately glossed clitics such as `=īž` and `=a`.
+- Page-image review, corpus audio/transcript alignment and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `5ce8e7290f83a90de267c23d9d5eeb386b7c5348`.
