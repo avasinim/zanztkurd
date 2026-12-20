@@ -4483,3 +4483,17 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `a7646e39ed53c8850dd19fb7a7683a38f1c4783e`.
 
+
+
+## 101. Course 2: Harsini =(a)r — adpositional clitic versus verbal particle (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Clitic_AR_Adposition_vs_Verbal_Particle_Audit_v0_1.md`.
+
+- Distinguished the adpositional clitic `=ar` (reported variant of cliticized `va`, with `=r` after vowels) from the formally similar verbal particle `=(a)r` used with `dā-/de-` ‘give’ for a meaning ‘hit, beat, strike’.
+- Added a four-field analysis of the source-attested adpositional phrase `baʕd=ar māŋ-hā` [1:73], preserving Belelli's translation ‘after (several) months’ and the source gloss label.
+- Did not invent a full verbal-particle sentence: the cited statement supplies the lexical function but no complete primary-corpus token for four-field parsing.
+- Added diagnostics by grammatical domain, host, function and evidence level; explicitly rejected an unsupported claim that the two forms are one morpheme or allomorphs.
+- Harsini-specific contrastive research note only. Printed-page review, corpus search for independent verbal-particle tokens, audio alignment and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `29da9426de89d415c599a53658eff05220c5bfa5`.
+
