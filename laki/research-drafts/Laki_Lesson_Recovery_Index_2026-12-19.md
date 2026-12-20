@@ -96,3 +96,47 @@ The archive explicitly requires source-form preservation and four-part example a
 5. Run catalog and site tests only after lesson content has passed review.
 
 **Archive status:** This index consolidates what the Library snapshot records; it does not certify that the underlying original lesson files or all appendices have been recovered.
+
+
+## 9. Cross-check against the 2026-12-06 continuation checkpoint
+
+The Library document `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx` provides a more detailed continuity record for Course 2 Lessons 20–40. It is an archival progress record, not full lesson text or academic approval.
+
+| Lesson | Checkpoint topic | Source locator recorded | Recorded validation status |
+|---|---|---|---|
+| 20 | Harsini adverbs: manner, time, place, degree | Belelli (2021), §3.9, pp. 126–128 | Draft exists; examples need checking. |
+| 21 | Discourse particles, especially `=īš` and variants | Source locator not fully specified in checkpoint | Draft exists; source evidence needed. |
+| 22 | Adpositions and adpositional constructions | §3.11, pp. 131–142 | Draft exists; examples and translations need checking. |
+| 23 | Conjunctions | Checkpoint lists forms including `=ö`, `=īš`, `ham...ham`, `či...či`, `na...na`, `yā` | Draft exists. |
+| 24 | Verbal system; present/past stems | §3.13 and §3.13.1 | Draft exists; marked forms and irregular stems need checking. |
+| 25 | Complex predicates: nominal element + light verb | §3.13.2.1 | Draft exists; examples need checking. |
+| 26 | Verbs with verbal particles | §3.13.2.2 | Draft exists; particle meanings and positions need checking. |
+| 27 | Modal prefixes `-ma` and `-bi` | Checkpoint does not give a page locator | Draft exists. |
+| 28 | Negative prefixes `-ni` and `-na` | Checkpoint does not give a page locator | Draft exists. |
+| 29 | Person endings in present and past | §3.13.5, pp. 159–161 | Draft exists; compare with source tables. |
+| 30 | Present indicative | §3.13.6.1, pp. 162–165 | Recorded in an earlier archive; detached from the current 32–33 sequence. |
+| 31 | Present subjunctive | §3.13.6.2, pp. 165–166 | Recorded in an earlier archive; not directly shown in the current sequence. |
+| 32 | Imperative and prohibitive | §3.13.6.3, pp. 167–169 | Draft exists; tables need detailed checking. |
+| 33 | Preterite/simple past | §3.13.7.1, pp. 169–170 | Draft exists; do not reuse old tables without source comparison. |
+| 34 | Imperfect | §3.13.7.2, pp. 170–172 | Draft exists; analysis of `-ā-` in one example is unclear. |
+| 35 | Past subjunctive | §3.13.7.3, p. 172 onward | Checkpoint says evidence was taken from Fattah (2000), not corpus data; paradigm needs detailed checking. |
+| 36 | Present perfect | §3.13.8.1, pp. 173–175 | Auxiliary table and analysis from the earlier response must be checked against the primary source. |
+| 37 | Pluperfect | §3.13.8.2, pp. 175–176 | Checkpoint flags risk of form errors; do not treat the existing table as verified. |
+| 38 | Infinitive and past participle | §3.13.9, pp. 176–177 | Draft exists; suffixes and examples need checking. |
+| 39 | Verbal-system summary | §3.13.10, p. 178 | Teaching summary, not a new evidence table. |
+| 40 | Coordination | §3.14.1, pp. 195–196 | Draft exists; examples and section references need checking. |
+
+### 9.1. Numbering conflict — retain both records
+
+The 2026-11-28 closeout snapshot records Lessons 35–40 as complement clauses, adverbial clauses, conditionals, word formation, conversion, and compounds. The 2026-12-06 checkpoint instead records Lessons 35–40 as the verbal/coordination sequence in the table above. The checkpoint itself explicitly says neither sequence should be silently deleted or automatically preferred, and that numbering must be resolved from the original conversations and appendices before Lesson 41 is created.
+
+Accordingly:
+- Keep both sequences as conflicting historical records.
+- Do not renumber either sequence based on inference.
+- Treat the checkpoint's Lessons 35–40 as continuity entries, not proof that their full texts are recovered or source-verified.
+- Lessons 73–77 from the earlier snapshot still require line-by-line checking against Belelli (2021); the checkpoint does not validate them.
+- Keep Course 2 publication blocked until original lesson texts, the numbering decision, source checks, and learner-language review are complete.
+
+### 9.2. Checkpoint source boundary
+
+The checkpoint identifies Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, as the principal reference and explicitly limits its corpus evidence to Harsini. It also lists Fattah (2000) for Lesson 35 and other supporting sources. These source references are leads for verification, not evidence that every draft example or paradigm has already been checked.
