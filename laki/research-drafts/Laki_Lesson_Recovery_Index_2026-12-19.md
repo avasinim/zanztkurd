@@ -4718,3 +4718,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Harsini-specific teacher-preparation research only. Wider corpus extraction, page-image review, audio/transcript alignment and speaker validation remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `9b86f4735e019054c1fe6e5473c1208735a1a020`.
+
+
+## 116. Course 2: Harsini mar — rhetorical-question particle (162) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Mar_Rhetorical_Question_Particle_162_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, p.109, example (162): `mar tö nö-w(i)t-ī ya šīšā_ʕomr=im=a?` [2:61].
+- Preserved the source glosses `but 2SG NEG-say.PST-2SG PROX bottle.of.life=BP.1SG=COP.PRS.3SG` and translation ‘You have said “this is my bottle of life”, haven’t you?’.
+- Added the four-field analysis: source form, morphological segmentation, word-by-word gloss, and linguistic analysis.
+- Recorded Belelli's description of `mar` as a particle introducing rhetorical questions and conveying surprise, indignation or possibility, approximately comparable to an English question tag in this context.
+- Preserved the source's interlinear gloss ‘but’ rather than replacing it with an invented gloss; distinguished its discourse description from the source gloss.
+- Kept the final `=a` as `COP.PRS.3SG`, not any homophonous directional, indicative or demonstrative `=a`.
+- Preserved the qualification that only one Harsini occurrence is reported. The Persian `magar` comparison is limited: the source says its modal possibility function is not attested for Harsini in the available material.
+- Harsini-specific teacher-preparation research only. Further corpus search, audio/transcript alignment and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `150b9b0ecd182c7aafbea1319e900acf71885979`.
