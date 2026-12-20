@@ -2859,3 +2859,47 @@ The log states that this lesson's theoretical source for general linguistic conc
 5. The final course lessons must be written in Laki, while Sorani research notes remain separate scaffolding.
 
 This audit updates the internal evidence register only. No lesson files, learner catalog entries, public pages, production data, or deployment were changed.
+
+
+## 47. Earlier archive cross-check: research archive v1.0 and appendix v0.1 (2026-12-20)
+
+**Files inspected:** `Avasin_Laki_Research_Archive_v1.0.docx` and `Avasin_Laki_Research_Appendix_v0.1.docx`. Both explicitly identify themselves as research/backup records, not completed learner lessons or an approved general Laki orthography.
+
+### 47.1. Recovered historical appendix ranges
+
+The v1.0 archive records the following former appendix ranges and topic groups:
+
+| Appendix range | Recorded topic group | Recorded verification state |
+|---|---|---|
+| 77–84 | Phonology: sounds, vowels/consonants, sound–letter relation, syllables, clusters, stress | Detailed source rechecking needed; some earlier examples/tables marked uncertain |
+| 85–101 | Nominal morphology: number, definiteness, Ezafe, pronouns, demonstratives, adjectives, interrogatives, indefinites, adverbs, adpositions/conjunctions | Topics drafted; examples need PDF verification |
+| 102–128 | Verbal system: stems, aspect/mood, negation, person endings, tenses, copula, syntax | Some earlier conjugation tables marked uncertain; source alignment needed |
+| 129–132 | Word formation: derivation, reduplication, compounding | Topics drafted; examples need source verification |
+| 133–155 | Follow-up phonology, stress, copula, irregular verbs, negation/mood, tenses, perfect/pluperfect, infinitive, participle and continuous constructions | Confidence varies; conjugation tables need direct checking |
+| 156–157 | Modal meanings and physical/psychological/emotional states | Source section references recorded; examples still need checking |
+| 158–160 | Coordination, subordination, and synthesis | Source sections identified; examples and numbering need alignment |
+
+These are historical research-appendix numbers, **not automatically course lesson numbers**. In particular, 77–84 is a useful recovery target for Course 1 phonology notes, but the archive does not provide complete verbatim lesson texts or authorize treating all eight appendices as final lessons.
+
+### 47.2. Course architecture preserved by the archive
+
+The archive separately proposes:
+- Course 1: Laki spelling and phonology — phonetics/phonology, sound inventory, vowels/consonants, syllables/clusters, stress, sound–writing relations, and a clearly labeled educational Avasin orthography proposal.
+- Course 2: Laki morphology and grammar — nominal/verbal morphology, pronouns/clitics, number/definiteness, inflection, tense/mood, word formation, phrase and clause structure, coordination/subordination.
+
+It explicitly rejects presenting an Avasin spelling proposal as a generally accepted Laki standard without supporting evidence.
+
+### 47.3. Source and dialect safeguards
+
+The archive identifies Belelli (2021) and the Harsini corpus as primary Harsin/Harsini resources, while listing separate supporting work on Kuhdasht, Kakavandi, Češin, and verbal morphology. It requires each example to carry locality/variety, source, page or corpus-text number, and recording method. No variety's features are to be transferred to another without evidence.
+
+The older appendix v0.1 lists general linguistic references (including Ladefoged & Johnson 2015, Gordon 2016, Spencer 1991, and Bauer 2003), but does not itself document which specific pages or claims have been used in individual lessons.
+
+### 47.4. Recovery decisions
+
+1. Prioritize retrieving the original research appendices 77–84 and their exact examples/tables before reconstructing Course 1 phonology lesson text.
+2. Keep appendix numbering distinct from the 1–25 course-lesson inventory and the 35–77 Course 2 historical sequence.
+3. Treat the archive's 85–160 ranges as research-topic inventory, not proof that Course 2 lessons are complete.
+4. Retain the publication gate: only verified, Laki-language learner content with variety-labeled evidence can enter the learner catalog.
+
+This cross-check updates the research recovery index only. No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
