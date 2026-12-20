@@ -2448,7 +2448,7 @@ Important controls:
 - Preserve source uncertainty, including the question mark on `daspā`.
 - Do not assume that every two-word expression is a compound; use the source's evidence for cohesion and morphology.
 - Do not generalize Harsini forms to every Laki variety without comparative evidence.
-- The available excerpt cuts off after the initial classification of dependent and descriptive determinative compounds. The dependent-compound subsection and any further examples must be checked against the complete printed pages before this unit is treated as exhaustive.
+- The complete searchable text of §4.3.2 is now available for cross-checking. Its dependent subtype is documented in Section 41, while the descriptive subtype continues on printed pp.225–226 and is summarized above. Exact spelling, spacing, and transcription still require a final visual page-image check before learner publication.
 
 ### 40.5. Next verification step
 
@@ -2457,7 +2457,7 @@ Reopen the complete scan of pp.222–226 to finish the dependent determinative-c
 
 ## 41. Harsini dependent determinative compounds: provisional working inventory (§4.3.2, pp.222–225)
 
-**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.3.2, printed pp.222–225. This is a **provisional working inventory**, not a completed source-verified transcription. The official PDF search index confirms the section heading and page location, but did not expose the body text or match the individual forms below. These entries must therefore be checked directly against page images before being treated as verified. The book describes Harsini, so the forms below are not automatically representative of every Laki variety.
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.3.2, printed pp.222–225. The complete searchable text of §4.3.2 is now available and confirms the definitions, categories, and examples listed below. This section has therefore passed a text-level source audit. A final visual page-image check of diacritics, spacing, and line breaks remains before learner publication. The book describes Harsini, so the forms below are not automatically representative of every Laki variety.
 
 ### 41.1. Definition and structural properties
 
@@ -2556,6 +2556,6 @@ Controls:
 
 ### 41.7. Evidence status and remaining checks
 
-The currently accessible official PDF index confirms that §4.3.2 begins on printed p.222, but it does not return the full dependent-compound passage or exact matches for the forms listed above. Accordingly, the forms and analyses in Sections 41.1–41.5 remain provisional until each item is checked against page images or a reliable full-text transcription. This is a material evidence limitation, not a cosmetic proofreading step. Do not publish these examples as verified learner content yet. Many listed compounds may be lexical entries rather than tokens in the seven-text corpus, so audio attestation must not be implied.
+The searchable full text of §4.3.2, including printed pp.222–225, confirms the definitions and the listed forms in Sections 41.1–41.5. The section has passed text-level verification; page-image review remains necessary for exact diacritics, spacing, and typography. Many listed compounds are lexical entries rather than tokens in the seven-text corpus, so audio attestation must not be implied.
 
 The descriptive subtype is summarized in Section 40; its broad classification is supported by the book's searchable text, while individual spellings still require page-image review. The next quality-control task is a side-by-side audit of Sections 40–41 against printed pp.222–226, followed by editorial review. No official learner-lesson number is assigned while the course numbering conflict remains unresolved.
