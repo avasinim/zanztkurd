@@ -4279,3 +4279,20 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - This remains Harsini-specific teacher preparation, not a Laki-wide learner-ready lesson. Printed-page image/audio review, speaker validation, learner-facing Laki prose, assessment and editorial approval remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Teacher-preparation file commit: `e878ca8470f3a8e62a24a9959341b9748d2d60f1`.
+
+
+## 88. Course 2: Harsini Perfect and Pluperfect (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Perfect_and_Pluperfect_Teacher_Preparation_v0_1.md`.
+
+- Prepared Belelli (2021), §§3.13.8.1–3.13.8.2, pp.173–176, using the existing Section 43 source audit and a direct re-check of the published PDF.
+- Perfect: Past stem + Past personal ending + 3SG Present clitic copula; reproduced the five-verb paradigm and preserved source variants.
+- Preserved the unresolved status of the 3SG /ī/ (marked NA by Belelli) and the restriction that final /s/ of the 3SG Present clitic copula surfaces only with further suffixation.
+- Recorded the Harsini-specific usage: the Perfect commonly expresses past events with present consequences and is normally preferred over the Preterite for past-time reference, especially when time is unspecified.
+- Pluperfect: Past stem + conjugated Past clitic copula; reproduced the five-verb paradigm and its anterior-to-past-reference function.
+- Preserved the fact that Pluperfect forms in some conditional/modal contexts can translate with Past Subjunctive-like meaning without changing their morphological analysis.
+- Explicitly limited the formal overlap between the Pluperfect and Present Subjunctive of ‘have’ to that irregular verb; it is not generalized across the system.
+- Added a four-part analysis of example (349), preserving source form, segmentation, morpheme gloss and linguistic interpretation.
+- Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide pedagogical wording, assessment and final editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Teacher-preparation file commit: `31a71c506647b6aa693b2ae35384ee64b5cffcf2`.
