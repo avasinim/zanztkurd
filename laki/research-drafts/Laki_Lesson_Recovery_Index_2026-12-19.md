@@ -5587,3 +5587,15 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Recorded numeral order (larger before smaller, =ö), reduction/deletion of the conjunction in rapid speech, singular counted nouns without ezāfe, classifiers, approximation and distributive constructions.
 - Verified searchable primary PDF extract, pp.121–123; page-image, audio and DoBeS elicitation checks pending. Research draft only; no learner catalog, lessons/index.json, production data or deployment changed.
 - Audit file commit: c0471c05c6381631b3fa8889b520fa752aae6268.
+
+
+## 177. Course 2: Harsini ordinal numerals (§3.7.2), forms, phonology and syntax (2026-12-20)
+
+**New source audit:** laki/research-drafts/Course2_Harsini_Ordinal_Numerals_Section_3_7_2_Forms_and_Syntax_Source_Audit_v0_1.md.
+
+- Recorded general ordinal suffixes -im and occasional -om, attachment to the final element of compound numerals, and forms for ‘first’ and ‘third’.
+- Four-field analyses for *dit döwim* ‘second daughter’ [2:40] and *ye māhi čārdahome* ‘a moon of the fourteenth (night)’ [4:31]; did not invent printed example numbers.
+- Documented glottal transition after numeral-final /a, ā/ and glide insertion after /ö, ī/, plus postnominal adjectival and adverbial functions.
+- Kept Fattah's -īn series separate: cited second-hand through Belelli and explicitly unattested in Belelli's available Harsini corpus.
+- Available source-based teacher-preparation record checked; direct page-image, audio and Fattah p.304 inspection pending. Research draft only; no learner catalog, lessons/index.json, production data or deployment changed.
+- Audit file commit: 5e7a0b774ea13e1e652fdc7ba4f7c121d8932357.
