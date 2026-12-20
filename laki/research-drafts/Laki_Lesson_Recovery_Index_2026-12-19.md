@@ -6352,3 +6352,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: 62d3f9eb2e21c1570ab170256add73796764c4ce
 - Focus: Belelli (2021), §3.11.3, printed pp.141–142, examples (287)–(293): circumpositions with =POST, combinations va/=a ... =(a)rā, =(i)rā, =ā; possible SK =ava; standalone postposed particles.
 - Evidence caveats: relation of =POST forms to verbal particles is explicitly opaque; examples (292)–(293) have unclear function; corpus timestamps are not treated as independently listened audio.
+
+
+## Section 244 — Harsini conjunctions (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Conjunctions_Clitic_o_Coordinators_Section_244_v0_1.md`
+- Commit: 54a4b487c6d58baf1489518bff6e01fefdc67847
+- Focus: Belelli (2021), §3.12, printed pp.143–144, examples (294)–(300): clitic conjunction =ö; enumeration; additive =īš; (h)am...ham; či...či; na...na; yā and yā...yā.
+- Evidence caveats: spoken-corpus timestamps are source metadata, not independently listened audio; clause-level coordination is reserved for §3.14.1.
