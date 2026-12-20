@@ -6303,3 +6303,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: 336b6917fd03e9e33faa7c3c51d651a8e42276bd
 - Focus: examples (214)–(217), §§3.6.1–3.6.2, printed pp.119–120; -tir as indefinite/other, tentative phrasal-affix analysis, uncertain -ī / INDF1?, and distinction from reciprocal `yaktir(ik)ī`.
 - Source caveat: Belelli's analysis is explicitly tentative; `INDF1?` remains questioned in the glosses. Findings apply to Harsini data, not automatically to all Laki varieties.
+
+
+## Section 237 — Comparative vs. indefinite -tir (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Comparative_vs_Indefinite_tir_Examples_85_211_217_Section_237_v0_1.md`
+- Commit: 9670281c0e709dd7c51cd800b5ffa3a0a375b2b0
+- Focus: §3.2.1 comparative adjective suffix -tir (example 85) vs. §3.6.1 indefinite -tir “other/another/else” (examples 211–217), printed pp.91–92 and 118–120.
+- Belelli proposes a semantic extension “more X” → “another X”; indefinite -tir is tentatively analyzed as a stressed phrasal affix. Keep the two functions distinct in teaching material.
