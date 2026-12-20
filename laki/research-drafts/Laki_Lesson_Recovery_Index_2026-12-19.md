@@ -6428,3 +6428,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - The affirmative `ma-` construction normally has a preceding-element enclitic `=a` glossed `=IND`; the source reports absence after /a, ā/ and optionality in some other vowel-final environments. Keep this distinct from homophonous `=a` glossed `=DRCT` in examples (314)–(315).
 - Restrictions: `ma-` and `bi-` are incompatible with `dāštin` ‘to have’; `bi-` is frequently omitted with complex verbs and is mutually exclusive with negative prefixes. Prefixes can trigger stem-initial morphophonological changes (§2.5.1).
 - Caveats: the source says the `=a` variation has not been fully investigated; the historical origin of `ma-` is not settled here. Evidence is Harsini-specific; corpus timestamps are not independent audio review. Research draft only, not a learner-facing published lesson.
+
+
+## Section 253 — Harsini negative prefixes ni- and na- (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Negative_Prefixes_ni_na_Section_253_v0_1.md`
+- Commit: b10df99475ff1adb7b9eae2aa09e033126e7ef69
+- Focus: Belelli (2021), §3.13.4, printed p.159, examples (317)–(318). `ni-` combines with `ma-` to negate Present Indicative and Imperfect forms; `na-` (n- before vowels and semivowels) negates other tenses and moods.
+- Constraints: `ni-` excludes the affirmative `=a` particle normally associated with `ma-`; `na-` excludes `bi-` and may undergo or trigger morphophonological changes before stems beginning /b, d, h, w, y/.
+- Prohibitive caveat: negative `ma-` is not attested in the available Harsini material, but Belelli says its absence cannot decisively be established. Do not teach it as a confirmed form or claim categorical absence.
+- Scope and evidence: Harsini-specific research audit; source provides only two numbered examples in this subsection, so no additional paradigms have been invented. Audio verification and cross-variety comparison remain pending. Research draft only, not a published learner lesson.
