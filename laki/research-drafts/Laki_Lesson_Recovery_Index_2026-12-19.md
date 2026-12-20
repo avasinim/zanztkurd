@@ -5357,7 +5357,7 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 
 **New source cross-check:** laki/research-drafts/Course2_Harsini_Fattah_2000_Conditional_Examples_457_461_Source_Crosscheck_Section_3_14_2_4_v0_1.md.
 
-- Verified Fattah's bibliographic identity: Ismaïl Kamandâr Fattah (2000), *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*, Acta Iranica 37, Leuven: Peeters, 919 pp.
+- Verified Fattah's bibliographic identity: Ismaïl Kamandâr Fattah (2000), *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*, Acta Iranica 37, Leuven: Peeters, xxii + 919 pp.
 - Confirmed in Belelli's transcription notes that examples quoted from Fattah (2000) are normalized/adapted to Belelli's own transcription conventions; the forms in Belelli must not be presented as diplomatic transcriptions of Fattah.
 - Cross-checked the searchable Belelli text: example (459) in §3.14.2.4 cites Fattah p.736, while the identical string, gloss, and translation in §3.13.7.3, example (348), cite Fattah p.763. This is a material internal citation discrepancy; neither page is selected as correct without original-page inspection.
 - Confirmed Belelli's citations of Fattah pp.735 and 738 for examples (460) and (461), respectively, while marking the original pages as not directly inspected.
@@ -5367,3 +5367,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Cross-check file commit: dd102c46990cea7629d3269f013834df173a1c09.
 - Individual audit correction: c73525f84df6e2673b717ba7cbdf42a179e7ddca.
 - Synthesis correction: bc95e63f0ea26cf5653e48352c1c33f69da67bf6.
+
+
+## 161. Course 2: Fattah (2000) source-access and page-verification audit (2026-12-20)
+
+**New source-access audit:** laki/research-drafts/Course2_Harsini_Fattah_2000_Source_Access_and_Page_Verification_Audit_v0_1.md.
+
+- Refined the bibliographic extent to xxii + 919 pages, matching Glottolog's full record; Google Books confirms the author, title, Peeters, 2000, and 919 numbered pages.
+- Recorded the public discovery points (Glottolog, Google Books, Finnish National Library, and publisher/distributor catalogue) and separated bibliographic discovery from actual page-level verification.
+- Noted that Glottolog's record lists PDF/text file-name metadata, but the file objects and page images for pp.735–738 and 763 were not retrieved or inspected in this workflow; filenames are not treated as verified public download links.
+- Kept the p.736/p.763 discrepancy for the repeated conditional example unresolved; no conjectural correction or reconstruction was made.
+- Specified the page-image workflow required before changing any four-field analysis or claiming primary-source confirmation.
+- Updated the section 160 source-cross-check bibliography from “919 pp.” to “xxii + 919 pp.”; no linguistic example or gloss was changed.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Source-access audit commit: 8cc81cde85e641a0ccabfa202dd8c2c9d54f6e1a.
+- Bibliographic extent correction commit: 134c41021667946b8943307717af2de3ac87a7a7.
