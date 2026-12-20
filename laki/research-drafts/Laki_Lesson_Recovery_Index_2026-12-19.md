@@ -5636,3 +5636,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Identified the Bamberg Harsini corpus/sound-file record (DOI 10.48564/unibafd-53x0k-zxv69) and the DoBeS object URL; actual WAV retrieval/listening and time-aligned checking remain pending. Fattah original pages and speaker review also remain pending.
 - Page-image audit complete; audio verification open. No learner catalog, lessons/index.json, production data, main branch or deployment changed.
 - Audit file commit: 3f4753fb9a798ded3b9eb3785e221b76ff77d0e2.
+
+
+## 181. Course 2: Harsini corpus audio and transcription access audit (2026-12-20)
+
+**New audit:** laki/research-drafts/Course2_Harsini_Corpus_Audio_and_Transcription_Access_Section_181_v0_1.md.
+
+- Verified the official University of Bamberg FD-Repo dataset record, DOI 10.48564/unibafd-53x0k-zxv69, for Belelli's seven Harsini texts recorded 10 January–27 February 2014.
+- Confirmed the repository file inventory: `laki-harsin_all-texts.pdf` (1.4 MB), `laki-harsin_audio-files.zip` (514.0 MB), and `laki-harsin_corpus-overview.pdf` (132.2 kB); repository reports 515.5 MB total.
+- Recorded official landing page and exact download URLs. The transcription PDF preview route was opened, but binary download through the current execution route failed; the 514 MB audio archive was not downloaded.
+- Reasserted provenance separation: examples (219)–(221) and §3.8 Harsini text locators belong to the seven-text Harsini corpus; (218) and `sī-ö-šaš` belong to separate DoBeS interview `laki_conv_1`.
+- Defined a timestamped audio/transcription comparison protocol. No WAV listening, timestamp alignment, speaker validation or transcription correction is claimed.
+- Research access audit only; no learner catalog, lessons/index.json, production data, main branch or deployment changed.
+- Audit file commit: e2f5828ba4486206ef2449c1c1c117ae46b6d6ec.
