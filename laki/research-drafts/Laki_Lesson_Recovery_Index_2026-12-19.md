@@ -4650,3 +4650,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `cd115fdd37b48fa6677972c619e579384ab2a4bf`.
 
+## 111. Course 2: Harsini čan(ī) — quantitative interrogative ‘how much/many?’ (155) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Čanī_Quantitative_Interrogative_How_Much_155_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, p.108, example (155): `b-ün-im čanī me-yt-ī` [6:138].
+- Preserved the source gloss `SBJV-see.PRS-1SG how.much IND-want.PRS-3SG` and translation ‘I see how much she wants’.
+- Added the required four-field analysis: source form, morphological segmentation, word-by-word meaning, and linguistic analysis.
+- Distinguished quantitative `čan(ī)` (‘how much/many?’) from manner interrogatives `čü` and `čijürī` (‘how?’) in examples (152)–(154).
+- Treated (155) as an embedded/indirect interrogative complement in the attested clause; did not infer count/mass distribution, number agreement, or unattested syntactic patterns from one token.
+- Harsini-specific teacher-preparation research only. Page-image recheck, wider corpus search, audio alignment and speaker validation remain pending; Course 2 lesson numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `7be764a7fe35ee1b4ada8233fd1c09ae4ccc134d`.
+
