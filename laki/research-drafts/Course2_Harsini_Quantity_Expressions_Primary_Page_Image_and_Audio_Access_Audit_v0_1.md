@@ -63,7 +63,7 @@ The book PDF was located in an openly accessible copy of Belelli (2021). The pri
 
 The University of Bamberg research-data record describes a supplementary corpus by Sara Belelli containing WAV sound files and PDF transcriptions for seven texts recorded in Harsin in 2014. This is the relevant audio/transcription collection for numbered text locators such as [1:67], [2:40], [3:28], [4:31], [5:33], [5:45], [7:1–2] and [7:61].
 
-**Access record:** DOI 10.48564/unibafd-53x0k-zxv69; repository handle uniba/116797. The currently visible record exposes metadata but no file list. This audit identifies the authoritative collection but does not claim that its WAV files were downloaded or listened to.
+**Access record:** DOI 10.48564/unibafd-53x0k-zxv69; repository handle uniba/116797. The official FD-Repo record was subsequently checked and its file inventory is now visible: the all-texts PDF (1.4 MB), audio ZIP (514.0 MB), and corpus overview PDF (132.2 kB). See the follow-up access audit, Section 181. This corrects the earlier observation that the record exposed metadata without a file list. The WAV files have still not been downloaded or listened to.
 
 ### 3.2 DoBeS interviews laki_conv_1 and laki_conv_2
 
@@ -72,7 +72,7 @@ Belelli's book separately identifies two DoBeS interviews, laki_conv_1 (21:18) a
 The book's note points to the DoBeS archive object:
 https://archive.mpi.nl/islandora/object/tla%3A1839_00_0000_0000_0018_03DC_B
 
-The archive object could not be opened through the current retrieval route. No claim is made that this recording was downloaded, listened to, or independently re-transcribed. Keep the variety/provenance label explicit: laki_conv_1 is a nearby Laki-Kermānshāhi sample used comparatively, not an automatic Harsini-corpus token.
+The DoBeS archive object could not be opened through the current retrieval route. No claim is made that this recording was downloaded, listened to, or independently re-transcribed. Keep the variety/provenance label explicit: laki_conv_1 is a nearby Laki-Kermānshāhi sample used comparatively, not an automatic Harsini-corpus token.
 
 ## 4. Reconciliation and editorial corrections
 
