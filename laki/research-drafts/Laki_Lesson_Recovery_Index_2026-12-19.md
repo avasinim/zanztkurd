@@ -3151,3 +3151,43 @@ The accessible searchable full text confirms example (348) on p.173 with Fattah 
 **Editorial decision:** retain both reported references (763 at example 348; 736 at example 459) as a source discrepancy requiring page-image inspection of printed p.210 and direct consultation of Fattah (2000). Do not silently normalize either number. This note supersedes any claim that the 736 attribution was confirmed in the PDF text extraction. The Past Subjunctive remains provisional and Harsini-specific, as the source explicitly states that further examples are lacking.
 
 No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
+
+
+
+## 57. PR #151 technical state and learner-publication boundary (2026-12-20)
+
+### 57.1. Exact repository state
+
+- Pull request: #151, `docs(laki): add Harsin corpus access audit`.
+- Head commit: `eaef0f28afb5a67f9b1a8ebc65fb5fc4e4edb6d9`.
+- Base: `main`.
+- PR state: open, Draft, not merged.
+- GitHub mergeability at this check: `mergeable = true`.
+- GitHub Actions for this exact head:
+  - `Validate lesson navigation`, run #5582: completed, success.
+  - `Validate Avasin Laki pathway integration`, run #1075: completed, success.
+
+### 57.2. Scope of the five changed files
+
+The PR changes only five research/audit files:
+1. `Harsini_Determinative_Compounds_Source_Audit_Register.md`
+2. `Harsini_Word_Formation_Lesson_Draft_v4_11.md`
+3. `Harsini_Word_Formation_Source_Crosscheck_2026-12-19.md`
+4. `Laki_Harsin_Corpus_Access_Audit_2026-12-19.md`
+5. `Laki_Lesson_Recovery_Index_2026-12-19.md`
+
+It does not add learner lesson pages, edit `lessons/index.json`, change student progress or production data, or deploy the Laki courses.
+
+### 57.3. Release decision
+
+Passing CI confirms only the configured technical checks; it does not certify linguistic accuracy, Laki-wide representativeness, audio alignment, assessment validity, or editorial approval. Keep PR #151 in Draft. Do not merge it as a substitute for completing either course. The two public course overview pages remain separate from actual learner-facing lesson activation.
+
+### 57.4. Remaining critical gates
+
+- Recover and validate original learner lesson texts, rather than treating audit memos or research drafts as completed lessons.
+- Resolve the historical Course 2 numbering conflict for Lessons 35–40.
+- Complete Course 1 recovery beyond the bounded nine-lesson Harsini pilot and preserve variety/source distinctions.
+- Finish source, corpus/audio, Sorani pedagogical, assessment, and final editorial checks for both courses.
+- Only then prepare a distinct, reviewed learner-catalog activation change.
+
+No learner-facing lesson files, catalog entries, production data, or deployment were changed by this status record.
