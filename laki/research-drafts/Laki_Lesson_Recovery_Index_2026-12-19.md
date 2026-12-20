@@ -5152,3 +5152,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: b490a0a37ddb45f6bb33dd064a0755bea01e224a.
 
+
+
+## 146. Course 2: Harsini clause-level coordination (§3.14.1), examples (411)–(415) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Clause_Level_Coordination_Section_3_14_1_Examples_411_415_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.14.1, printed pp.195–196, with source form, morphological segmentation, word-by-word meaning, and linguistic analysis.
+- Recorded the extension of conjunctions from word/phrase coordination to grammatically equivalent clauses and sentences.
+- Audited *=ö* ‘and’ in (411), *na … na* ‘neither … nor’ in (412), *či … či* ‘whether … or’ in (413), repeated *yā … yā* in (414), and adversative *valī* ‘but, however’ in (415).
+- Preserved corpus references [4:136], [1:46], [laki_conv_1, 6:57–6:59], [laki_conv_1, 11:08–11:10], and [2:18].
+- Distinguished coordination from discourse-linked juxtaposition and from subordination whose marker may be omitted and inferred from context.
+- Page-image review, full corpus context, WAV/prosodic alignment, and cross-dialect comparison remain pending. Findings are limited to Harsini.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: 25daf1a6bbbfb93d5f4b90a5205077c09c1cd4fc.
+
