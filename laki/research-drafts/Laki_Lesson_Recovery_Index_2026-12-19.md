@@ -6345,3 +6345,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: b06f368e19c378d82c0fde77dbeb42d76a2d3f9a
 - Focus: Belelli (2021), §3.11.2, printed pp.136–141, examples (253)–(286): temporal complexes var až, qabl a, baʕd a; spatial va/=a + locative elements; lexicalized vagard/agard/ard, varin/arin, vere, jür, mes(ɫ)e.
 - Evidence caveats: low-frequency forms are marked as such; corpus IDs are not treated as independently listened audio; forms with uncertain internal morphology remain unanalyzed beyond the source.
+
+
+## Section 243 — Harsini circumpositions and postposed clitics (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Circumpositions_Postposed_Clitics_Section_243_v0_1.md`
+- Commit: 62d3f9eb2e21c1570ab170256add73796764c4ce
+- Focus: Belelli (2021), §3.11.3, printed pp.141–142, examples (287)–(293): circumpositions with =POST, combinations va/=a ... =(a)rā, =(i)rā, =ā; possible SK =ava; standalone postposed particles.
+- Evidence caveats: relation of =POST forms to verbal particles is explicitly opaque; examples (292)–(293) have unclear function; corpus timestamps are not treated as independently listened audio.
