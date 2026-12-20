@@ -3087,3 +3087,27 @@ The example illustrates a past counterfactual conditional: Past Subjunctive in t
 Before approving Lesson 77, verify the cited pages directly in Fattah (2000), retain the original Harsini form and gloss, and distinguish the book's analysis from any pedagogical paraphrase. No reconstructed examples or additional paradigm cells are authorized by this audit.
 
 No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
+
+
+
+## 54. Course 2 Lesson 77: recheck of Fattah page attribution (2026-12-20)
+
+**Primary text inspected:** Belelli (2021), §3.13.7.3, printed p.173, example (348), and §3.14.2.4, printed pp.208–210.
+
+### 54.1. What is directly verified
+
+The accessible full-text copy of Belelli explicitly prints example (348) on p.173 as:
+
+`a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im`
+
+with the translation “If I had known, I would have come” and the attribution **Fattah (2000:763)**. Belelli immediately states that the available material lacks further examples of Past Subjunctive verbs and that the information is provisional.
+
+### 54.2. Correction to the previous audit wording
+
+The earlier audit's claim that the conditional-section citation “736” was attached to the same sentence has not been independently established from the inspected page range. The page-173 attribution **763** is verified; the alleged parallel “736” reference must remain unconfirmed until the exact conditional example and printed page are located in the book and checked against the PDF page image. Do not describe the discrepancy as a confirmed duplicate-example mismatch.
+
+### 54.3. Source boundary
+
+The Fattah monograph itself has not been located in the accessible Library or retrieved for direct inspection. Consequently, 763 is the page reference printed by Belelli, not an independently verified page in Fattah. Keep the Past Subjunctive's evidence status provisional and Harsini-specific; do not extend the paradigm beyond Belelli's five-verb table.
+
+No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
