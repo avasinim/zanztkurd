@@ -1903,3 +1903,63 @@ Complement clauses can function as subject or object. They may be introduced by 
 6. This is a Harsini source audit, not a Laki-wide learner standard. Cross-variety comparison and speaker review remain required.
 
 **Disposition:** the general account of subordination and the complement-clause subsection have been audited against Belelli (2021), §3.14.2–§3.14.2.1, pp.197–199. Relative, adverbial, and conditional clauses remain separate audit units; this section is not an approved learner lesson.
+
+
+## 34. Harsini relative clauses — source audit
+
+**Primary source:** Sara Belelli (2021), §3.14.2.2, pp.199–202, examples (423)–(428); related nominal particle discussion in §3.1.6.1, example (67).
+
+### 34.1. Formation and position
+
+- Relative clauses are introduced by the complementizer `ki` or one of its variants and follow their antecedent (the noun or noun phrase they modify).
+- The antecedent may be repeated or cross-referenced inside the relative clause by a personal pronoun or demonstrative form.
+- Relative clauses may be restrictive (determinative: identifying or delimiting the nominal head) or non-restrictive (appositive/descriptive: adding supplementary information).
+- A restrictive relative-clause head may optionally carry the relative enclitic `=ī`. The source reports the allomorph `=y` before /a/ and /ā/, and non-realization after /ī/ (following Fattah 2000:708).
+- The relative marker is optional and is most often omitted. It is normally absent when the head is accompanied by a demonstrative adjective.
+- At least one recorded example has both a demonstrative adjective and the relative marker. This is an attested exception; do not turn the usual tendency into an absolute prohibition.
+
+### 34.2. Four-part example analyses
+
+**Example (423) — demonstrative antecedent and relative clause**
+1. **Source form:** `a kwiř=a ki dī-t=e birā=m=a`.
+2. **Morphological segmentation:** `a kwiř=a` (DIST boy=DEM) + `ki` (COMPL/REL) + `dī-t=e` (see.PST-2SG=BP.3SG) + `birā=m=a` (brother=BP.1SG=COP.PRS.3SG).
+3. **Word-by-word meaning:** that boy + that/whom + you saw him + my brother is.
+4. **Linguistic analysis:** the relative clause `ki dī-t=e` follows the demonstrative nominal antecedent `a kwiř=a`; the bound pronoun cross-references the antecedent inside the dependent clause. The source translation is ‘That boy you have seen is my brother’ (Fattah 2000:710). The relative particle `=ī` is absent, consistent with the source's observation that demonstrative-marked heads normally lack it.
+
+**Example (424) — relative enclitic on the nominal head**
+1. **Source form:** `nām qār-al=ī gi dir-in`.
+2. **Morphological segmentation:** `nām` (inside) + `qār-al=ī` (cave-PL=REL) + `gi` (COMPL) + `dir-in` (have.PRS-3PL).
+3. **Word-by-word meaning:** inside + caves=REL + that + they have.
+4. **Linguistic analysis:** the relative enclitic `=ī` marks the nominal head `qār-al`, while `gi` introduces the following restrictive relative clause. The source translation is ‘into the caves that they have’ [4:126]. The form `gi` is a variant of the generalized complementizer.
+
+**Example (425) — demonstrative head with a relative clause**
+1. **Source form:** `a āw qadīm=a gi istifāda kird-in=a vit-in=a angaɫ dir-ī`.
+2. **Morphological segmentation:** `a āw qadīm=a` (DIST water old=DEM) + `gi` (COMPL/REL) + `istifāda kird-in=a` (use do.PST-3PL=COP.PRS.3SG) + `vit-in=a` (say.PST-3PL=COP.PRS.3SG) + `angaɫ` (parasite) + `dir-ī` (have.PRS-3SG).
+3. **Word-by-word meaning:** that old water + that/which + they used + they said + parasites + it has.
+4. **Linguistic analysis:** the relative clause follows the demonstrative nominal head. The demonstrative `=a` occurs without the relative enclitic `=ī`, matching the usual pattern described by Belelli. The source translation is ‘the old water that they used, they’ve said it has parasites’ [laki_conv_1, 10:22–10:26].
+
+**Example (426) — demonstrative and relative enclitic together**
+1. **Source form:** `ma-řas-ī=a māɫ a žin=ī gi a dit-al=a dir-ī`.
+2. **Morphological segmentation:** `ma-řas-ī=a` (IND-reach.PRS-3SG=DRCT) + `māɫ` (house) + `a žin=ī` (DIST woman=REL) + `gi` (COMPL/REL) + `a dit-al=a` (DIST daughter-PL=DEM) + `dir-ī` (have.PRS-3SG).
+3. **Word-by-word meaning:** (he) reaches + house + that woman=REL + who + those daughters + has.
+4. **Linguistic analysis:** this attested example contains both a demonstrative and the relative marker on the nominal head, even though the source says demonstratives normally rule out the relative marker. It must therefore be retained as an exception, not silently regularized. Source translation: ‘(he) reaches the house of that woman who has those daughters’ [4:81].
+
+**Example (428) — non-restrictive relative clause**
+1. **Source form:** `dit sivom, ki dī xavar dir-ī ya ařā ku=a ma-č-u, pišī gwijīn-e dir-ī`.
+2. **Morphological segmentation:** `dit sivom` (daughter third) + `ki` (REL) + `dī` (then/finally) + `xavar dir-ī` (news have.PRS-3SG) + `ya` (PROX) + `ařā ku=a` (to where=IND) + `ma-č-u` (IND-go.PRS-3SG) + `pišī gwijīn-e` (kitten-INDF2) + `dir-ī` (have.PRS-3SG).
+3. **Word-by-word meaning:** the third daughter, + who + finally + news has/knows + where + she goes + a little kitten + has.
+4. **Linguistic analysis:** the short pause after the nominal head and absence of an overt relative marker on that head are characteristic of the source's non-restrictive pattern. The clause supplies supplementary information rather than identifying which daughter is meant. Source translation: ‘The third daughter, who is finally aware of where she is going, has a little kitten’ [2:44].
+
+### 34.3. Important distinctions and uncertainty
+
+1. **Do not conflate `=ī` with homophonous morphology.** Belelli notes that the relative particle is formally indistinguishable from the indefinite marker `-ī` and the third-person singular bound pronoun `=ī`. Analysis must rely on syntactic position and context; ambiguous cases should remain explicitly ambiguous.
+2. **Restrictive versus non-restrictive is not merely punctuation.** The source describes a tighter prosodic connection between the head and complementizer in restrictive clauses; non-restrictive heads are separated by a short pause and are not overtly marked by the relative particle.
+3. **Demonstrative plus relative marker:** normally the demonstrative head excludes `=ī`, but example (426) shows both. Preserve the attested form.
+4. **Intermediate type:** Belelli also mentions a third, intermediate type of relative clause that contributes essential sentence information despite being non-restrictive. Do not force all examples into a simple two-way classification.
+5. The forms and patterns here document Harsini. They are not sufficient by themselves to establish a uniform rule for every Laki variety.
+
+### 34.4. Publication disposition
+
+The source audit for relative clauses is complete for §3.14.2.2, pp.199–202, with the nominal relative marker cross-checked against §3.1.6.1. Before learner publication, the examples and prosodic distinctions still require audio-level review and comparison with other Laki varieties. This section is a research audit, not an approved learner lesson.
+
+**Next source unit:** §3.14.2.3, Adverbial clauses, beginning on p.202.
