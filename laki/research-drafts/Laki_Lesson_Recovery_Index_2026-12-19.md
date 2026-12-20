@@ -4676,3 +4676,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `353e7694a6bd036086684b2d9e5237a88e7c0e5c`.
 
+## 113. Course 2: Harsini key ‘when?’ — embedded temporal interrogative (158) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Key_When_Interrogative_158_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, p.109, example (158): `ni-ma-zān-im [...] key ver(a) hāt-ø` [4:124].
+- Preserved the source's explicit omission `[...]`, parenthesized form `ver(a)`, glosses and translation: ‘I don’t know [...] when she came (back) here.’
+- Added four-field analysis: source form, morphological segmentation, word-by-word meaning and linguistic analysis.
+- Identified `key` as a temporal interrogative adverb ‘when?’ introducing an embedded/indirect temporal question in the attested context.
+- Did not reconstruct omitted material, decide the optional `ver(a)` variant, or generalize from one token to all direct-question contexts or all Laki varieties.
+- Harsini-specific teacher-preparation research only. Transcript/audio alignment and further corpus search remain pending; Course 2 lesson numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `d420109edd0c418dfe7ae6f253290312f6972feb`.
+
