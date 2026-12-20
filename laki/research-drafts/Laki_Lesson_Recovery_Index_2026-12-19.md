@@ -3855,3 +3855,41 @@ Indefinite suffixes `-e` and `-ī(k)` can attach to pronouns or to the nominal m
 - Resolve the historical Course 2 numbering conflict before final lesson numbering.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 74. Course 2 cardinal and ordinal numerals: Harsini forms and constructions (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Cardinal_and_Ordinal_Numerals_Teacher_Preparation_v0_1.md`.
+
+### 74.1. Cardinal inventory (§3.7.1, p. 121)
+
+Belelli's list combines corpus-attested forms with direct elicitation and DoBeS Archive material. Only entries explicitly marked with corpus locators should be described as attested in the text corpus. Examples include `yak` [1:98], `dö` [1:66], `si` [1:107], `čwār` [4:127], `bīs` [1:73], `haštā(d)` [2:53], `č(ih)el` [2:53], `pānsad` [4:93] and `hizār` [4:88].
+
+### 74.2. Cardinal constructions
+
+- Compound numerals place the larger element first and join elements with `=ö`, e.g. `sī-ö-šaš` ‘thirty-six’. In rapid speech, the conjunction can reduce or be omitted.
+- Cardinal numerals precede the counted noun without Ezafe; the counted noun is singular: `haštād ruž` ‘eighty days’, `čihel šöw` ‘forty nights’, `haf(t) kwinā` ‘seven holes’.
+- Approximation: `ye` before a numeral (`ye haštād řuž` ‘about eighty days’) or successive numerals (`dö si řuž` ‘two or three days’).
+- Distributive meaning: numeral repetition, usually with `=a`, e.g. `yaka_yak=a` ‘one by one’ [7:61].
+- `duān` may have a partitive sense ‘two (of a whole)’, but one cited example may simply be a variant of `dö`. The interpretation is not categorical.
+- `nism` means ‘half’; no fuller paradigm is supplied.
+
+### 74.3. Ordinals (§3.7.2, pp. 123–124)
+
+- Ordinals normally use `-im`, occasionally `-om`; in compounds the suffix attaches to the final element.
+- ‘First’: `yakim/yakom` or borrowed `avaɫ`; ‘third’: `siwim`.
+- After numerals ending in /a, ā/, a glottal fricative is realized before the suffix; after /ö, ī/, a homorganic glide avoids hiatus.
+- Ordinals function as adjectives or adverbs. As adjectives they follow the noun, with or without Ezafe.
+- Fattah's additional `-īn` series is not attested in Belelli's available Harsini material; keep it separate from the core paradigm.
+
+### 74.4. Publication safeguards
+
+- Separate corpus attestations from elicitation and DoBeS entries.
+- Preserve exact forms, parentheses, hyphens, underscores and clitic boundaries.
+- Verify examples (218)–(221), especially rapid-speech reduction and `duān`, with audio/context.
+- Verify ordinal allomorphs and phonological transitions against page images and audio.
+- Do not present Fattah's `-īn` series as Harsini corpus evidence.
+- Obtain Harsini speaker/editor and Sorani editorial review.
+- Resolve historical Course 2 numbering before assigning a final lesson number.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
