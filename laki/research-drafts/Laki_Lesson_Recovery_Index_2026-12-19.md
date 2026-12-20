@@ -2347,11 +2347,11 @@ Do not:
 - treat playful neologisms as ordinary inflection;
 - omit the source's distinction between the directional clitic `=a` and the full preposition `va`.
 
-### 39.7. Evidence and next step
+### 39.7. Evidence and cross-reference
 
 The source corpus is a selection of seven recorded Harsini texts with WAV audio and PDF transcriptions. Audio review is still required before these forms are approved for learner exercises, especially for prosody, boundaries, and the precise realization of repeated elements. This evidence is Harsini-specific and must not be generalized to all Laki varieties without comparison.
 
-Next: §4.3 Compounding, beginning on printed p.220. Keep its copulative and descriptive (determinative) compound types separate, and do not assign an official learner-lesson number until the course numbering conflict is resolved.
+The next chapter section, §4.3 Compounding (printed p.220), is documented separately in Section 40 below. Keep its copulative and determinative compound types separate, and do not assign an official learner-lesson number until the course numbering conflict is resolved.
 
 
 ## 40. Harsini compounding: source audit (§4.3)
