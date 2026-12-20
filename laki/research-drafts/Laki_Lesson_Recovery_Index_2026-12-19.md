@@ -5223,3 +5223,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: 5a69ec67f131e6444371163835779d75f67ce589.
 
+
+
+## 151. Course 2: Harsini consequence clauses (§3.14.2.3), example (449) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Adverbial_Clauses_Consecutive_Section_3_14_2_3_Example_449_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.14.2.3, printed p.206, using the four-field format.
+- Recorded the three strategies stated by the source: *ki*-introduced consequence clause, *va jürī (ki)* ‘in a way that’, and parataxis.
+- Audited the sole numbered example (449): degree expression *aqira* ‘that much/so much’ plus a following negative consequence clause ‘I won’t come (back)’ [6:85–86].
+- Preserved the ellipsis in the published example; did not reconstruct omitted material or invent tokens for the other two strategies.
+- PDF page-image review, full corpus context, audio/prosodic alignment, and verification of the ellipsis remain pending. Findings limited to Harsini.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: 56af8d2be4288f84ce274cc4d0ab7894fee324d3.
