@@ -2352,3 +2352,104 @@ Do not:
 The source corpus is a selection of seven recorded Harsini texts with WAV audio and PDF transcriptions. Audio review is still required before these forms are approved for learner exercises, especially for prosody, boundaries, and the precise realization of repeated elements. This evidence is Harsini-specific and must not be generalized to all Laki varieties without comparison.
 
 Next: §4.3 Compounding, beginning on printed p.220. Keep its copulative and descriptive (determinative) compound types separate, and do not assign an official learner-lesson number until the course numbering conflict is resolved.
+
+
+## 40. Harsini compounding: source audit (§4.3)
+
+**Primary source:** Sara Belelli (2021), Chapter 4, §4.3, printed pp.220–222. The author describes compounding as the most productive mechanism of lexical innovation in Harsini and proposes two broad types: **copulative** and **determinative/descriptive** compounds. These are complex lexemes, not simply ordinary noun phrases; the source explicitly discusses structural and semantic cohesion.
+
+### 40.1. Copulative compounds (§4.3.1, pp.220–222)
+
+Copulative compounds contain two coordinated elements, usually nouns or adjectives. Both elements are semantic heads; they are often synonyms or complementary terms, and the resulting binomial commonly expresses a unity or totality.
+
+**A. Direct juxtaposition**
+
+| Structure | Components | Compound | Source meaning |
+|---|---|---|---|
+| Noun + Noun | `dam` ‘mouth’ + `řü` ‘face’ | `damřü` | ‘face’ |
+| Noun + Noun | `žin` ‘wife’ + `šü` ‘husband’ | `žinšü` | ‘wife and husband, married couple’ |
+| Noun + Noun | `dar` ‘door’ + `peykar` ‘shape, frame’ | `darpeykar` | ‘whole door, whole house’ |
+| Noun + Noun | `šöw` ‘night’ + `so` ‘morning’ | `šöso` | ‘(early) morning, the next day/morning, tomorrow’ |
+| Noun + Noun | `das` ‘hand, arm’ + `pā` ‘foot, leg’ | `daspā` | ‘arms and legs, hands and feet’ (?) |
+| Adjective + Adjective | `tak` ‘single, alone’ + `tanyā` ‘alone’ | `taktanyā` | ‘all alone’ |
+| Adjective + Adjective | `kam` ‘little’ + `kwitī` ‘piecemeal’ | `kamkwitī` | ‘in part, partially’ |
+
+The question mark after the gloss of `daspā` is part of the source's caution and must be retained. Belelli reports no attested copulative compounds containing verbal-origin elements (participles, infinitives, or verbal stems) in the available material. This is a statement about the examined data, not proof that such formations are impossible.
+
+**B. Conjoining element**
+
+Some copulative compounds contain a vocalic linker, usually the clitic conjunction `=ö`:
+
+| Components | Compound | Source meaning |
+|---|---|---|
+| `fit` ‘numerous, many’ + `fāmīl` ‘relatives’ | `fitöfāmīl` | ‘(whole) family, relatives’ |
+| `qāč` ‘foot, leg’ + `qwil` ‘leg’ | `qāčöqwil` | ‘(whole) leg’ |
+
+In at least some cases, the conjunction is optional and forms with and without it alternate without a significant difference in meaning: `damřü` ~ `damöřü` ‘face’. Do not claim that `=ö` is obligatory in all copulative compounds.
+
+**C. Other intervening material**
+
+A smaller number of compounds contain a morpheme of prepositional origin. The source example is:
+
+- `(gwiɫ` ‘flower’ +) `bar` ‘in front of, towards’ + `aftāw` ‘sun’ → `(gwiɫ) baraftāw` ‘sunflower’.
+
+The parenthesized element is optional/parenthetical in the source analysis. Do not silently remove the parentheses or treat `bar` as a regular copulative conjunction.
+
+### 40.2. Determinative compounds (§4.3.2, beginning p.222)
+
+Belelli distinguishes determinative compounds from copulative compounds. The determinative type is divided into **dependent** and **descriptive** compounds. The available source excerpt confirms the following descriptive patterns:
+
+**A. Noun + Noun: qualifier before qualified noun**
+
+| Components | Compound | Source meaning |
+|---|---|---|
+| `das` ‘hand’ + `birā` ‘brother’ | `dasabirā` | ‘half-brother, best friend’ |
+| `māŋ` ‘moon’ + `šöw` ‘night’ | `māŋašöw` | ‘moonlight night’ |
+| `kala` ‘head’ + `šer` ‘lion’ | `kaɫašer` | ‘rooster’ (literally ‘lion-head’) |
+
+**B. Noun + Adjective: qualifier before qualified noun**
+
+- `dā` ‘mother’ + `kaɫiŋ` ‘big’ → `dā kaɫiŋ` ‘grandmother’.
+- `bowa` ‘father’ + `kaɫiŋ` ‘big’ → `bowa kaɫiŋ` ‘grandfather’.
+
+In one example, a suffix `-a` apparently attaches to the end of the compound:
+- `zuwān` ‘tongue’ + `gwijar` ‘small, little’ + `-a` → `zuwān gwij(i)ra` ‘uvula’ (literally ‘small tongue’).
+
+**C. Qualified noun/adjective followed by qualifier**
+
+| Components | Compound | Source meaning |
+|---|---|---|
+| `kal` ‘old, ruined’ + `āsyāw` ‘mill’ | `kalāsyāw` | ‘old mill’ |
+| `bīva` ‘widowed’ + `žin` ‘woman’ | `bīvažin` | ‘widow’ |
+| `pīr` ‘old’ + `mard` ‘man’ | `pīramard` | ‘old man’ |
+| `pīr` ‘old’ + `žin` ‘woman’ | `pīražin` | ‘old woman, old lady’ |
+| `kam` ‘bit, little’ + `das` ‘hand’ | `kamdas` | ‘poor’ |
+| `xwaš` ‘good, happy’ + `hāɫ` ‘state’ | `xwiš(h)āɫ` | ‘happy’ |
+| `bad` ‘bad’ + `baxt` ‘luck’ | `badbaxt` | ‘poor, miserable’ |
+| `řīš` ‘beard’ + `čarmī` ‘white’ | `řīčarmī` | ‘old man’ |
+| `lam` ‘belly, stomach’ + `piř` ‘full’ | `lampiř` | ‘pregnant’ |
+
+The source notes that the qualifier may precede or follow the qualified noun, with or without the compounding morpheme `-a-`. It also notes that some compounds have a head-modifier order unlike the ordinary noun phrase. Do not infer a single fixed order for all determinative compounds.
+
+### 40.3. Distinction from noun phrases
+
+The source distinguishes the compounding morpheme `-a-` from the nominal compound marker `=a` discussed earlier in the grammar. Compounds formed with `-a-` show a high degree of structural and semantic cohesion; their head-modifier order may be reversed, and such compounds may take indefinite suffixes, unlike noun phrases formed with `=a`. Preserve the source's morphological notation: `-a-` and `=a` are not interchangeable.
+
+### 40.4. Four-part example analysis and editorial safeguards
+
+For each compound selected for a lesson, record:
+1. **Source form:** the exact components and the attested compound.
+2. **Morphological segmentation:** show the two lexical bases and any supported linker or affix; do not insert boundaries solely because a literal translation suggests them.
+3. **Word-by-word meaning:** give each component's gloss separately, then the compound's lexical meaning.
+4. **Linguistic analysis:** classify it as copulative or determinative; state which elements are semantic heads or which is qualifier/qualified; note lexicalization, uncertainty, and word-order.
+
+Important controls:
+- Keep `=ö`, `-a-`, `=a`, and prepositional `bar` distinct.
+- Preserve source uncertainty, including the question mark on `daspā`.
+- Do not assume that every two-word expression is a compound; use the source's evidence for cohesion and morphology.
+- Do not generalize Harsini forms to every Laki variety without comparative evidence.
+- The available excerpt cuts off after the initial classification of dependent and descriptive determinative compounds. The dependent-compound subsection and any further examples must be checked against the complete printed pages before this unit is treated as exhaustive.
+
+### 40.5. Next verification step
+
+Reopen the complete scan of pp.222–226 to finish the dependent determinative-compound analysis and verify all diacritics, spacing, and morphological boundaries. Only after that should the compounding material be turned into learner exercises. No official lesson number is assigned because the course numbering conflict remains unresolved.
