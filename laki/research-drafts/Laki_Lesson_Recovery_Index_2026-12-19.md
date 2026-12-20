@@ -6228,3 +6228,14 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - تێبینیی گرنگ: Table 8 `=am` وەک allomorphی سەربەخۆ نادات؛ بۆیە تێبینیی بەشی ٢٢٨ کە `=am`ی بە پشتبەستن بە خشتەی clitic 1SG دەزانی، پێویستی بە ڕاستکردنەوە هەیە.
 - نموونەکانی (449)، (458)، (463) هێشتا پێویستیان بە پشکنینی فۆرمی تەواو و segmentation هەیە؛ WAV گوێی لێ نەگیراوە.
 - کۆمیتی فایل: `54a1a11ecb5bc87ce90771b5197b14aae8c13764`.
+
+
+## بەشی ٢٣٠ — segmentation و ناکۆکیی کەس/ژمارە لە (449)، (458)، (463)
+- فایل: `laki/research-drafts/Course2_Harsini_Examples_449_458_463_Morphological_Segmentation_Audit_Section_230_v0_1.md`
+- (458) `bī-m`: segmentationی پێشنیارکراو `become.PST-1SG`؛ Tableی Preterite، transcriptی [6:166] و وەرگێڕان 1SG پشتگیری دەکەن، بەرامبەر glossی نموونە کە PST-1PL دەڵێت.
+- (449) `kwišt-e=as-a=m`: وەرگێڕانی “this husband (of mine)” و Table 8 خوێندنەوەی BP.1SG بۆ =m بەهێز دەکەن؛ segmentationی ناوخۆی =as-a هێشتا تەواو چارەسەر نەکراوە.
+- (463) `mādar=am`: وەرگێڕانی “my mother” 1SG پێشنیار دەکات، بەڵام segmentationی =am و allomorphy هێشتا ناچارەسەرکراوە؛ glossی BP.1PL لەگەڵ وەرگێڕان ناکۆکە.
+- چاکسازیی تۆمار: ناساندنی =am بە 1SG لە بەشی ٢٢٨ وەک بڕیارێکی ڕاستەوخۆ پشتگیری نەکراوە؛ لە ئێستادا تەنیا واتای وەرگێڕان 1SG پێشنیار دەکات.
+- جیاوازیی گرنگ: =m وەک BP دەتوانێت 1SG بێت؛ بەڵام -m لە bī-m کۆتاییی کردارە، نە BP.
+- WAV گوێی لێ نەگیراوە؛ بڕیاری allomorphyی =am کاتییە.
+- کۆمیتی فایل: `c8df4354f807b95a9e508e4e09451f6b0136c883`.
