@@ -4208,3 +4208,43 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Keep this as Harsini-specific teacher preparation, not a learner-facing lesson or Laki-wide rule.
 
 **Disposition:** source-based teacher-preparation draft only; not approved for learner publication.
+
+
+## 85. Course 2 personal endings: Harsini (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Personal_Endings_Teacher_Preparation_v0_1.md`.
+
+### 85.1. Alignment and function (Belelli 2021, §3.13.5, pp. 159–160)
+
+- Harsini personal endings mark agreement with the Subject of an intransitive verb or Agent of a transitive verb.
+- Belelli describes Harsini as having straightforward neutral alignment throughout the verbal system, without a tense/transitivity split in the endings. Do not import an ergative past-tense agreement paradigm from another Kurdish variety.
+
+### 85.2. Present endings (Table 12, p. 160)
+
+- 1SG `-im` (after vowel `-m`); 1PL `-īm(in)` (after vowel `-ym(in)`).
+- 2SG `-ī(t)` (after vowel `-y(t)`); 2PL `-ītin` (after vowel `-ytin`).
+- 3SG `-e(t)/-ī(t)` (after /ā/: `-y(t)`); 3PL `-in` (after vowel `-n`).
+- With /a/-final stems, the 3SG ending supersedes the stem-final vowel. Final /t/ in 2SG/3SG is regularly realized before a following clitic but commonly absent word-finally; attested word-final preservation is limited.
+
+### 85.3. Imperative/Prohibitive endings (Table 13, p. 161)
+
+- Only 2SG and 2PL are represented: 2SG zero `-ø`; 2PL `-in/-an`, with `-n` after stems ending in /ā/ or /a/.
+- Do not infer unattested 1st- or 3rd-person imperative forms.
+
+### 85.4. Past endings (Table 14, p. 161)
+
+- 1SG `-im` (after vowel `-m`); 1PL `-īm(in)` (after vowel `-ym(in), -min`).
+- 2SG `-ī(t)` (after vowel `-y(t), -t`); 2PL `-ītin` (after vowel `-ytin, -tin`).
+- 3SG zero `-ø`; 3PL `-in` (after vowel `-n`).
+- With stems ending in /ī/ or /y/, suffix/stem vowel coalescence is generally observed; source examples include `čī-min` ‘we went’, `řasī-tin` ‘you arrived’, and `heywāy-min` ‘we ran away’.
+- Past endings also occur in Present Perfect and Pluperfect, with the 3SG distinction noted by Belelli.
+
+### 85.5. Publication safeguards
+
+- Preserve all source variants, brackets and conditioning environments.
+- Keep Present and Past 3SG distinct; do not infer missing imperative persons.
+- Separate suffixes from enclitics and bound personal pronouns.
+- Verify Tables 12–14 and examples (319)–(328) against page images and corpus audio; obtain Harsini speaker review.
+- This is Harsini-specific teacher preparation, not a Laki-wide learner-ready lesson.
+
+**Disposition:** source-based teacher-preparation draft only; not approved for learner publication.
