@@ -5853,3 +5853,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 ### Correction to Section 195 source locator
 
 The hā- locative–existential paradigm and examples (378)–(380) belong to **§3.13.11.3 “Other expressions of existence”**, printed pp. 187–188, not §3.13.11.2. The Section 195 draft was corrected accordingly in commit `a07125f08c711e0d80e2edf460be6b5b3fc1cfa4`. The table of contents places §3.13.11.2 on ‘to be, become’ beginning p. 181, and §3.13.11.3 on other expressions of existence at p. 187.
+
+
+## 15. Harsini existential ha- ‘be there, exist’ — primary-source audit (Belelli 2021, §3.13.11.3, p. 188)
+
+**Research section 197:** `Course2_Harsini_Existential_Ha_Paradigm_Example_381_Section_197_v0_1.md`
+
+- Distinguishes `ha-` ‘be there, exist’ from the `hā-` locative–existential series ‘being (in a place/state)’ audited in Section 195.
+- Source Present Indicative paradigm: 1SG `ham/hasim`; 2SG `hey(t)`; 3SG `has`; 1PL `heym(in)`; 2PL `heytin`; 3PL `han`.
+- Example (381), [6:170]: `mi has-im!`, glossed `1SG be.there-1SG`, translated ‘I’ll be here!’.
+- The author explicitly says `hasim` occurs only once and is insufficient evidence for a parallel productive `has-` conjugation comparable to Persian `hastam, hasti`.
+- Negative Present Indicative uses the negative Present copula; in all other tenses and moods, `bīn` expresses ‘being there, existing’.
+- Harsini-specific; corpus locator is not a newly measured audio timestamp. Audio, page-image, and native-speaker review remain pending.
+
+**Commit:** `3a7499530dcf0a52629b210becbbfc592f96e3d0`. Archival research only; not a learner-facing lesson.
