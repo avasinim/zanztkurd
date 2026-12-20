@@ -1778,3 +1778,63 @@ Belelli explicitly directs readers to §3.14 for coordinating and subordinating 
 5. The attested material is Harsini-specific. It is not, without comparative evidence and speaker review, a Laki-wide prescriptive rule.
 
 **Disposition:** the phrase-level Harsini conjunction inventory in §3.12 has been audited against the published source text, including the inventory and examples (294)–(300); five examples receive four-part close analysis above. This research section is not an approved learner lesson or a Laki-wide standard.
+
+
+## 32. Harsini clause-level coordination — source audit
+
+**Primary source:** Sara Belelli (2021), §3.14.1, pp.195–197, examples (411)–(416). This section concerns coordination of grammatically equivalent clauses and sentences, rather than only words and phrases. The source reuses the conjunctions described in §3.12.
+
+### 32.1. Coordinating conjunctions across clauses
+
+The source documents:
+- `=ö` ‘and’: joins clauses or events in sequence.
+- `na … (=ö) na` ‘neither … nor’: coordinates negative alternatives.
+- `či … (=ö) či` ‘whether … or’ and, in the source's broader description, ‘both … and’.
+- `yā` ‘or’ and `yā … (=ö) yā` ‘either … or’.
+- Adversative `valī` ‘but, however’: links clauses or sentences of the same rank.
+
+**Four-part example analysis — additive coordination (411):**
+1. **Source form:** `kwič(i)k-a m-e=a dar=ī=ö ma-č-u` [4:136].
+2. **Morphological segmentation:** `kwič(i)k-a` (stone-DEF) + `m-e=a` (IND-give.PRS=DRCT) + `dar=ī` (door=BP.3SG) + `=ö` (CONJ) + `ma-č-u` (IND-go.PRS-3SG).
+3. **Word-by-word meaning:** the stone + puts/gives + at its door/entrance + and + goes.
+4. **Linguistic analysis:** `=ö` attaches to the preceding nominal complement and links the first clause with the following clause. Source translation: ‘He places the rock at its entrance and goes away’.
+
+**Four-part example analysis — negative correlative coordination (412):**
+1. **Source form:** `na jin=am na āyimīzā-yk=am` [1:46].
+2. **Morphological segmentation:** `na` (neither) + `jin=am` (sprite=COP.PRS.1SG) + `na` (nor) + `āyimīzā-yk=am` (human.being-INDF1=COP.PRS.1SG).
+3. **Word-by-word meaning:** neither + sprite + am + nor + human-being + am.
+4. **Linguistic analysis:** `na … na` coordinates two nominal predicates in a negative-correlative construction. Source translation: ‘I’m neither a sprite nor a human being’.
+
+**Four-part example analysis — alternative clauses (413):**
+1. **Source form:** `či bi-gir-in či na-gir-in, ī řasm=a bās dāšt=ün` [laki_conv_1, 6:57–6:59].
+2. **Morphological segmentation:** `či` (whether) + `bi-gir-in` (SBJV-get.PRS-3PL) + `či` (or) + `na-gir-in` (NEG-get.PRS-3PL) + `ī řasm=a` (this tradition=DEM) + `bās dāšt=ün` (must have.PST=COP.PST.3PL).
+3. **Word-by-word meaning:** whether + they get it + or + they do not get it + this tradition + they had to maintain.
+4. **Linguistic analysis:** `či … či` frames two alternatives, including a positive and a negative possibility. The main clause states that the tradition must be maintained regardless of the outcome. Source translation: ‘Whether they get it [i.e. a medical certificate] or not, they must maintain this [i.e. the pāxasür] tradition’.
+
+**Four-part example analysis — adversative coordination (415):**
+1. **Source form:** `agar si dit-a=t b-e-y ni-ma-kwiš-(i)m-a=t valī xu dī ar n-e-y ma-xwa-m-a=t` [2:18].
+2. **Morphological segmentation:** `agar` (if) + `si dit-a=t` (three girl-DEF=BP.2SG) + `b-e-y` (SBJV-give.PRS-2SG) + `ni-ma-kwiš-(i)m-a=t` (NEG-IND-kill.PRS-1SG-NA=BP.2SG) + `valī` (but) + `xu dī ar` (well then if) + `n-e-y` (NEG-give.PRS-2SG) + `ma-xwa-m-a=t` (IND-eat.PRS-1SG-NA=BP.2SG).
+3. **Word-by-word meaning:** if + you give me your three daughters + I will not kill you + but + well then if + you do not give them + I will eat you.
+4. **Linguistic analysis:** `valī` marks an adversative transition between two conditional consequences. It coordinates clauses at sentence level; it is not simply another form of the enclitic `=ö`. Source translation: ‘If you’ll give (me) your three daughters I won’t kill you but, well then, if you won’t give them (to me) I’ll eat you’.
+
+### 32.2. Discourse linking and parataxis
+
+- After a more or less appreciable pause, discourse particles and adverbs can link clauses and sentences: `=īš` ‘too’, `anü` ‘then’, `faqat` ‘only/just’, `āxir` ‘at last/finally’, `řāsī` ‘by the way’, and `yaʕnī` ‘that is to say’.
+- Coordinated clauses can also be juxtaposed without an overt conjunction. A speech pause may or may not separate them.
+- These strategies are distinct: overt conjunction, discourse connector, and parataxis are structurally different ways of linking clauses.
+
+**Four-part example analysis — paratactic sequence (416):**
+1. **Source form:** `mö-w(i)rš-in-e ma-n-ī=a tu daɫq=e m-āž-e=a bin xwirjīn` [1:68].
+2. **Morphological segmentation:** `mö-w(i)rš-in-e` (IND-fry.PRS-CAUS.PRS-3SG) + `ma-n-ī=a` (IND-put.PRS-3SG=DRCT) + `tu` (inside) + `daɫq=e` (packet-INDF2) + `m-āž-e=a` (IND-throw.PRS-3SG=DRCT) + `bin` (bottom) + `xwirjīn` (saddlebag).
+3. **Word-by-word meaning:** fries + puts it + inside + a packet + throws it + bottom + saddlebag.
+4. **Linguistic analysis:** three coordinated actions occur in sequence without an overt conjunction. The source treats this as clause juxtaposition/parataxis; English supplies ‘and’ in the translation, but that does not mean an overt Harsini conjunction is present. Source translation: ‘She fries it, puts it in a packet (and) throws it to the bottom of the saddlebag’.
+
+### 32.3. Publication limits and disposition
+
+1. Preserve the difference between `=ö`, correlative patterns, adversative `valī`, discourse connectors, and parataxis.
+2. Do not treat all clause sequences as conjunction-marked; example (416) is explicitly juxtaposed.
+3. Preserve the source's culturally specific explanation of `pāxasür` in example (413); do not replace it with an unsupported generic gloss.
+4. Example (415) contains a conditional construction internally as well as an adversative link between clauses; it is not a simple isolated model of `valī`.
+5. These are Harsini examples. They do not establish a uniform Laki-wide clause-linking standard.
+
+**Disposition:** clause-level coordination in Harsini has been audited against §3.14.1 and examples (411)–(416). This research section is not an approved learner lesson or a Laki-wide standard.
