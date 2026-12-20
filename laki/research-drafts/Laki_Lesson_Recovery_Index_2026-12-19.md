@@ -6218,3 +6218,13 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - (449): `=m` لە glossدا BP.1PL ـە، بەرامبەر وەرگێڕانی «my husband»؛ بۆ پشکنینی داهاتووی bound pronouns زیاد کرا.
 - دەقی دیجیتاڵی کتێب پشکنرا؛ گوێگرتنی WAV و هاوتاکردنی دەنگ هێشتا ئەنجام نەدراوە.
 - کۆمیتی فایل: `4162ff807207ea55953b44b0c7720703cb3130e1`.
+
+
+## بەشی ٢٢٩ — bound pronouns، clitic copula و personal endings
+- فایل: `laki/research-drafts/Course2_Harsini_Bound_Pronouns_Clitic_Copula_Comparison_Section_229_v0_1.md`
+- Table 8 (§3.3.2، لاپەڕەی چاپکراوی 96): BP 1SG `=im [=m]`، 1PL `=mān`; 2SG `=it [=t]`, 2PL `=tān`; 3SG `=ī/=e [=y]`, 3PL `=yān`.
+- Clitic copula (§3.13.11.1، لاپەڕەی چاپکراوی 179) سیستەمێکی جیاوازە؛ 1SG `=im [=m]`، 1PL `=īmin [=ymin, =min]`.
+- Personal endingsی Present (Table 12، لاپەڕەی چاپکراوی 160) سیستەمی سێیەمە؛ 1SG `-im [-m]`، 1PL `-īm(in) [-ym(in)]`.
+- تێبینیی گرنگ: Table 8 `=am` وەک allomorphی سەربەخۆ نادات؛ بۆیە تێبینیی بەشی ٢٢٨ کە `=am`ی بە پشتبەستن بە خشتەی clitic 1SG دەزانی، پێویستی بە ڕاستکردنەوە هەیە.
+- نموونەکانی (449)، (458)، (463) هێشتا پێویستیان بە پشکنینی فۆرمی تەواو و segmentation هەیە؛ WAV گوێی لێ نەگیراوە.
+- کۆمیتی فایل: `54a1a11ecb5bc87ce90771b5197b14aae8c13764`.
