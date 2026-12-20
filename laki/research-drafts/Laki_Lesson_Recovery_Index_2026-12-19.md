@@ -1429,3 +1429,64 @@ The following forms are reported by Fattah (2000:321ff.) with reference to Harsi
 7. These observations are Harsini-specific and require comparison with other Laki varieties and speaker review before being generalized in a unified Laki learner course.
 
 **Disposition:** the Harsini classifier and measure-word source audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide classifier system.
+
+## 28. Harsini adverbs — source audit
+
+**Primary source:** Belelli (2021), §3.9, printed pp.126–128. These are Harsini observations, not a complete inventory for every Laki variety.
+
+### 28.1. Category and structure
+- The adverb class is permeable: it includes adjectives and nouns used adverbially, plus multiword expressions.
+- Adverbs overlap formally with prepositions (§3.11). A form's category must be determined from its syntactic context.
+- The four semantic groups are manner, time, place, and quantity/degree.
+- Adverbs may be simple or compound; they commonly operate at clause or discourse level, while some modify adjectives or other adverbs.
+- Adjective-adverbs express qualities applicable to processes as well as objects; some can take comparative marker `-tir`.
+- Adverb-nouns retain nominal properties: they may occur with prepositions or demonstratives, take ezāfe, or show plural marking.
+- The class is open to borrowing. Belelli notes Persian-derived formations in `-āna` or `-akī`, and Arabic-derived adverbs in `-an`.
+
+### 28.2. Manner
+Most examples are adjectives used adverbially: `qašaŋ` ‘properly, well’ [Text 2:96], `xās` ‘good, fine, well, properly’ [Text 1:111], `řās` ‘right’ [Text 2:62], `zü` ‘quickly’ [Text 2:36], and `nāxwidāgā(h)` ‘unwittingly, accidentally’ [Text 6:44].
+
+Other patterns include:
+- Demonstrative-based `ījürī/ejürī` ‘this way, like this’ and `ajürī` ‘that way, like that’.
+- Indefinite-based `har nuʕ` ‘in every way’.
+- Arabic-origin `hatman` ‘surely’, `ʕamdan` ‘intentionally’, `kwil(l)an` ‘totally, completely’, and `hödudan` ‘approximately, more or less’.
+- Reduplicated `zīzī` and `töntön` ‘very quickly’, and `yaka yak` ‘one by one’; reduplication may intensify or distribute meaning.
+- `va` (or clitic `=a`) before an abstract noun: `va/=a xwiš(h)āɫī` ‘happily’.
+
+**Four-part example analysis:**
+1. **Source form:** `yaka yak` [Text 7:61].
+2. **Morphological segmentation:** reduplicated `yak + yak`; the source treats it as a reduplicated adverbial expression.
+3. **Word-by-word meaning:** one + one.
+4. **Linguistic analysis:** reduplication gives a distributive reading ‘one by one’. Do not conflate this with the separately documented numeral construction `yaka_yak=a` unless the original context supports that link.
+
+### 28.3. Time
+- Adjectives used temporally: `zü` ‘early’, `dīr` ‘late’.
+- Nominal/deictic forms: `īmšöw` ‘tonight’, `īla` ‘this time, then’, `anjā` ‘then’, `iska` ‘now’.
+- Arabic-origin examples: `alʔān`, `hālā` ‘now’; `avaɫ` ‘at first’; `āxir` ‘at last’; `baʕd/baʕdan` ‘then, afterwards’; `belaxara` ‘finally’.
+- Other forms: `pas`, `dī` ‘then’; `dögila`, `duwāra` ‘again’; `so/sob(h)`, `šöso` ‘the next day/morning, tomorrow’; `ye dafʕa` ‘suddenly’; and `har` in repetitive contexts.
+- The source distinguishes three functions of `har`: indefinite adjective, intensifying discourse particle, and emphatic adverbial particle stressing repetition. The repetitive interpretation is context-dependent.
+- Persian-like plural `-hā` occurs in `modat(h)ā` ‘for some/a long time’; Harsini plural `-al` has a comparable adverbial function in `zim(is)sānal` ‘in wintertime’ (Fattah 2000:654).
+
+### 28.4. Place
+- Place adverbs are often noun-adverbs; examples with demonstratives or indefinites include `īlā` ‘this way/side’, `alā` ‘that way/side’, and `har je` ‘wherever’.
+- Attested forms include `ařyā/ařya` ‘back’, `ařer` ‘(to) here’, `ařetā` ‘back’, `dīm` ‘behind’, `era` ‘here’, `vera` ‘(to/from) here’, and `wira` ‘there’.
+- Complex expressions with `va/=a`: `va/=a deyšt` ‘outside’, `va/=a dimā` ‘back’, `va/=a sar` ‘up(wards)’, `va/=a nām` ‘inside’, `va/=a nwā` ‘before, over’, and `va/=a xwor` ‘down(wards)’; also `maqrib` ‘west(wards)’.
+- Plural `-al` can form an approximate place adverb, e.g. `wirala` ‘thereabout’. Reduplication occurs in `va/=a düredür` ‘from afar’.
+- Many place adverbs also function as prepositions or occur in complex predicates; classify them from syntax, not form alone.
+
+### 28.5. Quantity and degree
+- Quantity/degree adverbs can precede adjectives to form absolute superlatives (see §3.2.1).
+- Demonstrative-based `eqira` ‘this much’ and `aqira` ‘that much’; indefinite-based `har čī` ‘however much’.
+- Other examples: `qirī` ‘a bit’, `ye zaře` ‘a bit’, `fira` ‘much’.
+- Arabic-origin examples: `lāaqaɫ` ‘at least’, `faqat` ‘only’.
+
+### 28.6. Publication limits
+1. Preserve the four-way semantic classification, while explaining that the adverb class is permeable and overlaps with other classes.
+2. Distinguish adjective-adverbs from noun-adverbs; do not imply one uniform adverb morphology.
+3. Mark corpus-attested examples separately from forms reported through Fattah.
+4. Preserve source variants and parenthesized segments exactly: `nāxwidāgā(h)`, `kwil(l)an`, `modat(h)ā`, `so/sob(h)`.
+5. Distinguish the three functions of `har` by context.
+6. Defer classification of ambiguous place-adverb tokens until sentence context is checked.
+7. These observations are Harsini-specific and require cross-variety comparison and speaker review before generalization.
+
+**Disposition:** the Harsini adverb system has been audited at source level. This research section is not an approved learner lesson or a Laki-wide standard.
