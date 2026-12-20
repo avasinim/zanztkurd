@@ -3548,3 +3548,31 @@ A future learner lesson may ask learners to:
 **Sources:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 3 §3.2, printed p. 90, examples (78)–(83); §3.9, printed p. 126 and following; Chapter 4 introduction and §4.1, printed p. 213. DOI: 10.20378/irb-51703. Searchable text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 66. Course 2 nominal morphology and Ezāfe: source boundary and cross-variety distinction (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Nouns_Noun_Phrase_Ezafe_Teacher_Preparation_v0_1.md`.
+
+### 66.1. Harsini evidence (Belelli 2021, Chapter 3, §§3.1–3.1.5, pp. 71–85)
+
+- Harsini nouns may be simple or compound; prototypical nouns inflect for number and can carry definiteness/indefiniteness marking. The source says grammatical gender and case are not morphologically distinguished.
+- Unmarked nouns are formally singular but can receive definite/indefinite or generic/plural readings from context.
+- Definite marking: stressed `-a`, with `-ka` also discussed. Indefinite marking: unstressed `-e/-ī` (the section title includes `-ī(k)`); the source reports apparent free variation and phonological merger after /a/.
+- Plural marking: stressed `-al`, with `-l` after /ā/ and /a/; mass nouns normally do not pluralize.
+- Harsini Ezāfe: optional/variable clitic `=i` is attested, but simple juxtaposition is dominant and the particle is often not realized. Variation across and within speakers remains unexplained in the source.
+- Keep the stressed definite suffix `-á`, clitic `=a`, Ezāfe `=i`, and the separately discussed compound marker distinct.
+
+### 66.2. Kuhdashti comparison (Taghipour 2021)
+
+Taghipour's Kuhdashti analysis argues that Laki lacks Ezāfe in the nominal domain and that DP-internal `-a` is not an Ezāfe linker. This must not be used to erase Belelli's Harsini evidence, nor should Harsini `=i` be generalized to Kuhdashti or all Laki.
+
+### 66.3. Publication safeguards
+
+- Keep the Harsini and Kuhdashti evidence in separately labelled sections.
+- Do not teach Harsini `=i` as obligatory or uniformly pronounced.
+- Preserve the distinction between `-á` definite marking and clitic `=a`.
+- Do not infer paradigms from isolated examples; complete the four-field example record (source form, segmentation, word-by-word gloss, linguistic analysis).
+- Printed-page image inspection, audio/speaker review, Sorani pedagogical editing and the unresolved course numbering crosswalk remain pending.
+
+**Disposition:** archival/source-based preparation note only; not a learner-facing lesson and not a final lesson-number assignment.
