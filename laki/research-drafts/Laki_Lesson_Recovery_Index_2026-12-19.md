@@ -3139,3 +3139,15 @@ The previous Section 54 statement that the 736 reference was not independently e
 Do not silently correct either citation. In the teacher/editor notes, record both source locations and both printed references. In a learner-facing lesson, cite Belelli (2021: 173, 210) for the repeated Harsini example and state that Belelli gives inconsistent Fattah page references (736/763), pending direct verification. Keep the Past Subjunctive explicitly provisional and Harsini-specific, as Belelli notes the scarcity of further examples.
 
 No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
+
+
+
+## 56. Course 2 Lesson 77: final source-location verification note (2026-12-20)
+
+**Source:** Belelli (2021), *The Laki Variety of Harsin*, §3.13.7.3, p.173, example (348); §3.14.2.4, p.210, example (459).
+
+The accessible searchable full text confirms example (348) on p.173 with Fattah (2000:763). The conditional-section discussion also repeats the same conditional sentence as example (459), and the previously inspected Academia full-text view reports Fattah (2000:736). However, the currently accessible PDF text extraction and exact-string search do not independently expose the full example (459) citation line; therefore the 736 attribution remains supported by the second full-text view but is not independently confirmed from the PDF extraction in this pass.
+
+**Editorial decision:** retain both reported references (763 at example 348; 736 at example 459) as a source discrepancy requiring page-image inspection of printed p.210 and direct consultation of Fattah (2000). Do not silently normalize either number. This note supersedes any claim that the 736 attribution was confirmed in the PDF text extraction. The Past Subjunctive remains provisional and Harsini-specific, as the source explicitly states that further examples are lacking.
+
+No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
