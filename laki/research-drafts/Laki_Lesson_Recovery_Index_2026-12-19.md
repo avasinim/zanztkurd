@@ -4789,3 +4789,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Page-image review, corpus audio/transcript alignment and speaker validation remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `4004a6968865361b08213a72e977391e93ca09b2`.
+
+
+## 121. Course 2: Harsini indefinite quasi-article ye and indefinite suffixes with quantifiers — examples (51)–(56) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Indefinite_Article_Ye_and_Indefinite_Quantifiers_51_56_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.1.3.2, pp.79–80, examples (51)–(56), with source form, segmentation, word-by-word gloss and linguistic analysis.
+- Distinguished the quasi-article `ye` ‘one, a’ from indefinite suffixes `-e/-ī/-īk`; recorded their frequent co-occurrence as reinforcement rather than treating them as mutually exclusive.
+- Preserved the different clitic functions in the examples, including COP.PRS.3SG and CONJ.
+- Documented indefinite suffixes with `hüč` ‘any’, `čan` ‘some’ and `har` ‘every/whichever’, noting that these combinations do not necessarily imply singularity.
+- Page-image review, corpus audio/transcript alignment and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `a52f061983e32d7633ee597f6b7616ba06cb12e1`.
