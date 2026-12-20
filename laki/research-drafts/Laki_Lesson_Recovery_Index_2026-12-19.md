@@ -6447,3 +6447,15 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Phonological details: vowel-final stem allomorphs; /ā/-conditioned variants; 3SG Present ending replacing final /a/; final /t/ in 2SG/3SG Present retained before clitics but commonly absent word-finally; Past 3SG zero ending; vowel coalescence after /ī/ and /y/.
 - Imperative/Prohibitive endings in Table 13 are 2SG `-ø` and 2PL `-in/-an [-n]`. Past Table 14 largely parallels Present endings except 3SG `-ø`.
 - Caveats: examples (324) and (326) are secondary Fattah citations reported by Belelli; original pages not independently checked. Corpus audio not independently reviewed. Harsini-specific research draft, not a published learner lesson.
+
+
+## Section 255 — Harsini Present Indicative (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Present_Indicative_Formation_Paradigm_Section_255_v0_1.md`
+- Commit: 18d0a079e3a4fbe626e1d67bbd8c5e49c0928be7
+- Focus: Belelli (2021), §3.13.6.1, printed pp.162–165, examples (329)–(330).
+- Formation: `(=a) ma- + Present stem + personal ending`; `ma-` surfaces as `m-` before vowel-initial stems. The enclitic `=a` is separate from the modal prefix and from homophonous `=a` glossed `=DRCT`.
+- Paradigm: source forms for ‘sit’, ‘do’, ‘give’, ‘come’, and irregular ‘have’; separate irregular ‘go’ paradigm, including 3SG `maču`.
+- Complex verbs: `=a` attaches to the nominal component, with source-described restrictions/optionality; postverbal particles normally follow person endings.
+- Uses: ongoing, habitual/generic, future reference (no dedicated Future form in the source description), and narrative Present with past-time reference.
+- Negation cross-reference: regular `ni-ma-`; exceptional ‘have’ uses `na-`-based negative forms.
+- Caveats: Harsini-specific research draft; source transcript pointers are not independent audio review. Not a published learner-facing lesson.
