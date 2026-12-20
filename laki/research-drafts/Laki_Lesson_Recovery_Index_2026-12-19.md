@@ -2225,7 +2225,7 @@ Belelli describes suffixation as a means of deriving nouns, adjectives and, less
 | `-a` | Concrete nouns from nouns, adjectives and numerals; also action nouns from verbal stems | `sifīd → sifīda xā` ‘white → egg white’; `č(ih)el → čil(l)a` ‘forty → period of forty days’; `xan- → xana` ‘laugh → laughter/smile’ |
 | Diminutive / hypocoristic formatives | Smallness, endearment, hypocoristic forms; some forms are lexicalized and no longer transparently diminutive | `büčik → büčkaɫa`; `mama(d) → mamüla`; `pā → pāčik/pāčka/pāča`; `qālī → qālīča` |
 
-The source explicitly notes that `-ī` can attach to already complex words: `d öwɫaman → döwɫamanī` ‘wealthy → richness’. The transcription here is `d öwɫaman` only if verified against the page image; use the printed source form `d öwɫaman`? **Editorial hold:** the extracted text renders this form as `d öwɫaman`/ `d öwɫamanī`; verify the glyph and spacing in the page image before reproducing it in learner material.
+The source explicitly notes that `-ī` can attach to already complex words: `d öwɫaman → döwɫamanī` ‘wealthy → richness’.
 
 ### 38.3. Additional and less productive formatives
 
@@ -2235,7 +2235,7 @@ The source also records the following, while warning that many are scarcely prod
 - `-(a)vān`: nearly unproductive occupational nouns, reported from Fattah (2000:814), e.g. `gā → gāvān` ‘cattle breeder’ and `bāq → bāqavān` ‘gardener’.
 - `-(i)ssān`: place/region nouns associated with the base, e.g. `bīmārissān` ‘hospital’ (literally ‘place for sick people’), `lakissān` ‘Lakestān’, and `lořissān` ‘Lorestān’; also occurs in seasonal names such as `zim(is)sān` ‘winter’ and `tāw(is)sān` ‘summer’.
 - `-dā(n)`: container nouns, e.g. `āyl → āyldā(n)` ‘child → womb’.
-- `-man`: possession of the base's item or quality, e.g. `d öwla(t) → döwlaman` ‘richness → rich’. Verify the initial consonant and vowel in the page image before publication.
+- `-man`: possession of the base's item or quality, e.g. `döwla(t) → döwlaman` ‘richness → rich’. Verify the initial consonant and vowel in the page image before publication.
 - `-sān`: similarity to the base, e.g. `ʕarus → ʕarusān` ‘bride → doll’ (literally ‘bride-like’).
 
 ### 38.4. Important analytical cautions
@@ -2256,7 +2256,7 @@ For each derivational pair used in teaching, record:
 - **Word-by-word meaning:** distinguish the base gloss from the lexicalized meaning of the derivative.
 - **Linguistic analysis:** identify the word-class change and semantic relation, noting productivity or lexicalization.
 
-Do not force a segmentation where the source treats a form as lexicalized or where the base is uncertain. Check the printed page image for ambiguous diacritics before copying forms such as `d öwɫaman`, `d öwla(t)`, and `taɫāʔī`.
+Do not force a segmentation where the source treats a form as lexicalized or where the base is uncertain. Check the printed page image for ambiguous diacritics before copying forms such as `döwɫaman`, `döwla(t)`, and `taɫāʔī`.
 
 ### 38.6. Next source work
 
