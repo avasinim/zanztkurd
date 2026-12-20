@@ -59,7 +59,7 @@ if SBJV-know.PST-PST.SBJV-1SG=IND IND-come.PST-1SG
 a(ga)r ‘if’; bi-zānis(t)-ā-m=a ‘SBJV-know.PST-PST.SBJV-1SG=IND’; ma-hāt-im ‘IND-come.PST-1SG’.
 
 **Source translation:**  
-‘If I had known, I would have come’ (French gloss in source: ‘si j’avais su, je serais venu’) [Fattah 2000: 736].
+‘If I had known, I would have come’ (French gloss in source: ‘si j’avais su, je serais venu’) [Fattah 2000: 736, as cited in §3.14.2.4; note the conflicting internal citation to Fattah 2000: 763 for the same string in Belelli (2021), §3.13.7.3, example (348)]..
 
 **Linguistic analysis:**  
 The protasis *bi-zānis(t)-ā-m=a* is explicitly glossed as Past Subjunctive, while the apodosis *ma-hāt-im* is glossed as Imperfective with past stem and first-person singular marking. The source classifies the sentence as a counterfactual hypothesis: the condition was possible in the past but did not come true. The example is attributed to Fattah (2000: 736), as cited by Belelli, rather than to a numbered Harsini conversational corpus token. The source then states that it is unclear whether Imperfective can replace Past Subjunctive in the protasis, as in Persian; this remains an open descriptive question.
@@ -79,7 +79,7 @@ These examples do not justify collapsing all past-marked protases into one tense
 - **Word-by-word meaning:** kept distinct from the source's free translation; lexical uncertainty around *vagard* and *ču* is not expanded beyond the printed gloss/context.
 - **Linguistic analysis:** separates the future-oriented anterior condition in (457), the chained counterfactual in (458), and the explicit Past Subjunctive + Imperfective counterfactual in (459).
 
-**Pending:** inspect official PDF page images for pp.209–210; verify the gloss and person-number marking of *bī-m* in (458); retrieve the full narrative context and audio for [5:39] and [6:166]; check the segmentation and scope of the repeated *ar* clauses in (458); and compare Belelli's citation of Fattah (2000: 736) for (459). The source itself leaves open whether Imperfective can occur in the protasis instead of Past Subjunctive. Findings are limited to Harsini.
+**Pending:** inspect official PDF page images for pp.209–210; verify the gloss and person-number marking of *bī-m* in (458); retrieve the full narrative context and audio for [5:39] and [6:166]; check the segmentation and scope of the repeated *ar* clauses in (458); and resolve the conflicting internal citations for the same example: Fattah (2000: 736) at §3.14.2.4 (459) versus Fattah (2000: 763) at §3.13.7.3 (348). The source itself leaves open whether Imperfective can occur in the protasis instead of Past Subjunctive. Findings are limited to Harsini.
 
 **Disposition:** searchable primary-source text audited; teacher-preparation only, not approved learner-facing lesson text.
 
