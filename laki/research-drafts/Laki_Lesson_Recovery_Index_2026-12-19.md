@@ -5599,3 +5599,15 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Kept Fattah's -īn series separate: cited second-hand through Belelli and explicitly unattested in Belelli's available Harsini corpus.
 - Available source-based teacher-preparation record checked; direct page-image, audio and Fattah p.304 inspection pending. Research draft only; no learner catalog, lessons/index.json, production data or deployment changed.
 - Audit file commit: 5e7a0b774ea13e1e652fdc7ba4f7c121d8932357.
+
+
+## 178. Course 2: Harsini classifiers and measure words (§3.8), synthesis and evidence audit (2026-12-20)
+
+**New synthesis:** laki/research-drafts/Course2_Harsini_Classifiers_and_Measure_Words_Section_3_8_Synthesis_and_Evidence_Audit_v0_1.md.
+
+- Consolidates the focused *gila* classifier and measure-word audits with the teacher-preparation scaffold.
+- Separates the sole classifier attested in Belelli's reviewed Harsini corpus (*gila*) from classifier forms reported second-hand through Fattah (*sar, sīx, liŋ, lam, das* and Persian-influenced forms).
+- Audits the corpus phrases *dö gila huř birsāq*, *si gila dit*, *si čwār gila āyl*, *ye man xwirī* and *ye qāšoq řün* in source form, segmentation, word-by-word meaning and linguistic analysis.
+- Preserves the exception *dö gila huř birsāq* to the general mutual-exclusion tendency; keeps *man* approximate (~3 kg) and *qāšoq* without an invented capacity; notes *kīlu* and *mitr* are listed but not exemplified in the passage.
+- Cross-checked the existing drafts; page-image/audio, direct Fattah-page and cross-variety checks remain pending. Research synthesis only; no learner catalog, lessons/index.json, production data or deployment changed.
+- Synthesis file commit: dffe925b273496a251857614319d1151dab4eff9.
