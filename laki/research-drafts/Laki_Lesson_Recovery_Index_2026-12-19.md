@@ -4916,3 +4916,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Full page-image review, audio/transcript alignment, speaker validation, and cross-dialect comparison remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Synthesis commit: `9e9cb7d4a2e37972dc2e8179de007103141d3eaf`.
+
+
+## 130. Course 2: Harsini indefinites — number reference and contextual interpretation (171)–(208) (2026-12-20)
+
+**New teacher-preparation synthesis:** laki/research-drafts/Course2_Harsini_Indefinites_Number_Reference_and_Context_171_208_Synthesis_v0_1.md.
+
+- Synthesized the already audited Harsini indefinite inventory in Belelli (2021), §3.6, pp.111–118, without adding new corpus tokens.
+- Distinguished the singular indefinite ‘one’ from a larger plural set in (174), where *yak-īk* refers to one selected person and *=yān* refers to ‘them’.
+- Distinguished distributive *yak-ī* ‘each one’ in (176) from the separately documented reciprocal use of *yak* in (128)–(129).
+- Compared quantifiers that can occur with a singular nominal form but plural reference: *hardik* ‘both’ in (194), and *čan(ī)* ‘some, a few’ in (206)–(207).
+- Kept nominal number, referential number, and verbal agreement as three separate analytical dimensions; retained the source's caution around the singular verb in (195).
+- Summarized contextual readings of *har*, *har čī/če*, *har ke/kī*, and *har kām*, including the unresolved {xxx} in (191).
+- Reiterated the animacy contrast between person-referring and thing-referring indefinites, without extending the claim beyond the source's description.
+- Full page-image review, audio/transcript alignment, speaker validation, and cross-dialect comparison remain pending.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Synthesis commit: e3ae6cb7242431a4f57d6966d686044ce091d485.
