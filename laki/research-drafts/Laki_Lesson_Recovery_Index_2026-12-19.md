@@ -6338,3 +6338,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: 157a275ace70b5f5b769e79e65e8ff7b3b339c2f
 - Focus: Belelli (2021), §3.11.1, printed pp.131–136, examples (229)–(252): polysemous va and clitic =a/DRCT; až; ařā; low-frequency/uncertain čü, bī, az, bi, bā, dar; prepositions with bound pronouns.
 - Evidence caveats: corpus examples are reported with source transcript IDs; audio has not been independently listened to. Rare and uncertain forms are explicitly qualified.
+
+
+## Section 242 — Harsini secondary prepositions (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Secondary_Prepositions_Complex_Locatives_Temporals_Section_242_v0_1.md`
+- Commit: b06f368e19c378d82c0fde77dbeb42d76a2d3f9a
+- Focus: Belelli (2021), §3.11.2, printed pp.136–141, examples (253)–(286): temporal complexes var až, qabl a, baʕd a; spatial va/=a + locative elements; lexicalized vagard/agard/ard, varin/arin, vere, jür, mes(ɫ)e.
+- Evidence caveats: low-frequency forms are marked as such; corpus IDs are not treated as independently listened audio; forms with uncertain internal morphology remain unanalyzed beyond the source.
