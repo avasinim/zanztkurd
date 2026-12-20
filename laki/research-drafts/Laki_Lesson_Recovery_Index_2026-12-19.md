@@ -4749,3 +4749,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - This is a research synthesis, not a learner-facing lesson. Source-page image review, audio/transcript alignment, speaker validation and resolution of Course 2 numbering remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `36b22de25a7911bb5e60509c2a4bdb8ce208220c`.
+
+
+## 118. Course 2: Harsini nominal plural suffixes and allomorphs — examples (59)–(63) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Noun_Plural_Suffix_Allomorphs_59_63_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.1.3.3, pp.80–81, examples (59)–(63), with source form, morphological segmentation, word-by-word gloss, and linguistic analysis for each.
+- Distinguished regular plural `-al`, conditioned `-l` after /ā/ and /a/, marginal `-el` in limited tokens with bound pronouns, and the stress-related sequence `-il-á` from plural plus definite suffix.
+- Preserved source glosses and translations, including the separate functions of homophonous `=a` tokens in the examples.
+- Explicitly did not infer a general `-el` rule from two limited attestations or generalize Harsini forms to all Laki varieties.
+- Page-image review, corpus transcript/audio alignment, and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `a8e92db7e72961f2ace4b3d56bcde52f2a1aef81`.
