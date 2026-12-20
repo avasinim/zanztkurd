@@ -3242,3 +3242,15 @@ Both public course overview pages are live as previews, but neither course is ac
 Do not change the production catalog merely to make the courses appear active. First create and review real learner-facing lesson content, then add a separate catalog integration change with tests. This verification is consistent with the pathway validator's safeguard against registering draft Laki lessons in the live catalog.
 
 No learner-facing lesson files, public catalog entries, production data, or deployment were changed by this audit.
+
+
+
+## 60. Course 2 learner-facing Harsini word-formation draft (2026-12-20)
+
+- Created `laki/research-drafts/Harsini_Word_Formation_Learner_Draft_v0_1.md` from the source-audited V4.11 research draft.
+- Added a structured four-part example analysis: source form, morphological segmentation, word-by-word meaning, and linguistic analysis. Worked examples are restricted to forms already present in V4.11: `māŋašöw`, `pīražin`, `birāžin`, `töntön`, and `nāxwaš`.
+- Explicitly preserves the `-a-` vs `=a` distinction and the warning not to insert `-a-` into `pīražin`.
+- Added learner practice and a source-based comparison task; retained the 47-example source audit and the existing draft assessment.
+- Added the requested lesson closeout wording. Marked the artifact as a provisional Harsini-specific learner draft, not an approved Laki-wide lesson.
+- Remaining checks: corpus audio/speaker review; image-level verification of all 47 examples; glossary/assessment cross-artifact comparison; Sorani pedagogical and editorial approval.
+- No learner catalog entry, public lesson page, production data, or deployment was changed. PR #151 remains Draft pending these gates.
