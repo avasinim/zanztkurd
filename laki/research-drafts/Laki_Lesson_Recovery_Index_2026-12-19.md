@@ -4080,3 +4080,32 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Keep Harsini scope explicit, verify pp. 143–144 and cited corpus passages/audio, and obtain speaker review. Resolve historical Course 2 numbering before official assignment.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 80. Course 2 verbal system and stem alternations: Harsini (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Verbal_System_and_Stems_Teacher_Preparation_v0_1.md`.
+
+### 80.1. Verbal system overview (Belelli 2021, §3.13, p. 144)
+
+- Verbs denote events, processes and states; Harsini verbs can be simple or complex.
+- The system is based on a Present stem (PRS) and a Past stem (PST). Tense (Present/Future, Past), mood (Indicative, Subjunctive, Imperative) and aspect (Perfective, Imperfective) are built on these stems with modal affixes, negative prefixes and personal endings.
+- PRS is used for Present Indicative, Present Subjunctive and Imperative/Prohibitive. PST is used for Preterite, Imperfect and Past Subjunctive. PST also forms Present Perfect and Pluperfect with present/past copula forms; Infinitive and Past Participle are non-finite forms based on PST.
+- Although dictionaries generally list infinitives, Belelli uses PST as the main quotation form in this study.
+
+### 80.2. Stem predictability and morphophonology (pp. 145–150)
+
+- PST can be inferred from the Infinitive, but PRS is not generally predictable from PST or Infinitive.
+- Modal and negative prefixes can trigger stem-initial alternations: /b/ and /d/ lenition with coalescence; /v/ generally becomes /w/; /h/ is normally deleted. Reconstructed intermediate stages are placed in parentheses and marked with an asterisk.
+- Selected correspondences include PST `namī-` → PRS `nam-` ‘grab’; `xiřī-` → `xiř-` ‘buy’; `řasī-` → `řas-` ‘arrive’; PST-final /d,t/ removal in `mird-/mir-`, `nīšt-/nīš-`, `xaft-/xaf-`.
+- Some verbs have unpredictable pairings, including ‘be/become’, ‘give’, ‘come’, ‘go’, ‘do/make’ and ‘eat/drink’. Preserve all starred/reconstructed variants as provisional.
+
+### 80.3. Publication safeguards
+
+- Do not present the correspondences as a universal stem-stripping algorithm; the source explicitly documents unpredictable pairs and exceptions.
+- Distinguish attested forms from starred reconstructions; preserve parentheses, asterisks, transcription and source glosses.
+- Keep simple/complex verbs, modal/negative prefixes and personal endings in their own sections.
+- Apply the four-part protocol: exact source form, supported segmentation, word-by-word gloss, linguistic analysis.
+- Verify pp. 145–150 and corresponding corpus audio, obtain Harsini speaker review, and resolve the Course 2 numbering conflict before official lesson assignment.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
