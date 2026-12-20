@@ -5136,3 +5136,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Page-image review, full-context retrieval, WAV alignment, and prosodic checks remain pending. Findings are limited to Harsini.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: 822cbb9d07545ae103ee18b3bb968182a0f5d7a8.
+
+
+## 145. Course 2: Harsini negative and disjunctive conjunctions *na … (=ö) na* and *yā* — examples (299)–(300) (§3.12) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Negative_and_Disjunctive_Conjunctions_Examples_299_300_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.12, printed p.144, preserving the four fields: source form, morphological segmentation, word-by-word meaning, and linguistic analysis.
+- Recorded *na … (=ö) na* ‘neither … nor’ as a construction listed by the source, while explicitly noting that this page supplies no example token; no negative example was invented.
+- Distinguished single *yā* ‘or’ in (299) from repeated *yā … (=ö) yā* ‘either … or’ in (300).
+- Preserved (299) *baʕdan=a ma-č-in ařā sahana yā harsin* ‘Then, they go to Sahne or (to) Harsin’ [laki_conv_1, 5:15–5:18].
+- Preserved (300) *yā řün=a m-e yā har_če* ‘(he) gives butter or whatever’ [5:29], with the source's glosses.
+- Kept the optional *=ö* out of both attested forms because it is absent from the source examples; distinguished indicative *=a* from conjunction *yā*.
+- PDF page-image review, full corpus-context retrieval, WAV alignment, and prosodic/scope checks remain pending. Findings are limited to Harsini.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: b490a0a37ddb45f6bb33dd064a0755bea01e224a.
+
