@@ -6471,3 +6471,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Complex verbs: verbal element inflects regularly; `=a` attaches to the nominal component except after /a, ā/; optional after other vowel-final nominal components; postverbs follow person endings.
 - Uses: ongoing/habitual, immediate present, generic truths, future-time reference (no dedicated morphological Future form in the described system), and narrative Present with past-time reference.
 - Caveats: Harsini-specific; corpus locators retained but audio not independently listened to; research draft only, not a published learner lesson.
+
+
+## Section 256 — Harsini Present Subjunctive (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Present_Subjunctive_Formation_Paradigm_Section_256_v0_1.md`
+- Commit: e0c467264be5f7780d13c94455e8c17415e4cc75
+- Focus: Belelli (2021), §3.13.6.2, printed pp.165–166, Table 12 and examples (331)–(333); formation `bi- + PRS stem + personal ending`, four-verb paradigm, optional omission of `bi-` with complex verbs, negation by `na-`, and irregular ‘have’ paradigm.
+- Important qualification: the Present Subjunctive of ‘have’ is described as Past stem + Past clitic copula and is indistinguishable from the Pluperfect; preserve this ambiguity. Negative-prefix morphophonology is cross-referenced to §2.5.1.
+- Evidence limits: Harsini-specific; searchable source text checked, but PDF glyph-by-glyph table inspection and independent audio review remain pending. Research draft only, not a learner-facing published lesson.
+- Numbering note: the index already contains two distinct Section 255 records with different filenames and commits. They have been retained as separate historical entries; this Section 256 does not silently reconcile or overwrite either record.
