@@ -96,7 +96,7 @@ Corpus examples:
 
 The first phrase is explicitly a counter-example/exception to the general mutual-exclusion tendency. Preserve the source's qualification.
 
-Other classifiers (sar, sīx, liŋ, lam, das, and Persian-influenced tak, tā, nafar, tan) are reported through Fattah, not attested in Belelli's available corpus sample. In particular, lam is associated with the Laki-Kermānshāhi group in the source discussion; do not present it as a general Harsini corpus form. Fattah's example (222) must be attributed to Fattah, not to Belelli's corpus.
+Other classifiers (sar, sīx, liŋ, lam, das, and Persian-influenced tak, tā, nafar, tan) are reported through Fattah, not attested in Belelli's available corpus sample. Belelli also mentions dāna as a comparable classifier occasionally used in other regional varieties, including Pāyravand; it is not an attested Harsini-corpus classifier in this discussion. In particular, lam is associated with the Laki-Kermānshāhi group in the source discussion; do not present it as a general Harsini corpus form. Fattah's example (222) must be attributed to Fattah, not to Belelli's corpus.
 
 ## 6. Measure words
 
@@ -145,7 +145,7 @@ This sequence is a pedagogical proposal, not a final official lesson numbering. 
 
 ## 10. Verification and publication gates
 
-**Checked across the existing research drafts:** cardinal inventory and examples (218)–(221); ordinal forms and cited corpus locators; gila examples and measure-word phrases; distinction between corpus evidence and Fattah-derived reports.
+**Checked across the existing research drafts and primary page images:** printed pp.121–125 visually inspected. Cardinal inventory and examples (218)–(221), ordinal forms, gila examples and measure-word phrases were cross-checked against the page images. Example (218) and sī-ö-šaš are from the separate DoBeS interview laki_conv_1; examples (219)–(221) and the numbered §3.8 text locators belong to the seven Harsini narrative texts. These evidence streams must not be conflated.
 
 **Still pending:**
 - direct page-image inspection of Belelli (2021), pp.121–125;
@@ -155,7 +155,7 @@ This sequence is a pedagogical proposal, not a final official lesson numbering. 
 - final Sorani editorial review;
 - official Course 2 lesson numbering and learner-readiness review.
 
-**Disposition:** integrated research synthesis only; not a learner-facing lesson. No learner catalog, lessons/index.json, production data or deployed website changed.
+**Additional source-critical note:** the surface form čārdahome is confirmed by the page image, but its segmentation čārdah-om-e remains provisional because the source does not provide an interlinear segmentation there. The seven-text Harsini WAV collection and the separate DoBeS interview archive have been identified; neither has yet been listened to or time-aligned in this workflow.\n\n**Disposition:** integrated research synthesis only; not a learner-facing lesson. No learner catalog, lessons/index.json, production data or deployed website changed.
 
 ## References
 
