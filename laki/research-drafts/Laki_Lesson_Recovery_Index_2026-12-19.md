@@ -4263,3 +4263,19 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - This is a source-based Harsini teacher-preparation draft, not a Laki-wide learner-ready lesson. Printed-page image/audio review, speaker validation, learner-facing Laki prose, assessment and editorial approval remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Teacher-preparation file commit: `cb6ae763c5725aa7e24ce86e71973fb8e6a3cbf2`.
+
+
+## 87. Course 2: Harsini Preterite and Imperfect (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Preterite_and_Imperfect_Teacher_Preparation_v0_1.md`.
+
+- Audited Belelli (2021), §§3.13.7.1–3.13.7.2, pp.169–172, Table 14 and examples (342)–(347).
+- Preterite: Past stem + Past personal endings; negative prefix `na-`; documented the five-verb paradigm, conditioned negative-prefix changes, and its accomplished-event function.
+- Recorded the source's usage qualifications: Present Perfect is generally preferred for unspecified past events; Preterite can also describe events completed at speech time or, occasionally, anticipate immediate-future completion.
+- Imperfect: `ma-` + Past stem + Past personal endings; documented the five-verb paradigm and its prolonged, continuous, repetitive and habitual past meanings.
+- Preserved the Laki-Kermānshāhi-specific status of the Imperfect formation; explicitly did not import the different `-(y)ā-` strategies of other Southern Kurdish varieties.
+- Recorded the additional `-ā-` pattern reported by Fattah for stems ending in /ī/ or /y/, including Belelli's uncertainty over the possible corpus example (346). No categorical productive rule is inferred.
+- Negative Imperfect distribution is marked for further source verification; no complete paradigm is extrapolated.
+- This remains Harsini-specific teacher preparation, not a Laki-wide learner-ready lesson. Printed-page image/audio review, speaker validation, learner-facing Laki prose, assessment and editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Teacher-preparation file commit: `e878ca8470f3a8e62a24a9959341b9748d2d60f1`.
