@@ -2674,3 +2674,49 @@ The source defines equals sign as the boundary marker for enclitic morphemes and
 This policy applies across both Laki courses whenever Belelli's Harsini material is used. It is an editorial control, not a learner lesson and not a claim that Harsini transcription conventions are a universal Avasin standard for every Laki variety. The final course material must show source form, morphological segmentation, word-by-word gloss, and linguistic analysis as separate fields. Page-image verification remains required wherever the searchable text does not securely resolve a diacritic or layout detail.
 
 **Source locator:** Belelli (2021), “Notes on transcription”, PDF lines 357–363 and 556–563; “Abbreviations and symbols”, PDF lines 564–680. This addition records source-level editorial constraints only; it does not create learner lessons, resolve the historical lesson-numbering conflict, or modify the public lesson catalog.
+
+
+## 43. Course 2 checkpoint audit: Perfect and Pluperfect (§3.13.8.1–3.13.8.2, pp.173–176)
+
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.13.8, printed pp.173–176. The searchable published text has now been checked against the archived Course 2 checkpoint tables.
+
+### 43.1. Formation and distinction
+
+- **Perfect / Present Perfect:** Past stem + personal endings + 3SG Present clitic copula. This is not a full person-by-person conjugation of the copula; the main verb carries the personal ending and the construction uses the 3SG present clitic copula.
+- **Pluperfect / Past Perfect:** Past stem + conjugated Past clitic copula.
+- The book explains that the Harsini verbal base is generally identical to the Past stem in these constructions, although historically related to a resultative participle. Do not relabel the forms as ordinary participles.
+- The Pluperfect locates an event before a past reference point, typically expressed by a Preterite.
+
+### 43.2. Five-verb paradigm cross-check
+
+The source provides five verbs: nīšt- ‘sit’, kird- ‘do’, dā- (> yā-) ‘give’, (h)āt- ‘come’, and dāšt- (> yāšt-) ‘have’. The five-verb tables in the checkpoint are consistent with the searchable source, subject to preserving source variants exactly.
+
+**Perfect (Present Perfect):**
+- 1SG: ništima, kirdima, dāma, hātima, dāštima.
+- 2SG: nīštī(t)a, kirdī(t)a, dāy(t)a, hātī(t)a, dāštī(t)a.
+- 3SG: nīštīa, kirdīa, dāya, hātīa, dāštīa.
+- 1PL: nīštīm(in)a, kirdīm(in)a, dāym(in)a, hātīm(in)a, dāštīm(in)a.
+- 2PL: nīštītina, kirdītina, dāytina, hātītina, dāštītina.
+- 3PL: nīština, kirdina, dāna, hātina, dāština.
+
+**Pluperfect (Past Perfect):**
+- 1SG: ništüm, kirdüm, dāüm, hātüm, dāštüm.
+- 2SG: nīštüt, kirdüt, dāüt, hātüt, dāštüt.
+- 3SG: nīštü(t), kirdü(t), dāü(t), hātü(t), dāštü(t).
+- 1PL: nīštümin, kirdümin, dāümin, hātümin, dāštüm(in).
+- 2PL: nīštütin, kirdütin, dāütin, hātütin, dāštütin.
+- 3PL: nīštün, kirdün, dāün, hātün, dāštün.
+
+### 43.3. Source qualifications that must remain visible
+
+- In the Perfect 3SG, the source reports an /ī/ vowel between a consonant-final Past stem and the Present clitic copula. Its nature is debatable and is explicitly marked NA (“not analyzed”). Do not invent a settled morpheme or explanation for it.
+- The source says the final /s/ of the 3SG clitic copula is realized only when further suffixation follows; example (349) dī-m=as=e ‘I have seen her’.
+- The source describes the Present Perfect as commonly expressing past events with present relevance, but notes that in Harsini it is normally preferred over the Preterite for past-time events, especially when temporal reference is unspecified.
+- Some forms labelled Pluperfect translate into English or French as Past Subjunctive in conditional or modal contexts. The source retains their morphological analysis as Pluperfect; translation must not overwrite morphological classification.
+- The Present Subjunctive of dāštin ‘to have’ is separately reported as indistinguishable from the Pluperfect. Do not use that special overlap to merge the two paradigms generally.
+
+### 43.4. Release status
+
+**Text-level source check: passed** for the five-verb paradigms and the stated formation rules against Belelli (2021), pp.173–176. This does not constitute a page-image audit of every diacritic or an audio/speaker validation. Before learner publication, the tables still require a final visual comparison with the printed pages and pedagogical review in Laki. The data are Harsini-specific and must not be generalized to all Laki varieties.
+
+This audit resolves the source-check flag for the Perfect and Pluperfect tables in the 2026-12-06 checkpoint, but it does not resolve the historical Course 2 numbering conflict for Lessons 35–40, create a learner-facing lesson, or authorize publication.
