@@ -929,3 +929,71 @@ The bound set is enclitic and attaches to several lexical classes, including nou
 5. The examples are Harsini-specific and require comparison with other Laki varieties and speaker review before learner publication.
 
 **Disposition:** the reflexive and reciprocal source audit is documented. It is a research section, not an approved learner lesson and not a Laki-wide generalization.
+
+
+## 23. Harsini demonstrative adjectives and pronouns — source audit
+
+**Primary source:** Belelli (2021), §3.4, printed pp. 104–107. The forms below describe Harsini and must not be assumed to represent every Laki variety.
+
+### 23.1. Demonstrative adjectives
+
+Harsini has two demonstrative-adjective sets, distinguished by proximal versus distal deixis:
+
+| Function | Proximal | Distal |
+|---|---|---|
+| Demonstrative adjective | `ī/e` | `a` |
+
+- The proximal forms `ī` and `e` appear to alternate freely; `ī` occurs slightly more often in the available examples.
+- Demonstrative adjectives are invariable for number and immediately precede the noun or noun phrase they modify.
+- As a rule, the modified nominal is followed by demonstrative particle `=a`; with a multiword noun phrase, the particle occurs at the right edge of the phrase.
+- The particle is not exceptionless. The examples and restrictions documented in §3.1.6.2 must be retained; do not teach a mechanical rule without its stated exceptions.
+
+**Example (132), four-part analysis:**
+1. **Source form:** `ī dit=a`.
+2. **Morphological segmentation:** `ī` (PROX) + `dit` (girl) + `=a` (DEM).
+3. **Word-by-word gloss:** this + girl + DEM.
+4. **Linguistic analysis:** the proximal demonstrative adjective precedes and modifies the singular noun; the demonstrative particle follows the nominal. Source translation: ‘this girl’.
+
+**Example (134), four-part analysis:**
+1. **Source form:** `ī dit-al=a`.
+2. **Morphological segmentation:** `ī` (PROX) + `dit-al` (girl-PL) + `=a` (DEM).
+3. **Word-by-word gloss:** these + girl-PL + DEM.
+4. **Linguistic analysis:** the adjective itself does not inflect for number; plurality is marked on the noun, and the demonstrative particle follows it. Source translation: ‘these girls’.
+
+### 23.2. Demonstrative pronouns
+
+Demonstrative pronouns distinguish both proximity and number:
+
+|  | Proximal | Distal |
+|---|---|---|
+| Singular | `ya` | `ava` |
+| Plural | `yāna`, `yānala` | `awāna`, `awānala` |
+
+- The plural forms can be further specified by the plural suffix `-al`, yielding `yānala` ‘these ones’ and `awānala` ‘those ones’.
+- Distal demonstrative pronouns overlap formally and functionally with third-person independent personal pronouns: `awāna` is also the 3PL personal pronoun, while `öw` can alternate with singular distal `ava`.
+- Proximal demonstratives `ya` and `yāna` can occasionally be used in place of 3SG and 3PL independent personal pronouns.
+- The boundary between demonstrative pronouns and demonstrative adjectives is also permeable: the adjective forms `ī/e` and `a` sometimes occur in pronominal function.
+- These overlaps are source-described patterns, not evidence that the categories should be collapsed into a single paradigm.
+
+**Example (136), four-part analysis:**
+1. **Source form:** `ya čī=a?`.
+2. **Morphological segmentation:** `ya` (PROX.DEM.PRON) + `čī` (what) + `=a` (COP.PRS.3SG).
+3. **Word-by-word gloss:** this + what + is.
+4. **Linguistic analysis:** the proximal singular demonstrative pronoun is the subject of a direct question; the final `=a` is the 3SG copula here, not the demonstrative particle. Source translation: ‘What is this?’
+
+**Example (137), four-part analysis:**
+1. **Source form:** `tö yāna bi-xwe-y`.
+2. **Morphological segmentation:** `tö` (2SG) + `yāna` (PROX.DEM.PRON.PL) + `bi-xwe-y` (SBJV-eat.PRS-2SG).
+3. **Word-by-word gloss:** you + these + eat.
+4. **Linguistic analysis:** the plural proximal demonstrative pronoun functions as the object of the verb. Source translation: ‘You shall eat these’.
+
+### 23.3. Publication limits and disposition
+
+1. Preserve the adjective/pronoun distinction while acknowledging the documented functional overlap.
+2. Keep adjective forms `ī/e` and `a` separate from pronoun forms `ya/ava` and their plural variants.
+3. Do not assign number inflection to demonstrative adjectives; plurality is marked on the noun.
+4. Preserve the overlap between distal demonstratives and third-person personal pronouns; do not invent a separate non-overlapping third-person set.
+5. Distinguish demonstrative `=a` from the 3SG copula `=a`, directional particles, and other homophonous morphemes by syntactic context.
+6. All examples are Harsini-specific. Cross-variety comparison and speaker review are required before a unified Laki learner lesson is approved.
+
+**Disposition:** the Harsini demonstrative adjective/pronoun source audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide demonstrative system.
