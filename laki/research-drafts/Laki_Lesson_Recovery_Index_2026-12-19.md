@@ -6593,3 +6593,13 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - In other tenses and moods, affirmative and negative locative-existential clauses use `bīn` plus a locative expression; the locative phrase may precede or follow, with preverbal placement apparently preferred.
 - Related example (430), p.200, contains `has-` glossed ‘be there’ in an existential/cleft-like relative construction. One token is insufficient to establish a separate complete `ha-` paradigm; kept distinct from `hā-` pending further evidence.
 - Four-part source-form/segmentation/gloss/analysis recorded for (378)–(380) and (430). Evidence limits: Harsini-specific; searchable source text checked, audio and visual page review pending. Research draft only.
+
+
+## Section 270 — Harsini progressive periphrasis with dāštin ‘have’ (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Progressive_Periphrasis_Dastin_Section_270_v0_1.md`
+- Commit: 39cbf9e987a78aae16c3a7118409a87f146660d8
+- Focus: Belelli (2021), §3.13.12, printed p.190, examples (383)–(386). A periphrastic progressive emphasizes event development and consists of auxiliary `dāštin` ‘have’ followed by a conjugated main verb.
+- Present progressive: Present Indicative auxiliary + Present Indicative main verb; examples (383)–(384) from Harsini corpus and (385) cited from Fattah (2000:505).
+- Past progressive: Preterite auxiliary + Imperfect main verb; example (386) cited from Fattah (2000:505).
+- The synthetic Imperfect already commonly expresses progressive meaning; the periphrasis is an alternative emphasizing event development. Source explicitly states the periphrasis does not permit negation; no negative forms invented.
+- Evidence limits: Harsini-specific; corpus vs secondary examples distinguished. Searchable primary source text checked; audio, visual page inspection, and native-speaker testing pending. Research draft only.
