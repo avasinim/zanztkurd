@@ -6239,3 +6239,16 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - جیاوازیی گرنگ: =m وەک BP دەتوانێت 1SG بێت؛ بەڵام -m لە bī-m کۆتاییی کردارە، نە BP.
 - WAV گوێی لێ نەگیراوە؛ بڕیاری allomorphyی =am کاتییە.
 - کۆمیتی فایل: `c8df4354f807b95a9e508e4e09451f6b0136c883`.
+
+
+## بەشی ٢٣١ — ضمیرە بەستراوەکانی خاوەنداری لە Harsini
+- فایل: `laki/research-drafts/Course2_Harsini_Possessive_Clitics_Examples_101_118_120_463_Section_231_v0_1.md`
+- Table 8 (§3.3.2، pp.96–100): BP ـەکان بە enclitic بە ناو و چەند پۆلی وشەوە دەبەسترێن؛ 1SG `=im [=m]`، 1PL `=mān`، 2SG `=it [=t]`، 2PL `=tān`، 3SG `=ī/=e [=y]`، 3PL `=yān`.
+- نموونەی (101): `bowa=m` و `xwišk-il-a=m` = «باوکم» و «خوشکەکانم»؛ `=m` لێرەدا BP.1SG ـە.
+- نموونەی (118): `xwirī-a=t` = wool-DEF=BP.2SG؛ possessive clitic دوای definite suffix دێت.
+- نموونەی (120): `birā-ka=t=a`؛ `=t` BP.2SG و `=a` clitic copulaی 3SG ـە، دوو مۆرفیمی جیاوازن.
+- definite suffixی `-a/-ka` لەگەڵ possessive clitic هەڵبژاردەیە؛ بەکارهێنانی لە پەیوەندیی خاوەنداریی ڕاستەقینە/کەسی زیاترە و لە خاوەنداریی سروشتی زۆرجار نایەت. نموونەکانی (37) و (38) هەردوو نیشانەکەیان هەیە.
+- (463) `mādar=am`: footnote 109ی سەرچاوە دەڵێت سروشتی /a/ پێش BP ڕوون نییە؛ ڕەنگە directional/euphonic یان بەشێک لە clitic بێت. بۆیە segmentationی `=am` هێشتا نادیارە؛ وەرگێڕانی “my mother” 1SG پێشنیار دەکات، بەڵام glossی BP.1PL ناکۆکە.
+- (449) `=m`: Table 8 و وەرگێڕانی “of mine” خوێندنەوەی BP.1SG بەهێز دەکەن، بەرامبەر glossی چاپکراوی BP.1PL؛ فۆرمی چاپکراو پارێزراوە.
+- سنوور: ئەم بەشە تەنیا Harsini ـە؛ WAV گوێی لێ نەگیراوە.
+- کۆمیتی فایل: `3e3c0fceb304832c8ca9825fdb26f199b53c0549`.
