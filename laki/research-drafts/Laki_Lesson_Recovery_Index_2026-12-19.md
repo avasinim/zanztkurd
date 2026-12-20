@@ -6043,3 +6043,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: consequence clauses introduced by ki, va jürī (ki) or parataxis; example (449) analyzed as paratactic, with Indicative ni-m-ā-m retained as printed.
 - Source: Belelli (2021), §3.14.2.3, pp.206–207, DOI 10.20378/irb-51703.
 - Audio listening, independent timestamp alignment and native-speaker validation remain pending. Research archive only; not deployed.
+
+
+## Section 212 — Harsini causal clauses: ki, čü(n) (ki), ařā (ya ki), bi xātir (ya ki)
+- File: laki/research-drafts/Course2_Harsini_Causal_Clauses_Ki_Chun_Ara_Bi_Xatir_Examples_450_452_Section_212_v0_1.md
+- Commit: 371257fa63d23fb25a6d3783801575d545ae7c35
+- Focus: examples (450)–(452); causal complementizer and conjunctional phrases; preserves the distinct tense/copula/mood morphology of each predicate. ařā (ya ki) is listed but no unattested example is invented.
+- Source: Belelli (2021), §3.14.2.3, pp.207–208, DOI 10.20378/irb-51703.
+- Audio listening, independent timestamp alignment and native-speaker validation remain pending. Research archive only; not deployed.
