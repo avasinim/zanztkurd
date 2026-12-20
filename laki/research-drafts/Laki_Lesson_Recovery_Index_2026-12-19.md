@@ -5308,3 +5308,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Marked PDF image, audio/context, and Fattah (2000: 735, 738) cross-checks as pending. Findings limited to Harsini.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: 2243efbd854f01eea06b475d6b7bd391a5d91279.
+
+
+## 157. Course 2: Harsini conditional clauses (§3.14.2.4), synthesis of examples (454)–(463) (2026-12-20)
+
+**New comparative teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Conditional_Clauses_Section_3_14_2_4_Synthesis_Examples_454_463_v0_1.md.
+
+- Consolidated the three four-field audits for examples (454)–(456), (457)–(459), and (460)–(463); this is a synthesis, not a replacement for token-level records.
+- Compared realizable present/immediate-future conditions, general consequences, rare Indicative protasis, future-oriented anterior conditions, past counterfactuals, and the unresolved real-past/counterfactual readings in (460).
+- Compared the formal strategies *a(ga)r/agar*, *ar*, *va šartī (ki)*, *ma(ga)r (ya ki)*, and *arā na* without treating them as interchangeable.
+- Preserved unresolved source issues, including the 1SG/1PL gloss mismatch in (458), the ambiguous reading in (460), and clitic/segmentation checks in (461)–(463).
+- Kept provenance distinctions for examples cited from Fattah (2000) and limited conclusions to Harsini.
+- Official PDF page-image, audio/context, and cited-source cross-checks remain pending before any learner-facing publication.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Synthesis commit: 04782170352f72421dd177d31c2455e266c1861f.
