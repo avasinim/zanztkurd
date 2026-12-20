@@ -5894,3 +5894,15 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Harsini-specific. Audio listening, independent timestamp alignment and native-speaker validation remain pending.
 
 **Commit:** `a20250d28775d5fbdaf9440427192e96933d3161`. Archival research only; not a learner-facing lesson.
+
+
+## 18. Harsini bīn: conditional Pluperfect and negative nöü ambiguity (Belelli 2021, §3.13.11.2, pp. 186–187)
+
+**Research section 200:** `Course2_Harsini_Bin_Conditional_Pluperfect_Examples_373_374_Section_200_v0_1.md`
+
+- Example (373), `[Laki_conv_1, 4:02–4:09]`, contains `bü` and `n-(y)āšt=ü`, analyzed as Pluperfect forms in a conditional protasis. Belelli notes that some Pluperfect forms appear to have Past Subjunctive-like function in possible conditional clauses where the protasis event precedes the apodosis. This is a functional interpretation; the forms retain Pluperfect morphology.
+- Example (374), `fira gwisn(a)=e nöü`, translated ‘She wasn’t/had not been very hungry’, remains ambiguous between negative Preterite and negative Pluperfect under the proposed /wī/ > /ü/ contraction.
+- Belelli says the available examples are inconclusive about that contraction. Do not select one tense reading or claim the sound change is proven.
+- Preserve both translations for (374); timestamps copied from the source, not independently re-timed. Audio, image-level transcription review and native-speaker checking remain pending.
+
+**Commit:** `cbc6d80b662381c31f78fa82038e12e83ceda23d`. Archival research only; not a learner-facing lesson.
