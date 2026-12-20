@@ -226,3 +226,55 @@ Formation: Past stem + conjugated Past clitic copula.
 - This update checks the searchable published table text. It does not claim visual glyph-by-glyph inspection of every scanned table or a completed dialect comparison.
 
 **Disposition:** the five-verb source tables for both constructions are now transcribed in this recovery index. A learner-ready lesson still requires full source page-image review, careful Sorani explanation, exercises, and independent review.
+
+
+## 12. Past Subjunctive — primary-source audit (Belelli 2021, §3.13.7.3, p. 172)
+
+### 12.1. Evidential status and formation
+
+Belelli attributes the description of the Harsini Past Subjunctive to Fattah (2000:389). The construction is reported as:
+
+`bi-` (modal prefix) + Past stem + `-ā-` (infix) + personal ending.
+
+This is a reported Harsini construction based on Fattah, not a newly established productive paradigm from Belelli's own corpus. Belelli explicitly says that the available material lacks further examples of verbs in the Past Subjunctive. The lesson must therefore label the paradigm as a cited description and keep the evidence limitation visible.
+
+### 12.2. Five-verb paradigm transcribed from Table 14
+
+| Person | ‘to sit’ | ‘to do’ | ‘to give’ | ‘to come’ | ‘to have’ |
+|---|---|---|---|---|---|
+| 1SG | `binīštām` | `bikirdām` | `byām` | `bātām` | `byāštām` |
+| 2SG | `binīštāy(t)` | `bikirdāy(t)` | `byāy(t)` | `bātāy(t)` | `byāštāy(t)` |
+| 3SG | `binīštā` | `bikirdā` | `byā` | `bātā` | `byāštā` |
+| 1PL | `binīštāym(in)` | `bikirdāym(in)` | `byāym(in)` | `bātāym(in)` | `byāštāym(in)` |
+| 2PL | `binīštāytin` | `bikirdāytin` | `byāytin` | `bātāytin` | `byāštāytin` |
+| 3PL | `binīštān` | `bikirdān` | `byān` | `bātān` | `byāštān` |
+
+Parenthesized variants `(t)` and `(in)` are retained exactly as shown in the source. The shortened forms for ‘to give’, ‘to come’ and ‘to have’ are not to be reconstructed mechanically from the longer stems.
+
+### 12.3. Syntax, semantics and negation
+
+- The Past Subjunctive has past-time reference and cannot express orders, suggestions or prayers.
+- Belelli characterizes it as counterfactual, restricted in use, and mainly occurring in the protasis (‘if’-clause) of conditionals expressing past irreality (§3.14.2.4).
+- With complex verbs, the modal prefix is reported as optional.
+- Negation uses the prefix `na-`, which supersedes `bi-` when the modal prefix is present. Before stems beginning with /b/, /d/, /h/, /w/ and /y/, the negative prefix may undergo changes; refer to §2.5.1 rather than inventing a single invariant negative form.
+- Example (348), printed p. 173: `a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im` — ‘if I had known, I would have come’ (Fattah 2000:763). This is the source's illustrative conditional example; preserve its source segmentation and do not silently regularize `zānis(t)`.
+
+### 12.4. Four-part example analysis: example (348)
+
+1. **Source form:** `a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im`.
+2. **Morphological segmentation:** `a(ga)r` ‘if’ + `bi-zān-is(t)-ā-m=a` (SBJV-know.PST-PST.SBJV-1SG=IND) + `ma-hāt-im` (IND-come.PST-1SG), following the source's own gloss; the parenthesized `(t)` is retained.
+3. **Word-by-word gloss:** if + SBJV-know.PST-PST.SBJV-1SG=IND + IND-come.PST-1SG.
+4. **Linguistic analysis:** the protasis contains the reported Past Subjunctive, while the apodosis contains an indicative past form; together they express a counterfactual past conditional (‘if I had known, I would have come’). The English translation is not a morpheme-by-morpheme equivalence.
+
+### 12.5. Critical distinction from the Pluperfect
+
+The source notes that some Pluperfect forms in conditional protases and other past-time subjunctive environments can translate like Past Subjunctives (example 353, p. 176). This is a contextual overlap in translation/function, not evidence that the Pluperfect and Past Subjunctive are one morphological construction. Keep the two paradigms separate:
+
+- Past Subjunctive: `bi-` + Past stem + `-ā-` + personal ending (as reported from Fattah).
+- Pluperfect: Past stem + Past clitic copula (Belelli's Harsini description).
+
+### 12.6. Publication boundary
+
+This section is a source-based research audit. It does not establish that the construction is equally productive in all Laki varieties, and the scarcity of examples must be stated in any learner-facing lesson. The paradigm is attributed to Fattah (2000:389), as reported by Belelli; the conditional example is attributed to Fattah (2000:763). No additional examples have been fabricated.
+
+**Disposition:** the reported formation, complete five-verb paradigm, negation, restricted counterfactual use, and the source's example (348) are now documented. A learner-ready lesson still needs page-image inspection, a Sorani pedagogical rewrite, and review against other Laki varieties.
