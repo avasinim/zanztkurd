@@ -5565,3 +5565,14 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Recorded the =a / =ə display difference for (199) across searchable PDF extracts as unresolved pending page-image inspection; did not treat it as a proven dialectal alternation.
 - Verified searchable PDF text, p.116; audio, page-image, contextual and cross-variety checks pending. Research draft only; no learner catalog, lessons/index.json, production data, or deployment changed.
 - Audit file commit: 825ff1fed65a169afc45b995c46ba68bfbb9ea44.
+
+
+## 175. Course 2: Harsini *tir* ‘other, another, else’ (§3.6.1), examples (211)–(217), Belelli (2021), pp.118–120 (2026-12-20)
+
+**New four-field audit:** laki/research-drafts/Course2_Harsini_Indefinites_Tir_Section_3_6_1_Examples_211_217_Four_Field_Audit_v0_1.md.
+
+- Audited (211)–(215): *jā-y-tir*, *maxār-al-ī-tir*, *dit-tir*, *dit-ī-tir=īž*, and *āyl-tirik*; preserved the source's tentative INDF1? analysis and the *tirik* variant.
+- Audited (216)–(217) *yak-tir-ī* and *yak-ī-tir* as ‘another one’; distinguished the indefinite reading from reciprocal uses discussed in §3.3.3.
+- Recorded Belelli's analysis of *-tir* as a stressed phrasal affix, its proposed relation to the comparative suffix, and unresolved status of the intervening vowel /ī/ (/y/ after /ā/ and /a/).
+- Verified searchable primary PDF text, pp.118–120; page-image, audio, direct Fattah-page and cross-variety checks pending. Research draft only; no learner catalog, lessons/index.json, production data or deployment changed.
+- Audit file commit: 3ee9c516c533162c7b0518befccba6411d498a38.
