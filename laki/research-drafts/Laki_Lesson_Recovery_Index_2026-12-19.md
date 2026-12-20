@@ -654,3 +654,51 @@ An unmarked noun is formally singular in its simplest form, but its interpretati
 6. Before learner publication, check every cited transcription against the printed page image and obtain Harsini speaker review; compare with other Laki varieties independently.
 
 **Disposition:** the Harsini source audit for ezāfe and open compounds is documented. This is a research section, not yet an approved learner lesson and not proof of a Laki-wide rule. It does not resolve the historical course-numbering conflict.
+
+
+## 19. Harsini relative and demonstrative nominal particles — source audit
+
+**Primary source:** Belelli (2021), §3.1.6.1–§3.1.6.2, printed pp. 86–88. This section documents Harsini only; it must not be generalized to all Laki varieties without separate evidence.
+
+### 19.1. Relative particle `=ī`
+
+- The enclitic `=ī` can mark a noun or noun phrase functioning as the head of a restrictive/determinative relative clause introduced by a complementizer.
+- The source reports the allomorph `=y` before /a/ and /ā/, and non-realization after /ī/ (with reference to Fattah 2000:708).
+- The particle is optional and most frequently omitted. It is normally absent when the head of the restrictive relative clause is accompanied by a demonstrative adjective.
+- Example (67): `nām qār-al=ī gi dir-in` — `inside cave-PL=REL COMPL have.PRS-3PL` — ‘into the caves that they have’ [4:126].
+- Important ambiguity: `=ī` is formally indistinguishable from the indefinite marker `-ī` and the third-person singular bound pronoun `=ī`. The source's example (68) explicitly leaves the /ī/ in `zař-ī` ambiguous (`INDF1/REL?`); do not force a single analysis where the source does not.
+
+**Example (67), four-part analysis:**
+1. **Source form:** `nām qār-al=ī gi dir-in`.
+2. **Morphological segmentation:** `nām` (inside) + `qār-al=ī` (cave-PL=REL) + `gi` (COMPL) + `dir-in` (have.PRS-3PL).
+3. **Word-by-word gloss:** inside + cave-PL=REL + COMPL + have.PRS-3PL.
+4. **Linguistic analysis:** the relative enclitic marks `qār-al` as the head of a restrictive relative clause introduced by `gi`; the source translation is ‘into the caves that they have’.
+
+### 19.2. Demonstrative particle `=a`
+
+- The unstressed particle `=a` attaches to the end of a noun or noun phrase modified by a demonstrative adjective.
+- If the phrase contains a bound pronoun or additive clitic, the demonstrative particle follows those clitics and attaches to the final element of the phrase.
+- Examples:
+  - (69) `ī köwš-al=t=a` — `PROX shoe-PL=BP.2SG=DEM` — ‘these shoes of yours’ [1:15].
+  - (70) `a damād=ī=a` — `DIST groom=BP.3SG=DEM` — ‘that groom of hers’ [3:82].
+  - (71) `e jawān=i veɫgard=īš=a` — `PROX youngster=EZ vagrant=ADD=DEM` — ‘this vagrant boy, too’ [5:18].
+- The particle is usually obligatory after a nominal preceded by a demonstrative adjective, but the source records exceptions: some proximal demonstrative phrases ending in a vowel lack it (e.g. `ī pirīzī` ‘this bundle’ [1:74]); the data are too limited to identify the cause.
+- It is omitted when demonstrative adjectives are used in opposition to each other. Some coordinated phrases also show omissions, but the source leaves the conditioning uncertain.
+- A single hesitant passage appears to place `=a` at clause end rather than directly on the noun phrase; Belelli treats this analysis as uncertain.
+- Homophony warning: demonstrative `=a` is formally indistinguishable from the 3SG Present copula, the Indicative particle, and the directional particle in forms realized as `=a`. Context and syntactic position are needed; never classify every final `=a` as demonstrative.
+
+**Example (69), four-part analysis:**
+1. **Source form:** `ī köwš-al=t=a`.
+2. **Morphological segmentation:** `ī` (PROX) + `köwš-al` (shoe-PL) + `=t` (BP.2SG) + `=a` (DEM).
+3. **Word-by-word gloss:** this + shoe-PL + your + DEM.
+4. **Linguistic analysis:** the proximal demonstrative modifies the nominal phrase; the possessive bound pronoun attaches to the plural noun, and the demonstrative particle follows it at the right edge. Source translation: ‘these shoes of yours’.
+
+### 19.3. Distinctions and publication limits
+
+1. Keep relative `=ī` separate from indefinite `-ī` and bound-pronoun `=ī`; they are homophonous but have different syntactic functions.
+2. Keep demonstrative `=a` separate from the open-compound marker `=a` documented in §18, and from copular, Indicative, and directional particles.
+3. Do not describe the relative particle as obligatory; omission is frequent.
+4. Do not describe demonstrative `=a` as exceptionless; the source documents vowel-final proximal exceptions and other uncertain omissions.
+5. The examples and distribution are Harsini-specific. A learner-facing Laki lesson requires comparison with other Laki varieties, page-image verification, speaker review, and exercises that teach the homophony distinctions.
+
+**Disposition:** the Harsini source audit for relative and demonstrative nominal particles is documented. This is a research section, not an approved learner lesson and not a Laki-wide generalization.
