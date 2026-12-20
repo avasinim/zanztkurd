@@ -4342,3 +4342,19 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide comparison, learner-facing adaptation, assessment and final editorial approval remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Teacher-preparation file commit: `1e3829f0b91efb6214cc8ac99466cfd7f55b1da1`.
+
+
+## 92. Course 2: Harsini existential forms hā- and ha- (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Existential_Forms_Ha_Ha_Teacher_Preparation_v0_1.md`.
+
+- Prepared Belelli (2021), §3.13.11.3, pp.187–188, distinguishing the locative-existential hā- series (‘be in a place/state’) from ha- (‘be there, exist’).
+- Recorded both six-person Present Indicative paradigms and the source's example contexts.
+- Added four-part analyses of examples (378)–(381), retaining source forms, segmentation, gloss and contextual translations.
+- Recorded the key syntax: hā- normally requires a location expression after the verb; with bīn in other tenses/moods, the locative phrase may precede or follow, with preverbal placement apparently preferred.
+- Preserved the source's negative strategy: the negative Present copula is used as the negative counterpart; bīn with a locative phrase is used in other tenses/moods.
+- Marked 1SG hasim as a single attestation, insufficient to establish a productive has- paradigm.
+- Kept possessive dir- ‘have’ outside the existential paradigms and identified it as a separate topic requiring its own audit.
+- Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide comparison, learner-facing adaptation, assessment and final editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Teacher-preparation file commit: `6767d429edcd375fd8211c072c863dbe6faafbed`.
