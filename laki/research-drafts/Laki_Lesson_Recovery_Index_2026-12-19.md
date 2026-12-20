@@ -6488,3 +6488,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: Belelli (2021), §3.13.6.3, printed pp.167–169, Table 13 and examples (338)–(341): 2SG/2PL Imperative endings, `bi-` formation, Prohibitive with `na-`, omission of `bi-` in complex verbs, possible ambiguity with 3PL Subjunctive, and intervening /t/ or /a/ before clitics.
 - Important qualification: the source leaves the analysis of the intervening /t/ and /a/ unresolved (glossed tentatively `EU?`). Example (340) is cited secondarily from Fattah (2000:286); do not misrepresent it as an independently verified Harsini corpus recording.
 - Evidence limits: Harsini-specific; searchable source text checked, but visual inspection of Table 13, independent audio review, and cross-dialect comparison remain pending. Research draft only, not a learner-facing published lesson.
+
+
+## Section 258 — Harsini Preterite (Simple Past) (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Preterite_Simple_Past_Section_258_v0_1.md`
+- Commit: a1a97cfa01214b9ebef68870ea59bab982358305
+- Focus: Belelli (2021), §3.13.7.1, printed pp.169–170, Table 14 and examples (342)–(344): Past stem + personal endings; five-verb paradigm (‘sit’, ‘do’, ‘give’, ‘come’, ‘have’); negation with `na-`; past-time and less frequent immediate-completion/immediate-future contexts.
+- Important qualification: the source retains parenthesized variants `(t)` and `(in)`; the Present Perfect is generally preferred for past events, especially with unspecified temporal reference, but this is not a categorical restriction on Preterite use.
+- Evidence limits: Harsini-specific; searchable source text checked, but visual inspection of Table 14, independent audio review, and cross-dialect comparison remain pending. Research draft only, not a learner-facing published lesson.
