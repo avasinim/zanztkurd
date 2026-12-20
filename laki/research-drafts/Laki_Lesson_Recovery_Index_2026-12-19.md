@@ -4436,3 +4436,18 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `712d849ec12744c7aa5d10ad44cfe7215970701a`.
 
+
+
+## 98. Course 2: Harsini complex verbs — =a marker on the cvc (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Complex_Verbs_CVC_Clitic_A_Morphosyntax_v0_1.md`.
+
+- Isolated Belelli's description of `=a` attachment to the nominal complex-verb component (cvc), §3.13.2.1, pp.153–155.
+- Recorded the source's conditioning distinction for cvc forms ending in /a/ or /ā/ and the optionality reported with other vowel-final components, while marking the exact rule for printed-page and corpus verification.
+- Kept the cvc marker separate from direct-case `=a`, prepositions, circumpositional clitics, postverbal verbal particles and verbal inflection on the light verb.
+- Established a parsing protocol that records cvc, marker, light verb, verbal morphology and whole-predicate meaning independently.
+- Explicitly did not alter example (331) or invent a token containing `=a`; it is not an example of the marker.
+- Harsini-specific research note only. Page-image verification, corpus-wide token extraction, transcript/audio alignment, speaker review and Laki-wide comparison remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `41243b47134eb90a9a8c9bd556b3a22f555e13c8`.
+
