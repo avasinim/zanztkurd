@@ -783,3 +783,93 @@ An unmarked noun is formally singular in its simplest form, but its interpretati
 6. Before learner publication, verify example transcriptions against page images, obtain Harsini speaker review, and compare the patterns independently with Kuhdasht, Kakavandi, Delfan, and other Laki varieties.
 
 **Disposition:** the Harsini adjective and degree-of-comparison source audit is documented. This is a research section, not an approved learner lesson and not a Laki-wide generalization.
+
+
+## 21. Harsini independent and bound personal pronouns — source audit
+
+**Primary source:** Belelli (2021), §§3.3.1–3.3.2, printed pp. 93–99. This section documents Harsini forms and distributions only; it is not a Laki-wide pronoun paradigm.
+
+### 21.1. Independent personal pronouns
+
+Belelli describes two personal-pronoun sets, independent and bound. Both distinguish person (1st, 2nd, 3rd) and number (singular, plural); within the independent set, the forms are otherwise invariable.
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1st | `mi(n)`, variant `ma` | `īma` |
+| 2nd | `tö(n)` | `homa` |
+| 3rd | `öw` | `awāna` |
+
+- The usual 1SG form is `mi(n)`; `ma` is also attested.
+- The final /n/ in 1SG and 2SG forms is optional. The nasal is more frequent when the pronoun is followed by another morphological element, such as a clitic copula, additive morpheme, or conjunction.
+- Harsini has no dedicated third-person personal pronoun distinct from the distal demonstrative set: 3SG `öw` overlaps with distal `ava`, and 3PL `awāna` also functions as a distal demonstrative pronoun.
+- The 2PL form `homa` is noted as characteristic of the Laki-Kermanshahi subgroup in the comparison cited by Belelli. Fattah's suggestion that 2PL may be used politely under Persian influence is not confirmed by examples in Belelli's materials.
+- The source does not establish a formal/informal pronoun contrast in Harsini.
+
+**Example (89), four-part analysis:**
+1. **Source form:** `mi bi-č-im`.
+2. **Morphological segmentation:** `mi` (1SG) + `bi-č-im` (SBJV-go.PRS-1SG).
+3. **Word-by-word gloss:** I + SBJV-go-1SG.
+4. **Linguistic analysis:** the independent pronoun is the overt subject; person is also indexed on the verb by `-im`. Source translation: ‘I shall go’.
+
+**Example (94), four-part analysis:**
+1. **Source form:** `če hösn-ī dir-ītin homa?`.
+2. **Morphological segmentation:** `če` (what/which) + `hösn-ī` (virtue-INDF1) + `dir-ītin` (have.PRS-2PL) + `homa` (2PL).
+3. **Word-by-word gloss:** what + virtue-INDF1 + have-2PL + you.PL.
+4. **Linguistic analysis:** `homa` is the independent second-person plural pronoun; the verb independently carries 2PL agreement. Source translation: ‘What virtue do you have?’
+
+### 21.2. Syntactic functions of independent pronouns
+
+The source documents independent pronouns in several noun-phrase functions:
+
+- **Subject:** the verb already carries person agreement; an overt pronoun is generally used for emphasis or contrast.
+- **Referent of a bound clitic:** left- or right-dislocated independent pronouns clarify or emphasize a topic.
+- **Direct object:** independent pronouns occur as direct objects with transitive verbs in both Present and Past contexts.
+- **Adpositional complement:** they express roles such as Instrumental, Comitative, Source, Goal, and Recipient.
+- **Second element of an ezāfe/annexation construction:** commonly possession, affiliation, or a partitive relation.
+
+In the direct-object, adpositional-complement, and annexation functions, independent pronouns can alternate with bound pronouns. Belelli characterizes the choice as pragmatically conditioned: the independent form can convey stronger contrast or a topic shift. Do not teach the two sets as freely interchangeable in every context.
+
+**Example (98), four-part analysis:**
+1. **Source form:** `har tö dir-im`.
+2. **Morphological segmentation:** `har` (just/only) + `tö` (2SG) + `dir-im` (have.PRS-1SG).
+3. **Word-by-word gloss:** only + you + have-1SG.
+4. **Linguistic analysis:** the independent 2SG pronoun functions as the direct object of ‘have’; the verb carries 1SG subject agreement. Source translation: ‘You’re the only one I have’.
+
+### 21.3. Bound personal pronouns
+
+The bound set is enclitic and attaches to several lexical classes, including nouns, reflexive markers, verbs, adpositions, numerals, and quantifiers.
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1st | `=im` (after vowels: `=m`) | `=mān` |
+| 2nd | `=it` (after vowels: `=t`) | `=tān` |
+| 3rd | `=ī` / `=e` (after vowels: `=y`) | `=yān` |
+
+- The 1SG and 2SG reduced allomorphs `=m` and `=t` occur after vowels.
+- The vowel /i/ in a bound pronoun is usually deleted when another clitic follows; the source connects this to the morphophonological deletion process in §2.5.3.
+- After consonants, the 3SG clitic has two attested forms, `=ī` and `=e`. Belelli says they appear to alternate freely in the texts, while the reason for the alternation remains unresolved.
+- The bound forms occur as possessors, adpositional complements, and in certain expressions involving indirect participants such as Beneficiaries or Experiencers. Their precise distribution must be taught by syntactic function, not by a one-to-one translation list.
+
+**Example (101), four-part analysis:**
+1. **Source form:** `bowa=m`.
+2. **Morphological segmentation:** `bowa` (father) + `=m` (BP.1SG).
+3. **Word-by-word gloss:** father + my.
+4. **Linguistic analysis:** the 1SG bound pronoun attaches to a vowel-final noun in its reduced form and marks the possessor. Source translation within the example: ‘my father’.
+
+**Example (107), four-part analysis:**
+1. **Source form:** `bin=ī`.
+2. **Morphological segmentation:** `bin` (to) + `=ī` (BP.3SG).
+3. **Word-by-word gloss:** to + him/her.
+4. **Linguistic analysis:** the 3SG bound pronoun is attached to an adposition and marks its complement. Source translation in context: ‘to him’.
+
+### 21.4. Publication limits and disposition
+
+1. Preserve the source's optional final /n/ in independent 1SG and 2SG forms; do not normalize all variants to a single spelling.
+2. Keep independent and bound forms distinct in tables, examples, and exercises.
+3. Do not present overt independent subjects as obligatory: verbal agreement already indexes the subject, and overt pronouns often serve emphasis or contrast.
+4. Do not assume every independent pronoun can replace a bound pronoun without pragmatic or syntactic consequences.
+5. Keep the 3SG `öw` / distal `ava` overlap and 3PL `awāna` overlap explicit; avoid inventing a separate third-person paradigm.
+6. Retain the unresolved alternation `=ī` / `=e` after consonants and the vowel-deletion note; these are source observations, not rules to overgeneralize.
+7. These forms are Harsini-specific. Comparison with Kakavandi, Češin, Kuhdasht, Delfan, and other Laki varieties, together with speaker review, is required before a unified Laki learner lesson is approved.
+
+**Disposition:** the independent and bound personal-pronoun source audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide pronoun system.
