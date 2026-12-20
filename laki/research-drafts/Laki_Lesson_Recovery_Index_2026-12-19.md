@@ -4775,3 +4775,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Source-page image review, corpus audio/transcript alignment and speaker validation remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `90cc0bd4c8ad8572bc47c708aa13b609e30a9dcb`.
+
+
+## 120. Course 2: Harsini indefinite suffixes -e/-ī/-īk — examples (43)–(50) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Indefinite_Suffixes_E_I_IK_Examples_43_50_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.1.3.2, pp.77–79, examples (43)–(50), using the four-field format.
+- Distinguished the unstressed indefinite suffixes `-e` and `-ī`; retained the source's cautious statement that they appear to be in free variation, with `-ī` somewhat more frequent.
+- Recorded the merger of the suffix with final /a/ as surface /e/, and the common but non-obligatory `-īk` form before further suffixation.
+- Included the attested `-ī` variant before a clitic and the phrase-final suffix placement after a modifier.
+- Kept DRCT and COP.PRS.3SG clitics distinct from the indefinite suffix, and did not impose a semantic opposition from the source gloss labels INDF1/INDF2.
+- Page-image review, corpus audio/transcript alignment and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `4004a6968865361b08213a72e977391e93ca09b2`.
