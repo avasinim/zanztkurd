@@ -5065,3 +5065,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Identified official Bamberg Harsini corpus WAV/PDF materials as the next verification resource; audio/transcript alignment and page-image review remain pending.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: ac7e9861312f03c67ba384075b22ba9905a44e41.
+
+
+## 140. Course 2: Harsini discourse particles — overview (§3.10) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Discourse_Particles_Section_3_10_Overview_v0_1.md.
+
+- Audited Belelli (2021), §3.10, printed p.129, and organized the source's heterogeneous inventory by pragmatic function without treating the groups as exclusive grammatical classes.
+- Recorded that the inventory includes nouns, adjectives, adverbs, interjections, clitics, and complex expressions; many are of Arabic or Persian origin.
+- Grouped the attested forms by evaluation/reaction, sequencing, reformulation, stance, loose reference, affirmation/negation, address, and expressions invoking God; preserved corpus references.
+- Distinguished the three source-described functions of *har*: indefinite adjective, discourse particle ‘just/only/exactly’, and emphatic repetitive adverbial particle. Retained the author's caution about the repetitive reading.
+- Introduced §3.10.1 *=īš/=īž* as the next focused audit, noting its additive/topic-shifting functions and need for morphophonological review.
+- Page-image review, full-context interpretation, prosodic checks, and audio/transcript alignment remain pending. Findings are limited to Harsini.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: 279836b9cc9c7ce74cdf8904b75ca9e2e8533c3d.
