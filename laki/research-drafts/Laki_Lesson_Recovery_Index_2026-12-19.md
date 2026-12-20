@@ -5445,3 +5445,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Direct page-image verification of tables, audio/context review, and cell-by-cell cross-variety comparison remain pending. The matrix is not learner-facing and does not certify either course as complete.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Matrix file commit: 7c53ce3bf6f5c8708defa6cd335cb75f0f4496dd.
+
+
+## 166. Course 2: primary-source audit of Harsini nominal morphology (§3.1), Belelli (2021), pp.71–87 (2026-12-20)
+
+**New teacher-preparation audit:** laki/research-drafts/Course2_Harsini_Nominal_Morphology_Primary_Source_Audit_Section_3_1_v0_1.md.
+
+- Checked the searchable primary-source text for the general nominal profile, gender, unmarked nouns, definiteness/indefiniteness, plurality, Ezāfe, open compounds, relative particle, and demonstrative particle.
+- Preserved the source's statement that Harsini grammatical gender is not morphologically distinguished; lexical sex pairs are not a grammatical gender paradigm.
+- Audited definite -a/-ka, including stress, allomorphy, optionality, vocative use, and the unresolved -ya sequences; did not promote the hypothetical oblique marker to an established rule.
+- Audited indefinite -e/-ī/-īk, including apparent variation, /a/ coalescence, suffixation environments, phrasal scope, and the distinction between source gloss labels INDF1/INDF2 and proven semantic categories.
+- Recorded plural -al/-l, marginal -el, definite plural forms, limited borrowed plural suffixes, and unresolved head/modifier placement evidence.
+- Distinguished Ezāfe =i from open-compound marker =a, and both from definite, demonstrative, indicative, directional, and copular homophonous forms.
+- Recorded relative =ī as formally ambiguous with indefinite -ī and 3SG bound pronoun =ī; syntax and context are required for analysis.
+- Searchable text was checked; PDF page-image inspection, audio/context review, cross-variety comparison, and Sorani learner-language review remain pending.
+- This is a Harsini-specific research audit, not a learner-facing lesson or a Laki-wide nominal grammar. No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Audit file commit: b3146e1352656704638e83b4cb566a0a1a54c762.
