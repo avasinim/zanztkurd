@@ -5294,3 +5294,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - PDF page-image review, full contexts/audio, and comparison with Fattah (2000: 736) for (459) remain pending. Findings limited to Harsini.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: 730213a142d94da074833775c9747653f8304d30.
+
+
+## 156. Course 2: Harsini conditional clauses (§3.14.2.4), examples (460)–(463) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Conditional_Clauses_Section_3_14_2_4_Examples_460_463_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.14.2.4, printed pp.210–211, using the four-field format.
+- Preserved both interpretations of (460): real past/habitual reading and counterfactual past; the author explicitly leaves the distinction unresolved.
+- Recorded *va šartī (ki)* ‘on the condition that’ in (461), including the token's printed *va šārt=ī* form and the Present Indicative + Present Subjunctive contrast.
+- Audited *ma(ga)r (ya ki)* ‘unless’ in (462); distinguished the source's general label from the attested token *magar* and preserved the conversational context.
+- Recorded *arā na* ‘if not, otherwise’ in (463), preserving the source gloss of the bound pronoun for later verification.
+- Marked PDF image, audio/context, and Fattah (2000: 735, 738) cross-checks as pending. Findings limited to Harsini.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: 2243efbd854f01eea06b475d6b7bd391a5d91279.
