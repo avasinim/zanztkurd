@@ -1,7 +1,7 @@
 # Course 2 — Harsini adverbial clauses: temporal relations (§3.14.2.3), examples (432)–(443)
 
 **Status:** teacher-preparation source audit; not learner-facing approved lesson text.  
-**Primary source:** Sara Belelli (2022), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.14.2.3, printed pp.202–205.  
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.14.2.3, printed pp.202–205.  
 **Variety boundary:** Harsini evidence only.
 
 ## 1. Scope and classification
