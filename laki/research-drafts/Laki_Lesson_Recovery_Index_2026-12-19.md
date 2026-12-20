@@ -4703,3 +4703,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `41aab739b19100a948354ec9742c08cf4b01a3eb`.
 
+
+
+## 115. Course 2: Harsini kām ‘which (one)?’ — four-field audit of example (161) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Kam_Which_Interrogative_161_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, p.109, example (161): `kām=yān birā-ka=t=a?`.
+- Preserved the source gloss `which=BP.3PL brother-DEF=BP.2SG=COP.PRS.3SG` and translation ‘which of them is your brother?’.
+- Added the four-field analysis: source form, morphological segmentation, word-by-word gloss, and linguistic analysis.
+- Recorded `kām` as ‘which (one)?’, selecting a member of a contextually available set; contrasted its meaning with `kī` ‘who?’ without claiming a fully established distribution.
+- Preserved `=yān`, `-ka`, `=t`, and final copular `=a` as separately glossed by the source. Did not conflate the final copula with homophonous directional or indicative `=a`.
+- Kept provenance explicit: Belelli reports a single Harsini occurrence and cites Fattah (2000: 682); this is not presented as an independently numbered corpus token.
+- Harsini-specific teacher-preparation research only. Wider corpus extraction, page-image review, audio/transcript alignment and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `9b86f4735e019054c1fe6e5473c1208735a1a020`.
