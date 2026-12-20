@@ -5167,3 +5167,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: 25daf1a6bbbfb93d5f4b90a5205077c09c1cd4fc.
 
+
+
+## 147. Course 2: Harsini complement clauses (§3.14.2.1), examples (417)–(422) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Complement_Clauses_Section_3_14_2_1_Examples_417_422_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2022), §3.14.2.1, printed pp.197–199, using the four-field format.
+- Recorded complement clauses as subject or object complements introduced by *ki* and variants (*ka, gi, ga*), or linked paratactically when the complementizer is omitted.
+- Audited (417) knowledge + Indicative with optional *ki*; (418) reported speech + Indicative with optional *ki*; (419) hearing + paratactic complement; (420) expectation + Subjunctive; (421) deontic/right expression + Subjunctive; and (422) *ki*-introduced direct speech.
+- Summarized the source's mood tendencies: Indicative with factual/reporting predicates, Subjunctive with doubt/expectation/necessity and related meanings, and Imperfective generally with counterfactual complements.
+- Explicitly flagged the English translation vs. gloss mismatch in (419), and the unresolved attachment of the final negative sequence in (420), for corpus/audio verification.
+- PDF page-image review, full corpus context, WAV alignment, and cross-dialect comparison remain pending. Findings are limited to Harsini.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: 54472044266ba8ebd22870edc555927a43ae7384.
+
