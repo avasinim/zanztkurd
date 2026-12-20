@@ -3576,3 +3576,38 @@ Taghipour's Kuhdashti analysis argues that Laki lacks Ezāfe in the nominal doma
 - Printed-page image inspection, audio/speaker review, Sorani pedagogical editing and the unresolved course numbering crosswalk remain pending.
 
 **Disposition:** archival/source-based preparation note only; not a learner-facing lesson and not a final lesson-number assignment.
+
+
+## 67. Course 2 relative and demonstrative particles: source distinction and clitic diagnostics (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Relative_and_Demonstrative_Particles_Teacher_Preparation_v0_1.md`.
+
+### 67.1. Relative particle `=ī` (Belelli 2021, §3.1.6.1, p. 86)
+
+- Enclitic marking the head noun or noun phrase of a restrictive relative clause introduced by `gi`.
+- Form is `=y` before /a/ and /ā/ and is not realized after /ī/, as reported in the source.
+- Optional and frequently omitted; normally absent when the head noun is accompanied by a demonstrative adjective.
+- Example (67): `nām qār-al=ī gi dir-in` ‘into the caves that they have’ [4:126].
+- Homophonous with the indefinite suffix `-ī` and 3SG bound pronoun `=ī`; identification requires syntactic and contextual evidence.
+
+### 67.2. Demonstrative particle `=a` (Belelli 2021, §3.1.6.2, pp. 87–88)
+
+- Unstressed enclitic attaching to the end of a noun or noun phrase determined by a demonstrative adjective.
+- In a multiword phrase it normally attaches to the final element; it follows bound pronouns and additive clitics where present.
+- Examples include `ī dit=a` ‘this girl’, `a dit=a` ‘that girl’, `ī dit-al=a` ‘these girls’, and `a dit-al=a` ‘those girls’ (§3.4.1, examples 132–135).
+- It is homophonous with the 3SG present copula, indicative particle and directional particle in some uses; syntax and context disambiguate.
+- It may coalesce with final /a/ and is usually expected after a demonstrative adjective, but the source records exceptions with proximal demonstratives and vowel-final nouns.
+
+### 67.3. Relative clauses: interaction
+
+In §3.14.2.2, a restrictive relative-clause head may optionally take `=ī`; a demonstrative adjective normally appears instead and rules out the relative particle. Example (426) is a reported exception where both a demonstrative adjective and relative marker appear, with `=ī` apparently superseding the demonstrative particle. Full page-image verification is required before teaching this exception.
+
+### 67.4. Publication safeguards
+
+- Never identify `=ī` or `=a` by form alone; distinguish their homophonous functions by syntax and context.
+- Preserve the difference between suffix `-` and enclitic `=`.
+- Do not teach the relative marker as obligatory or the demonstrative particle as exceptionless.
+- Verify printed pages 86–88, 104–106 and 199–201; review audio/speaker evidence.
+- Keep the dialect label Harsini visible and do not assign a final lesson number before resolving the Course 2 numbering conflict.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
