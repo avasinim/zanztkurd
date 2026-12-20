@@ -5079,3 +5079,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Page-image review, full-context interpretation, prosodic checks, and audio/transcript alignment remain pending. Findings are limited to Harsini.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: 279836b9cc9c7ce74cdf8904b75ca9e2e8533c3d.
+
+
+## 141. Course 2: Harsini additive particle *=īš/=īž* — examples (223)–(226) (§3.10.1) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Additive_Particle_Ish_Izh_Examples_223_226_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.10.1, printed p.130, examples (223)–(226), in the four-field format: source form, morphological segmentation, word-by-word meaning, and linguistic analysis.
+- Described *=īš* (less frequent *=īž*) as an unstressed additive discourse clitic with context-sensitive readings including ‘also’, ‘too’, ‘even’, ‘as for’, and ‘indeed’; noted topic-shift and additive-focus functions.
+- Distinguished noun-hosted tokens in (223)–(224), repeated pronoun-hosted *=ī(š)* in (225), and Persian *(h)am* in (226).
+- Preserved the separate indicative *=a* in (224), the indefinite suffix in *šak-ī* in (225), and the source's reduced additive form *=ī*.
+- Recorded the source's phonologically conditioned variants after /a/, /ö/, /ī/, /y/, /w/, /e/, and consonants; cross-referenced §2.5.1 without turning the patterns into unsupported universal rules.
+- Full page-image review, corpus-context checking, prosodic interpretation, and WAV/PDF alignment remain pending. Findings are limited to Harsini.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: f343a6530ed71e3d46b50c157025ea72307ec16d.
