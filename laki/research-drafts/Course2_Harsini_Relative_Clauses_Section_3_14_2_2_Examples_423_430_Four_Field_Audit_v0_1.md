@@ -1,7 +1,7 @@
 # Course 2 — Harsini relative clauses (§3.14.2.2), examples (423)–(430)
 
 **Status:** teacher-preparation source audit; not learner-facing approved lesson text.  
-**Primary source:** Sara Belelli (2022), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.14.2.2, printed pp.199–202.  
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.14.2.2, printed pp.199–202.  
 **Variety boundary:** Harsini evidence only.
 
 ## 1. Definition and placement
