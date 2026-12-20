@@ -2589,3 +2589,51 @@ The current research record identifies nine teacher-facing Harsini pilot lesson 
 - Lessons 10–34 are not certified by this table. Lessons 26–34 remain unrecovered in the current archival snapshot.
 
 This update records the bounded audit status only; it does not create learner lessons, modify `lessons/index.json`, or authorize publication.
+
+
+## 11. Detailed Course 2 checkpoint crosswalk: Lessons 20–40 (2026-12-06 archive)
+
+The full four-page continuation checkpoint has now been re-read from the Library archive. The following table preserves its lesson-by-lesson record and the status wording; it is a progress register, not approval of the lesson content.
+
+| Lesson | Recorded topic | Belelli (2021) locator in checkpoint | Recorded status / required action |
+|---:|---|---|---|
+| 20 | Adverbs: manner, time, place, quantity | §3.9, pp.126–128 | Draft exists; examples need checking |
+| 21 | Discourse particles, especially `=īš` and variants | §3.10 | Draft exists; source evidence needed |
+| 22 | Adpositions and pre-/postpositional constructions | §3.11, pp.131–142 | Draft exists; examples and translations need checking |
+| 23 | Conjunctions: `=ö`, `=īš`, `ham...ham`, `či...či`, `na...na`, `yā` | §3.12 | Draft exists |
+| 24 | Verbal system and present/past stems | §3.13 and §3.13.1 | Draft exists; marked and irregular stems need checking |
+| 25 | Complex verbs: nominal component + light verb | §3.13.2.1 | Draft exists; examples need checking |
+| 26 | Verbs with verbal particles | §3.13.2.2 | Draft exists; particle meaning and position need checking |
+| 27 | Modal prefixes `-ma` and `-bi` | — | Draft exists |
+| 28 | Negative prefixes `-ni` and `-na` | — | Draft exists |
+| 29 | Present and past personal endings | §3.13.5, pp.159–161 | Draft exists; compare tables against source |
+| 30 | Present Indicative | §3.13.6.1, pp.162–165 | Present in earlier record; separated from the current sequence before Lessons 32–33 |
+| 31 | Present Subjunctive | §3.13.6.2, pp.165–166 | Present in earlier record; not directly listed in current sequence |
+| 32 | Imperative and Prohibitive | §3.13.6.3, pp.167–169 | Draft exists; detailed table audit required |
+| 33 | Preterite | §3.13.7.1, pp.169–170 | Draft exists; do not reuse old table without source check |
+| 34 | Imperfect | §3.13.7.2, pp.170–172 | Draft exists; analysis of `-ā-` in one example is unclear |
+| 35 | Past Subjunctive | §3.13.7.3, p.172 onward | Draft exists; no direct corpus evidence in checkpoint; based on Fattah (2000); paradigm requires careful review |
+| 36 | Present Perfect | §3.13.8.1, pp.173–175 | Draft exists; table and auxiliary analysis must be checked against original source |
+| 37 | Pluperfect | §3.13.8.2, pp.175–176 | Draft exists; form-table risk explicitly flagged; not an approved paradigm |
+| 38 | Infinitive and Past Participle | §3.13.9, pp.176–177 | Draft exists; suffixes and examples need checking |
+| 39 | Verbal-system summary | §3.13.10, p.178 | Pedagogical summary only, not a new evidence table |
+| 40 | Coordination | §3.14.1, pp.195–196 | Draft exists; examples and section numbering need checking |
+
+### Numbering conflict — preserved, not silently resolved
+
+Two incompatible records remain:
+
+- **2026-11-28 closeout sequence, Lessons 35–40:** complement clauses; adverbial clauses; conditionals; word formation; conversion; compounds.
+- **2026-12-06 continuation checkpoint, Lessons 35–40:** Past Subjunctive; Present Perfect; Pluperfect; Infinitive/Past Participle; verbal-system summary; Coordination.
+
+The 2026-12-06 checkpoint explicitly says not to delete either record automatically, not to change course numbering without reviewing the historical conversation and appendices, and not to proceed to Lesson 41 until the numbering is reconciled. It also notes that Lessons 73–77 were already present in an earlier record, which is another reason not to renumber by assumption.
+
+### Immediate audit priorities from the checkpoint
+
+1. Line-by-line verification of Lessons 24–39 against Belelli (2021), especially Present Perfect and Pluperfect tables.
+2. Check every example's source form, translation, gloss, example number, and page.
+3. Separate Sorani research notes from actual Laki learner prose.
+4. Recover full original lesson texts and appendices from the archive; checkpoint summaries are not substitutes.
+5. Assign each lesson one explicit status: verified / needs correction / incomplete evidence / research note only.
+
+This crosswalk was transcribed from the archived checkpoint. It does not resolve the historical numbering conflict, approve any paradigm, create learner-facing lesson files, or change the public lesson catalog.
