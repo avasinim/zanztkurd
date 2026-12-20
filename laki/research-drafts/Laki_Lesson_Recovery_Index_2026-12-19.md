@@ -997,3 +997,118 @@ Demonstrative pronouns distinguish both proximity and number:
 6. All examples are Harsini-specific. Cross-variety comparison and speaker review are required before a unified Laki learner lesson is approved.
 
 **Disposition:** the Harsini demonstrative adjective/pronoun source audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide demonstrative system.
+
+
+## 24. Harsini interrogatives — source audit
+
+**Primary source:** Belelli (2021), §3.5, printed pp. 107–111, examples (146)–(170). The inventory below is restricted to forms attested or explicitly reported for Harsini in this source. Interrogative pronouns, adjectives, and adverbs can occur in direct and indirect questions.
+
+### 24.1. Person and thing interrogatives
+
+- `kī` ‘who?’ is the animate/person interrogative. It occurs as an independent question word and in embedded questions.
+- `ča` ‘what?’ is an interrogative pronoun.
+- `če` ‘what?/which?’ is an interrogative adjective. A noun phrase modified by `če` is normally followed by an indefinite suffix.
+- `čī` is a pronominal form reported only before the enclitic 3SG copula `=a` in the available Harsini material. Do not treat `ča`, `če`, and `čī` as freely interchangeable allomorphs: the source assigns them different syntactic distributions.
+- The distinction between `kī` and `ča/čī` reflects a partial animacy distinction in the interrogative and indefinite lexical classes.
+
+**Example (146), four-part analysis:**
+1. **Source form:** `kī sar āyl-il-a mö-w(i)ř-ī?`.
+2. **Morphological segmentation:** `kī` (who) + `sar` (head) + `āyl-il-a` (child-PL-DEF) + `mö-w(i)ř-ī` (IND-cut.PRS-3SG).
+3. **Word-by-word gloss:** who + head + children + IND-cut-3SG.
+4. **Linguistic analysis:** `kī` asks about a human/animate participant associated with the action; the verb remains 3SG despite the plural object. Source translation: ‘Who (could) slaughter the children?’
+
+**Example (148), four-part analysis:**
+1. **Source form:** `ča me-yt-ī=a nām=im?`.
+2. **Morphological segmentation:** `ča` (what) + `me-yt-ī=a` (IND-want.PRS-2SG=DRCT) + `nām=im` (name=BP.1SG).
+3. **Word-by-word gloss:** what + want-2SG + name-my.
+4. **Linguistic analysis:** the independent interrogative pronoun `ča` asks about the thing or matter wanted; the possessive clitic is attached to ‘name’. Source translation: ‘What do you want from my name?’
+
+**Example (149), four-part analysis:**
+1. **Source form:** `če hösn-ī dir-ītin homa?`.
+2. **Morphological segmentation:** `če` (what/which) + `hösn-ī` (virtue-INDF1) + `dir-ītin` (have.PRS-2PL) + `homa` (2PL).
+3. **Word-by-word gloss:** what + virtue-INDF1 + have-2PL + you.PL.
+4. **Linguistic analysis:** `če` modifies the noun ‘virtue’; the noun carries an indefinite suffix, as expected in this adjective construction. Source translation: ‘What virtue do you have?’
+
+**Example (150), four-part analysis:**
+1. **Source form:** `ya čī=a?`.
+2. **Morphological segmentation:** `ya` (PROX) + `čī=a` (what=COP.PRS.3SG).
+3. **Word-by-word gloss:** this + what=is.
+4. **Linguistic analysis:** `čī` occurs in the pronominal interrogative construction before the 3SG clitic copula. Source translation: ‘What is this?’
+
+### 24.2. Manner, quantity, place, time, and reason
+
+| Harsini form | Meaning | Source note |
+|---|---|---|
+| `čü` | how? | Interrogative adverb |
+| `čijürī` | how? | Attested once in the cited set |
+| `čan(ī)` | how much/many? | Quantity interrogative |
+| `ku, kura` | where? | Place interrogatives |
+| `key` | when? | Occurs in an indirect question |
+| `ařā` | why? | Reason interrogative |
+
+**Example (152), four-part analysis:**
+1. **Source form:** `ī šotor=a čü dözī-t=a?`.
+2. **Morphological segmentation:** `ī` (PROX) + `šotor=a` (camel=DEM) + `čü` (how) + `dözī-t=a` (steal.PST-2SG=COP.PRS.3SG).
+3. **Word-by-word gloss:** this + camel + how + steal-2SG= COP.
+4. **Linguistic analysis:** `čü` questions the manner of the past event; the final copula is part of the verbal construction, not an interrogative suffix. Source translation: ‘How have you stolen this camel?’
+
+**Example (155), four-part analysis:**
+1. **Source form:** `b-ün-im čanī me-yt-ī`.
+2. **Morphological segmentation:** `b-ün-im` (SBJV-see.PRS-1SG) + `čanī` (how.much) + `me-yt-ī` (IND-want.PRS-3SG).
+3. **Word-by-word gloss:** let.me.see + how.much + she.wants.
+4. **Linguistic analysis:** the quantity interrogative occurs inside an indirect question/complement of ‘see’. Source translation: ‘I see how much she wants’.
+
+**Example (156), four-part analysis:**
+1. **Source form:** `xwirī-a=t hā-ø ku?`.
+2. **Morphological segmentation:** `xwirī-a=t` (wool-DEF=BP.2SG) + `hā-ø` (exist.PRS-3SG) + `ku` (where).
+3. **Word-by-word gloss:** your wool + exists + where.
+4. **Linguistic analysis:** `ku` asks for the location of the possessed entity; the possessive clitic is attached to the definite noun. Source translation: ‘Where is your wool?’
+
+**Example (158), four-part analysis:**
+1. **Source form:** `ni-ma-zān-im [...] key ver(a) hāt-ø`.
+2. **Morphological segmentation:** `ni-ma-zān-im` (NEG-IND-know.PRS-1SG) + `key` (when) + `ver(a)` (to.here) + `hāt-ø` (come.PST-3SG).
+3. **Word-by-word gloss:** I-do-not-know + when + here + she-came.
+4. **Linguistic analysis:** `key` introduces an embedded temporal question after ‘I don’t know’; it is not a direct question in this example. Source translation: ‘I don’t know [...] when she came (back) here’.
+
+**Example (159), four-part analysis:**
+1. **Source form:** `tö ařā īqira pakar=ī?`.
+2. **Morphological segmentation:** `tö` (2SG) + `ařā` (why) + `īqira` (this.much) + `pakar=ī` (sad=COP.PRS.2SG).
+3. **Word-by-word gloss:** you + why + so + sad=are.
+4. **Linguistic analysis:** `ařā` asks for the reason behind the addressee's state. Source translation: ‘Why are you so sad?’
+
+### 24.3. Rare and compound interrogative forms
+
+- `kām` ‘which (one)?’ occurs in only one Harsini example in the available material. In that example it bears a 3PL bound pronoun: `kām=yān`. Do not present it as a fully described paradigm.
+- `mar` occurs once as a particle introducing a rhetorical question, with nuances such as surprise, indignation, or possibility; it roughly resembles an English question tag. It is not an ordinary interrogative pronoun or adverb.
+- Interrogatives can combine with prepositions to specify spatial or other relations:
+  - `ařā ku/kura` ‘to where?/whither?’
+  - `vere ku/kura` ‘in which direction?’
+  - `va ku` ‘from/to where?’
+  - `va kī` ‘from/to whom?’
+  - `ařā ča` ‘what for?/why?’
+  - `va pey če` ‘for what purpose?/after what?’
+- These are preposition-plus-interrogative constructions, not necessarily new single-word interrogatives.
+
+**Example (161), four-part analysis:**
+1. **Source form:** `kām=yān birā-ka=t=a?`.
+2. **Morphological segmentation:** `kām=yān` (which=BP.3PL) + `birā-ka=t=a` (brother-DEF=BP.2SG=COP.PRS.3SG).
+3. **Word-by-word gloss:** which.of.them + your brother is?
+4. **Linguistic analysis:** `kām` asks the identity of one member of a plural set; the source records this form in a single example attributed to Fattah (2000:682). Source translation: ‘Which of them is your brother?’
+
+**Example (162), four-part analysis:**
+1. **Source form:** `mar tö nö-w(i)t-ī ya šīša_ʕomr=im=a?`.
+2. **Morphological segmentation:** `mar` (RHET.Q) + `tö` (2SG) + `nö-w(i)t-ī` (NEG-say.PST-2SG) + `ya` (PROX) + `šīša_ʕomr=im=a` (bottle.of.life=BP.1SG=COP.PRS.3SG).
+3. **Word-by-word gloss:** question-tag + you + did-not-say + this + my bottle of life?
+4. **Linguistic analysis:** `mar` introduces a rhetorical question and conveys the speaker's stance; it should not be classified as a regular ‘who/what/where’ interrogative. Source translation: ‘You have said “this is my bottle of life”, haven’t you?’
+
+### 24.4. Publication limits and disposition
+
+1. Preserve the syntactic distinction between `kī` (person), `ča` (interrogative pronoun), `če` (interrogative adjective), and `čī` (pronominal form attested before 3SG copula).
+2. Keep the indefinite suffix after nouns modified by `če` in the examples and exercises; do not omit it by analogy with Sorani or another variety.
+3. Keep interrogative adverbs distinct from interrogative pronouns and adjectives.
+4. Mark `čijürī`, `kām`, and `mar` as sparsely attested; one example does not establish a productive paradigm or broad distribution.
+5. Preserve indirect-question examples as indirect, especially the temporal `key` example.
+6. Keep preposition-plus-interrogative combinations as phrases unless independent evidence supports lexicalization.
+7. These data describe Harsini. A Laki-wide teaching unit requires comparison with other Laki varieties, examination of the corpus/audio, and speaker review.
+
+**Disposition:** the Harsini interrogative source audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide interrogative inventory.
