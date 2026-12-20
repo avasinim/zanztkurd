@@ -5661,3 +5661,15 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Explicitly keeps seven-text Harsini corpus separate from DoBeS `laki_conv_1`; no WAV listening or utterance alignment is claimed.
 - Access/reproducibility manifest only; no learner catalog, lessons/index.json, production data, main branch or deployment changed.
 - Manifest file commit: c76b0c2e00f2ae4ed942c93b5ab15797f21fbfba.
+
+
+## 183. Course 2: Harsini corpus structure and text-alignment inventory (2026-12-20)
+
+**New audit:** laki/research-drafts/Course2_Harsini_Corpus_Structure_and_Text_Alignment_Inventory_Section_183_v0_1.md.
+
+- Cross-checked the FD-Repo record's seven-text corpus description against Ahmadi et al. (2023): seven monologic narratives (five folktales, two anecdotes), four speakers (three female, one male), manual transcription in numbered units with English translation, and one interlinearized text.
+- Kept the repository's 10 Jan–27 Feb 2014 recording range distinct from the speaker-origin statement (Harsin or neighboring Parive); did not infer titles, page ranges, speaker codes, WAV names, durations or timestamps.
+- Specified a concordance protocol requiring explicit metadata for text/audio mapping and listening for timestamps.
+- Individual PDF and WAV archive contents remain inaccessible/uninspected; no audio listening or alignment claimed.
+- No learner catalog, lessons/index.json, production data, main branch or deployment changed.
+- Audit file commit: a091d5826de51a4d2263ee21944b12f10d73add5.
