@@ -6027,3 +6027,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: examples (433)–(434), (441)–(442); temporal endpoint/duration vs scalar degree; preserves Present morphology in future-oriented translations.
 - Source: Belelli (2021), §3.14.2.3, pp.202–205, DOI 10.20378/irb-51703.
 - Audio listening, independent timestamp alignment and native-speaker validation remain pending. Research archive only; not deployed.
+
+
+## Section 210 — Harsini adverbial purpose clauses: ki and tā
+- File: laki/research-drafts/Course2_Harsini_Adverbial_Purpose_Clauses_Ki_Ta_Examples_444_445_Section_210_v0_1.md
+- Commit: 3681f57fb35e75b46ac593e67e7088416289e50f
+- Focus: examples (444)–(445); purpose ki/tā distinguished from temporal tā. Preserves the source's general Subjunctive statement while flagging the unmarked d-e gloss in (444) for verification.
+- Source: Belelli (2021), §3.14.2.3, pp.205–206, DOI 10.20378/irb-51703.
+- Audio listening, full-page gloss check and native-speaker validation remain pending. Research archive only; not deployed.
