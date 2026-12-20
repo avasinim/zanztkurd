@@ -6359,3 +6359,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: 54a4b487c6d58baf1489518bff6e01fefdc67847
 - Focus: Belelli (2021), §3.12, printed pp.143–144, examples (294)–(300): clitic conjunction =ö; enumeration; additive =īš; (h)am...ham; či...či; na...na; yā and yā...yā.
 - Evidence caveats: spoken-corpus timestamps are source metadata, not independently listened audio; clause-level coordination is reserved for §3.14.1.
+
+
+## Section 245 — Harsini verbal system: Present and Past stems (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Verb_System_Present_Past_Stems_Overview_Section_245_v0_1.md`
+- Commit: d0fce6da400c2130baca8da038e1751c7462bdb6
+- Focus: Belelli (2021), §3.13–§3.13.1, printed pp.144–149; two-stem system, predictable stem correspondences, irregular/suppletive pairs, prefix-induced morphophonological changes, and evidential limitations.
+- Caveat: starred forms are reconstructed/provisional or unattested in the primary corpus; do not teach them as directly attested forms.
