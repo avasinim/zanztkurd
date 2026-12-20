@@ -4947,3 +4947,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Full page-image review, audio/transcript alignment, speaker validation, and cross-dialect comparison remain pending.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: 066a464ee509055058e259083304017e0ba1e45f.
+
+
+## 132. Course 2: Harsini čan(ī), zīyād, and kam(ī) — ‘some’, ‘many’, and ‘few/a little’ (206)–(210) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Chan_Ziyad_Kam_Quantifier_Examples_206_210_Four_Field_Contrastive_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.6, pp.117–118, examples (206)–(210), in the four-field format.
+- Distinguished *čan(ī)* ‘some, a few’ (pronoun/adjective) from *zīyād* ‘much, many’ and *kam(ī)* ‘few, a bit, a little’ (adjective-adverbs).
+- Compared suffix placement: no INDF suffix on *čan* in (206), INDF1 on *čan* in (207), on *midat* in (208), and on *kam* in (210).
+- Preserved source glosses and translations, including the two distinct token-level glosses for `=a` in (210): DRCT after *xamīr* and IND after *bin=ī*.
+- Kept noun number, referential quantity, and verbal agreement separate; examples do not support a mechanical rule that plural meaning always requires a plural noun suffix or plural verb.
+- Noted that *qirī* ‘a bit’ and *fira* ‘much’ are mentioned by the source but treated as adverbial-only in the available Harsini corpus, not as equivalent adjectival examples here.
+- Full page-image review, audio/transcript alignment, speaker validation, and cross-dialect comparison remain pending.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: 0f3b01f75fd89ed177dfd497894bc2fb3623e172.
