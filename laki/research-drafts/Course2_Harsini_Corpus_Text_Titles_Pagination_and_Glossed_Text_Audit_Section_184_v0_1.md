@@ -11,7 +11,7 @@ The book's table of contents provides the following text titles and page starts:
 
 | Text | Source title | English title supplied by the book | Printed page |
 |---:|---|---|---:|
-| 1 | Nameyna | The felt-made girl | 243* |
+| 1 | Nameyna | The felt-made girl | 231 |
 | 2 | Čuwīna | The wooden girl | 253 |
 | 3 | Šü kačaɫ | The bald groom | 273 |
 | 4 | Mā(h) pīšānī | Moon-forehead | 283 |
@@ -19,9 +19,9 @@ The book's table of contents provides the following text titles and page starts:
 | 6 | Žin līva | The crazy wife | 309 |
 | 7 | Mīmī nařadö | The demonic aunt | 329 |
 
-*The searchable table-of-contents extract directly exposes the starts for Texts 2–7. Text 1's page start 243 is inferred from the preceding sequence in the book's contents and is therefore marked provisional pending visual inspection of the full TOC page. Do not treat 243 as a verified page locator until the source page image is checked.
+The searchable table of contents directly lists the Text 1 start at p.231. The seven starts are source-verified in the searchable TOC; they are not full page ranges.
 
-The titles and English glosses are transcribed as printed in the searchable TOC; capitalization and diacritics should be checked against the page image before any normalized learner-facing use.
+The titles and English glosses are transcribed as printed in the searchable TOC. The table of contents gives the printed start page for each text; end pages must be calculated from the next chapter/text start and checked against the book layout.
 
 ## 2. Fully glossed text
 
@@ -59,9 +59,9 @@ To build the verified text/audio concordance, obtain and inspect the corpus-over
 
 ## 6. Completion status
 
-**Completed:** title inventory for seven narratives; source-provided English titles; provisional printed page starts; identification of Nameyna as the fully glossed text; synopsis-level speaker codes, sex, age, genre and duration; total duration; corpus boundary notes.
+**Completed:** title inventory for seven narratives; source-provided English titles; printed page starts; identification of Nameyna as the fully glossed text; synopsis-level speaker codes, sex, age, genre and duration; total duration; corpus boundary notes.
 
-**Pending:** visual verification of the full TOC and synopsis page images; confirmation of Text 1 page start; PDF page ranges and annotation-unit mapping; corpus-overview inspection; exact WAV filenames and metadata; audio listening and timestamp alignment; speaker review.
+**Pending:** visual verification of the full TOC and synopsis page images; PDF page ranges and annotation-unit mapping; corpus-overview inspection; exact WAV filenames and metadata; audio listening and timestamp alignment; speaker review.
 
 **Disposition:** source inventory and provenance audit, not a learner-facing lesson. No learner catalog, `lessons/index.json`, production data, main branch or deployed website changed.
 
@@ -74,3 +74,10 @@ Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. DOI: 
 Ahmadi, Sina, et al. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: The Case of Southern Kurdish and Laki.” Fieldwork description of the seven Harsini narratives.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## Source verification addendum (2026-12-20)
+
+The full searchable book text was opened and the table of contents directly confirms Text 1 starts at p.231 (not the earlier provisional p.243), Texts 2–7 start at pp.253, 273, 283, 301, 309 and 329, and the separate fully glossed Text 1 starts at p.343. The same source confirms the chapter-level distinction: Chapter 5 contains the seven transcribed/translated narratives; Chapter 6 contains a morpheme-by-morpheme interlinear gloss of a sample text. The text synopsis table is identified as Table 15 on p.227. This corrects the provisional page entry in the initial draft.
+
+Source: Belelli (2021), searchable PDF table of contents, book lines corresponding to pp. vii–viii; opened source reference: https://www.kurdipedia.org/files/books/2024/607287.PDF. Audio files are stated to be freely available through the Multi-CAST Laki resource page, but no recording has been listened to in this audit.
