@@ -5996,3 +5996,18 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Distinguish `-ā-` (proposed bound Imperfect infix), `=ā` (possible enclitic/postverbal particle in the ambiguous hail example), and `=a` in `dözī-m=a` (Present 3SG clitic copula).
 - Source note 131 contrasts the Laki-Kermānshāhi construction with other Southern Kurdish varieties, where a durative `-(y)ā-` infix or other strategies occur.
 - Audio segment [6:186–188] and native-speaker phonetic review remain pending. Research archive only.
+
+
+## Section 207 — Imperfect in temporal clauses: simultaneity, duration and anteriority
+
+- File: `laki/research-drafts/Course2_Harsini_Imperfect_Temporal_Clauses_Examples_438_443_Section_207_v0_1.md`
+- Commit: `b70d839f596208fb2bcf167c7c119a1cef8a7ce6`
+- Source: Belelli (2021), §3.13.7.2, pp.170–172; §3.14.2.3, pp.202–205.
+- Temporal clauses use `ki`, `tā`, `iska`, `baʕd (a ya) ki`, `vaxtī (ki)`, `zamānī (ki)`; some are paratactic.
+- Example (432) `šöw ki ma-xaf-e xāw=a mö-ün-ī`: habitual simultaneity with Present Indicative, not Imperfect.
+- Examples (438)–(439) with `vaxtī`: Present Indicative and Perfect morphology in temporal contexts; English past translation alone does not determine the Harsini tense.
+- Example (440) `zamān=ī mi dözī-m=a ... ma-wāry-ā-ø`: temporal clause ‘when I stole this camel of yours, it was hailing hailstones’ [6:186–188]. The hail verb is glossed `IND-rain.PST-IMPF?-3SG`; uncertainty about /ā/ remains explicit.
+- Example (443) `... ava xaft=ü`: Pluperfect in a paratactic temporal clause because sleeping precedes the main event's reference point.
+- Distinguish simultaneity (Imperfect in 440), habitual simultaneity (Present Indicative in 432/438), and anteriority (Pluperfect in 443).
+- Imperfect generally expresses prolonged, continuous or habitual past events; this does not entail that every Imperfect token is repetitive. The hail example's /ā/ may be an infix, particle or stem material.
+- Corpus locators are copied from Belelli; audio and native-speaker verification remain pending. Research archive only.
