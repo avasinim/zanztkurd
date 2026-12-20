@@ -1838,3 +1838,68 @@ The source documents:
 5. These are Harsini examples. They do not establish a uniform Laki-wide clause-linking standard.
 
 **Disposition:** clause-level coordination in Harsini has been audited against §3.14.1 and examples (411)–(416). This research section is not an approved learner lesson or a Laki-wide standard.
+
+
+## 33. Harsini subordination and complement clauses — source audit
+
+**Primary source:** Sara Belelli (2021), §3.14.2 and §3.14.2.1, pp.197–199, examples (417)–(422).
+
+### 33.1. General structure of subordination
+
+- Subordinating link-words include simple conjunctions and complex conjunctional phrases. They signal that a dependent clause is syntactically related to a main clause.
+- The generalized complementizer `ki` is the most frequent subordinator. Its attested variants include `ka`, `gi`, and `ga`.
+- `ki` introduces subject and object complement clauses, relative clauses, and adverbial clauses with temporal, causal, or consecutive meanings. It also combines with conjunctions, pronouns, adverbs, and prepositions to form complex subordinating expressions.
+- A subordinator may be omitted. In such cases, clauses are juxtaposed (parataxis), and the subordinate relationship must be inferred from context.
+- Verb-form choice is semantically motivated: the Subjunctive is associated with eventuality, contingency, or uncertainty; the Indicative with factuality; and the Imperfect with irreality. Belelli does not describe this as a rigid agreement rule.
+
+### 33.2. Subject and object complement clauses
+
+Complement clauses can function as subject or object. They may be introduced by `ki` (or a variant), or occur in parataxis with the complementizer omitted.
+
+- After predicates of saying, observing, verifying, believing, and feeling, the dependent verb is normally Indicative.
+- The Subjunctive is preferred after a main predicate expressing doubt, necessity, hope, decision, or habit.
+- Impersonal expressions of supposition, necessity, decision, and judgement normally take the Subjunctive. The Indicative remains possible when the event is viewed as already accomplished or its certainty is emphasized.
+- In completive clauses after modal expressions, the Subjunctive is normally required.
+- With counterfactual meaning, the dependent verb is generally Imperfective.
+- `ki` can introduce direct speech after a verb of saying or thinking; the introductory predicate may be implicit.
+
+**Four-part example analysis — complementizer optionality (417):**
+1. **Source form:** `ma-zān-im (ki) kwil=yān kār=a ma-ka-n`.
+2. **Morphological segmentation:** `ma-zān-im` (IND-know.PRS-1SG) + `(ki)` (COMPL, optional) + `kwil=yān` (all=BP.3PL) + `kār=a` (work=IND) + `ma-ka-n` (IND-do.PRS-3PL).
+3. **Word-by-word meaning:** I know + (that) + all of them + work + they do.
+4. **Linguistic analysis:** the complement clause is the object of ‘know’. The complementizer `ki` is explicitly optional in the source example; the dependent verb is Indicative because the main predicate expresses knowledge. Source translation: ‘I know that they all work’. The source attributes this example to Fattah (2000:701).
+
+**Four-part example analysis — reported statement (418):**
+1. **Source form:** `mardim m-uš-in (ki) Hasan čwār māɫ dir-ī`.
+2. **Morphological segmentation:** `mardim` (people) + `m-uš-in` (IND-say.PRS-3PL) + `(ki)` (COMPL, optional) + `Hasan` (Hasan) + `čwār` (four) + `māɫ` (house) + `dir-ī` (have.PRS-3SG).
+3. **Word-by-word meaning:** people + they say + (that) + Hasan + four + houses + has.
+4. **Linguistic analysis:** the clause ‘Hasan has four houses’ is the object complement of the reporting predicate ‘say’. Its verb is Indicative, as expected after a predicate of statement. Source translation: ‘People say that Hassan has four houses’. The source attributes this example to Fattah (2000:701).
+
+**Four-part example analysis — complement after a verb of hearing (419):**
+1. **Source form:** `šinaft-im=a e dīv-al=a šīša_ʕomr dir-ītin`.
+2. **Morphological segmentation:** `šinaft-im=a` (hear.PST-1SG=DRCT) + `e dīv-al=a` (PROX demon-PL=DEM) + `šīša_ʕomr` (bottle.of.life) + `dir-ītin` (have.PRS-3PL).
+3. **Word-by-word meaning:** I heard + from these demons + bottles of life + you have.
+4. **Linguistic analysis:** the content heard is expressed as a complement clause without an overt `ki`; the relation is recoverable from the predicate ‘hear’ and context. The dependent predicate is Indicative. Source translation: ‘I’ve heard from these demons that you have bottles of life’ [2:58].
+
+**Four-part example analysis — Subjunctive after necessity (421):**
+1. **Source form:** `dī haq n-er-ī b-us-ī era`.
+2. **Morphological segmentation:** `dī` (then/anymore) + `haq` (right) + `n-er-ī` (NEG-have.PRS-3SG) + `b-us-ī` (SBJV-stay.PRS-2SG) + `era` (here).
+3. **Word-by-word meaning:** then + right + you do not have + to stay + here.
+4. **Linguistic analysis:** the Subjunctive dependent predicate expresses the action governed by a necessity/permission judgement (‘have the right’). Source translation: ‘You don’t have the right to stay here anymore’ [1:109].
+
+### 33.3. Direct speech and counterfactual complements
+
+- A complement clause can represent direct speech after a predicate implying ‘say’ or ‘think’; the reporting predicate can be omitted when understood.
+- The source's example (422) contains an introductory expression involving a man being put under a whip, followed by `ki` and a quoted question. The interrogative clause is direct speech, not an ordinary declarative content clause.
+- Counterfactual complements generally use the Imperfective according to the source's description; do not mechanically extend this statement to every subordinate construction.
+
+### 33.4. Publication limits and disposition
+
+1. Preserve all four source forms `ki/ka/gi/ga`; do not assume their distribution is interchangeable in every environment.
+2. Keep optional complementizer omission distinct from absence of subordination: parataxis can still express a complement relation.
+3. Do not present Indicative/Subjunctive selection as rigid tense agreement. The source explicitly describes semantic conditioning.
+4. Distinguish complement clauses from direct speech introduced by `ki`.
+5. Attribute examples (417) and (418) to Fattah (2000:701), as Belelli does; examples from the Harsini corpus retain their text identifiers.
+6. This is a Harsini source audit, not a Laki-wide learner standard. Cross-variety comparison and speaker review remain required.
+
+**Disposition:** the general account of subordination and the complement-clause subsection have been audited against Belelli (2021), §3.14.2–§3.14.2.1, pp.197–199. Relative, adverbial, and conditional clauses remain separate audit units; this section is not an approved learner lesson.
