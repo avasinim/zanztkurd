@@ -1600,3 +1600,115 @@ At the end of §3.14.1, Belelli notes that after a pause, clauses and sentences 
 7. These are Harsini data. They require cross-variety comparison and speaker review before any Laki-wide learner standard is proposed.
 
 **Disposition:** the Harsini discourse-particle system and additive clitic have been audited at source level. This research section is not an approved learner lesson or a Laki-wide standard.
+
+## 30. Harsini adpositions — source audit
+
+**Primary source:** Belelli (2021), §3.11, printed pp.131–142. The source distinguishes primary prepositions, secondary prepositions, and circumpositions. These descriptions concern Harsini and must not be generalized to all Laki varieties without comparative evidence.
+
+### 30.1. General structure
+
+- Harsini has a rich and diversified adposition class: primary prepositions, secondary prepositions, and a small number of circumpositions.
+- Prepositions may be simple or complex. Complex forms can combine nouns, adjectives, or adverbs with a primary preposition or the ezāfe particle.
+- Many primary prepositions are polysemous and can introduce different semantic roles; interpretation depends on the construction and context.
+- Belelli notes that the presence or absence of particular prepositions shared with Laki is relevant to the geolinguistic characterization of the Laki-Kermānshāhi group (following Fattah 2000:583). This comparative observation is not a license to treat each Harsini form as universal Laki.
+
+### 30.2. Primary prepositions
+
+The principal attested forms and their source-qualified meanings are:
+
+| Form | Main function(s) in the source | Evidence / qualification |
+|---|---|---|
+| `va` | from, to, at, in, with, by, made of | Most frequent and polysemous; spatial position, source, direction, goal, recipient, manner, means, instrument, material. |
+| `až` | from | Occasional alternative to `va`, mainly source/origin; initial consonant may be dropped in pronunciation. |
+| `ařā` | to, for | Goal, recipient, benefactive. |
+| `čü` | as, like | Only one attestation; interpretation is described as dubious. |
+| `bī` | without | Context of its sole example is unclear. |
+| `az` | from | Single occurrence instead of `až`; treated as an occasional variant, possibly influenced by Persian. |
+| `bi` | to, by | Occasional alternative to `va` for goal/recipient/addressee; likely entered under Persian influence. |
+| `bā` | with | Probably a Persian borrowing; occurs instead of the more common `vagard` for accompaniment. |
+| `dar` | in | Probably a Persian borrowing; attested once. |
+
+**The cliticized directional form `=a`:**
+- The preposition `va` is often cliticized to a preceding element and realized as `=a`.
+- Belelli glosses this clitic as `=DRCT` (directional), following earlier descriptions, even though its functions can include source/origin and, more rarely, location.
+- It normally attaches to the verb preceding a complement, but may also attach to non-verbal elements. It usually introduces a goal, but can also mark source/origin or a resultant state.
+- A possible variant is `=ar` (or `=r` after vowels). The source warns that a formally identical element can also function as a verbal particle with a distinct meaning; the two must not be conflated.
+- With bound pronouns, `va` and `=a` can show an intervening nasal /n/ in the examples discussed by Belelli. The preposition `ařā` combines with bound pronouns according to their phonological form; before 3PL `=yān`, the result is `ařyān`, not *`ařāyān`.
+
+**Four-part example analysis — `va` expressing location:**
+1. **Source form:** `va tārīkī ma-nīš-e` [Text 6:80].
+2. **Morphological segmentation:** `va` (PREP: in) + `tārīkī` (darkness) + `ma-nīš-e` (IND-sit.PRS-3SG).
+3. **Word-by-word meaning:** in + darkness + IND-sit-3SG.
+4. **Linguistic analysis:** the preposition `va` introduces a locative complement. Its meaning here is ‘in’, but the same form has source, goal, instrument, and material uses elsewhere. Source translation: ‘In the darkness, she sits’.
+
+**Four-part example analysis — `ařā` expressing benefactive:**
+1. **Source form:** `sür-ī=a ma-k-e ařā kwiř-a` [Text 1:94].
+2. **Morphological segmentation:** `sür-ī=a` (marriage-INDF1=IND) + `ma-k-e` (IND-do.PRS-3SG) + `ařā` (for) + `kwiř-a` (boy-DEF).
+3. **Word-by-word meaning:** a wedding + does/prepares + for + the boy.
+4. **Linguistic analysis:** `ařā` introduces the beneficiary/recipient of the event. Source translation: ‘She prepares a wedding for the boy’.
+
+### 30.3. Secondary prepositions
+
+Secondary prepositions include nouns, adjectives, adverbs, and other locative expressions that have grammaticalized as prepositions; borrowed forms also occur. They can combine with primary prepositions to create complex prepositions.
+
+**Temporal constructions** include:
+- `var až` ‘before’ [1:61].
+- `qabl=a` ‘before’ [2:87].
+- `baʕd=a` ‘after’ [2:80].
+
+**Spatial and other complex constructions** include:
+- `va/=a bān` ‘on, over’.
+- `va/=a bin` ‘under, at the bottom of’; context can extend to goal/recipient or source/origin.
+- `va/=a diɫ` ‘in, inside, into’.
+- `va/=a dombāɫ` ‘after, in search of’.
+- `va/=a döwr` ‘around’.
+- `va/=a lā`, `ařā lā`, `vere lā` ‘beside, near, at, in the presence of’.
+- `va/=a mil` ‘on, at’.
+- `va/=a nām`, `ařā nām` ‘in, inside, into, among’.
+- `va/=a nwā` ‘before, in front of’.
+- `va/=a ʕonwān` ‘as, acting as’.
+- `va/=a pey` ‘after’; only one attestation in the cited context.
+- `va/=a pišt` ‘behind’.
+- `va/=a sar` ‘on, over, for, to’.
+- `va/=a šān` ‘next to’.
+- `va/=a šun` ‘after, in search of’.
+- `va/=a tah` ‘in/to/from the bottom of, under’; the only example may include ezāfe.
+- `va/=a tu` ‘in, inside, into’.
+- `va/=a var` ‘on, in front of, before’.
+- `va/=a žīr` ‘under’.
+- `ařā xātir` ‘because of, for the sake of’.
+
+A further set of lexicalized or partly opaque forms includes:
+- `vagard, agard, ard` ‘with’.
+- `varin, arin` ‘from, to, with, for, after’; the form with final /n/ is reported only with bound pronouns and can mark source, goal/recipient, or means/instrument.
+- `vere` ‘towards, to’; in the available data it occurs with `lā` or interrogative `ku/kura`.
+- `jür` and `mes(ɫ)e` ‘like, as’; described as probably occasional Persian loans.
+
+The source notes that when both `va/=a` and `ařā` (or `vere`) are available in certain spatial constructions, `ařā` or `vere` generally emphasizes movement. In some cases, the preposition introducing the adverbial element can be omitted.
+
+### 30.4. Circumpositions
+
+- A circumposition consists of a preposition (simple or complex) as its first element and a clitic postposed element attached to the end of the modified nominal.
+- The preposition supplies most of the spatial/semantic content; the postposed element can emphasize movement or contribute a figurative sense, following Fattah (2000:637).
+- Attested patterns include `va/=a ... =(a)rā`, `va/=a ... =(i)rā`, `va/=a mil ... =arā`, and `va/=a ... =ā`.
+- In two cited examples, the Southern Kurdish postposition `=ava` may occur instead of Harsini `=ā`; the source treats this as a possible variant, not as a settled equivalence.
+- The source also gives occasional examples where the postposed particle occurs alone, but explicitly says its function in such cases is unclear.
+- The postposed forms `=(i)rā`, `=(a)rā`, and `=ā` are presumably related to verbal particles discussed elsewhere in the book, but the nature of the relationship is opaque.
+
+**Four-part example analysis — circumposition:**
+1. **Source form:** `bi-č-īm=a mašad=irā` [Text 1:116].
+2. **Morphological segmentation:** `bi-č-īm` (SBJV-go.PRS-1PL) + `=a` (DRCT) + `mašad` (Mashhad) + `=irā` (POST).
+3. **Word-by-word meaning:** let-us-go + directional marker + Mashhad + postposed marker.
+4. **Linguistic analysis:** the preposed directional element and the postposed clitic form a circumpositional frame around the place name, marking directed movement. Source translation: ‘Let’s go to Mashhad’.
+
+### 30.5. Publication limits and disposition
+
+1. Preserve the three-way distinction: primary prepositions, secondary prepositions, and circumpositions.
+2. Do not assign a single fixed meaning to polysemous `va`; use the syntactic construction and discourse context.
+3. Keep the distinction between prepositional `=a` (directional clitic) and formally similar verbal particles explicit.
+4. Retain the source's uncertainty labels: single attestation, unclear context, possible Persian borrowing, tentative variant, and opaque relationship.
+5. Preserve source transcription and allomorphy, including `a(ž)`, `=ar/=r`, `ařāy`, `ařyān`, and the postposed forms.
+6. Do not present Persian-influenced or single-occurrence forms as core, productive Harsini forms without qualification.
+7. These are Harsini-specific data. Cross-variety comparison and speaker review are required before producing a Laki-wide learner standard.
+
+**Disposition:** the Harsini adposition system has been audited at source level. This research section is not an approved learner lesson or a Laki-wide standard.
