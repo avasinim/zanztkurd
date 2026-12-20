@@ -4858,3 +4858,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Harsini-specific evidence only. Full page-image check of (179), audio/transcript alignment, speaker validation, and comparison with other Laki varieties remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `5474deb5f7455c20e62248d30e6efd924b4572c1`.
+
+
+## 126. Course 2: Harsini har — indefinite quantifier versus discourse and emphatic adverbial particle (185)–(192) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Har_Indefinite_Quantifier_vs_Discourse_and_Adverbial_Particle_185_192_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.6, pp.114–115, examples (185)–(192), using the four-field format.
+- Recorded the adjective/quantifier *har* ‘whatever, whichever, any, each, every’; the source's distinction is that a following indefinite suffix normally favours ‘whatever/whichever’, while its absence normally favours ‘each/every’.
+- Audited complex forms *har čī/če* ‘whatever, anything, whichever’, *har ke/kī* ‘whoever’, and *har kām* ‘whichever/whoever/each one/anyone’, preserving the source's animacy and contextual distinctions.
+- Kept the unresolved `{xxx}` in example (191) and the source's spoken-discourse context in (192); no missing text was reconstructed.
+- Cross-referenced the separate discourse-particle value ‘just, only, exactly’ in §3.10, p.129, and emphatic/repetitive adverbial use in §3.9.2, p.127. The source's caution about the repetitive interpretation is retained.
+- Explicitly warns against assigning one meaning to every token of *har*; syntax and discourse context determine whether it is a quantifier, discourse particle, or emphatic adverbial particle.
+- Harsini-specific evidence only. Audio alignment, speaker validation, and cross-dialect comparison remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `6b558a1c2b84f7381abee0635535c801bf7b4e98`.
