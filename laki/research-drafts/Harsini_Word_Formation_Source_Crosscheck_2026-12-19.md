@@ -59,3 +59,31 @@ The V4.9 QA note is **not** a QA sign-off for V4.11. The V4.11 file is the bette
 ## 6. Repository scope
 
 The v4.11 candidate and this audit are preserved under `laki/research-drafts/` only. They are not inserted into `lessons/index.json`, are not learner-visible course lessons, and do not activate or deploy either Laki course.
+
+
+## 7. Follow-up audit — evidence boundary and unresolved segmentation
+
+A second pass checked the candidate against the official book record and the University of Bamberg corpus record.
+
+### 7.1. Corpus availability is not audio validation
+
+The University of Bamberg corpus record describes seven Harsin texts recorded in 2014 and lists both the transcription PDF and an audio archive. This confirms that a primary corpus resource exists. It does **not** mean that the recordings have been listened to or that any individual candidate example has been acoustically verified in this review. Audio-level validation remains pending.
+
+Corpus record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69  
+Corpus DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69
+
+### 7.2. qwitqwitkara: attestation and segmentation must remain separate claims
+
+The form is attested in Text 6 [6:112], where the text gloss gives “Cackle.cackle”. The word-formation discussion and the narrative use support treating it as a character name/nickname in that story. However, the candidate currently presents the segmentation qwitqwit + -kar + -a in more than one place.
+
+Until the exact Chapter 4 passage and lexical entry are checked line by line, record the claims separately:
+- **Attestation in Text 6:** verified.
+- **Narrative use as a character name/nickname:** supported by the text context.
+- **Segmentation qwitqwit + -kar + -a:** provisional; do not teach as a settled morphological analysis yet.
+- **General productivity of this formation:** not established by this single form.
+
+### 7.3. Release-gate update
+
+The chapter map is verified, but a contents-page check is not an example-level audit. The complete candidate remains a research draft. No lesson-catalog entry, learner-progress record, or deployment change is authorized by this audit.
+
+The next source-review pass must work directly from the printed Chapter 4 pages and record each example in the project's four fields: source form; morphological segmentation; word-by-word gloss; linguistic analysis. Where the source itself marks uncertainty, preserve it rather than silently normalizing it.
