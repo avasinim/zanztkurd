@@ -4604,3 +4604,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `88cd5a3276772bf4aa1c9be606749e343034069f`.
 
+
+
+## 108. Course 2: Harsini ařā ča — purpose/reason interrogative (169) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Arā_Ča_Purpose_Reason_Interrogative_169_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, p.111, example (169): `ařā ča bi-č-īmin?`.
+- Added a four-field analysis preserving the source gloss `for what SBJV-go.PRS-1PL` and translation ‘Why shall we go?’.
+- Recorded the source's stated range for `ařā ča`: ‘what for?’ and ‘why?’. Did not impose an unsupported categorical split between causal reason and intended purpose on the basis of a single token.
+- Contrasted `ařā ča` with spatial interrogatives `ařā ku/kura`, `va ku`, and `vere ku/kura`; the interrogative `ča` makes this a purpose/reason question, not a location question.
+- Preserved source spelling, gloss labels and the SBJV/1PL analysis; no additional examples were invented.
+- Harsini-specific teacher-preparation research only. Audio alignment and speaker validation remain pending; Course 2 lesson numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `6458da403243251047a1becd0fb9f1a686687bbd`.
+
