@@ -1,7 +1,7 @@
 # Course 2 — Harsini complement clauses (§3.14.2.1), examples (417)–(422)
 
 **Status:** teacher-preparation source audit; not learner-facing approved lesson text.  
-**Primary source:** Sara Belelli (2022), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.14.2.1, printed pp.197–199.  
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.14.2.1, printed pp.197–199.  
 **Variety boundary:** Harsini evidence only.
 
 ## 1. Definition and clause-linking strategy
