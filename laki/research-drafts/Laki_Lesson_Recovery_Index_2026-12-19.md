@@ -5412,3 +5412,20 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Sources include Belelli (2021, 2024), Borjian (2017), Haig & Öpengin (2014), Glottolog, and Belelli's historical-comparative conference abstract.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Audit file commit: 6c75eb7684fe1b55d4df0e3586a88b737f5e2884.
+
+
+## 164. Course 2: course-wide protocol for variety naming and comparative grammatical analysis (2026-12-20)
+
+**New protocol:** laki/research-drafts/Course2_Laki_Coursewide_Variety_Naming_and_Comparative_Analysis_Protocol_v0_1.md.
+
+- Established the governing rule that a grammatical claim must not have a broader geographic or linguistic scope than the evidence supporting it.
+- Defined required lesson metadata: target variety, locality, source, data type/provenance, transcription system, analysis status, claim scope, and pending verification.
+- Standardized the four-field example analysis: source form, morphological segmentation, word-by-word gloss, and linguistic analysis; source and editorial analysis must remain distinguishable.
+- Set comparison criteria: same grammatical function, comparable discourse/data type, separate treatment of morphology, syntax, semantics, pragmatics, tense, aspect, mood, person, number, polarity, and clitic placement.
+- Prohibited inferring genealogy, subgrouping, or grammatical identity from surface resemblance, a single morpheme, geography, translation equivalence, or labels alone.
+- Added controlled naming conditions for Laki, Harsini Laki, Kākāvandi Laki, Southern Kurdish, Kermanshahi proper, Feyli, Ilami, and Laki-Kermanshahi.
+- Added scope-aware wording templates and a lesson quality-control checklist, including the requirement to preserve Avasin lesson closing text.
+- Applied the protocol to the current Harsini work: no Laki-wide generalization without wider evidence; keep Fattah citations attributed through Belelli until original pages are checked; retain unresolved source mismatches.
+- This is an editorial protocol, not a learner-facing lesson or a declaration that Course 2 is complete.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Protocol file commit: 4dc6fc9c79dfafe3ebd2726a98cfef9a99bce9bb.
