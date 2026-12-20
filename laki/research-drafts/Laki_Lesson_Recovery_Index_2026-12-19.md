@@ -6565,3 +6565,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Functions: normally expresses ‘being’; 3SG Present clitic copula also participates in Present Perfect formation. Distinguish copular and auxiliary environments by construction.
 - Four-part source-form/segmentation/gloss/analysis notes are supplied for examples (356)–(360); translation of (357) is flagged for editorial referent checking rather than silently corrected.
 - Evidence limits: Harsini-specific; searchable source text checked, but visual glyph-by-glyph table audit and independent audio review remain pending. Initial-/a/ variation is explicitly under-investigated. Research draft only; not learner-facing publication text.
+
+
+## Section 267 — Harsini Past clitic copula and negative Present copula (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Past_Clitic_Copula_Negative_Present_Copula_Section_267_v0_1.md`
+- Commit: 2017cc9ac32bc4267db683523e4999f8bb1fcb9b
+- Focus: Belelli (2021), §3.13.11.1, printed pp.180–181: six-person Past clitic copula paradigm and six-person negative Present copula paradigm.
+- Distribution: Past clitic copula forms the Pluperfect but is not attested as the main predicate of past copular clauses in the available Harsini material; affirmative and negative past copular clauses instead use the full Preterite of `bīn` ‘be, become’.
+- Distinguishes the negative independent Present copula from verbal negative prefixes `ni-` and `na-`; preserves parenthesized variants.
+- Evidence limits: Harsini-specific; searchable source text checked, but visual glyph-by-glyph inspection and independent audio review remain pending. Research draft only.
