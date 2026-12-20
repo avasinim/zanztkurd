@@ -5476,3 +5476,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Kept Harsini (Belelli) separate from Kakavandi Laki (Mirdehghan & Moradkhani). The Kakavandi article's abstract and metadata were checked, but its full paradigms and examples remain uninspected; no Kakavandi forms were invented or copied from Harsini.
 - PDF page-image review and full Kakavandi article inspection remain pending. This is a source audit, not a learner-facing lesson; no learner catalog, `lessons/index.json`, production data, or deployment changed.
 - Audit file commit: 191b0b66161bff7252f257ee730d50e0da546a6a.
+
+
+## 168. Course 2: Harsini reflexive and reciprocal forms (§3.3.3), examples (121)–(129), Belelli (2021), pp.100–103 (2026-12-20)
+
+**New four-field audit:** laki/research-drafts/Course2_Harsini_Reflexive_Reciprocal_Forms_Section_3_3_3_Examples_121_129_Four_Field_Audit_v0_1.md.
+
+- Transcribed the reflexive series wiž=im, wiž=mān; wiž=it, wiž=tān; wiž(=ī), wiž=yān.
+- Audited examples (121)–(127), distinguishing adpositional complement, possessive/annexation, coreferential use, emphatic reflexive subject, and topic-oriented reference.
+- Kept examples (125) and (127) explicitly attributed to Fattah (2000), not misrepresented as Belelli corpus tokens.
+- Audited reciprocal examples (128)–(129): yak ‘one’ has reciprocal interpretation in these corpus contexts; preserved the source's glosses, uncertain morphology and literal/idiomatic distinction.
+- Kept Fattah's reported yaktir(ik)ī separate: its reciprocal use is not attested in Belelli's Harsini corpus; the single yaktirī [7:54] is interpreted as indefinite ‘another one’, not reciprocal.
+- Page-image/audio verification and direct inspection of Fattah pp.291–292 remain pending. This is a research audit, not learner-facing; no learner catalog, lessons/index.json, production data, or deployment changed.
+- Audit file commit: 4a7b01bd7e9338179f4f94bbf8b2149f003fc313.
