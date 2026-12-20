@@ -118,7 +118,7 @@ The source also gives `qwitqwitkara` in Text 6 [6:84], [6:89], [6:93], [6:105], 
 
 ### 8.4. Release status
 
-This comparison identifies concrete corrections but does not approve the whole V4.11 lesson. The derivation suffix inventory, all compounding examples on pp. 220–225, Sorani glosses, and assessment alignment still require a complete line-by-line review. Keep the candidate in research drafts; do not add it to the learner catalog yet.
+This comparison identifies concrete corrections but does not approve the whole V4.11 lesson. The derivation suffix inventory, reduplication patterns, and all 40 determinative-compound examples now have text-level comparison records. Remaining work is visual page-image review, audio validation, final Sorani gloss/editorial review, and assessment alignment. Keep the candidate in research drafts; do not add it to the learner catalog yet.
 
 
 ## 9. Correction to the previous preliminary classification (supersedes items 8.2.1, 8.2.2 and 8.2.7)
@@ -168,11 +168,11 @@ V4.11 §2 was compared with the searchable text of Chapter 4 §4.1. The source s
 
 - The `-ī` entry now includes the source's additional examples `xu(b) → xubī` (‘benefit’), `kwilfat → kwilfatī` (‘housekeeping’), and `döwɫaman → döwɫamanī` (‘richness’), alongside abstract/concrete nouns, activity nouns, and relational adjectives.
 - The diminutive/hypocoristic inventory now includes `pā → pāča` (‘valley’), while retaining the source's warning that many forms are lexicalized and have little transparent diminutive meaning.
-- The `-a) entry now explicitly states that it attaches to verbal stems to form action nouns and may follow complex lexemes with verbal-origin elements to form concrete descriptive nouns.
+- The `-a` entry now explicitly states that it attaches to verbal stems to form action nouns and may follow complex lexemes with verbal-origin elements to form concrete descriptive nouns.
 - The `xan- → xana` example is explicitly identified as the present stem ‘to laugh’ → ‘laughter, smile’, not confused with `xana) ‘henna’ in the separate compounding example.
 - The `-gar/-čī` family is described as often unproductive or lexicalized borrowings, consistent with the source's qualification.
 
-The remaining affix inventory preserves the source's examples and productivity qualifications: `-ī(n)`, `-in`, `-aɫa/-üla/-ik/-ka/-ak/-ča/-čik/-čka/-jik`, `-(a)vān` (cited by Fattah 2000), `-(i)ssān`, `-dā(n)`, `-man`, `-sān`, `-wāna/-wānik`, `-ar/-ān`, `-kar/-dar/-xwar/-gīrān/-banān`, `-ānī`, `-(y)atī`, `-āna`, `-akī), and prefixes `hām-`, `ham-`, `nā-`, `lā-`, `bī-`, `bā-`.
+The remaining affix inventory preserves the source's examples and productivity qualifications: `-ī(n)`, `-in`, `-aɫa/-üla/-ik/-ka/-ak/-ča/-čik/-čka/-jik`, `-(a)vān` (cited by Fattah 2000), `-(i)ssān`, `-dā(n)`, `-man`, `-sān`, `-wāna/-wānik`, `-ar/-ān`, `-kar/-dar/-xwar/-gīrān/-banān`, `-ānī`, `-(y)atī`, `-āna`, `-akī`, and prefixes `hām-`, `ham-`, `nā-`, `lā-`, `bī-`, `bā-`.
 
 **Audit boundary:** This is a text-level comparison against the searchable published monograph, not a visual page-image glyph audit, audio validation, or final Sorani editorial approval. The source's provisional transcription policy remains in force.
 
@@ -183,6 +183,6 @@ The remaining affix inventory preserves the source's examples and productivity q
 
 The companion audit register now contains a 40-row, four-column analysis for every example in §4.3.2 (pp. 222–225): (1) exact source form, (2) morphology/segmentation supported by the source, (3) word-by-word gloss, and (4) linguistic analysis. The register explicitly marks cases where segmentation is the author's analysis, where a form is cited as a whole lexeme, and where the source's printed compound form differs from the juxtaposed citation forms (e.g. `kaɫašer`, `řīčarmī`). It preserves optional parentheses in `(māɫ)hāɫunīšāndara) and distinguishes the compound linker `-a-` from directional clitic `=a`.
 
-This completes the **text-based four-part comparison register** for all 40 dependent and descriptive determinative-compound examples. It does not complete the visual page-image audit, audio validation, or final Sorani editorial review. The register is a research appendix, not learner-facing approval.
+This completes the **text-based four-part comparison register** for all 40 dependent and descriptive determinative-compound examples. The text-level review is complete for this 40-example set; it does not complete the visual page-image audit, audio validation, or final Sorani editorial review. The register is a research appendix, not learner-facing approval.
 
 **Source:** Belelli (2021), §4.3.2, pp. 222–225. Searchable text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
