@@ -6366,3 +6366,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: d0fce6da400c2130baca8da038e1751c7462bdb6
 - Focus: Belelli (2021), §3.13–§3.13.1, printed pp.144–149; two-stem system, predictable stem correspondences, irregular/suppletive pairs, prefix-induced morphophonological changes, and evidential limitations.
 - Caveat: starred forms are reconstructed/provisional or unattested in the primary corpus; do not teach them as directly attested forms.
+
+
+## Section 246 — Harsini predictable verb-stem correspondences (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Predictable_Verb_Stem_Alternations_Section_246_v0_1.md`
+- Commit: de18a926ede0f1daafe6f4348c266041292c1d06
+- Focus: Belelli (2021), §3.13.1.1, printed pp.145–149; four conditional correspondences: PST -ī/-y → PRS without final segment; PST -yā → PRS without -yā (with weak /i/ deletion); PST -d/-t → PRS without final consonant; PST -is(t)/-s(t) → PRS without the ending.
+- Includes source-form / segmentation / word-by-word meaning / linguistic analysis tables; separates corpus examples from starred reconstructions and records irregular/exceptional forms.
+- Caveats: rules are tendencies, not a universal derivation algorithm; prefix-induced morphophonology can obscure stems; several Past forms are provisional or unattested; Harsini-only evidence; no independent audio review.
