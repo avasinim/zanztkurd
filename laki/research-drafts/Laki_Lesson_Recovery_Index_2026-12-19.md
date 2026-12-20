@@ -3429,3 +3429,59 @@ The file `Harsini_Word_Formation_Learner_Draft_v0_1.md` includes:
 This crosswalk is an archival curriculum note only. It does not create, renumber, approve or publish a learner lesson. The current Harsini word-formation draft remains under editorial/source review and must not be used to claim that the complete Course 2 word-formation sequence is finished.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 65. Course 2 conversion topic: evidence boundary and source-based teaching scaffold (2026-12-20)
+
+**Primary-source check:** Belelli (2021), Chapter 4, pp. 213–226, is organized into §4.1 Derivation, §4.2 Reduplication and §4.3 Compounding. Its table of contents does not identify a separate conversion / zero-derivation section. Therefore, the presence of “conversion” in an older course-sequence snapshot is not evidence that the published Harsini grammar establishes a productive conversion process.
+
+### 65.1. A relevant but narrower Harsini observation
+
+In the discussion of adverbs of time (§3.9.2, printed p. 127), Belelli states that a few adjectives can function as adverbs of time, with examples:
+
+- `zü` ‘early’
+- `dīr` ‘late’
+
+This directly supports the statement that these forms have an adverbial use in the described Harsini data. It does **not**, by itself, establish:
+- a new lexeme formed by zero derivation;
+- a productive adjective-to-adverb conversion rule;
+- a change in inflectional paradigm;
+- a general rule applying to all adjectives or all Laki varieties.
+
+The lesson must distinguish **contextual/function-based adverbial use** from **lexical conversion (zero derivation)**. A syntactic function shift is not automatically proof of a separate derived lexeme.
+
+### 65.2. Evidence classification
+
+| Claim | Evidence currently available | Safe status |
+|---|---|---|
+| A few adjectives function as time adverbs in Harsini | Belelli §3.9.2, p. 127; `zü`, `dīr` | Attested functional use |
+| Harsini has a productive adjective → adverb zero-derivation rule | No paradigm or productivity evidence located in the cited passage | Unsupported |
+| Chapter 4 treats conversion as a separate word-formation process | Chapter 4 contents list derivation, reduplication and compounding only | Not supported by this source |
+| Conversion is a dedicated item in one archived Course 2 sequence | Closeout snapshot lists it among Lessons 35–40 | Historical curriculum record only; original lesson text must be recovered |
+
+### 65.3. Teacher-preparation outline (not a learner lesson)
+
+1. Define conversion / zero derivation as a proposed lexical word-formation analysis in which a form acquires a different word class without an overt derivational affix.
+2. Contrast that analysis with a word retaining its lexical category but serving an adverbial function in a particular construction.
+3. Present `zü` ‘early’ and `dīr` ‘late’ only as Harsini examples of adjectives functioning as time adverbs, exactly within Belelli's stated scope.
+4. Do not label these two examples as proven zero-derived adverbs unless additional lexical, distributional or paradigm evidence is found.
+5. Seek independent examples in the Harsini corpus and lexicon, checking the same form in adjective and alleged converted use, syntactic distribution, meaning, and any inflectional differences.
+6. Keep conversion separate from suffixation, compounding and clitic attachment; no zero morpheme should be inserted into a source form without an explicit analytical argument.
+
+### 65.4. Required evidence before learner publication
+
+- [ ] Recover the original archived Course 2 conversion lesson and its exact examples.
+- [ ] Locate each alleged conversion example in Belelli's grammar, lexicon, or corpus text, with printed page and text/audio locator.
+- [ ] Compare the alleged base and output for word class, syntax, meaning and inflection.
+- [ ] Obtain Harsini speaker/editor review.
+- [ ] Decide whether the final lesson should teach (a) adverbial function of adjectives, (b) lexical conversion, or (c) both as clearly distinguished phenomena.
+- [ ] Resolve the historical Course 2 lesson numbering before assigning a final number.
+
+### 65.5. Publication decision
+
+**Do not publish a rule titled “Conversion in Harsini” on the basis of `zü` and `dīr` alone.** A safe interim lesson title is “Adjectives used adverbially in Harsini” if the course owner chooses to include the directly attested phenomenon. A separate conversion lesson requires additional examples and evidence of lexical category change.
+
+**Sources:** Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. §3.9.2, printed p. 127; Chapter 4 contents and §§4.1–4.3, pp. 213–226. DOI: 10.20378/irb-51703. Official publication record: https://extern.fis.uni-bamberg.de/entities/publication/504e3859-755f-490b-a357-4c64b24719b3. Searchable PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
