@@ -3714,3 +3714,43 @@ The 3SG bound marker is optional. Reflexives normally corefer with the syntactic
 - Resolve the historical Course 2 lesson-number conflict before assigning a final number.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 71. Course 2 demonstrative adjectives and pronouns: Harsini proximal/distal system (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Demonstrative_Adjectives_and_Pronouns_Teacher_Preparation_v0_1.md`.
+
+### 71.1. Demonstrative adjectives (Belelli 2021, §3.4.1, pp. 103–104)
+
+- Proximal forms: `ī/e`; distal form: `a`.
+- Proximal `ī` and `e` seem to alternate freely, with `ī` slightly more frequent.
+- Adjectives are invariable for number and immediately precede the noun/NP.
+- The nominal normally takes demonstrative particle `=a` at the end of the phrase: `ī dit=a`, `a dit=a`, `ī dit-al=a`, `a dit-al=a`.
+- The rule is not exceptionless: the source lists vowel-final proximal phrases without `=a` and notes coordinated/contrastive contexts where the particle is omitted. The cause remains uncertain due to limited data.
+
+### 71.2. Demonstrative pronouns (Belelli 2021, §3.4.2, pp. 105–106)
+
+| | Proximal | Distal |
+|---|---|---|
+| Singular | `ya` | `ava` |
+| Plural | `yāna`, `yānala` | `awāna`, `awānala` |
+
+Pronouns distinguish both distance and number. `yānala` and `awānala` include plural suffix `-al`.
+
+### 71.3. Overlap with personal pronouns
+
+- Distal plural `awāna` is formally identical to the 3PL independent personal pronoun.
+- 3SG `öw` may alternate with distal singular `ava`.
+- Proximal pronouns `ya/yāna` occasionally replace 3SG/3PL independent personal pronouns.
+- Demonstrative adjectives `ī/e` and `a` can occasionally be used pronominally.
+- Treat this as context-sensitive overlap, not unrestricted interchangeability.
+
+### 71.4. Publication safeguards
+
+- Keep adjectives, pronouns, personal pronouns and demonstrative particle `=a` distinct.
+- Preserve the source's diacritics, clitic boundaries, example numbers and text locators.
+- Verify Tables 10–11 and examples (130)–(145) against page images; review exceptions and corpus audio.
+- Do not generalize Harsini evidence to all Laki varieties.
+- Resolve the historical Course 2 numbering conflict before final lesson numbering.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
