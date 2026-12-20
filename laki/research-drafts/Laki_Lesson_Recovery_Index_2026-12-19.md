@@ -2720,3 +2720,46 @@ The source provides five verbs: nīšt- ‘sit’, kird- ‘do’, dā- (> yā-)
 **Text-level source check: passed** for the five-verb paradigms and the stated formation rules against Belelli (2021), pp.173–176. This does not constitute a page-image audit of every diacritic or an audio/speaker validation. Before learner publication, the tables still require a final visual comparison with the printed pages and pedagogical review in Laki. The data are Harsini-specific and must not be generalized to all Laki varieties.
 
 This audit resolves the source-check flag for the Perfect and Pluperfect tables in the 2026-12-06 checkpoint, but it does not resolve the historical Course 2 numbering conflict for Lessons 35–40, create a learner-facing lesson, or authorize publication.
+
+
+## 44. Cross-course publication gate register (2026-12-20)
+
+**Purpose:** Convert the recovered evidence into explicit release gates. This register prevents a passing repository workflow or an existing course overview page from being mistaken for approval of learner-facing lessons.
+
+### 44.1. Course 1 — introductory Laki orthography and phonology
+
+| Gate | Current evidence | Release status |
+|---|---|---|
+| Course scope and lesson inventory | Nine teacher-facing Harsini pilot drafts identified; Lessons 10–25 not fully source-audited; Lessons 26–34 unrecovered in the current archival snapshot. | **Blocked** |
+| Source text and page images | Lessons 1–7 and 9 have page images checked; Lesson 8 image review is partial because accent glyphs are low-resolution. | **Partial** |
+| Audio and speaker validation | Corpus/audio and speaker-level listening review remains pending for all nine pilot lessons. | **Blocked** |
+| Laki-wide pedagogical wording | The current pilot is Harsini-specific; Laki-wide wording and variety boundaries require review. | **Blocked** |
+| Assessment and editorial approval | Assessment alignment and final editorial approval remain pending. | **Blocked** |
+| Learner catalog integration | No Laki lesson entries have been added to the public learner catalog. | **Not started** |
+
+### 44.2. Course 2 — Laki morphology and grammar
+
+| Gate | Current evidence | Release status |
+|---|---|---|
+| Lesson sequence and numbering | Lessons 20–40 have a checkpoint crosswalk; two historical sequences conflict for Lessons 35–40. Lesson 41 is blocked pending reconciliation. | **Blocked** |
+| Source coverage | Selected topics have detailed source audits, including Perfect/Pluperfect and word formation; the full course sequence is not source-certified. | **Partial** |
+| Paradigm and example verification | Perfect/Pluperfect five-verb tables have text-level checks; remaining flagged tables and examples still need their own checks. | **Partial** |
+| Audio and speaker validation | No complete course-wide listening validation is recorded. | **Blocked** |
+| Laki-wide pedagogical wording | Harsini evidence must not be generalized to all Laki varieties without comparative support. | **Blocked** |
+| Assessment and editorial approval | Full assessment alignment and final editorial approval are not recorded. | **Blocked** |
+| Learner catalog integration | No Laki lesson entries have been added to the public learner catalog. | **Not started** |
+
+### 44.3. Shared release controls
+
+1. Keep the two course overview pages distinct from actual learner-facing lesson publication.
+2. Do not add entries to `lessons/index.json` until the corresponding lesson files exist, their source and editorial checks are complete, and their navigation targets pass validation.
+3. Preserve the four-field example protocol in every learner lesson: source form; morphological segmentation; word-by-word gloss; linguistic analysis.
+4. Keep source transcription, editorial Avasin spelling, and any proposed Laki-wide standard visibly distinct.
+5. Keep the historical Lessons 35–40 conflict unresolved until the dated archival records and appendices are compared; do not silently renumber.
+6. Treat passing CI as technical validation only. It does not certify linguistic accuracy, speaker validation, pedagogy, assessment, or editorial approval.
+
+### 44.4. Current decision
+
+**Neither course is approved for learner-facing publication yet.** Course 1 has a bounded nine-lesson Harsini pilot with incomplete audio and editorial gates. Course 2 has a recovered archival sequence and several topic-level source audits, but unresolved numbering and incomplete course-wide validation. The safe next action is to continue source recovery and validation, not to expose incomplete lesson records in the production catalog.
+
+This register is an internal release-control record only. It does not change public pages, learner progress, `lessons/index.json`, production data, or deployment state.
