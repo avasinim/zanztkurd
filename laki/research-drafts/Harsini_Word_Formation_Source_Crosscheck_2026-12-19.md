@@ -130,3 +130,20 @@ The direct check of the full Chapter 4 text on printed pp. 218–225 shows that 
 3. **The earlier assertion that these kinship forms were part of reduplication, and that `yaka yak` should be removed from Chapter 4 reduplication, is withdrawn.** This correction supersedes the corresponding preliminary recommendations in §8.2.
 
 Evidence: Belelli 2021, §4.2, pp. 218–220; §4.3.2, pp. 222–225, especially pp. 224–225. Searchable source text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon. Official publication record and DOI: https://unora.unior.it/handle/11574/204065 (10.20378/irb-51703).
+
+
+## 9. Copulative compounds — source-text audit (pp. 220–222)
+
+The searchable text of the published monograph was compared directly with every example currently presented in V4.11 §4.1. The source passage (printed pp. 220–222) confirms:
+
+- Five noun+noun examples: `damřü`, `žinšü`, `darpeykar`, `šöso`, `daspā`; the source itself marks the interpretation of `daspā` as doubtful with `(?)`.
+- Two adjective+adjective examples: `taktanyā` (‘all alone’) and `kamkwitī` (‘in part, partially’).
+- Two examples linked by the conjoining vocalic element, usually clitic conjunction `=ö`: `fitöfāmīl` and `qāčöqwil`.
+- The source explicitly records `damřü` ~ `damöřü` as freely alternating variants without significant difference in meaning. The V4.11 analysis now describes this as an optional conjoining element, rather than a separate lexical item.
+- The prepositional-origin element `bar` occurs in `(gwiɫ) baraftāw` ‘sunflower’. The source footnote states that the usual Harsini word for ‘sun’ is `xwar`, while `āftāw/aftāw` forms are attested in other Southern Kurdish varieties of the region (footnote 138). V4.11 now preserves this dialectal note and the parenthesized status of `gwiɫ`.
+
+The source says no verbal-origin elements (participles, infinitives, or verbal stems) are attested in the available copulative-compound material. This is a statement about the available data, not a universal prohibition.
+
+**Audit boundary:** This is a direct comparison against the searchable published text, not yet a glyph-by-glyph visual page-image check or an audio validation. The source itself describes its transcription as provisional; source forms must remain distinct from any proposed Avasin learner spelling.
+
+**Source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.3.1, pp. 220–222, especially p. 222 footnote 138. Searchable text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
