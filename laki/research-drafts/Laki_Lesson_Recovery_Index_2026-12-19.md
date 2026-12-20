@@ -4512,3 +4512,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - This remains a teacher-preparation research note; audio alignment and speaker review are still pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 
+
+
+## 102. Course 2: Harsini circumpositions — four-field audit of examples (287)–(293) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Circumpositions_Four_Field_Examples_287_293_v0_1.md`.
+
+- Audited Belelli (2021), §3.11.3, pp.141–142, examples (287)–(293), preserving source forms, morphological segmentation, gloss labels and idiomatic translations.
+- Added four-field analyses for the full circumposition patterns in examples (287)–(291), including the source distinction between `=a` glossed DRCT, `=ā` / `=(i)rā` / `=(a)rā` glossed POST, and the separate `=a` glossed IND in example (291).
+- Kept examples (292) and (293) distinct as cases where the postposed element occurs without an overt first prepositional element and whose function the source says is unclear; did not force them into a productive circumposition paradigm.
+- Recorded the source's cautious statement that circumpositional postposed forms are presumably related to verbal particles, while the relationship remains opaque. Distinguished source glosses `=POST` and `=PART`; did not claim morpheme identity or allomorphy.
+- Harsini-specific teacher-preparation evidence only. Audio alignment and speaker review remain pending; Course 2 lesson numbering is unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `c361365a621efad0fbc5f83b6cd35c2596522745`.
+
