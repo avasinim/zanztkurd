@@ -160,3 +160,20 @@ The searchable text of the monograph was compared with V4.11 §3. The current dr
 **Audit boundary:** This is a comparison with the searchable printed text, not a visual page-image glyph audit or audio validation. The source transcription remains provisional.
 
 **Source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.2, pp. 218–220; §3.9.1, p. 126. Searchable text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
+
+
+## 11. Derivation — source-text audit (pp. 213–218)
+
+V4.11 §2 was compared with the searchable text of Chapter 4 §4.1. The source supports the broad categories and the listed suffix/prefix families, with the following concrete completion and precision edits now applied to the lesson:
+
+- The `-ī` entry now includes the source's additional examples `xu(b) → xubī` (‘benefit’), `kwilfat → kwilfatī` (‘housekeeping’), and `döwɫaman → döwɫamanī` (‘richness’), alongside abstract/concrete nouns, activity nouns, and relational adjectives.
+- The diminutive/hypocoristic inventory now includes `pā → pāča` (‘valley’), while retaining the source's warning that many forms are lexicalized and have little transparent diminutive meaning.
+- The `-a) entry now explicitly states that it attaches to verbal stems to form action nouns and may follow complex lexemes with verbal-origin elements to form concrete descriptive nouns.
+- The `xan- → xana` example is explicitly identified as the present stem ‘to laugh’ → ‘laughter, smile’, not confused with `xana) ‘henna’ in the separate compounding example.
+- The `-gar/-čī` family is described as often unproductive or lexicalized borrowings, consistent with the source's qualification.
+
+The remaining affix inventory preserves the source's examples and productivity qualifications: `-ī(n)`, `-in`, `-aɫa/-üla/-ik/-ka/-ak/-ča/-čik/-čka/-jik`, `-(a)vān` (cited by Fattah 2000), `-(i)ssān`, `-dā(n)`, `-man`, `-sān`, `-wāna/-wānik`, `-ar/-ān`, `-kar/-dar/-xwar/-gīrān/-banān`, `-ānī`, `-(y)atī`, `-āna`, `-akī), and prefixes `hām-`, `ham-`, `nā-`, `lā-`, `bī-`, `bā-`.
+
+**Audit boundary:** This is a text-level comparison against the searchable published monograph, not a visual page-image glyph audit, audio validation, or final Sorani editorial approval. The source's provisional transcription policy remains in force.
+
+**Source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.1, pp. 213–218. Searchable text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
