@@ -6296,3 +6296,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - (216) `yak-tir-ī` واتای “another one” هەیە و نابێت بە reciprocal تێکەڵ بکرێت؛ footnote 115یش `yaktīrī`ی [7:54] بە indefinite دەزانێت.
 - Transcript و دەقی چاپکراو پشکنراون؛ WAV گوێی لێ نەگیراوە.
 - کۆمیتی فایل: `70e32b875e7699e5d62c8fbff0bd7ddb9dc8d244`.
+
+
+## Section 236 — Harsini -tir and -ī (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Tir_Indefinite_Morpheme_ī_Examples_214_217_Section_236_v0_1.md`
+- Commit: 336b6917fd03e9e33faa7c3c51d651a8e42276bd
+- Focus: examples (214)–(217), §§3.6.1–3.6.2, printed pp.119–120; -tir as indefinite/other, tentative phrasal-affix analysis, uncertain -ī / INDF1?, and distinction from reciprocal `yaktir(ik)ī`.
+- Source caveat: Belelli's analysis is explicitly tentative; `INDF1?` remains questioned in the glosses. Findings apply to Harsini data, not automatically to all Laki varieties.
