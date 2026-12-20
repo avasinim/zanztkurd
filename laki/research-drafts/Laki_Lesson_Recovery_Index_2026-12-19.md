@@ -6496,3 +6496,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: Belelli (2021), §3.13.7.1, printed pp.169–170, Table 14 and examples (342)–(344): Past stem + personal endings; five-verb paradigm (‘sit’, ‘do’, ‘give’, ‘come’, ‘have’); negation with `na-`; past-time and less frequent immediate-completion/immediate-future contexts.
 - Important qualification: the source retains parenthesized variants `(t)` and `(in)`; the Present Perfect is generally preferred for past events, especially with unspecified temporal reference, but this is not a categorical restriction on Preterite use.
 - Evidence limits: Harsini-specific; searchable source text checked, but visual inspection of Table 14, independent audio review, and cross-dialect comparison remain pending. Research draft only, not a learner-facing published lesson.
+
+
+## Section 259 — Harsini Imperfect (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Imperfect_Formation_Paradigm_Section_259_v0_1.md`
+- Commit: 290710c6a93dd84842547a9de222435a113f4f3c
+- Focus: Belelli (2021), §3.13.7.2, printed pp.170–172, Table 14 and examples (345)–(347): `(=a) ma- + PST stem + personal endings`; five-verb paradigm; additional reported `-ā-` marking after Past stems ending in /ī/ or /y/; durative, continuous, repeated, and habitual past meaning.
+- Critical qualification: corpus Imperfect tokens are scarce. Example (346) is explicitly marked IMPF? and note 132 offers competing analyses of /ā/ (Imperfect infix, postverbal particle, exclamatory particle, or stem material). Do not teach this token as conclusive evidence.
+- Dialect note: Belelli identifies the construction as characteristic of the Laki-Kermānshāhi group relative to other Southern Kurdish varieties; footnote 131 notes alternative strategies in other varieties.
+- Evidence limits: Harsini-specific; searchable primary PDF text checked, but visual inspection of Table 14, independent audio review, and cross-dialect field verification remain pending. Research draft only, not a learner-facing published lesson.
