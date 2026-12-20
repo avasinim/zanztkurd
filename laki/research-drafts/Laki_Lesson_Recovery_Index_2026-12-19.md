@@ -5173,7 +5173,7 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 
 **New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Complement_Clauses_Section_3_14_2_1_Examples_417_422_Four_Field_Audit_v0_1.md.
 
-- Audited Belelli (2022), §3.14.2.1, printed pp.197–199, using the four-field format.
+- Audited Belelli (2021), §3.14.2.1, printed pp.197–199, using the four-field format.
 - Recorded complement clauses as subject or object complements introduced by *ki* and variants (*ka, gi, ga*), or linked paratactically when the complementizer is omitted.
 - Audited (417) knowledge + Indicative with optional *ki*; (418) reported speech + Indicative with optional *ki*; (419) hearing + paratactic complement; (420) expectation + Subjunctive; (421) deontic/right expression + Subjunctive; and (422) *ki*-introduced direct speech.
 - Summarized the source's mood tendencies: Indicative with factual/reporting predicates, Subjunctive with doubt/expectation/necessity and related meanings, and Imperfective generally with counterfactual complements.
@@ -5188,7 +5188,7 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 
 **New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Relative_Clauses_Section_3_14_2_2_Examples_423_430_Four_Field_Audit_v0_1.md.
 
-- Audited Belelli (2022), §3.14.2.2, printed pp.199–202, using the four-field format.
+- Audited Belelli (2021), §3.14.2.2, printed pp.199–202, using the four-field format.
 - Recorded the basic structure: relative clauses introduced by *ki* (or variants) follow their antecedent; antecedents may be resumed by a personal pronoun or demonstrative inside the dependent clause.
 - Audited restrictive (423)–(427), non-restrictive/appositive (428), and intermediate/cleft examples (429)–(430).
 - Documented optional relative head marker =ī; its usual omission with demonstrative heads; the exceptional co-occurrence of demonstrative and relative marker in (426); and the formal homonymy of relative =ī, indefinite -ī, and 3SG bound pronoun =ī.
@@ -5202,7 +5202,7 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 
 **New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Adverbial_Clauses_Temporal_Section_3_14_2_3_Examples_432_443_Four_Field_Audit_v0_1.md.
 
-- Audited Belelli (2022), §3.14.2.3, printed pp.202–205, using the four-field format.
+- Audited Belelli (2021), §3.14.2.3, printed pp.202–205, using the four-field format.
 - Scoped this installment to temporal relations; the section's purpose, consequence, cause, concession, and comparison types are deferred.
 - Recorded concomitance with *ki* (432); temporal *tā* ‘until’ (433) and scalar *tā* ‘as much/as far as’ (434); immediate succession *iska (ki)* (435); *baʕd (a ya) ki* ‘after’ (436)–(437); *vaxtī (ki)* ‘when’ (438)–(439); *zamānī (ki)* ‘when’ (440); preposition + temporal phrase constructions (441)–(442); and paratactic temporal sequencing with Pluperfect (443).
 - Retained source gloss uncertainty in (440), and flagged corpus/audio/page-image review for all listed tokens. Findings limited to Harsini.
@@ -5337,3 +5337,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Official PDF page-image and corpus audio/context verification remain pending before learner-facing publication. Findings limited to Harsini.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Synthesis commit: 5841a179c238570906257277237ab91fd964cd19.
+
+
+## 159. Course 2: terminology and bibliographic consistency audit for Harsini research sections 146–158 (2026-12-20)
+
+**New editorial quality-control register:** laki/research-drafts/Course2_Harsini_Terminology_and_Bibliography_Consistency_Audit_Sections_146_158_v0_1.md.
+
+- Established a consistent technical terminology register for clause, coordination, subordination, complement, relative, adverbial, conditional, protasis, apodosis, complementizer, conjunction, parataxis, mood/aspect, clitic, bound pronoun, demonstrative, and relative marker.
+- Set notation controls for source transcriptions, hyphens, equals signs, underscores, diacritics, and the separation of source form, morphological segmentation, word-by-word gloss, and linguistic analysis.
+- Explicitly prohibited conflating mood with clause type or tense/aspect, and prohibited overwriting token glosses from general prose rules or English translations.
+- Corrected Belelli (2022) to Belelli (2021) in the checked primary-source headers for sections 147, 148, and 149; corresponding index entries were corrected. The changes are bibliographic only.
+- Preserved unresolved linguistic questions for later PDF page-image, corpus-audio, and context verification; no speculative morphology or syntactic analysis was introduced.
+- Findings remain bounded to Harsini; Fattah (2000) citations remain separately attributed.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Terminology audit commit: 40efe88855a7a75e1f7050f6d6e95342be955d62.
