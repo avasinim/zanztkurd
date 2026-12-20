@@ -3983,3 +3983,32 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Resolve historical Course 2 numbering before assigning an official lesson number.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 77. Course 2 discourse particles: pragmatic markers and additive =īš (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Discourse_Particles_Teacher_Preparation_v0_1.md`.
+
+### 77.1. Discourse-particle class (Belelli 2021, §3.10, p. 129)
+
+- A heterogeneous class including nouns, adjectives, adverbs, interjections, clitics and complex expressions; many are Arabic- or Persian-origin.
+- They provide contextual clues and pragmatic values involving speaker, hearer, utterance and wider text; literal meaning is often hard to isolate.
+- Examples include `āfarīn`, `anü`, `anü ča`, `āxir`, `čü āxir`, `bi har hāɫ`, `dī`, `hin (dī)`, `har`, `xuɫāsa`, `řāsī`, `bigir`, `guyā`, `yaʕnī`, `mas(aɫ)an`, `fiɫān`, `yāna/(ya)hāna`, interjections and formulaic expressions.
+- Expressions invoking God are also frequent; preserve their conversational and pragmatic context rather than treating them as neutral equivalents.
+
+### 77.2. Additive clitic =īš (§3.10.1, pp. 129–130)
+
+- `=īš` (more rarely `=īž`) can mean ‘and, also, even, as for, indeed’; attaches to nouns, adjectives, adverbs, pronouns and verbs.
+- Functions include topic shift and additive focus; examples (223)–(228) demonstrate its use in full clauses and anaphoric/pragmatic expressions.
+- Allomorphy: after /a/ usually `=yš/=yž`; after /ö/, /ī/, /y/ usually `=š/=ž`; after /w/ both long and short forms occur; after /e/ both y-initial and short forms occur; occasionally after consonants the consonant is dropped, yielding `=ī`.
+- Persian `(h)am` may replace or co-occur with `=īš`; keep the borrowed form distinct.
+- Forms transcribed `yöwš/öwš` are tentatively analyzed as pronoun `öw` plus `=š`, optionally with demonstrative `ya`; retain the author's tentative status.
+
+### 77.3. Category and publication safeguards
+
+- Distinguish discourse use from other functions of forms such as `har`, `dī`, `āxir`, `anü`, `faqat` and `řāsī`; context, position and prosody matter.
+- Preserve the four-part comparison: exact source form, supported segmentation, word-by-word gloss, pragmatic/linguistic analysis.
+- Verify pp. 129–130 and examples (223)–(228), compare corpus audio where available, and obtain Harsini speaker review for pragmatic and sociolinguistic interpretations.
+- Keep dialect scope Harsini-specific and resolve historical Course 2 lesson numbering before official assignment.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
