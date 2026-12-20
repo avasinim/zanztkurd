@@ -2261,3 +2261,94 @@ Do not force a segmentation where the source treats a form as lexicalized or whe
 ### 38.6. Next source work
 
 The next audit is §4.2 Reduplication (printed p.218), followed by §4.3 Compounding (pp.220–222). No official learner-lesson number is assigned here because the previously documented lesson-number conflict remains unresolved.
+
+
+## 39. Harsini reduplication: source audit (§4.2)
+
+**Primary source:** Sara Belelli (2021), Chapter 4, §4.2, printed pp.218–220. The source places reduplication among complex-lexeme formation processes and describes several formal patterns. The patterns below are not interchangeable; preserve the distinction between simple repetition, linker-mediated repetition, modified echo forms, and distributive constructions.
+
+### 39.1. Semantic range and simple juxtaposition
+
+Reduplicated forms (mostly adjectives and adverbs, but also nouns) can convey repetition, distribution, or intensity. In the simplest pattern, the base is repeated directly:
+
+| Base | Reduplicated form | Source meaning |
+|---|---|---|
+| `tön` | `töntön` | ‘quick, quickly’ → ‘very quickly’ |
+| `zü/zī` | `zīzī` | ‘early’ → ‘very early’ |
+
+A distinct subgroup consists of onomatopoetic forms created by repeating sound-denoting words:
+
+- `taktak` ‘knock’
+- `čiřčiř` ‘drip’
+- `wāpwāp` ‘bow-wow’
+- `qwitqwit` ‘cluck-a-luck’
+- `myowmyow` ‘meow-meow’
+
+Do not infer that every reduplicated form is an onomatopoeia or that every repeated base necessarily means ‘very X’; the source describes a range of functions.
+
+### 39.2. Repetition with a linker
+
+The two elements may be linked by a vocalic morpheme, usually `-a-`, or by the conjunction `=ö`:
+
+| Base | Form | Source meaning |
+|---|---|---|
+| `kiz` | `kizakiz` | ‘burning sensation’ → ‘continuous or intense burning sensation’ |
+| `qwit` | `qwitöqāt` | ‘cackle, cluck’ → ‘continuous or intense cackling’ |
+| `dür` | `düredür` | ‘far’ → ‘afar, far away’ |
+
+For `düredür`, the source reports a single attestation with `-e-` and explicitly leaves open whether it is the Persian ezāfe `=e` or an occasional variant of `-a-), perhaps conditioned by phonology. Do not present this as a settled productive rule.
+
+### 39.3. Modified second element and generic meaning
+
+Some reduplicated compounds show a change in the vowel of the base (often to /ā/) or in the initial consonant (often to /m/), with or without a linking vowel. Forms with initial /m/ in the second element often have a generic plural sense, approximately ‘X and the like’, ‘X and such things’, or ‘X etc.’:
+
+| Base | Form | Source meaning |
+|---|---|---|
+| `taɫā, zař` | `taɫāmaɫā, zařömař` | ‘gold and the like’ |
+| `ʕaxd` | `ʕaxdömaxd` | ‘marriage contract and the like’ |
+| `qāčāq` | `qāčāqömāčāq` | ‘smuggling and the like’ |
+| `jaŋ` | `jaŋimaŋ` | ‘fight, turmoil’ |
+
+The source also lists `xitīmitī` ‘tickle’ in this discussion. Its internal segmentation and semantic relation should not be regularized without further source evidence.
+
+### 39.4. Broken-plural echo and lexicalized forms
+
+A few reduplicated compounds use the Arabic broken plural of the base as the second element:
+
+- `řasm → řasmřosüm` ‘tradition’ → ‘customs and traditions’.
+
+The source also notes echoic reduplication as very productive in creating neologisms and playful forms, citing `xiftilīxiftān` and `nāzīlīnāzān` from Harsini texts. These should be taught as attested playful/echoic forms, not as evidence for a fully predictable template.
+
+### 39.5. Distributive repeated expressions with `=a`
+
+A further pattern consists of two repeated words connected by the clitic `=a), usually interpreted as directional, and expresses distribution or movement from one unit/place to another:
+
+- `māɫa māɫ` ‘from house to house’
+- `viɫāta viɫāt` ‘from village to village’
+- `šara šar` ‘from town to town’
+- `sarbāna sarbān` ‘from roof to roof’
+- `yaka yak` ‘one by one’
+
+Fattah (2000:749), as reported by Belelli, cites retention of the full preposition `va` between repeated elements, e.g. `žīr va žīr` ‘secretly, discreetly’. Belelli reports one Harsini corpus example, `xana va xana` ‘from smile to smile’ [1:99], and notes that `va` may be retained because the final `-a` of the repeated form could otherwise obscure a clitic `=a`. Keep the secondary-source attribution and the author's qualification.
+
+### 39.6. Four-part analysis and editorial controls
+
+For each item selected for teaching, keep four separate fields:
+1. **Source form:** exact spelling and transcription from Belelli, including `=`, vowels, and consonants.
+2. **Morphological segmentation:** mark the repeated base and any linker only where the source supports it.
+3. **Word-by-word meaning:** distinguish literal repetition from the idiomatic or intensified meaning.
+4. **Linguistic analysis:** classify the pattern as simple repetition, onomatopoetic repetition, linker-mediated repetition, modified echo, broken-plural echo, or distributive construction.
+
+Do not:
+- collapse `-a-`, `=ö`, `-e-`, and `=a` into one generic ‘linker’;
+- assume that every second element is an exact copy of the first;
+- claim that the uncertain `-e-` has a settled ezāfe analysis;
+- turn the /m/-modified forms into a universal plural suffix;
+- treat playful neologisms as ordinary inflection;
+- omit the source's distinction between the directional clitic `=a` and the full preposition `va`.
+
+### 39.7. Evidence and next step
+
+The source corpus is a selection of seven recorded Harsini texts with WAV audio and PDF transcriptions. Audio review is still required before these forms are approved for learner exercises, especially for prosody, boundaries, and the precise realization of repeated elements. This evidence is Harsini-specific and must not be generalized to all Laki varieties without comparison.
+
+Next: §4.3 Compounding, beginning on printed p.220. Keep its copulative and descriptive (determinative) compound types separate, and do not assign an official learner-lesson number until the course numbering conflict is resolved.
