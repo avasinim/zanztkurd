@@ -6480,3 +6480,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Important qualification: the Present Subjunctive of ‘have’ is described as Past stem + Past clitic copula and is indistinguishable from the Pluperfect; preserve this ambiguity. Negative-prefix morphophonology is cross-referenced to §2.5.1.
 - Evidence limits: Harsini-specific; searchable source text checked, but PDF glyph-by-glyph table inspection and independent audio review remain pending. Research draft only, not a learner-facing published lesson.
 - Numbering note: the index already contains two distinct Section 255 records with different filenames and commits. They have been retained as separate historical entries; this Section 256 does not silently reconcile or overwrite either record.
+
+
+## Section 257 — Harsini Imperative and Prohibitive (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Imperative_Prohibitive_Section_257_v0_1.md`
+- Commit: a429e862556742c885a759da434db0ad405f5fa4
+- Focus: Belelli (2021), §3.13.6.3, printed pp.167–169, Table 13 and examples (338)–(341): 2SG/2PL Imperative endings, `bi-` formation, Prohibitive with `na-`, omission of `bi-` in complex verbs, possible ambiguity with 3PL Subjunctive, and intervening /t/ or /a/ before clitics.
+- Important qualification: the source leaves the analysis of the intervening /t/ and /a/ unresolved (glossed tentatively `EU?`). Example (340) is cited secondarily from Fattah (2000:286); do not misrepresent it as an independently verified Harsini corpus recording.
+- Evidence limits: Harsini-specific; searchable source text checked, but visual inspection of Table 13, independent audio review, and cross-dialect comparison remain pending. Research draft only, not a learner-facing published lesson.
