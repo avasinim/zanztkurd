@@ -5623,3 +5623,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Includes provisional pedagogical sequence and four-field example-analysis requirements. Page-image/audio, direct Fattah pages, speaker review, cross-variety comparison and final Sorani review remain pending.
 - Research synthesis only; no learner catalog, lessons/index.json, production data or deployment changed.
 - Synthesis file commit: 8e4a9dc6023e44cf8ce4858b07030f11188fd1aa.
+
+
+## 180. Course 2: primary page-image and audio-access audit for Harsini quantity expressions (2026-12-20)
+
+**New audit:** laki/research-drafts/Course2_Harsini_Quantity_Expressions_Primary_Page_Image_and_Audio_Access_Audit_v0_1.md.
+
+- Inspected page images for Belelli (2021), printed pp.121–125, and cross-checked cardinal inventory, examples (218)–(221), ordinal formation, classifier and measure-word constructions, and Fattah attribution.
+- Added source-based correction: classifiers may follow either a numeral or indefinite adjective *čan* ‘some’; *dāna* is noted as a regional comparison (including Pāyravand), not a Harsini-corpus attestation.
+- Clarified that (218) and *sī-ö-šaš* are from the separate DoBeS interview *laki_conv_1*, while (219)–(221) and §3.8 numbered text locators belong to the seven Harsini narrative texts. Do not conflate these evidence streams.
+- Kept the segmentation of *čārdahome* provisional because the page image confirms the surface form but does not itself establish the morpheme boundary.
+- Identified the Bamberg Harsini corpus/sound-file record (DOI 10.48564/unibafd-53x0k-zxv69) and the DoBeS object URL; actual WAV retrieval/listening and time-aligned checking remain pending. Fattah original pages and speaker review also remain pending.
+- Page-image audit complete; audio verification open. No learner catalog, lessons/index.json, production data, main branch or deployment changed.
+- Audit file commit: 3f4753fb9a798ded3b9eb3785e221b76ff77d0e2.
