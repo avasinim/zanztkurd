@@ -4179,3 +4179,32 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Verify pp. 153–157 and corpus audio; obtain Harsini speaker review; keep the description Harsini-specific and resolve course numbering before publication.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 84. Course 2 modal and negative prefixes: Harsini (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Modal_and_Negative_Prefixes_Teacher_Preparation_v0_1.md`.
+
+### 84.1. Modal prefixes (Belelli 2021, §3.13.3, pp. 157–159)
+
+- `ma-` (before vowels `m-`) forms Present Indicative with the Present stem and Imperfect with the Past stem; it is normally unstressed.
+- Affirmative `ma-` constructions normally require preceding enclitic `=a` (=IND) on the element immediately before the verb. The clitic is absent after /a/ or /ā/; after other vowels, especially /ī/, it varies and the source leaves the conditioning unresolved.
+- `=a` is not a fixed verbal suffix. Distinguish it from homographic directional `=a` (=DRCT), e.g. example (314).
+- `bi-` (before vowels/semivowels `b-`) marks Subjunctive and Imperative; it is often omitted with complex verbs and is incompatible with `dāštin` ‘to have’.
+- The source compares the `ma-` pattern with other Laki-Kermānshāhi varieties and notes a Sahne exception; do not generalize to all Laki.
+
+### 84.2. Negative prefixes (§3.13.4, p. 159)
+
+- `ni-` combines with `ma-` to negate Present Indicative and Imperfect: (317) `ni-ma-ka-m` ‘I don’t do’; (318) `ni-ma-kird-im` ‘I wasn’t doing/I didn’t do’. Negative `ni-` excludes the affirmative-context `=a`.
+- `na-` (before vowels/semivowels `n-`) negates the other tenses and moods and excludes `bi-`; it can interact morphophonologically with stems beginning /b, d, h, w, y/.
+- Prohibitive boundary: Belelli reports no occurrence in the available Harsini material of neighbouring-variety negative `ma-` used for Prohibitive, but does not decisively exclude it. Example (341), `na-kwiš-a=m!` ‘Don’t kill me!’, attests one negative imperative only; it does not establish a full productive paradigm.
+
+### 84.3. Editorial safeguards
+
+- Keep `ma-`, `bi-`, `ni-`, and `na-` distinct; preserve prefix hyphens and enclitic equals signs.
+- Separate source-attested forms, generalizations, secondary-source comparisons and unresolved distributions.
+- Do not conflate `=IND` and `=DRCT`, or teach `=a` as an invariant verbal suffix.
+- Verify pp. 157–159 and examples (311)–(318), plus example (341), against page images and corpus audio; obtain Harsini speaker review.
+- Keep this as Harsini-specific teacher preparation, not a learner-facing lesson or Laki-wide rule.
+
+**Disposition:** source-based teacher-preparation draft only; not approved for learner publication.
