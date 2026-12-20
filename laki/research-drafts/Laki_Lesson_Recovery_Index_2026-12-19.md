@@ -1352,3 +1352,80 @@ The two strategies can also occur together. Do not translate every adjacent nume
 9. These are Harsini data. Cross-variety comparison and speaker review are required before inclusion in a unified Laki learner course.
 
 **Disposition:** the Harsini numeral source audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide numeral system.
+
+
+## 27. Harsini classifiers and measure words — source audit
+
+**Primary source:** Belelli (2021), §3.8, printed pp. 124–126. The distinction between corpus-attested forms and forms reported by Fattah (2000) but absent from Belelli's sample is essential. The examples below describe Harsini and do not establish a uniform classifier inventory for all Laki varieties.
+
+### 27.1. Syntax and function of classifiers
+
+- Classifiers or “enumerative words” can occur between a numeral—or the indefinite adjective `čan` ‘some’—and the counted noun.
+- Different classifiers are associated with different semantic classes of nouns.
+- The counted noun following the classifier is singular in the documented construction.
+- Although classifiers are nouns in meaning, they function syntactically like uninflected particles in the quantity phrase.
+- They do not take ezāfe, and they may be omitted without a significant change in meaning.
+- Classifiers are not the same as the numeral itself: the numeral gives the count, while the classifier specifies the unit or class used for counting.
+
+### 27.2. Corpus-attested classifier: `gila`
+
+- `gila` ‘piece, unit’ is the only classifier attested in Belelli's Harsini corpus.
+- It occurs frequently with nouns denoting small objects and occasionally with animals and humans.
+- Examples documented in the corpus include:
+  - `dö gila huř birsāq` ‘two saddlebags of fritters’ [Text 1:67].
+  - `si gila dit` ‘three daughters’ [Text 7:1], [Text 7:2].
+  - `si čwār gila āyl` ‘three or four children’ [Text 5:45].
+- Fattah (2000:323), as cited by Belelli, reports that `gila` is much more common than the comparable classifier `dāna` ‘grain’ (Persian `dāne`). The latter is occasionally used in other regional varieties, including Pāyravand, but it is not the Harsini corpus-attested classifier in this section.
+
+**Example (from the corpus), four-part analysis:**
+1. **Source form:** `si gila dit`.
+2. **Morphological segmentation:** `si` (three) + `gila` (CLF: unit) + `dit` (daughter.SG).
+3. **Word-by-word gloss:** three + unit + daughter.
+4. **Linguistic analysis:** the classifier intervenes between the numeral and a singular counted noun; plural meaning is conveyed by the numeral phrase, not by a plural suffix on `dit`. Source translation: ‘three daughters’.
+
+### 27.3. Classifiers reported by Fattah but unattested in the corpus
+
+The following forms are reported by Fattah (2000:321ff.) with reference to Harsini, but Belelli explicitly says that none is attested in her sample. They must therefore be labelled as secondary-source reports, not as corpus-verified Harsini forms:
+
+| Form | Literal meaning | Reported counting function | Evidence status in Belelli |
+|---|---|---|---|
+| `sar` | head | cattle; also small vegetables or objects; diminutive variants `sarik/sarig`, `sarka) | Unattested |
+| `sīx` | spit/skewer | chiefly with `kabāw` ‘roasted meat’ | Unattested |
+| `liŋ` | leg | one item from a pair, especially clothing | Unattested |
+| `lam` | stomach/belly | childbirth counting expression; characteristic of Laki-Kermanshahi varieties | Unattested in corpus; one Fattah example |
+| `das` | hand | clothing items or objects in a collection | Unattested |
+| `tak` | single unit | equivalent to `liŋ), one item from a pair | Unattested; reported as a recent borrowing |
+| `tā` | unit | general classifier for count nouns | Unattested; reported as a recent borrowing |
+| `nafar` | person | counting humans | Unattested; reported as a recent borrowing |
+| `tan` | body | counting humans | Unattested; reported as a recent borrowing |
+
+- The form `lam` is specifically associated with the Laki-Kermanshahi group in the cited account; other Southern Kurdish varieties are reported to use `zik` or `iškam` and variants. Do not generalize this contrast to all Laki without independent data.
+- The example `panj lam āyl āwird-ø` ‘she gave birth to five children’ is cited from Fattah (2000:324), not from Belelli's Harsini corpus. It must remain attributed to Fattah.
+
+### 27.4. Measure words
+
+- Measure words share the same syntax as classifiers: they occur between the numeral and the counted noun, and the counted noun is singular.
+- They occur without ezāfe.
+- Examples include:
+  - `ye man xwirī` ‘a man of wool’ [Text 1:28], where `man` is a weight measure of approximately three kilos.
+  - `ye qāšoq řün` ‘a spoon of butter’ [Text 5:33].
+- Other listed measure expressions include `kīlu` ‘kilo’ and `mitr` ‘meter’; these should be presented as measure vocabulary, not automatically as classifiers with the same semantic distribution as `gila`.
+- As a general rule, classifiers and measure words are mutually exclusive within one quantity expression. The corpus expression `dö gila huř birsāq` is explicitly identified as an exception/counter-example. Preserve it rather than silently correcting it.
+
+**Example (measure word), four-part analysis:**
+1. **Source form:** `ye qāšoq řün`.
+2. **Morphological segmentation:** `ye` (INDF) + `qāšoq` (spoon/MEASURE) + `řün` (butter).
+3. **Word-by-word gloss:** one/a + spoon + butter.
+4. **Linguistic analysis:** the measure word specifies the quantity unit and occurs between the indefinite numeral-like element and the singular substance noun, without ezāfe. Source translation: ‘a spoon of butter’.
+
+### 27.5. Publication limits and disposition
+
+1. Teach `gila` as the only classifier directly attested in Belelli's Harsini corpus.
+2. Attribute `sar`, `sīx`, `liŋ`, `lam`, `das`, `tak`, `tā`, `nafar`, and `tan` to Fattah as reported by Belelli; mark them unattested in the corpus.
+3. Do not present `dāna` as a corpus-confirmed Harsini classifier; the source mentions it comparatively and notes regional use elsewhere.
+4. Preserve the singular form of the counted noun and the absence of ezāfe in the described classifier/measure construction.
+5. Keep classifier and measure-word functions distinct, while retaining the documented exceptional co-occurrence in `dö gila huř birsāq`.
+6. Keep the approximate weight value for `man` as the source's gloss, not a universal standardized conversion.
+7. These observations are Harsini-specific and require comparison with other Laki varieties and speaker review before being generalized in a unified Laki learner course.
+
+**Disposition:** the Harsini classifier and measure-word source audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide classifier system.
