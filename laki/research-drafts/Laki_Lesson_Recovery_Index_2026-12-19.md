@@ -5291,7 +5291,7 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Flagged the apparent 1SG/1PL mismatch in the source gloss of *bī-m* in (458); no speculative correction made.
 - Recorded the chained *ar* clauses in (458) and marked their scope/discourse relations for context and audio review.
 - Preserved the author's explicit uncertainty about whether Imperfective can occur in the protasis instead of Past Subjunctive, as in Persian.
-- PDF page-image review, full contexts/audio, and comparison with Fattah (2000: 736) for (459) remain pending. Findings limited to Harsini.
+- PDF page-image review, full contexts/audio, and comparison with Fattah (2000: 736) for (459) remain pending. The same form/gloss/translation is cited as Fattah (2000: 763) in Belelli (2021), §3.13.7.3, example (348); this internal citation discrepancy is unresolved. Findings limited to Harsini.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: 730213a142d94da074833775c9747653f8304d30.
 
@@ -5305,7 +5305,7 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Recorded *va šartī (ki)* ‘on the condition that’ in (461), including the token's printed *va šārt=ī* form and the Present Indicative + Present Subjunctive contrast.
 - Audited *ma(ga)r (ya ki)* ‘unless’ in (462); distinguished the source's general label from the attested token *magar* and preserved the conversational context.
 - Recorded *arā na* ‘if not, otherwise’ in (463), preserving the source gloss of the bound pronoun for later verification.
-- Marked PDF image, audio/context, and Fattah (2000: 735, 738) cross-checks as pending. Findings limited to Harsini.
+- Marked PDF image, audio/context, and Fattah (2000: 735, 738) cross-checks as pending; the same Past Subjunctive example cited as Fattah (2000: 736) in (459) is cited as p.763 in §3.13.7.3, example (348), requiring direct page inspection. Findings limited to Harsini.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: 2243efbd854f01eea06b475d6b7bd391a5d91279.
 
@@ -5351,3 +5351,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Findings remain bounded to Harsini; Fattah (2000) citations remain separately attributed.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Terminology audit commit: 40efe88855a7a75e1f7050f6d6e95342be955d62.
+
+
+## 160. Course 2: source-critical cross-check of Fattah (2000) citations in conditional examples (457)–(461) (2026-12-20)
+
+**New source cross-check:** laki/research-drafts/Course2_Harsini_Fattah_2000_Conditional_Examples_457_461_Source_Crosscheck_Section_3_14_2_4_v0_1.md.
+
+- Verified Fattah's bibliographic identity: Ismaïl Kamandâr Fattah (2000), *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*, Acta Iranica 37, Leuven: Peeters, 919 pp.
+- Confirmed in Belelli's transcription notes that examples quoted from Fattah (2000) are normalized/adapted to Belelli's own transcription conventions; the forms in Belelli must not be presented as diplomatic transcriptions of Fattah.
+- Cross-checked the searchable Belelli text: example (459) in §3.14.2.4 cites Fattah p.736, while the identical string, gloss, and translation in §3.13.7.3, example (348), cite Fattah p.763. This is a material internal citation discrepancy; neither page is selected as correct without original-page inspection.
+- Confirmed Belelli's citations of Fattah pp.735 and 738 for examples (460) and (461), respectively, while marking the original pages as not directly inspected.
+- Updated the individual audit for (457)–(459) and the synthesis of (454)–(463) to flag the p.736/p.763 discrepancy; no form or gloss was silently changed.
+- Fattah original pages 735–738 and 763, page images, and exact original orthography remain pending. Findings are limited to what Belelli's accessible text and bibliographic records support.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Cross-check file commit: dd102c46990cea7629d3269f013834df173a1c09.
+- Individual audit correction: c73525f84df6e2673b717ba7cbdf42a179e7ddca.
+- Synthesis correction: bc95e63f0ea26cf5653e48352c1c33f69da67bf6.
