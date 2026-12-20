@@ -3327,3 +3327,52 @@ This comparison is suitable for planning a later lesson on vowel sequences and g
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press, especially pp.54–58. DOI: 10.20378/irb-51703.
 - Okati, Farideh, Pétur Helgason, and Carina Jahani. 2012. “Diphthongization in Five Iranian Balochi Dialects.” *Orientalia Suecana* 61. Discussion of Laki vowel-plus-glide analyses cites Mirdehghan and Moradkhani (2010).
 - Ahmadi, Akram, Zahra Malmir, Michelle Pascoe, Talieh Zarifian, and Marjan Larimian. 2026. “Laki speech development.” In *The Oxford Handbook of Speech Development in Languages of the World*, pp.890–898. DOI: 10.1093/9780191964909.003.0078.
+
+
+
+## 63. Course 1 topic audit: phoneme, grapheme, script, and orthography (2026-12-20)
+
+**Disposition:** source-based conceptual audit. The historical archive does not preserve the exact number or title of the original lesson for this topic; this section is not assigned a lesson number.
+
+### 63.1. Direct evidence about Laki writing practice
+
+The 2023 study “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki” states that Laki has no standard writing system or orthography and that writing Laki in Persian script or in Kurdish-adapted scripts remains optional rather than conventional. It also distinguishes the documented spoken Laki-Kermanshahi corpus from the much larger written Southern Kurdish material. This is a description of the situation reported by that study, not proof that no local writing practices or community proposals exist.
+
+Belelli (2021) is a grammar, text and lexicon of Harsini, with a transcribed spoken corpus and audio. It is an important phonological source for that variety, but it should not be treated as an official orthographic standard for every Laki variety.
+
+### 63.2. Terms that must not be conflated
+
+- **Phoneme**: an abstract sound unit that can distinguish lexical or grammatical meaning; conventional notation uses slashes, e.g. /p/.
+- **Phone / phonetic realization**: an actually produced sound, conventionally represented in square brackets, e.g. [p].
+- **Grapheme**: a functional written unit in an orthography, represented in angle brackets, e.g. <p>. A grapheme may consist of more than one Unicode character.
+- **Script**: the inventory and visual forms of writing signs, such as Perso-Arabic or Latin.
+- **Orthography**: the conventions that determine how a particular language variety is written, including sound-symbol correspondences, spelling, word boundaries, diacritics and punctuation.
+- **Transcription**: a representation of speech for linguistic analysis. A narrow or broad phonetic transcription is not automatically a practical learner spelling system.
+
+These distinctions follow the terminology discussed in “Creating Orthographies for Endangered Languages” and the chapter “Writing Our Language” in *Revitalizing Endangered Languages*.
+
+### 63.3. Implications for the Avasin course
+
+1. Describe Avasin Laki spelling rules as a proposed educational convention unless and until community-level adoption and a documented standard are established.
+2. Do not claim that every phoneme must map to exactly one written character. A digraph may represent one phoneme, and one grapheme may have context-sensitive realizations.
+3. Do not infer phonemic contrasts from spelling differences alone; establish contrasts through source evidence, minimal or near-minimal comparisons, and variety-specific phonological analysis.
+4. Keep the phonemic representation /…/, phonetic realization […], and proposed spelling <…> in separate columns in teaching tables.
+5. Where a spelling choice is editorial rather than source-attested, label it “Avasin proposal” and explain the rationale. Do not retroactively rewrite a source transcription to match the proposal.
+6. Treat word division, half-space, diacritics and letter variants as orthographic decisions requiring consistent explicit rules; do not present them as phonological facts.
+7. Preserve dialect labels and source forms. A Harsini sound analysis cannot by itself authorize a spelling rule for Kuhdasht, Kakavandi, Delfan or all Laki.
+
+### 63.4. Four-part example protocol
+
+For every sourced example, preserve: (1) source form exactly as printed or recorded; (2) morphological segmentation only where supported; (3) word-by-word gloss only where supplied or independently verified; and (4) linguistic analysis with variety, environment and source locator. Add a separate proposed-spelling field if the Avasin convention differs from the source representation.
+
+### 63.5. Publication status
+
+This is a conceptual source audit, not a learner-facing lesson. The original lesson number and full historical text remain unrecovered. A learner lesson can be drafted only after the course's intended alphabet and Avasin correspondences are explicitly documented, compared against source phonology, and reviewed by Laki speakers from the target variety or varieties.
+
+### References
+
+- “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” 2023. *Proceedings of the 1st Annual Meeting of the ELRA/ISCA Special Interest Group on Under-Resourced Languages (SIGUL)*. The article explicitly discusses the absence of a standard Laki orthography and the optional use of Persian or Kurdish-adapted scripts.
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. DOI: 10.20378/irb-51703.
+- Cahill, Michael. “Factors in Designing Effective Orthographies for Unwritten Languages.” Orthography Clearinghouse.
+- “Writing Our Language.” In *Revitalizing Endangered Languages*, Cambridge University Press, chapter 14.
+- “Creating Orthographies for Endangered Languages.” Cambridge University Press, chapter on script, graphic system and orthography.
