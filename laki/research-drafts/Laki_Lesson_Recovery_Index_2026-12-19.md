@@ -6051,3 +6051,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: examples (450)–(452); causal complementizer and conjunctional phrases; preserves the distinct tense/copula/mood morphology of each predicate. ařā (ya ki) is listed but no unattested example is invented.
 - Source: Belelli (2021), §3.14.2.3, pp.207–208, DOI 10.20378/irb-51703.
 - Audio listening, independent timestamp alignment and native-speaker validation remain pending. Research archive only; not deployed.
+
+
+## بەشی ٢١٣ — ڕستە دژەهۆکارییەکان (`har čī`)
+- فایل: `laki/research-drafts/Course2_Harsini_Concessive_Clauses_Har_Ci_Example_453_Section_213_v0_1.md`
+- بەڵگەی سەرەکی: Belelli (2021), §3.14.2.3, چاپکراو لاپەڕە 208، نموونە (453).
+- نموونە: `pādišā har_čī ma-gīrd-ī va gīr ni-m-āy`؛ واتای سەرچاوە: «هەرچەندە پاشا بگەڕێت، وشترەکە نادۆزرێتەوە».
+- `har čī` دەربڕینی نەناسراوی دژەهۆکارییە؛ `ki` دەتوانێت بەدوایدا بێت، بەڵام لە نموونە بەڵگەدارەکاندا نییە.
+- `ma-gīrd-ī` بە شێوەی Indicative تۆمار کراوە؛ نابێت بەهۆی وەرگێڕانەوە بگۆڕدرێت.
+- سنوور: تەنیا یەک نموونەی ڕوون؛ پشکنینی دەنگی [6:136] و `va gīr` و پشتڕاستکردنەوەی قسەکەر هێشتا ماوە.
