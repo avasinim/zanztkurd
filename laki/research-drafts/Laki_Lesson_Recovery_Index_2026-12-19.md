@@ -873,3 +873,59 @@ The bound set is enclitic and attaches to several lexical classes, including nou
 7. These forms are Harsini-specific. Comparison with Kakavandi, Češin, Kuhdasht, Delfan, and other Laki varieties, together with speaker review, is required before a unified Laki learner lesson is approved.
 
 **Disposition:** the independent and bound personal-pronoun source audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide pronoun system.
+
+
+## 22. Harsini reflexive and reciprocal forms — source audit
+
+**Primary source:** Belelli (2021), §3.3.3, printed pp. 100–103. This section distinguishes the attested Harsini reflexive marker from reciprocal strategies; it does not establish a single productive reciprocal pronoun for all Laki varieties.
+
+### 22.1. Reflexive marker `wiž`
+
+- Harsini uses the reflexive marker `wiž` ‘self, own’. Fattah (2000:291) also records a variant `vij`, but Belelli reports that it does not occur in the corpus available for her study.
+- The marker is normally followed by a bound personal pronoun that specifies person and number. The bound clitic is optional only in 3SG.
+- The forms documented in Table 9 are:
+
+| Person | Singular | Plural |
+|---|---|---|
+| 1st | `wiž=im` | `wiž=mān` |
+| 2nd | `wiž=it` | `wiž=tān` |
+| 3rd | `wiž(=ī)` | `wiž=yān` |
+
+- Reflexives are normally coreferential with the syntactic subject of the clause. They can function as direct objects with a reflexive meaning, adpositional complements, or possessors in an annexation construction.
+- Two corpus examples link the reflexive to its head with compound marker `=a`; Belelli explicitly notes that the acceptability of ezāfe `=i` in this construction requires checking against a larger dataset.
+- Although subject coreference is the general pattern, the corpus includes exceptional emphatic uses where the reflexive itself is the subject, and examples where the reflexive is coreferential with a discourse topic rather than the grammatical subject. Preserve these as attested exceptions, not as a replacement for the general rule.
+
+**Example (121), four-part analysis:**
+1. **Source form:** `lebās čuwīn-al var wiž=ī=a m-ār-e=r`.
+2. **Morphological segmentation:** `lebās` (clothes) + `čuwīn-al` (wooden-PL) + `var` (on) + `wiž=ī=a` (RFLX=BP.3SG=IND) + `m-ār-e=r` (IND-bring.PRS-3SG=PART).
+3. **Word-by-word gloss:** clothes + wooden-PL + on + herself + IND-bring-3SG-PART.
+4. **Linguistic analysis:** the reflexive phrase is the complement of the postposition ‘on’; its 3SG clitic identifies the participant. Source translation: ‘she takes off the wooden clothes’.
+
+**Example (124), emphatic subject exception:**
+1. **Source form:** `wiž=yān=a m-ā-n=a māɫ`.
+2. **Morphological segmentation:** `wiž=yān=a` (RFLX=BP.3PL=IND) + `m-ā-n=a` (IND-come.PRS-3PL=DRCT) + `māɫ` (house).
+3. **Word-by-word gloss:** themselves + come-3PL + home.
+4. **Linguistic analysis:** the reflexive phrase functions as an emphatic subject, an exception to the usual subject-coreference pattern. Source translation: ‘they themselves come back home’.
+
+### 22.2. Reciprocal expressions
+
+- Fattah (2000:292) mentions an invariant reciprocal pronoun `yaktir(ik)ī` ‘one another’, but Belelli does not attest it in the Harsini corpus.
+- Instead, a reciprocal use of the numeral `yak` ‘one’ is attested in both the DoBeS recordings and the Harsin textual corpus.
+- In the documented examples, `yak` participates in reciprocal expressions with predicates describing mutual affection or interaction. The source also records a postpositional form `yak=arā` in a repeated-action example.
+- Do not convert these examples into an unsupported full reciprocal paradigm. The evidence supports an attested strategy using `yak`, while the invariant form reported by Fattah remains unattested in Belelli's Harsini materials.
+
+**Example (128), four-part analysis:**
+1. **Source form:** `vit-in=a=m šīrin=ö far(h)ād dö nafar bī-n=a, xwaš=(y)ān=a yak hāt-ī=a gi masan va yak na-řasī-n=a`.
+2. **Morphological segmentation:** the passage includes `šīrin=ö far(h)ād` (Shirin=CONJ Farhad), `dö nafar` (two persons), `xwaš=(y)ān=a` (good=BP.3PL=DRCT), `yak` (one.another), and the predicate `na-řasī-n=a` (NEG-reach.PRS-3PL=DRCT).
+3. **Word-by-word gloss:** Shirin and Farhad + two people + good to each other + one another + not reach each other.
+4. **Linguistic analysis:** the numeral `yak` is used reciprocally in a clause about two people who loved each other but did not get in touch. Source translation: ‘they’ve told me Shirin and Farhad were two people who loved each other (but) who, for example, didn’t reach out for each other’.
+
+### 22.3. Cross-variety comparison and publication limits
+
+1. Belelli notes `wiž` in Laki varieties of Lorestān as well as Harsini, and identifies it as characteristic of the so-called Laki-Kermanshahi dialects; other varieties discussed by Fattah have `xwa/xo`. Do not flatten these into one form.
+2. Keep the corpus-unattested `vij` and `yaktir(ik)ī` explicitly attributed to Fattah, not presented as Harsini corpus forms.
+3. Teach `wiž` plus bound clitic as the attested reflexive construction, preserving the 3SG optionality and the exceptional emphatic/topic uses.
+4. Treat reciprocal `yak` as an attested strategy, not proof of a complete reciprocal pronoun paradigm.
+5. The examples are Harsini-specific and require comparison with other Laki varieties and speaker review before learner publication.
+
+**Disposition:** the reflexive and reciprocal source audit is documented. It is a research section, not an approved learner lesson and not a Laki-wide generalization.
