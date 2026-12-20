@@ -58,3 +58,20 @@ A qualified Harsini speaker review remains useful corroboration, but this audit 
 ## 6. Scope and safety of this change
 
 This note is an additive research log on a separate documentation branch. It does not alter `main`, the live lesson catalog, learner progress, course numbering, or published lesson content.
+
+
+## 7. Audio archive inventory inspected (2026-12-20)
+
+The repository's ZIP preview exposes seven individual WAV members and their listed sizes. This confirms the archive inventory, but does not mean the audio payloads were downloaded or listened to.
+
+| Corpus item | WAV filename | Listed size |
+|---|---|---:|
+| Text 1 | `laki-harsin_text-1.wav` | 105.9 MB |
+| Text 2 | `laki-harsin_text-2.wav` | 107.8 MB |
+| Text 3 | `laki-harsin_text-3.wav` | 50.4 MB |
+| Text 4 | `laki-harsin_text-4.wav` | 100.7 MB |
+| Text 5 | `laki-harsin_text-5.wav` | 47.1 MB |
+| Text 6 | `laki-harsin_text-6.wav` | 151.2 MB |
+| Text 7 | `laki-harsin_text-7.wav` | 60.7 MB |
+
+**Current access limit:** the repository offers these WAVs inside one ZIP listed as 514.0 MB. The available work environment did not retrieve the archive or individual audio members. Therefore no pronunciation, timing, speaker, or token-level claim is made from the audio. The next valid step is to obtain the official archive in an environment able to download it, verify the repository MD5, then inspect the seven WAVs against their corresponding PDF transcripts.
