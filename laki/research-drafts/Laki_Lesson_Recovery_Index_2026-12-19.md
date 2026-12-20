@@ -4962,3 +4962,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Full page-image review, audio/transcript alignment, speaker validation, and cross-dialect comparison remain pending.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: 0f3b01f75fd89ed177dfd497894bc2fb3623e172.
+
+
+## 133. Course 2: Harsini *gila* — classifier ‘piece, unit’ (§3.8) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Gila_Classifier_Examples_Section_3_8_Four_Field_Audit_v0_1.md.
+
+- Audited the three corpus phrases in Belelli (2021), §3.8, pp.124–125: *dö gila huř birsāq* ‘two saddlebags of fritters’, *si gila dit* ‘three daughters’, and *si čwār gila āyl* ‘three or four children’.
+- Recorded *gila* ‘piece, unit’ as the only classifier attested in the Harsini corpus; retained the author's distribution note (frequent with small objects, occasional with animals and humans).
+- Described the construction as numeral + classifier + singular counted noun, without ezāfe; classifiers function like uninflected particles and may be omitted without significant change of meaning.
+- Preserved the source's note that classifiers and measure words are generally mutually exclusive, while *dö gila huř birsāq* is an exception.
+- Kept other classifier forms reported from Fattah (2000) separate from Belelli's corpus evidence; they are not attested in the available Harsini sample.
+- The source does not provide interlinear glosses for these phrases; the supplement labels its word-by-word breakdowns as descriptive rather than source glosses.
+- Full page-image review and audio/transcript alignment remain pending.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: f783678165d66832a07e49cc5070787247b1647b.
