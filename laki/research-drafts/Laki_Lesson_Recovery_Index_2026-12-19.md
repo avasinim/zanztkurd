@@ -6611,3 +6611,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focused appendix: `laki/appendices/Avasin_Laki_Research_Appendix_Sections_266-270_2026-12-20.md` (inventory, research findings, source boundaries, original file blob SHAs, and validation limitations for Sections 266–270).
 - Both archive artifacts are stored on branch `docs/laki-harsini-syntax-continuation-2026-12-20`; they are not learner-facing lessons and do not certify publication readiness.
 - Original individual research files remain authoritative; this appendix supplements rather than replaces them.
+
+
+## Section 271 — Harsini expressions of modality: obligation, possibility, capability, volition and permission (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Expressions_of_Modality_Obligation_Possibility_Capability_Volition_Permission_Section_271_v0_1.md`
+- Commit: 2f8c60815835b4646f2058e7b2aa9c89aa617cf1
+- Focus: Belelli (2021), §3.13.13, printed pp.190–193, examples (390)–(403). Documents impersonal necessity forms `bāad/bās`, possibility `šāad`, impersonal possibility/capability with 3SG `bīn`, participant capability `tünis(t)-` (PRS `tün-`), volition `xā-`, `eyt-/e-` and Past `xās(t)-`, fixed necessity form `me`, and permission/hortative `bīlā` plus conjugated `īl-` ‘let’.
+- Central syntax: all modal constructions in this subsection require a Subjunctive dependent verb. Impersonal forms do not encode the agent; absent an independent pronoun, its person is recovered from the dependent verb's personal ending. Negation is expressed on the dependent verb in the impersonal modal-particle constructions.
+- Examples (390)–(403) are recorded using the four-part method: source form, morphological segmentation, word-by-word gloss, and linguistic analysis. Corpus references remain source locators, not independently listened-to recordings.
+- Evidence cautions: Present `xā-` occurs once and is tentatively considered Persian-modelled; `eyt-/e-` is the more frequent Present form; Past `xās(t)-` is the only Past stem reported. Example (393) has an obscured/corrupted 3SG `bīn` form in searchable text extraction and requires visual page/audio verification. Harsini-specific research draft only; not learner-facing publication text.
