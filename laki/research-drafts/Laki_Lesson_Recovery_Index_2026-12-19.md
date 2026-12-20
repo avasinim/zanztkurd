@@ -6391,3 +6391,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Corpus pair: `magirdī` [1:73] ‘go round/search’ vs. `magirdine` [1:17] ‘bring around/turn’; source marks the underlying simple and causative Past stems as reconstructed.
 - Crucial qualification: not every derived verb is factitive; many are transitive counterparts of intransitive predicates with passive/reflexive sense, so -n- often functions primarily as a transitivizer.
 - Scope: Harsini simple verbs; distinguish from complex verbs and their lexically selected passive light verbs. Corpus identifiers are transcript references, not independent audio review.
+
+
+## Section 249 — Harsini passive secondary conjugation (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Passive_Secondary_Conjugation_Section_249_v0_1.md`
+- Commit: 7919f910e034b029fb9260e91f9c6de8075de322
+- Focus: Belelli (2021), §3.13.1.4, printed pp.151–152; simple transitive passive Present stem in -ir- and corresponding Past stem in -yā-; regular conjugation.
+- Attested examples: active `möwřī` [1:102] ‘cut’ vs passive `böwřire` [1:90] ‘be cut’; active `mane` [1:93] ‘put/place’ vs passive `manire` [4:30] ‘be put/appear’.
+- Evidence caveat: passive forms are sparse; several stems are reconstructed. The exceptional Past passive `*niryā-` is tentative and based on a proposal by Fattah that Belelli cannot confirm generally. The -ir- marker is Laki-Kermānšāhi-specific; other Southern Kurdish varieties often use -ya-.
+- Complex-verb passives are lexical/light-verb choices, not this simple-verb morphology. Corpus references are transcription metadata, not independent audio review.
