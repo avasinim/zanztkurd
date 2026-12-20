@@ -3754,3 +3754,55 @@ Pronouns distinguish both distance and number. `yānala` and `awānala` include 
 - Resolve the historical Course 2 numbering conflict before final lesson numbering.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 72. Course 2 interrogatives: Harsini question words and adpositional constructions (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Interrogatives_Teacher_Preparation_v0_1.md`.
+
+### 72.1. Overview and animacy distinction (Belelli 2021, §3.5, pp. 107–111)
+
+Harsini interrogatives include pronouns (many also usable as adjectives) and adverbs; they occur in direct and indirect questions. Interrogatives and indefinites partially retain an animacy contrast: `kī` ‘who?’ vs. `ča/čī` ‘what?’ and related compounds.
+
+### 72.2. Pronouns and adjectives
+
+- `kī` ‘who?’ occurs in direct and indirect questions, examples (146)–(147).
+- `ča` is an interrogative pronoun; `če` is an interrogative adjective, normally followed by an indefinite suffix on its noun; `čī` as a pronoun is attested only before 3SG copula `=a` in the available data (examples 148–151).
+- Do not collapse `ča`, `če` and `čī` into free variants.
+
+### 72.3. Interrogative adverbs
+
+- Manner: `čü`, `čijürī` ‘how?’
+- Quantity: `čan(ī)` ‘how much/many?’
+- Place: `ku/kura` ‘where?’
+- Time: `key` ‘when?’
+- Reason: `ařā` ‘why?’
+Examples (152)–(160), pp. 108–109. Preserve the ellipsis in (158); do not reconstruct omitted material.
+
+### 72.4. Rare forms and pragmatic particle
+
+- `kām` ‘which one?’ occurs in one Harsini example (161); do not infer a productive paradigm.
+- `mar` occurs once introducing a rhetorical question and conveying surprise, indignation or possibility (162); it is not a neutral general question marker.
+
+### 72.5. Interrogatives with adpositions
+
+The source documents:
+- `ařā ku/ařā kura` ‘to where?’;
+- `vere ku/vere kura` ‘in which direction?’;
+- `va ku` ‘from/to where?’;
+- `va kī` ‘from/to whom?’;
+- `ařā ča` ‘what for?/why?’;
+- `va pey če` ‘for what purpose?/after what?’ (examples 163–170, pp. 110–111).
+
+Keep the adposition and interrogative distinct in morphological analysis. Separate Harsini corpus examples from forms cited by Belelli from Fattah (2000).
+
+### 72.6. Publication safeguards
+
+- Verify pp. 107–111 and examples (146)–(170) visually.
+- Preserve exact forms, clitic boundaries, example numbers and source locators.
+- Review direct/indirect question status, indefinite suffixation after `če`, and the one-example status of `kām` and `mar`.
+- Check audio/transcripts where available and have a Harsini speaker/editor review the Sorani teaching explanations.
+- Do not generalize Harsini patterns to all Laki varieties.
+- Resolve the historical Course 2 numbering conflict before final lesson numbering.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
