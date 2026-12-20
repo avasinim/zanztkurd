@@ -4526,3 +4526,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `c361365a621efad0fbc5f83b6cd35c2596522745`.
 
+
+
+## 103. Course 2: Harsini secondary prepositions — temporal, spatial and lexicalized patterns (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Secondary_Prepositions_Temporal_Spatial_Lexicalized_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.11.2, pp.136–140, examples (253)–(286).
+- Separated three groups: temporal expressions (adverbial element + preposition); spatial/relational combinations (preposition + noun/adverb); and lexicalized complex prepositions such as `vagard/agard/ard`, `varin/arin`, and `vere`.
+- Added four-field analyses for representative source examples (253)–(257), (260), (263), (266), (270) and (274), preserving exact forms, source segmentation/glosses and idiomatic translations where supplied.
+- Preserved the source's distinction between `=a` glossed IND in the temporal example (254) and `=a` glossed DRCT in spatial examples; rejected surface-form-only normalization.
+- Marked limited/uncertain evidence, including the single attestation of `tah=i`, the restricted `pey` example, and occasional likely Persian loans `jür` and `mes(ɫ)e`.
+- Harsini-specific research only. Audio alignment and speaker review remain pending; Course 2 lesson numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `6ab0e13abc7170db08627d03dc651b72e8f894cd`.
+
