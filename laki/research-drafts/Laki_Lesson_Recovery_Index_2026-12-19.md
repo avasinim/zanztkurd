@@ -4619,3 +4619,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `6458da403243251047a1becd0fb9f1a686687bbd`.
 
+
+
+## 109. Course 2: Harsini ča, če and čī — interrogative pronoun/adjective contrast (148)–(151) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Ča_Če_Čī_Interrogative_Pronoun_Adjective_148_151_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, pp.107–108, examples (148)–(151).
+- Preserved the source's grammatical distinction: `ča` is an interrogative pronoun; `če` is an interrogative adjective; the pronominal `čī` is reported only before the enclitic 3SG copula `=a` in the available Harsini material.
+- Added four-field analyses of (148) `ča` with a verbal predicate, (149) `če` modifying `hösn-ī`, (150) `ya čī=a?`, and (151) exclamatory `če āw xu-īk=a ya!`.
+- Recorded the indefinite suffix on the nominal modified by `če` in (149) and (151), consistent with the source's generalization.
+- Distinguished the surface clitic in (148), glossed DRCT, from the copula `=a` in (150)–(151), glossed COP.PRS.3SG. Same surface spelling does not establish same grammatical function.
+- Preserved the source's translations and token provenance; did not normalize the unusual translation of (148) or invent further examples.
+- Harsini-specific teacher-preparation research only. Audio alignment and speaker validation remain pending; Course 2 lesson numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `1d7e65381e52e2bcdf56eb9ff71b0ae7d85e1ed7`.
+
