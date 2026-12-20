@@ -2,7 +2,7 @@
 
 **پەیوەندی:** وانەی وشەسازیی هارسین، §4.2، وەشانی V4.11  
 **سەرچاوەی سەرەکی بۆ بەراورد:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, pp. 222–225.  
-**بارودۆخ:** تۆماری پشکنینە؛ هیچ نموونەیەک لەم لیستەدا بە پشکنینی لاپەڕەی سەرچاوە پشتڕاست نەکراوەتەوە. هەموو gloss و segmentation ـەکان وەک پێشنیاری دەقی کاری مامەڵەیان لەگەڵ دەکرێت، نەک وەک ئەنجامی پەسەندکراو.
+**بارودۆخ:** هەموو ٤٠ فۆرم و gloss ـە سەرچاوەییەکە بە دەقی گەڕان‌پذیری کتێب، §4.3.2، لاپەڕەکانی 222–225 بەراورد کراون. ئەمە پشکنینی دەقی چاپکراوە، نەک هێشتا پشکنینی وێنەی لاپەڕەکان یان پشکنینی دەنگی. segmentation ـی ئەو شوێنانەی کتێب بە ڕوونی دابەشی نەکردوون، بە شێوەی لێکدانەوەی وانە نیشان دەدرێت.
 
 ## ڕێکاری پشکنین
 
@@ -14,11 +14,11 @@
 
 ## لیستی نموونەکان
 
-1. [ ] - `šü` «مێرد» + `birā` «برا» → `šübirā` «براکەی مێرد (husband’s brother)».
-2. [ ] - `birā` «برا» + `žin` «ژن» → `birāžin` «براژن؛ ژنی برا».
+1. [x] - `šü` ‘husband’ + `birā` ‘brother’ → `šübirā` ‘brother-in-law (husband’s brother)’. (p. 222).
+2. [x] - `birā` ‘brother’ + `žin` ‘wife’ → `birāžin` ‘sister-in-law (brother’s wife)’. (p. 222).
 3. [x] - `bowa` ‘father’ + `žin` ‘wife’ → `bowažin` ‘stepmother (father’s wife)’؛ gloss ـی پێشوو «دایکی دووەم» تەنیا وەک واتای نزیک بوو و فۆرمی وردی سەرچاوە جێگرەوەی کرد. (Belelli 2021: 222).
-4. [ ] - `hāɫu` «خال (برای دایک)» + `žin` «ژن» → `hāɫužin` «ژنی خال».
-5. [ ] - `mamu` «مام (برای باوک)» + `žin` «ژن» → `mamužin` «ژنی مام».
+4. [x] - `hāɫu` ‘maternal uncle’ + `žin` ‘wife’ → `hāɫužin` ‘aunt (maternal uncle’s wife)’. (p. 222).
+5. [x] - `mamu` ‘paternal uncle’ + `žin` ‘wife’ → `mamužin` ‘aunt (paternal uncle’s wife)’. (p. 222).
 6. [x] - `kwiř` ‘son’ + `pādišā` ‘king’ → `kwiř pādišā` ‘prince, king’s son’. (Belelli 2021: 223).
 7. [x] - `kaf` ‘flat surface’ + `köwš` ‘shoe’ → `kaf köwš` ‘sole (of shoe)’. (Belelli 2021: 223).
 8. [x] - `kaf` ‘flat surface’ + `das` ‘hand’ → `kaf das` ‘palm’. (Belelli 2021: 223).
@@ -29,31 +29,31 @@
 13. [x] - `žīr` ‘under’ + `baqaɫ` ‘space located between or under the arms’ → `žīr baqaɫ` ‘armpit’. (Belelli 2021: 223).
 14. [x] - `sar` ‘head, origin’ + `čupī` ‘traditional Kurdish dance’ → `sarčupī` ‘person who leads a row of dancers’. (Belelli 2021: 223).
 15. [x] - `sar` ‘head, origin’ + `āw/āv` ‘water’ → `sarā` ‘spring (head)’. (Belelli 2021: 223).
-16. [ ] - `sā` «خاوەن» لەگەڵ `māɫ` «ماڵ» → `sā māɫ` «خاوەنی ماڵ».
-17. [ ] - `sāhib` «خاوەن» لەگەڵ `ʕazā` «ماتەم» → `sāhib ʕazā` «کەسوکاری مردوو کە بەرپرسی ڕێکخستنی ماتەمە».
+16. [x] - `māɫ` ‘house’ → `sā māɫ` ‘owner of the house, master of the house’. (p. 223).
+17. [x] - `ʕazā` ‘mourning’ → `sāhib ʕazā` ‘relative of the deceased in charge of organizing the funeral’. (p. 223).
 18. [x] - `šīr` ‘milk’ + `-xwar` agent noun from ‘to eat’ → `šīrxwar` ‘suckling child’. (Belelli 2021: 223).
 19. [x] - `fāta` ‘the opening sūra of the Quran’ + `-kar` agent noun from ‘to do’ → `fātakar` ‘person who celebrates a funeral’. (Belelli 2021: 223).
 20. [x] - `xana` ‘henna’ + `-banān` action noun from ‘to block, tie, apply’ → `xanabanān` ‘henna-ing ceremony’. (Belelli 2021: 223).
 21. [x] - `ziɫa` ‘gallbladder’ + `tirik-` present stem ‘to explode, break’ → `ziɫatirik` ‘fear, dread, terror [lit. explosion of the gallbladder]’. (Belelli 2021: 223).
-22. [ ] - `qwitqwit` «قوقە/قوقوقوقی مریشک» + `-kar` ناوی ئەنجامدەر لە کرداری «کردن» + `-a` → `qwitqwitkara`؛ لە شیکردنەوەی وشەسازیی سەرچاوەدا ئەم پێکهاتەیە و واتای «قوقوقوق» بۆی باس کراوە. بە جیا، لە دەقی چیرۆکدا فۆرمی `qwitqwitkara` لە ڕستەی `tö qwitqwitkara kil kird-ī`دا هاتووە (Belelli 2021: 170، [6:112])؛ ئەم بەکارهێنانە بەڵگەی تۆماربوونی فۆرمەکەیە، نەک بە تەنیا بەڵگەی دابەشکردنی مۆرفۆلۆژی.
-23. [ ] - `māɫ` «ماڵ» + `hāɫu` «خال» + `nīšān` «نیشاندان» + `-dar` «دەر/بەخشەر» + `-a` → `(māɫ)hāɫunīšāndara` «ladybird (جۆرێک مێروو) [بە واتای وشەیی: ئەوەی ماڵی خال نیشان دەدات]»؛ لێکدانەوەی «خال» لەگەڵ واتای هارسینیی `hāɫu` هاوتایە.
-24. [ ] - `das` «دەست» + `-gīrān` «گرتن» + `-ī` → `dasgīrānī` «هاوسەرگیری/نامزادی».
-25. [ ] - `nām` «ناو» + `zad-` (بنەڕەتی فارسیی «لێدان») + `-ī` → `nāmzadī` «هاوسەرگیری/نامزادی».
-26. [ ] - `das` «دەست» + `birā` «برا» → `dasabirā` «برا/خوشکی نیوە؛ هاوڕێی زۆر نزیک».
-27. [ ] - `māŋ` «مانگ» + `šöw` «شەو» → `māŋašöw` «شەوی مانگ‌ڕوون».
-28. [ ] - `kala` «سەر» + `šer` «شێر» → `kaɫašer` «کەڵەشێر [بە واتای وشەیی: سەری شێر]».
-29. [ ] - `dā` «دایک» + `kaɫiŋ` «گەورە» → `dā kaɫiŋ` «داپیرە».
-30. [ ] - `bowa` «باوک» + `kaɫiŋ` «گەورە» → `bowa kaɫiŋ` «باپیرە».
-31. [ ] - `zuwān` «زمان» + `gwijar` «بچووک» + `-a` → `zuwān gwij(i)ra` «ئەندامێکی بچووک لە قوڕگ (uvula) [بە واتای وشەیی: زمانی بچووک]».
-32. [ ] - `kal` «کۆن/ویران» + `āsyāw` «ئاسیاو» → `kalāsyāw` «ئاسیاوی کۆن».
-33. [ ] - `bīva` «بێوەژن» + `žin` «ژن» → `bīvažin` «ژنە بێوەژن».
-34. [ ] - `pīr` «پیر» + `mard` «پیاو» → `pīramard` «پیاوی پیر».
-35. [ ] - `pīr` «پیر» + `žin` «ژن» → `pīražin` «ژنە پیر».
-36. [ ] - `kam` «کەم» + `das` «دەست» → `kamdas` «هەژار».
-37. [ ] - `xwaš` «خۆش» + `hāɫ` «دۆخ/بار» → `xwiš(h)āɫ` «دڵخۆش».
-38. [ ] - `bad` «خراپ» + `baxt` «بەخت» → `badbaxt` «بەدبەخت».
-39. [ ] - `řīš` «ڕیش» + `čarmī` «سپی» → `řīčarmī` «پیاوی پیر».
-40. [ ] - `lam` «سک» + `piř` «پڕ» → `lampiř` «دووگیان».
+22. [x] - `qwitqwit` ‘cackle, cluck’ + `-kar` agent noun from ‘to do’ + `-a` → `qwitqwitkara` ‘cackling thing, Cackle-cackle’. (p. 224). The separate narrative attestations are recorded in the source cross-check; they are not needed to establish this Chapter 4 example.
+23. [x] - `māɫ` ‘house’ + `hāɫu` ‘uncle’ + `nīšān` ‘show, display’ + `-dar` agent noun from ‘to give’ + `-a` → `(māɫ)hāɫunīšāndara` ‘ladybird [lit. the one who shows the uncle(’s house)]’. (p. 224).
+24. [x] - `das` ‘hand’ + `-gīrān` ‘taking’ + `-ī` → `dasgīrānī` ‘engagement’. (p. 224).
+25. [x] - `nām` ‘name’ + `zad-` (Persian present stem ‘to hit, strike’) + `-ī` → `nāmzadī` ‘engagement’. (p. 224).
+26. [x] - `das` ‘hand’ + `birā` ‘brother’ → `dasabirā` ‘half-brother, best friend’. (p. 225).
+27. [x] - `māŋ` ‘moon’ + `šöw` ‘night’ → `māŋašöw` ‘moonlight night’. (p. 225).
+28. [x] - `kala` ‘head’ + `šer` ‘lion’ → `kaɫašer` ‘rooster [lit. lion-head]’. (p. 225).
+29. [x] - `dā` ‘mother’ + `kaɫiŋ` ‘big’ → `dā kaɫiŋ` ‘grandmother’. (p. 225).
+30. [x] - `bowa` ‘father’ + `kaɫiŋ` ‘big’ → `bowa kaɫiŋ` ‘grandfather’. (p. 225).
+31. [x] - `zuwān` ‘tongue’ + `gwijar` ‘small, little’ + `-a` → `zuwān gwij(i)ra` ‘uvula [lit. small tongue]’. (p. 225).
+32. [x] - `kal` ‘old, ruined’ + `āsyāw` ‘mill’ → `kalāsyāw` ‘old mill’. (p. 225).
+33. [x] - `bīva` ‘widowed’ + `žin` ‘woman’ → `bīvažin` ‘widow’. (p. 225).
+34. [x] - `pīr` ‘old’ + `mard` ‘man’ → `pīramard` ‘old man’. (p. 225).
+35. [x] - `pīr` ‘old’ + `žin` ‘woman’ → `pīražin` ‘old woman, old lady’. (p. 225).
+36. [x] - `kam` ‘bit, little’ + `das` ‘hand’ → `kamdas` ‘poor’. (p. 225).
+37. [x] - `xwaš` ‘good, happy’ + `hāɫ` ‘state’ → `xwiš(h)āɫ` ‘happy’. (p. 225).
+38. [x] - `bad` ‘bad’ + `baxt` ‘luck’ → `badbaxt` ‘poor, miserable’. (p. 225).
+39. [x] - `řīš` ‘beard’ + `čarmī` ‘white’ → `řīčarmī` ‘old man’. (p. 225).
+40. [x] - `lam` ‘belly, stomach’ + `piř` ‘full’ → `lampiř` ‘pregnant’. (p. 225).
 
 ## تێبینیی کۆتایی
 
@@ -63,3 +63,10 @@
 - ئەگەر لاپەڕەی سەرچاوە بەردەست نەبوو، ئەو خاڵە بە «نەپشکنراو» بمێنێتەوە؛ پڕکردنەوەی بۆشایی بە گومان ڕێگەپێدراو نییە.
 
 
+
+
+## تێبینیی سنووری پشکنین
+
+هەموو ٤٠ نموونەکە لە دەقی گەڕان‌پذیری وەشانی 2021 ـی کتێبەکەدا بەراورد کراون؛ ژمارەی لاپەڕە لەگەڵ هەر نموونەیەک دانراوە. ئەم پشکنینە پشتڕاستکردنەوەی فۆرم و gloss ـی چاپکراوە، بەڵام segmentation ـی ناوەکیی هەر وشەیەک تەنیا ئەو کاتە وەک فۆرمی سەرچاوە نیشان دەدرێت کە کتێب خۆی دابەشی کردبێت. پشکنینی وێنەی لاپەڕەکان و پشکنینی دەنگی corpus هێشتا جیاوازن و تەواو نەکراون.
+
+**بەڵگەی سەرچاوە:** Belelli (2021), §4.3.2, pp. 222–225؛ دەقی بەردەستکراوی کتێب: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
