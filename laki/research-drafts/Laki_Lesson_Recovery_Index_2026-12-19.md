@@ -5983,3 +5983,16 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Contrast: Imperfect `ma-` vs Past Subjunctive `bi-`; both may involve a Past stem and in some forms `-ā-`, but their morphology and functions differ. Imperfect denotes past duration, repetition or habit; Past Subjunctive is a distinct mood used especially in past-irrealis conditional protases.
 - Primary source: Belelli (2021), §3.13.7.2, printed pp.170–172; Fattah (2000:376), as cited therein. DOI 10.20378/irb-51703.
 - Corpus audio listening and native-speaker review remain pending. Research archive only; not a learner-facing lesson.
+
+
+## Section 206 — Corpus examination of Harsini Imperfect examples (345)–(347)
+
+- File: `laki/research-drafts/Course2_Harsini_Imperfect_Corpus_Examples_345_347_Section_206_v0_1.md`
+- Commit: `fc498d493776d8b10d77dfcf94f8f328d19fe0ba`
+- Belelli (2021), §3.13.7.2, pp.170–172: Harsini Imperfect is formed with `(=a) ma-` + Past stem + personal endings; the construction is identified as specific to the Laki-Kermānshāhi dialect group.
+- Example (345) `ma-rasy-ā-m`, gloss `IND-arrive.PST-IMPF-1SG`, ‘I was arriving/reaching’; source attributes the form to Fattah (2000:378). Here `-ā-` is analyzed as an Imperfect infix for stems ending in /ī/ or /y/.
+- Example (346) `töwirg=a ma-wāry-ā-ø`, ‘It was hailing hailstones’; gloss marks `IMPF?`. Because 3SG has a zero ending, Belelli note 132 leaves open whether /ā/ is an infix, a postverbal particle `=ā` expressing repetition/emphasis, or part of the stem.
+- Example (347) repeats `ma-wāry-ā-ø` in a temporal clause: `zamānī mi dözī-m=a ... töwirg=a ma-wāry-ā-ø ... surāx=a ma-kird-ø`, ‘when I stole this camel of yours, it was hailing hailstones ... (the hail) was making holes’ [6:186–188].
+- Distinguish `-ā-` (proposed bound Imperfect infix), `=ā` (possible enclitic/postverbal particle in the ambiguous hail example), and `=a` in `dözī-m=a` (Present 3SG clitic copula).
+- Source note 131 contrasts the Laki-Kermānshāhi construction with other Southern Kurdish varieties, where a durative `-(y)ā-` infix or other strategies occur.
+- Audio segment [6:186–188] and native-speaker phonetic review remain pending. Research archive only.
