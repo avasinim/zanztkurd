@@ -618,7 +618,7 @@ An unmarked noun is formally singular in its simplest form, but its interpretati
 
 **Example, four-part analysis — `dit=i döwim`:**
 1. **Source form:** `dit=i döwim` [2:40].
-2. **Morphological segmentation:** `dit=i` (daughter=EZ) + `d öwim` (second); preserve the source spelling in the citation and verify glyphs against the page image before learner use.
+2. **Morphological segmentation:** `dit=i` (daughter=EZ) + `döwim` (second); preserve the source spelling in the citation and verify glyphs against the page image before learner use.
 3. **Word-by-word gloss:** daughter=EZ + second.
 4. **Linguistic analysis:** the enclitic links the head noun to the following ordinal modifier; the source translation is ‘the second daughter’. The particle is attested but its spoken realization varies.
 
