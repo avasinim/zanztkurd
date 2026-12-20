@@ -24,7 +24,7 @@ The source identifies *a(ga)r* as the most frequent conditional conjunction. How
 | (456) | Rare Indicative protasis | *ar*; Present Indicative in the protasis, explicitly described by the author as rare but apparently possible. |
 | (457) | Future-oriented condition conceptually prior to the main event | *agar*; Preterite in the protasis interpreted by the author as Past Subjunctive-like; Subjunctive forms in the apodosis. |
 | (458) | Chained conditions with a past counterfactual interpretation | Repeated *ar* clauses; source gloss contains an unresolved 1SG subject / 1PL verb mismatch in *bī-m*. |
-| (459) | Unrealized past counterfactual | *a(ga)r*; Past Subjunctive protasis and Imperfective apodosis; example cited from Fattah (2000: 736). |
+| (459) | Unrealized past counterfactual | *a(ga)r*; Past Subjunctive protasis and Imperfective apodosis; cited as Fattah (2000: 736) in §3.14.2.4, but the same string is cited as Fattah (2000: 763) in §3.13.7.3, example (348); citation discrepancy unresolved. |
 | (460) | Ambiguous past conditional | *a(ga)r*; Imperfective forms in both clauses; source preserves a real-past reading and a counterfactual-past reading. Cited from Fattah (2000: 735). |
 | (461) | ‘On the condition that’ | *va šartī (ki)*; Present Indicative main clause and Present Subjunctive dependent clause. Cited from Fattah (2000: 738). |
 | (462) | ‘Unless’ / exceptive condition | *ma(ga)r (ya ki)*; in the attested token *magar* introduces the condition that cancels the otherwise expected action. |
@@ -88,7 +88,7 @@ This synthesis does not replace those token-level records. The four-field audit 
 
 - Inspect the official PDF page images for pp.208–211 and compare every transcribed form and gloss.
 - Retrieve and align audio and full context for conversational examples (454), (455), (456), (457), (458), (462), and (463).
-- Cross-check Fattah (2000: 735, 736, 738) for (459)–(461), as cited by Belelli.
+- Cross-check Fattah (2000: 735, 736, 738) for (459)–(461), as cited by Belelli; note that the identical string in (459)/(348) is also cited to p.763 elsewhere in Belelli, so the p.736/p.763 discrepancy must be resolved from Fattah's original pages.
 - Resolve, where possible, the person/number mismatch in (458), the clitic analysis in (463), and the alternative readings of (460).
 - Review the full chapter's terminology and consistency before converting the research audit into learner-facing course prose.
 
