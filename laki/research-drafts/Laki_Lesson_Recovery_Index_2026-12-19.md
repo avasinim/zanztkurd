@@ -5007,3 +5007,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: 6f3c703e6f3ea4b925fe8182a5de0f0515fa0bf4.
 
+
+
+## 136. Course 2: Harsini time adverbs (§3.9.2) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Time_Adverbs_Section_3_9_2_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.9.2, printed pp.127–128, in the four-field format.
+- Distinguished adjective-adverbs (*zü* ‘early’, *dīr* ‘late’), deictic/nominal forms (*īmšöw, īla, anjā, iska*), Arabic-origin adverbs, and other lexical time expressions.
+- Preserved the multiple functions of *har*: indefinite adjective, intensifying discourse particle, and emphatic adverbial particle; in [1:119] the source gives a repetitive/reiterative reading with caution.
+- Recorded *-hā* in *modat(h)ā* as an adverbial marker and the comparable Harsini *-al* in *zim(is)sānal*, explicitly preserving the latter's citation to Fattah (2000:654).
+- Did not infer a productive *-an* suffix from *baʕdan* or impose unsupported segmentations on lexical forms.
+- Page-image review, corpus audio/transcript alignment, and direct verification of Fattah (2000:654) remain pending.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: 41e34859868db593cbbdbe63058db823c43b8265.
+
