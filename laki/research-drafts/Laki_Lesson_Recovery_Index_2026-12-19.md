@@ -4012,3 +4012,43 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Keep dialect scope Harsini-specific and resolve historical Course 2 lesson numbering before official assignment.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 78. Course 2 adpositions: Harsini primary/secondary prepositions and circumpositions (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Adpositions_Teacher_Preparation_v0_1.md`.
+
+### 78.1. System overview (Belelli 2021, §3.11, pp. 131–142)
+
+- Harsini adpositions include primary prepositions, secondary prepositions and a small number of circumpositions. Complex prepositions combine nouns, adjectives or adverbs with a primary preposition or Ezafe.
+- The source stresses that this inventory is relevant to Laki-Kermānshāhi dialect comparison; the evidence here remains Harsini-specific.
+
+### 78.2. Primary prepositions (§3.11.1, pp. 131–136)
+
+- `va` is highly polysemous: ‘from, to, at, in, with, by, (made) of’; also Location, Source/Origin, Goal/Recipient/Addressee, Manner, Means, Instrument and Material.
+- Cliticized `=a` is glossed `=DRCT`, usually Goal but also Source/Origin, Location and resultant-state complements; it may attach to verbs or non-verbal elements. Variant `=ar/=r` is noted. Do not conflate this with formally identical verbal-particle uses.
+- Other forms: `až` ‘from’; `ařā` ‘to, for’; rare/uncertain `čü` ‘as’; `bī` ‘without’; one-off `az` ‘from’; likely Persian-influenced `bi` ‘to, by’, `bā` ‘with’, and `dar` ‘in’.
+- With bound pronouns, `va` shows epenthetic /n/; clitic `=a` also shows nasal insertion in cited examples. `ařā` selects vowel-initial bound-pronoun forms; 3SG variants `aře/ařāy`, and 3PL `ařyān` (not *`ařāyān`).
+
+### 78.3. Secondary prepositions (§3.11.2, pp. 136–140)
+
+- Temporal adverb+noun/preposition combinations: `var až` ‘before’, `qabl a` ‘before’, `baʕd a` ‘after’.
+- Spatial preposition+adverb/noun combinations include `va/=a bān` ‘on/over’, `bin` ‘under/to/from’, `diɫ` ‘inside’, `dombāɫ` ‘after/in search of’, `dövr` ‘around’, `lā` ‘beside/near’, `mil` ‘on/at’, `nām` ‘inside/among’, `nwā` ‘before/in front’, `ʕonwān` ‘as’, and one-off `pey` ‘after’.
+- When both `va/=a` and `ařā` (or `vere`) are available, the latter generally emphasizes movement; the introducing preposition may sometimes be omitted.
+- Other likely Persian loans include `jür` and `mes(ɫ)e` ‘like/as’.
+
+### 78.4. Circumpositions (§3.11.3, pp. 141–142)
+
+- A preposition (simple or complex) combines with a clitic attached to the end of the modified nominal. The preposition carries most meaning; the postposed element emphasizes movement or adds a figurative sense.
+- Attested patterns listed by Belelli: `va/=a ... =(a)rā`, `va/=a ... =(i)rā`, `va/=a mil ... =arā`, `va/=a ... =ā`, with possible `va/=a ... =ava` in one example.
+- Full examples (287 onward) require page-level verification before a learner paradigm is prepared.
+
+### 78.5. Publication safeguards
+
+- Preserve the four-part comparison: exact source form, supported segmentation, word-by-word gloss, linguistic analysis.
+- Do not infer morphological case from semantic roles such as Source or Goal.
+- Keep independent `va`, clitic `=a`, directional particle and verbal-particle lookalikes distinct.
+- Mark rare, borrowed and unclear forms; verify pp. 131–142, especially circumposition examples, corpus audio and Harsini speaker interpretations.
+- Keep Harsini scope explicit and resolve historical Course 2 numbering before official assignment.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
