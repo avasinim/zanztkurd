@@ -4374,3 +4374,18 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide comparison, learner-facing adaptation, assessment and final editorial approval remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Teacher-preparation file commit: `056527dc9c6bf947c3075d74b92e26fd5d5fbdf4`.
+
+
+## 94. Course 2: Harsini verbal particles — four-field example audit (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Verbal_Particles_Four_Field_Example_Audit_v0_1.md`.
+
+- Supplements the existing §83 complex-verbs note; does not create a new learner lesson or duplicate the topic.
+- Expanded the source-attested primary Harsini examples (301), (302), (303), (308) and the single =ow token into four fields: exact source form, segmentation, word-by-word gloss and linguistic analysis.
+- Kept the Fattah-only examples (307) and (309) explicitly marked as secondary-source evidence, not primary Harsini corpus tokens.
+- Distinguished literal compositional readings from idiomatic translations, and separated verbal particles from copulas and bound pronouns.
+- Preserved uncertainty for =(a)r with dā-/de-, the reported preverb dir-, and the possible relationship between verbal particles and circumpositional clitics.
+- No new examples, paradigms or particle meanings were invented.
+- Harsini-specific editorial supplement only. Printed-page image review, corpus audio/speaker validation and final editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `8b299197b5a232403881263dd8d21a864e1e5c58`.
