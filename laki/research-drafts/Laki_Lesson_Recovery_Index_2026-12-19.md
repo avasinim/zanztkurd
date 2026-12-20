@@ -5649,3 +5649,15 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Defined a timestamped audio/transcription comparison protocol. No WAV listening, timestamp alignment, speaker validation or transcription correction is claimed.
 - Research access audit only; no learner catalog, lessons/index.json, production data, main branch or deployment changed.
 - Audit file commit: e2f5828ba4486206ef2449c1c1c117ae46b6d6ec.
+
+
+## 182. Course 2: Harsini corpus access, integrity manifest and audio workflow (2026-12-20)
+
+**New audit:** laki/research-drafts/Course2_Harsini_Corpus_Access_Integrity_and_Audio_Workflow_Section_182_v0_1.md.
+
+- Captured the repository-displayed MD5 identifiers and sizes for `laki-harsin_all-texts.pdf` (1.4 MB; c24f6468370b2204cfe4fd5a48f1722b), `laki-harsin_audio-files.zip` (514.0 MB; 04e40f0909c669c787340b944cc41f5c), and `laki-harsin_corpus-overview.pdf` (132.2 kB; 509d35231cc04a212007f17972550160).
+- Recorded the accessible landing page, PDF preview shell and direct download URLs. The preview shell did not expose parsed page text and direct binary download failed in the current route; checksums are repository-reported and have not been locally recalculated.
+- Added acquisition/integrity protocol, archive inventory checklist, provenance-safe alignment queue and annotation schema.
+- Explicitly keeps seven-text Harsini corpus separate from DoBeS `laki_conv_1`; no WAV listening or utterance alignment is claimed.
+- Access/reproducibility manifest only; no learner catalog, lessons/index.json, production data, main branch or deployment changed.
+- Manifest file commit: c76b0c2e00f2ae4ed942c93b5ab15797f21fbfba.
