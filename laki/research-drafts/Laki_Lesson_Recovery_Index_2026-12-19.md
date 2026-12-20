@@ -5503,3 +5503,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Revisited §3.1.6.2: distinguished demonstrative =a from homophonous copula, Indicative, and directional particles; retained syntactic/gloss-based analysis.
 - Searchable primary text and exact examples inspected; page-image/audio and cross-variety checks remain pending. Research audit only, not learner-facing; no learner catalog, lessons/index.json, production data, or deployment changed.
 - Audit file commit: 9759b208d4373a3bd557fac5be2a911e704c9c71.
+
+
+## 170. Course 2: Harsini interrogatives (§3.5), examples (146)–(170), Belelli (2021), pp.107–111 (2026-12-20)
+
+**New four-field audit:** laki/research-drafts/Course2_Harsini_Interrogatives_Section_3_5_Examples_146_170_Four_Field_Audit_v0_1.md.
+
+- Recorded the Harsini interrogative inventory: kī, ča/če/čī, čü, čijürī, čan(ī), ku/kura, key, ařā, kām, and rhetorical particle mar.
+- Audited examples (146)–(151), distinguishing human pronoun kī, pronoun ča, adjective če, restricted pronominal čī, and exclamatory če.
+- Audited manner/quantity forms (152)–(155), preserving the source gloss discrepancy in (154) rather than silently correcting it.
+- Audited place/time/reason forms (156)–(160), retaining ellipsis in (158) and identifying (160) as cited from Fattah.
+- Audited kām and rhetorical particle mar in (161)–(162); marked (161) as Fattah-cited.
+- Audited preposition + interrogative constructions (163)–(170): ařā ku/kura, vere ku/kura, va ku, va kī, ařā ča, va pey če. Fattah-cited examples (165) and (168) remain separately attributed.
+- Verified against searchable primary PDF text, pp.107–111; image/audio and cross-variety checks remain pending. Research audit only, not learner-facing; no learner catalog, lessons/index.json, production data, or deployment changed.
+- Audit file commit: 45927c1e0c629e8e8392c0db0ddfb68e0735dd0f.
