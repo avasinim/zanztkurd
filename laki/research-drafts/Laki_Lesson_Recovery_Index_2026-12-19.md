@@ -6060,3 +6060,14 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - `har čī` دەربڕینی نەناسراوی دژەهۆکارییە؛ `ki` دەتوانێت بەدوایدا بێت، بەڵام لە نموونە بەڵگەدارەکاندا نییە.
 - `ma-gīrd-ī` بە شێوەی Indicative تۆمار کراوە؛ نابێت بەهۆی وەرگێڕانەوە بگۆڕدرێت.
 - سنوور: تەنیا یەک نموونەی ڕوون؛ پشکنینی دەنگی [6:136] و `va gīr` و پشتڕاستکردنەوەی قسەکەر هێشتا ماوە.
+
+
+## بەشی ٢١٤ — ڕستە مەرجییەکان (`a(ga)r`)
+- فایل: `laki/research-drafts/Course2_Harsini_Conditional_Clauses_Argar_Examples_454_463_Section_214_v0_1.md`
+- سەرچاوە: Belelli (2021), §3.14.2.4، لاپەڕەکانی چاپکراوی 208–211، نموونە (454)–(463).
+- `a(ga)r` «ئەگەر»؛ جیاکردنەوەی protasis (ڕستەی مەرج) و apodosis (ڕستەی ئەنجام).
+- مەرجی ڕێگەپێدراوی ئێستا/داهاتووی نزیک: زۆرجار Present Subjunctive لە protasis و Present Indicative یان Imperative لە apodosis؛ نموونە (454)–(456).
+- مەرجی داهاتوو کە پێش ئەنجامەکەیە: Preterite/Pluperfect لە protasis بە کارکردی Past Subjunctive؛ نموونە (457)–(458).
+- مەرجی پێچەوانەی ڕاستی لە ڕابردوو: Past Subjunctive لە protasis و Imperfective لە apodosis؛ نموونە (459)؛ نموونە (460) دووخوێندنەوەییە.
+- ئامرازی دیکە: `va šartī (ki)` «بە مەرجێک کە»، `ma(ga)r (ya ki)` «مەگەر»، `arā na` «ئەگەر نا»؛ نموونە (461)–(463).
+- تێبینی: (459) دووبارەی (348) ـە؛ Fattah page citation لە سەرچاوەدا بە دوو ژمارەی جیاواز هاتووە؛ پشکنینی دەنگی و چاپی سەرەکی هێشتا ماوە.
