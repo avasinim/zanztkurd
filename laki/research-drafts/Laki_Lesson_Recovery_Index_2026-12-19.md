@@ -5051,3 +5051,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Page-image review, corpus transcript/audio alignment, and clause-level scope/prosody checks remain pending. Findings are limited to Harsini, not generalized to all Laki varieties.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: cf398d7501e4da33e5832e18fc9e4861d82a74b0.
+
+
+## 139. Course 2: integrated Harsini adverb system (§3.9) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Adverbs_Section_3_9_Integrated_Synthesis_v0_1.md.
+
+- Synthesized Belelli (2021), §3.9, printed pp.126–128, across manner, time, place, and quantity/degree without adding new corpus tokens.
+- Recorded the author's broad definition of adverbs, their formal overlap with prepositions, and the distinction between clause/discourse functions and modification of adjectives or other adverbs.
+- Distinguished adjective-adverbs from nominal-featured adverb-nouns; summarized source-noted Persian/Arabic borrowing and suffix patterns without claiming unsupported productivity.
+- Compared the four semantic categories and clarified boundaries with prepositions, discourse particles, and comparison/superlative constructions.
+- Preserved cautions around reduplication, *va/=a* + abstract noun, homonymous *har* and *=a*, and the need for full clause context.
+- Identified official Bamberg Harsini corpus WAV/PDF materials as the next verification resource; audio/transcript alignment and page-image review remain pending.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: ac7e9861312f03c67ba384075b22ba9905a44e41.
