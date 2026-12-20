@@ -6574,3 +6574,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Distribution: Past clitic copula forms the Pluperfect but is not attested as the main predicate of past copular clauses in the available Harsini material; affirmative and negative past copular clauses instead use the full Preterite of `bīn` ‘be, become’.
 - Distinguishes the negative independent Present copula from verbal negative prefixes `ni-` and `na-`; preserves parenthesized variants.
 - Evidence limits: Harsini-specific; searchable source text checked, but visual glyph-by-glyph inspection and independent audio review remain pending. Research draft only.
+
+
+## Section 268 — Harsini bīn ‘be, become’: Present Indicative and Present Subjunctive (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Bin_Become_Be_Present_Indicative_Subjunctive_Section_268_v0_1.md`
+- Commit: 773b9215991d118e1f9db1bf9d00240f35d8e4ef
+- Focus: Belelli (2021), §3.13.11.2, printed pp.181–183, examples (361)–(366): Past stem `bī-`, Present stem `bu-`; Present Indicative affirmative/negative paradigms; Present Subjunctive affirmative/negative paradigms; 2SG/2PL Imperative and Prohibitive forms.
+- Morphophonology: initial /b/ undergoes lenition to /w/ after modal and negative morphemes, with secondary coalescence; underlying intermediate forms are reconstructed.
+- Function: Present Indicative primarily means ‘become’ because Present copula normally expresses ‘be’; Present Subjunctive expresses both ‘be’ and ‘become’. One example appears to use the Subjunctive instead of Preterite, possibly under Persian influence.
+- Evidence limits: the source reconstructs many paradigm cells from sparse Harsini attestations and Fattah (2000:522ff.); some forms need native-speaker confirmation, and /wī/ > /ü/ contraction is unclear. Audio and cross-dialect review pending. Research draft only.
