@@ -6603,3 +6603,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Past progressive: Preterite auxiliary + Imperfect main verb; example (386) cited from Fattah (2000:505).
 - The synthetic Imperfect already commonly expresses progressive meaning; the periphrasis is an alternative emphasizing event development. Source explicitly states the periphrasis does not permit negation; no negative forms invented.
 - Evidence limits: Harsini-specific; corpus vs secondary examples distinguished. Searchable primary source text checked; audio, visual page inspection, and native-speaker testing pending. Research draft only.
+
+
+## 12. Appendix and full recovery-index backup (2026-12-20)
+
+- Full snapshot: `laki/appendices/Avasin_Laki_Recovery_Index_Backup_2026-12-20.md` (preserves the complete recovery index through Section 270 before this archive record was added).
+- Focused appendix: `laki/appendices/Avasin_Laki_Research_Appendix_Sections_266-270_2026-12-20.md` (inventory, research findings, source boundaries, original file blob SHAs, and validation limitations for Sections 266–270).
+- Both archive artifacts are stored on branch `docs/laki-harsini-syntax-continuation-2026-12-20`; they are not learner-facing lessons and do not certify publication readiness.
+- Original individual research files remain authoritative; this appendix supplements rather than replaces them.
