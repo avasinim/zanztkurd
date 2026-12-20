@@ -4932,3 +4932,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Full page-image review, audio/transcript alignment, speaker validation, and cross-dialect comparison remain pending.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Synthesis commit: e3ae6cb7242431a4f57d6966d686044ce091d485.
+
+
+## 131. Course 2: Harsini kwil, (h)ame, and tamām — totality and ‘all/everyone’ (201)–(205) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Kwil_Hame_Tamam_Totality_Examples_201_205_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.6, pp.116–117, examples (201)–(205), with source form, morphological segmentation, word-by-word meaning, and linguistic analysis.
+- Distinguished *(h)ame* ‘everybody/everyone/all’, *tamām* ‘all/whole’, and *kwil* ‘everybody/everyone/all’ without treating them as fully interchangeable.
+- Preserved the source's evidence limit: *(h)ame* occurs once adjectivally in the Harsini texts; its possible pronominal use is an inference by analogy with Persian, not an additional corpus attestation.
+- Kept *tamām* classified as an adjective, with its single cited example (202).
+- Distinguished pronominal *kwil* in (203)–(204) from complex *kwil čī* ‘everything’ in (205).
+- Separated the plural bound form *=yān* from the 3SG verb in (204); agreement is with the agent ‘she’, not the plural object set.
+- Full page-image review, audio/transcript alignment, speaker validation, and cross-dialect comparison remain pending.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: 066a464ee509055058e259083304017e0ba1e45f.
