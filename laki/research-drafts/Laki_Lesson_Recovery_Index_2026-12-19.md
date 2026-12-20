@@ -2135,3 +2135,73 @@ When the condition was possible in the past but did not become true (a counterfa
 6. This evidence documents Harsini as described by Belelli; it is not sufficient to impose the same conditional system on all Laki varieties.
 
 **Disposition:** §3.14.2.4, pp.208–210, has been audited against examples (454)–(459). The four conditional patterns and the source's uncertainty are recorded. This section is a research audit, not an approved learner lesson. The next stage is to reconcile the whole §3.14 subordination unit and then proceed to Chapter 4 word formation (derivation, reduplication, and compounding), without silently changing the existing course numbering.
+
+
+## 37. Consolidated audit of Harsini subordination (§3.14.2)
+
+**Primary source:** Sara Belelli (2021), §3.14.2–§3.14.2.4, pp.197–210. This section reconciles research units 33–36; it does not create a new grammatical claim or a new learner-lesson number.
+
+### 37.1. Source-to-section crosswalk
+
+| Source subsection | Printed pages | Recovery Index unit | Main scope |
+|---|---:|---:|---|
+| §3.14.2 / §3.14.2.1 | 197–199 | 33 | General subordination; complement clauses |
+| §3.14.2.2 | 199–202 | 34 | Relative clauses |
+| §3.14.2.3 | 202–208 | 35 | Temporal, purposive, consequential, causal, concessive, comparative adverbial clauses |
+| §3.14.2.4 | 208–210 | 36 | Conditional clauses |
+
+The page ranges intentionally overlap at the subsection boundaries: the source begins adverbial clauses on p.202 and conditional clauses on p.208. Do not treat this overlap as duplicated lesson content.
+
+### 37.2. Unified description and distinctions
+
+1. **General subordination:** `ki` and its attested variants `ka`, `gi`, `ga` occur across several subordinate constructions. Their precise function must be read from syntax and context; do not translate every occurrence mechanically as the same English word.
+2. **Complement clauses:** the dependent clause functions as subject or object of a predicate. The complementizer may be omitted, while the complement relation remains recoverable from the construction and context.
+3. **Relative clauses:** the dependent clause modifies a nominal antecedent. The relative enclitic `=ī` belongs to the nominal head in the constructions described in §3.14.2.2; it is not interchangeable with the complementizer `ki`. Homophonous forms must be disambiguated syntactically.
+4. **Adverbial clauses:** semantic relations include time, purpose, consequence, cause, and concession. The source reports no comparative adverbial clause in its available material; this is a corpus limitation, not a claim of grammatical impossibility.
+5. **Conditional clauses:** `a(ga)r` marks the protasis. Present Subjunctive, Past forms, Past Subjunctive, and Imperfective have different functions according to realizability and temporal interpretation. The source records exceptions and unresolved possibilities; these must remain visible.
+
+### 37.3. Mood, tense, and clause-linking: no mechanical rule
+
+Belelli's account motivates verb-form selection semantically. The following are teaching-level generalizations only when accompanied by the qualifications in the relevant units:
+
+- Indicative is associated with factual or asserted content, especially after predicates of saying, knowing, observing, and believing.
+- Subjunctive is associated with uncertainty, contingency, necessity, hope, decision, and finite purpose clauses.
+- Imperfective is associated with irreality, including the apodosis of past counterfactual conditionals.
+- Temporal and anteriority interpretations can license Past forms in a realizable future-oriented protasis; these forms are not thereby reclassified as a Past Subjunctive paradigm.
+- Parataxis and complementizer omission are attested. Lack of an overt conjunction does not by itself prove that two clauses are syntactically independent.
+
+These are tendencies and construction-specific observations, not a universal mood-agreement formula. See units 33, 35, and 36 for the source examples and qualifications.
+
+### 37.4. Editorial and evidence controls before learner publication
+
+| Control | Required treatment |
+|---|---|
+| Dialect scope | Label the evidence Harsini throughout; do not generalize to all Laki varieties without comparison. |
+| Source forms | Preserve transcription, parentheses, clitics, allomorphs, and source example numbers exactly. |
+| Four-part analyses | Keep source form, morphological segmentation, word-by-word gloss, and linguistic analysis separate. |
+| Ambiguity | Mark unresolved segmentation or homophony; do not force a single analysis. |
+| Audio | Check clause boundaries, pauses, prosody, reduced forms, and disputed readings against the recorded corpus. |
+| Translation | Keep source translation distinct from the word-by-word gloss; do not repair unusual source wording silently. |
+| Citation | Retain Belelli's page and example references; retain secondary Fattah references as citations reported by Belelli, not as independently checked originals. |
+| Pedagogy | Build exercises only after the source audit, dialect comparison, and speaker review; do not present this research index as a finished course. |
+
+### 37.5. Outstanding source checks
+
+1. Recheck the segmentation and glosses of examples (417)–(422), especially bound pronouns, direct-speech boundaries, and the difference between complementizer omission and parataxis.
+2. Recheck the relative-marker allomorphs and the exceptional demonstrative-plus-`=ī` example (426) against the PDF page image and audio where available.
+3. Verify the source transcription, pauses, and translation alignment for adverbial examples (432)–(453), particularly examples presented with ellipsis or reduced forms.
+4. Keep the source's uncertainty about the possible Imperfective protasis in past counterfactuals unresolved; do not supply a paradigm from analogy.
+5. Verify the Fattah page reference for the past-counterfactual example (459) against the original Fattah source before presenting it as an independently confirmed citation. Belelli's printed reference is recorded as Fattah (2000:736) in this example; any differing page reference elsewhere must be reconciled, not silently harmonized.
+
+### 37.6. Disposition and next source unit
+
+The four subordination subsections are now represented as a continuous, cross-referenced research sequence in Recovery Index units 33–36, with this unit 37 serving as their editorial reconciliation. This does not certify the examples as audio-verified or approve the material for learner publication.
+
+The next primary-source chapter is **Chapter 4: Word formation**, beginning on p.213:
+- §4.1 Derivation, p.213;
+- §4.2 Reduplication, p.218;
+- §4.3 Compounding, p.220;
+- §4.3.1 Copulative compounds, p.220;
+- §4.3.2 Determinative compounds, p.222.
+
+Do not assign these source subsections new official course lesson numbers until the previously documented lesson-number conflict (especially lessons 35–40) has been resolved against the approved course plan.
