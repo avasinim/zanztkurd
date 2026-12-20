@@ -4588,3 +4588,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `ba012fecf7eae6ca93116c5647a7ec12a87b1fe3`.
 
+
+
+## 107. Course 2: Harsini ařā and va with interrogatives — four-field audit (163)–(168) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Arā_Va_Interrogative_Prepositions_163_168_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, pp.110–111, examples (163)–(168), comparing `ařā ku/kura` with `va ku/kī`.
+- Added four-field analyses for all four cited forms: (163) `ařā ku=a` ‘Where are you going?’; (164) `ařā kura` ‘Where shall we go?’; (167) `va ku` in ‘Where did you come from?’; and (168) `va kī` ‘from whom?’.
+- Preserved the source distinction between destination/Goal with `ařā` and Source/Origin in the complete `va ku` clause. Although the source's category heading gives ‘where from/to?’, example (167) specifically means ‘Where did you come from?’; no unsupported destination example was inferred.
+- Kept the `=a` in `ku=a` in example (163) attached to the interrogative and glossed IND, not the directional clitic `=a` from the adposition chapter.
+- Distinguished Harsini corpus examples [2:86] and [7:39] from the Fattah (2000: 690) citation for `va kī`.
+- Compared the forms with Section 106's `vere ku/kura` without claiming interchangeability.
+- Harsini-specific teacher-preparation research only. Audio alignment and speaker validation remain pending; Course 2 lesson numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `88cd5a3276772bf4aa1c9be606749e343034069f`.
+
