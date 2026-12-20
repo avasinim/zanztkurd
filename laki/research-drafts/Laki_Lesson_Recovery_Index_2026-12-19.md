@@ -5196,3 +5196,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Findings are restricted to Harsini. No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: a6252af773e400dba34709d0586045c12f8320b2.
 
+
+
+## 149. Course 2: Harsini temporal adverbial clauses (§3.14.2.3), examples (432)–(443) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Adverbial_Clauses_Temporal_Section_3_14_2_3_Examples_432_443_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2022), §3.14.2.3, printed pp.202–205, using the four-field format.
+- Scoped this installment to temporal relations; the section's purpose, consequence, cause, concession, and comparison types are deferred.
+- Recorded concomitance with *ki* (432); temporal *tā* ‘until’ (433) and scalar *tā* ‘as much/as far as’ (434); immediate succession *iska (ki)* (435); *baʕd (a ya) ki* ‘after’ (436)–(437); *vaxtī (ki)* ‘when’ (438)–(439); *zamānī (ki)* ‘when’ (440); preposition + temporal phrase constructions (441)–(442); and paratactic temporal sequencing with Pluperfect (443).
+- Retained source gloss uncertainty in (440), and flagged corpus/audio/page-image review for all listed tokens. Findings limited to Harsini.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: 2f1be38e260f98092befca9498ed0052694e8072.
+
