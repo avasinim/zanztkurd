@@ -2455,9 +2455,9 @@ Important controls:
 Reopen the complete scan of pp.222–226 to finish the dependent determinative-compound analysis and verify all diacritics, spacing, and morphological boundaries. Only after that should the compounding material be turned into learner exercises. No official lesson number is assigned because the course numbering conflict remains unresolved.
 
 
-## 41. Harsini dependent determinative compounds: full source-text audit (§4.3.2, pp.222–225)
+## 41. Harsini dependent determinative compounds: provisional working inventory (§4.3.2, pp.222–225)
 
-**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.3.2, printed pp.222–225. This section records the dependent determinative subtype separately from the descriptive subtype already inventoried in Section 40. The book describes Harsini, so the forms below are not automatically representative of every Laki variety.
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.3.2, printed pp.222–225. This is a **provisional working inventory**, not a completed source-verified transcription. The official PDF search index confirms the section heading and page location, but did not expose the body text or match the individual forms below. These entries must therefore be checked directly against page images before being treated as verified. The book describes Harsini, so the forms below are not automatically representative of every Laki variety.
 
 ### 41.1. Definition and structural properties
 
@@ -2556,6 +2556,6 @@ Controls:
 
 ### 41.7. Evidence status and remaining checks
 
-The searchable text of Belelli (2021), printed pp.222–225, provides the full dependent subtype and its listed examples. This completes the text-level inventory that was missing from Section 40. It does **not** substitute for visual page-image checking of diacritics, nor for listening to corpus audio where a form occurs in recorded speech. Many listed compounds are lexical entries rather than tokens in the seven-text corpus, so audio attestation must not be implied.
+The currently accessible official PDF index confirms that §4.3.2 begins on printed p.222, but it does not return the full dependent-compound passage or exact matches for the forms listed above. Accordingly, the forms and analyses in Sections 41.1–41.5 remain provisional until each item is checked against page images or a reliable full-text transcription. This is a material evidence limitation, not a cosmetic proofreading step. Do not publish these examples as verified learner content yet. Many listed compounds may be lexical entries rather than tokens in the seven-text corpus, so audio attestation must not be implied.
 
-The descriptive subtype is summarized in Section 40 and is grounded in the same source pages (printed pp.225–226). The next quality-control task is a side-by-side audit of Sections 40–41 against the page images, followed by editorial review; no official learner-lesson number is assigned while the course numbering conflict remains unresolved.
+The descriptive subtype is summarized in Section 40; its broad classification is supported by the book's searchable text, while individual spellings still require page-image review. The next quality-control task is a side-by-side audit of Sections 40–41 against printed pp.222–226, followed by editorial review. No official learner-lesson number is assigned while the course numbering conflict remains unresolved.
