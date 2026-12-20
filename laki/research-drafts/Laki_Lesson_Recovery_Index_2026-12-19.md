@@ -2397,7 +2397,7 @@ The parenthesized element is optional/parenthetical in the source analysis. Do n
 
 ### 40.2. Determinative compounds (§4.3.2, beginning p.222)
 
-Belelli distinguishes determinative compounds from copulative compounds. The determinative type is divided into **dependent** and **descriptive** compounds. The available source excerpt confirms the following descriptive patterns:
+Belelli distinguishes determinative compounds from copulative compounds. The determinative type is divided into **dependent** and **descriptive** compounds. The searchable full text confirms the following descriptive patterns:
 
 **A. Noun + Noun: qualifier before qualified noun**
 
@@ -2450,12 +2450,12 @@ Important controls:
 - Do not generalize Harsini forms to every Laki variety without comparative evidence.
 - The complete searchable text of §4.3.2 is now available for cross-checking. Its dependent subtype is documented in Section 41, while the descriptive subtype continues on printed pp.225–226 and is summarized above. Exact spelling, spacing, and transcription still require a final visual page-image check before learner publication.
 
-### 40.5. Next verification step
+### 40.5. Reconciliation with Section 41 and next verification step
 
-Reopen the complete scan of pp.222–226 to finish the dependent determinative-compound analysis and verify all diacritics, spacing, and morphological boundaries. Only after that should the compounding material be turned into learner exercises. No official lesson number is assigned because the course numbering conflict remains unresolved.
+Section 41 now records the dependent determinative subtype from §4.3.2, pp.222–225; Section 40 retains the copulative and descriptive material. Read Sections 40–41 together as the current text-level compounding audit, not as two separate or conflicting taxonomies. The remaining source check is visual comparison with the printed page images (pp.220–226), especially diacritics, spacing, parentheses, and the exact boundaries of `-a-`. Only after that check should learner exercises be finalized. No official lesson number is assigned because the course numbering conflict remains unresolved.
 
 
-## 41. Harsini dependent determinative compounds: provisional working inventory (§4.3.2, pp.222–225)
+## 41. Harsini dependent determinative compounds: text-level source audit (§4.3.2, pp.222–225)
 
 **Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.3.2, printed pp.222–225. The complete searchable text of §4.3.2 is now available and confirms the definitions, categories, and examples listed below. This section has therefore passed a text-level source audit. A final visual page-image check of diacritics, spacing, and line breaks remains before learner publication. The book describes Harsini, so the forms below are not automatically representative of every Laki variety.
 
