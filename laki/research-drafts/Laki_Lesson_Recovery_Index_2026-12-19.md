@@ -4451,3 +4451,20 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `41243b47134eb90a9a8c9bd556b3a22f555e13c8`.
 
+
+
+## 99. Course 2: Harsini =a forms — homonymy and four-field disambiguation (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Clitic_A_Homonymy_Four_Field_Disambiguation_v0_1.md`.
+
+- Corrected the mistaken interpretation in the former Section 98 draft: the vowel-conditioned `=a` discussed with `ma-` belongs to the Indicative construction (§3.13.3, pp.157–158), not to a cvc-attached marker. The previous claim has been explicitly withdrawn in the Section 98 file.
+- Audited five distinct functions that can surface as `=a`: open-compound marker (CMPD), demonstrative particle (DEM), directional particle (DRCT), Indicative particle (IND), and 3SG Present copula (COP.PRS.3SG).
+- Added source-based four-field analyses of examples (66), (69), (234), (311) and (51), retaining original forms, boundaries, source glosses and translations.
+- Highlighted that example (234) contains two different `=a` functions in one clause: `div=a` (IND) and `ma-č-u=a` (DRCT).
+- Reinterpreted `va/=a` in the complex-verb lexical lists in light of §3.11: `va` is a preposition often cliticized to a preceding host and realized as `=a`, glossed DRCT. It is not evidence for a new cvc-attached marker.
+- Recorded the correct scope of the Indicative-particle vowel condition and distinguished it from the compound marker, demonstrative particle, copula and directional clitic.
+- Harsini-specific correction and teacher-preparation supplement only. Further token-level corpus review, printed-page/audio alignment and speaker review remain required.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `92477ca29f4614c0bfcf5d831ebf4423a058bc30`.
+- Correction notice commit: `7c45182be6938b695d23269de5b43e297d93128d`.
+
