@@ -4468,3 +4468,18 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Supplement commit: `92477ca29f4614c0bfcf5d831ebf4423a058bc30`.
 - Correction notice commit: `7c45182be6938b695d23269de5b43e297d93128d`.
 
+
+
+## 100. Course 2: Harsini va/=a in complex-verb lexical lists — evidence and parsing limits (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Va_Clitic_Complex_Verb_Lexical_List_Audit_v0_1.md`.
+
+- Cross-read Belelli's complex-verb lexical inventory (§3.13.2.1, pp.153–155) with the independent description of preposition `va` and its cliticized realization `=a` (§3.11–§3.11.2, pp.131–140).
+- Preserved nine listed `va/=a` combinations and their distinct light verbs and lexical glosses: three `gīr` pairings, plus `miney`, `řī`, `beyn`, `das`, `dār` and `řuwāɫ`.
+- Recorded that the adposition chapter describes `=a` as cliticized `va`, glossed DRCT, with variable host and context-dependent Goal, Source/Origin, Location or resultant-state readings.
+- Did not infer the host of `=a` or assign argument structure from the slash notation alone; the lexical list does not supply full clauses or interlinear glosses.
+- Kept the adposition examples (2:36) and (2:37) distinct from the complex-verb lexical entries; no unsupported four-field analysis was manufactured.
+- Harsini-specific evidence audit only. Corpus-wide token extraction, transcript/audio alignment, page-image review and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `a7646e39ed53c8850dd19fb7a7683a38f1c4783e`.
+
