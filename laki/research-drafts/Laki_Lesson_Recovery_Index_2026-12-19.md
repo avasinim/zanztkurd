@@ -6310,3 +6310,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: 9670281c0e709dd7c51cd800b5ffa3a0a375b2b0
 - Focus: §3.2.1 comparative adjective suffix -tir (example 85) vs. §3.6.1 indefinite -tir “other/another/else” (examples 211–217), printed pp.91–92 and 118–120.
 - Belelli proposes a semantic extension “more X” → “another X”; indefinite -tir is tentatively analyzed as a stressed phrasal affix. Keep the two functions distinct in teaching material.
+
+
+## Section 238 — Harsini superlative and intensive constructions (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Superlative_tirin_Absolute_Superlative_Section_238_v0_1.md`
+- Commit: c44b894fcc0b27b9ea97478388cebfdcc30941e5
+- Focus: §3.2.1, printed pp.92–93; superlative suffix -tirīn = -tir + -īn; adjective precedes noun without ezāfe; scarce corpus evidence, sole attested corpus occurrence `be(h)tarīn řī`; inherited/irregular forms; absolute intensification with `fira/xeylī` and reduplication.
+- Caveat: `nizīktirīn` and `dürtirīn` are cited forms, while the author explicitly notes scant superlative corpus examples. Do not imply they are corpus sentence attestations.
