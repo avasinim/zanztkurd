@@ -5611,3 +5611,15 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Preserves the exception *dö gila huř birsāq* to the general mutual-exclusion tendency; keeps *man* approximate (~3 kg) and *qāšoq* without an invented capacity; notes *kīlu* and *mitr* are listed but not exemplified in the passage.
 - Cross-checked the existing drafts; page-image/audio, direct Fattah-page and cross-variety checks remain pending. Research synthesis only; no learner catalog, lessons/index.json, production data or deployment changed.
 - Synthesis file commit: dffe925b273496a251857614319d1151dab4eff9.
+
+
+## 179. Course 2: integrated Harsini quantity-expression synthesis — cardinals, ordinals, classifiers and measure words (2026-12-20)
+
+**New synthesis:** laki/research-drafts/Course2_Harsini_Quantity_Expressions_Cardinals_Ordinals_Classifiers_Measures_Course_Synthesis_v0_1.md.
+
+- Integrates Belelli (2021), §§3.7.1–3.8, pp.121–125, with the existing focused audits for cardinal numerals (218)–(221), ordinal numerals, *gila* classifier examples, and measure words.
+- Contrasts cardinal, approximate, distributive and ordinal numerals with classifiers and measure words; preserves the singular counted-noun pattern and the shared classifier/measure position.
+- Retains provenance boundaries: elicitation/DoBeS additions in the cardinal inventory; *gila* as the sole classifier attested in the reviewed Harsini corpus; Fattah-derived classifiers as second-hand reports; *man* approximate weight and *qāšoq* without invented capacity.
+- Includes provisional pedagogical sequence and four-field example-analysis requirements. Page-image/audio, direct Fattah pages, speaker review, cross-variety comparison and final Sorani review remain pending.
+- Research synthesis only; no learner catalog, lessons/index.json, production data or deployment changed.
+- Synthesis file commit: 8e4a9dc6023e44cf8ce4858b07030f11188fd1aa.
