@@ -4052,3 +4052,31 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Keep Harsini scope explicit and resolve historical Course 2 numbering before official assignment.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 79. Course 2 conjunctions: Harsini coordination of words and phrases (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Conjunctions_Teacher_Preparation_v0_1.md`.
+
+### 79.1. Clitic conjunction =ö ‘and’ (Belelli 2021, §3.12, p. 143)
+
+- Conjunctions join units of equal rank: words, phrases, clauses and sentences. The most frequent coordinating element in Harsini is clitic `=ö` ‘and’.
+- The tendency is to repeat `=ö` after each term of an enumeration; juxtaposition separated by a pause is also possible, with optional `=ö` before the final term.
+- Example (294): `dā_zarā=ö mamüla=ö si gila dit` ‘Dā Zahrā, Mohammad and the three girls’ [7:12].
+- Example (295): juxtaposed list of purchases/money/rice, with final `kāwiř=ö miŋā` ‘sheep and cows’ [7:10]. Preserve the source ellipsis.
+
+### 79.2. Additive reinforcement and correlatives (pp. 143–144)
+
+- `=ö` can be reinforced by additive `=īš`: `žin=ö pyā=yš maxlut=in` ‘Women and men are mixed’ [laki_conv_1, 4:19–4:21]. Keep the conjunction and additive particle distinct.
+- `(h)am … (=ö) (h)am` ‘both … and’: `ham dit ham kwiř` [1:89].
+- `či … (=ö) či` ‘whether … or’, also reported ‘both … and’: `či harsīn či sahana` [laki_conv_1, 18:34–18:35]. Preserve both reported readings pending contextual review.
+- `na … (=ö) na` ‘neither … nor’ is listed, but no example is supplied in this passage; do not invent one.
+- Disjunctive `yā` ‘or’ occurs alone or repeated as `yā … (=ö) yā` ‘either … or’. Examples (299)–(300) include alternatives between places and an open-ended ‘or whatever’ phrase.
+
+### 79.3. Syntax boundary and publication safeguards
+
+- Belelli directs clause-level coordination and subordination to §3.14; do not merge those topics into this inventory. The generalized complementizer `ki` and variants `ka, gi, ga` are treated in the later subordination section.
+- Preserve the four-part comparison: exact source form, supported segmentation, word-by-word gloss, linguistic analysis of conjuncts/scope/host/context.
+- Keep Harsini scope explicit, verify pp. 143–144 and cited corpus passages/audio, and obtain speaker review. Resolve historical Course 2 numbering before official assignment.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
