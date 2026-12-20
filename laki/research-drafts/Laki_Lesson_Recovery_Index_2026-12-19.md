@@ -4497,3 +4497,18 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `29da9426de89d415c599a53658eff05220c5bfa5`.
 
+
+
+### Section 101 correction — primary corpus token added (2026-12-20)
+
+The earlier Section 101 supplement incorrectly stated that no complete primary-corpus sentence was supplied for verbal-particle `=(a)r`. Belelli (2021), §3.11.1, p.133, example (238) [5:50], does provide one:
+
+`kīš=a m-ār-ī b-e=ar āyl m-et=e=r küza`
+
+The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hit.PRS=BP.3SG=PART`, translating the clause ‘he swings it to beat the child (but) he hits the jug’. The supplement has been updated with a four-field analysis and the evidence-gap statement withdrawn.
+
+- Updated file: `laki/research-drafts/Course2_Harsini_Clitic_AR_Adposition_vs_Verbal_Particle_Audit_v0_1.md`.
+- Correction/update commit: `1ce350b16b88aff21d7646d4e3f0479ed564857d`.
+- This remains a teacher-preparation research note; audio alignment and speaker review are still pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+
