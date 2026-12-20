@@ -5880,3 +5880,17 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Ellipsis and source spelling retained; timestamp copied from Belelli, not independently re-timed. Audio and native-speaker review remain pending.
 
 **Commit:** `5a401fc20bc87442ab7a30baa234fd121a28db75`. Archival research only; not a learner-facing lesson.
+
+
+## 17. Harsini bīn in non-present locative and existential clauses (Belelli 2021, §§3.13.11.2–3.13.11.3, pp. 181–188)
+
+**Research section 199:** `Course2_Harsini_Bin_NonPresent_Existential_Locative_Contrast_Section_199_v0_1.md`
+
+- Two distinct Present Indicative patterns are retained: `hā-` for locative-existential ‘being in a place/state’ (with a postverbal locative), and `ha-` for ‘being there, existing’.
+- Outside the Present Indicative, Belelli states that both meanings use `bīn`: locative clauses take a locative expression (which may precede or follow the verb; preverbal placement is usually preferred), while existential clauses retain the meaning ‘being there, existing’.
+- `bīn` stems are PST `bī-` / PRS `bu-`. The author warns that the full conjugation is reconstructed from few Harsini attestations plus Fattah (2000: 522ff.); many forms are unattested and need native-speaker checking. The degree of /wī/ > /ü/ contraction is uncertain.
+- Present Indicative `bīn` normally expresses ‘becoming’, since ordinary present ‘being’ is normally expressed by the clitic copula; Present Subjunctive forms can express both ‘being’ and ‘becoming’.
+- Examples (367)–(371) cover past-time ‘what happened?’, negative past existential ‘Wasn’t there any news?’, past state ‘people were simple’, change of state ‘has become filthy’, and ‘there weren’t offices’.
+- Harsini-specific. Audio listening, independent timestamp alignment and native-speaker validation remain pending.
+
+**Commit:** `a20250d28775d5fbdaf9440427192e96933d3161`. Archival research only; not a learner-facing lesson.
