@@ -103,7 +103,7 @@ A searchable copy of the monograph exposes substantial continuous text from pp. 
 ### 8.2. V4.11 changes required before approval
 
 1. **Move `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, and `kwiřarzā` out of the dependent-compound inventory.** In the source passage they are presented in the reduplication section, under vowel/consonant alteration patterns and relationship terms. The source also identifies the old oblique `-r` on some first elements. They should not be taught as ordinary head–modifier compounds.
-2. **Remove `yaka yak` from the Chapter 4 reduplication taxonomy.** The source discusses it earlier in §3.9.1 as a reduplicated adverb meaning “one by one”; the Chapter 4 examples in the visible passage instead include `töntön` and `zīzī`. It may be mentioned as a cross-reference to §3.9.1, but not presented as an example documented in §4.2.
+2. **Retain `yaka yak` in §4.2 and cross-reference §3.9.1.** The searchable source text explicitly includes `yaka yak` in the §4.2 list of repeated forms conjoined by clitic `=a` with distributive meaning, and it also discusses the form in §3.9.1 as an adverb meaning “one by one”. These are two compatible descriptions, not grounds for removing the example from the Chapter 4 taxonomy. The earlier recommendation to remove it was incorrect and is superseded by this correction.
 3. **Correct the explanation of `qwitqwitkara`.** The source's Chapter 4 gloss is “cackling thing, Cackle-cackle”; the text uses it as a vocative/name in Text 6. The candidate's claim that it is simply a proper name/nickname is too narrow if presented as the sole lexical meaning. Preserve both the source's formation/gloss and its narrative use.
 4. **Correct the `hāɫuzā` gloss.** The source gloss is “cousin (maternal uncle's son or daughter)”; do not generalize it as a broad cousin term without the kinship qualifier. The source notes that `mamu` is the usual Harsini word for paternal uncle, while `āmu` is a borrowed form.
 5. **Keep `qwitqwit` and `qwitöqāt` distinct.** The former is the onomatopoeic base “cluck-a-luck”; the latter is the attested reduplicated adverb “cackling.” Do not conflate the two forms or gloss them interchangeably.
@@ -147,3 +147,16 @@ The source says no verbal-origin elements (participles, infinitives, or verbal s
 **Audit boundary:** This is a direct comparison against the searchable published text, not yet a glyph-by-glyph visual page-image check or an audio validation. The source itself describes its transcription as provisional; source forms must remain distinct from any proposed Avasin learner spelling.
 
 **Source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.3.1, pp. 220–222, especially p. 222 footnote 138. Searchable text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
+
+
+## 10. Reduplication — source-text audit (pp. 218–220)
+
+The searchable text of the monograph was compared with V4.11 §3. The current draft preserves the source's main example groups: direct repetition (`töntön`, `zīzī)); echoic forms (`taktak`, `čiřčiř`, `wāpwāp`, `qwitqwit`, `myowmyow)); linked reduplication (`kizakiz`, `qwitöqāt`, `düredür)); broken-plural second elements (`řasmřosüm)); vowel/initial-consonant alternations; distributive forms with clitic `=a); and echoic neologisms from the texts (`xiftilīxiftān`, `nāzīlīnāzān`).
+
+**Important correction — `yaka yak`:** The source includes `yaka yak` in the §4.2 list of repeated forms conjoined by clitic `=a), with distributive meaning, and also discusses it in §3.9.1 as an adverb meaning “one by one”. V4.11 now retains it in the §4.2 discussion and records the cross-reference. The earlier note in §8.2 recommending its removal from Chapter 4 was incorrect and has been explicitly superseded above.
+
+**Morphological boundary:** The source distinguishes a linking vowel (usually `-a-`) from conjunction clitic `=ö`, and notes uncertainty about the status of `-e-` in `düredür`. It also treats repeated forms joined by `=a) as distributive constructions. These categories must not be collapsed into one generic “linker”.
+
+**Audit boundary:** This is a comparison with the searchable printed text, not a visual page-image glyph audit or audio validation. The source transcription remains provisional.
+
+**Source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.2, pp. 218–220; §3.9.1, p. 126. Searchable text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
