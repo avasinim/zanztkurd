@@ -6522,3 +6522,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: Belelli (2021), §3.13.8.1, printed pp.173–175, Table 14 and examples (349)–(350): Past stem + personal endings + 3SG Present clitic copula; five-verb paradigm; 3SG /ī/ insertion is explicitly unanalyzed; final /s/ of the 3SG copula surfaces only before further suffixation.
 - Usage: past event with current relevance; in Harsini, normally preferred to the Preterite for past-time events generally, especially when temporal reference is unspecified. This is a preference, not a categorical ban on Preterite.
 - Evidence limits: Harsini-specific; searchable primary PDF text checked, but visual inspection of Table 14 and complete alignment of narrative example (350) remain pending; independent audio review and cross-dialect comparison not done. Research draft only, not a learner-facing published lesson.
+
+
+## Section 262 — Harsini Pluperfect (Past Perfect) (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Pluperfect_Past_Perfect_Section_262_v0_1.md`
+- Commit: dfbf1a8477a0bc6d4202fc2b4f4439e9a0c34544
+- Focus: Belelli (2021), §3.13.8.2, printed pp.175–176, Table 14 and examples (351)–(353): Past stem + conjugated Past clitic copula; five-verb paradigm; anterior-past meaning relative to a past reference point; contextual Pluperfect forms in conditional and other Subjunctive environments.
+- Important distinction: unlike the Present Perfect, the Pluperfect uses the conjugated Past clitic copula. Some tokens translate like Past Subjunctives in particular contexts, but their morphology should not be automatically relabelled.
+- Evidence limits: Harsini-specific; searchable primary PDF text checked, but visual inspection of Table 14 (especially `ü` and parenthesized variants), independent audio review, and cross-dialect comparison remain pending. Example (351) is cited secondarily from Fattah (2000:379); example (352) is from the Harsini corpus. Research draft only, not a learner-facing published lesson.
