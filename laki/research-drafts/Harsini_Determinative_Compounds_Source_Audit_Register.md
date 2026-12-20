@@ -13,7 +13,6 @@
 4. شیکردنەوەی زمانەوانی، لەگەڵ جیاکردنەوەی بەڵگەی ڕاستەوخۆ لە لێکدانەوە.
 
 ## لیستی نموونەکان
-
 1. [x] - `šü` ‘husband’ + `birā` ‘brother’ → `šübirā` ‘brother-in-law (husband’s brother)’. (p. 222).
 2. [x] - `birā` ‘brother’ + `žin` ‘wife’ → `birāžin` ‘sister-in-law (brother’s wife)’. (p. 222).
 3. [x] - `bowa` ‘father’ + `žin` ‘wife’ → `bowažin` ‘stepmother (father’s wife)’؛ gloss ـی پێشوو «دایکی دووەم» تەنیا وەک واتای نزیک بوو و فۆرمی وردی سەرچاوە جێگرەوەی کرد. (Belelli 2021: 222).
@@ -39,6 +38,13 @@
 23. [x] - `māɫ` ‘house’ + `hāɫu` ‘uncle’ + `nīšān` ‘show, display’ + `-dar` agent noun from ‘to give’ + `-a` → `(māɫ)hāɫunīšāndara` ‘ladybird [lit. the one who shows the uncle(’s house)]’. (p. 224).
 24. [x] - `das` ‘hand’ + `-gīrān` ‘taking’ + `-ī` → `dasgīrānī` ‘engagement’. (p. 224).
 25. [x] - `nām` ‘name’ + `zad-` (Persian present stem ‘to hit, strike’) + `-ī` → `nāmzadī` ‘engagement’. (p. 224).
+26. [x] - `hāɫu` ‘maternal uncle’ + `zā-` ‘Past stem of “to give birth”’ → `hāɫuzā` ‘cousin (maternal uncle’s son or daughter)’. (p. 224).
+27. [x] - `āmu` ‘paternal uncle’ (borrowed form; usual Harsini term `mamu`) + `zā-` → `āmuzā` ‘cousin (paternal uncle’s son or daughter)’. (p. 224).
+28. [x] - `mīmī` ‘(paternal or maternal) aunt’ + `zā-` → `mīmzā` ‘cousin (aunt’s son or daughter)’. (p. 224).
+29. [x] - `pīš` ‘before’ + `zā-` → `pīšazā` ‘son or daughter a man has from a previous marriage’. (p. 224).
+30. [x] - `birā` ‘brother’ + `-r` (old oblique marker) + `zā-` → `birārzā` ‘nephew (brother’s son), niece (brother’s daughter)’. (p. 224).
+31. [x] - `dit` ‘daughter’ + `-r` (old oblique marker) + `zā-` → `ditarzā` ‘grandchild (daughter’s son or daughter)’. (p. 224).
+32. [x] - `kwiř` ‘son’ + `-r` (old oblique marker) + `zā-` → `kwiřarzā` ‘grandchild (son’s son or daughter)’. (p. 224).
 33. [x] - `das` ‘hand’ + `birā` ‘brother’ → `dasabirā` ‘half-brother, best friend’. (p. 225).
 34. [x] - `māŋ` ‘moon’ + `šöw` ‘night’ → `māŋašöw` ‘moonlight night’. (p. 225).
 35. [x] - `kaɫa` ‘head’ + `šer` ‘lion’ → `kaɫašer` ‘rooster [lit. lion-head]’. (p. 225).
@@ -55,13 +61,7 @@
 46. [x] - `řīš` ‘beard’ + `čarmī` ‘white’ → `řīčarmī` ‘old man’. (p. 225).
 47. [x] - `lam` ‘belly, stomach’ + `piř` ‘full’ → `lampiř` ‘pregnant’. (p. 225).
 
-26. [x] - `hāɫu` ‘maternal uncle’ + `zā-` ‘Past stem of “to give birth”’ → `hāɫuzā` ‘cousin (maternal uncle’s son or daughter)’. (p. 224).
-27. [x] - `āmu` ‘paternal uncle’ (borrowed form; usual Harsini term `mamu`) + `zā-` → `āmuzā` ‘cousin (paternal uncle’s son or daughter)’. (p. 224).
-28. [x] - `mīmī` ‘(paternal or maternal) aunt’ + `zā-` → `mīmzā` ‘cousin (aunt’s son or daughter)’. (p. 224).
-29. [x] - `pīš` ‘before’ + `zā-` → `pīšazā` ‘son or daughter a man has from a previous marriage’. (p. 224).
-30. [x] - `birā` ‘brother’ + `-r` (old oblique marker) + `zā-` → `birārzā` ‘nephew (brother’s son), niece (brother’s daughter)’. (p. 224).
-31. [x] - `dit` ‘daughter’ + `-r` (old oblique marker) + `zā-` → `ditarzā` ‘grandchild (daughter’s son or daughter)’. (p. 224).
-32. [x] - `kwiř` ‘son’ + `-r` (old oblique marker) + `zā-` → `kwiřarzā` ‘grandchild (son’s son or daughter)’. (p. 224).
+
 ## تێبینیی کۆتایی
 
 - خانەی نیشانەکراو بە [ ] واتە پشکنینی سەرچاوەیی تەواو نەکراوە.
