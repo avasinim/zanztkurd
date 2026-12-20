@@ -128,6 +128,9 @@ The Library document `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx` provi
 
 ### 9.1. Numbering conflict — retain both records
 
+**Recovery check (2026-12-20):** The Library search was repeated for the original Lesson 35–40 drafts and for both competing topic sequences. It returned the 2026-11-28 closeout snapshot, the 2026-12-06 continuation checkpoint, and README summaries, but no verbatim original lesson files or an explicit renumbering decision. The checkpoint itself says the two records must not be automatically reconciled and that Lesson 41 must wait until the numbering is resolved. Therefore the conflict remains **unresolved**; neither sequence is promoted to the official course map. Do not create, renumber, or publish Lesson 41 on the basis of either summary alone.
+
+
 The 2026-11-28 closeout snapshot records Lessons 35–40 as complement clauses, adverbial clauses, conditionals, word formation, conversion, and compounds. The 2026-12-06 checkpoint instead records Lessons 35–40 as the verbal/coordination sequence in the table above. The checkpoint itself explicitly says neither sequence should be silently deleted or automatically preferred, and that numbering must be resolved from the original conversations and appendices before Lesson 41 is created.
 
 Accordingly:
