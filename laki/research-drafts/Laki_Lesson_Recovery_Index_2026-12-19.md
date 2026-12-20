@@ -4663,3 +4663,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `7be764a7fe35ee1b4ada8233fd1c09ae4ccc134d`.
 
+## 112. Course 2: Harsini kī ‘who?’ — direct and embedded interrogatives (146)–(147) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Ki_Who_Interrogative_146_147_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, p.107, examples (146)–(147).
+- Added four-field analyses preserving source forms, segmentation, gloss labels, translations and corpus token references.
+- Example (146), `kī sar āyl-il-a mö-w(i)ř-ī?` [1:105], is a direct ‘who?’ question; the source glosses the predicate `IND-cut.PRS-3SG`.
+- Example (147), `b-ün-im tö kī=t` [2:103], is an embedded/indirect interrogative (‘Let me see who you are’); `=t` is preserved as `COP.PRS.2SG`.
+- Distinguished the direct and embedded contexts without inferring a general agreement rule from two tokens; preserved the source's parenthesized `(i)` in `mö-w(i)ř-ī`.
+- Harsini-specific teacher-preparation research only. Audio alignment and wider token extraction remain pending; Course 2 lesson numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `353e7694a6bd036086684b2d9e5237a88e7c0e5c`.
+
