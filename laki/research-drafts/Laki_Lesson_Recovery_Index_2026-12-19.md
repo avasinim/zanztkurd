@@ -6505,3 +6505,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Critical qualification: corpus Imperfect tokens are scarce. Example (346) is explicitly marked IMPF? and note 132 offers competing analyses of /ā/ (Imperfect infix, postverbal particle, exclamatory particle, or stem material). Do not teach this token as conclusive evidence.
 - Dialect note: Belelli identifies the construction as characteristic of the Laki-Kermānshāhi group relative to other Southern Kurdish varieties; footnote 131 notes alternative strategies in other varieties.
 - Evidence limits: Harsini-specific; searchable primary PDF text checked, but visual inspection of Table 14, independent audio review, and cross-dialect field verification remain pending. Research draft only, not a learner-facing published lesson.
+
+
+## Section 260 — Harsini Past Subjunctive (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Past_Subjunctive_Section_260_v0_1.md`
+- Commit: a671b1496ffc04e7dbb1a9c0c41a32685f794eab
+- Focus: Belelli (2021), §3.13.7.3, printed pp.172–173, Table 14 and example (348): reported `bi- + PST stem + -ā- + personal endings`; five-verb paradigm; optional `bi-` with complex predicates; negation by `na-`; restricted counterfactual use, mainly in conditional protasis.
+- Critical evidence qualification: Belelli attributes the form to Fattah (2000:389), cites only one example from Fattah (2000:763), and explicitly says no further Past Subjunctive examples are available and the description is provisional. Do not teach this as a fully verified productive paradigm or invent examples by analogy.
+- Example (348) is a secondary citation, not an independently attested corpus recording in Belelli's Harsini texts. The apodosis `ma-hāt-im` is Indicative, not Past Subjunctive.
+- Research draft only; visual table audit, independent audio review, additional field evidence, and cross-dialect comparison remain pending.
