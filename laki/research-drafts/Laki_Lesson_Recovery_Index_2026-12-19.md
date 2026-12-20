@@ -5264,3 +5264,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - PDF page-image review, full narrative context, audio alignment, and mood/segmentation checks remain pending. Findings limited to Harsini.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: e00d17c8d13bdae03a7a72d04975a31469df3f98.
+
+
+## 154. Course 2: Harsini conditional clauses (§3.14.2.4), examples (454)–(456) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Conditional_Clauses_Section_3_14_2_4_Examples_454_456_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.14.2.4, printed pp.208–209, using the four-field format.
+- Defined protasis (condition) and apodosis (consequence); recorded *a(ga)r* ‘if’ as the most frequent conditional conjunction.
+- Audited (454), with Present Subjunctive in the first realizable protasis and Present Indicative in its future-valued apodosis; also recorded the second negative conditional pair in the same utterance.
+- Audited (455), a negative Present condition paired with a negative Present general consequence.
+- Audited (456), preserving the rare Present Indicative protasis that the author says is apparently possible.
+- Kept the source's semantic distinction between realizable present/immediate-future conditions and conditions whose realization triggers a regular consequence; no mechanical tense/mood rule imposed.
+- PDF page-image review, full discourse contexts, audio alignment, and detailed segmentation checks remain pending. Findings limited to Harsini.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: d0643aad8f88dcabe031b2355393274361601488.
