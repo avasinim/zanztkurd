@@ -2225,7 +2225,7 @@ Belelli describes suffixation as a means of deriving nouns, adjectives and, less
 | `-a` | Concrete nouns from nouns, adjectives and numerals; also action nouns from verbal stems | `sifīd → sifīda xā` ‘white → egg white’; `č(ih)el → čil(l)a` ‘forty → period of forty days’; `xan- → xana` ‘laugh → laughter/smile’ |
 | Diminutive / hypocoristic formatives | Smallness, endearment, hypocoristic forms; some forms are lexicalized and no longer transparently diminutive | `büčik → büčkaɫa`; `mama(d) → mamüla`; `pā → pāčik/pāčka/pāča`; `qālī → qālīča` |
 
-The source explicitly notes that `-ī` can attach to already complex words: `d öwɫaman → döwɫamanī` ‘wealthy → richness’.
+The source explicitly notes that `-ī` can attach to already complex words: `döwɫaman → döwɫamanī` ‘wealthy → richness’.
 
 ### 38.3. Additional and less productive formatives
 
