@@ -5122,3 +5122,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Page-image review, corpus-context retrieval, WAV alignment, and prosodic checks remain pending. Findings are limited to Harsini.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: bb88ee561039720f28261f6215beec9d8d6bc192.
+
+
+## 144. Course 2: Harsini paired copulative conjunctions *(h)am … (h)am* and *či … či* — examples (297)–(298) (§3.12) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Copulative_Conjunctions_Ham_And_Chi_Examples_297_298_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.12, printed pp.143–144, examples (297)–(298), in the four-field format.
+- Recorded *(h)am … (=ö) (h)am* as ‘both … and’ and *či … (=ö) či* as ‘whether … or’ / ‘both … and’, with *=ö* optional between the paired members.
+- Preserved (297) *ham dit ham kwiř* [1:89] ‘Both the girl, and the boy’ as cumulative coordination.
+- Preserved (298) *či harsīn či sahana* [laki_conv_1, 18:34–18:35] as ‘whether it is Harsin or Sahne’; did not impose the alternative ‘both … and’ reading on this token.
+- Kept the source's lexical gloss ‘what’ for *či* while distinguishing its constructional conjunction function; did not insert optional *=ö* into either attested transcription.
+- Page-image review, full-context retrieval, WAV alignment, and prosodic checks remain pending. Findings are limited to Harsini.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: 822cbb9d07545ae103ee18b3bb968182a0f5d7a8.
