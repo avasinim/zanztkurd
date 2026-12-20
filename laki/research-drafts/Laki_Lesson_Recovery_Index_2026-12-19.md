@@ -323,3 +323,59 @@ The Past Participle normally functions as an adjective, but may also function as
 5. The evidence is from Harsini and does not by itself establish the same suffix distribution or productivity across all Laki varieties.
 
 **Disposition:** the Infinitive rule, nominal functions, purpose-clause observation, Past Participle suffix distribution, and the two cited examples are documented with four-part analysis. A full learner lesson still needs page-image review, a Sorani pedagogical rewrite, exercises, and comparison with independent data from other Laki varieties.
+
+
+## 14. Verbal-system summary — source audit and alignment (Belelli 2021, §3.13.10, printed p. 178)
+
+**Source checked:** Belelli (2021), §3.13.10, printed p. 178. This is the author's compact overview of the Harsini tense–mood–aspect system. It is a classification aid, not a replacement for the detailed descriptions and paradigms in §§3.13.1–3.13.9.
+
+### 14.1. Source summary transcribed without paradigm expansion
+
+| Stem basis | Source category | Source's 1SG / example form | Source translation |
+|---|---|---|---|
+| Present stem | Present Indicative | `mafirušim` | ‘I sell’ |
+| Present stem | Present Subjunctive | `bifirušim` | ‘I would sell’ |
+| Present stem | Imperative, 2SG | `bifiruš` | ‘Sell!’ |
+| Present stem | Imperative, 2PL | `bifirušin/bifirušan` | ‘Sell!’ |
+| Past stem | Preterite (Simple Past) | `firutim` | ‘I sold’ |
+| Past stem | Past Subjunctive | `bifirutām` | ‘I would have sold’ |
+| Past stem | Imperfect | `mafirutim` | ‘I was selling’ |
+| Past stem | Perfect (Present Perfect) | `firutima(s)` | ‘I (have) sold’ |
+| Past stem | Pluperfect (Past Perfect) | `firutüm` | ‘I had sold’ |
+| Past stem | Infinitive | `firutin` | ‘to sell’ |
+| Past stem | Past Participle | `firute/firutī` | ‘sold’ |
+
+The table above retains the compact summary's own forms and labels. It does **not** infer missing persons, generate full paradigms, or harmonize the summary spellings with detailed tables elsewhere in the book.
+
+### 14.2. Structural findings
+
+1. **Present-stem finite forms:** the summary groups Present Indicative, Present Subjunctive, and Imperative under the Present stem.
+2. **Past-stem finite forms:** it groups Preterite, Past Subjunctive, and Imperfect as simple forms, and Perfect and Pluperfect as compound forms.
+3. **Non-finite forms:** Infinitive and Past Participle are both based on the Past stem in this description.
+4. The summary is consistent with the broad stem split described at the start of §3.13: Present stem for present indicative/subjunctive and imperative/prohibitive; Past stem for preterite, imperfect, past subjunctive, perfect, pluperfect, infinitive and past participle.
+5. The detailed sections remain controlling for formation, person endings, copula choice, functions, and restrictions. In particular, Perfect and Pluperfect must remain distinct (Section 10–11 above), Past Subjunctive must retain its limited evidential status (Section 12), and the non-finite forms must retain their separate morphology and low-frequency caveat (Section 13).
+
+### 14.3. Editorial cautions
+
+- The summary provides only selected person forms (mostly 1SG); it is not a conjugation chart and must not be expanded by analogy.
+- Preserve the source's slash and parentheses in `bifirušin/bifirušan`, `firutima(s)`, and `firute/firutī`.
+- The source summary's `firutüm` is retained as printed in the summary; compare it with the detailed Pluperfect tables before any learner-facing normalization. Do not silently substitute one transcription for another.
+- The English translations are pedagogical equivalents, not universal one-to-one tense rules. The Present Subjunctive translation ‘I would sell’ and Past Subjunctive translation ‘I would have sold’ need explanation through their actual contexts and functions.
+- This is a Harsini system summary. It does not establish that the same inventory, forms, or distribution applies unchanged to all Laki varieties.
+
+### 14.4. Alignment with the archived lesson sequence
+
+| Checkpoint lesson | Topic | Relation to §3.13.10 | Status after this audit |
+|---|---|---|---|
+| 35 | Past Subjunctive | One Past-stem simple form | Cross-reference Section 12; cited description and evidence limitation remain explicit. |
+| 36 | Present Perfect | One Past-stem compound form | Cross-reference Sections 10–11; five-verb tables are separately transcribed. |
+| 37 | Pluperfect | One Past-stem compound form | Cross-reference Sections 10–11; keep Past copula distinct from Present copula. |
+| 38 | Infinitive and Past Participle | Two Past-stem non-finite forms | Cross-reference Section 13; preserve suffix conditions and low-frequency evidence. |
+| 39 | Verbal-system summary | The present section itself | Summary classification checked; a learner lesson still needs a Sorani explanation and exercises. |
+| 40 | Coordination | Not part of §3.13.10 | Separate syntax topic in §3.14.1; not covered by this verbal-system table. |
+
+**Numbering warning:** this alignment follows only the 2026-12-06 checkpoint sequence. The competing 2026-11-28 record for Lessons 35–40 remains unresolved (see §9.1); this audit does not authorize renumbering or deletion of either historical sequence.
+
+### 14.5. Disposition
+
+The source's verbal-system classification and all listed summary forms are now recorded as a separate audit. The table is suitable as a research reference for planning Lesson 39, but **not yet approved learner-facing text**. Remaining work: compare the summary's exact glyphs against the PDF page image, prepare a Sorani explanation that distinguishes stem basis from tense/mood/aspect, review with a Harsini speaker, and keep Harsini evidence distinct from other Laki varieties.
