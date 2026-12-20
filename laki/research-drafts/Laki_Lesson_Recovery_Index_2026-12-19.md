@@ -6126,3 +6126,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - نموونەی (453) لە gloss ـدا Present Indicative ـە؛ نموونە مەرجییەکان لە پێناوە جیاوازەکاندا SBJV و IND و فۆرمی ڕابردوویان هەیە.
 - ناڕوونییەکانی (458)، (460)، (463) و نەبوونی audio alignment بە ڕوونی تۆمار کراون.
 - کۆمیتی فایل: `bd8248b8ded944879c5f54b2054fd8ededd1d14b`.
+
+
+## بەشی ٢٢٠ — پشکنینی دەستگەیشتن بە کۆرپەسی هەرسین
+- فایل: `laki/research-drafts/Course2_Harsini_Conditional_Corpus_Access_Audit_Section_220_v0_1.md`
+- تۆماری فەرمیی FD-Repo پشتڕاست دەکاتەوە کە کۆرپەسەکە حەوت دەقی هەرسینی، transcript ـی PDF و فایلە دەنگییە WAV ـەکان لەخۆدەگرێت؛ DOI: `10.48564/unibafd-53x0k-zxv69`.
+- هەوڵی دەستگەیشتن/داگرتنی PDF لەم ژینگەیەدا سەرکەوتوو نەبوو؛ بۆیە هیچ فۆرم یان timestamp ـێک لە transcript بە سەربەخۆیی پشتڕاست نەکراوەتەوە.
+- گوێگرتن لە دەنگ و audio alignment ئەنجام نەدراوە؛ سنووری بەڵگە بە ڕوونی تۆمار کراوە.
+- کۆمیتی فایل: `e18e3b7ae4bdf2c878ffc8647259c88b0d2dcc9e`.
