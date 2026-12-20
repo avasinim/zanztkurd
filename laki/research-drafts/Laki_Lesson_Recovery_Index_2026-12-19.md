@@ -6374,3 +6374,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: Belelli (2021), §3.13.1.1, printed pp.145–149; four conditional correspondences: PST -ī/-y → PRS without final segment; PST -yā → PRS without -yā (with weak /i/ deletion); PST -d/-t → PRS without final consonant; PST -is(t)/-s(t) → PRS without the ending.
 - Includes source-form / segmentation / word-by-word meaning / linguistic analysis tables; separates corpus examples from starred reconstructions and records irregular/exceptional forms.
 - Caveats: rules are tendencies, not a universal derivation algorithm; prefix-induced morphophonology can obscure stems; several Past forms are provisional or unattested; Harsini-only evidence; no independent audio review.
+
+
+## Section 247 — Harsini unpredictable Present/Past stem pairs (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Unpredictable_Present_Past_Stem_Pairs_Section_247_v0_1.md`
+- Commit: cfbbc332e44387e68c26e153d1a5156acb774b3b
+- Focus: Belelli (2021), §3.13.1.2, printed pp.149–150; vowel alternation, Past-stem contraction, suppletion, same-stem pairs, and the irregular ‘want’ paradigm.
+- Includes source-form / segmentation / word-by-word meaning / linguistic analysis tables; retains parentheses, asterisks, and question marks from the source.
+- Caveats: starred forms are reconstructed; the relation of `xās(t)-` to `eyt-/e-` is doubtful; `xwāst-` meaning ‘request/claim as wife’ is a separate lexical entry; Harsini-specific evidence only; corpus references are not independent audio verification.
