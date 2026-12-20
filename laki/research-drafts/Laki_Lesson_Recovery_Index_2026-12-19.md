@@ -6035,3 +6035,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: examples (444)–(445); purpose ki/tā distinguished from temporal tā. Preserves the source's general Subjunctive statement while flagging the unmarked d-e gloss in (444) for verification.
 - Source: Belelli (2021), §3.14.2.3, pp.205–206, DOI 10.20378/irb-51703.
 - Audio listening, full-page gloss check and native-speaker validation remain pending. Research archive only; not deployed.
+
+
+## Section 211 — Harsini adverbial clauses of consequence: ki and va jürī (ki)
+- File: laki/research-drafts/Course2_Harsini_Consequence_Clauses_Ki_Va_Juri_Example_449_Section_211_v0_1.md
+- Commit: 4ff5c1c96ceb8e6f7ed2807ea156b0cc8948c2c1
+- Focus: consequence clauses introduced by ki, va jürī (ki) or parataxis; example (449) analyzed as paratactic, with Indicative ni-m-ā-m retained as printed.
+- Source: Belelli (2021), §3.14.2.3, pp.206–207, DOI 10.20378/irb-51703.
+- Audio listening, independent timestamp alignment and native-speaker validation remain pending. Research archive only; not deployed.
