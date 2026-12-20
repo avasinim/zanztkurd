@@ -6019,3 +6019,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: examples (435)–(437), immediate succession vs anterior temporal sequence; conjunction meaning kept separate from tense/aspect/mood/copula morphology.
 - Source: Belelli (2021), §3.14.2.3, pp.203–204, DOI 10.20378/irb-51703.
 - Audio listening, independent timestamp alignment and native-speaker validation remain pending. Research archive only; not deployed.
+
+
+## Section 209 — Harsini tā: temporal clauses and scalar meaning
+- File: laki/research-drafts/Course2_Harsini_Temporal_Ta_Conjunction_Examples_433_434_441_442_Section_209_v0_1.md
+- Commit: 02f5ecc0347cfa507d7f11e3b9531e81ddc5808d
+- Focus: examples (433)–(434), (441)–(442); temporal endpoint/duration vs scalar degree; preserves Present morphology in future-oriented translations.
+- Source: Belelli (2021), §3.14.2.3, pp.202–205, DOI 10.20378/irb-51703.
+- Audio listening, independent timestamp alignment and native-speaker validation remain pending. Research archive only; not deployed.
