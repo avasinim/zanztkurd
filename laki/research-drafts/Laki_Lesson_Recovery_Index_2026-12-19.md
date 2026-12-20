@@ -5906,3 +5906,18 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Preserve both translations for (374); timestamps copied from the source, not independently re-timed. Audio, image-level transcription review and native-speaker checking remain pending.
 
 **Commit:** `cbc6d80b662381c31f78fa82038e12e83ceda23d`. Archival research only; not a learner-facing lesson.
+
+
+## 19. Harsini bīn: negative Preterite vs negative Pluperfect paradigms (Belelli 2021, §3.13.11.2, pp. 183–187)
+
+**Research section 201:** `Course2_Harsini_Bin_Negative_Preterite_Pluperfect_Paradigms_Section_201_v0_1.md`
+
+- Negative Preterite: 1SG `nöüm`; 2SG `nöü(t)`; 3SG `nöwī/nöü`; 1PL `nöümin`; 2PL `nöütin`; 3PL `nöün`.
+- Negative Pluperfect: 1SG `nöüm`; 2SG `nöü(t)`; 3SG `nöü`; 1PL `nöümin`; 2PL `nöütin`; 3PL `nöün`.
+- The paradigms overlap in every person; 3SG Preterite has the explicitly printed variants `nöwī/nöü`. A `nöü` token can therefore be ambiguous between negative Preterite and negative Pluperfect.
+- Example (374) `fira gwisn(a)=e nöü` is translated ‘She wasn’t/had not been very hungry’ and remains ambiguous.
+- Example (375) `... nöwī?` is a distinct written 3SG variant, but repeats the sentence already printed as example (368), so it is not an independent second sentence.
+- Example (371) `edāra-jāt nöü=a` is negative Perfect, with Present clitic copula; do not merge it with negative Preterite/Pluperfect.
+- The source says the possible /wī/ > /ü/ contraction needs a larger data set; it is not established as a general sound change. Harsini-specific; audio and native-speaker review pending.
+
+**Commit:** `52430e931949ed0b4a677426e70187910f4021b2`. Archival research only; not a learner-facing lesson.
