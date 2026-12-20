@@ -5953,3 +5953,19 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Corpus timestamps copied from source, not independently re-timed; audio and native-speaker review pending.
 
 **Commit:** `a093b2b2822d47c5d078e013ccddd83d44206303`. Archival research only; not a learner-facing lesson.
+
+
+## 22. Harsini Past Subjunctive: paradigm, negation, and conditional contrast (Belelli 2021, §3.13.7.3, pp. 172–173; §3.14.2.4, pp. 208–210)
+
+**Research section 204:** `Course2_Harsini_Past_Subjunctive_Paradigm_Contrast_Section_204_v0_1.md`
+
+- Formation: modal prefix `bi-` + Past stem + infix `-ā-` + personal ending. The five-verb, six-person paradigm is reproduced in the section.
+- The paradigm is reported by Belelli following Fattah (2000:389); it is not claimed that every cell has independent Harsini corpus attestation.
+- For complex verbs, the modal prefix may be optional. Negation uses `na-`, which supersedes `bi-`; the negative prefix may change before stems beginning /b/, /d/, /h/, /w/, /y/.
+- Past Subjunctive has past-time reference, cannot express orders/suggestions/prayers, and is restricted mainly to protases of past-irrealis conditionals.
+- Example (348) `a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im`: Past Subjunctive in the protasis + Imperfective in the apodosis, ‘If I had known, I would have come.’ Printed attribution: Fattah (2000:763).
+- Belelli says further Past Subjunctive examples are lacking and the description is provisional.
+- Distinguish dedicated Past Subjunctive morphology from Preterite/Pluperfect forms that function as Past Subjunctive in future-oriented conditional protases (examples 457–458). Example (457) `hāt-ø` remains morphologically Preterite; example (458) includes Pluperfect `kird=ün`; example (459) is the dedicated Past Subjunctive counterfactual pattern.
+- Audio, image-level glyph verification and native-speaker review remain pending.
+
+**Commit:** `b6be7238e8c086f3fa0f8bbace414b7ce88c591f`. Archival research only; not a learner-facing lesson.
