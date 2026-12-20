@@ -4389,3 +4389,17 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Harsini-specific editorial supplement only. Printed-page image review, corpus audio/speaker validation and final editorial approval remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `8b299197b5a232403881263dd8d21a864e1e5c58`.
+
+
+## 95. Course 2: Harsini complex-verb example (331) — four-field audit (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Complex_Verbs_Example_331_Four_Field_Audit_v0_1.md`.
+
+- Adds a four-field analysis of the source-attested corpus example (331), `mi arā=t ča diris ka-m?` [2:70], ‘What shall I make for you?’
+- Identifies `diris` ‘right’ as the nominal complex-verb component and `ka-` ‘do/make’ as the inflecting light verb; keeps the bound pronoun `=t` attached to `arā` ‘for’, outside the complex predicate.
+- Notes the absence of overt `bi-` and relates it narrowly to Belelli’s statement that the modal prefix may be omitted with complex verbs in the relevant construction.
+- Preserves the source gloss `do.PRS-1SG`; does not silently relabel the form or extrapolate a general future-tense rule.
+- Distinguishes this full corpus example from lexical pairings that are listed without complete example sentences.
+- Harsini-specific teacher-preparation supplement only. Printed-page image review, audio/transcript validation, speaker review and editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `c78075a17c67a9c2d50cc6e6ac45b18b453e42fe`.
