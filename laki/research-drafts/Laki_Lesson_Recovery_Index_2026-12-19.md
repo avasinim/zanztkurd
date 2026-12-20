@@ -5461,3 +5461,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Searchable text was checked; PDF page-image inspection, audio/context review, cross-variety comparison, and Sorani learner-language review remain pending.
 - This is a Harsini-specific research audit, not a learner-facing lesson or a Laki-wide nominal grammar. No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Audit file commit: b3146e1352656704638e83b4cb566a0a1a54c762.
+
+
+## 167. Course 2: Harsini independent pronouns and bound personal clitics (§3.3), Belelli (2021), pp.93–103 (2026-12-20)
+
+**New source audit:** laki/research-drafts/Course2_Harsini_Personal_Pronouns_and_Bound_Clitics_Primary_Source_Audit_Section_3_3_v0_1.md.
+
+- Transcribed Belelli's Table 7 independent pronouns: 1SG mi(n)/ma, 1PL īma; 2SG tö(n), 2PL homa; 3SG öw, 3PL awāna.
+- Recorded 1SG/2SG optional final /n/, third-person overlap with distal demonstratives, and the variety-sensitive distribution of homa.
+- Audited independent pronoun functions: subject, dislocated/topic referent, direct object, prepositional complement, and annexation/possessor.
+- Transcribed Table 8 bound clitics: 1SG =im [=m], 1PL =mān; 2SG =it [=t], 2PL =tān; 3SG =ī/=e [=y], 3PL =yān.
+- Recorded vowel-conditioned allomorphy, 3SG variation, clitic stacking, object/prepositional/possessive/indirect-participant functions, and the unresolved NA vowel in some object constructions.
+- Included the reflexive wiž + bound-pronoun series and distinguished it from ordinary personal clitics.
+- Kept Harsini (Belelli) separate from Kakavandi Laki (Mirdehghan & Moradkhani). The Kakavandi article's abstract and metadata were checked, but its full paradigms and examples remain uninspected; no Kakavandi forms were invented or copied from Harsini.
+- PDF page-image review and full Kakavandi article inspection remain pending. This is a source audit, not a learner-facing lesson; no learner catalog, `lessons/index.json`, production data, or deployment changed.
+- Audit file commit: 191b0b66161bff7252f257ee730d50e0da546a6a.
