@@ -4420,3 +4420,19 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `73358c0e0e8b688fe0129a343e99eb99592905b1`.
 
+
+
+## 97. Course 2: Harsini complex verbs — lexical voice alternation and evidence limits (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Complex_Verbs_Lexical_Voice_Alternation_Evidence_v0_1.md`.
+
+- Audited Belelli (2021), §3.13.1.3–§3.13.1.4, pp.150–152 and §3.13.2.1, pp.153–155, focusing on the statement that passive counterparts of complex verbs are formed lexically by choosing an appropriate light verb.
+- Distinguished transitive complex predicates with kird-/ka- ‘do, make’ from source-described passive-like or intransitive counterparts with bī-/bu- ‘become’.
+- Cross-referenced the source-listed cvc pairings tamām (‘complete’ / ‘end’) and gwim (‘lose’ / ‘get lost’), and retained řad ‘pass’ as a bī-/bu- pairing only in the cited list.
+- Preserved the source's qualified ‘often’ wording; did not convert lexical tendencies into a productive voice rule.
+- Explicitly distinguished complex-verb light-verb selection from morphological passive formation in basic verbs.
+- Did not invent minimal-pair sentences or four-field analyses where the cited passage supplies only lexical pairings.
+- Harsini-specific evidence-boundary note only. Printed-page review, corpus token/audio alignment, argument-structure verification, speaker review, comparative Laki evidence, learner-facing adaptation and editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `712d849ec12744c7aa5d10ad44cfe7215970701a`.
+
