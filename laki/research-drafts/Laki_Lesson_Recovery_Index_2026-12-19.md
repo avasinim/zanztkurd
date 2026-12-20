@@ -5867,3 +5867,16 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Harsini-specific; corpus locator is not a newly measured audio timestamp. Audio, page-image, and native-speaker review remain pending.
 
 **Commit:** `3a7499530dcf0a52629b210becbbfc592f96e3d0`. Archival research only; not a learner-facing lesson.
+
+
+## 16. Harsini existential ha-: example (382), negative Present copula and 1PL contrast (Belelli 2021, §3.13.11.3, pp. 188–189)
+
+**Research section 198:** `Course2_Harsini_Existential_Ha_Example_382_Negative_Copula_Section_198_v0_1.md`
+
+- Example (382), corpus locator `[laki_conv_1, 18:31–18:44]`, contrasts `īma baxš dīnavar nīmin` ‘there aren’t Laks like us in the district of Dinavar’ with `baxš čamchamāɫ he-ymin` ‘there are [Laks like us] in the district of Chamchamāl’.
+- Negative clause: `nīmin` = `NEG.COP.PRS.1PL`; positive clause: `he-ymin` = `be.there.PRS-1PL`.
+- This supports the stated rule that the negative Present existential uses the negative Present copula, while affirmative ‘being there, existing’ uses the `ha-` series.
+- Crucial correction: example (382) attests 1PL, not 3PL. It must not be used as evidence for `han`. The paradigm's 3PL `han` remains listed in the source; example (380) uses `hā-n` from the distinct locative-existential series.
+- Ellipsis and source spelling retained; timestamp copied from Belelli, not independently re-timed. Audio and native-speaker review remain pending.
+
+**Commit:** `5a401fc20bc87442ab7a30baa234fd121a28db75`. Archival research only; not a learner-facing lesson.
