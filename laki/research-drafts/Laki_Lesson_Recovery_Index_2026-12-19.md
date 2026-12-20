@@ -5279,3 +5279,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - PDF page-image review, full discourse contexts, audio alignment, and detailed segmentation checks remain pending. Findings limited to Harsini.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: d0643aad8f88dcabe031b2355393274361601488.
+
+
+## 155. Course 2: Harsini conditional clauses (§3.14.2.4), examples (457)–(459) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Conditional_Clauses_Section_3_14_2_4_Examples_457_459_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.14.2.4, printed pp.209–210, using the four-field format.
+- Distinguished future-oriented conditions whose protasis is conceptually prior to the apodosis (457)–(458) from an unrealized past counterfactual (459).
+- Preserved the source's Past Subjunctive-like interpretation of past forms in future-oriented contexts and the Past Subjunctive protasis + Imperfective apodosis pattern in (459).
+- Flagged the apparent 1SG/1PL mismatch in the source gloss of *bī-m* in (458); no speculative correction made.
+- Recorded the chained *ar* clauses in (458) and marked their scope/discourse relations for context and audio review.
+- Preserved the author's explicit uncertainty about whether Imperfective can occur in the protasis instead of Past Subjunctive, as in Persian.
+- PDF page-image review, full contexts/audio, and comparison with Fattah (2000: 736) for (459) remain pending. Findings limited to Harsini.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: 730213a142d94da074833775c9747653f8304d30.
