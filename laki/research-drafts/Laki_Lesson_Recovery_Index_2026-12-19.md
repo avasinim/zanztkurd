@@ -4296,3 +4296,19 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide pedagogical wording, assessment and final editorial approval remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Teacher-preparation file commit: `31a71c506647b6aa693b2ae35384ee64b5cffcf2`.
+
+
+## 89. Course 2: Harsini Infinitive and Past Participle (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Infinitive_and_Past_Participle_Teacher_Preparation_v0_1.md`.
+
+- Prepared Belelli (2021), §3.13.9.1–§3.13.9.2, pp.176–177, with cross-reference to §3.13.1, p.145, and purpose clauses in §3.14.2.3.
+- Infinitive: Past stem + -(i)n; the suffix vowel is realized only after consonant-final stems. Recorded its verbal-noun behavior, nominal suffixation, possessive bound pronouns, nominal syntactic functions and complement-taking.
+- Preserved Belelli's cautious statement that Infinitives seem to occur as the main verb of purpose adverbial clauses.
+- Past Participle: recorded Fattah's reported conditioned forms: -ī/-e after consonant-final stems, -ā after stems ending in /y/, and no suffix after vowel-final stems.
+- Preserved its usual adjectival function, possible nominal function, complement-taking and low frequency in the available Harsini corpus.
+- Added four-part analyses of examples (354) and (355), while keeping the Present-Gerund-like interpretation of (355) as a rare contextual use rather than a productive aspectual rule.
+- The suffix account is attributed to Fattah (2000:385ff.) as reported by Belelli; no unsupported extension to all Laki varieties is made.
+- Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide pedagogical wording, assessment and final editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Teacher-preparation file commit: `448946c10f11ed7c7e6fc94fa30b541b55862321`.
