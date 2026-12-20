@@ -86,7 +86,7 @@ For every teaching example retain:
 
 Worked example (325):
 - **Source form:** `čī-min`
-- **Segmentation:** `čī- min`
+- **Segmentation:** `čī-min`
 - **Word-by-word gloss:** `go.PST-1PL`
 - **Linguistic analysis:** Past stem ending in /ī/ combines with the first-person plural ending; the source describes vowel coalescence in this environment. Translation in context: ‘we went to the garden’.
 
