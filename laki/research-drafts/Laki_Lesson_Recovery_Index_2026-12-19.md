@@ -5543,3 +5543,14 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Audited (189)–(190) human har ke/har kī; retained source orthographic spacing in (189).
 - Verified searchable primary text, pp.113–115; page-image/audio, example (187) context, and cross-variety checks pending. Research draft only; no learner catalog, lessons/index.json, production data, or deployment changed.
 - Audit file commit: 4fe7ba904abf0284a32c9845848d40a1f71ffe06.
+
+
+## 173. Course 2: Harsini har kām and ‘both’ indefinites (§3.6), examples (191)–(195), Belelli (2021), pp.115–116 (2026-12-20)
+
+**New four-field audit:** laki/research-drafts/Course2_Harsini_Indefinites_Section_3_6_Examples_191_195_Four_Field_Audit_v0_1.md.
+
+- Audited (191)–(192) har kām: distributive ‘each one’ and indefinite ‘anyone’. Preserved {xxx} in (191), and retained the source's 3PL verb gloss in (192) despite singular English translation.
+- Audited (193)–(194) hardik as pronoun and adjective respectively; recorded singular-marked nominal with plural verbal agreement and retained POST? uncertainty for qiŋ=ava.
+- Audited (195) har dö as adjectival ‘both’; preserved Belelli's caution that only one adjectival attestation is available and pronominal use remains unresolved.
+- Verified searchable primary text, pp.115–116; page-image/audio, conversational context and cross-variety checks pending. Research draft only; no learner catalog, lessons/index.json, production data, or deployment changed.
+- Audit file commit: f777082698bc05017a45f523110e73295405e3fc.
