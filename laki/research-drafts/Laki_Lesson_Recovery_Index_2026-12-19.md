@@ -5576,3 +5576,14 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Recorded Belelli's analysis of *-tir* as a stressed phrasal affix, its proposed relation to the comparative suffix, and unresolved status of the intervening vowel /ī/ (/y/ after /ā/ and /a/).
 - Verified searchable primary PDF text, pp.118–120; page-image, audio, direct Fattah-page and cross-variety checks pending. Research draft only; no learner catalog, lessons/index.json, production data or deployment changed.
 - Audit file commit: 3ee9c516c533162c7b0518befccba6411d498a38.
+
+
+## 176. Course 2: Harsini cardinal numerals (§3.7.1), examples (218)–(221), Belelli (2021), pp.121–123 (2026-12-20)
+
+**New source audit:** laki/research-drafts/Course2_Harsini_Numerals_Cardinal_Section_3_7_1_Examples_218_221_Four_Field_Audit_v0_1.md.
+
+- Compiled Belelli's cardinal inventory from zero through million, retaining alternative and parenthesized forms and distinguishing corpus locators from elicitation/DoBeS supplements.
+- Audited (218) compound 450; (219) repeated numeral with =a for distributive ‘one by one’; (220) duān ‘two’ with the author's qualification that a partitive reading is unlikely; and (221) demonstrative duān with =a=DEM.
+- Recorded numeral order (larger before smaller, =ö), reduction/deletion of the conjunction in rapid speech, singular counted nouns without ezāfe, classifiers, approximation and distributive constructions.
+- Verified searchable primary PDF extract, pp.121–123; page-image, audio and DoBeS elicitation checks pending. Research draft only; no learner catalog, lessons/index.json, production data or deployment changed.
+- Audit file commit: c0471c05c6381631b3fa8889b520fa752aae6268.
