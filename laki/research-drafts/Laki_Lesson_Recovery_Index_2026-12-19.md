@@ -523,3 +523,74 @@ The source says it remains unclear whether the Imperfective can replace the Past
 - Lesson numbering remains provisional because the historical conflict between the two recorded 35–40 sequences has not been resolved (see §9.1).
 
 **Disposition:** the four major types of subordination and their principal source-stated patterns are now mapped in this recovery index. This is a research audit, not a published learner lesson.
+
+
+## 17. Noun phrase foundations — primary-source audit (Belelli 2021, §§3.1.1–3.1.4, printed pp. 71–82)
+
+**Primary source checked:** Belelli (2021), *The Laki Variety of Harsin*, §§3.1.1–3.1.4. This audit covers grammatical gender, unmarked nouns, definiteness/indefiniteness, and plurality. All generalizations below are specifically about Harsini.
+
+### 17.1. Noun class and grammatical gender
+
+- Harsini nouns include concrete, abstract, proper-name, and classifier subclasses; nouns may be simple or compound.
+- Prototypical nouns inflect for number and may carry definiteness/indefiniteness markers. Belelli reports no morphological grammatical-gender distinction and no grammatical case distinction in ordinary nouns, while noting a possible exception for hypothetical oblique/vocative markers.
+- Biological sex/gender can be expressed lexically, for example `žin` ‘woman/wife’ vs `pyā` ‘man/husband’, `dit` ‘girl/daughter’ vs `kwiř` ‘boy/son’, and `dā` ‘mother’ vs `bowa` ‘father’.
+- Other nouns can be specified by adjectives `mā` ‘female’ and `ner` (more rarely `nař`) ‘male’; the source notes that when the adjective precedes the noun, a vocalic linker `-a-` is usually used. These are lexical/semantic gender expressions, not grammatical gender agreement.
+
+### 17.2. Unmarked nouns
+
+An unmarked noun is formally singular in its simplest form, but its interpretation as definite or indefinite depends on discourse recoverability and pragmatic context. Unmarked nouns may also have generic or plural reference, so number cannot always be read from morphology alone.
+
+- Example (24): `bowa m-uš-e=a dit` — ‘the father says to the daughter’. Both nouns are unmarked; the definite interpretation comes from context.
+- Example (26): `kwiř n-er-ī` — ‘he doesn’t have sons’. The unmarked noun has generic plural interpretation.
+- The source therefore cautions against equating “unmarked” with “always singular and indefinite”.
+
+### 17.3. Definiteness: stressed `-a/-ka`
+
+- The stressed suffix `-a` marks a noun or noun phrase as definite, typically when its referent is already known or recoverable in discourse.
+- The allomorph `-ka` occurs after words ending in /ā/. A final /a/ may coalesce with the definite marker, making the marker non-transparent on the surface.
+- Before a verb with indicative `ma-`, the definite suffix `-a` must be distinguished from the enclitic `=a`; stress is a diagnostic in the source.
+- The definite suffix may be optional or absent when a bound possessive pronoun follows; its omission is also possible when context already supports a definite reading.
+- The same suffix is frequently used as a vocative marker, e.g. `kwiř-a` ‘O son!’.
+- Belelli flags several apparent `-a/-ya` cases as unresolved; the source does not establish a productive oblique marker. Do not teach such forms as a settled case paradigm.
+
+**Example (30), four-part analysis:**
+1. **Source form:** `birsāq-á ma-xw-e`.
+2. **Morphological segmentation:** `birsāq-á` (fritter-DEF) + `ma-xw-e` (IND-eat.PRS-3SG).
+3. **Word-by-word gloss:** fritter-DEF + IND-eat.PRS-3SG.
+4. **Linguistic analysis:** the stressed definite suffix marks the fritter as discourse-identifiable; the verb is in the Present Indicative. The source translation is ‘he eats the fritter’.
+
+### 17.4. Indefiniteness: `-e/-ī/-īk` and `ye`
+
+- Indefiniteness, and sometimes singularity, can be marked by unstressed suffixes `-e` or `-ī`.
+- After a noun ending in /a/, the suffix merges with the final vowel and surfaces as /e/ (e.g. `kala` → `kale` ‘a head’).
+- In the Harsini texts, `-e` and `-ī` appear to vary freely; `-ī` is somewhat more frequent, but Belelli says the available evidence is insufficient to establish distribution rules.
+- The form `-īk` (or `-k` after /ī/) is common when another suffixing element follows, though the source also attests `-ī` in such environments. Preserve this variation rather than imposing a categorical rule.
+- When a modifier is present, the indefinite suffix attaches after the modifier, behaving like a phrasal affix (e.g. `pišī gwijīn-e` ‘a little cat/kitten’).
+- The quasi-article `ye` ‘one, a’ can precede a noun phrase alone or reinforce an indefinite suffix (e.g. `ye žin-īk` ‘a woman’).
+- Indefinite suffixes can also follow quantifiers and indefinites such as `hüč`, `čan`, and `har`; therefore they do not always encode singularity alone.
+
+### 17.5. Plurality: `-al/-l`
+
+- Count nouns normally form the plural with stressed `-al`; the allomorph `-l` occurs after stems ending in /ā/ and /a/.
+- Mass or uncountable nouns referring to collective, unitary, or abstract entities normally do not occur in the plural.
+- A marginal `-el` is recorded in a limited number of examples, apparently with bound pronouns; the data are insufficient to establish its distribution.
+- The plural marker combines with definite `-a`; under the stress pattern described by Belelli, the plural suffix vowel /a/ is reduced to /i/ in the resulting definite plural.
+- The suffix is noted as a characteristic plural marker in Southern Kurdish varieties and is also used in Laki varieties of Lorestān; this comparative observation does not make the entire Harsini paradigm universal to Laki.
+
+**Example (59), four-part analysis:**
+1. **Source form:** `āyl-al hardik mird-in=a`.
+2. **Morphological segmentation:** `āyl-al` (child-PL) + `hardik` (both) + `mird-in=a` (die.PST-3PL=COP.PRS.3SG).
+3. **Word-by-word gloss:** child-PL + both + die.PST-3PL=COP.PRS.3SG.
+4. **Linguistic analysis:** `-al` marks the count noun as plural; `hardik` quantifies the pair. The source translation is ‘both children are dead’, with a more literal rendering ‘both children have died’.
+
+### 17.6. High-risk distinctions and publication limits
+
+1. **Do not conflate `-a` with `=a`:** the stressed definite suffix and several homophonous enclitics have different functions. Stress and syntax matter.
+2. **Do not infer gender agreement:** lexical sex distinctions do not establish grammatical gender.
+3. **Do not assume unmarked nouns are always singular in interpretation:** the source documents generic plural readings.
+4. **Do not regularize indefinite suffixes:** `-e`, `-ī`, and `-īk` have overlapping and partly unresolved distributions.
+5. **Do not generalize plural `-al/-l` to all Laki varieties without independent evidence.**
+6. **Keep the possible oblique marker hypothetical:** Belelli explicitly says the evidence is insufficient.
+7. The source's transcription is provisional and may contain minor inconsistencies; preserve source forms and verify page images before normalization.
+
+**Disposition:** the basic Harsini nominal categories, gender distinction, unmarked nouns, definite/indefinite marking, and plural morphology are now documented as a source audit. A learner-ready lesson still needs a Sorani pedagogical rewrite, page-image checks of every example, carefully graded exercises, review by a Harsini speaker, and independent comparison with other Laki varieties. This section does not certify a Laki-wide nominal grammar or resolve the course's historical lesson-numbering conflict.
