@@ -1,12 +1,12 @@
 # Course 2 — source cross-check of Fattah (2000) citations in Harsini conditional examples (457)–(461)
 
 **Status:** source-critical bibliographic audit; teacher-preparation only, not learner-facing lesson text.  
-**Primary work being cross-checked:** Ismaïl Kamandâr Fattah (2000), *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*, Acta Iranica 37, Leuven: Peeters, 919 pp.  
+**Primary work being cross-checked:** Ismaïl Kamandâr Fattah (2000), *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*, Acta Iranica 37, Leuven: Peeters, xxii + 919 pp.  
 **Secondary source containing the Harsini examples and citations:** Sara Belelli (2021), *The Laki variety of Harsin: Grammar, texts, lexicon*, §§3.13.7.3 and 3.14.2.4.
 
 ## 1. Bibliographic identity verified
 
-The bibliographic record identifies Fattah as author, the year as 2000, the title as *Les dialectes Kurdes Méridionaux: étude linguistique et dialectologique*, the series as Acta Iranica 37, the place/publisher as Leuven: Peeters, and the length as 919 pages. Google Books independently identifies *Acta Iranica, Volume 37*, author Ismaïl Kamandâr Fattah, publication year 2000, and 919 pages. These records verify the identity and bibliographic metadata of the cited book, but do not by themselves verify the contents of individual pages 735–738 or 763.
+The bibliographic record identifies Fattah as author, the year as 2000, the title as *Les dialectes Kurdes Méridionaux: étude linguistique et dialectologique*, the series as Acta Iranica 37, the place/publisher as Leuven: Peeters, and the length as 919 pages. Google Books independently identifies *Acta Iranica, Volume 37*, author Ismaïl Kamandâr Fattah, publication year 2000, and xxii + 919 pages. These records verify the identity and bibliographic metadata of the cited book, but do not by themselves verify the contents of individual pages 735–738 or 763.
 
 ## 2. Important transcription policy stated by Belelli
 
