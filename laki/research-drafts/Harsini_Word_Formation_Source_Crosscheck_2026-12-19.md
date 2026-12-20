@@ -177,3 +177,12 @@ The remaining affix inventory preserves the source's examples and productivity q
 **Audit boundary:** This is a text-level comparison against the searchable published monograph, not a visual page-image glyph audit, audio validation, or final Sorani editorial approval. The source's provisional transcription policy remains in force.
 
 **Source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.1, pp. 213–218. Searchable text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
+
+
+## 12. Four-part example analysis — 40 determinative compounds
+
+The companion audit register now contains a 40-row, four-column analysis for every example in §4.3.2 (pp. 222–225): (1) exact source form, (2) morphology/segmentation supported by the source, (3) word-by-word gloss, and (4) linguistic analysis. The register explicitly marks cases where segmentation is the author's analysis, where a form is cited as a whole lexeme, and where the source's printed compound form differs from the juxtaposed citation forms (e.g. `kaɫašer`, `řīčarmī`). It preserves optional parentheses in `(māɫ)hāɫunīšāndara) and distinguishes the compound linker `-a-` from directional clitic `=a`.
+
+This completes the **text-based four-part comparison register** for all 40 dependent and descriptive determinative-compound examples. It does not complete the visual page-image audit, audio validation, or final Sorani editorial review. The register is a research appendix, not learner-facing approval.
+
+**Source:** Belelli (2021), §4.3.2, pp. 222–225. Searchable text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
