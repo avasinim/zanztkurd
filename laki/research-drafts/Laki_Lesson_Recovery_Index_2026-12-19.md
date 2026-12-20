@@ -2971,3 +2971,41 @@ The Lessons 73–77 addendum cites a broad span (pp.144–178). For accurate les
 ### 49.4. Publication gate
 
 Do not publish the Prohibitive rule or any complete conjugation table until each form has been checked against the exact source table and the Harsini corpus examples. This is a research-index correction only; no learner-facing lesson or public catalog entry was changed.
+
+
+## 50. Follow-up source check: Present Subjunctive and the attested Prohibitive example (2026-12-20)
+
+**Primary source:** Belelli (2021), §§3.13.6.2–3.13.6.3, printed pp.165–169.
+
+### 50.1. Present Subjunctive: source-verified formation and selected paradigm
+
+The source explicitly gives the formation as modal prefix `bi-` + Present stem + personal endings (Table 12). Its selected paradigm is:
+
+| Person | ‘to sit’ | ‘to do’ | ‘to give’ | ‘to come’ |
+|---|---|---|---|---|
+| 1SG | `binīšim` | `bikam` | `bem` | `bām` |
+| 2SG | `binīšī(t)` | `bikey(t)` | `bey(t)` | `bāy(t)` |
+| 3SG | `binīše(t)/binīšī(t)` | `bike(t)` | `be(t)` | `bāy(t)` |
+| 1PL | `binīšīm(in)` | `bikeym(in)` | `beym(in)` | `bāym(in)` |
+| 2PL | `binīšītin` | `bikeytin` | `beytin` | `bāytin` |
+| 3PL | `binīšin` | `bikan` | `ben` | `bān` |
+
+The source notes that with complex verbs having nominal components, attachment of the modal prefix to the verbal element is optional and is most often omitted. Negation of the Present Subjunctive uses `na-`, which supersedes `bi-` (example 332, p.166). The mood is used for unrealized, uncertain, possible, doubtful, desired or conditional events, and also for third-person injunction and first-person obligation/exhortation (pp.167–168).
+
+### 50.2. Prohibitive: refine the earlier caution
+
+The source gives the Imperative as a two-person category (2SG and 2PL), formed with `bi-` + Present stem + the Imperative/Prohibitive endings (Table 13). It also includes an actual negative imperative example:
+
+`na-kwiš-a=m!` — ‘Don’t kill me!’ (example 341, p.169), glossed by Belelli as `NEG-kill.PRS.IMP.2SG-EU?=BP1SG`.
+
+Therefore, the earlier Section 49 warning must be read precisely:
+- It is incorrect to teach a blanket rule `na-` + bare Present stem as a fully verified Prohibitive paradigm.
+- It is also incorrect to imply that Harsini has no attested Prohibitive: example (341) is an attested negative imperative with `na-`.
+- Belelli says the neighbouring-variety prefix `ma-` used to form Prohibitives has no occurrence in the available Harsini material, while cautioning that its absence cannot be decisively excluded.
+- The safe teaching statement is: **one Harsini negative imperative is directly attested with `na-`; the full productive Prohibitive paradigm and its allomorphy require further corpus verification.**
+
+### 50.3. Editorial action
+
+Update the Lesson 76/77 audit note to preserve this distinction: Present Subjunctive `na-` negation is explicitly described; the negative imperative has one attested `na-` example; the full Prohibitive paradigm is not established by that single token. No unsupported paradigm should be extrapolated.
+
+This is a research-index correction only. No learner-facing lesson, public catalog entry, production data, or deployment was changed.
