@@ -5236,3 +5236,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - PDF page-image review, full corpus context, audio/prosodic alignment, and verification of the ellipsis remain pending. Findings limited to Harsini.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: 56af8d2be4288f84ce274cc4d0ab7894fee324d3.
+
+
+## 152. Course 2: Harsini causal adverbial clauses (§3.14.2.3), examples (450)–(452) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Adverbial_Clauses_Causal_Section_3_14_2_3_Examples_450_452_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.14.2.3, printed pp.206–207, using the four-field format.
+- Recorded the simple complementizer *ki* (variant *gi*) in (450), *čün gi* ‘since/because’ in (451), and *bi_xātir ya gi* ‘since/because’ in (452).
+- Preserved the source's named form *ařā (ya ki)* ‘for, because’ as a reported strategy, while noting that no numbered example for it appears in this subsection.
+- Kept the temporal-causal and discourse context of (451)–(452) visible rather than forcing a purely temporal or purely causal paraphrase.
+- PDF page-image review, full corpus contexts, audio alignment, and checks of conjunction scope/segmentation remain pending. Findings limited to Harsini.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: c831cf1a22c7bbf8d61ba4ca8a063bb554717fc7.
