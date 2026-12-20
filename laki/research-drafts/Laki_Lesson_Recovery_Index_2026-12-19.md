@@ -4541,3 +4541,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `6ab0e13abc7170db08627d03dc651b72e8f894cd`.
 
+
+
+## 104. Course 2: Harsini bound pronouns after prepositions — four-field audit (248)–(252) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Bound_Pronouns_After_Prepositions_Four_Field_Audit_248_252_v0_1.md`.
+
+- Audited Belelli (2021), §3.11.1, pp.135–136, examples (248)–(252).
+- Documented nasal insertion between `va` and 3SG bound pronoun `=ī` (`va-n=ī`), and the same insertion after cliticized `=a` (`=a-n=ī`) in Source/Origin and Means/Instrument contexts.
+- Added four-field analyses of examples (248)–(252), preserving the source's forms, glosses and translations.
+- Kept the two `=a` tokens in example (250) distinct: the earlier clitic is glossed DRCT in the preposition-plus-pronoun sequence; the final `=a` is glossed IND.
+- Preserved the source's uncertain gloss `EU?` without inventing a more certain analysis.
+- Recorded the 3SG variants after `ařā` and the consistent 3PL shape `ařyān`, never *`ařāyān`; cited 3PL tokens were not expanded into unverified full sentences.
+- Harsini-specific teacher-preparation evidence only. Audio alignment and speaker review remain pending; Course 2 lesson numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `ee039211d19640f68dbda109a490e33efc597f99`.
+
