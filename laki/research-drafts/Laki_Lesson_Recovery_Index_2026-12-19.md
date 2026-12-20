@@ -6252,3 +6252,14 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - (449) `=m`: Table 8 و وەرگێڕانی “of mine” خوێندنەوەی BP.1SG بەهێز دەکەن، بەرامبەر glossی چاپکراوی BP.1PL؛ فۆرمی چاپکراو پارێزراوە.
 - سنوور: ئەم بەشە تەنیا Harsini ـە؛ WAV گوێی لێ نەگیراوە.
 - کۆمیتی فایل: `3e3c0fceb304832c8ca9825fdb26f199b53c0549`.
+
+
+## بەشی ٢٣٢ — جیاکردنەوەی کارکردی BP: مفعولی ڕاستەوخۆ، تەواوکەری پێشگر، خاوەنداری/partitive
+- فایل: `laki/research-drafts/Course2_Harsini_Bound_Pronouns_Functions_Object_Preposition_Possessor_Section_232_v0_1.md`
+- Table 8: 1SG `=im [=m]`، 1PL `=mān`، 2SG `=it [=t]`، 2PL `=tān`، 3SG `=ī/=e [=y]`، 3PL `=yān`.
+- مفعولی ڕاستەوخۆ: (115) `m-ār-et=e`، BP.3SG؛ (116) `mö-ün-in-a=m`، BP.1SG. لە (116) دەنگی /a/ بە NA نیشان دراوە و footnote 109 سروشتی نادیاری دەخاتەڕوو.
+- تەواوکەری پێشگر: (117) `arā=tān` = for=BP.2PL؛ کۆتاییی `-im` لە `b-ār-im` فاعلی 1SG ـە و لە BP جیاوازە. Clitic تەنیا لە 3SGدا دەتوانێت لە پێشگرەکەدا هەڵبژاردە بێت.
+- خاوەنداری/partitive: (118) `xwirī-a=t` = wool-DEF=BP.2SG؛ (119) `kwil=yān` = all=BP.3PL.
+- پێوەری ناسینەوە: host و پەیوەندیی ڕێزمانی دیاری دەکەن کە BP مفعولە، تەواوکەری پێشگرە یان خاوەندار/partitive؛ تەنیا شێوەی سەطحی بڕیار نادات.
+- سنوور: تەنیا Harsini؛ WAV گوێی لێ نەگیراوە.
+- کۆمیتی فایل: `c6f825e83a6141e3def1531b88b1896a76f4ad53`.
