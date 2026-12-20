@@ -4573,3 +4573,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `e7c06f26dd72d8b9023d8e7f1afd0da0b9ec4015`.
 
+
+
+## 106. Course 2: Harsini vere — directional preposition and interrogative constructions (165)–(166) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Vere_Directional_Preposition_Interrogatives_165_166_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, examples (165)–(166), and the description of `vere` in §3.11.2, pp.140–141.
+- Preserved the source gloss ‘towards, to’ and its cautious characterization of `vere` as apparently denoting movement forward; recorded the comparison with Gorani `waraw` as the author's comparison, not proof of identity.
+- Added four-field analyses of `vere ku?` (Fattah 2000: 686, quoted by Belelli) and `vere kura?` [6:175], keeping their evidence provenance distinct.
+- Recorded the source description of `vere lā` as a complex preposition meaning ‘to the presence of’, but did not invent a complete clause or interlinear gloss absent from the source extract.
+- Distinguished `vere lā` from `ařā lā` and from `va/=a` plus spatial expressions; the source's movement-emphasis generalization is treated as a tendency, not an absolute rule.
+- Harsini-specific teacher-preparation research only. Audio alignment and speaker validation remain pending; Course 2 numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `ba012fecf7eae6ca93116c5647a7ec12a87b1fe3`.
+
