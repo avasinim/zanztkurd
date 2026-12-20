@@ -5037,3 +5037,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Page-image review, corpus transcript/audio alignment, and clause-level syntactic validation remain pending; findings are limited to Harsini and are not generalized to all Laki varieties.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: aa109fa1e91484a90eed4aedc55896f42c9bc13a (followed by a notation-normalization commit).
+
+
+## 138. Course 2: Harsini quantity and degree adverbs (§3.9.4) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Quantity_and_Degree_Adverbs_Section_3_9_4_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.9.4, printed p.128, in the four-field format: source form, morphological segmentation, word-by-word meaning, and linguistic analysis.
+- Recorded demonstrative-based *eqira* ‘this much’ and *aqira* ‘that much’; indefinite *har čī* ‘however much’; *qirī* and *ye zaře* ‘a bit’; *fira* ‘much’; and Arabic-origin *lāaqaɫ* ‘at least’ and *faqat* ‘only’.
+- Preserved all eight source corpus references and did not invent full clauses or unsupported morphological segmentations.
+- Explained the source's note that quantity adverbs can precede adjectives to form absolute superlatives, with a cross-reference to §3.2.1; no new example was reconstructed.
+- Distinguished small vs large amount, minimum threshold, and exclusivity; kept *har čī* distinct from other functions of *har* documented elsewhere.
+- Page-image review, corpus transcript/audio alignment, and clause-level scope/prosody checks remain pending. Findings are limited to Harsini, not generalized to all Laki varieties.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: cf398d7501e4da33e5832e18fc9e4861d82a74b0.
