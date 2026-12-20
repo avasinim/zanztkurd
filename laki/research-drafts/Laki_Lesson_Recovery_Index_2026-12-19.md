@@ -4557,3 +4557,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `ee039211d19640f68dbda109a490e33efc597f99`.
 
+
+
+
+## 105. Course 2: Harsini varin/arin with bound pronouns — focused audit of examples (282)–(284) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Varin_Arin_Bound_Pronoun_Construction_Audit_282_284_v0_1.md`.
+
+- Focused on Belelli (2021), §3.11.2, pp.140–141, examples (282)–(284), extending (without duplicating) Section 103's inventory of secondary prepositions.
+- Recorded the source's statement that `varin/arin` with final /n/ occurs only with bound pronouns in the available Harsini material; preserved `varin` and `arin` as source-listed variants.
+- Added four-field analyses: `arin=e` ‘to=BP.3SG’ in Goal/Recipient use; `arin=ī` ‘from=BP.3SG’ in Source/Origin use; and `varin=ī=a` ‘with=BP.3SG=IND’ in Means/Instrument use.
+- Kept the final `=a` in example (284) separate and glossed IND; it is not the directional clitic.
+- Explicitly distinguished the lexicalized `varin/arin` forms from the nasal sequence `va-n=ī` / `=a-n=ī` audited in Section 104. Shared /n/ is not evidence that the constructions have identical morphology.
+- Harsini-specific teacher-preparation research only. Broader token extraction, transcript/audio alignment and speaker validation remain pending; Course 2 numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `e7c06f26dd72d8b9023d8e7f1afd0da0b9ec4015`.
+
