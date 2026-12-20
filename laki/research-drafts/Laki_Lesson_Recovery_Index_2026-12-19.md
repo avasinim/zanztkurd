@@ -4635,3 +4635,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `1d7e65381e52e2bcdf56eb9ff71b0ae7d85e1ed7`.
 
+
+
+## 110. Course 2: Harsini čü and čijürī — ‘how?’ interrogatives (152)–(154) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Cu_Cijuri_How_Interrogatives_152_154_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, p.108, examples (152)–(154), which list both `čü` and `čijürī` with the meaning ‘how?’.
+- Added four-field analyses of (152) `ī šotor=a čü dözī-t=a?`, (153) `āxir ʕarusān čü nān=a ma-xw-e?`, and (154) `sar=im čijürī=a?`.
+- Preserved the source's translations and token references [6:176], [1:129] and [4:40].
+- Compared the two forms without asserting unrestricted interchangeability: `čü` occurs in a past-predicate question and a rhetorical present-indicative question; `čijürī` occurs in a copular question about a state/condition. Broader distribution requires corpus and audio review.
+- Disambiguated surface `=a` token by token: DEM on `šotor` and COP.PRS.3SG on the predicate in (152); IND on `nān` in (153); COP.PRS.3SG after `čijürī` in (154).
+- Harsini-specific teacher-preparation research only. Audio alignment and speaker validation remain pending; Course 2 lesson numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `cd115fdd37b48fa6677972c619e579384ab2a4bf`.
+
