@@ -3059,3 +3059,31 @@ The form has past-time reference and is described as counterfactual, restricted 
 A learner lesson may describe the reported formation and restricted counterfactual function only with an explicit attribution to Fattah as reported by Belelli. It must label the evidence limitation, retain Harsini scope, and avoid presenting the form as a general Laki rule. The original source citation discrepancy and corpus productivity remain unresolved.
 
 No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
+
+
+
+## 53. Course 2 Lesson 77: conditional example and citation discrepancy cross-check (2026-12-20)
+
+**Primary source:** Belelli (2021), §3.13.7.3, printed p.173, example (348); §3.14.2.4, printed p.210, example (459).
+
+### 53.1. Same example, two page references
+
+The book reproduces the same Harsini sentence in both locations:
+
+`a(ga)r bi-zānis(t)-ā-m=a ma-hāt-im`
+
+with the translation “If I had known, I would have come.” In §3.13.7.3, example (348) is attributed to **Fattah (2000:763)**. In §3.14.2.4, example (459) is attributed to **Fattah (2000:736)**. The sentence, gloss, and translation are materially the same; the cited Fattah page differs.
+
+### 53.2. Editorial resolution
+
+The discrepancy is confirmed in the published Belelli text, but cannot be resolved from Belelli alone. Do not silently choose 736 or 763, and do not cite both as if independently verified. Until Fattah (2000) itself is inspected, cite the example as “Fattah, as reported twice with inconsistent page references in Belelli (2021: 173, 210)” or omit the Fattah page number in learner-facing material while retaining a note in the editorial apparatus.
+
+### 53.3. Conditional interpretation
+
+The example illustrates a past counterfactual conditional: Past Subjunctive in the protasis and Imperfective in the apodosis. This is a source-described Harsini pattern with restricted evidence, not a general rule for every Laki variety. The Past Subjunctive paragraph explicitly says that further examples of verbs in this form are lacking in the available material. Preserve that limitation.
+
+### 53.4. Publication gate
+
+Before approving Lesson 77, verify the cited pages directly in Fattah (2000), retain the original Harsini form and gloss, and distinguish the book's analysis from any pedagogical paraphrase. No reconstructed examples or additional paradigm cells are authorized by this audit.
+
+No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
