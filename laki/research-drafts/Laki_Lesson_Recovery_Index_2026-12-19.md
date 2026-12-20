@@ -4993,3 +4993,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Full page-image review and audio/transcript alignment remain pending.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: c9e0480cba0f6641122acee0aac669d0c45de515.
+
+
+## 135. Course 2: Harsini manner adverbs (§3.9.1) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Manner_Adverbs_Section_3_9_1_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.9.1, printed pp.126–127, preserving the four fields: source form, morphological segmentation, word-by-word meaning, and linguistic analysis.
+- Documented adjective-adverbs (*qašaŋ, xās, řās, amānatī, zü, nāxwidāgā(h)*) and distinguished the context-sensitive manner use of *zü* from its time-adverb use ‘early’.
+- Separated demonstrative/indefinite manner expressions (*ījürī/ejürī, ajürī, har nuʕ*), Arabic-origin adverbs (*hatman, ʕamdan, kwil(l)an, hödudan*), reduplicated forms (*zīzī, töntön, yaka yak*), and the construction *va/=a* + abstract noun.
+- Did not invent segmentation or interlinear glosses where the source supplies isolated lexical examples rather than full clauses.
+- Preserved corpus text references and conversational timestamps as printed; page-image review, transcript/audio alignment, and speaker validation remain pending.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: 6f3c703e6f3ea4b925fe8182a5de0f0515fa0bf4.
+
