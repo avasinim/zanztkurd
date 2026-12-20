@@ -5809,3 +5809,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Flagged the homophony between Pluperfect forms and the special Present Subjunctive of dāštin ‘have’; syntax/context must determine the reading.
 - No audio alignment or native-speaker elicitation claimed. Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
 - Audit file commit: e247fa91921a6ef1dd64a794374bec00e4cab483.
+
+
+## 194. Course 2: Harsini bīn ‘to be, become’ — stems, finite paradigms and evidence status (2026-12-20)
+
+**New audit:** `laki/research-drafts/Course2_Harsini_Bin_Become_Preterite_Imperfect_Subjunctive_Perfect_Section_194_v0_1.md`.
+
+- Recorded the irregular stem pair PST `bī-` (> `wī-`) / PRS `bu-` (> `*wu-`), preserving the author's lenition and possible /wī/ > /ü/ contraction caveats.
+- Transcribed the affirmative/negative Present Indicative and Present Subjunctive paradigms, the 2SG/2PL Imperative/Prohibitive, and the affirmative/negative Preterite.
+- Recorded the Present Perfect and Pluperfect paradigms and examples (369)–(373), distinguishing Present vs Past clitic copula constructions even where English translation is simple past.
+- Explicitly marked the Imperfect and Past Subjunctive paradigms as reconstructed from other-source information and unattested in the reviewed Harsini corpus; these are not treated as verified Harsini forms.
+- Preserved source variants and uncertainty, including the possible negative Preterite/Pluperfect surface overlap under /wī/ contraction.
+- No audio listening, speaker elicitation or native-speaker verification claimed. Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
+- Audit file commit: a5214e27a49e61f09f822ca2d414fc3bc563fd09.
