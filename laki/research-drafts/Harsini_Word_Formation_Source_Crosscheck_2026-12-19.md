@@ -119,3 +119,14 @@ The source also gives `qwitqwitkara` in Text 6 [6:84], [6:89], [6:93], [6:105], 
 ### 8.4. Release status
 
 This comparison identifies concrete corrections but does not approve the whole V4.11 lesson. The derivation suffix inventory, all compounding examples on pp. 220–225, Sorani glosses, and assessment alignment still require a complete line-by-line review. Keep the candidate in research drafts; do not add it to the learner catalog yet.
+
+
+## 9. Correction to the previous preliminary classification (supersedes items 8.2.1, 8.2.2 and 8.2.7)
+
+The direct check of the full Chapter 4 text on printed pp. 218–225 shows that three statements in the earlier preliminary audit were incorrect and must not be used:
+
+1. **Kinship forms with `zā-` belong under dependent determinative compounds, not reduplication.** Belelli explicitly introduces them as a subgroup of compounds with verbal-origin elements on p. 224, after the `Noun/Adjective/Adverb + Verbal element` patterns. The forms listed are `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, and `kwiřarzā`. The source identifies `zā-` as the Past stem ‘to give birth’ and `-r` as an old oblique marker on some first elements. The lesson has now been corrected to restore this subsection inside §4.3.2 dependent determinative compounds.
+2. **`yaka yak` is included in §4.2 reduplication.** On p. 220, Belelli lists it with distributive reduplications formed from two repeated terms conjoined by the clitic `=a`, alongside `māɫa māɫ`, `viɫāta viɫāt`, `šara šar`, and `sarbāna sarbān`. The lesson now retains the printed form `yaka yak` and explains the source's clitic analysis without inserting an equals sign into the attested spelling.
+3. **The earlier assertion that these kinship forms were part of reduplication, and that `yaka yak` should be removed from Chapter 4 reduplication, is withdrawn.** This correction supersedes the corresponding preliminary recommendations in §8.2.
+
+Evidence: Belelli 2021, §4.2, pp. 218–220; §4.3.2, pp. 222–225, especially pp. 224–225. Searchable source text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon. Official publication record and DOI: https://unora.unior.it/handle/11574/204065 (10.20378/irb-51703).
