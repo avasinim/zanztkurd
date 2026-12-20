@@ -6548,3 +6548,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Functions: normally adjectival, sometimes nominal; may occur with complements. Corpus frequency is explicitly low.
 - Example (355) `xanī` is used as an epithet with a Present-Gerend-like interpretation in that context; this does not establish a general progressive meaning for Past Participles.
 - Evidence limits: suffix description is attributed to Fattah (2000:385ff.) by Belelli; exact lexical distribution of `-ī` vs `-e` is not fully specified. Harsini-specific; independent audio review, further lexical examples, visual page inspection, and cross-dialect comparison remain pending. Research draft only.
+
+
+## Section 265 — Integrated Harsini Verbal System Summary (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Integrated_Verbal_System_Summary_Section_265_v0_1.md`
+- Commit: 05c5e3d840030aaca3c0c92656286dc41c3e552e
+- Focus: Belelli (2021), §3.13.10, printed p.178: system organized around Present and Past stems; summary of Present Indicative, Present Subjunctive, Imperative, Preterite, Past Subjunctive, Imperfect, Perfect, Pluperfect, Infinitive, and Past Participle, using the source's illustrative 1SG forms and imperative forms.
+- Key contrasts: Present-stem vs Past-stem constructions; Perfect (Past stem + personal endings + 3SG Present clitic copula) vs Pluperfect (Past stem + conjugated Past clitic copula); non-finite Infinitive vs Past Participle.
+- Cautions: summary forms are examples, not full paradigms; Past Subjunctive evidence remains provisional; Past Participle corpus frequency is low; stem alternations, personal endings, and copula allomorphy require dedicated source tables. Harsini-specific; no independent audio review or cross-dialect verification. Research draft only.
