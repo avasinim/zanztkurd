@@ -6331,3 +6331,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: 3193fe56cea1a88a18637e5a1f5a53d39575c6cf
 - Focus: Belelli (2021), §3.2.1, printed pp.91–93, examples (84)–(88): comparative -tir/-tirik; equality with jür (possibly čü); superlative -tirīn; absolute intensification with fira/xeylī; reduplication; inherited comparative bases.
 - Evidence caveats: superlative corpus examples are scarce; only be(h)tarīn řī is identified as corpus occurrence. Example (84) has audio time reference 1:54–2:08, but audio has not been independently listened to.
+
+
+## Section 241 — Harsini primary prepositions (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Primary_Prepositions_va_az_ara_bi_ba_Section_241_v0_1.md`
+- Commit: 157a275ace70b5f5b769e79e65e8ff7b3b339c2f
+- Focus: Belelli (2021), §3.11.1, printed pp.131–136, examples (229)–(252): polysemous va and clitic =a/DRCT; až; ařā; low-frequency/uncertain čü, bī, az, bi, bā, dar; prepositions with bound pronouns.
+- Evidence caveats: corpus examples are reported with source transcript IDs; audio has not been independently listened to. Rare and uncertain forms are explicitly qualified.
