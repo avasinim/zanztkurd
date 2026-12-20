@@ -4147,3 +4147,35 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Passive of complex verbs is lexical, through selection of an appropriate light verb, not the same morphological pattern as simple verbs.
 
 **Disposition:** teacher-preparation only; verify pp. 151–152 and audio; mark scarce and tentative evidence explicitly; no learner-facing generalization.
+
+
+## 83. Course 2 complex verbs: nominal components, light verbs and verbal particles (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Complex_Verbs_Teacher_Preparation_v0_1.md`.
+
+### 83.1. Nominal component + light verb (Belelli 2021, §3.13.2.1, pp. 153–155)
+
+- The nominal component may be an action noun, abstract state/quality noun, concrete instrument noun, adjective, adverb or prepositional phrase. It carries most lexical semantics; the light verb generally loses much of its original meaning and provides verbal properties/inflection. Belelli labels the component cvc in the lexicon.
+- The mechanism is highly productive in Harsini and frequently includes Arabic/Persian-origin lexical items.
+- Source-listed light verbs and examples include: `kird-/ka-` ‘do/make’ (kār ‘work’, daŋ ‘call’, šü ‘marry’, eʕlām ‘announce’, pāk ‘clean’, āzād ‘free’, tamām ‘complete’); `bī-/bu-` ‘become’ (tamām ‘end’, řad ‘pass’, gwim ‘get lost’); `āwird-/ār-` ‘bring’ (šāns ‘be lucky’, xiř ‘turn around’, va/=a gīr ‘find’); `hāt-/ā(y)-` ‘come’ (va/=a gīr ‘be found’); `kat-` ‘fall’ (va/=a gīr ‘be found by chance’, va/=a miney ‘follow/search’, va/=a řī ‘start’, etefāq ‘happen’).
+- Further pairs: `dāšt-/dir-` ‘have’ (dus ‘like’, fāyīda ‘be useful’); `čī-/č-` ‘go’ (va/=a beyn ‘be destroyed’, va/=a das ‘lose/be lost’); `nyā-/n-` ‘put’ (va/=a dār ‘cook/put on stove’, va/=a řuwāɫ ‘chase’); `dī-/bīn-` ‘see’ (xāw ‘dream’); `kišyā-/kīš-` ‘draw’ (tey ‘mop’); `āyšt-/āž-` ‘throw’ (řü ‘demand/urge’).
+- Complex verbs inflect like simple verbs; modal prefix `bi-`, obligatory with simple verbs in the relevant construction, may optionally be omitted with complex verbs.
+
+### 83.2. Verbal particles (Belelli 2021, §3.13.2.2, pp. 155–157)
+
+- Particles attach to simple verbs and add an often spatial/manner-related nuance. Postverbal particles are a distinguishing feature of the Laki-Kermānshāhi subgroup; parallels exist in Laki varieties of Lorestan.
+- `=ör`: usually upward movement; examples (301)–(302), including ‘jump up’ and ‘put the butter aside’ [5:46; 5:28].
+- `=(e)r`, perhaps `=(a)r`: outward movement; example (303) ‘bring her father out’ idiomatically ‘curse her’ [6:48]. Fattah's preverb `dir-` examples are not supported by additional primary Harsini data.
+- `=(i)rā/=(a)rā`: usually downward or circular movement; Belelli cites Fattah (2000:448), so label as secondary-source evidence.
+- `=ā`: backward movement, repetition or change of state; example (308) `hāt-im=as=ā` ‘I have come back’ [6:113].
+- `=(a)r` with `dā-/de-` ‘give’ may mean ‘hit/beat/strike’. `=ow` appears once with `kird-/ka-` ‘do’ in `dar qār kird-ø=ow` ‘he opened the entrance of the cave’ [4:134]; source says =ow is normally absent in Laki-Kermānshāhi, which usually has =ā.
+- Some particles may relate to postposed clitics in circumpositions (§3.11.3), but the relationship is opaque; do not equate them automatically.
+
+### 83.3. Editorial and publication safeguards
+
+- Keep nominal-component/light-verb constructions distinct from simple-verb/particle constructions.
+- Preserve source spellings, clitic boundaries, variants, optionality, source references and distinction between idiomatic and literal translation.
+- Keep primary Harsini corpus examples distinct from Fattah's secondary-source examples. Do not invent full sentences from lexical combinations.
+- Verify pp. 153–157 and corpus audio; obtain Harsini speaker review; keep the description Harsini-specific and resolve course numbering before publication.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
