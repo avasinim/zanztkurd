@@ -5382,3 +5382,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Source-access audit commit: 8cc81cde85e641a0ccabfa202dd8c2c9d54f6e1a.
 - Bibliographic extent correction commit: 134c41021667946b8943307717af2de3ac87a7a7.
+
+
+## 162. Course 2: Fattah (2000) access-route and library-holdings follow-up (2026-12-20)
+
+**New follow-up:** laki/research-drafts/Course2_Harsini_Fattah_2000_Access_Route_and_Holdings_Followup_v0_1.md.
+
+- Followed the Finnish National Library record's “Get full text” link to its SFX resolver; the resolver returned “Sorry, no services found for current record.” This records failure of that resolver attempt, not global absence of a digital copy.
+- Identified further institutional catalogue leads: Max Planck Institute for Evolutionary Anthropology in Leipzig (shelfmark PK 6909 .5.K47 FAT 2000), BULAC in Paris (shelfmark 23XK 417; catalogue snippet indicates four copies), and NII's union catalogue with Japanese university holdings.
+- Checked the Kurdish Institute of Paris author page: the 2000 title is listed, but no digital page content was exposed by the inspected page.
+- Distinguished the 2014 Arabic expanded work catalogued by the Kurdish Institute as a separate expanded edition, not a substitute with equivalent pagination for the 2000 French edition.
+- Proposed an acquisition sequence using institutional library/interlibrary loan and stable identifiers (OCLC 49004146; ISBN 9789042909182).
+- The p.736/p.763 discrepancy remains unresolved; pp.735–738 and 763 have not been inspected in the original edition. No new linguistic forms or glosses were inferred.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Follow-up file commit: 2a366850446756b202b11ecbe26b2bf50aa495e7.
