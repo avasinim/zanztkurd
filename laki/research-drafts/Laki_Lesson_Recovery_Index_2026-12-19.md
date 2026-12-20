@@ -5770,3 +5770,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Scope limitation: grammar extract and its analysis are verified; exact Chapter 5 narrative and Chapter 6 interlinear line-by-line alignment, page-image review, WAV mapping and audio listening remain pending. No new timestamp or speaker attribution.
 - Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
 - Audit file commit: c920cae6d3c789301821dd51f2159e8134c614df.
+
+
+## 191. Course 2: Harsini *Nameyna* [1:132–134] — clitic copula vs. following DRCT enclitic (2026-12-20)
+
+**New audit:** `laki/research-drafts/Course2_Harsini_Nameyna_Clitic_Copula_and_Directive_Enclitic_Section_191_v0_1.md`.
+
+- Distinguished `kird-im=a` (COP.PRS.3SG) from `kird-im=as=a` (COP.PRS.3SG=DRCT), following the source's explicit glosses.
+- Analysed `=as` as the 3SG Present clitic copula with /s/ realized before further enclitic material, and the final `=a` as the separately glossed DRCT enclitic.
+- Compared further examples in §3.13.11.1: `dī-m=as=e` (COP.PRS.3SG=BP.3SG), `kalkaxirāwa=sa`, and `ava=sa`.
+- Kept `PST-NA` unanalyzed and retained source segmentation.
+- No audio file-to-line mapping or listening claimed; no independent phonetic verification.
+- Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
+- Audit file commit: 07aa4c5cb2cc66669d66239620c16e25fdeebf07.
