@@ -1112,3 +1112,119 @@ Demonstrative pronouns distinguish both proximity and number:
 7. These data describe Harsini. A Laki-wide teaching unit requires comparison with other Laki varieties, examination of the corpus/audio, and speaker review.
 
 **Disposition:** the Harsini interrogative source audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide interrogative inventory.
+
+
+## 25. Harsini indefinite pronouns, adjectives, and quantifiers — source audit
+
+**Primary source:** Belelli (2021), §3.6–3.6.1, printed pp. 111–121, examples (171)–(217). This inventory is Harsini-specific. The source emphasizes that indefinite pronouns and adjectives often share forms, and some also function as adverbs or relative pronouns.
+
+### 25.1. Core indefinite pronouns: person and thing
+
+- `kas(ī)` ‘someone, somebody’; in negative clauses it can mean ‘nobody, no one’. The form may occur bare or with the indefinite suffix `-ī`.
+- `ahad(ī)` has comparable meaning and function to `kas(ī)`, but in the corpus it occurs only in combination with `hüč/hīč` in complex indefinite expressions.
+- `yak(ī), yek(ī)` ‘one, somebody, someone’. The form `yak` can also function distributively as ‘each one’ and can have a reciprocal sense in suitable contexts. Do not confuse this indefinite-pronoun use with the numeral's ordinary cardinal meaning ‘one’.
+- `(ye) čī` ‘something’: the quasi-article `ye` before `čī` creates an indefinite-pronoun reading.
+- `(ye) hin(ī)` ‘something; this and that’. `hin` can be a placeholder-like expression (‘thingy, what-do-you-call-it’); with `ye` and/or an indefinite suffix it functions as an indefinite pronoun. It also has a possessive use meaning ‘that/those of, belonging to’.
+- `fiɫān(ī)` ‘such-and-such, so-and-so, certain’: `fiɫān` functions as both pronoun and adjective, while `fiɫānī` is reported as pronominal.
+- `yāru` ‘one, such-and-such person, fellow’ is recorded as a pronoun.
+
+**Example (171), four-part analysis:**
+1. **Source form:** `mi dī kas n-er-im`.
+2. **Morphological segmentation:** `mi` (1SG) + `dī` (then/well) + `kas` (person) + `n-er-im` (NEG-have.PRS-1SG).
+3. **Word-by-word gloss:** I + then + person + not-have-1SG.
+4. **Linguistic analysis:** `kas` is interpreted as ‘nobody’ under clause negation; its indefinite meaning is resolved by the negative predicate. Source translation: ‘Well, I have nobody’.
+
+**Example (172), four-part analysis:**
+1. **Source form:** `kas-ī b-āy b-öwr-et=e`.
+2. **Morphological segmentation:** `kas-ī` (person-INDF1) + `b-āy` (SBJV-come.PRS.3SG) + `b-öwr-et=e` (SBJV-take.PRS-3SG=BP.3SG).
+3. **Word-by-word gloss:** someone + come + take-it.
+4. **Linguistic analysis:** the indefinite suffix attaches directly to the pronoun, and the expression refers to an unspecified person. Source translation: ‘someone would come and take it’.
+
+**Example (176), four-part analysis:**
+1. **Source form:** `bā(a)d hatman ařā=t dī yak-ī ye čī diris ke-ymin`.
+2. **Morphological segmentation:** the relevant sequence is `yak-ī` (one-INDF1) + `ye` (INDF) + `čī` (thing) + `diris ke-ymin` (right do.PRS-1PL).
+3. **Word-by-word gloss:** each one + a thing + right + make-1PL.
+4. **Linguistic analysis:** `yak-ī` has distributive force ‘each one’; it is not simply a reference to the numeral ‘one’. Source translation: ‘So, each one (of us) absolutely has to make one thing for you’.
+
+**Example (184), four-part analysis:**
+1. **Source form:** `ya hin min=a`.
+2. **Morphological segmentation:** `ya` (PROX) + `hin` (thing/that belonging to) + `min=a` (1SG=COP.PRS.3SG).
+3. **Word-by-word gloss:** this + one/belonging + mine/is.
+4. **Linguistic analysis:** `hin` occurs in a possessive construction with the meaning ‘mine’ or ‘that belonging to me’; it is not merely an unspecified ‘thing’. Source translation: ‘This is mine’.
+
+### 25.2. Universal, free-choice, and negative indefinites
+
+- `har` ‘whatever, whichever, any, each, every’ is described as an indefinite adjective. When the modified noun has an indefinite suffix, the meaning is normally ‘whatever/whichever’; without it, ‘each/every’ is the usual interpretation.
+- `har čī, har če` ‘whatever, anything, whichever, any’ can function as pronoun or adjective.
+- `har ke, har kī` ‘whoever, anybody, anyone’ are person-denoting indefinite pronouns.
+- `har kām` ‘whichever, whoever, anything, anyone, each one’ is documented in limited examples.
+- `hüč` ‘nothing, anything, none, any, no’ functions as pronoun or adjective. As an adjective, it normally requires an indefinite suffix on the modified nominal.
+- Complex negative indefinites include `hīčka`, `hüč kas` ‘nobody/no one’, and `hüč/hīč ahad(ī)` ‘nobody/no one’. Preserve the source's variants rather than collapsing them into one spelling.
+- Animacy matters: the source contrasts person-oriented `har kī/har ke` with thing-oriented `har čī/har če`.
+
+**Example (185), four-part analysis:**
+1. **Source form:** `har āw-ī hāt-ø`.
+2. **Morphological segmentation:** `har` (whichever) + `āw-ī` (water-INDF1) + `hāt-ø` (come.PST-3SG).
+3. **Word-by-word gloss:** whichever + water + comes.
+4. **Linguistic analysis:** the indefinite suffix on the noun supports the ‘whichever kind of water’ interpretation rather than a simple ‘every water’. Source translation: ‘whichever (kind of) water comes out’.
+
+**Example (189), four-part analysis:**
+1. **Source form:** `har ke ma-č-u ni-ma-tün-ī ī eždehā bi-kwiš-e`.
+2. **Morphological segmentation:** `har ke` (whoever) + `ma-č-u` (IND-go.PRS-3SG) + `ni-ma-tün-ī` (NEG-IND-can.PRS-3SG) + `ī eždehā` (this dragon) + `bi-kwiš-e` (SBJV-kill.PRS-3SG).
+3. **Word-by-word gloss:** whoever + goes + cannot + this dragon + kill.
+4. **Linguistic analysis:** the person-oriented indefinite introduces a generalizing clause; the statement applies to any person meeting the condition. Source translation: ‘Whoever goes cannot kill this dragon’.
+
+**Example (198), four-part analysis:**
+1. **Source form:** `hīčka ni-mö-ün-īt=ī`.
+2. **Morphological segmentation:** `hīčka` (nobody) + `ni-mö-ün-īt=ī` (NEG-IND-see.PRS-3SG=BP.3SG).
+3. **Word-by-word gloss:** nobody + does-not-see-it.
+4. **Linguistic analysis:** `hīčka` is a complex negative indefinite pronoun and is licensed with a negative predicate in this example. Source translation: ‘Nobody sees it’.
+
+### 25.3. Totality, duality, and quantity
+
+- `hardik` ‘both’ occurs as pronoun and adjective. The modified noun is normally singular, while the verb shows plural agreement.
+- `har dö` ‘both’ is attested only once in adjectival function; the source explicitly says the evidence is insufficient to confirm pronominal use.
+- `(h)ame` ‘everybody, everyone, all’ is attested once adjectivally; its pronominal use is considered likely by analogy, but not demonstrated by the cited example.
+- `tamām` ‘all, whole’ is described as an adjective and is less common than `kwil`.
+- `kwil` ‘everybody, everyone, all’ functions as pronoun and adjective; `kwil čī` means ‘everything’.
+- `čan(ī)` ‘some, a few’ functions as pronoun and adjective. As an adjective it precedes a singular nominal but implies an indefinite plurality. With `čan`, the noun may optionally take an indefinite suffix; `čan-ī` is also attested.
+- `zīyād` ‘much, many, a lot’ is an adjective-adverb; `kam(ī)` ‘few, a bit, a little’ is likewise adjective-adverbial.
+- `qirī` ‘a bit’ and `fira` ‘much’ are mentioned as possible additions, but in the Harsini corpus they are attested only adverbially. Do not present them as established indefinite pronouns/adjectives in this section.
+
+**Example (194), four-part analysis:**
+1. **Source form:** `hardik āyl-a ma-nīšt-in=a qiŋ=ava`.
+2. **Morphological segmentation:** `hardik` (both) + `āyl-a` (child-DEF) + `ma-nīšt-in=a` (IND-sit.PST-3PL=DRCT) + `qiŋ=ava` (rear=POST?).
+3. **Word-by-word gloss:** both + children + sat-3PL + on their rears.
+4. **Linguistic analysis:** the quantifier ‘both’ modifies the nominal, while the predicate carries plural agreement. The source marks the postpositional analysis of the final element as uncertain. Source translation: ‘Both children were sitting on (their) rears once again’.
+
+**Example (207), four-part analysis:**
+1. **Source form:** `čan-ī mardim zindānī kird-ī=a`.
+2. **Morphological segmentation:** `čan-ī` (some-INDF1) + `mardim` (people) + `zindānī` (captive) + `kird-ī=a` (do.PST-NA=COP.PRS.3SG).
+3. **Word-by-word gloss:** some + people + captive + made.
+4. **Linguistic analysis:** `čan-ī` precedes a plural-denoting noun and expresses an indefinite subset; the noun itself is not marked with the plural suffix in this example. Source translation: ‘(The demon) has made some people captive’.
+
+### 25.4. The form `tir` ‘other, another, else’
+
+- Harsini expresses ‘other/another/else’ with `tir`, which prosodically attaches to a noun; `tirik` is reported by Fattah and attested in DoBeS materials.
+- Belelli tentatively analyzes `-tir` as a stressed phrasal affix, rather than a fully independent word. The form is homophonous with the comparative marker `-tir`; a semantic extension from ‘more X’ to ‘another X’ is proposed, not conclusively proven.
+- An intervening vowel `-ī/-y` is often found before `-tir`, but its analysis remains uncertain: it may be an indefinite marker rather than ezāfe. Preserve the source's question mark in forms such as `-ī?` when transcribing its analysis.
+- Complex forms include `yaktirī/yakītir` ‘another one, someone else’; do not confuse this meaning with reciprocal `yaktir(ik)ī`, which is separately discussed and not attested with reciprocal meaning in the Harsini corpus example noted by Belelli.
+
+**Example (211), four-part analysis:**
+1. **Source form:** `hašār=ī ka-n va jā-y-tir`.
+2. **Morphological segmentation:** `hašār=ī` (hidden=BP.3SG) + `ka-n` (do.PRS-IMP.2PL) + `va` (in) + `jā-y-tir` (place-INDF1?-CMPR/OTHER).
+3. **Word-by-word gloss:** hide-him + do-2PL.IMP + in + another-place.
+4. **Linguistic analysis:** `-tir` derives an ‘elsewhere/another place’ interpretation; the status of the intervening `-y` is uncertain in the source. Source translation: ‘Hide him elsewhere’.
+
+### 25.5. Publication limits and disposition
+
+1. Keep all forms labelled Harsini; this inventory is not a universal Laki paradigm.
+2. Preserve animacy contrasts, especially `kas(ī)` versus `hin(ī)`, and `har kī/har ke` versus `har čī/har če`.
+3. Do not reduce all forms to one English or Kurdish equivalent: meanings depend on polarity, syntactic position, suffixation, and discourse context.
+4. Preserve the distinction between pronoun and adjective functions; note where the source infers a possible function from analogy rather than direct attestation.
+5. Keep `hardik` separate from the sparsely attested `har dö`; keep `kwil`, `(h)ame`, and `tamām` distinct with their different evidence levels.
+6. Keep `qirī` and `fira` outside the core indefinite adjective inventory where the source attests them only as adverbs.
+7. Do not treat `-tir` as a settled, fully productive suffix without marking the source's analysis as tentative; preserve the uncertainty around the intervening vowel.
+8. The examples require transcription review against the book and corpus, comparison with other Laki varieties, and Harsini speaker review before learner publication.
+
+**Disposition:** the Harsini indefinite pronoun/adjective and quantifier audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide indefinite system.
