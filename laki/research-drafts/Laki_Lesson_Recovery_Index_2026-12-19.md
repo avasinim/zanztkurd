@@ -2637,3 +2637,40 @@ The 2026-12-06 checkpoint explicitly says not to delete either record automatica
 5. Assign each lesson one explicit status: verified / needs correction / incomplete evidence / research note only.
 
 This crosswalk was transcribed from the archived checkpoint. It does not resolve the historical numbering conflict, approve any paradigm, create learner-facing lesson files, or change the public lesson catalog.
+
+
+## 42. Primary-source transcription policy and orthographic limits (2026-12-20)
+
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, “Notes on transcription” and “Abbreviations and symbols”, printed preliminary pages ix–xiv; searchable PDF text at the University of Naples repository.
+
+### 42.1. The source does not claim a fully settled orthography
+
+Belelli explicitly describes the transcription conventions as provisional and allows that minor inconsistencies may remain; further research is required before a more stable transcription system can be established. Therefore:
+
+- Do not silently normalize a source form because it appears inconsistent with another occurrence.
+- Preserve diacritics, parentheses, optional segments, question marks, and source spacing in the source-form field.
+- Where two source occurrences differ, record both and mark the difference for review rather than selecting one by intuition.
+- A learner-facing Avasin spelling may be proposed separately, but it must be labelled as editorial adaptation and must not overwrite the documentary form.
+
+### 42.2. Quotation and normalization policy
+
+The author states that quoted words and sentences are normally retained as found in their original sources; the explicit exception is example sentences from Fattah (2000), whose transcription was normalized and adapted to Belelli's conventions for ease of reading and comparison. Accordingly:
+
+- Distinguish a primary Harsini form documented by Belelli from a Fattah example reproduced in adapted transcription.
+- Do not treat the adapted Fattah spelling as independent Harsini corpus attestation.
+- If an example is only cited from Fattah, retain that attribution and the source's uncertainty status.
+
+### 42.3. Morphological notation must remain interpretable
+
+The source defines equals sign as the boundary marker for enclitic morphemes and hyphen as the separator for segmentable morphemes. It also distinguishes CMPD (compound marker), EZ (ezāfe), REL (relative particle), DRCT (directional particle), and NA (not analyzed). These distinctions are not decorative typography. They must not be collapsed in lesson tables:
+
+- =a remains distinct from -a-.
+- =i remains distinct from a lexical sequence that happens to contain /i/.
+- NA remains an explicit unresolved analysis, not a missing value to be completed by guesswork.
+- A hyphen is used only where the source supports a segmentable morpheme.
+
+### 42.4. Release control
+
+This policy applies across both Laki courses whenever Belelli's Harsini material is used. It is an editorial control, not a learner lesson and not a claim that Harsini transcription conventions are a universal Avasin standard for every Laki variety. The final course material must show source form, morphological segmentation, word-by-word gloss, and linguistic analysis as separate fields. Page-image verification remains required wherever the searchable text does not securely resolve a diacritic or layout detail.
+
+**Source locator:** Belelli (2021), “Notes on transcription”, PDF lines 357–363 and 556–563; “Abbreviations and symbols”, PDF lines 564–680. This addition records source-level editorial constraints only; it does not create learner lessons, resolve the historical lesson-numbering conflict, or modify the public lesson catalog.
