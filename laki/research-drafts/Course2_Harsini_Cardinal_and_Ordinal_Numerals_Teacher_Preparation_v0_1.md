@@ -119,7 +119,7 @@ The ordinal ‘first’ is expressed by `yakim/yakom` or the Arabic borrowing `a
 ### 8.1. Phonological transitions
 
 - After numerals ending in /a/ or /ā/, a glottal fricative is realized between numeral and suffix: `čārdahim/čārdahom` ‘fourteenth’; `panjāhim/panjāhom` ‘fiftieth’.
-- After numerals ending in /ö/ and /ī/, a homorganic glide is inserted to avoid hiatus: `d öwim/döwom` ‘second’; `sīyim/sīyom` ‘thirtieth’.
+- After numerals ending in /ö/ and /ī/, a homorganic glide is inserted to avoid hiatus: `döwim/döwom` ‘second’; `sīyim/sīyom` ‘thirtieth’.
 
 Keep the source spellings and verify the printed examples before preparing learner-facing phonetic transcription.
 
