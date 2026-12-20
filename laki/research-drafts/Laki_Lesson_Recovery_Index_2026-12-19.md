@@ -3893,3 +3893,41 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Resolve historical Course 2 numbering before assigning a final lesson number.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 75. Course 2 classifiers and measure words: Harsini quantity constructions (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Classifiers_and_Measure_Words_Teacher_Preparation_v0_1.md`.
+
+### 75.1. Classifier syntax (Belelli 2021, §3.8, pp. 124–125)
+
+- A classifier may occur between a numeral or indefinite adjective `čan` ‘some’ and a counted noun.
+- Classifiers are selected by semantic classes of nouns; the counted noun is singular in the described construction.
+- Although semantically nouns, classifiers function like uninflected particles: they do not take Ezafe and may be omitted without significant change of meaning.
+- The only classifier attested in Belelli's Harsini corpus is `gila` ‘piece, unit’, frequent with small objects and also used with animals and humans.
+- Corpus examples: `dö gila huř birsāq` ‘two saddlebags of fritters’ [1:67]; `si gila dit` ‘three daughters’ [7:1], [7:2]; `si čwār gila āyl` ‘three or four children’ [5:45].
+
+### 75.2. Classifiers cited from Fattah but not attested in Belelli's samples
+
+- `sar` ‘head’, `sīx` ‘spit’, `liŋ` ‘leg’, `lam` ‘stomach/belly’, `das` ‘hand’ are reported by Fattah (2000:321ff.) but absent from the reviewed Harsini corpus.
+- `tak`, `tā`, `nafar`, `tan` are described as more recent Persian-influenced forms and likewise unattested in Belelli's samples.
+- Example (222), `panj lam āyl āwird-ø` ‘she gave birth to five children’, is cited from Fattah (2000:324), not from Belelli's corpus. Keep this provenance explicit.
+- Belelli identifies `lam` as typical of the Laki-Kermānshāhi group and contrasts forms in other Southern Kurdish varieties; do not generalize it as a pan-Harsini classifier.
+
+### 75.3. Measure words and restrictions
+
+- Measure words occupy the same position as classifiers, between numeral and singular noun, without Ezafe.
+- Corpus examples: `ye man xwirī` ‘a man of wool’ [1:28], with `man` a weight measure of approximately three kilos; `ye qāšoq řün` ‘a spoon of butter’ [5:33].
+- Other measure terms listed include `kīlu` ‘kilo’ and `mitr` ‘meter’.
+- Classifiers and measure words are normally mutually exclusive, but `dö gila huř birsāq` is explicitly noted as a counter-example.
+- Numeral constructions in §3.7.1 also show quantity phrases without classifiers and approximate ranges; do not conflate these with classifier morphology.
+
+### 75.4. Publication safeguards
+
+- Separate the sole corpus-attested classifier `gila` from forms cited through Fattah.
+- Preserve the exact source form, supported segmentation, word-by-word gloss and linguistic analysis for each example.
+- Verify pp. 124–125, examples (222), corpus text/audio locators and Fattah's original context.
+- Obtain Harsini speaker review and final Sorani editorial review.
+- Resolve the historical Course 2 numbering conflict before assigning an official lesson number.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
