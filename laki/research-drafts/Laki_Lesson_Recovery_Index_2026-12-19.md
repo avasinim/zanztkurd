@@ -4403,3 +4403,20 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Harsini-specific teacher-preparation supplement only. Printed-page image review, audio/transcript validation, speaker review and editorial approval remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `c78075a17c67a9c2d50cc6e6ac45b18b453e42fe`.
+
+
+## 96. Course 2: Harsini complex verbs — nominal-component/light-verb evidence matrix (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Complex_Verbs_Nominal_Component_Light_Verb_Evidence_Matrix_v0_1.md`.
+
+- Reorganized the source-listed cvc/light-verb pairings from Belelli (2021), §3.13.2.1, pp.153–155, into an evidence matrix.
+- Kept lexical pairings separate from complete corpus sentences; did not manufacture sentences from the lexical list.
+- Recorded the source's Past/Present stem pairs and grouped the listed cvc combinations by light verb.
+- Preserved the source's qualified transitive/intransitive or passive-like tendencies without converting them into universal voice rules.
+- Retained the source notation `va/=a` and flagged its distribution for contextual verification rather than silently normalizing it.
+- Reused example (331) only as the single full corpus illustration, with the cvc `diris`, light verb `ka-`, and the bound pronoun `=t` correctly separated from the predicate.
+- Distinguished cvc/light-verb predicates from verbal particles, the clitic copula and possessive `dir-`.
+- Harsini-specific source-audit supplement only. Page-image review, corpus audio/transcript alignment, speaker review, comparative Laki evidence, learner-facing adaptation, assessment and editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `73358c0e0e8b688fe0129a343e99eb99592905b1`.
+
