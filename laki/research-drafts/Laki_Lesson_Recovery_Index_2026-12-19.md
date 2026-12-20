@@ -3254,3 +3254,37 @@ No learner-facing lesson files, public catalog entries, production data, or depl
 - Added the requested lesson closeout wording. Marked the artifact as a provisional Harsini-specific learner draft, not an approved Laki-wide lesson.
 - Remaining checks: corpus audio/speaker review; image-level verification of all 47 examples; glossary/assessment cross-artifact comparison; Sorani pedagogical and editorial approval.
 - No learner catalog entry, public lesson page, production data, or deployment was changed. PR #151 remains Draft pending these gates.
+
+
+
+## 61. Course 1 Harsini pilot inventory and duplicate-file cleanup (2026-12-20)
+
+### 61.1. Repository inventory rechecked
+
+The PR branch was checked against the exact paths for Course 1 Lessons 1–9. The following nine teacher-preparation files are present:
+
+1. `Course1_Lesson1_Teacher_Preparation_v0_1.md`
+2. `Course1_Lesson2_Harsin_Vowel_System_Teacher_Preparation_v0_1.md`
+3. `Course1_Lesson3_Harsin_Consonant_System_Teacher_Preparation_v0_1.md`
+4. `Course1_Lesson4_Harsin_Syllable_Structure_Teacher_Preparation_v0_1.md`
+5. `Course1_Lesson5_Harsin_Short_I_Deletion_Teacher_Preparation_v0_1.md`
+6. `Course1_Lesson6_Harsin_Vowel_Coalescence_Teacher_Preparation_v0_1.md`
+7. `Course1_Lesson7_Harsin_N_Insertion_Retention_Teacher_Preparation_v0_1.md`
+8. `Course1_Lesson8_Harsin_Stress_Teacher_Preparation_v0_1.md`
+9. `Course1_Lesson9_Harsin_T_in_Imperative_Teacher_Preparation_v0_1.md`
+
+All nine identify themselves as teacher-facing preparation/research drafts, not completed learner-facing lessons. The inventory confirms file presence and draft status only; it does not independently revalidate every linguistic claim, example, transcription, or source locator.
+
+### 61.2. Duplicate Lesson 6 resolved
+
+Two differently named files had been created for Lesson 6. The duplicate `Course1_Lesson6_Harsin_Vowel_Coarticulation_Coalescence_Teacher_Preparation_v0_1.md` was deleted. The canonical file retained is `Course1_Lesson6_Harsin_Vowel_Coalescence_Teacher_Preparation_v0_1.md`. A fresh changed-file listing confirms exactly one Lesson 6 file remains in PR #151.
+
+### 61.3. Editorial and release disposition
+
+- The nine-file Harsini pilot inventory is now explicit.
+- The pilot remains Harsini-specific and must not be presented as a complete Laki-wide orthography course.
+- Required next work: compare each lesson's claims and examples with the printed source and page images; verify audio/corpus examples; conduct Sorani learner-language review; create exercises and assessments; and secure final linguistic/editorial approval.
+- Lessons 10–25 are represented in the historical snapshot only as topic-level preparatory notes; complete original learner texts have not been recovered in the inspected archive. Lessons 26–34 remain unrecovered. Do not manufacture them from topic labels.
+- PR #151 remains an archival/research Draft. No Laki learner lesson registration, public lesson activation, production data, or deployment is authorized by this inventory.
+
+**Status:** repository inventory and duplicate cleanup verified; content approval and learner publication remain pending.
