@@ -702,3 +702,84 @@ An unmarked noun is formally singular in its simplest form, but its interpretati
 5. The examples and distribution are Harsini-specific. A learner-facing Laki lesson requires comparison with other Laki varieties, page-image verification, speaker review, and exercises that teach the homophony distinctions.
 
 **Disposition:** the Harsini source audit for relative and demonstrative nominal particles is documented. This is a research section, not an approved learner lesson and not a Laki-wide generalization.
+
+
+## 20. Harsini adjectives and degrees of comparison — source audit
+
+**Primary source:** Belelli (2021), §3.2 and §3.2.1, printed pp. 89–93. This is a description of Harsini, not a universal Laki adjective paradigm.
+
+### 20.1. Adjective class and phrase position
+
+- Harsini adjectives do not inflect for grammatical gender or number.
+- They describe properties such as colour, quality, shape, and physical or mental state. They may be simple, derived, or compounded.
+- Attributive adjectives generally follow the noun. The noun and adjective may be linked by simple juxtaposition, ezāfe `=i`, or the open-compound marker `=a`.
+- In some cases, an attributive adjective precedes its noun; in that order, the source reports a linking vowel `-a-` between adjective and noun.
+- Coordinated adjectives may be juxtaposed or joined by ezāfe or the enclitic conjunction `=ö`.
+- Predicative adjectives precede the copula or a conjugated form of ‘be/become’.
+- The noun/adjective boundary is permeable: adjectives can function as nouns, and nouns can function as adjectives. Adjectives can also function adverbially when their quality applies to an event or process.
+
+**Source examples:**
+- `ye pīražine kasīf=i badförm` — ‘a dirty, bad-shaped old woman’ [4:18–19].
+- `češma qašaŋ=ö xuī` — ‘a beautiful and good spring’ [4:66].
+- Example (76): `dit gwijīn fira dānā=ö bāhuš=a` — ‘The younger daughter is very wise and intelligent’ [2:23].
+- Example (77): `dit xeylī badförm=a mow` — ‘The girl becomes very ugly’ [4:47].
+- Example (83): `xās řaxs=a ma-k-e` — ‘she dances properly’ [1:58].
+
+### 20.2. Comparative degree: `-tir` and `-tirik`
+
+- The comparative is formed with the stressed suffix `-tir`.
+- Fattah (2000:271–343) reports an allomorph `-tirik` in the Harsin region; Belelli says the DoBeS corpus confirms this variant.
+- Comparative adjectives may be preceded by degree adverbs such as `fira` ‘very’, `xeylī` ‘very’, or `kamī` ‘a little’.
+- The standard of comparison is commonly introduced by `va` or `až` ‘from’; the standard may precede or follow the comparative adjective.
+- Without an overt standard, a comparative can have an intensive or attenuating reading rather than a direct two-term comparison.
+
+**Example (84), selected phrase:**
+1. **Source form:** `kam-ī qöl-tirik=a`.
+2. **Morphological segmentation:** `kam-ī` (little-INDF1) + `qöl-tirik` (coarse-CMPR) + `=a` (IND).
+3. **Word-by-word gloss:** a little + coarse-COMPARATIVE + IND.
+4. **Linguistic analysis:** the comparative adjective carries the regional `-tirik` variant; `kam-ī` attenuates the degree. Source translation in context: ‘a bit coarser’.
+
+**Example (85):**
+1. **Source form:** `wiž=ī badmaza-tir nīya`.
+2. **Morphological segmentation:** `wiž=ī` (RFLX=BP.3SG) + `badmaza-tir` (bad.tasting-CMPR) + `nīya` (NEG.COP.PRS.3SG).
+3. **Word-by-word gloss:** itself + bad-tasting-CMPR + is.not.
+4. **Linguistic analysis:** because no comparison standard is expressed, the comparative has an attenuating/intensive interpretation. Source translation: ‘(The water) itself does not taste that bad’ (literally, ‘is not worse-tasting’).
+
+### 20.3. Equality comparison
+
+- For comparison of equality, the adjective remains in its basic (non-comparative) form.
+- The standard is introduced by `jür` ‘like/as’, or possibly `čü` (the source explicitly marks the latter analysis as uncertain).
+
+**Example (87), four-part analysis:**
+1. **Source form:** `ye nafar jür mi dānā`.
+2. **Morphological segmentation:** `ye nafar` (INDF person) + `jür` (like/as) + `mi` (1SG) + `dānā` (wise).
+3. **Word-by-word gloss:** a person + as + me + wise.
+4. **Linguistic analysis:** equality is expressed without a comparative suffix; the standard is introduced by `jür`. Source translation: ‘A person as wise as me’.
+
+### 20.4. Superlative and absolute degree
+
+- The derived superlative is formed with stressed `-tirīn`, segmentable as comparative `-tir` + `-īn`; examples given are `nizīktirīn` ‘closest’ and `dürtirīn` ‘furthest’.
+- A superlative adjective precedes the nominal head and is not linked to it by ezāfe.
+- The source cautions that superlative examples are scarce. Its only corpus occurrence is irregular `be(h)tarīn řī` ‘the best way’: it is suppletive and uses `-tarīn`, related to Persian `-tarin`.
+- Some adjectives preserve alternative comparative/superlative series based on an inherited comparative base:
+  - ‘good/fine’: `xutir/xāstir` ‘better’, `xutirīn/xāstirīn` ‘best’; also `be(h)tir` ‘better’, `be(h)tirīn` ‘best’.
+  - ‘much/many’: `zīyātir/firatir` ‘more/further’; also `bīštir` ‘more/further’ from inherited `bīš`.
+- The absolute superlative is different: it uses the basic adjective preceded by degree adverbs such as `fira` or `xeylī` ‘very’. Do not conflate this adverbial intensification with the derived `-tirīn` superlative.
+- Reduplication of an adjectival base can also express an intensive or superlative-like sense; examples include `zīzī` ‘very quickly, at full speed’ and `düredür` ‘afar, far away’. These examples are adverbial and should not be misrepresented as a general adjective inflection rule.
+
+**Example (88), four-part analysis:**
+1. **Source form:** `xeylī tamis=a xeylī xu=a sar=it`.
+2. **Morphological segmentation:** `xeylī` (very) + `tamis=a` (clean=IND) + `xeylī` (very) + `xu=a` (good=IND) + `sar=it` (head=BP.2SG).
+3. **Word-by-word gloss:** very + clean + very + good + your head.
+4. **Linguistic analysis:** the absolute degree is expressed by `xeylī` before the basic adjective, not by the derived suffix `-tirīn`. Source translation: ‘Your head is very clean; it is very good’.
+
+### 20.5. Publication limits and disposition
+
+1. Keep all forms labelled Harsini unless independent sources establish them in another Laki variety.
+2. Do not add gender/number agreement to adjectives: the source says the lexical class is uninflected for these categories.
+3. Preserve the difference between comparative `-tir`, regional `-tirik`, derived superlative `-tirīn`, and absolute degree with `fira/xeylī`.
+4. Do not teach the superlative as a fully productive pattern with many examples: Belelli explicitly notes the scarcity of corpus attestations.
+5. Keep `jür` as the attested equality marker; mark `čü` as uncertain.
+6. Before learner publication, verify example transcriptions against page images, obtain Harsini speaker review, and compare the patterns independently with Kuhdasht, Kakavandi, Delfan, and other Laki varieties.
+
+**Disposition:** the Harsini adjective and degree-of-comparison source audit is documented. This is a research section, not an approved learner lesson and not a Laki-wide generalization.
