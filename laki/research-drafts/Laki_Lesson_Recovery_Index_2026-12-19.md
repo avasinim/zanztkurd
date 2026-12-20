@@ -5797,3 +5797,15 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Preserved the author's qualification that only some Pluperfect forms in past-time Subjunctive-requiring contexts seem to translate as Past Subjunctives.
 - No audio file mapping/listening claimed. Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
 - Audit file commit: 4d7b47c522bbdc6878a04c28256347b59071f452.
+
+
+## 193. Course 2: Harsini Past clitic copula paradigm and distribution (2026-12-20)
+
+**New audit:** `laki/research-drafts/Course2_Harsini_Past_Clitic_Copula_Paradigm_Section_3_13_11_1_Section_193_v0_1.md`.
+
+- Recorded the six-person Past clitic copula paradigm: =üm, =üt, =ü(t), =ümin, =ütin, =ün.
+- Compared it with the Present clitic copula, retaining the source's bracketed Present variants and vowel-conditioned distribution; did not project those rules onto the Past forms.
+- Documented the source's distinction between the Present clitic copula as a main predicate and the Past clitic copula, which is not attested in that function in the available Harsini material; full Preterite forms of bīn are used in past copula clauses.
+- Flagged the homophony between Pluperfect forms and the special Present Subjunctive of dāštin ‘have’; syntax/context must determine the reading.
+- No audio alignment or native-speaker elicitation claimed. Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
+- Audit file commit: e247fa91921a6ef1dd64a794374bec00e4cab483.
