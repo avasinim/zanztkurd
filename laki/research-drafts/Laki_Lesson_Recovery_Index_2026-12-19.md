@@ -3376,3 +3376,56 @@ This is a conceptual source audit, not a learner-facing lesson. The original les
 - Cahill, Michael. “Factors in Designing Effective Orthographies for Unwritten Languages.” Orthography Clearinghouse.
 - “Writing Our Language.” In *Revitalizing Endangered Languages*, Cambridge University Press, chapter 14.
 - “Creating Orthographies for Endangered Languages.” Cambridge University Press, chapter on script, graphic system and orthography.
+
+
+
+## 64. Course 2 word-formation lesson crosswalk and numbering safeguard (2026-12-20)
+
+**Purpose:** reconcile the existing Harsini word-formation learner draft with the recovered Course 2 topic sequence without assigning an unsupported lesson number.
+
+### 64.1. Two separate archival records
+
+The recovery index preserves two different course-sequence records:
+
+- The closeout snapshot's Lessons 35–40 sequence lists complement clauses, adverbial clauses, conditionals, word formation, conversion and compounds.
+- The later continuity list for Lessons 66–71 groups word-formation overview, nouns and noun phrases, Ezafe, reduplication, compounding and derivational affixes.
+
+These records do not establish that the current Harsini learner draft is a complete rendering of any single numbered lesson. They may reflect different course versions, reorganized topic boundaries, or distinct syllabus layers. The original source files are required to resolve the relationship.
+
+### 64.2. Current draft coverage
+
+The file `Harsini_Word_Formation_Learner_Draft_v0_1.md` includes:
+
+| Content in current draft | Corresponding archived topic | Status |
+|---|---|---|
+| Derivation by suffixes and prefixes | Derivational affixes (66–71 cluster) | Draft coverage; source audit pending |
+| Reduplication | Reduplication (66–71 cluster) | Draft coverage; source/audio audit pending |
+| Copulative and determinative compounds | Compounding (66–71 cluster; also appears in 35–40 snapshot) | Draft coverage; source audit pending |
+| Morphological linker `-a-` vs clitic `=a` | Internal compound structure / clitic boundary | Draft coverage; must retain separate analyses |
+| Conversion | Listed separately in 35–40 snapshot | Not established as a complete dedicated section in the current draft |
+| Nouns and noun phrases / Ezafe | Listed separately in 66–71 cluster | Not comprehensively covered by this word-formation draft |
+
+### 64.3. Editorial and curriculum decision
+
+1. Keep the current file titled **Harsini word-formation learner draft**, not “Lesson 35”, “Lesson 40”, or “Lesson 69”.
+2. Do not mark the full 66–71 cluster complete on the basis of this single draft. The draft does not fully cover the separate archived topics of nouns/noun phrases and Ezafe.
+3. Do not assume conversion is subsumed by derivation or compounding; the earlier 35–40 record names conversion separately and requires a distinct source check.
+4. Preserve the two archival sequences as separate versions until original lesson files, dates, or a signed syllabus decision resolve them.
+5. For the next curriculum revision, create a topic-to-source matrix first, then assign lesson numbers only after the course owner confirms the final sequence.
+6. Keep the dialect label “Harsini” visible in the title, examples, tables and assessment until other Laki varieties have been independently sourced and reviewed.
+
+### 64.4. Required recovery items
+
+- [ ] Original lesson files or export for the 35–40 sequence.
+- [ ] Original lesson files or export for the 66–71 sequence.
+- [ ] Source-backed standalone coverage of conversion.
+- [ ] Source-backed standalone coverage of nouns/noun phrases and Ezafe, if these remain in the final 66–71 course design.
+- [ ] Page-by-page verification of all derivation, reduplication and compound examples in the current draft.
+- [ ] Audio or speaker review of the selected Harsini examples.
+- [ ] Final course-owner decision on numbering and lesson boundaries.
+
+### 64.5. Publication status
+
+This crosswalk is an archival curriculum note only. It does not create, renumber, approve or publish a learner lesson. The current Harsini word-formation draft remains under editorial/source review and must not be used to claim that the complete Course 2 word-formation sequence is finished.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
