@@ -6437,3 +6437,13 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Constraints: `ni-` excludes the affirmative `=a` particle normally associated with `ma-`; `na-` excludes `bi-` and may undergo or trigger morphophonological changes before stems beginning /b, d, h, w, y/.
 - Prohibitive caveat: negative `ma-` is not attested in the available Harsini material, but Belelli says its absence cannot decisively be established. Do not teach it as a confirmed form or claim categorical absence.
 - Scope and evidence: Harsini-specific research audit; source provides only two numbered examples in this subsection, so no additional paradigms have been invented. Audio verification and cross-variety comparison remain pending. Research draft only, not a published learner lesson.
+
+
+## Section 254 — Harsini personal endings (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Personal_Endings_Section_254_v0_1.md`
+- Commit: 8254ea3754bef38fc3e3b7cce4fb1ed95bd98f0e
+- Focus: Belelli (2021), §3.13.5, printed pp.159–162, Tables 12–14, examples (319)–(328). Documents Present Indicative/Subjunctive endings, Imperative/Prohibitive 2nd-person endings, and Past endings.
+- Key generalization: Harsini has neutral alignment in the verbal system; endings agree with the intransitive Subject or transitive Agent, including in Past clauses. Do not import tense-sensitive ergative agreement from other Laki varieties.
+- Phonological details: vowel-final stem allomorphs; /ā/-conditioned variants; 3SG Present ending replacing final /a/; final /t/ in 2SG/3SG Present retained before clitics but commonly absent word-finally; Past 3SG zero ending; vowel coalescence after /ī/ and /y/.
+- Imperative/Prohibitive endings in Table 13 are 2SG `-ø` and 2PL `-in/-an [-n]`. Past Table 14 largely parallels Present endings except 3SG `-ø`.
+- Caveats: examples (324) and (326) are secondary Fattah citations reported by Belelli; original pages not independently checked. Corpus audio not independently reviewed. Harsini-specific research draft, not a published learner lesson.
