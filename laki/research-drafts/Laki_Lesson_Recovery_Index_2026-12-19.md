@@ -4248,3 +4248,18 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - This is Harsini-specific teacher preparation, not a Laki-wide learner-ready lesson.
 
 **Disposition:** source-based teacher-preparation draft only; not approved for learner publication.
+
+
+## 86. Course 2: Harsini simple verbal constructions based on the Present stem (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Present_Stem_Constructions_Teacher_Preparation_v0_1.md`.
+
+- Audited Belelli (2021), §3.13.6, pp.162–168, including Present Indicative, Present Subjunctive, and Imperative/Prohibitive.
+- Present Indicative: `ma-` + Present stem + Present personal ending; documented the irregular forms for ‘have’ and 3SG ‘go’, the negative `ni-` pattern, and the exceptional negative ‘have’ paradigm.
+- Recorded the Present Indicative's ongoing, habitual, generic, future-time, and narrative-past uses; it is not restricted to present-time reference.
+- Present Subjunctive: `bi-` + Present stem + Present personal ending; documented replacement by `na-` under negation, complex-verb prefix optionality, the irregular ‘have’ construction, and the dependent-clause functions.
+- Imperative: only 2SG and 2PL are represented; third-person injunctions/suggestions/prayers use the Subjunctive. Negative imperative evidence is limited to the single attested example (341), `na-kwiš-a=m!`; no full productive paradigm is inferred.
+- Preserved morphophonological alternations, uncertain euphonic glossing, and the source's provisional transcription policy.
+- This is a source-based Harsini teacher-preparation draft, not a Laki-wide learner-ready lesson. Printed-page image/audio review, speaker validation, learner-facing Laki prose, assessment and editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Teacher-preparation file commit: `cb6ae763c5725aa7e24ce86e71973fb8e6a3cbf2`.
