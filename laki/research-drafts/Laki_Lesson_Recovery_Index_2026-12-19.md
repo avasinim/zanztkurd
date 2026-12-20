@@ -2928,3 +2928,46 @@ The addendum itself requires comparing the original lesson texts with Belelli's 
 The Course 2 audit evidence for Lessons 73–77 is now located and recorded, but the original learner-facing lessons remain unverified. The provisional status of Lesson 77 and the variety restriction on Lesson 75 must remain visible. No new verb forms or paradigms have been added.
 
 This entry updates the internal recovery index only. No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
+
+
+## 49. Primary-source correction: Harsini personal endings and prohibitive evidence (2026-12-20)
+
+**Primary source inspected:** Belelli (2021), *The Laki Variety of Harsin*, printed pp.159–162, §§3.13.4–3.13.6, official full-text PDF. This check is based on the source text, not on reconstructed lesson wording.
+
+### 49.1. Personal-ending tables verified
+
+**Present tenses (Table 12, p.160):**
+- 1SG: `-im` [`-m`]
+- 2SG: `-ī(t)` [`-y(t)`]
+- 3SG: `-e(t)/-ī(t)` [`-y(t)`]
+- 1PL: `-īm(in)` [`-ym(in)`]
+- 2PL: `-ītin` [`-ytin`]
+- 3PL: `-in` [`-n`]
+
+The bracketed variants are conditioned by vowel-final stems; the 3SG bracketed form is specifically restricted to stems ending in /ā/. The final /t/ of 2SG and 3SG is regularly realized before a following clitic and commonly absent word-finally; the source notes an attested exception for 2SG.
+
+**Imperative/Prohibitive endings (Table 13, p.161):**
+- 2SG: zero
+- 2PL: `-in/-an`, with `-n` after stems ending in /ā/ or /a/.
+
+**Past tenses (Table 14, p.161):**
+- 1SG: `-im` [`-m`]
+- 2SG: `-ī(t)` [`-y(t), -t`]
+- 3SG: zero
+- 1PL: `-īm(in)` [`-ym(in), -min`]
+- 2PL: `-ītin` [`-ytin, -tin`]
+- 3PL: `-in` [`-n`]
+
+The source further states that Past endings are identical to Present endings except for 3SG. It documents stem-vowel coalescence and conditioning, so the tables must not be simplified into one invariant suffix per person.
+
+### 49.2. Correction required in the Lessons 73–77 audit memo
+
+The recovered audit addendum says that the Prohibitive is formed with `na-` + Present stem. That statement is **not supported as a categorical Harsini rule** by Belelli's source. On p.159, §3.13.4, Belelli says that the available material contains no occurrence of the `ma-` negative prefix used in many neighbouring varieties to form the Prohibitive, while also cautioning that its absence in Harsini cannot be decisively excluded. The source distinguishes `ni-` for negating Present Indicative/Imperfect and `na-` for other tenses and moods; this does not by itself establish a productive Harsini Prohibitive paradigm. The course memo must therefore mark the Prohibitive formation as **unresolved / needs source-specific verification**, not teach `na-` + Present stem as a settled rule.
+
+### 49.3. Source-location correction
+
+The Lessons 73–77 addendum cites a broad span (pp.144–178). For accurate lesson references, personal endings are specifically in Tables 12–14 on pp.160–161; Present Indicative paradigms begin at p.162 (§3.13.6.1), Preterite at p.169 (§3.13.7.1), Imperfect at p.170 (§3.13.7.2), and Past Subjunctive at p.172 (§3.13.7.3). The table-of-contents and source pages must be cited at the relevant point rather than using the broad span as the sole locator.
+
+### 49.4. Publication gate
+
+Do not publish the Prohibitive rule or any complete conjugation table until each form has been checked against the exact source table and the Harsini corpus examples. This is a research-index correction only; no learner-facing lesson or public catalog entry was changed.
