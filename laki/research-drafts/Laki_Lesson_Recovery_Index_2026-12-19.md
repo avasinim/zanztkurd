@@ -5969,3 +5969,17 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Audio, image-level glyph verification and native-speaker review remain pending.
 
 **Commit:** `b6be7238e8c086f3fa0f8bbace414b7ce88c591f`. Archival research only; not a learner-facing lesson.
+
+
+## Section 205 — Harsini Imperfect morphology and contrast with Past Subjunctive
+
+- File: `laki/research-drafts/Course2_Harsini_Imperfect_Morphology_and_Past_Subjunctive_Contrast_Section_205_v0_1.md`
+- Commit: `c17e22d37db3c7cb2fcebaccc5d9d4244fef352e`
+- Imperfect general formation: modal prefix `ma-` + Past stem + personal endings; affirmative clause uses enclitic `=a` after the preceding element carrying `ma-`, subject to phonological/contextual conditions.
+- Paradigm table from Belelli (2021), printed p.171: `manīštim`, `makirdim`, `meyām`, `mātim`, `meyāštim` etc. across six persons and five verbs.
+- Fattah (2000:376), as cited by Belelli, reports an additional infix `-ā-` for Imperfect forms of verbs whose Past stems end in /ī/ or /y/; /ī/ surfaces as /y/. Example (345) `ma-rasy-ā-m`, ‘I was arriving/reaching’.
+- Example (346) `ma-wāry-ā-ø` is glossed `IND-rain.PST-IMPF?-3SG`; Belelli explicitly leaves the analysis uncertain (possible infix, postverbal particle or stem material). Do not treat it as conclusive.
+- Negative Imperfect uses `ni-ma-`; example (318) `ni-ma-kird-im`, ‘I wasn’t doing/I didn’t do’. In negative clauses the affirmative `=a` is absent.
+- Contrast: Imperfect `ma-` vs Past Subjunctive `bi-`; both may involve a Past stem and in some forms `-ā-`, but their morphology and functions differ. Imperfect denotes past duration, repetition or habit; Past Subjunctive is a distinct mood used especially in past-irrealis conditional protases.
+- Primary source: Belelli (2021), §3.13.7.2, printed pp.170–172; Fattah (2000:376), as cited therein. DOI 10.20378/irb-51703.
+- Corpus audio listening and native-speaker review remain pending. Research archive only; not a learner-facing lesson.
