@@ -151,11 +151,11 @@ The source says no verbal-origin elements (participles, infinitives, or verbal s
 
 ## 10. Reduplication — source-text audit (pp. 218–220)
 
-The searchable text of the monograph was compared with V4.11 §3. The current draft preserves the source's main example groups: direct repetition (`töntön`, `zīzī)); echoic forms (`taktak`, `čiřčiř`, `wāpwāp`, `qwitqwit`, `myowmyow)); linked reduplication (`kizakiz`, `qwitöqāt`, `düredür)); broken-plural second elements (`řasmřosüm)); vowel/initial-consonant alternations; distributive forms with clitic `=a); and echoic neologisms from the texts (`xiftilīxiftān`, `nāzīlīnāzān`).
+The searchable text of the monograph was compared with V4.11 §3. The current draft preserves the source's main example groups: direct repetition (`töntön`, `zīzī)); echoic forms (`taktak`, `čiřčiř`, `wāpwāp`, `qwitqwit`, `myowmyow)); linked reduplication (`kizakiz`, `qwitöqāt`, `düredür)); broken-plural second elements (`řasmřosüm)); vowel/initial-consonant alternations; distributive forms with clitic `=a`; and echoic neologisms from the texts (`xiftilīxiftān`, `nāzīlīnāzān`).
 
-**Important correction — `yaka yak`:** The source includes `yaka yak` in the §4.2 list of repeated forms conjoined by clitic `=a), with distributive meaning, and also discusses it in §3.9.1 as an adverb meaning “one by one”. V4.11 now retains it in the §4.2 discussion and records the cross-reference. The earlier note in §8.2 recommending its removal from Chapter 4 was incorrect and has been explicitly superseded above.
+**Important correction — `yaka yak`:** The source includes `yaka yak` in the §4.2 list of repeated forms conjoined by clitic `=a`, with distributive meaning, and also discusses it in §3.9.1 as an adverb meaning “one by one”. V4.11 now retains it in the §4.2 discussion and records the cross-reference. The earlier note in §8.2 recommending its removal from Chapter 4 was incorrect and has been explicitly superseded above.
 
-**Morphological boundary:** The source distinguishes a linking vowel (usually `-a-`) from conjunction clitic `=ö`, and notes uncertainty about the status of `-e-` in `düredür`. It also treats repeated forms joined by `=a) as distributive constructions. These categories must not be collapsed into one generic “linker”.
+**Morphological boundary:** The source distinguishes a linking vowel (usually `-a-`) from conjunction clitic `=ö`, and notes uncertainty about the status of `-e-` in `düredür`. It also treats repeated forms joined by `=a` as distributive constructions. These categories must not be collapsed into one generic “linker”.
 
 **Audit boundary:** This is a comparison with the searchable printed text, not a visual page-image glyph audit or audio validation. The source transcription remains provisional.
 
