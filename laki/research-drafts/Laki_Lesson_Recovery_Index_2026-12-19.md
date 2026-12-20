@@ -4327,3 +4327,18 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide pedagogical wording, assessment and final editorial approval remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Teacher-preparation file commit: `d48747b58503ed1c8d1c5578f13b9c0164b382a1`.
+
+
+## 91. Course 2: Harsini verb bīn ‘be, become’ (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Verb_Bin_Be_Become_Teacher_Preparation_v0_1.md`.
+
+- Prepared Belelli (2021), §3.13.11.2, pp.181–187, with cross-reference to the Present clitic copula and compound verbal constructions.
+- Distinguished Present clitic copula (ordinary present-time ‘be’) from lexical bīn: Present Indicative normally expresses ‘become’ and may have future reference; Present Subjunctive and Preterite can express ‘be’ or ‘become’.
+- Recorded Past/Present stems bī-/bu- and the lenition /b/ > /w/ after modal and negative prefixes, while marking intermediate forms as reconstructed.
+- Included affirmative/negative Present Indicative, Present Subjunctive, and Preterite paradigms; summarized Imperative/Prohibitive forms.
+- Added four-part analyses for examples (361)–(365), (367) and (368), preserving source glosses and contextual distinctions.
+- Explicitly marked the Imperfect and Past Subjunctive paradigms as unattested/reconstructed for Harsini; retained the source's caution about /wī/ contraction and native-speaker verification.
+- Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide comparison, learner-facing adaptation, assessment and final editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Teacher-preparation file commit: `1e3829f0b91efb6214cc8ac99466cfd7f55b1da1`.
