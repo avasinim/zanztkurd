@@ -278,3 +278,48 @@ The source notes that some Pluperfect forms in conditional protases and other pa
 This section is a source-based research audit. It does not establish that the construction is equally productive in all Laki varieties, and the scarcity of examples must be stated in any learner-facing lesson. The paradigm is attributed to Fattah (2000:389), as reported by Belelli; the conditional example is attributed to Fattah (2000:763). No additional examples have been fabricated.
 
 **Disposition:** the reported formation, complete five-verb paradigm, negation, restricted counterfactual use, and the source's example (348) are now documented. A learner-ready lesson still needs page-image inspection, a Sorani pedagogical rewrite, and review against other Laki varieties.
+
+
+## 13. Non-finite verbal forms — Infinitive and Past Participle source audit
+
+**Primary source:** Belelli (2021), §§3.13.9.1–3.13.9.2, printed pp. 176–177. The analysis below is explicitly Harsini-specific. Belelli attributes the Past Participle formation to Fattah (2000:385ff.); the source reports low frequency in the available Harsini material.
+
+### 13.1. Infinitive
+
+**Formation:** Past stem + suffix `-(i)n`. The vowel /i/ is realized only after consonant-final stems. The form is a verbal noun and can take nominal suffixes and bound possessive pronouns. It can function as subject, direct object or indirect object, and can take complements. In Harsini it also appears to occur as the main verb of purpose adverbial clauses; Belelli phrases this as an observation (“seem to occur”), not an unrestricted rule.
+
+**Source example (354), printed p. 177:**
+
+1. **Source form:** `āyl āwird-in za(h)mat=a`.
+2. **Morphological segmentation:** `āyl` (child) + `āwird-in` (bring.PST-INF) + `za(h)mat=a` (effort=COP.PRS.3SG).
+3. **Word-by-word gloss:** child + bring.PST-INF + effort=COP.PRS.3SG.
+4. **Linguistic analysis:** the infinitive `āwird-in` is a verbal noun (‘bringing’), used with its object `āyl` (‘child’) as a complement-bearing nominal unit. The whole expression is translated idiomatically as ‘Delivering a child is hard work’; this English rendering should not be mistaken for a literal morpheme-by-morpheme translation. Belelli cites Fattah (2000:513).
+
+### 13.2. Past Participle
+
+Belelli reports the following suffix distribution, citing Fattah (2000:385ff.):
+
+| Past-stem ending | Past Participle formation |
+|---|---|
+| Consonant | `-ī` or `-e` |
+| /y/ | `-ā` |
+| Vowel | no suffix; form coincides with the bare Past stem |
+
+The Past Participle normally functions as an adjective, but may also function as a noun. Like the Infinitive, it can take complements, with which it forms a semantically connected unit. Its frequency in the available material is low; the source points to some examples in text [5:43]. Do not create a complete productive paradigm from these limited observations.
+
+**Source example (355), printed p. 178:**
+
+1. **Source form:** `a xanī gwiɫ=a dam=e=a m-āy`.
+2. **Morphological segmentation:** `a` (DIST) + `xanī` (laugh.PST.PTCP) + `gwiɫ=a` (flower=DRCT) + `dam=e=a` (mouth=BP.3SG=IND) + `m-āy` (IND-come.PRS.3SG).
+3. **Word-by-word gloss:** DIST + laugh.PST.PTCP + flower=DRCT + mouth=BP.3SG=IND + IND-come.PRS.3SG.
+4. **Linguistic analysis:** `xanī` is morphologically labeled Past Participle by the source, but in this rare attested context it has the value of a Present Gerund used as an epithet. This is a contextual function, not evidence that the Past Participle suffix is generally a present-gerund marker. Source translation: ‘that one who laughs and flowers come out from her mouth’ [4:179].
+
+### 13.3. Editorial and teaching limits
+
+1. Keep Infinitive and Past Participle distinct: the former is a verbal noun with `-(i)n`; the latter is a participial form with suffixes conditioned by the final segment of the Past stem.
+2. The Past Participle suffix description is attributed to Fattah (2000:385ff.) as reported by Belelli; it should not be presented as a broad, independently verified corpus generalization.
+3. Preserve the source's labels and transcription, including `za(h)mat=a`, `gwiɫ=a`, and `dam=e=a`; do not normalize these forms without page-image and audio checks.
+4. The example `xanī` is an unusual attested use. Teach it as a documented exception/contextual use, not as the default meaning of all Past Participles.
+5. The evidence is from Harsini and does not by itself establish the same suffix distribution or productivity across all Laki varieties.
+
+**Disposition:** the Infinitive rule, nominal functions, purpose-clause observation, Past Participle suffix distribution, and the two cited examples are documented with four-part analysis. A full learner lesson still needs page-image review, a Sorani pedagogical rewrite, exercises, and comparison with independent data from other Laki varieties.
