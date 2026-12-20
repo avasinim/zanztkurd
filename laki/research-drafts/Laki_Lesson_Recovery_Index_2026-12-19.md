@@ -5022,3 +5022,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: 41e34859868db593cbbdbe63058db823c43b8265.
 
+
+
+## 137. Course 2: Harsini place adverbs (§3.9.3) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Place_Adverbs_Section_3_9_3_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.9.3, printed p.128, using the four fields: source form, morphological segmentation, word-by-word meaning, and linguistic analysis.
+- Recorded demonstrative-related place forms (*īlā, alā*), indefinite *har je* ‘wherever’, and the attested Harsini place-adverb inventory with original corpus references.
+- Distinguished locative *era* ‘here’ and *wira* ‘there’ from directional/ambiguous forms *ařer* ‘(to) here’ and *vera* ‘(to/from) here’.
+- Preserved the source notation *va/=a* in prepositionally introduced expressions; kept the free preposition *va* distinct from its cliticized equivalent *=a* and avoided assigning a single function to homonymous *=a* tokens elsewhere.
+- Documented *wirala* ‘thereabout’ as a form involving plural marker *-al* with an approximation sense, and *va/=a düredür* ‘from afar’ as reduplicated.
+- Did not invent segmentation for opaque lexical forms or full-clause glosses where the source provides only isolated adverbs.
+- Page-image review, corpus transcript/audio alignment, and clause-level syntactic validation remain pending; findings are limited to Harsini and are not generalized to all Laki varieties.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: aa109fa1e91484a90eed4aedc55896f42c9bc13a (followed by a notation-normalization commit).
