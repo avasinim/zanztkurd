@@ -3485,3 +3485,66 @@ The lesson must distinguish **contextual/function-based adverbial use** from **l
 **Sources:** Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. §3.9.2, printed p. 127; Chapter 4 contents and §§4.1–4.3, pp. 213–226. DOI: 10.20378/irb-51703. Official publication record: https://extern.fis.uni-bamberg.de/entities/publication/504e3859-755f-490b-a357-4c64b24719b3. Searchable PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+
+## 66. Course 2 conversion / lexical-category transposition: direct Harsini evidence (2026-12-20)
+
+**Correction to §65:** The earlier evidence boundary was too restrictive. A direct search of Belelli (2021), Chapter 4, opening paragraph, explicitly states that a lexical item belonging to one class may undergo a change of lexical category. The author names nominalization of adjectives and adjectivization of nouns (§3.2), as well as adverbialization of nouns and adjectives (§3.9), as examples of these transpositions. The following evidence therefore supports a carefully scoped Harsini lesson on lexical-category transposition. It still does not justify claiming that every such pattern is productive or that every case is a zero-derivation rule.
+
+### 66.1. Author's explicit classification
+
+Belelli (2021), Chapter 4 introduction, printed p. 213, distinguishes:
+- **Nominalization of adjectives** and **adjectivization of nouns** (§3.2).
+- **Adverbialization of nouns and adjectives** (§3.9).
+- Overt affixation and compounding, which are treated separately in Chapter 4.
+
+This is direct authorial evidence for lexical-category transposition in Harsini. It is not an assertion that all transpositions are equally productive or that every contextual use constitutes a new lexeme.
+
+### 66.2. Four-part source-example register
+
+| Source form and citation | Morphological segmentation | Word-by-word gloss | Linguistic analysis |
+|---|---|---|---|
+| `bīčāra ma-č-u` (78), ‘The poor (girl) goes’ [1:105], Belelli 2021, §3.2, p. 90 | `bīčāra`: whole lexical form; internal segmentation not supplied here. `ma-č-u`: IND-go.PRS-3SG | poor.person IND-go.PRS-3SG | The adjective meaning ‘poor, hopeless’ is used nominally (‘the poor [girl]’). This is author-identified adjective nominalization / category transposition. |
+| `bīčāra=m` (80), ‘I’m hopeless’ [7:8], Belelli 2021, §3.2, p. 90 | `bīčāra` + `=m` (bound pronoun / 1SG copular clitic, as glossed in the source) | hopeless=COP.PRS.1SG | The same lexical form functions adjectivally in a predicative construction. Read together, (78) and (80) illustrate nominal and adjectival uses of the same form. |
+| `mirwārī=a čam=e b-āy` (79), ‘Pearls would come out from his eyes’ [4:98], Belelli 2021, §3.2, p. 90 | `mirwārī`: whole lexical form; `=a`: directional particle; `čam=e`: eye=BP.3SG; `b-āy`: SBJV-come.PRS.3SG | pearl=DRCT eye=BP.3SG SBJV-come.PRS.3SG | The form `mirwārī` is used as a noun (‘pearl’). |
+| `ašk=i mirwārī=a čam=e=a m-āy` (81), ‘Pearly tears come out from his eyes’ [4:114], Belelli 2021, §3.2, p. 90 | `ašk=i`: tear=EZ; `mirwārī`: whole lexical form; remaining morphemes as shown in the source gloss | tear=EZ pearly=DRCT eye=BP.3SG=IND IND-come.PRS.3SG | The same form `mirwārī` is used adjectivally (‘pearly’) modifying ‘tears’. This supports noun/adjective category flexibility in the documented Harsini data. |
+
+**Transcription safeguard:** The source spellings, clitic boundaries, glosses and text locators above are retained as printed in the searchable source. No Avasin orthographic normalization has been applied to the source forms.
+
+### 66.3. Adverbialization: a separately documented domain
+
+Belelli §3.9, printed p. 126, explicitly describes the Harsini adverb class as including adjectives and nouns used adverbially. The author further distinguishes adjective-adverbs (usually manner) from adverb-nouns, which can retain nominal properties such as combining with prepositions or demonstratives, ezāfe, or plural marking. This is important evidence for the adverbialization named in Chapter 4's introduction, but it should be taught as a distinct subsection rather than merged with adjective-to-noun and noun-to-adjective examples.
+
+A directly attested adjective-adverb example is `xās řaxs=a ma-k-e` ‘she dances properly’ (83), §3.2, p. 90; the source glosses `xās` as ‘well’. This is an adjectival form used adverbially. Further examples should be selected from §3.9 only after their exact sentence context and source gloss have been checked.
+
+### 66.4. Distinguish transposition from affixal derivation
+
+- **Transposition / lexical-category change:** the source explicitly describes the same lexical form as belonging to, or functioning in, more than one lexical category. The examples above include `bīčāra` and `mirwārī`.
+- **Affixal derivation:** an overt suffix or prefix forms another lexical item, e.g. the `-ī` derivations in §4.1. These must not be relabelled as conversion.
+- **Syntactic function:** a form serving a nominal, adjectival or adverbial function in one sentence does not automatically prove a productive lexical rule. Record the author's category analysis and the evidence separately.
+- **Zero derivation:** use this term only where the analysis demonstrates a distinct lexeme/category relation without overt morphology. Do not insert a zero morpheme into the source segmentation merely to make the label fit.
+
+### 66.5. Teacher-preparation outcomes
+
+A future learner lesson may ask learners to:
+1. Explain lexical-category transposition using the Harsini examples above.
+2. Distinguish adjective nominalization from adjectival predication.
+3. Identify the nominal and adjectival uses of `mirwārī` without changing the source spelling.
+4. Distinguish adjective-adverb use from nominalization.
+5. Explain why these examples do not, on their own, prove that all category shifts are productive or universal across Laki varieties.
+
+### 66.6. Publication gate
+
+- [ ] Verify the four example sentences against the printed page images, not only searchable text.
+- [ ] Confirm the gloss of `=m` in example (80) against the source's clitic/copula analysis.
+- [ ] Review the selected examples with a Harsini speaker/editor and align audio where available.
+- [ ] Recover the original Course 2 conversion lesson and determine whether it intended the broad transposition category or a narrower zero-derivation process.
+- [ ] Keep Harsini variety attribution explicit.
+- [ ] Resolve the historical 35–40 numbering conflict before assigning a final lesson number.
+
+**Interim decision:** There is now direct published evidence for Harsini lexical-category transposition. A provisional teacher-preparation topic titled **“Lexical-category transposition in Harsini: nominalization, adjectivization and adverbialization”** is justified. It is not yet a final learner lesson, and the historical Course 2 lesson number remains unresolved.
+
+**Sources:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, Chapter 3 §3.2, printed p. 90, examples (78)–(83); §3.9, printed p. 126 and following; Chapter 4 introduction and §4.1, printed p. 213. DOI: 10.20378/irb-51703. Searchable text: https://www.academia.edu/72528583/The_Laki_variety_of_Harsin_grammar_texts_lexicon.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
