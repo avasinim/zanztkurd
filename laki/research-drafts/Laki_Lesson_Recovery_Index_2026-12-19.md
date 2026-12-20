@@ -6418,3 +6418,13 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Main forms: `=ör` upward; `=(e)r` outward; `=(i)rā/=(a)rā` downward/around; `=ā` backward/repetition/change of state; special `=(a)r` with ‘give’ (hit/beat) and one `=ow` with ‘do’ (open).
 - Rare preverb `dir` is reported from Fattah but Belelli says primary Harsini evidence does not support it with additional examples. Cross-dialect preverb correspondences are approximate. Particle relationship to circumpositions remains opaque.
 - Four-field analyses distinguish source forms, segmentation, literal gloss and contextual meaning; source corpus pointers are not independent audio review.
+
+
+
+## Section 252 — Harsini modal prefixes ma- and bi- (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Modal_Prefixes_ma_bi_Section_252_v0_1.md`
+- Commit: 95abef5d0f802edd7da233315a0eedb187cd7b78
+- Focus: Belelli (2021), §3.13.3, printed pp.157–159, examples (311)–(316): `ma-` (m- before vowels) forms Present Indicative with the Present stem and Imperfect with the Past stem; `bi-` (b- before vowels/semivowels) marks Subjunctive and Imperative.
+- The affirmative `ma-` construction normally has a preceding-element enclitic `=a` glossed `=IND`; the source reports absence after /a, ā/ and optionality in some other vowel-final environments. Keep this distinct from homophonous `=a` glossed `=DRCT` in examples (314)–(315).
+- Restrictions: `ma-` and `bi-` are incompatible with `dāštin` ‘to have’; `bi-` is frequently omitted with complex verbs and is mutually exclusive with negative prefixes. Prefixes can trigger stem-initial morphophonological changes (§2.5.1).
+- Caveats: the source says the `=a` variation has not been fully investigated; the historical origin of `ma-` is not settled here. Evidence is Harsini-specific; corpus timestamps are not independent audio review. Research draft only, not a learner-facing published lesson.
