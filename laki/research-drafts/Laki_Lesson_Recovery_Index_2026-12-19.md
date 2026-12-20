@@ -5108,3 +5108,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Page-image review, corpus-context retrieval, WAV alignment, and prosodic analysis remain pending. Findings are limited to Harsini.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: 4513f8abf6e8643f6535dd04c32df4de14c9672a.
+
+
+## 143. Course 2: Harsini conjunction *=ö* and additive *=īš* — example (296) (§3.12) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Conjunction_O_and_Additive_Ish_Example_296_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.12, printed p.143, example (296), in the four-field format; compared the coordination patterns in examples (294)–(295).
+- Distinguished coordinating *=ö* ‘and’ from additive *=īš* (surface *=yš*) in *žin=ö pyā=yš maxlut=in* ‘Women and men are mixed’ [laki_conv_1, 4:19–4:21].
+- Parsed *=ö* as CONJ after the first noun and *=yš* as ADD after the second noun; retained *maxlut=in* and the 3PL present copula.
+- Contrasted repeated conjunction in (294), pause-separated juxtaposition with optional final conjunction in (295), and additive reinforcement in (296).
+- Cross-referenced the phonological discussion in §3.10.1; did not treat *=yš* as a separate conjunction or claim additive marking is obligatory.
+- Page-image review, corpus-context retrieval, WAV alignment, and prosodic checks remain pending. Findings are limited to Harsini.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: bb88ee561039720f28261f6215beec9d8d6bc192.
