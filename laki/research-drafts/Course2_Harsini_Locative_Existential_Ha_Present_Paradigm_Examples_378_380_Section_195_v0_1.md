@@ -1,7 +1,7 @@
 # Harsini locative–existential verb hā-: Present Indicative paradigm and examples (378)–(380)
 
 **Research section:** 195  
-**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.13.11.2, printed p. 188.  
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.13.11.3, printed pp. 187–188.  
 **Scope:** Harsini only. This is a source audit, not a learner-facing Laki-wide rule.
 
 ## 1. Constructional distinction
