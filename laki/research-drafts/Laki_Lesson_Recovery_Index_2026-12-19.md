@@ -4887,3 +4887,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Harsini-specific evidence only. Audio alignment, full syntactic-context check for (195), speaker validation, and cross-dialect comparison remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `8e9770b3025937053569e28f789e0f9b56992d19`.
+
+
+## 128. Course 2: Harsini hüč/hīč — negative and free-choice indefinites (196)–(200) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Huch_Hich_Negative_Indefinites_Examples_196_200_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.6, p.116, examples (196)–(200), in the four-field format.
+- Distinguished independent *hüč* in the negative imperative (196), adjectival *hüč* modifying an indefinite-marked noun in (197), and complex negative pronouns.
+- Preserved *hīčka* ‘nobody’ (198), *hüč kas* ‘no one’ (199), and *hüč/hīč ahad(ī)* ‘nobody, no one’ (200).
+- Kept the source's note that *ahad(ī)* is attested in the texts only in combination with *hüč/hīč*; did not invent independent corpus use.
+- Kept bound pronoun `=ī`, directional `=a`, and `bin=ī` separate from the negative indefinite expression in (199).
+- Harsini-specific evidence only. Page-image review, audio alignment, speaker validation, and cross-dialect comparison remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `8cfd0df7238081a7acae79785d4f8a014e907947`.
