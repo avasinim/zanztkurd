@@ -5093,3 +5093,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Full page-image review, corpus-context checking, prosodic interpretation, and WAV/PDF alignment remain pending. Findings are limited to Harsini.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: f343a6530ed71e3d46b50c157025ea72307ec16d.
+
+
+## 142. Course 2: Harsini anaphoric additive forms *yöwš / öwš* — examples (227)–(228) (§3.10.1) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Anaphoric_Additive_Forms_Yowsh_Owsh_Examples_227_228_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.10.1, printed pp.130–131, examples (227)–(228), in the four-field format.
+- Recorded the author's tentative analysis of forms such as *yöwš/öwš* as third-person singular *öw* with additive *=īš*, optionally preceded by proximal *ya*.
+- Distinguished the two tokens: (227) *a y-öw=š=a* with INTJ, PROX-3SG, ADD and IND; (228) *öw=š* followed by *xu dī* and an indefinite nominal predicate.
+- Kept the anaphoric reference to the mother in (227) tied to the source translation and surrounding context; did not assign that lexical meaning to the form itself.
+- Distinguished indicative *=a* in (227) from copular *=a* in (228), and from other homonymous clitics elsewhere.
+- Limited conclusions to two examples; no full pronoun paradigm, obligatory proximal element, or universal hesitation function is inferred.
+- Page-image review, corpus-context retrieval, WAV alignment, and prosodic analysis remain pending. Findings are limited to Harsini.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: 4513f8abf6e8643f6535dd04c32df4de14c9672a.
