@@ -6514,3 +6514,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Critical evidence qualification: Belelli attributes the form to Fattah (2000:389), cites only one example from Fattah (2000:763), and explicitly says no further Past Subjunctive examples are available and the description is provisional. Do not teach this as a fully verified productive paradigm or invent examples by analogy.
 - Example (348) is a secondary citation, not an independently attested corpus recording in Belelli's Harsini texts. The apodosis `ma-hāt-im` is Indicative, not Past Subjunctive.
 - Research draft only; visual table audit, independent audio review, additional field evidence, and cross-dialect comparison remain pending.
+
+
+## Section 261 — Harsini Present Perfect (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Present_Perfect_Section_261_v0_1.md`
+- Commit: d525058c6aabc48643950f676adcade9097badd9
+- Focus: Belelli (2021), §3.13.8.1, printed pp.173–175, Table 14 and examples (349)–(350): Past stem + personal endings + 3SG Present clitic copula; five-verb paradigm; 3SG /ī/ insertion is explicitly unanalyzed; final /s/ of the 3SG copula surfaces only before further suffixation.
+- Usage: past event with current relevance; in Harsini, normally preferred to the Preterite for past-time events generally, especially when temporal reference is unspecified. This is a preference, not a categorical ban on Preterite.
+- Evidence limits: Harsini-specific; searchable primary PDF text checked, but visual inspection of Table 14 and complete alignment of narrative example (350) remain pending; independent audio review and cross-dialect comparison not done. Research draft only, not a learner-facing published lesson.
