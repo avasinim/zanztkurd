@@ -4762,3 +4762,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Page-image review, corpus transcript/audio alignment, and speaker validation remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `a8e92db7e72961f2ace4b3d56bcde52f2a1aef81`.
+
+
+## 119. Course 2: Harsini definite suffix -a/-ka versus clitic =a — examples (30)–(38) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Definite_Suffix_A_Ka_vs_Clitic_A_Examples_30_38_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.1.3.1, pp.74–75, examples (30)–(38), with four-field analysis for each cited example.
+- Distinguished stressed nominal definite suffix `-a`, allomorph `-ka` after /ā/, coalescence after final /a/, and the enclitic `=a` whose function is given by the source gloss.
+- Preserved the source's stress contrast and separately identified IND, DRCT and COP.PRS.3SG clitics.
+- Recorded the limited observations on final-vowel deletion before `-ka` and optional definite marking before possessive bound pronouns without turning them into categorical rules.
+- Source-page image review, corpus audio/transcript alignment and speaker validation remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `90cc0bd4c8ad8572bc47c708aa13b609e30a9dcb`.
