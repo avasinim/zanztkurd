@@ -33,6 +33,31 @@ Accordingly:
 - do not attach the particle to a form of ‘give’ unless a source-attested token is located;
 - keep the evidence status distinct from the fully cited adpositional example above.
 
+
+
+## 3A. Primary corpus example for the verbal-particle use: example (238)
+
+The printed source does provide a full Harsini corpus example, contrary to the earlier evidence-gap note. Belelli places it immediately after the statement about the adpositional variant `=ar` and explicitly says the identical form marks ‘hit, beat, strike’ on `dā-/de-` ‘give’ (§3.11.1, p.133; example 238).
+
+**Source form:** `kīš=a m-ār-ī b-e=ar āyl m-et=e=r küza` [5:50]
+
+**Morphological segmentation (source gloss):**
+- `kīš=a` — extension=IND
+- `m-ār-ī` — IND-bring.PRS-3SG
+- `b-e=ar` — SBJV-hit.PRS.3SG=PART
+- `āyl` — child
+- `m-et=e=r` — IND-hit.PRS=BP.3SG=PART
+- `küza` — jug
+
+**Word-by-word gloss:** ‘extension=IND; IND-bring.PRS-3SG; SBJV-hit.PRS.3SG=PART; child; IND-hit.PRS=BP.3SG=PART; jug’.
+
+**Idiomatic translation:** ‘he swings it to beat the child (but) he hits the jug’.
+
+**Linguistic analysis:** the clause contains two verbal-particle tokens: `=ar` on `b-e` and `=r` on `m-et=e`. The latter follows a vowel-final verbal form and is consistent with the source's statement that the adpositional variant is `=r` after vowels; however, here the source explicitly glosses both as verbal particle (PART), not directional (DRCT). The contrast is therefore not simply a difference in surface spelling: syntactic host and source gloss distinguish the functions. The first particle follows `b-e`, and the second occurs after the verbal form and bound pronoun. Preserve the source's segmentation rather than reassigning the clitic boundary.
+
+**Evidence correction:** the previous sentence in this note saying that no complete primary-corpus sentence was supplied is withdrawn. Example (238) is a primary Harsini corpus sentence [5:50], printed in the adpositions discussion. It supplies direct evidence for the verbal-particle use, though the audio and speaker-level interpretation should still be checked.
+
+
 ## 4. Contrastive diagnostic table
 
 | Diagnostic | Adpositional `=ar` | Verbal particle `=(a)r` |
