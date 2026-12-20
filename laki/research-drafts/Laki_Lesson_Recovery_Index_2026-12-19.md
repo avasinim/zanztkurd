@@ -5209,3 +5209,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: 2f1be38e260f98092befca9498ed0052694e8072.
 
+
+
+## 150. Course 2: Harsini purpose clauses (§3.14.2.3), examples (444)–(448) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Adverbial_Clauses_Purpose_Section_3_14_2_3_Examples_444_448_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.14.2.3, printed pp.205–206, using the four-field format.
+- Recorded finite purpose clauses introduced by *ki* (444) or *tā* (445), with the source's generalization that dependent verbs are Subjunctive.
+- Flagged a source-internal discrepancy: (444) is glossed with Present Indicative *d-e* despite the stated Subjunctive rule; no silent correction made.
+- Audited infinitive-based purpose-like examples (446)–(448), retaining the author's tentative wording and distinguishing clear purposive readings from accompanying activity/manner and sequential discourse possibilities.
+- Corpus/audio/page-image review remains pending, especially the mood mismatch in (444) and the syntactic status of (446)–(448). Findings limited to Harsini.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: 5a69ec67f131e6444371163835779d75f67ce589.
+
