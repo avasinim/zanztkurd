@@ -4109,3 +4109,41 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Verify pp. 145–150 and corresponding corpus audio, obtain Harsini speaker review, and resolve the Course 2 numbering conflict before official lesson assignment.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 81. Course 2 causatives and transitivization: Harsini (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Causatives_Teacher_Preparation_v0_1.md`.
+
+### 81.1. Secondary conjugation (Belelli 2021, §3.13.1.3, pp. 150–151)
+
+- Simple-verb causative Present stem is formed with `-in-`; corresponding Past stem ends in `-ān-`. The derived verbs are transitive and conjugate regularly.
+- Example: active ‘go round/search’ `gīrd-` / `*gīrdī-`; causative `gīrdin-` / `*gīrdān-`, with corpus forms `magīrdī` [1:73] and `magīrdine` [1:17] ‘bring around, turn’. Preserve the unattested Past-stem asterisks.
+- Example ‘break’: intransitive `maškī` [5:51], transitive `maškane` [2:64], with stems `š(i)k-` vs. `š(i)kin-/š(i)kan-`; the source notes a one-off `-an-` variant whose motivation is not investigated.
+
+### 81.2. Semantic and lexical constraints
+
+- Not every -in-/-ān- form is strictly factitive. Many are transitive counterparts of intransitive verbs with intrinsic passive/reflexive sense; Belelli analyzes the core function of -n- as often transitivizing.
+- Other reported forms include ‘roast/fry’, ‘smash’, ‘drag’ and ‘shake’, several with reconstructed stems. Preserve the asterisk and parentheses.
+- Unpredictable-stem verbs generally lack a causative counterpart. Valency change is constrained by morphology and lexicon; complex verbs can use an appropriate light verb instead.
+
+**Disposition:** teacher-preparation only; verify pp. 150–151 and corpus audio; no learner-facing examples beyond source-attested material.
+
+## 82. Course 2 passive voice: Harsini simple and complex verbs (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Passives_Teacher_Preparation_v0_1.md`.
+
+### 82.1. Main morphological pattern (Belelli 2021, §3.13.1.4, pp. 151–152)
+
+- Passive forms are scarce in the available Harsini corpus.
+- For simple transitive verbs, passive PRS stem is active PRS + `-ir-`; corresponding passive PST stem ends in `-yā-`.
+- Example ‘cut’ → ‘be cut’: active `biřī-` / `*biř-`, corpus `möwřī` [1:102]; passive `biřyā-` / `*biřir-`, corpus `böwřire` [1:90]. Preserve reconstruction markers.
+- The -ir- passive Present-stem formant is described as characteristic of the Laki-Kermānshāhi group; most other Southern Kurdish varieties use -ya-. Do not generalize across varieties.
+
+### 82.2. Tentative -iryā- Past pattern and complex verbs
+
+- Fattah's proposal that a few basic verbs also have -iryā- Past stems is not established by Belelli's additional data. ‘Put/place’ → ‘be put/appear’ may fit: active `nyā-` / `n-`, corpus `mane` [1:93]; possible passive `*niryā-` / `nir-`, corpus `manire` [4:30]. Keep the Past stem tentative.
+- Fattah's reported extension of -iryā- to other verbs cannot be validated from primary Harsini data.
+- Passive of complex verbs is lexical, through selection of an appropriate light verb, not the same morphological pattern as simple verbs.
+
+**Disposition:** teacher-preparation only; verify pp. 151–152 and audio; mark scarce and tentative evidence explicitly; no learner-facing generalization.
