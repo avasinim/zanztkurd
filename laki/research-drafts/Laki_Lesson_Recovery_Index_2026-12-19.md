@@ -1490,3 +1490,113 @@ Other patterns include:
 7. These observations are Harsini-specific and require cross-variety comparison and speaker review before generalization.
 
 **Disposition:** the Harsini adverb system has been audited at source level. This research section is not an approved learner lesson or a Laki-wide standard.
+
+## 29. Harsini discourse particles — source audit
+
+**Primary source:** Belelli (2021), §3.10–3.10.1, printed pp.129–131. This is a descriptive account of discourse particles in the Harsini corpus, not a standardized inventory for all Laki varieties.
+
+### 29.1. Category and pragmatic function
+
+- Discourse particles are a heterogeneous class. The source includes nouns, adjectives, adverbs, interjections, clitics, and complex expressions.
+- Many items are borrowed from Arabic or Persian.
+- Their role is pragmatic: they provide contextual clues and can signal speaker–hearer relations, stance toward an utterance, or the organization of a larger text.
+- A particle may have several pragmatic readings; a simple one-to-one literal translation is often insufficient.
+- The category should not be confused with conjunctions. Some particles/adverbs can help connect utterances after a pause, but this does not make every such item a coordinating conjunction.
+
+### 29.2. Corpus-attested inventory
+
+Belelli lists the following common Harsini forms with corpus references. The English equivalents are context-sensitive glosses, not fixed translations:
+
+| Form | Approximate function/meaning | Corpus locator |
+|---|---|---|
+| `āfarīn` | well done! | [4:22] |
+| `anü` | then, but | [1:130] |
+| `anü ča` | just so, exactly | [1:70] |
+| `āxir` | well, then | [1:129] |
+| `čü āxir` | why then?, how then? | [3:39] |
+| `bi har hāɫ` | anyway, however | [6:144] |
+| `dī` | so, then, well, anymore, thus, indeed | [1:9] |
+| `hin (dī)` | thing, thingy, etc. | [1:107] |
+| `har` | just, only, exactly | [1:52] |
+| `xuɫāsa` | finally, briefly, in short | [2:107] |
+| `řāsī` | by the way, truth be told | [2:57] |
+| `bigir` | you would say | [1:69] |
+| `guyā` | apparently, it seems | [2:80] |
+| `yaʕnī` | that is to say | [1:81] |
+| `mas(aɫ)an` | for example, for instance | [5:13], [1:32] |
+| `fiɫān` | etcetera | [1:104] |
+| `yāna, (ya)hāna` | etcetera, this is it, and such things | [2:61], [1:122], [2:104] |
+| `tömarz (naka)` | fancy that! | [7:9] |
+| `heyf` | what a pity! | [7:58] |
+| `zinhār` | alas! | [7:6] |
+| `bāša(d)` | fine, alright, may it be | [2:11] |
+| `sa` | so, then, well | [2:17] |
+| `sa xu` | fine | [2:12] |
+| `xu` | well, fine | [1:6] |
+| `xu dī` | well then | [2:18] |
+| `a, ārī, āre, baɫe` | yes, fine, OK | [1:10], [1:77], [2:63], [5:40] |
+| `na` | no | [6:26] |
+| `xeyr` | no | [6:37] |
+| `āf, uf` | wow! | [4:62] |
+| `hī, hu` | oh! | [4:41], [1:82] |
+| `ā, āy` | oh!, eh!, huh! | [1:57], [4:9] |
+| `ey, ay` | O!, hey! | [1:107], [7:8] |
+
+### 29.3. Expressions invoking God
+
+The source also records frequent expressions invoking God:
+- `xwidā, xwidāyā` ‘oh God!’ [1:19], [1:103].
+- `valā` ‘by God, well, then’ [1:27].
+- `bi xwidā` ‘by God, for God’s sake’ [7:16].
+- `va xwidā` ‘by God, for God’s sake’ [6:85].
+- `aytān xwidā` ‘for God’s sake, please’ [1:67].
+
+These are discourse expressions in the source description. Preserve their pragmatic and cultural context rather than reducing them to interchangeable exclamations.
+
+### 29.4. The additive clitic `=īš`
+
+- The clitic `=īš`, more rarely `=īž`, is an additive discourse marker, with context-dependent translations such as ‘and’, ‘also’, ‘even’, ‘as for’, and ‘indeed’.
+- It attaches to several word classes, including nouns, adjectives, adverbs, pronouns, and verbs. It is very frequent in discourse.
+- It can mark a topic shift or additive focus.
+- Allomorphy is conditioned by the preceding segment:
+  - After /a/: normally `=yš/=yž`; the preceding /a/ may be realized as /e/ under the morphophonological process described in §2.5.1.
+  - After /ö/, /ī/, and /y/: normally `=š/=ž`.
+  - After /w/: both `=īš/=īž` and `=š/=ž` are possible.
+  - After /e/: both `=yš/=yž` and `=š/=ž` may occur.
+  - Occasionally after consonants only, the consonant of the clitic is dropped, giving `=ī`.
+- Comparable Persian `(h)am`, also interpretable as a clitic `=(h)am`, can replace or co-occur with `=īš`.
+- Some anaphoric or hesitation/filler forms, transcribed as `yöwš`, ` öwš` and variants, are tentatively analyzed as the 3SG pronoun `öw` plus the additive clitic, optionally preceded by proximal demonstrative `ya`. The source explicitly presents this analysis as tentative.
+
+**Example 1 — additive focus, four-part analysis:**
+1. **Source form:** `ye dit=īš kačaɫ=a šü=e` [3:44].
+2. **Morphological segmentation:** `ye` (INDF) + `dit` (girl) + `=īš` (ADD) + `kačaɫ=a` (bald=COP.PRS.3SG) + `šü=e` (husband=BP.3SG).
+3. **Word-by-word meaning:** one/a + girl + also/as for + bald + husband=her.
+4. **Linguistic analysis:** `=īš` attaches to the noun `dit` and marks an additive/topic-related focus. The source translation is ‘One of the daughters, well, her husband is bald’. The particle does not simply mean a coordinating ‘and’ in every context.
+
+**Example 2 — variant after a vowel, four-part analysis:**
+1. **Source form:** `pedar=īž=a m-āy` [3:8].
+2. **Morphological segmentation:** `pedar` (father) + `=īž` (ADD variant) + `=a` (IND) + `m-āy` (IND-come.PRS.3SG).
+3. **Word-by-word meaning:** father + too + IND + come.PRS.3SG.
+4. **Linguistic analysis:** the additive clitic marks the father as an additional participant/topic. The source translation is ‘The father, too, comes’.
+
+**Example 3 — reduced consonant, four-part analysis:**
+1. **Source form:** `min=ī(š)` [3:53].
+2. **Morphological segmentation:** `min` (1SG) + `=ī(š)` (ADD, with optional final consonant).
+3. **Word-by-word meaning:** me/I + too.
+4. **Linguistic analysis:** the source notes that after consonants the clitic’s consonant may occasionally be dropped, yielding `=ī`. The parentheses in the transcription must be retained.
+
+### 29.5. Discourse particles as connectors
+
+At the end of §3.14.1, Belelli notes that after a pause, clauses and sentences may also be linked by discourse particles and adverbs such as `=īš` ‘too’, `anü` ‘then’, `faqat` ‘only, just’, `āxir` ‘at last, finally’, `řāsī` ‘by the way’, and `yaʕnī` ‘that is to say’. This is a discourse-level linking function, not evidence that these forms all belong to the same syntactic conjunction class.
+
+### 29.6. Publication limits and disposition
+
+1. Present discourse particles as a heterogeneous pragmatic class, not as a uniform inflectional category.
+2. Keep the listed meanings context-sensitive; especially do not assign one fixed translation to `dī`, `anü`, `har`, or `āxir`.
+3. Preserve the distinction between `har` as an indefinite adjective, an intensifying discourse particle ‘exactly/just’, and an emphatic adverbial particle expressing reiteration.
+4. Preserve the attested clitic allomorphs and their phonological environments; do not normalize `=īš`, `=īž`, `=yš`, `=yž`, `=š`, `=ž`, and `=ī` into a single spelling.
+5. Keep the tentative analysis of `yöwš/öwš` explicitly tentative.
+6. Distinguish pragmatic linking after pauses from syntactic coordination.
+7. These are Harsini data. They require cross-variety comparison and speaker review before any Laki-wide learner standard is proposed.
+
+**Disposition:** the Harsini discourse-particle system and additive clitic have been audited at source level. This research section is not an approved learner lesson or a Laki-wide standard.
