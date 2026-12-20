@@ -3191,3 +3191,33 @@ Passing CI confirms only the configured technical checks; it does not certify li
 - Only then prepare a distinct, reviewed learner-catalog activation change.
 
 No learner-facing lesson files, catalog entries, production data, or deployment were changed by this status record.
+
+
+
+## 58. Library archive inventory: original lesson-text recovery result (2026-12-20)
+
+### 58.1. Files inspected
+
+The Library inventory under `/Avasin` and the Laki research archive was checked, and the following project records were read:
+- `Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx` (four pages).
+- `Avasin_Laki_Research_Continuation_2026-12-17.docx` (four pages).
+- `Harsini_Word_Formation_Lesson_Draft_2026-12-09_v4_9.md`.
+- `Harsini_Word_Formation_V4_9_Assessment_Crosscheck_QA_2026-12-09.md`.
+- `README_Avasin_Laki_Update_2026-12-06.txt`.
+
+### 58.2. Confirmed recoverable content
+
+- Course 1: the closeout snapshot records Lessons 1–25 as preparatory research notes, but does not contain their complete lesson texts. Lessons 26–34 remain unrecovered in that snapshot.
+- Course 2: the snapshot preserves a continuity index for Lessons 35–77, and the 2026-12-06 update confirms a conflicting numbering sequence for Lessons 35–40. Neither record substitutes for the original complete learner texts.
+- One substantial Harsini-specific Course 2 draft is recoverable: the word-formation lesson V4.9 (later revised in the repository to V4.11). It is a draft with source/audio, assessment, and editorial gates still open; it is not evidence that the whole second course is complete.
+- The 2026-12-17 continuation file explicitly describes itself as a research summary rather than verbatim copies of the lessons; its sections §355–§375 are research-sequence identifiers, not course lesson numbers.
+
+### 58.3. Recovery conclusion
+
+The files inspected do not provide complete, approved, Laki-language learner texts for both courses. Do not manufacture missing lesson wording from topic lists, research summaries, or memory. Preserve the extant draft and source records, recover exact original lesson texts where they exist, and mark unrecovered content as missing until a source is located.
+
+### 58.4. Release implication
+
+The current public course overview pages are not proof that the courses' full lesson sequences are ready. A valid activation change requires actual learner-facing lesson files, reviewed content and assessments, and catalog/navigation integration. No such activation is included in this archive audit.
+
+No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
