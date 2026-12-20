@@ -5822,3 +5822,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Preserved source variants and uncertainty, including the possible negative Preterite/Pluperfect surface overlap under /wī/ contraction.
 - No audio listening, speaker elicitation or native-speaker verification claimed. Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
 - Audit file commit: a5214e27a49e61f09f822ca2d414fc3bc563fd09.
+
+
+## 13. Harsini locative–existential predicate hā- — primary-source audit (Belelli 2021, §3.13.11.2, p. 188)
+
+**Research section 195:** `Course2_Harsini_Locative_Existential_Ha_Present_Paradigm_Examples_378_380_Section_195_v0_1.md`
+
+- Belelli distinguishes the Present Indicative locative–existential stem `hā-` from `bīn` ‘be, become’.
+- Source paradigm: 1SG `hām`; 2SG `hāy(t)`; 3SG `hā`; 1PL `hāym(in)`; 2PL `hāytin`; 3PL `hān`. Parentheses are retained as printed.
+- Examples (378)–(380) audited in four fields: source form, morphological segmentation, word-by-word meaning, and linguistic analysis. They express ‘Where is your wool?’, ‘I am outside / inside a bin’, and ‘everybody is in the courtyard’.
+- Source-stated distribution: affirmative locative–existential Present Indicative uses hā- with a locative expression following the verb; the negative equivalent uses the negative Present copula; all other tenses and moods use bīn with a locative expression, which may precede or follow the verb (preverbal placement is usually preferred).
+- Harsini-only evidence. No negative hā- paradigm or non-present hā- forms reconstructed. Corpus locators are not newly measured audio timestamps.
+- Searchable primary text checked; page-image review, audio listening/alignment, and native-speaker validation remain pending.
+
+**Commit:** `f567c936db69da0fadd53bcd69c4bf0edbf5e056`. This remains an archival research draft, not an approved learner-facing lesson.
