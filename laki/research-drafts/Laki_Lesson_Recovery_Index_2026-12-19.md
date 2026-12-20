@@ -5714,3 +5714,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Full PDF text was searchable in the web source, but local binary download failed. Chapter 5/6 sequential collation, page-image review, official audio ZIP download/listening, filename mapping and timestamps remain pending.
 - Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
 - Audit file commit: b1222cb9624678e2aeb5f08943ee61afe5cb30f2.
+
+
+## 187. Course 2: Harsini *Nameyna* — cross-chapter grammar anchor audit (2026-12-20)
+
+**New audit:** `laki/research-drafts/Course2_Harsini_Nameyna_CrossChapter_Anchor_Audit_Section_187_v0_1.md`.
+
+- Source-checked four grammar examples explicitly citing Text 1 *Nameyna*: [1:1] nominal modification; [1:15] future-valued Present Indicative; [1:19] interrogative Present Subjunctive; [1:132–134] narrative Present Perfect.
+- Reproduced the source form, gloss and translation where supplied; explicitly left segmentation/gloss blank for [1:1] because the cited grammar passage does not provide them.
+- Preserved the ellipses and `NA` analyses in the long Present Perfect passage; did not reconstruct omitted material.
+- Clarified that these grammar anchors guide later comparison but do not constitute a line-by-line match between Chapter 5 and Chapter 6.
+- Chapter 5/6 page-image collation, exact line matching, full interlinear extraction and audio alignment remain pending.
+- Research archive only; no learner catalog, `lessons/index.json`, production data, main branch or deployment changed.
+- Audit file commit: 5c85362f7c7c5b249d19be85e267555a0891371a.
