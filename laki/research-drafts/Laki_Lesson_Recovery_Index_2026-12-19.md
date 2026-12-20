@@ -6459,3 +6459,15 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Uses: ongoing, habitual/generic, future reference (no dedicated Future form in the source description), and narrative Present with past-time reference.
 - Negation cross-reference: regular `ni-ma-`; exceptional ‘have’ uses `na-`-based negative forms.
 - Caveats: Harsini-specific research draft; source transcript pointers are not independent audio review. Not a published learner-facing lesson.
+
+
+## Section 255 — Harsini Present Indicative (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Present_Indicative_Formation_Uses_Section_255_v0_1.md`
+- Commit: 429ba261f71e89802ef55386a85d642af9c6d70d
+- Focus: Belelli (2021), §3.13.6.1, printed pp.162–165, examples (329)–(330).
+- Formation: `(=a) ma- + Present stem + personal ending`. Present stem selection is lexical and cannot be mechanically inferred from the Past stem.
+- Paradigms: ‘sit’, ‘do’, ‘give’, ‘come’, ‘have’; separate irregular ‘go’ paradigm with 3SG `maču`.
+- ‘Have’ is exceptional: affirmative Present Indicative uses `dir-` without regular `ma-`; its negative paradigm is `ner-` plus endings.
+- Complex verbs: verbal element inflects regularly; `=a` attaches to the nominal component except after /a, ā/; optional after other vowel-final nominal components; postverbs follow person endings.
+- Uses: ongoing/habitual, immediate present, generic truths, future-time reference (no dedicated morphological Future form in the described system), and narrative Present with past-time reference.
+- Caveats: Harsini-specific; corpus locators retained but audio not independently listened to; research draft only, not a published learner lesson.
