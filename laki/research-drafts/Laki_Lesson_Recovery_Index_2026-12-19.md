@@ -5322,3 +5322,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Official PDF page-image, audio/context, and cited-source cross-checks remain pending before any learner-facing publication.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Synthesis commit: 04782170352f72421dd177d31c2455e266c1861f.
+
+
+## 158. Course 2: Harsini adverbial clauses (§3.14.2.3), comparative synthesis of examples (432)–(453) (2026-12-20)
+
+**New comparative teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Adverbial_Clauses_Section_3_14_2_3_Synthesis_Examples_432_453_v0_1.md.
+
+- Consolidated the five four-field audits for temporal (432)–(443), purpose (444)–(448), consequence (449), cause (450)–(452), and concession (453); comparison clauses are reported as unattested in the available Harsini material.
+- Compared temporal, scalar, purpose, result, causal, and concessive functions without conflating them; in particular, *tā* in (434) is scalar rather than temporal.
+- Preserved the source's general mood guidance while flagging the Present Indicative gloss in purpose example (444), the Indicative/Subjunctive tension in (453), and the tentative purpose-like status of infinitives (446)–(448).
+- Retained the ellipsis and limited evidence in consequence example (449), and distinguished causal markers listed in prose from numbered examples actually supplied.
+- Flagged example (443) for contextual review: the source discusses paratactic temporal clauses but the example itself contains overt *agar* and a Pluperfect form.
+- Standardized the canonical bibliographic year as Belelli (2021), based on the book title page and University of Bamberg Press records; an earlier draft header showing 2022 is noted as metadata inconsistency.
+- Official PDF page-image and corpus audio/context verification remain pending before learner-facing publication. Findings limited to Harsini.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Synthesis commit: 5841a179c238570906257277237ab91fd964cd19.
