@@ -1228,3 +1228,127 @@ Demonstrative pronouns distinguish both proximity and number:
 8. The examples require transcription review against the book and corpus, comparison with other Laki varieties, and Harsini speaker review before learner publication.
 
 **Disposition:** the Harsini indefinite pronoun/adjective and quantifier audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide indefinite system.
+
+
+## 26. Harsini numerals — cardinal, approximate, distributive, partitive, and ordinal forms
+
+**Primary source:** Belelli (2021), §3.7, printed pp. 121–124. The inventory combines forms attested in the Harsini text corpus with elicitation and DoBeS materials; the source marks corpus attestations individually. Do not treat every listed numeral as equally frequent or corpus-attested.
+
+### 26.1. Cardinal numerals
+
+The source lists the following Harsini cardinal forms:
+
+| Value | Harsini form | Value | Harsini form |
+|---:|---|---:|---|
+| 0 | `sifr` | 10 | `da` |
+| 1 | `yak` | 11 | `yā(n)za` |
+| 2 | `dö` | 12 | `dwā(n)za` |
+| 3 | `si` | 13 | `sinza` |
+| 4 | `čwār` | 14 | `čwārda` |
+| 5 | `panj` | 15 | `pānza` |
+| 6 | `šaš/šīš` | 16 | `šānza` |
+| 7 | `haf(t)` | 17 | `hivda` |
+| 8 | `haš(t)` | 18 | `hižda` |
+| 9 | `nö` | 19 | `nuzda` |
+| 20 | `bīs` | 30 | `sī` |
+| 40 | `č(ih)el` | 50 | `panjā` |
+| 60 | `šas(t)` | 70 | `haftā(d)` |
+| 80 | `haštā(d)` | 90 | `navad` |
+| 100 | `sad` | 200 | `döüs` |
+| 300 | `sīsad` | 400 | `čwārsad` |
+| 500 | `pānsad` | 1,000 | `hizār` |
+| 1,000,000 | `hizārhizār/milyān` | | |
+
+- The numeral ‘one’ also has the form `ye`, which is used as an indefinite quasi-article in noun phrases; the two functions must be distinguished by syntax.
+- Compound cardinal numerals place the larger value first and join the elements with conjunction `=ö`, e.g. `sī-ö-šaš` ‘thirty-six’.
+- In rapid speech, the conjunction may be reduced to a vowel-like sound /i/ or omitted. The written citation form should not be mechanically altered to represent every possible reduction.
+- Cardinal numerals precede the counted noun without ezāfe. The counted noun is singular in the source examples, even when the numeral is plural in meaning.
+- A classifier or enumerative word may occur between the numeral and the counted noun; this belongs to the next source section (§3.8) and should be taught separately.
+
+**Example (218), four-part analysis:**
+1. **Source form:** `čwārsadpanjā māɫ dir-ī`.
+2. **Morphological segmentation:** `čwārsad-panjā` (four.hundred-fifty) + `māɫ` (house/household) + `dir-ī` (have.PRS-3SG).
+3. **Word-by-word gloss:** four hundred fifty + household + has.
+4. **Linguistic analysis:** the compound cardinal precedes a singular counted noun without ezāfe. Source translation: ‘It (the village) has four hundred fifty households’.
+
+### 26.2. Approximation and ranges
+
+Two strategies are documented for approximate quantities:
+
+1. Place the indefinite quasi-article `ye` before a numeral phrase, optionally with an indefinite suffix on the numeral expression: `ye haštād řuž` ‘about eighty days’.
+2. Use a sequence of adjacent numerals to express an approximate range, e.g. `dö si řuž` ‘two or three days’, `dö si gila dit` ‘a couple of daughters’, and `si čwār gila āyl` ‘three or four children’.
+
+The two strategies can also occur together. Do not translate every adjacent numeral sequence as exact addition: the source examples show an approximate/range reading.
+
+**Example (approximation), four-part analysis:**
+1. **Source form:** `ye haštād řuž`.
+2. **Morphological segmentation:** `ye` (INDF) + `haštād` (eighty) + `řuž` (day).
+3. **Word-by-word gloss:** about + eighty + days.
+4. **Linguistic analysis:** the indefinite quasi-article before the numeral phrase marks approximation, not an exact count of eighty.
+
+### 26.3. Distributive numerals
+
+- Repetition of a numeral forms a distributive expression, usually with particle `=a) between the repeated forms.
+- The source example is `yaka_yak=a` ‘one by one’. It is a constructional pattern, not a new cardinal numeral.
+- Fattah (2000:749) mentions a possible use of preposition `va` in similar expressions, but Belelli reports that it is unattested with numerals in the available Harsini materials.
+
+**Example (219), four-part analysis:**
+1. **Source form:** `yaka_yak=a ma-xwa-m=yān`.
+2. **Morphological segmentation:** `yaka_yak=a` (one_by_one=IND) + `ma-xwa-m=yān` (IND-eat.PRS-1SG=BP.3PL).
+3. **Word-by-word gloss:** one by one + I eat them.
+4. **Linguistic analysis:** repetition plus `=a) yields a distributive reading. The clitic on the verb indexes the plural object. Source translation: ‘I’ll eat them one by one’.
+
+### 26.4. Partitive ‘two’ and ‘half’
+
+- The numeral ‘two’ can take the Persian-like suffix `-ān`, yielding `duān`, with a possible partitive meaning ‘two (of a whole)’.
+- Belelli cautions that at least one example does not clearly support a partitive reading; in that context `duān` may simply be a variant of `dö`. Do not teach the suffix as an obligatory or fully productive partitive marker on the basis of these examples.
+- ‘Half’ is expressed by the separate word `nism`; it is not formed by adding an ordinal or cardinal suffix.
+
+**Example (220), four-part analysis:**
+1. **Source form:** `ye dit=a m-ār-ī ye kwiř=a m-ār-ī duān`.
+2. **Morphological segmentation:** `ye dit=a` (a girl=IND) + `m-ār-ī` (IND-bring.PRS-3SG) + `ye kwiř=a` (a boy=IND) + `m-ār-ī` (IND-bring.PRS-3SG) + `duān` (two).
+3. **Word-by-word gloss:** a girl + she brings + a boy + she brings + two.
+4. **Linguistic analysis:** `duān` follows the two coordinated birth outcomes. The source notes that a partitive interpretation is unlikely here; retain the ambiguity rather than imposing ‘two of them’. Source translation: ‘She gives birth to a baby girl and a baby boy, two of them’.
+
+**Example (221), four-part analysis:**
+1. **Source form:** `a duān=a vazīr=ö vakīl=in`.
+2. **Morphological segmentation:** `a` (DIST) + `duān=a` (two=DEM) + `vazīr=ö vakīl` (minister=CONJ delegate) + `=in` (COP.PRS.3PL).
+3. **Word-by-word gloss:** those two + minister and delegate + are.
+4. **Linguistic analysis:** `duān` identifies a pair; the source does not require a partitive interpretation in this example. Source translation: ‘Those two are a minister and a delegate’.
+
+### 26.5. Ordinal numerals
+
+- Ordinals are normally formed with suffix `-im), occasionally `-om).
+- With compound numerals, the ordinal suffix attaches to the final element.
+- ‘First’ is expressed by `yakim/yakom) or the borrowed form `avaɫ).
+- The ordinal of `si) ‘three’ is `siwim).
+- After numerals ending in /a/ or /ā/, the source reports a glottal fricative between the numeral and suffix, e.g. `čārdahim/čārdahom) ‘fourteenth’ and `panjāhim/panjāhom) ‘fiftieth’.
+- After numerals ending in /ö/ and /ī/, a homorganic glide occurs to avoid hiatus, e.g. `döwim/döwom) ‘second’ and `sīyim/sīyom) ‘thirtieth’.
+- Ordinals in this first series function as adjectives or adverbs. In adjectival use, they follow the noun they modify, with or without ezāfe.
+- Fattah (2000:304), as reported by Belelli, gives a second series with additional suffix `-īn) after `-im/-om), e.g. `haftimīn/haftomīn) ‘seventh’. Unlike the first series, these forms precede the noun and indicate the unit completing a series; they are not used adverbially. Keep this secondary series attributed to Fattah rather than presenting it as equally established in Belelli's corpus.
+
+**Examples, four-part analysis:**
+
+1. **Source form:** `dit döwim`.
+   - **Morphological segmentation:** `dit` (daughter) + `döw-im` (two-ORD).
+   - **Word-by-word gloss:** daughter + second.
+   - **Linguistic analysis:** the ordinal follows the noun in the first ordinal series. Source translation: ‘second daughter’.
+
+2. **Source form:** `ye māhi čārdahome`.
+   - **Morphological segmentation:** `ye māh-i` (a month/ moon-INDF) + `čārdah-om-e` (fourteen-ORD-?).
+   - **Word-by-word gloss:** a month + fourteenth.
+   - **Linguistic analysis:** the compound ordinal suffix attaches to the final numeral element. The source gives the phrase as ‘a moon of the fourteenth (night)’; retain the source's gloss and do not infer a new nominal suffix from the surface form.
+
+### 26.6. Publication limits and disposition
+
+1. Preserve the difference between forms attested in the seven-text corpus, forms from elicitation, and forms drawn from DoBeS; the complete numeral list is not wholly corpus-attested.
+2. Keep cardinal `yak) ‘one’ distinct from quasi-article `ye) by syntactic function.
+3. Preserve the larger-first order and conjunction `=ö) in compound numerals, while noting reduction in rapid speech.
+4. Teach counted nouns in the singular as documented in the examples; do not import plural agreement from another variety without evidence.
+5. Keep approximation, distributive repetition, and ordinal formation as separate constructions.
+6. Treat `duān) as potentially partitive but context-sensitive; preserve the source's explicit uncertainty.
+7. Keep `nism) ‘half’ as a separate lexical item.
+8. Attribute the `-īn) ordinal series to Fattah as reported by Belelli and preserve its different syntax and semantics.
+9. These are Harsini data. Cross-variety comparison and speaker review are required before inclusion in a unified Laki learner course.
+
+**Disposition:** the Harsini numeral source audit is documented. This research section is not an approved learner lesson and does not establish a Laki-wide numeral system.
