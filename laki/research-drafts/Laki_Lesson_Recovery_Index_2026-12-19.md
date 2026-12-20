@@ -6400,3 +6400,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Attested examples: active `möwřī` [1:102] ‘cut’ vs passive `böwřire` [1:90] ‘be cut’; active `mane` [1:93] ‘put/place’ vs passive `manire` [4:30] ‘be put/appear’.
 - Evidence caveat: passive forms are sparse; several stems are reconstructed. The exceptional Past passive `*niryā-` is tentative and based on a proposal by Fattah that Belelli cannot confirm generally. The -ir- marker is Laki-Kermānšāhi-specific; other Southern Kurdish varieties often use -ya-.
 - Complex-verb passives are lexical/light-verb choices, not this simple-verb morphology. Corpus references are transcription metadata, not independent audio review.
+
+
+## Section 250 — Harsini complex verbs with nominal components and light verbs (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Complex_Verbs_Nominal_Components_Light_Verbs_Section_250_v0_1.md`
+- Commit: 210c6bbf8c120ede9a62c5d61e582578e7601176
+- Focus: Belelli (2021), §3.13.2.1, printed p.153; CVCs may be nouns, adjectives, adverbs, or prepositional phrases; they carry most lexical meaning while light verbs verbalize the predicate.
+- Common light verbs: PST/PRS `kird-/ka-` ‘do/make’; `bī-/bu-` (variants `wī-/wu-`) ‘become’; `āwird-/ār-` ‘bring’; `hāt-/ā(y)-` ‘come’; `kat-/kat-` ‘fall’.
+- Examples are lexical combination patterns marked by a tilde, not full inflected corpus sentences. Valency and passive-like/intransitive counterparts can be expressed by light-verb selection; do not apply simple-verb passive morphology mechanically to complex predicates.
+- Evidence caveat: no corpus audio was independently listened to; the lexical illustrations follow the source's descriptions.
