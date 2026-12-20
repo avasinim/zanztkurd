@@ -4977,3 +4977,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Full page-image review and audio/transcript alignment remain pending.
 - No learner catalog, lessons/index.json, production data, or deployment was changed.
 - Supplement commit: f783678165d66832a07e49cc5070787247b1647b.
+
+
+## 134. Course 2: Harsini measure words *man, kīlu, mitr,* and *qāšoq* (§3.8) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Measure_Words_Man_Kilu_Mitr_Qasooq_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2021), §3.8, p.125, distinguishing measure words from classifiers while documenting their shared quantity-phrase syntax.
+- Recorded *man* ‘weight measure, approximately three kilograms’, *kīlu* ‘kilo’, *mitr* ‘meter’, and *qāšoq* ‘spoon’.
+- Audited the two phrases actually supplied by the source: *ye man xwirī* ‘a man of wool’ [1:28] and *ye qāšoq řün* ‘a spoon of butter’ [5:33].
+- Explicitly noted that *kīlu* and *mitr* are listed but not exemplified in this passage; no example sentences were invented.
+- Preserved the approximate nature of the source's *man* equivalence and did not assign a modern fixed capacity to *qāšoq*.
+- Described the shared pattern as numeral + measure word + singular counted noun, without ezāfe; retained the author's general mutual-exclusion tendency for classifiers and measure words, with *dö gila huř birsāq* as the stated exception.
+- The source gives phrases rather than interlinear glosses; the word-by-word analysis is explicitly descriptive.
+- Full page-image review and audio/transcript alignment remain pending.
+- No learner catalog, lessons/index.json, production data, or deployment was changed.
+- Supplement commit: c9e0480cba0f6641122acee0aac669d0c45de515.
