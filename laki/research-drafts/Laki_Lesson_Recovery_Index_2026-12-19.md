@@ -3806,3 +3806,52 @@ Keep the adposition and interrogative distinct in morphological analysis. Separa
 - Resolve the historical Course 2 numbering conflict before final lesson numbering.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 73. Course 2 indefinite pronouns and adjectives: Harsini animacy, quantification and `tir` (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Indefinite_Pronouns_and_Adjectives_Teacher_Preparation_v0_1.md`.
+
+### 73.1. Overview (Belelli 2021, §3.6, pp. 111–118)
+
+Harsini indefinites include simple and complex pronouns and adjectives; some also function as adverbs or relative pronouns. Some preserve animacy distinctions:
+- `kas(ī)` ‘somebody’ vs. `hin(ī)` ‘something’;
+- `har čī/har če` ‘whatever, anything’ vs. `har kī/har ke` ‘whoever, anybody’.
+
+Indefinite suffixes `-e` and `-ī(k)` can attach to pronouns or to the nominal modified by an indefinite adjective. Indefinite adjectives normally precede the nominal.
+
+### 73.2. Simple forms
+
+- `kas(ī)`: ‘somebody/someone’; in negative clauses can mean ‘nobody’.
+- `ahad(ī)`: comparable in meaning/function to `kas(ī)`, but in the available texts occurs only with `hüč/hīč` in complex indefinites.
+- `yak(ī), yek(ī)`: ‘one/someone’; `yak` can also mean ‘each one’ distributively or be reciprocal.
+- `fiɫān(ī)`: ‘such-and-such’; `fiɫān` is pronoun/adjective, while `fiɫānī` is reported only as a pronoun.
+- `yāru`: ‘one, such-and-such person, fellow’.
+- `(ye) čī`: ‘something’.
+- `(ye) hin(ī)`: ‘something, this and that’; `hin` also occurs in a possessive construction meaning ‘that/those of’ or ‘belonging to’.
+
+### 73.3. `har` and complex indefinites
+
+- `har` ‘whatever/whichever/any/each/every’: when an indefinite suffix follows the modified nominal it normally means ‘whatever/whichever’; without the suffix it normally means ‘each/every’.
+- `har čī/har če`: ‘whatever, anything, whichever, any’.
+- `har ke/har kī`: ‘whoever, anybody, anyone’.
+- `har kām`: ‘whichever/whoever/anything/anyone/each one’.
+- `hardik` is reported as pronoun and adjective; `har dö` is attested only once as an adjective. Evidence is too limited to infer the latter's pronominal use.
+
+### 73.4. `tir/tirik` ‘other, another, else’ (§3.6.1, pp. 118–120)
+
+- `tir` (variant `tirik`) attaches prosodically to a noun and means ‘other/another/else’; Belelli tentatively analyzes it as a stressed phrasal affix and relates it to comparative `-tir` by semantic extension.
+- Examples (211)–(215) show attachment to nouns; examples (216)–(217) show complex forms `yak-tir-ī` / `yak-ī-tir` ‘another one’.
+- Do not conflate `yak-tir-ī` ‘another one’ with reciprocal `yak` ‘one another’. In the sole textual corpus occurrence [7:54], `yaktirī` is not interpreted as reciprocal.
+
+### 73.5. Publication safeguards
+
+- Preserve exact forms, diacritics, suffix/clitic boundaries, underscores, parentheses and lacunae.
+- Keep animate/inanimate distinctions and positive/negative clause interpretation explicit.
+- Distinguish pronoun/adjective/adverb functions and the suffix attachment site.
+- Do not reconstruct missing material in example (191) `{xxx}`.
+- Separate Harsini corpus attestations from Fattah and DoBeS evidence.
+- Verify pp. 111–120, examples (171)–(217), relevant audio and speaker/editor interpretations.
+- Resolve the historical Course 2 numbering conflict before final lesson numbering.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
