@@ -6530,3 +6530,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: Belelli (2021), §3.13.8.2, printed pp.175–176, Table 14 and examples (351)–(353): Past stem + conjugated Past clitic copula; five-verb paradigm; anterior-past meaning relative to a past reference point; contextual Pluperfect forms in conditional and other Subjunctive environments.
 - Important distinction: unlike the Present Perfect, the Pluperfect uses the conjugated Past clitic copula. Some tokens translate like Past Subjunctives in particular contexts, but their morphology should not be automatically relabelled.
 - Evidence limits: Harsini-specific; searchable primary PDF text checked, but visual inspection of Table 14 (especially `ü` and parenthesized variants), independent audio review, and cross-dialect comparison remain pending. Example (351) is cited secondarily from Fattah (2000:379); example (352) is from the Harsini corpus. Research draft only, not a learner-facing published lesson.
+
+
+## Section 263 — Harsini Infinitive (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Infinitive_Nonfinite_Verbal_Noun_Section_263_v0_1.md`
+- Commit: b777dcb2c0f531389e01c26303d8e03f85c73518
+- Focus: Belelli (2021), §3.13.9–§3.13.9.1, printed p.176, example (354): Past stem + `-(i)n`, with /i/ realized only after consonant-final stems; the Infinitive behaves as a verbal noun, can take nominal suffixes and possessive bound pronouns, function as subject/direct/indirect object, and retain complements.
+- Example (354) `āyl āwird-in za(h)mat=a` ‘Delivering a child is hard work’ is cited secondarily from Fattah (2000:513), not an independently presented Harsini corpus token in this subsection.
+- Belelli tentatively notes Infinitives as main verbs in adverbial purpose clauses (§3.14.2.3); this is not a categorical rule.
+- Evidence limits: Harsini-specific; searchable primary source text checked, but no independent audio review, additional field examples, or cross-dialect comparison. Research draft only, not a learner-facing published lesson.
