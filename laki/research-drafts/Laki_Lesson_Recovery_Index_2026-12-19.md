@@ -5936,3 +5936,20 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Preserve the copula distinction; do not normalize `bü` to `bīa` or remove `=a`. Harsini-specific; audio and native-speaker review pending.
 
 **Commit:** `22e9c71f2b489aac3dec8fcc8e1bdc301fb4a979`. Archival research only; not a learner-facing lesson.
+
+
+## 21. Harsini Perfect/Pluperfect: temporal reference and conditional context (Belelli 2021, §§3.13.8.2, 3.14.2.4, pp. 175–176, 208–210)
+
+**Research section 203:** `Course2_Harsini_Perfect_Pluperfect_Temporal_Context_Section_203_v0_1.md`
+
+- Pluperfect = Past stem + Past clitic copula; it locates an event before a past reference point, often expressed or understood through a Preterite.
+- Example (351) `kat=ün`, gloss `fall.PST=COP.PST.3PL`, ‘they had fallen’ (cited from Fattah 2000:379).
+- Example (352) `gwisn(a)=e bü, howl bü, xwird=ü mird=ü`, includes Past copula forms and is translated as a sequence of events anterior to the past narrative reference point; locator `[laki_conv_1, 31:19–31:21]`.
+- In realizable present/immediate-future conditions, the protasis normally uses Present Subjunctive (examples 454–455).
+- In a future context where the condition is ideally anterior to the main event, the protasis can use a Past form, generally Preterite or Pluperfect, functioning as a Past Subjunctive. Example (457) `agar kas-ī hāt-ø b-öwr-ī ...`: `hāt-ø` is glossed `come.PST-3SG`; do not relabel its morphology as Pluperfect solely because of its conditional function.
+- Example (458) is a complex conditional with multiple Past-based forms, including `kird=ün` (Past stem + Past clitic copula); analyze clauses individually rather than assigning one tense label to the whole sentence.
+- Past counterfactual example (459) has Past Subjunctive in the protasis and Imperfective in the apodosis: ‘If I had known, I would have come.’
+- Key distinction: keep morphology, temporal relation, and conditional function separate. Do not equate every Past form with Pluperfect or conflate realizable anterior conditions with past counterfactuals.
+- Corpus timestamps copied from source, not independently re-timed; audio and native-speaker review pending.
+
+**Commit:** `a093b2b2822d47c5d078e013ccddd83d44206303`. Archival research only; not a learner-facing lesson.
