@@ -6011,3 +6011,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Distinguish simultaneity (Imperfect in 440), habitual simultaneity (Present Indicative in 432/438), and anteriority (Pluperfect in 443).
 - Imperfect generally expresses prolonged, continuous or habitual past events; this does not entail that every Imperfect token is repetitive. The hail example's /ā/ may be an infix, particle or stem material.
 - Corpus locators are copied from Belelli; audio and native-speaker verification remain pending. Research archive only.
+
+
+## Section 208 — Harsini temporal conjunctions: iska (ki) and baʕd (a ya) ki
+- File: laki/research-drafts/Course2_Harsini_Temporal_Conjunctions_Baad_Iska_Examples_435_437_Section_208_v0_1.md
+- Commit: 83f67117a6d18ea21100fbab6e83d6eeb13570d8
+- Focus: examples (435)–(437), immediate succession vs anterior temporal sequence; conjunction meaning kept separate from tense/aspect/mood/copula morphology.
+- Source: Belelli (2021), §3.14.2.3, pp.203–204, DOI 10.20378/irb-51703.
+- Audio listening, independent timestamp alignment and native-speaker validation remain pending. Research archive only; not deployed.
