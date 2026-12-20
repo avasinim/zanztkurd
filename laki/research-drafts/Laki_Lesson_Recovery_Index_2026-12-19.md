@@ -185,3 +185,44 @@ The source also gives ‘to come’ and ‘to have’ paradigms on the same page
 6. This audit validates the forms transcribed above against the searchable source text; it does not certify visual glyph-by-glyph inspection of every PDF table, audio review, or Sorani learner-language review.
 
 **Disposition:** the Perfect/Pluperfect formation contrast and the six-person forms for the three displayed verbs are source-text checked. A full teaching lesson, all five-verb paradigms, exercises, and cross-dialect comparison remain pending.
+
+
+## 11. Completion of the five-verb paradigm transcription — source table audit
+
+The searchable primary source (Belelli 2021, printed pp. 174–176) presents five verbs, not only the three selected for the initial comparison: ‘to sit’ (PST `nīšt-`), ‘to do’ (PST `kird-`), ‘to give’ (PST `dā-` > `yā-`), ‘to come’ (PST `(h)āt-`), and ‘to have’ (PST `dāšt-` > `yāšt-`). The two additional columns below are transcribed directly from the source tables.
+
+### 11.1. Present Perfect — additional source columns
+
+Formation: Past stem + personal endings + 3SG Present clitic copula.
+
+| Person | ‘to come’ | ‘to have’ |
+|---|---|---|
+| 1SG | `hātima` | `dāštima` |
+| 2SG | `hātī(t)a` | `dāštī(t)a` |
+| 3SG | `hātīa` | `dāštīa` |
+| 1PL | `hātīm(in)a` | `dāštīm(in)a` |
+| 2PL | `hātītina` | `dāštītina` |
+| 3PL | `hātina` | `dāština` |
+
+### 11.2. Pluperfect — additional source columns
+
+Formation: Past stem + conjugated Past clitic copula.
+
+| Person | ‘to come’ | ‘to have’ |
+|---|---|---|
+| 1SG | `hātüm` | `dāštüm` |
+| 2SG | `hātüt` | `dāštüt` |
+| 3SG | `hātü(t)` | `dāštü(t)` |
+| 1PL | `hātümin` | `dāštüm(in)` |
+| 2PL | `hātütin` | `dāštütin` |
+| 3PL | `hātün` | `dāštün` |
+
+### 11.3. Editorial controls
+
+- Parentheses in forms such as `hātī(t)a`, `dāštīm(in)a`, `hātü(t)`, and `dāštüm(in)` are retained as printed; they are not optional variants to be silently removed or mechanically expanded.
+- The source gives the Past stems with the alternative present-related forms in parentheses/arrow notation. The paradigms above are not a complete account of all stem alternations.
+- These paradigms document Harsini. They must not be presented as a universal Laki conjugation table.
+- The Perfect and Pluperfect remain separate: Present clitic copula vs Past clitic copula. A distinct constructional overlap is noted by Belelli for the Present Subjunctive of ‘to have’, which is indistinguishable from the Pluperfect; this exception should be taught with its own source context, not generalized to all verbs.
+- This update checks the searchable published table text. It does not claim visual glyph-by-glyph inspection of every scanned table or a completed dialect comparison.
+
+**Disposition:** the five-verb source tables for both constructions are now transcribed in this recovery index. A learner-ready lesson still requires full source page-image review, careful Sorani explanation, exercises, and independent review.
