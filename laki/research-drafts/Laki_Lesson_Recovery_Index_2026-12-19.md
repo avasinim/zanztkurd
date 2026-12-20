@@ -5429,3 +5429,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - This is an editorial protocol, not a learner-facing lesson or a declaration that Course 2 is complete.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Protocol file commit: 4dc6fc9c79dfafe3ebd2726a98cfef9a99bce9bb.
+
+
+## 165. Course 2: comparative morphology evidence matrix — nouns, pronouns, verbs, and clitics (2026-12-20)
+
+**New teacher-preparation matrix:** laki/research-drafts/Course2_Laki_Morphology_Comparative_Matrix_Nouns_Pronouns_Verbs_Clitics_v0_1.md.
+
+- Built a controlled evidence matrix for nominal morphology, pronouns/clitics, and verbal morphology, separating direct Harsini description from comparative reports and pending evidence.
+- Recorded Harsini nominal categories (number, definiteness, grammatical gender, case, Ezafe, compounding) without converting the Harsini description into a Laki-wide paradigm.
+- Kept independent pronouns, dependent pronouns, agreement endings, reflexives, and clitic placement as separate analytical categories.
+- Recorded the Harsini Present/Past stem analysis, mood/aspect distinctions, negation, alignment, complex predicates, and verbal particles with source-specific scope.
+- Flagged high-risk distinctions: suffix vs clitic, agreement vs pronoun, gender vs sex, case vs adposition, stem vs tense, alignment vs word order, Harsini vs Kakavandi, and Laki proper vs Laki-Kermanshahi.
+- Added a required record schema for every paradigm cell: variety/locality, source locator, data type, source form, segmentation, gloss, function, evidence status, and pending review.
+- Source base includes Belelli (2021), Mirdehghan & Moradkhani (2010), Taghipour (2017), Ahmadi et al. (2023), and Rasekh-Mahand (2024); no uninspected paradigm was reconstructed.
+- Direct page-image verification of tables, audio/context review, and cell-by-cell cross-variety comparison remain pending. The matrix is not learner-facing and does not certify either course as complete.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Matrix file commit: 7c53ce3bf6f5c8708defa6cd335cb75f0f4496dd.
