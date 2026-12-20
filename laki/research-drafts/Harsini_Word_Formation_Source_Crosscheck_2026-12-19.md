@@ -102,13 +102,13 @@ A searchable copy of the monograph exposes substantial continuous text from pp. 
 
 ### 8.2. V4.11 changes required before approval
 
-1. **Move `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, and `kwiřarzā` out of the dependent-compound inventory.** In the source passage they are presented in the reduplication section, under vowel/consonant alteration patterns and relationship terms. The source also identifies the old oblique `-r` on some first elements. They should not be taught as ordinary head–modifier compounds.
+1. **Withdrawn — do not apply this preliminary recommendation.** The direct full-text check recorded in §9 establishes that `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, and `kwiřarzā` belong under §4.3.2 dependent determinative compounds (printed p. 224), not §4.2 reduplication. Their `zā-` element is the Past stem ‘to give birth’; `-r` is an old oblique marker on some first elements. The lesson retains them in the dependent-compound subsection.
 2. **Retain `yaka yak` in §4.2 and cross-reference §3.9.1.** The searchable source text explicitly includes `yaka yak` in the §4.2 list of repeated forms conjoined by clitic `=a` with distributive meaning, and it also discusses the form in §3.9.1 as an adverb meaning “one by one”. These are two compatible descriptions, not grounds for removing the example from the Chapter 4 taxonomy. The earlier recommendation to remove it was incorrect and is superseded by this correction.
 3. **Correct the explanation of `qwitqwitkara`.** The source's Chapter 4 gloss is “cackling thing, Cackle-cackle”; the text uses it as a vocative/name in Text 6. The candidate's claim that it is simply a proper name/nickname is too narrow if presented as the sole lexical meaning. Preserve both the source's formation/gloss and its narrative use.
 4. **Correct the `hāɫuzā` gloss.** The source gloss is “cousin (maternal uncle's son or daughter)”; do not generalize it as a broad cousin term without the kinship qualifier. The source notes that `mamu` is the usual Harsini word for paternal uncle, while `āmu` is a borrowed form.
 5. **Keep `qwitqwit` and `qwitöqāt` distinct.** The former is the onomatopoeic base “cluck-a-luck”; the latter is the attested reduplicated adverb “cackling.” Do not conflate the two forms or gloss them interchangeably.
 6. **Keep `=ö` and `-a-` analyses distinct.** The source says the repeated terms can be linked by a linking vowel (usually `-a-`) or a conjunction `=ö`. The candidate should not call both a single generic “linking morpheme.”
-7. **Re-check all examples in the V4.11 dependent-compound list.** The source's visible text explicitly separates kinship reduplication from dependent compounds; each item needs to be restored to the exact §4.3 subsection and printed page before learner use.
+7. **Superseded by the completed §9 correction.** The seven kinship forms have been restored to §4.3.2 and recorded in the 47-row companion register. This confirms their source classification; it does not replace the remaining visual page-image, audio, and editorial checks required before learner release.
 
 ### 8.3. Source text versus candidate glosses
 
