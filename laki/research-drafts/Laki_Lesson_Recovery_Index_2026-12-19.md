@@ -4844,3 +4844,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Source-page image review, audio/transcript alignment and speaker validation remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `c26ecf81247b281791f748dd8373a8197f5e7171`.
+
+
+## 125. Course 2: Harsini fitān(ī) — ‘such-and-such, so-and-so, certain’ (177)–(179) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Fitan_Fitani_Indefinite_Pronoun_Adjective_177_179_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.6, printed pp.111–112, examples (177)–(179), preserving the four-field format where the source extract is complete.
+- Recorded the source's distributional contrast: `fitān` functions both pronominally and adjectivally, while `fitānī` is described as invariably pronominal.
+- Example (177), `šām-ī čāy fitān-ī`, is preserved with the source gloss and translation ‘a dinner, a tea, something’ [6:69].
+- Example (178), `ya fitān=a?`, is preserved as ‘Is this such-and-such?’ [1:92]; the final `=a` is COP.PRS.3SG in this token.
+- Example (179) is recorded only to the extent visible in the searchable source extract (`ye dīv-ī ka hā-ø fitān`); the extract is incomplete, so no missing clause, translation, or interpretation is reconstructed.
+- Harsini-specific evidence only. Full page-image check of (179), audio/transcript alignment, speaker validation, and comparison with other Laki varieties remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `5474deb5f7455c20e62248d30e6efd924b4572c1`.
