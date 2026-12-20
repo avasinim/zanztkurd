@@ -5836,3 +5836,20 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Searchable primary text checked; page-image review, audio listening/alignment, and native-speaker validation remain pending.
 
 **Commit:** `f567c936db69da0fadd53bcd69c4bf0edbf5e056`. This remains an archival research draft, not an approved learner-facing lesson.
+
+
+## 14. Harsini change-of-state particle =ā — primary-source audit (Belelli 2021, §3.13.11.2, p. 187)
+
+**Research section 196:** `Course2_Harsini_Bin_ChangeOfState_Particle_Aa_Examples_376_377_Section_196_v0_1.md`
+
+- Belelli reports that in tenses/moods where ‘being’ and ‘becoming’ are not morphologically distinguished (e.g. Present Subjunctive and Preterite), optional `=ā` can emphasize event development or change of state.
+- Contrast cited second-hand from Fattah (2000:525, 529): `garm bī` ‘it was/has been hot’ vs. `garmā bī` ‘it became hot’.
+- Four-field audits of (376) `kasīf=ā bī=ö čirkin bī=a` and (377) `ambār=e=a ma-k-e tā girān=ā bu`.
+- Keeps `=ā` PART distinct from `=a` enclitics and the clitic copula; preserves Belelli's ‘so that/until’ ambiguity for `tā`.
+- Harsini-specific; no obligatory rule inferred. Fattah pages not directly inspected; page-image/audio/native-speaker checks remain pending.
+
+**Commit:** `b75d5f5da640c2ba18fdbf8e046dbd08721afb85`.
+
+### Correction to Section 195 source locator
+
+The hā- locative–existential paradigm and examples (378)–(380) belong to **§3.13.11.3 “Other expressions of existence”**, printed pp. 187–188, not §3.13.11.2. The Section 195 draft was corrected accordingly in commit `a07125f08c711e0d80e2edf460be6b5b3fc1cfa4`. The table of contents places §3.13.11.2 on ‘to be, become’ beginning p. 181, and §3.13.11.3 on other expressions of existence at p. 187.
