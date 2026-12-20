@@ -1963,3 +1963,102 @@ Complement clauses can function as subject or object. They may be introduced by 
 The source audit for relative clauses is complete for §3.14.2.2, pp.199–202, with the nominal relative marker cross-checked against §3.1.6.1. Before learner publication, the examples and prosodic distinctions still require audio-level review and comparison with other Laki varieties. This section is a research audit, not an approved learner lesson.
 
 **Next source unit:** §3.14.2.3, Adverbial clauses, beginning on p.202.
+
+
+## 35. Harsini adverbial clauses — source audit
+
+**Primary source:** Sara Belelli (2021), §3.14.2.3, pp.202–208, examples (432)–(453).
+
+### 35.1. Functional range
+
+Belelli identifies six semantic functions for Harsini adverbial clauses: temporal, purposive, consequential, causal, concessive, and comparative. The clauses may be introduced by a simple conjunction, a complex conjunctional phrase (often a nominal element plus `ki`), or parataxis. The categories below reflect attested Harsini evidence; they should not be treated as a complete typology for every Laki variety.
+
+### 35.2. Temporal clauses
+
+- A temporal clause may use `ki` after a nominal constituent, adverb, or adverbial phrase; the construction can express concomitance (‘when/while’).
+- `tā` introduces temporal clauses meaning ‘until’, ‘as long as’, or ‘while’. In a more abstract use it can mean ‘as much as/as far as’.
+- Other temporal conjunctional phrases include `iska (ki)` ‘as soon as’, `baʕd (a ya) ki` ‘after’, `vaxtī (ki)` ‘when’, and `zamānī (ki)` ‘when’.
+- Temporal nouns may combine with prepositions, e.g. `až vaxtī (ki)` ‘from the time that’, `tā vaxtī (ki)`, `tā zamānī (ki)`, and `tā möwqey (ki)` ‘until the time/moment that’.
+- Temporal clauses may also be paratactic. When the temporal event is understood as preceding the main event, the source attests a Pluperfect; the Subjunctive may be used where eventuality or uncertainty is emphasized.
+
+**Four-part example analysis — concomitant time (432):**
+1. **Source form:** `šöw ki ma-xaf-e xāw=a mö-ün-ī`.
+2. **Morphological segmentation:** `šöw` (night) + `ki` (COMPL) + `ma-xaf-e` (IND-sleep.PRS-3SG) + `xāw=a` (dream=IND) + `mö-ün-ī` (IND-see.PRS-3SG).
+3. **Word-by-word meaning:** night + when + he sleeps + dream + he sees.
+4. **Linguistic analysis:** the complementizer follows the temporal noun and introduces a clause expressing concomitant time. Source translation: ‘When he sleeps at night, he dreams’ [5:40].
+
+**Four-part example analysis — ‘until’ (433):**
+1. **Source form:** `tā ī haštād řuž=a tamām ni-ma-ke-ym ʕarusī`.
+2. **Morphological segmentation:** `tā` (until) + `ī haštād řuž=a` (PROX eighty day=DEM) + `tamām` (finished) + `ni-ma-ke-ym` (NEG-IND-do.PRS-1PL) + `ʕarusī` (marriage).
+3. **Word-by-word meaning:** until + these eighty days + finished + we do not + marriage.
+4. **Linguistic analysis:** `tā` introduces a temporal boundary; the main clause states that marriage will not be performed before that period is over. Source translation: ‘Until these eighty days are over, we won’t get married’ [2:54]. The negative wording in the source is retained; it is not a general rule about temporal clauses.
+
+**Four-part example analysis — immediate succession (435):**
+1. **Source form:** `iska gi pyā=m kird-ī=a sar āyl-il-a biřī=a`.
+2. **Morphological segmentation:** `iska` (as.soon.as) + `gi` (COMPL) + `pyā=m` (find=BP.1SG) + `kird-ī=a` (do.PST-NA=COP.PRS.3SG) + `sar` (head) + `āyl-il-a` (child-PL-DEF) + `biřī=a` (cut.PST=COP.PRS.3SG).
+3. **Word-by-word meaning:** as soon as + that + (he) found me + on the spot + the children + slaughtered.
+4. **Linguistic analysis:** `iska gi` forms a temporal conjunction meaning ‘as soon as’, marking immediate succession between finding the speaker and the subsequent action. Source translation: ‘As soon as he found me, he slaughtered the kids’ [1:134].
+
+### 35.3. Purpose clauses
+
+- Purpose clauses may be introduced by `ki` or `tā`; `tā` is not usually followed by the complementizer.
+- The finite verb of the purpose clause is Subjunctive in the examples described by Belelli.
+- Some purpose-like constructions instead use an Infinitive. Belelli cautiously describes these as ‘seem’ to involve an Infinitive, rather than asserting that all purpose clauses have this form.
+
+**Four-part example analysis — purpose with `ki` (444):**
+1. **Source form:** `šöso kwiř pādišā m-āy ki čirāwā āw d-e`.
+2. **Morphological segmentation:** `šöso` (morning) + `kwiř pādišā` (son king) + `m-āy` (IND-come.PRS-3SG) + `ki` (COMPL) + `čirāwā` (horse) + `āw d-e` (water give.PRS-3SG).
+3. **Word-by-word meaning:** next morning + the king’s son + comes + in order that + the horse + water he gives.
+4. **Linguistic analysis:** the dependent clause expresses the purpose of the king’s son coming. The verb `d-e` is Subjunctive, as required in the source's account of finite purpose clauses. Source translation: ‘The next morning, the king’s son comes to give water to the horse’ [1:41].
+
+**Four-part example analysis — purpose with `tā` (445):**
+1. **Source form:** `āyl-al-a b-īl-ø=a jā tā bi-č-īm bi-gīrd-īmin`.
+2. **Morphological segmentation:** `āyl-al-a` (child-PL-DEF) + `b-īl-ø=a` (SBJV-leave.PRS-IMP.2SG=DRCT) + `jā` (place) + `tā` (so.that) + `bi-č-īm` (SBJV-go.PRS-1PL) + `bi-gīrd-īmin` (SBJV-turn.PRS-1PL).
+3. **Word-by-word meaning:** the children + leave + here + so that + we go + we walk around.
+4. **Linguistic analysis:** `tā` introduces a purpose clause with two coordinated Subjunctive verbs. Source translation: ‘Leave the children here so that we may go and have a walk’ [4:120].
+
+### 35.4. Consequence clauses
+
+- Consequence clauses may be introduced by `ki`, by a complex phrase such as `va jürī (ki)` ‘in such a way that’, or by parataxis.
+- The Subjunctive is used when the consequence is presented with a shade of eventuality.
+
+**Four-part example analysis — consequence (449):**
+1. **Source form:** `ī šü=a aqira kwišt-e=as-a=m […] ni-m-ā-m`.
+2. **Morphological segmentation:** `ī šü=a` (PROX husband=DEM) + `aqira` (so.much) + `kwišt-e=as-a=m` (beat.PST-NA=COP.PRS.3SG-NA=BP.1PL) + `ni-m-ā-m` (NEG-IND-come.PRS-1SG).
+3. **Word-by-word meaning:** this husband + so much + has beaten me + I do not come.
+4. **Linguistic analysis:** the consequence is juxtaposed to the preceding clause rather than introduced by an overt conjunction in the excerpt. The source translation is ‘This husband of mine has beaten me so much that I won’t come back’ [6:85–86]. The ellipsis in the source example is retained; the omitted material should not be reconstructed.
+
+### 35.5. Causal clauses
+
+- A causal clause may be introduced by `ki` or its variants.
+- More frequently, Belelli reports conjunctions and conjunctional phrases such as `čü(n) (ki)` ‘since/because’, `ařā (ya ki)` ‘for/because’, and `bi xātir (ya ki)` ‘for/because’.
+- The complementizer may be present or omitted depending on the expression and attested construction.
+
+**Four-part example analysis — cause with `čün gi` (451):**
+1. **Source form:** `čün gi šü kird-ī=a bi-č-im a šü=y=a bi-kwiš-im`.
+2. **Morphological segmentation:** `čün` (because) + `gi` (COMPL) + `šü` (husband) + `kird-ī=a` (do.PST-NA=COP.PRS.3SG) + `bi-č-im` (SBJV-go.PRS-1SG) + `a šü=y=a` (DIST husband=BP.3SG=DEM) + `bi-kwiš-im` (SBJV-kill.PRS-1SG).
+3. **Word-by-word meaning:** because + that + (she) married + I will go + her husband + I will kill.
+4. **Linguistic analysis:** `čün gi` introduces a causal clause; the following main clause gives the consequence or response motivated by that cause. The Subjunctive in the main clause is preserved as transcribed; the example should not be generalized as a universal mood rule. Source translation: ‘Since she got married, I shall go and kill this husband of hers’ [laki_conv_1, 15:25–15:28].
+
+### 35.6. Concessive and comparative clauses
+
+- The few concessive clauses attested in the Harsini material use the indefinite relative expression `har čī` ‘whatever/however much’. The complementizer may in principle follow it, but is absent in all examples reported by Belelli.
+- The dependent clause uses the Subjunctive when its event is presented as eventual.
+- No adverbial clauses of comparison are attested in the available Harsini material. This is a statement about the limits of the documented corpus, not proof that Harsini cannot express comparison.
+
+**Four-part example analysis — concession (453):**
+1. **Source form:** `pādišā har_čī ma-gīrd-ī va gīr ni-m-āy`.
+2. **Morphological segmentation:** `pādišā` (king) + `har_čī` (whatever/however.much) + `ma-gīrd-ī` (IND-turn.PRS-3SG) + `va gīr` (to grab) + `ni-m-āy` (NEG-IND-come.PRS-3SG).
+3. **Word-by-word meaning:** the king + however much + searches + to catch + it does not come.
+4. **Linguistic analysis:** `har čī` introduces the concessive dependent clause without an overt complementizer. The main clause states that the searched-for entity remains unfound despite the king's efforts. Source translation: ‘However much the king might search, (the camel) wouldn’t be found’ [6:136].
+
+### 35.7. Publication limits and disposition
+
+1. Preserve the distinctions between temporal, purposive, consequential, causal, and concessive relations; do not treat every `ki` as having one fixed translation.
+2. Keep simple conjunctions, complex conjunctional phrases, and parataxis distinct.
+3. Do not claim that every purpose clause is finite: the source also records Infinitive constructions, with appropriately cautious wording.
+4. Do not claim that comparison is impossible in Harsini; only state that comparative adverbial clauses are unattested in the available material.
+5. The glosses above are analytical aids; the source transcription and its uncertainty markers take precedence. Audio verification is still needed, particularly for reduced forms and clause boundaries.
+6. This is an audit of Harsini data documented by Belelli, not a standardized description of all Laki varieties.
+
+**Disposition:** §3.14.2.3, pp.202–208, has been organized by semantic function and checked against examples (432)–(453). This research section is not an approved learner lesson. The next source unit is §3.14.2.4, Conditional clauses, p.208.
