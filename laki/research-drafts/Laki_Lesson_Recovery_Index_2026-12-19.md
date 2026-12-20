@@ -2562,3 +2562,30 @@ Controls:
 The searchable full text of §4.3.2, including printed pp.222–225, confirms the definitions and the listed forms in Sections 41.1–41.5. The section has passed text-level verification; page-image review remains necessary for exact diacritics, spacing, and typography. Many listed compounds are lexical entries rather than tokens in the seven-text corpus, so audio attestation must not be implied.
 
 The descriptive subtype is summarized in Section 40; its broad classification is supported by the book's searchable text, while individual spellings still require page-image review. The next quality-control task is a side-by-side audit of Sections 40–41 against printed pp.222–226, followed by editorial review. No official learner-lesson number is assigned while the course numbering conflict remains unresolved.
+
+
+## 10. Course 1 pilot lessons 1–9: evidence status update (2026-12-20)
+
+The current research record identifies nine teacher-facing Harsini pilot lesson drafts. This is a bounded pilot subset, not recovery of the complete Course 1 sequence and not learner-publication approval.
+
+| Pilot lesson | Topic | Source locator recorded | Text / page-image audit status |
+|---|---|---|---|
+| 1 | Phoneme and selected vowel contrasts | Belelli (2021), §2.2, p. 58 | Book text checked; page image checked |
+| 2 | Harsini vowel inventory | Belelli (2021), §2.2, pp. 54–58 | Book text checked; page image checked |
+| 3 | Consonant inventory | Belelli (2021), §§2.1–2.1.3, pp. 39–50 | Book text checked; page image checked |
+| 4 | Syllable structure | Belelli (2021), §2.4, pp. 60–62 | Book text checked; page image checked |
+| 5 | Short /i/ deletion | Belelli (2021), §2.5.3, p. 68 | Book text checked; page image checked |
+| 6 | Vowel coarticulation / coalescence | Belelli (2021), §2.5.1, pp. 63–66 | Book text checked; page image checked |
+| 7 | /n/ insertion and retention | Belelli (2021), §2.5.2, pp. 67–68; §3.3.1, p. 94 | Book text checked; page image checked |
+| 8 | Stress | Belelli (2021), §2.6, pp. 69–70 | Book text checked; page-image review partial because accent glyphs are low-resolution |
+| 9 | /t/ in the imperative | Belelli (2021), §2.5.2, pp. 67–68 | Book text checked; page image checked |
+
+### Release limitations for this pilot subset
+
+- Corpus/audio and speaker-level listening review remains pending for all nine lessons. No claim of audio verification is made.
+- Lesson 8 requires a clearer page image or independent source check for accent/glyph details.
+- The evidence is Harsini-specific. It must not be presented as a universal Laki inventory or rule; compare Kuhdasht, Kakavandi, Delfan, Holeylan, and other varieties only where independently sourced.
+- The nine drafts remain teacher-facing research/pilot material. They have not yet passed conversion into Laki-language learner prose, assessment alignment, final orthographic review, or course-wide editorial approval.
+- Lessons 10–34 are not certified by this table. Lessons 26–34 remain unrecovered in the current archival snapshot.
+
+This update records the bounded audit status only; it does not create learner lessons, modify `lessons/index.json`, or authorize publication.
