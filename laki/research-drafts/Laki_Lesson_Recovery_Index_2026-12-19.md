@@ -6324,3 +6324,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: 505f963f4359d65c4456865be93a285528b330c3
 - Focus: §3.2.1, printed p.92; productive-base forms `xutir/xāstir`, `xutirīn/xāstirīn`, `zīyādtir/firatir`; inherited comparative bases `beh` and `bīš` in `be(h)tir/be(h)tirīn` and `bīštir`.
 - Caveat: `beh` and `bīš` do not occur independently in contemporary language according to Belelli; no superlative counterpart for `zīyād/fira` or `bīš` is listed here.
+
+
+## Section 240 — Integrated synthesis of Harsini degrees of comparison (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Degrees_of_Comparison_Integrated_Synthesis_Section_240_v0_1.md`
+- Commit: 3193fe56cea1a88a18637e5a1f5a53d39575c6cf
+- Focus: Belelli (2021), §3.2.1, printed pp.91–93, examples (84)–(88): comparative -tir/-tirik; equality with jür (possibly čü); superlative -tirīn; absolute intensification with fira/xeylī; reduplication; inherited comparative bases.
+- Evidence caveats: superlative corpus examples are scarce; only be(h)tarīn řī is identified as corpus occurrence. Example (84) has audio time reference 1:54–2:08, but audio has not been independently listened to.
