@@ -3677,3 +3677,40 @@ The section begins on p. 96. The teaching scaffold deliberately does not reconst
 - Resolve the historical Course 2 lesson-number conflict before assigning a final number.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 70. Course 2 reflexive and reciprocal forms: Harsini `wiž` and reciprocal `yak` (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Reflexive_and_Reciprocal_Forms_Teacher_Preparation_v0_1.md`.
+
+### 70.1. Reflexive marker `wiž` (Belelli 2021, §3.3.3, pp. 100–102)
+
+Table 9 gives:
+- 1SG `wiž=im`, 1PL `wiž=mān`;
+- 2SG `wiž=it`, 2PL `wiž=tān`;
+- 3SG `wiž(=ī)`, 3PL `wiž=yān`.
+
+The 3SG bound marker is optional. Reflexives normally corefer with the syntactic subject and can function as direct objects, adpositional complements and possessors in annexation constructions.
+
+### 70.2. Exceptions and discourse use
+
+- The source records emphatic reflexives functioning as subjects themselves (examples 124–125).
+- It also notes an extension to coreference with a discourse topic rather than strictly with the grammatical subject (examples 126–127).
+- In two attested linking cases, compound marker `=a` occurs; whether Ezāfe `=i` is acceptable in such contexts requires a larger dataset.
+
+### 70.3. Reciprocal forms (Belelli 2021, pp. 102–103)
+
+- Fattah (2000:292) reports invariant `yaktir(ik)ī` ‘one another’, but Belelli says this reciprocal use is not attested in the Harsini material. The only corpus occurrence `yaktirī` [7:54] appears to mean ‘another one’, not ‘each other’.
+- A reciprocal use of numeral `yak` ‘one’ meaning ‘one another/each other’ is attested in the DoBeS recordings and Harsin textual corpus, examples (128)–(129).
+- Example (128) is from `laki_conv_1`, 14:57–15:01; full transcript/audio context should be reviewed before classroom use.
+
+### 70.4. Publication safeguards
+
+- Keep reflexive `wiž` distinct from reciprocal `yak`.
+- Distinguish source-reported `yaktir(ik)ī` from corpus-attested reciprocal use.
+- Preserve clitic boundaries, Table 9 forms, example numbers and text/audio locators.
+- Do not generalize Harsini patterns to all Laki varieties.
+- Verify printed pp. 100–103, corpus audio and speaker/editor interpretations before learner publication.
+- Resolve the historical Course 2 lesson-number conflict before assigning a final number.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
