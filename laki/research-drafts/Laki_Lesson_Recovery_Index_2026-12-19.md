@@ -2453,3 +2453,109 @@ Important controls:
 ### 40.5. Next verification step
 
 Reopen the complete scan of pp.222–226 to finish the dependent determinative-compound analysis and verify all diacritics, spacing, and morphological boundaries. Only after that should the compounding material be turned into learner exercises. No official lesson number is assigned because the course numbering conflict remains unresolved.
+
+
+## 41. Harsini dependent determinative compounds: full source-text audit (§4.3.2, pp.222–225)
+
+**Primary source:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §4.3.2, printed pp.222–225. This section records the dependent determinative subtype separately from the descriptive subtype already inventoried in Section 40. The book describes Harsini, so the forms below are not automatically representative of every Laki variety.
+
+### 41.1. Definition and structural properties
+
+Dependent determinative compounds express a case relation, usually genitival, between:
+- a **qualified semantic head**: noun, adjective, or verbal stem;
+- a **qualifier**: noun, adjective, or adverb.
+
+The group contains many kinship and anatomical terms. The qualifier may precede or follow the qualified element. The two members are hardly ever joined by a vocalic linker such as compounding morpheme `-a-` or linking vowel `-ā-`. The resulting complex lexemes may take further derivational affixes.
+
+### 41.2. Noun (or noun-adverb) + noun
+
+**A. Qualifier + qualified**
+
+| Components | Compound | Source meaning |
+|---|---|---|
+| `šü` ‘husband’ + `birā` ‘brother’ | `šübirā` | ‘brother-in-law (husband’s brother)’ |
+| `birā` ‘brother’ + `žin` ‘wife’ | `birāžin` | ‘sister-in-law (brother’s wife)’ |
+| `bowa` ‘father’ + `žin` ‘wife’ | `bowažin` | ‘stepmother (father’s wife)’ |
+| `hāɫu` ‘maternal uncle’ + `žin` ‘wife’ | `hāɫužin` | ‘aunt (maternal uncle’s wife)’ |
+| `mamu` ‘paternal uncle’ + `žin` ‘wife’ | `mamužin` | ‘aunt (paternal uncle’s wife)’ |
+
+A subgroup has `gā(h)` ‘place’ or `xāna` ‘house’ as its head. These are sometimes analyzed as nominal derivation, with the second element functioning like a suffix:
+- `tafrī(h)` ‘amusement, leisure’ + `gā(h)` ‘place’ → `tafrīgā(h)` ‘place of leisure’.
+- `mirda` ‘dead’ + `šur-` (Present stem ‘wash’) + `xāna` ‘house’ → `mirdašurxāna` ‘mortuary, morgue (where dead bodies are washed before the funeral)’.
+
+**B. Qualified + qualifier**
+
+| Components | Compound / phrase-form | Source meaning |
+|---|---|---|
+| `kwiř` ‘son’ + `pādišā` ‘king’ | `kwiř pādišā` | ‘prince, king’s son’ |
+| `kaf` ‘flat surface’ + `köwš` ‘shoe’ | `kaf köwš` | ‘sole (of shoe)’ |
+| `kaf` ‘flat surface’ + `das` ‘hand’ | `kaf das` | ‘palm’ |
+| `mič` ‘wrist’ + `das` ‘hand’ | `mič das` | ‘wrist’ |
+| `kwinā` ‘hole’ + `pit` ‘nose’ | `kwinā pit` | ‘nostril’ |
+| `ban` ‘band, joint’ + `kilik` ‘finger’ | `ban kilik` | ‘knuckle’ |
+| `pišt` ‘back’ + `čam` ‘eye’ | `pišt čam` | ‘eyelid’ |
+| `žīr` ‘under’ + `baqaɫ` ‘space located between or under the arms’ | `žīr baqaɫ` | ‘armpit’ |
+| `sar` ‘head, origin’ + `čupī` ‘traditional Kurdish dance’ | `sarčupī` | ‘person who leads a row of dancers’ |
+| `sar` ‘head, origin’ + `āw/āv` ‘water’ | `sarā` | ‘spring(head)’ |
+
+A further subgroup has `sā` or its less integrated variant `sāhib` ‘owner’ as its head:
+- `māɫ` ‘house’ → `sā māɫ` ‘owner of the house, master of the house’.
+- `ʕazā` ‘mourning’ → `sāhib ʕazā` ‘relative of the deceased in charge of organizing the funeral’.
+
+### 41.3. Noun, adjective, or adverb + verbal element
+
+The verbal element may be a Present or Past stem, an agent noun, or an action noun:
+- `šīr` ‘milk’ + `-xwar` (agent noun from ‘eat’) → `šīrxwar` ‘newborn, nursling’.
+- `fāta` ‘opening chapter (Ar. sūra) of the Quran’ + `-kar` (agent noun from ‘do’) → `fātakar` ‘person who celebrates a funeral’.
+- `xana` ‘henna’ + `-banān` (action noun from ‘block, tie, apply’) → `xanabanān` ‘henna-ing ceremony’.
+- `ziɫa` ‘gallbladder’ + `tirik-` (Present stem ‘explode, break’) → `ziɫatirik` ‘fear, dread, terror’ (source literal gloss: ‘explosion of the gallbladder’).
+
+The source notes a Persian-like variant `hanābandān` in DoBeS Archive material; retain that attribution rather than treating it as the primary Harsini form.
+
+### 41.4. Kinship compounds with the Past stem `zā-` ‘give birth’
+
+The source identifies a subgroup of compound kinship terms with Past stem `zā-` as the second element. Some forms have `-r`, described as an old oblique marker attached to relationship terms, suffixed to the first element:
+
+| Base / relationship term | Compound | Source meaning |
+|---|---|---|
+| `hāɫu` ‘maternal uncle’ | `hāɫuzā` | ‘cousin (maternal uncle’s son or daughter)’ |
+| `āmu` (borrowed form for ‘paternal uncle’; cf. Persian `camu`) | `āmuzā` | ‘cousin (paternal uncle’s son or daughter)’ |
+| `mīmī` ‘(paternal or maternal) aunt’ | `mīmzā` | ‘cousin (aunt’s son or daughter)’ |
+| `pīš` ‘before’ | `pīšazā` | ‘son or daughter a man has from a previous marriage’ |
+| `birā` ‘brother’ | `birārzā` | ‘nephew (brother’s son), niece (brother’s daughter)’ |
+| `dit` ‘daughter’ | `ditarzā` | ‘grandchild (daughter’s son or daughter)’ |
+| `kwiř` ‘son’ | `kwiřarzā` | ‘grandchild (son’s son or daughter)’ |
+
+The borrowed form `nöwzā(d)` ‘newborn’ is also mentioned. The source compares the `-r` element with a “Kinship-r” morpheme discussed for Dimli/Zazaki and Gorani; this is a comparative observation, not proof of identical synchronic function across those languages.
+
+### 41.5. Further derivational suffixes on compound forms
+
+Some compounds containing agent nouns can take suffix `-a`, yielding concrete nouns:
+- `qwitqwit` ‘cackle, cluck’ + `-kar` (agent noun from ‘do’) + `-a` → `qwitqwitkara` ‘cackling thing, Cackle-cackle’.
+- `māɫ` ‘house’ + `hāɫu` ‘uncle’ + `nīšān` ‘show, display’ + `-dar` (agent noun from ‘give’) + `-a` → `(māɫ)hāɫunīšāndara` ‘ladybird’ (source literal gloss: ‘the one who shows the uncle(’s house)’).
+
+Some complex forms containing verbal-origin elements are further modified by derivational suffix `-ī`:
+- `das` ‘hand’ + `-gīrān` ‘taking’ + `-ī` → `dasgīrānī` ‘engagement’.
+- `nām` ‘name’ + `zad-` (Persian Present stem ‘hit, strike’) + `-ī` → `nāmzadī` ‘engagement’.
+
+### 41.6. Four-part analysis and editorial safeguards
+
+For each item selected for teaching, preserve four distinct fields:
+1. **Source form:** exact source spelling, spacing, parentheses, and transcription.
+2. **Morphological segmentation:** mark lexical bases and derivational elements only where supported; do not force a hyphen into compounds merely to make the analysis look transparent.
+3. **Word-by-word meaning:** gloss each component, then give the lexicalized compound meaning and any source-provided literal gloss.
+4. **Linguistic analysis:** identify qualified head and qualifier, their order, the case/genitival relation, and any verbal or derivational morphology.
+
+Controls:
+- Do not collapse spaced source forms such as `kwiř pādišā`, `kaf köwš`, `sā māɫ`, and `sāhib ʕazā` into an invented single orthographic word.
+- Preserve the source distinction between compound formation and derivational analyses of `gā(h)`/`xāna`.
+- Preserve the historical/comparative qualification on `-r`; do not present it as a productive suffix without further evidence.
+- Keep the DoBeS variant `hanābandān` distinct from the main example `xanabanān`.
+- The source itself treats `nāmzadī` as containing a Persian verbal stem; do not relabel it as inherited Harsini morphology.
+- All forms here remain Harsini evidence; comparison with other Laki varieties is required before wider generalization.
+
+### 41.7. Evidence status and remaining checks
+
+The searchable text of Belelli (2021), printed pp.222–225, provides the full dependent subtype and its listed examples. This completes the text-level inventory that was missing from Section 40. It does **not** substitute for visual page-image checking of diacritics, nor for listening to corpus audio where a form occurs in recorded speech. Many listed compounds are lexical entries rather than tokens in the seven-text corpus, so audio attestation must not be implied.
+
+The descriptive subtype is summarized in Section 40 and is grounded in the same source pages (printed pp.225–226). The next quality-control task is a side-by-side audit of Sections 40–41 against the page images, followed by editorial review; no official learner-lesson number is assigned while the course numbering conflict remains unresolved.
