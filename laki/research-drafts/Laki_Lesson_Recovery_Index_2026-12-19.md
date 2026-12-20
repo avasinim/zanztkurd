@@ -5530,3 +5530,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Audited (180) yāru ‘fellow, such-and-such person’.
 - Verified searchable primary PDF text, pp.111–113. Page-image/audio and cross-variety checks pending; (179) requires page-layout inspection. Research draft only; no learner catalog, lessons/index.json, production data, or deployment changed.
 - Audit file commit: 6ed620c817fc6c0cef8de590c92be3404c68083f.
+
+
+## 172. Course 2: Harsini indefinites (§3.6), examples (181)–(190), Belelli (2021), pp.113–115 (2026-12-20)
+
+**New four-field audit:** laki/research-drafts/Course2_Harsini_Indefinites_Section_3_6_Examples_181_190_Four_Field_Audit_v0_1.md.
+
+- Audited (181) ye čī ‘something’, preserving distinct IND and DRCT glosses in the same example.
+- Audited (182)–(184) hin/hin-ī: indefinite ‘thingy/something’ and possessive ‘that/those of’; retained the source's BP.3PL gloss in (182) despite the English ‘us’ translation.
+- Audited (185) har + nominal, preserving the source's qualified tendency: INDF suffix tends toward ‘whatever/whichever’, absence tends toward ‘each/every’.
+- Audited (186)–(188) har čī/har če as free-choice/indefinite-relative and coordinated alternative forms.
+- Audited (189)–(190) human har ke/har kī; retained source orthographic spacing in (189).
+- Verified searchable primary text, pp.113–115; page-image/audio, example (187) context, and cross-variety checks pending. Research draft only; no learner catalog, lessons/index.json, production data, or deployment changed.
+- Audit file commit: 4fe7ba904abf0284a32c9845848d40a1f71ffe06.
