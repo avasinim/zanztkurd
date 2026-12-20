@@ -4312,3 +4312,18 @@ Belelli's list combines corpus-attested forms with direct elicitation and DoBeS 
 - Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide pedagogical wording, assessment and final editorial approval remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Teacher-preparation file commit: `448946c10f11ed7c7e6fc94fa30b541b55862321`.
+
+
+## 90. Course 2: Harsini Present Clitic Copula (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Clitic_Copula_Teacher_Preparation_v0_1.md`.
+
+- Prepared Belelli (2021), §3.13.11.1, pp.179–180, with cross-reference to the Perfect construction in §3.13.8.1.
+- Recorded the six-person Present clitic copula paradigm and the source's conditioned variants after /a/ and /ā/ versus other vowels.
+- Preserved the attested 3SG form =sa after /a/, distinguishing it from Fattah's reported =ya; the possibility of =ya after /ā/ remains inconclusive.
+- Preserved the source's caution that initial-/a/ variants in 1SG and 3PL are attested but their conditioning has not been investigated in detail.
+- Added four-part analyses of examples (356) and (357), distinguishing the copula from the bound pronoun and from other enclitics.
+- Recorded examples (358)–(359) as attested variants without inventing a phonological account.
+- Harsini-specific teacher preparation only. Printed-page image review, corpus audio/speaker validation, Laki-wide pedagogical wording, assessment and final editorial approval remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Teacher-preparation file commit: `d48747b58503ed1c8d1c5578f13b9c0164b382a1`.
