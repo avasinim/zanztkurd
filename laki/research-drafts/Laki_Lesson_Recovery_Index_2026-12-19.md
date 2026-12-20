@@ -5517,3 +5517,16 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Audited preposition + interrogative constructions (163)–(170): ařā ku/kura, vere ku/kura, va ku, va kī, ařā ča, va pey če. Fattah-cited examples (165) and (168) remain separately attributed.
 - Verified against searchable primary PDF text, pp.107–111; image/audio and cross-variety checks remain pending. Research audit only, not learner-facing; no learner catalog, lessons/index.json, production data, or deployment changed.
 - Audit file commit: 45927c1e0c629e8e8392c0db0ddfb68e0735dd0f.
+
+
+## 171. Course 2: opening Harsini indefinite inventory (§3.6), examples (171)–(180), Belelli (2021), pp.111–113 (2026-12-20)
+
+**New four-field audit:** laki/research-drafts/Course2_Harsini_Indefinites_Section_3_6_Examples_171_180_Four_Field_Audit_v0_1.md.
+
+- Recorded the section-level description: simple/complex indefinite pronouns and adjectives; some also function adverbially or as relative pronouns; animacy contrast is partly retained.
+- Audited (171)–(172) kas/kas-ī, preserving negative-polarity ‘nobody’ vs. ‘someone’ readings in their cited contexts.
+- Audited (173)–(176) yak-ī/yek-ī, distinguishing indefinite ‘one/someone’ from distributive ‘each one’; retained source spelling bā(a)d and separate quasi-article ye.
+- Audited (177)–(179) fiɫān/fiɫānī, distinguishing pronominal and adjectival functions as described by Belelli; retained the complementizer and page-spanning structure in (179).
+- Audited (180) yāru ‘fellow, such-and-such person’.
+- Verified searchable primary PDF text, pp.111–113. Page-image/audio and cross-variety checks pending; (179) requires page-layout inspection. Research draft only; no learner catalog, lessons/index.json, production data, or deployment changed.
+- Audit file commit: 6ed620c817fc6c0cef8de590c92be3404c68083f.
