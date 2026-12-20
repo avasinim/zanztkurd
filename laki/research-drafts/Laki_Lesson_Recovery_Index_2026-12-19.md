@@ -5921,3 +5921,18 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - The source says the possible /wī/ > /ü/ contraction needs a larger data set; it is not established as a general sound change. Harsini-specific; audio and native-speaker review pending.
 
 **Commit:** `52430e931949ed0b4a677426e70187910f4021b2`. Archival research only; not a learner-facing lesson.
+
+
+## 20. Harsini bīn: Perfect vs Pluperfect copula paradigms (Belelli 2021, §§3.13.8.2, 3.13.11.2, pp. 184–187)
+
+**Research section 202:** `Course2_Harsini_Bin_Perfect_Pluperfect_Copula_Contrast_Section_202_v0_1.md`
+
+- Main formation contrast: Present Perfect = Past stem + Present clitic copula; Pluperfect = Past stem + Past clitic copula.
+- Perfect affirmative: `bīma, bī(t)a, bīa, bīm(i)na, bītina, bīna`; negative: `nöüma, nöüta, nöüa, nöüm(i)na, nöütina, nöüna`.
+- Pluperfect affirmative: `büm, bü(t), bü, büm(i)n, bütin, bün`; negative: `nöüm, nöü(t), nöü, nöümin, nöütin, nöün`.
+- Example (370) `čirkin bī=a` ‘(she) has become filthy’: Past stem + Present copula.
+- Example (371) `edāra-jāt nöü=a` ‘there weren’t offices’: source analyzes it as negative Perfect; the English past translation does not make it a bare Preterite/Pluperfect.
+- Example (372) uses `bü`, `xwird=ü`, `mird=ü` with Past clitic copula: Pluperfect, locating events before a past reference point.
+- Preserve the copula distinction; do not normalize `bü` to `bīa` or remove `=a`. Harsini-specific; audio and native-speaker review pending.
+
+**Commit:** `22e9c71f2b489aac3dec8fcc8e1bdc301fb4a979`. Archival research only; not a learner-facing lesson.
