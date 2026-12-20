@@ -5554,3 +5554,14 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Audited (195) har dö as adjectival ‘both’; preserved Belelli's caution that only one adjectival attestation is available and pronominal use remains unresolved.
 - Verified searchable primary text, pp.115–116; page-image/audio, conversational context and cross-variety checks pending. Research draft only; no learner catalog, lessons/index.json, production data, or deployment changed.
 - Audit file commit: f777082698bc05017a45f523110e73295405e3fc.
+
+
+## 174. Course 2: Harsini hüč and complex negative indefinites (§3.6), examples (196)–(200), Belelli (2021), p.116 (2026-12-20)
+
+**New four-field audit:** laki/research-drafts/Course2_Harsini_Indefinites_Section_3_6_Examples_196_200_Four_Field_Audit_v0_1.md.
+
+- Audited (196) hüč in a negative imperative; (197) hüč modifying xwidā-y with the indefinite suffix on the noun; (198) hīčka ‘nobody’; (199) hüč_kas ‘no one’; and (200) hīč_ahad-ī ‘nobody’.
+- Distinguished negative verbal prefix n- from negative copula nīya; preserved bound personal clitics and the source glosses.
+- Recorded the =a / =ə display difference for (199) across searchable PDF extracts as unresolved pending page-image inspection; did not treat it as a proven dialectal alternation.
+- Verified searchable PDF text, p.116; audio, page-image, contextual and cross-variety checks pending. Research draft only; no learner catalog, lessons/index.json, production data, or deployment changed.
+- Audit file commit: 825ff1fed65a169afc45b995c46ba68bfbb9ea44.
