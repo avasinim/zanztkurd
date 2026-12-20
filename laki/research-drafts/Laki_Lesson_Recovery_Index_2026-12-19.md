@@ -5396,3 +5396,19 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - The p.736/p.763 discrepancy remains unresolved; pp.735–738 and 763 have not been inspected in the original edition. No new linguistic forms or glosses were inferred.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Follow-up file commit: 2a366850446756b202b11ecbe26b2bf50aa495e7.
+
+
+## 163. Course 2: terminology and classification audit — Laki, Southern Kurdish, Kermanshahi, Feyli (2026-12-20)
+
+**New audit:** laki/research-drafts/Course2_Laki_SouthernKurdish_Kermanshahi_Feyli_Terminology_and_Classification_Audit_v0_1.md.
+
+- Separated four labels that are not interchangeable: Laki, Southern Kurdish, Kermanshahi, and Feyli; also defined Laki-Kermanshahi, Ilami, and Harsini with scope qualifiers.
+- Distinguished genealogical classification, synchronic structural description, and sociolinguistic naming/identity.
+- Recorded the debated status of Laki: Glottolog lists Laki as a distinct languoid (ISO 639-3 lki); Belelli describes it as Northwestern Iranian and notes that its inclusion in Southern Kurdish proper is not a scholarly consensus; broader Kurdish-spectrum affiliation and narrower Southern Kurdish subgrouping are kept distinct.
+- Reported Fattah's broader `dialectes kurdes méridionaux` versus narrower `kurde du sud` distinction through Haig & Öpengin (2014), without treating this secondary report as direct inspection of Fattah.
+- Distinguished Kermanshahi proper (city-area vernaculars) from broader regional usage; noted Borjian's account of Feyli/Ilami naming and the risk of confusion with Northern Lori Feyli.
+- Recorded the Laki-Kermanshahi continuum proposal and the Harsin-to-Sahne gradient as variety-specific evidence, not a blanket classification of all Kermanshahi speech.
+- Added a controlled terminology register and editorial rules for Course 2: name source varieties, specify comparison dialects, and attribute competing classifications.
+- Sources include Belelli (2021, 2024), Borjian (2017), Haig & Öpengin (2014), Glottolog, and Belelli's historical-comparative conference abstract.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Audit file commit: 6c75eb7684fe1b55d4df0e3586a88b737f5e2884.
