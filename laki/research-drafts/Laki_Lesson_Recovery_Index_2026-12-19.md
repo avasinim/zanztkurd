@@ -3036,3 +3036,26 @@ The Imperfect is formed with `ma-` and the Past stem, with the Past personal end
 This audit records the construction-level analysis. Before a learner-ready conjugation chart is approved, every individual cell must be compared with the printed source table and the Harsini corpus, including the verb's exact Present/Past stem, suffix allomorph, phonological conditioning, and citation. The present note does not add reconstructed forms.
 
 No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
+
+
+## 52. Course 2 Lesson 77: Past Subjunctive evidence boundary (2026-12-20)
+
+**Primary source:** Belelli (2021), §3.13.7.3, printed pp.172–173, reporting Fattah (2000:389).
+
+### 52.1. Source status
+
+Belelli does not present the Past Subjunctive as a broadly corpus-established productive paradigm. The description attributes its existence and formation to Fattah (2000:389). It is therefore a reported Harsini analysis with restricted evidence, not a fully validated paradigm across Laki varieties.
+
+### 52.2. Reported formation and forms
+
+The reported pattern is modal prefix `bi-` + Past stem + infix `-ā-` + personal ending. Belelli's Table 14 lists five verbs (‘sit’, ‘do’, ‘give’, ‘come’, ‘have’) across six persons. Preserve the source table exactly; do not generate additional verb forms by analogy. In complex verbs, attachment of the modal prefix is described as optional. Negation uses `na-`, which supersedes `bi-` where present.
+
+### 52.3. Meaning and distribution
+
+The form has past-time reference and is described as counterfactual, restricted in use, and mainly found in the protasis (‘if’ clause) of conditional sentences. It is not used to express orders, suggestions, or prayers. The source's example (348) is explicitly attributed to Fattah (2000:763); the later conditional discussion cites a related example with a different Fattah page reference (736). This bibliographic discrepancy remains open and must be checked against Fattah before publication.
+
+### 52.4. Publication boundary
+
+A learner lesson may describe the reported formation and restricted counterfactual function only with an explicit attribution to Fattah as reported by Belelli. It must label the evidence limitation, retain Harsini scope, and avoid presenting the form as a general Laki rule. The original source citation discrepancy and corpus productivity remain unresolved.
+
+No learner-facing lesson files, public catalog entries, production data, or deployment were changed.
