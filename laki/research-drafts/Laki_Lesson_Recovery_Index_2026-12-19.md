@@ -6409,3 +6409,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Common light verbs: PST/PRS `kird-/ka-` ‘do/make’; `bī-/bu-` (variants `wī-/wu-`) ‘become’; `āwird-/ār-` ‘bring’; `hāt-/ā(y)-` ‘come’; `kat-/kat-` ‘fall’.
 - Examples are lexical combination patterns marked by a tilde, not full inflected corpus sentences. Valency and passive-like/intransitive counterparts can be expressed by light-verb selection; do not apply simple-verb passive morphology mechanically to complex predicates.
 - Evidence caveat: no corpus audio was independently listened to; the lexical illustrations follow the source's descriptions.
+
+
+## Section 251 — Harsini complex verbs with verbal particles (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Verbal_Particles_Postverbal_Complex_Verbs_Section_251_v0_1.md`
+- Commit: 595dfb065024a1fd2f1c561229b9681f281712f9
+- Focus: Belelli (2021), §3.13.2.2, printed pp.155–157, examples (301)–(310); postverbal particles attach to simple verbs and add usually spatial/manner nuances.
+- Main forms: `=ör` upward; `=(e)r` outward; `=(i)rā/=(a)rā` downward/around; `=ā` backward/repetition/change of state; special `=(a)r` with ‘give’ (hit/beat) and one `=ow` with ‘do’ (open).
+- Rare preverb `dir` is reported from Fattah but Belelli says primary Harsini evidence does not support it with additional examples. Cross-dialect preverb correspondences are approximate. Particle relationship to circumpositions remains opaque.
+- Four-field analyses distinguish source forms, segmentation, literal gloss and contextual meaning; source corpus pointers are not independent audio review.
