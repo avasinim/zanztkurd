@@ -6170,3 +6170,14 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - پەیوەندیی ئەنجام لەم نموونەیەدا لە کۆنتێکستی پەرا‌تاکتیکییەوە دەردەکەوێت.
 - بەشی کورتکراوەی `[...]` و locator ـی چاپکراوی [6:136] پارێزراون؛ audio alignment نەکراوە.
 - کۆمیتی فایل: `ac9e8be530098b8984f32e32d50474c04dadfaa0`.
+
+
+## بەشی ٢٢٥ — پشکنینی ڕستە هۆکارییەکان (450)–(452)
+- فایل: `laki/research-drafts/Course2_Harsini_Causal_Clauses_Examples_450_452_Detailed_Review_Section_225_v0_1.md`
+- نیشانەکان: `ki`، `čü(n) (ki)`، `bi xātir (ya ki)`؛ `ařā (ya ki)` تەنیا وەک شێوەی تۆمارکراو ئاماژەی پێ کراوە و نموونەی نوێی بۆ دانەنراوە.
+- (450): `n-er-ī` = NEG-have.PRS-3SG (Indicative)؛ `bi-č-īt=a` لە پێکهاتەی ماف/مۆڵەتدا Subjunctive ـە.
+- (451): `kird-ī=a` Past stem + Present copula؛ `bi-č-im` و `bi-kwiš-im` Present Subjunctive.
+- (452): `kird-in=a` Past stem + Present copula؛ `ma-ka-n` Present Indicative.
+- بنەمای شیکاری: نیشانەی هۆکار بەخۆی tense/mood ـی کردار دیاری ناکات؛ هەر کردارێک بە جیا شیکاری دەکرێت.
+- audio و timestamp بە سەربەخۆیی پشتڕاست نەکراونەتەوە.
+- کۆمیتی فایل: `f4b6a98ad5f3ab75a813ade8d0fe608d2ca0116c`.
