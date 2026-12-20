@@ -6064,6 +6064,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 
 ## بەشی ٢١٤ — ڕستە مەرجییەکان (`a(ga)r`)
 - فایل: `laki/research-drafts/Course2_Harsini_Conditional_Clauses_Argar_Examples_454_463_Section_214_v0_1.md`
+- پاشکۆی پشکنینی فۆرم و gloss زیاد کرا: فۆرمی سەرچاوە، دابەشکردن، gloss و شیکردنەوە بۆ نموونەکان (454)–(463)؛ gloss ـی نادڵنیا و ناکۆکیی لاپەڕەی Fattah بە ئاشکرا هێڵدرانەوە.
+- کۆمیتی نوێی فایل: `dbdd4198f5ccec20356b50e68020b6a147677f14`؛ blob SHA: `6016a3d8bfd86df2cf42db675ec2394a22b9c749`.
+- هێشتا گوێگرتن لە دەنگ و پشکنینی قسەکەری زمان ئەنجام نەدراوە؛ تەنیا پشکنینی نووسراوەییە.
+
 - سەرچاوە: Belelli (2021), §3.14.2.4، لاپەڕەکانی چاپکراوی 208–211، نموونە (454)–(463).
 - `a(ga)r` «ئەگەر»؛ جیاکردنەوەی protasis (ڕستەی مەرج) و apodosis (ڕستەی ئەنجام).
 - مەرجی ڕێگەپێدراوی ئێستا/داهاتووی نزیک: زۆرجار Present Subjunctive لە protasis و Present Indicative یان Imperative لە apodosis؛ نموونە (454)–(456).
