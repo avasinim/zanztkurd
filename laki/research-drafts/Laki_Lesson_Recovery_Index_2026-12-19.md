@@ -3611,3 +3611,32 @@ In §3.14.2.2, a restrictive relative-clause head may optionally take `=ī`; a d
 - Keep the dialect label Harsini visible and do not assign a final lesson number before resolving the Course 2 numbering conflict.
 
 **Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
+
+
+## 68. Course 2 independent and bound personal pronouns: Harsini functions and publication safeguards (2026-12-20)
+
+**New teacher-preparation file:** `laki/research-drafts/Course2_Harsini_Independent_and_Bound_Personal_Pronouns_Teacher_Preparation_v0_1.md`.
+
+### 68.1. Independent pronouns (Belelli 2021, §3.3.1, pp. 93–95)
+
+Belelli states that independent pronouns function much like noun phrases and documents them as:
+- explicit subjects (often redundant because verbal agreement indexes the subject; the pronoun generally adds emphasis or contrast);
+- left/right-dislocated expressions coreferential with a pronominal clitic;
+- direct objects of transitive verbs in Present and Past contexts;
+- complements of adpositional phrases, with semantic roles such as Instrumental, Comitative, Source, Goal and Recipient.
+
+Source examples include (95) `īma m-uš-īm kalāsyāw` ‘we call (it) “old mill”’ [6:78], (96)–(97) `awāna bad=yān=a m-āy` / `bad=yān=a m-āy awāna` ‘they dislike her’ [4:117], and (98) `har tö dir-im` ‘you’re the only one I have’ [2:61].
+
+### 68.2. Bound pronouns / pronominal clitics (Belelli 2021, §3.3.2, pp. 96–100)
+
+The section begins on p. 96. The teaching scaffold deliberately does not reconstruct the full person/number paradigm from a secondary summary: the original printed table must be transcribed and visually checked. Analyze each clitic by its host and syntactic function, not by shape alone. Distinguish possessive, object-related, adpositional-complement and indirect-participant uses where the source licenses them.
+
+### 68.3. Cross-variety and editorial safeguards
+
+- Do not transfer Kakavandi or Češin clitic functions to Harsini.
+- Do not label a Harsini clitic as an A-past marker simply because related varieties use similar forms for that function.
+- Preserve `=` clitic boundaries and source diacritics.
+- Verify examples and the complete person/number table against page images; align audio and speaker review before publication.
+- Keep the Course 2 historical lesson-number conflict unresolved until the original syllabus is recovered.
+
+**Disposition:** source-based teacher-preparation scaffold only; not a learner-facing lesson.
