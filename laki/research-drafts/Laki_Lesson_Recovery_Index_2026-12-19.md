@@ -6583,3 +6583,13 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Morphophonology: initial /b/ undergoes lenition to /w/ after modal and negative morphemes, with secondary coalescence; underlying intermediate forms are reconstructed.
 - Function: Present Indicative primarily means ‘become’ because Present copula normally expresses ‘be’; Present Subjunctive expresses both ‘be’ and ‘become’. One example appears to use the Subjunctive instead of Preterite, possibly under Persian influence.
 - Evidence limits: the source reconstructs many paradigm cells from sparse Harsini attestations and Fattah (2000:522ff.); some forms need native-speaker confirmation, and /wī/ > /ü/ contraction is unclear. Audio and cross-dialect review pending. Research draft only.
+
+
+## Section 269 — Harsini locative-existential hā- and other existence constructions (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Locative_Existential_Ha_Stem_Bin_Section_269_v0_1.md`
+- Commit: 972d2473d1250ebe4d990fe8cea5f02ce1f71463
+- Focus: Belelli (2021), §3.13.11.3, printed pp.187–188, examples (378)–(380): six-person Present Indicative paradigm built on `hā-`; locative expressions obligatorily follow the verb.
+- Negative Present locative-existential clauses use the independent negative Present copula, not a regular verbal negative prefix added to `hā-`.
+- In other tenses and moods, affirmative and negative locative-existential clauses use `bīn` plus a locative expression; the locative phrase may precede or follow, with preverbal placement apparently preferred.
+- Related example (430), p.200, contains `has-` glossed ‘be there’ in an existential/cleft-like relative construction. One token is insufficient to establish a separate complete `ha-` paradigm; kept distinct from `hā-` pending further evidence.
+- Four-part source-form/segmentation/gloss/analysis recorded for (378)–(380) and (430). Evidence limits: Harsini-specific; searchable source text checked, audio and visual page review pending. Research draft only.
