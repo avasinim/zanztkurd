@@ -6382,3 +6382,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Focus: Belelli (2021), §3.13.1.2, printed pp.149–150; vowel alternation, Past-stem contraction, suppletion, same-stem pairs, and the irregular ‘want’ paradigm.
 - Includes source-form / segmentation / word-by-word meaning / linguistic analysis tables; retains parentheses, asterisks, and question marks from the source.
 - Caveats: starred forms are reconstructed; the relation of `xās(t)-` to `eyt-/e-` is doubtful; `xwāst-` meaning ‘request/claim as wife’ is a separate lexical entry; Harsini-specific evidence only; corpus references are not independent audio verification.
+
+
+## Section 248 — Harsini causative and transitivizing morphology (2026-12-20)
+- File: `laki/research-drafts/Course2_Harsini_Causative_Transitivizing_Morphology_Section_248_v0_1.md`
+- Commit: b54a2c4e368c893c2e748ebdf98c66d8cf3ce225
+- Focus: Belelli (2021), §3.13.1.3, printed pp.150–151; causative/transitivizing PRS stem -in- and corresponding PST -ān-; regular conjugation and transitive valency.
+- Corpus pair: `magirdī` [1:73] ‘go round/search’ vs. `magirdine` [1:17] ‘bring around/turn’; source marks the underlying simple and causative Past stems as reconstructed.
+- Crucial qualification: not every derived verb is factitive; many are transitive counterparts of intransitive predicates with passive/reflexive sense, so -n- often functions primarily as a transitivizer.
+- Scope: Harsini simple verbs; distinguish from complex verbs and their lexically selected passive light verbs. Corpus identifiers are transcript references, not independent audio review.
