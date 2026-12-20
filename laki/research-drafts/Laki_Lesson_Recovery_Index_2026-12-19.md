@@ -4689,3 +4689,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `d420109edd0c418dfe7ae6f253290312f6972feb`.
 
+## 114. Course 2: Harsini ařā ‘why?’ — direct reason questions (159)–(160) (2026-12-20)
+
+**New teacher-preparation supplement:** `laki/research-drafts/Course2_Harsini_Ara_Why_Interrogative_159_160_Four_Field_Audit_v0_1.md`.
+
+- Audited Belelli (2021), §3.5, p.109, examples (159)–(160).
+- Added four-field analyses (source form, morphological segmentation, word-by-word meaning, linguistic analysis) for both tokens.
+- Example (159): `tö ařā īqira pakar=ī?` [2:22], ‘Why are you so sad?’; retained source gloss `2SG why this.much sad=COP.PRS.2SG`.
+- Example (160): `ařā kār ni-ma-ke-y?`, ‘Why don’t you work?’; retained source gloss `why work NEG-IND-do.PRS-2SG` and its citation to Fattah (2000:687).
+- Explicitly distinguished the Harsini corpus token [2:22] from the Fattah-cited example; did not present (160) as a separately numbered Harsini corpus token.
+- Contrasted reason `ařā` (‘why?’) with temporal `key` (‘when?’), without claiming identical syntax or unrestricted distribution.
+- Harsini-specific teacher-preparation research only. Further corpus search, audio/transcript alignment and speaker validation remain pending; Course 2 lesson numbering remains unresolved.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: `41aab739b19100a948354ec9742c08cf4b01a3eb`.
+
