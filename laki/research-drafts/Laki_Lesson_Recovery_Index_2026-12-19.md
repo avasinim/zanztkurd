@@ -5182,3 +5182,17 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: 54472044266ba8ebd22870edc555927a43ae7384.
 
+
+
+## 148. Course 2: Harsini relative clauses (§3.14.2.2), examples (423)–(430) (2026-12-20)
+
+**New teacher-preparation supplement:** laki/research-drafts/Course2_Harsini_Relative_Clauses_Section_3_14_2_2_Examples_423_430_Four_Field_Audit_v0_1.md.
+
+- Audited Belelli (2022), §3.14.2.2, printed pp.199–202, using the four-field format.
+- Recorded the basic structure: relative clauses introduced by *ki* (or variants) follow their antecedent; antecedents may be resumed by a personal pronoun or demonstrative inside the dependent clause.
+- Audited restrictive (423)–(427), non-restrictive/appositive (428), and intermediate/cleft examples (429)–(430).
+- Documented optional relative head marker =ī; its usual omission with demonstrative heads; the exceptional co-occurrence of demonstrative and relative marker in (426); and the formal homonymy of relative =ī, indefinite -ī, and 3SG bound pronoun =ī.
+- Preserved source glosses and flagged corpus/audio/page-image verification tasks, especially cross-reference in (423), double marking in (426), and the cleft analysis in (429)–(430).
+- Findings are restricted to Harsini. No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Supplement commit: a6252af773e400dba34709d0586045c12f8320b2.
+
