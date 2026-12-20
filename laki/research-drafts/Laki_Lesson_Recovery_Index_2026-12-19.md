@@ -4901,3 +4901,18 @@ The source glosses `b-e=ar` as `SBJV-hit.PRS.3SG=PART` and `m-et=e=r` as `IND-hi
 - Harsini-specific evidence only. Page-image review, audio alignment, speaker validation, and cross-dialect comparison remain pending.
 - No learner catalog, `lessons/index.json`, production data, or deployment was changed.
 - Supplement commit: `8cfd0df7238081a7acae79785d4f8a014e907947`.
+
+
+## 129. Course 2: Harsini hüč/hīč — structural contrast of negative indefinites (196)–(200) (2026-12-20)
+
+**New teacher-preparation synthesis:** `laki/research-drafts/Course2_Harsini_Huch_Hich_Complex_Negative_Indefinites_Contrastive_Synthesis_196_200_v0_1.md`.
+
+- Compared the five forms already audited in §128: independent `hüč` (196), adjectival `hüč xwidā-y` (197), and complex person-referring forms `hīčka` (198), `hüč_kas` (199), and `hīč_ahad-ī` (200).
+- Distinguished ‘nobody/no one’ from ‘nothing’ and adjectival ‘no/any’ by construction and referential head.
+- Kept the form `hīčka` unsegmented; the cited examples alone do not prove a productive suffix `-ka`.
+- Separated negative indefinites from verbal/coplanar negation and from bound pronouns and directional clitics in (198)–(200).
+- Described negative concord cautiously without claiming a complete theory of Harsini negation.
+- No new corpus tokens, glosses, translations, or unverified segmentations were introduced.
+- Full page-image review, audio/transcript alignment, speaker validation, and cross-dialect comparison remain pending.
+- No learner catalog, `lessons/index.json`, production data, or deployment was changed.
+- Synthesis commit: `9e9cb7d4a2e37972dc2e8179de007103141d3eaf`.
