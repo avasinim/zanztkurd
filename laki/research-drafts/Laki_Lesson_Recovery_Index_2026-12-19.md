@@ -3288,3 +3288,42 @@ Two differently named files had been created for Lesson 6. The duplicate `Course
 - PR #151 remains an archival/research Draft. No Laki learner lesson registration, public lesson activation, production data, or deployment is authorized by this inventory.
 
 **Status:** repository inventory and duplicate cleanup verified; content approval and learner publication remain pending.
+
+
+
+## 62. Course 1 topic audit: diphthongs, glides, and dialect boundaries (2026-12-20)
+
+**Disposition:** Source-comparison note only. This topic is not assigned to a numbered lesson because the surviving Course 1 archive does not preserve the exact Lessons 10–25 sequence.
+
+### 62.1. Evidence from distinct varieties and sources
+
+1. **Kuhdasht Laki:** Geravand, Karimi Doostan, Gholami and Varzandeh (2021), “Phonological System of Laki Dialect in Kouhdasht: A Survey,” *Journal of Iranian Dialects & Linguistics* 5(2), pp.295–314, reports nine simple vowels and six “compound vowels,” based on recorded field speech from speakers aged 30–70, IPA transcription, native-speaker intuition and written sources. The abstract does not, by itself, establish whether all six sequences are phonemic diphthongs rather than vowel-plus-glide sequences. Do not copy the count into a Harsini or Laki-wide inventory.
+
+2. **Harsini:** Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, pp.54–58, describes a nine-vowel phonemic system. The book also reports a frequent diphthongized realization [wɘ] of the close-mid back vowel in word-medial position, with examples such as `kwil` [kwɘl/kwɘʎ] ‘all’, `qwirān` [qwɘˈɾɑːn] ‘Quran’, and `xwišk` ‘sister’; it notes variation in degree of diphthongization in `kwiř/koř` and `gwiɫ/goɫkārī`. This is a contextual realization in the Harsini description, not evidence for six contrastive diphthongs.
+
+3. **Kermanshah Laki terminology:** Okati, Helgason and Jahani (2012), in a discussion of Iranian vowel systems, report that Mirdehghan and Moradkhani (2010) label sequences /aw, ew, ow, øw, əw, ey/ as diphthongs in Kermanshah Laki, while noting that their account of an extra semivowel /w/ suggests a possible vowel-plus-consonant analysis. This is a useful methodological caution, not a direct reanalysis of all Laki varieties.
+
+4. **General Laki reference:** Ahmadi et al. (2026), “Laki speech development,” *The Oxford Handbook of Speech Development in Languages of the World*, pp.890–898, summarizes eight vowels for its general overview. This count differs from the nine-vowel Harsini account and the Kuhdasht study's nine simple vowels; the difference must remain visible until the sources' variety coverage and analytical criteria are compared.
+
+### 62.2. Terminology and analysis controls
+
+- Use **diphthong** only when the source's phonological analysis supports a single syllabic vowel movement; otherwise describe the observed sequence neutrally as vowel + glide/semivowel.
+- Distinguish phonemic inventory from phonetic realization and from transcription conventions.
+- Record variety, speaker sample, elicitation method, phonetic environment, stress, syllable position and source page for each item.
+- Do not infer a shared Laki-wide inventory from a single locality or from a handbook summary.
+- Do not construct example words or IPA forms beyond those explicitly printed in the cited source.
+
+### 62.3. Four-part example protocol
+
+For every future learner example, record (1) exact source form, (2) morphological segmentation, (3) word-by-word gloss, and (4) linguistic analysis. If the source provides no segmentation or gloss, mark that field “not supplied by source” rather than inventing one.
+
+### 62.4. Release status
+
+This comparison is suitable for planning a later lesson on vowel sequences and glides, but it does not recover the original lesson number or original lesson text. It is not a learner-facing lesson. The exact Course 1 Lessons 10–25 sequence remains unresolved; Lessons 26–34 remain unrecovered. Audio validation and variety-specific speaker review are still required.
+
+### References
+
+- Geravand, Ramieh, Gholamhossein Karimi Doostan, Vahid Gholami, and Omid Varzandeh. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2): 295–314.
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press, especially pp.54–58. DOI: 10.20378/irb-51703.
+- Okati, Farideh, Pétur Helgason, and Carina Jahani. 2012. “Diphthongization in Five Iranian Balochi Dialects.” *Orientalia Suecana* 61. Discussion of Laki vowel-plus-glide analyses cites Mirdehghan and Moradkhani (2010).
+- Ahmadi, Akram, Zahra Malmir, Michelle Pascoe, Talieh Zarifian, and Marjan Larimian. 2026. “Laki speech development.” In *The Oxford Handbook of Speech Development in Languages of the World*, pp.890–898. DOI: 10.1093/9780191964909.003.0078.
