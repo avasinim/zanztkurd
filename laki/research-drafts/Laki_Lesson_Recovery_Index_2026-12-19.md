@@ -7391,3 +7391,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - سەرچاوە: Belelli (2021), §4.1, pp.215–216.
 - پاشگرەکان: `-aɫa, -üla, -ik/-ka, -ak, -ča, -čik/-čka, -jik`؛ نموونەکان: `büčkaɫa`, `mamüla`, `sarik/sarka`, `pāčik/pāčka/pāča`, `qālīča` و وشە جێگیرەکانی بەشی ٣.
 - تێبینی: دابەشکردنی وشە جێگیرە نادیارەکان بە دڵنیایی دانەنراوە؛ پاشکۆی توێژینەوەییە و `main` دەستکاری نەکراوە.
+
+
+## بەشی ٣٦٩ — پاشگرەکانی پیشە، ئەنجامدەر و شوێنی هەرسین
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Profession_Agent_Place_Suffixes_Four_Field_Audit_Section_369_v0_1.md`
+- Commit: `6658443011c2aef3eb2c15435b6e0c242858e940`
+- سەرچاوە: Belelli (2021), §4.1, pp.216–217؛ بۆ `-(a)vān` ئاماژە بە Fattah (2000: 814).
+- ناوەڕۆک: `-gar`, `-čī` بۆ پیشە/ئەنجامدەر؛ `-(a)vān` بۆ پیشەی پاراستن/چاودێری بە بەرهەمداریی کەم؛ `-(i)ssān` بۆ ناوی شوێن و ناوی وەرز.
+- نموونەکان: `zargar`, `qāčāxčī`, `gāvān`, `bāqavān`, `bīmārissān`, `lakissān`, `lořissān`, `zim(is)sān`, `tāw(is)sān`.
+- تێبینی: هەموو دابەشکردنەکان بە پێی بەڵگەی سەرچاوە سنووردار کراون؛ `main` دەستکاری نەکراوە.
