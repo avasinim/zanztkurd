@@ -7400,3 +7400,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - ناوەڕۆک: `-gar`, `-čī` بۆ پیشە/ئەنجامدەر؛ `-(a)vān` بۆ پیشەی پاراستن/چاودێری بە بەرهەمداریی کەم؛ `-(i)ssān` بۆ ناوی شوێن و ناوی وەرز.
 - نموونەکان: `zargar`, `qāčāxčī`, `gāvān`, `bāqavān`, `bīmārissān`, `lakissān`, `lořissān`, `zim(is)sān`, `tāw(is)sān`.
 - تێبینی: هەموو دابەشکردنەکان بە پێی بەڵگەی سەرچاوە سنووردار کراون؛ `main` دەستکاری نەکراوە.
+
+
+## بەشی ٣٧٠ — پاشگرەکانی شوێنی هەڵگرتن، خاوەندارێتی، هاوشێوەیی و پێوەکراو
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Derivation_Container_Possessive_Similarity_Accessory_Suffixes_Four_Field_Audit_Section_370_v0_1.md`
+- Commit: `b77afee548693b4d34cec2c0094e06e333f88072`
+- سەرچاوە: Belelli (2021), §4.1, p.217.
+- پاشگرەکان: `-dā(n)` بۆ ناوی شوێنی هەڵگرتن؛ `-man` بۆ خاوەندارێتیی تایبەتمەندی؛ `-sān` بۆ هاوشێوەیی؛ `-wāna/-wānik` بۆ ناوی پێوەکراو و جوانکاری.
+- نموونەکان: `āyldā(n)`, `döwlaman`, `ʕarusān`, `kilkawāna`, `milwānik`.
+- تێبینی: ناهاوتاییی ناوی پاشگری `-sān` و فۆرمی نموونەی `ʕarusān` ڕوون کراوەتەوە و بێ بەڵگە نەگۆڕدراوە؛ `main` دەستکاری نەکراوە.
