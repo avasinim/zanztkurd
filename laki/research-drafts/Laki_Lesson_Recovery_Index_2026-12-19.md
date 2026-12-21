@@ -7010,3 +7010,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - سەرچاوە سەرەکییەکان: Taghipour (2021), §5.3, pp.560–562؛ Haig (2018: 274)؛ Borjian, *Encyclopaedia Iranica*, “Kermanshah vii. Languages and Dialects”.
 - ناوەڕۆک: بەراوردی شوێنی نیشانەی کۆ لە گروپی ناوی نەناسراو/گشتی و دیاریکراوی ئانافۆری؛ جیاکردنەوەی فۆرمەکانی -al، -ān، -eyl/-ayl و -agān؛ سنووردارکردنی گشتی‌کردنەوەی شێوەزارەکان.
 - تێبینی: هاوشێوەیی لە شوێنی نیشانەکردنی کۆ بە مانای یەکسانیی سیستەمی مۆرفۆلۆژی یان ڕێزمانی ناوەوە نییە؛ داتای بنەڕەتی لەکیی Kuhdasht ـە و نابێت ڕاستەوخۆ بۆ هەرسینی بگوازرێتەوە.
+
+## بەشی ٣١٨ ــ نیشانەی دیاریکراوی ناوەوە: ڕێککەوتنی ڕێزمانی یان ئیزافە؟
+- فایل: `laki/research-drafts/Course2_Laki_Definite_Agreement_vs_Ezafe_Section_318_v0_1.md`
+- Commit: `fdb572d7ca6a3569faa0bb6b73b09702273dbaf4`
+- سەرچاوە: Taghipour (2021), §§2–5, pp.552–558؛ توێژینەوەی “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features”، بەشی 4.1.
+- ناوەڕۆک: جیاکردنەوەی `-a`ی ناوەوەی گروپی ناوی لە ئیزافە؛ بەڵگەکانی نەبوونی ئیزافەی گشتی لە Kuhdasht Laki، جیاوازیی هێز/سیلاب و شوێنی نیشانەی کۆتایی؛ ڕوونکردنەوەی شیکردنەوەی ڕێککەوتنی Taghipour.
+- تێبینی: شیکردنەوەی ڕێککەوتن تیۆرییەکی نووسەرە، نەک ڕاستییەکی بێ‌ناکۆکی؛ داتای Kuhdasht، Češin و Harsini نابێت تێکەڵ بکرێن.
