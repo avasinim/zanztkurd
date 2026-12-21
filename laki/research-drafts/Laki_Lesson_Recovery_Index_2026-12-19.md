@@ -7215,3 +7215,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - سەرچاوە: Belelli (2021), §3.14.2.4, pp.208–210؛ §3.13.7.3, pp.172–173؛ §3.13.8.2, pp.175–176؛ Fattah (2000:736) بۆ نموونەی (459).
 - دۆخی بەڵگە: پشکنینی دەقی سەرچاوە بۆ هەموو شەش نموونە؛ نموونەی (459) لە Fattah وەرگیراوە، نموونەکانی (454)–(458) بە پێی نیشانەی سەرچاوە لە بەڵگەی Belelli تۆمار کراون.
 - Commitی بەش: `cb4090359ca406e6ec30f0e400f21c54940d7a1e`
+
+
+## بەشی ٣٤٧ — ڕستە هاوەڵکارییەکانی کات، مەبەست، ئەنجام و هۆکار لە هەرسینی
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Adverbial_Clauses_Temporal_Purpose_Consequence_Cause_Section_347_v0_1.md`
+- بابەت: `ki`, `tā`, `iska`, `baʕd ki`, `vaxtī`, `zamānī`؛ ڕستەی مەبەست و Infinitive؛ ڕستەی ئەنجام؛ هاوبەستەرە هۆکارییەکان `čün (ki)`, `ařā (ya ki)`, `bi xātir (ya ki)`؛ نموونەکانی (432)–(452).
+- سەرچاوە: Belelli (2021), §3.14.2.3, pp.202–207.
+- تێبینی: ناکۆکیی نێوان یاسای گشتیی Subjunctive لە مەبەست و فۆرمی Indicative لە نموونەی (444) بە ئاشکرا پارێزراوە؛ پێویستی بە پشکنینی وێنەی چاپی هەیە.
+- Commitی بەش: `6d5f5c5feb73db8bcff9db8fda48cc94b63bcf42`
