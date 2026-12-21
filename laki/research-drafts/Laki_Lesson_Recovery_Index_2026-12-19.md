@@ -6760,3 +6760,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Verified blob SHA: `bfc849de53f6a09bf3b3fa5eda5f659e78ca20d8`
 - Scope: Belelli (2021), §3.13.2–3.13.2.2 pp.152–156; Text 1 [1:67], [1:132–134]; light verbs `kird-/ka-`, `bī-/bu-`, `āwird-/ār-`; distinction between cvc predicates and ordinary noun phrases.
 - Caveats: classification of `birsāq bi-k-e` as cvc is left open pending Chapter 7 glossary verification; `tamām=a mow` is described without forcing lexicalization; general grammar examples are not all Text 1 tokens.
+
+
+## Section 289 — Nameyna: verbal negation and negative prefixes
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Negation_Section_289_v0_1.md`
+- Commit: `3c699ef04365843c4ccacf8a50f680923b228fd8`
+- Verified blob SHA: `7887e695ceb4da23671fc53779b7bc991fd47215`
+- Scope: Belelli (2021), §2.5.1 and §3.13.4 pp.159–160; Nameyna tokens [1:18], [1:83], [1:129], [1:132]; comparison with [2:16].
+- Evidence: `ni-mow` NEG-IND.become.PRS.3SG; `na-řas-e` NEG-reach.PRS-3SG; `*na-wu` NEG-become.PRS.3SG; `nīya` NEG.COP.PRS.3SG.
+- Caveats: [2:16] prohibitive is from Text 2, not Nameyna; preserve the asterisk on the underlying form `*na-wu`; do not conflate negative copula `nīya` with prefixed lexical verbs.
