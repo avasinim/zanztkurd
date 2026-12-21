@@ -7255,3 +7255,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - سەرچاوە: Belelli (2021), §3.13.9.1, p.177; §3.14.2.3, pp.205–206.
 - تێبینی: نموونەکان بەبێ یەکسانکردنی خوێندنەوەی واتایی پۆلێن کراون؛ (446) و (447) لە ڕووی ئامانج/هاوکاتی پێویستیان بە پاراستنی ناڕوونییە، (448) پەیوەندیی چوون + Infinitive ڕوونترە.
 - Commitی بەش: `20e2bb6bafedd7ac5799fe34b372c819b339c4fa`
+
+
+## بەشی ٣٥٢ — پشکنینی سنووری Infinitive، مەبەست و ئەنجام: نموونەکانی (444)–(449)
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Infinitive_Purpose_Consequence_Examples_444_449_Section_352_v0_1.md`
+- بابەت: ناکۆکیی (444) لە نێوان پۆلێنکردنی purpose و glossی Indicative `d-e`؛ بەراوردی (445) و (446)–(448)؛ جیاکردنەوەی consequence clause (449).
+- سەرچاوە: Belelli (2021), §3.13.9.1, p.177; §3.14.2.3, pp.205–207.
+- تێبینی: نموونەی (444) بە دەستی نەگۆڕدراوە؛ ناکۆکیی سەرچاوە بە ڕوونی تۆمار کراوە.
+- Commitی بەش: `02a1b07cb36a79ac4f55f1bdd2ec6d790569b4c4`
