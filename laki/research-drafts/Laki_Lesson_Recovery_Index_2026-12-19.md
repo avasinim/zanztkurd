@@ -6728,3 +6728,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Verified blob SHA: `e3cd2ce9b5e6e19e3d219e533efc1e74af9b6c21`
 - Scope: selected opening units [6:1]–[6:48] from Belelli (2021), Chapter 6, pp. 343–370 onward; source transcription, interlinear morphology, clitic boundaries, verbal forms, indefinite marking, and methodological cautions.
 - Caveats: this is a partial analysis of the opening units only, not a full re-edition; retain uncertain strings and Persian code-switching as marked in the source; the author's transcription is provisional.
+
+
+## Section 285 — Nameyna: nominal morphology, indefiniteness and noun linking
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Nominal_Morphology_Section_285_v0_1.md`
+- Commit: `b4590a19dfc744d5dac32e530d11c89853c06cbb`
+- Verified blob SHA: `c24bcc702f38d3c75769f81e930954e7cf18bd24`
+- Scope: Belelli (2021), §3.1.3.2 pp.77–79 and §3.1.5.1–2 pp.83–86; attested Text 1 example [6:49] `xišt=i tiɫā-īk=a`; comparison with [1:20] and [1:21] for indefinite suffix variation.
+- Caveats: functions of `=a` differ by context (DRCT/COP/CMPD); distinguish the Text 1 token from cross-text grammar examples; Harsini-specific evidence only.
