@@ -6895,3 +6895,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), §§2.5.3, 3.1.3.2, 3.1.6.1 and 3.3.2; examples (43)–(45), (67)–(68), (101)–(108).
 - Analysis: distinguishes indefinite suffix `-ī/-e`, relative particle `=ī`, and 3SG bound pronoun `=ī/=e` using host, syntax, gloss and discourse reference.
 - Caveats: Example (68) remains explicitly ambiguous (`INDF1/REL?`); the source does not establish a categorical gender distinction between 3SG forms `=ī` and `=e`. Examples come from multiple texts, not exclusively Nameyna.
+
+
+## بەشی ٣٠٤ ــ جیاوازیی -īی نەناسراوی، =īی ڕێژەیی و =īی جێناوی
+- فایل: `laki/research-drafts/Course2_Harsini_Indefinite_Relative_Pronominal_Clitic_ii_Section_304_v0_1.md`
+- Commit: `96c546e5b940407bc96e0c1f7cc43ee945e2f1bf`
+- Blob SHA: `8c33fea46216925b80d22983ead227c37862391d`
+- سەرچاوە: Belelli (2021), §§3.1.3.2, 3.1.6.1, 3.3.2, 3.14.2.2؛ نموونە (43)–(45)، (67)–(68)، (107)، (424)–(427).
+- تێبینی: سێ ئەرکی /ī/ لێک جیا کراونەتەوە؛ ناڕوونیی نموونەی (68) پارێزراوە؛ ئەم لێکدانەوەیە تەنیا بۆ هەرسینی سەرچاوەکەیە.
