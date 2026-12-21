@@ -6777,3 +6777,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Verified blob SHA: `7743f296aae7215dd3c010b9a6e83227760b7d4e`
 - Scope: Belelli (2021), §3.13.6.3 pp.167–169; Chapter 6, Text 1 tokens [1:66] `b-ār-an` (IMP.2PL) and [1:108] `bi-sā-ø` (IMP.2SG); comparison with Text 2 [2:16].
 - Caveats: [2:16] `na-kwiš-a=m` is not a Nameyna token; no negative imperative in Text 1 is claimed; preserve the distinction between 2SG zero ending and 2PL `-an`.
+
+
+## Section 291 — Nameyna: imperative person-number endings and their allomorphs
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Imperative_Allomorphs_Section_291_v0_1.md`
+- Commit: `0b95b9472d559241d7ec46c9179dea2994d78b85`
+- Verified blob SHA: `d75130d65ed5c6c229b25334c406cb4484cabd7c`
+- Scope: Belelli (2021), §3.13.5 Table 13 p.161; §3.13.6.3 pp.167–169; Text 1 [1:66] `b-ār-an`, `ka-n`; [1:108] `bi-sā-ø`.
+- Analysis: 2SG `-ø`; 2PL `-in/-an`, reduced `-n` after stems ending in /ā/ or /a/; `ka-n` is the reduced 2PL imperative, not 3PL indicative.
+- Editorial note: supplements Section 290 with the second imperative form `ka-n` from the same Text 1 unit [1:66]; Section 290's `b-ār-an` and `bi-sā-ø` are retained.
