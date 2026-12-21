@@ -6863,3 +6863,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Contents: consolidated inventory of coordination, adversative linkage, complement and relative clauses, adverbial clauses, conditional, temporal, causal, purpose, result and discourse particles; evidence-provenance matrix separating Nameyna tokens from examples in other texts and conversation; decision procedure and four-field example-analysis template.
 - Key Nameyna evidence retained: purpose [1:132], temporal succession [1:134], result [6:85–86], and discourse-particle `valā` [1:30], [1:79].
 - Caveats: this is an editorial synthesis, not a new corpus transcription. Do not conflate `valā` and `valī`; do not attribute comparative examples to Nameyna; preserve source ellipses and uncertainties.
+
+
+## Section 301 — Harsini coordination of clauses and sentences
+- File: `laki/research-drafts/Course2_Harsini_Clause_Coordination_Section_301_v0_1.md`
+- Verified blob SHA: `7d0f2683cbaaa18a084aa73420c7f7e2dc28b141`
+- Scope: Belelli (2021), §3.14.1, pp.195–196; examples (411)–(415); Text 4 [4:136], Text 1 [1:46], Text 2 [2:18].
+- Analysis: additive coordination with enclitic `=ö` [4:136]; negative coordination `na ...(=ö) na` in Nameyna [1:46]; alternative patterns `či ...(=ö) či`, `yā`, `yā ...(=ö) yā`; adversative `valī` in Text 2 [2:18].
+- Caveats: [4:136] is Text 4; [2:18] is Text 2; only [1:46] is a Nameyna example in this section. Keep `valī` distinct from Nameyna discourse particle `valā`. Conversational examples (413)–(414) are not Nameyna tokens.
