@@ -7100,3 +7100,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: `5b942f8deb1532c6acee7339e0da01f1e99079f8`
 - سەرچاوە: Belelli (2021), §3.6, pp.111–120; §3.6.1, pp.118–120; examples (171)–(217); Fattah (2000).
 - ناوەڕۆک: yak(ī)/yek(ī)، -tir/-tirik، پێکهاتەکانی yak-tir-ī و yak-ī-tir؛ جیاوازیی «یەکێکی تر» لە «یەکتر»؛ شیکردنەوەی نیشانەی -ī و سنووری بەڵگە.
+
+
+## بەشی ٣٣١ — پۆلێنکردنی جێناو و هاوەڵناوە نادیارەکانی هەرسینی
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Indefinite_Forms_Taxonomy_Section_331_v0_1.md`
+- Commit: `9c2b1711748580694873cb7d43a1aad5e1cafa2f`
+- سەرچاوە: Belelli (2021), §3.6, pp.111–118, examples (171)–(210); §3.1.3.2.
+- ناوەڕۆک: جێناوە سادەکان، فۆرمە گشتگیرەکان، نادیاریی نەرێ، فۆرمەکانی کۆ و چەندایەتی، جیاوازیی زیندووبون و نیشانەکانی نادیاری.
