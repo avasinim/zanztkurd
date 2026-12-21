@@ -7177,3 +7177,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - بابەت: هاوبەشگری `=ö`، `na ... na`، `či ... či`، `yā ... yā`؛ بەستەری دژبەری `valī`؛ بەستەرە دەقییەکان و پەراپێز؛ تێبینییەکانی هەڵبژاردنی شێوەی کردار.
 - سەرچاوە: Belelli (2021), §3.14.1, pp.195–196, examples (411)–(415); §3.12 pp.143–144.
 - Commitی بەش: `050fac24301a6acafc22215b975e2c98cbc569ce`
+
+
+## بەشی ٣٤٢ — ڕستە تەواوکەرەکان لە هەرسینی
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Complement_Clauses_Section_342_v0_1.md`
+- بابەت: هاوبەستەری `ki` و گۆڕاوەکانی `ka/gi/ga`؛ لابردنی هاوبەستەر و parataxis؛ هەڵبژاردنی Indicative/Subjunctive/Imperfect؛ ڕستە تەواوکەرە بەرکارییەکان و وتەی ڕاستەوخۆ؛ نموونەکانی (417)–(422).
+- سەرچاوە: Belelli (2021), §3.14.2–§3.14.2.1, pp.197–199; Fattah (2000:701) بە ناوبژیوانی Belelli.
+- Commitی بەش: `97e3d724d0eb12343edab069ad268c3939b4db44`
