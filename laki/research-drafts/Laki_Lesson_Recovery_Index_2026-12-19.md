@@ -6744,3 +6744,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Verified blob SHA: `6acb09b862c50be4a5872687340e05ec1d2a52fb`
 - Scope: Belelli (2021), §3.13.5, Table 12 and examples (319)–(321); Text 1 tokens [1:20], [1:21], [6:65]; contrast with cross-text plural examples (61)–(63).
 - Caveats: distinguish verbal endings from equals-marked bound pronouns; examples from Texts 2 and 4 are explicitly not *Nameyna* tokens; Harsini-specific evidence only.
+
+
+## Section 287 — Nameyna: past stems, preterite and present perfect
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Past_Tense_Forms_Section_287_v0_1.md`
+- Commit: `3894e9b1e0ed0192059f90d9f1ad5abcdceb17ac`
+- Verified blob SHA: `7c2d312f64d1d6ddffbc73d433a8b63cf70e294d`
+- Scope: Belelli (2021), §3.13.7.1–2 pp.169–171 and §3.13.8.1 pp.173–174; *Nameyna* tokens [6:30], [6:112], [1:132–134]; contrast between Preterite and Present Perfect.
+- Caveats: paradigm examples are distinguished from story tokens; no unrecorded past transitive agent clitic is inferred; Past Subjunctive discussion remains provisional as in the source.
