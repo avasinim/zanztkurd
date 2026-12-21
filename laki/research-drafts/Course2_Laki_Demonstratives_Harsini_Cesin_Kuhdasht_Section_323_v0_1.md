@@ -92,7 +92,7 @@ These are claims within Taghipour's analysis of Kuhdasht data. They are not dire
 ## References
 
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Grammar, texts, lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §§3.4.1–3.4.2, pp.104–107; §3.1.6.2, pp.87–89. DOI: https://doi.org/10.20378/irb-51703.
-- Rasekh-Mahand, Mohammad. 2024. “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features.” In *[volume details to be confirmed from the book's title page]*, pp.231–248. DOI: https://doi.org/10.1515/9783111168852-007. §4.1, pp.240–241.
+- Rasekh-Mahand, Mohammad. 2024. “The Laki of the Ahl-e Haqq community in Češin: Some morphosyntactic features.” Chapter 7, pp.231–248. DOI: https://doi.org/10.1515/9783111168852-007. §4.1, pp.240–241.
 - Taghipour, Sahar. 2021. “Definiteness in Laki: Its interaction with demonstratives and number.” *Canadian Journal of Linguistics/Revue canadienne de linguistique* 66(4): 548–575. DOI: https://doi.org/10.1017/cnj.2021.32. §6, pp.565–571.
 
 ---
