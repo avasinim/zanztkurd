@@ -6846,3 +6846,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), §3.14.2.3, pp.206–207; example (449), Chapter 6, Text 1 [6:85–86].
 - Analysis: Harsini result clauses may use `ki`, `va jürī (ki)` ‘in a way that’, or parataxis. Text 1 [6:85–86] is the paratactic example: `ī šü=a aqira kwišt-e=as-a=m […] ni-m-ā-m`, ‘this husband (of mine) has beaten me so much […] I won’t come (back)’. The scalar expression `aqira` ‘so much’ supports the consequence relation.
 - Caveats: preserve the source ellipsis; do not reconstruct omitted material or insert an unattested `ki`. Distinguish result from cause and purpose. `va jürī (ki)` is general Harsini description, not a Text 1 token established here.
+
+
+## Section 299 — Nameyna corpus: adversative `valī` and interjectional `valā`
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Adversative_Vali_Valā_Section_299_v0_1.md`
+- Verified blob SHA: `9199f085ebce6619bec1ca4d34778609ebd60b7d`
+- Scope: Belelli (2021), Chapter 6, Text 1 [1:30], [1:79], and lexicon entry `valī` with Text 2 example [2:10].
+- Analysis: Nameyna `valā` is translated ‘Well’ and functions as an interjection/discourse marker in [1:30] and [1:79]. The adversative conjunction `valī` means ‘but’ and is illustrated separately in Text 2 [2:10].
+- Caveats: do not conflate `valā` and `valī`; do not attribute [2:10] to Nameyna. The [2:10] verbal segmentation is explicitly provisional and requires verification against the full source gloss before teaching use. No concessive subordinate clause is claimed from these tokens.
