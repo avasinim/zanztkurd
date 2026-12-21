@@ -7142,3 +7142,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - بابەت: کارکردی زیادکەر و فوکەس، شێوەکانی `=īš/=īž`، گونجاندنی دەنگیی، هاوتاییی `ham`، و شیکردنەوەی چواربەشی نموونەکانی (223)–(226).
 - سەرچاوە: Belelli (2021), §§3.10–3.10.1, pp.129–130؛ §3.1.6.2, p.87.
 - Commitی بەش: `0dfe8adb56091fa335097de8737880e3f58a78ff`
+
+
+## بەشی ٣٣٧ — ئامرازی پەیوەندیی سەرەتایی لە هەرسینی
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Primary_Prepositions_Functions_Section_337_v0_1.md`
+- بابەت: کارکردی `va`، شێوەی لکێنراوی `=a` و ئاراستە، `až/az`، `ařā` و فۆرمە کەم‌بەڵگەکان؛ نموونەکانی (229)–(252).
+- سەرچاوە: Belelli (2021), §3.11.1, pp.131–136؛ Fattah (2000:583)؛ Mahmoudveysi et al. (2012:63)؛ Mahmoudveysi & Bailey (2013:57).
+- Commitی بەش: `34c4fe1849d224253a4c15771df1c28129f270f2`
