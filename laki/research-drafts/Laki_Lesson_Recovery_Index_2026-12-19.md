@@ -6725,6 +6725,6 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 ## Section 284 — Nameyna: initial interlinear and morphological analysis
 - File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Morphological_Analysis_Section_284_v0_1.md`
 - Commit: `4c8d8d402476c09bb84045f63b81b6463dd639d1`
-- Verified blob SHA: `36dfad0743c64d7fc857aefab401170c69d64c29`
+- Verified blob SHA: `e3cd2ce9b5e6e19e3d219e533efc1e74af9b6c21`
 - Scope: selected opening units [6:1]–[6:48] from Belelli (2021), Chapter 6, pp. 343–370 onward; source transcription, interlinear morphology, clitic boundaries, verbal forms, indefinite marking, and methodological cautions.
 - Caveats: this is a partial analysis of the opening units only, not a full re-edition; retain uncertain strings and Persian code-switching as marked in the source; the author's transcription is provisional.
