@@ -7065,3 +7065,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: `815ad7a99889270d7818c9568a0effbe53944703`
 - سەرچاوە: Belelli (2021), §3.4.2, pp.106–107, examples (142)–(145).
 - ناوەڕۆک: شیکردنەوەی چوارڕەهەندیی هاوشێوەیی و جێگۆڕکێی جێناوە نیشاندەرەکان لەگەڵ جێناوی کەسیی سێیەم؛ جیاکردنەوەی =aی IND و DRCT لە نیشانەی DEM.
+
+
+## بەشی ٣٢٦ — جێناوە کەسییە سەربەخۆکانی هەرسینی و کەسی سێیەم
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Independent_Personal_Pronouns_Third_Person_Section_326_v0_1.md`
+- Commit: `79893d49d864502feade68aaa621b632f7022490`
+- سەرچاوە: Belelli (2021), §3.3.1, pp.93–95؛ §3.4.2, pp.105–107؛ نموونەکانی (96)–(97).
+- ناوەڕۆک: خشتەی جێناوە سەربەخۆکان؛ هاوبەشیی فۆرمی و کارکردنی öw/ava و awāna؛ کارکردنی ڕێزمانیی جێناوە سەربەخۆکان؛ جیاکردنەوەی =aی IND لە DEM.
