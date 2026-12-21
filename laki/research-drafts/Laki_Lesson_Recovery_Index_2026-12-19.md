@@ -6736,3 +6736,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Verified blob SHA: `c24bcc702f38d3c75769f81e930954e7cf18bd24`
 - Scope: Belelli (2021), §3.1.3.2 pp.77–79 and §3.1.5.1–2 pp.83–86; attested Text 1 example [6:49] `xišt=i tiɫā-īk=a`; comparison with [1:20] and [1:21] for indefinite suffix variation.
 - Caveats: functions of `=a` differ by context (DRCT/COP/CMPD); distinguish the Text 1 token from cross-text grammar examples; Harsini-specific evidence only.
+
+
+## Section 286 — Nameyna: present-tense verbal agreement and bound pronouns
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Verbal_Agreement_Section_286_v0_1.md`
+- Commit: `772a9c420410604366ede8a75eba29820eabeff2`
+- Verified blob SHA: `6acb09b862c50be4a5872687340e05ec1d2a52fb`
+- Scope: Belelli (2021), §3.13.5, Table 12 and examples (319)–(321); Text 1 tokens [1:20], [1:21], [6:65]; contrast with cross-text plural examples (61)–(63).
+- Caveats: distinguish verbal endings from equals-marked bound pronouns; examples from Texts 2 and 4 are explicitly not *Nameyna* tokens; Harsini-specific evidence only.
