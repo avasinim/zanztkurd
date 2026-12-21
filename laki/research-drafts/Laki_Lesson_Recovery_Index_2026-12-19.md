@@ -6871,3 +6871,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), §3.14.1, pp.195–196; examples (411)–(415); Text 4 [4:136], Text 1 [1:46], Text 2 [2:18].
 - Analysis: additive coordination with enclitic `=ö` [4:136]; negative coordination `na ...(=ö) na` in Nameyna [1:46]; alternative patterns `či ...(=ö) či`, `yā`, `yā ...(=ö) yā`; adversative `valī` in Text 2 [2:18].
 - Caveats: [4:136] is Text 4; [2:18] is Text 2; only [1:46] is a Nameyna example in this section. Keep `valī` distinct from Nameyna discourse particle `valā`. Conversational examples (413)–(414) are not Nameyna tokens.
+
+
+## Section 302 — Harsini discourse particles and paratactic clause linkage
+- File: `laki/research-drafts/Course2_Harsini_Clause_Linkage_Discourse_Particles_Parataxis_Section_302_v0_1.md`
+- Verified blob SHA: `69d66c6833f898797b05956b79c159d2dd542c69`
+- Scope: Belelli (2021), §3.14.1, pp.196–197; example (416), Chapter 6, Text 1 [1:68].
+- Analysis: discourse-linking items include `=īš` ‘too/also’, `anü` ‘then’, `faqat` ‘only/just’, `āxir` ‘finally’, `řāsī` ‘by the way’, and `yaʕnī` ‘that is to say’. Nameyna [1:68] presents three successive predicates without an overt conjunction between each clause, illustrating paratactic linkage.
+- Caveats: English ‘and’ in the translation does not license inserting Harsini `=ö` into the transcription. Do not classify all discourse particles as conjunctions or infer cause/purpose from narrative sequence.
