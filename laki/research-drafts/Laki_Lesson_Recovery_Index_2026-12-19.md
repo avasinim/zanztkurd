@@ -6786,3 +6786,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), §3.13.5 Table 13 p.161; §3.13.6.3 pp.167–169; Text 1 [1:66] `b-ār-an`, `ka-n`; [1:108] `bi-sā-ø`.
 - Analysis: 2SG `-ø`; 2PL `-in/-an`, reduced `-n` after stems ending in /ā/ or /a/; `ka-n` is the reduced 2PL imperative, not 3PL indicative.
 - Editorial note: supplements Section 290 with the second imperative form `ka-n` from the same Text 1 unit [1:66]; Section 290's `b-ār-an` and `bi-sā-ø` are retained.
+
+
+## Section 292 — Nameyna: clitic attachment and epenthesis around imperative forms
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Imperative_Clitic_Epenthesis_Section_292_v0_1.md`
+- Commit: `c4b944324fc35c5f20b9364c09b4b40c5f9b1e9b`
+- Verified blob SHA: `44917bb2dfca18bfd8b10357248d92c1781ecfef`
+- Scope: Belelli (2021), §2.5.2 p.67; §3.13.6.3 pp.167–169; Text 1 [1:66], [1:108]; comparative [4:151] and Fattah (2000:460).
+- Analysis: 2SG imperative ending `-ø`; epenthetic /t/ may break hiatus before a following bound pronoun/clitic; `bi-ka-t=ā` is comparative, not Nameyna.
+- Caveats: Nameyna imperatives [1:66], [1:108] do not attest the specific 2SG+clitic epenthesis environment; `ařā=m` [1:66] is a clitic on the preceding adpositional form; nasal /n/ example [4:151] is from Text 4 and is a separate process.
