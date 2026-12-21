@@ -7072,3 +7072,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: `79893d49d864502feade68aaa621b632f7022490`
 - سەرچاوە: Belelli (2021), §3.3.1, pp.93–95؛ §3.4.2, pp.105–107؛ نموونەکانی (96)–(97).
 - ناوەڕۆک: خشتەی جێناوە سەربەخۆکان؛ هاوبەشیی فۆرمی و کارکردنی öw/ava و awāna؛ کارکردنی ڕێزمانیی جێناوە سەربەخۆکان؛ جیاکردنەوەی =aی IND لە DEM.
+
+
+## بەشی ٣٢٧ — جێناوە بەستراوەکانی هەرسینی و ئەڵۆمۆرفی
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Bound_Personal_Pronouns_Table8_Allomorphy_Section_327_v0_1.md`
+- Commit: `56ef2d0e7f8cdd197c09bedbfb175742ae1f6391`
+- سەرچاوە: Belelli (2021), §3.3.2, pp.96–99, Table 8, examples (101)–(114).
+- ناوەڕۆک: خشتەی جێناوە بەستراوەکان؛ ئەڵۆمۆرفی =m/=t و =e/=y؛ نموونەکانی 101،102،109–114؛ ڕیزبەندیی کلیتیک و جیاکردنەوەی =aی IND.
