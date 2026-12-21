@@ -6752,3 +6752,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Verified blob SHA: `7c2d312f64d1d6ddffbc73d433a8b63cf70e294d`
 - Scope: Belelli (2021), §3.13.7.1–2 pp.169–171 and §3.13.8.1 pp.173–174; *Nameyna* tokens [6:30], [6:112], [1:132–134]; contrast between Preterite and Present Perfect.
 - Caveats: paradigm examples are distinguished from story tokens; no unrecorded past transitive agent clitic is inferred; Past Subjunctive discussion remains provisional as in the source.
+
+
+## Section 288 — Nameyna: complex verbs, light verbs and verbal particles
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Complex_Verbs_Section_288_v0_1.md`
+- Commit: `6031e2face5b86c02687b4f1c72394acab5d0eb7`
+- Verified blob SHA: `bfc849de53f6a09bf3b3fa5eda5f659e78ca20d8`
+- Scope: Belelli (2021), §3.13.2–3.13.2.2 pp.152–156; Text 1 [1:67], [1:132–134]; light verbs `kird-/ka-`, `bī-/bu-`, `āwird-/ār-`; distinction between cvc predicates and ordinary noun phrases.
+- Caveats: classification of `birsāq bi-k-e` as cvc is left open pending Chapter 7 glossary verification; `tamām=a mow` is described without forcing lexicalization; general grammar examples are not all Text 1 tokens.
