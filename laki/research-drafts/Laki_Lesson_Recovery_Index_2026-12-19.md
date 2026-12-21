@@ -7433,3 +7433,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - سەرچاوە: Belelli (2021), §3.9.1 و باسکردنی پۆلی هاوەڵکارەکان.
 - ناوەڕۆک: کۆتاییی -āna و -akī لە هاوەڵکاریی فارسی‌ڕەچەڵەک؛ -an لە هاوەڵکاریی عەرەبی‌ڕەچەڵەک؛ پشکنینی فۆرمەکانی amānatī و nāxwidāgā(h).
 - ڕاستکردنەوە: -ānī و -(y)atī وەک پاشگری سەلمێنراو نەناسێنراون؛ کۆتاییی وشەی وەرگیراو بەڵگەی بەرهەمداریی پاشگر نییە. `main` دەستکاری نەکراوە.
+
+
+## بەشی ٣٧٤ — مۆرفۆلۆژیی پلەی بەراورد و باڵاترین
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Comparative_Superlative_Adjective_Morphology_Four_Field_Audit_Section_374_v0_1.md`
+- Commit: `9ac1bc243465531b1732bb1f378d1fe9afc8d731`
+- سەرچاوە: Belelli (2021), §3.2.1, pp.91–92؛ PDFی فەرمی UNIOR.
+- ناوەڕۆک: -tir بەراورد، -tirik ئەلوۆمۆرفی ناوچەیی، -tirīn باڵاترین (= -tir + -īn)؛ پێوەری بەراورد va/až؛ فۆرمە ناڕێک و میراتییەکان و دووبارەکردنەوە.
+- نموونەکان: badmaza-tir، qöl-tirik=a، nizīktirīn، dürtirīn، be(h)tarīn řī، xutir/xāstir، zīyātir/firatir، bīštir.
+- تێبینی: فۆرمی PDFی فەرمی qöl-tirik=a پارێزراوە؛ جیاوازیی نووسینی وەشانەکان بەبێ بەڵگە یەکخراو نەکراوە. `main` دەستکاری نەکراوە.
