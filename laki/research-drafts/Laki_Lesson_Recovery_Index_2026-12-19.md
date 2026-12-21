@@ -6769,3 +6769,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), §2.5.1 and §3.13.4 pp.159–160; Nameyna tokens [1:18], [1:83], [1:129], [1:132]; comparison with [2:16].
 - Evidence: `ni-mow` NEG-IND.become.PRS.3SG; `na-řas-e` NEG-reach.PRS-3SG; `*na-wu` NEG-become.PRS.3SG; `nīya` NEG.COP.PRS.3SG.
 - Caveats: [2:16] prohibitive is from Text 2, not Nameyna; preserve the asterisk on the underlying form `*na-wu`; do not conflate negative copula `nīya` with prefixed lexical verbs.
+
+
+## Section 290 — Nameyna: imperative forms, commands and prohibitives
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Imperative_Section_290_v0_1.md`
+- Commit: `d26a6f68620037d69475149c26c249f3a4ef501c`
+- Verified blob SHA: `7743f296aae7215dd3c010b9a6e83227760b7d4e`
+- Scope: Belelli (2021), §3.13.6.3 pp.167–169; Chapter 6, Text 1 tokens [1:66] `b-ār-an` (IMP.2PL) and [1:108] `bi-sā-ø` (IMP.2SG); comparison with Text 2 [2:16].
+- Caveats: [2:16] `na-kwiš-a=m` is not a Nameyna token; no negative imperative in Text 1 is claimed; preserve the distinction between 2SG zero ending and 2PL `-an`.
