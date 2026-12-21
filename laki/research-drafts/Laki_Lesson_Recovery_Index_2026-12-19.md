@@ -6803,3 +6803,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), Chapter 6, Text 1 [1:3], [1:7], [1:29], [1:66], [1:108].
 - Analysis: requested entity with ‘bring’ [1:3]; recipient `ař=e` [1:7]; benefactive `ařā=m` [1:29], [1:66]; result/material `nameyn-ī` [1:29]; instrumental `va pař` and locative `bin mil=yān` [1:108].
 - Caveats: clitics attach to prepositions where shown; do not turn prepositional clitics into verbal object suffixes; do not insert an unexpressed object into [1:108]; `nameyn-ī` is treated cautiously as result/material rather than conclusively as direct object.
+
+
+## Section 294 — Nameyna: purpose clauses and finite subjunctive marking
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Purpose_Clauses_Section_294_v0_1.md`
+- Verified blob SHA: `1ef8c30cfd7fe5207eb67b70c2539470533053af`
+- Scope: Belelli (2021), §3.13.6.2, §3.13.9.1, §3.14.2.3; Chapter 6, Text 1 [1:132].
+- Analysis: `tā` introduces the purpose reading ‘so that’; the dependent predicate `na-řas-e` is NEG-reach.PRS-3SG, a finite negative Present Subjunctive. The demonstrative/possessor phrase `ī bowa das=e=a` retains its nominal clitic and directional particle; `mi` is an independent 1SG form.
+- Caveats: only one *Nameyna* purpose token is analysed here; the general note about infinitival purpose clauses is not evidence that [1:132] is infinitival. Do not invent its matrix clause or broader discourse context.
