@@ -7383,3 +7383,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - ناوەڕۆک: شیکردنەوەی `-a` بۆ ناوی شتی دیاریکراو، ناوی کردار، و وشە ئاڵۆزە کردارییەکان؛ جیاکردنەوەی `-a`ی وشەدروستکەر لە `-a`ی DEF و `=a`ی clitic.
 - نموونە سەرەکییەکان: `sifīda xā`, `čil(l)a`, `čuwīna`, `nameyna`, `zardīna xā`, `xana`, `qwitqwitkara`, `(māɫ)hāɫunīšāndara`.
 - سنوور: پشکنینی دەقی searchable ـە؛ وێنەی PDF و دەنگ پشکنین نەکراون؛ پاشکۆی توێژینەوەییە و `main` دەستکاری نەکراوە.
+
+
+## بەشی ٣٦٨ — پاشگرە بچووککەرەوە و نازدارەکانی هەرسین
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Derivation_Diminutive_Hypocoristic_Suffixes_Four_Field_Audit_Section_368_v0_1.md`
+- Commit: `b89ea4b21d729cadf6c8e2f3676d1ec50dbb77a4`
+- سەرچاوە: Belelli (2021), §4.1, pp.215–216.
+- پاشگرەکان: `-aɫa, -üla, -ik/-ka, -ak, -ča, -čik/-čka, -jik`؛ نموونەکان: `büčkaɫa`, `mamüla`, `sarik/sarka`, `pāčik/pāčka/pāča`, `qālīča` و وشە جێگیرەکانی بەشی ٣.
+- تێبینی: دابەشکردنی وشە جێگیرە نادیارەکان بە دڵنیایی دانەنراوە؛ پاشکۆی توێژینەوەییە و `main` دەستکاری نەکراوە.
