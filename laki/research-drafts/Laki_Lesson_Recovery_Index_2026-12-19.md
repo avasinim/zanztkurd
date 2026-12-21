@@ -7058,3 +7058,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: `4e7fc9dabbda47775e972c5616f28427b4f5a495`
 - سەرچاوە: Belelli (2021), §3.4.1–3.4.2, pp.104–107؛ Fattah (2000:250) وەک لە Belelli وەرگیراوە.
 - ناوەڕۆک: جیاوازیی هاوەڵناوی نیشاندەر (ī/e, a) و جێناوی نیشاندەر (ya, ava, yāna/yānala, awāna/awānala)، شیکردنەوەی چوارڕەهەندیی نموونەکانی (136)–(141)، و سنووری نێوان دوو پۆلەکە لە نموونەکانی (143)–(145).
+
+
+## بەشی ٣٢٥ — تێکەڵبوونی جێناوی نیشاندەر و جێناوی کەسیی سێیەم
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Demonstrative_Personal_Pronoun_Overlap_Examples_142_145_Section_325_v0_1.md`
+- Commit: `815ad7a99889270d7818c9568a0effbe53944703`
+- سەرچاوە: Belelli (2021), §3.4.2, pp.106–107, examples (142)–(145).
+- ناوەڕۆک: شیکردنەوەی چوارڕەهەندیی هاوشێوەیی و جێگۆڕکێی جێناوە نیشاندەرەکان لەگەڵ جێناوی کەسیی سێیەم؛ جیاکردنەوەی =aی IND و DRCT لە نیشانەی DEM.
