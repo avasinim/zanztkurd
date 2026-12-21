@@ -6663,3 +6663,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - سەرچاوە: Belelli (2021), §3.14.2.3, pp.202–208, examples (432)–(453).
 - بابەت: ڕستە هاوەڵکارییەکانی کات، مەبەست، ئەنجام، هۆکار و دانپێدانان؛ هاوبەندییە سادە و ئاڵۆزەکان؛ بەکارهێنانی ki و گۆڕاوەکانی؛ ڕێکخستنی parataxis؛ هەڵبژاردنی Indicative/Subjunctive.
 - تێبینی: سەرچاوە هیچ نموونەیەکی تۆمارکراوی ڕستەی بەراوردی نادات. پشکنینی وێنە و دەنگ ماوە؛ توێژینەوەی پێشکەشکراوە، نەک وانەی بڵاوکراوە.
+
+
+## بەشی ٢٧٨ — ڕستە مەرجییەکان لە لەکیی هەرسین
+- فایل: `laki/research-drafts/Course2_Harsini_Conditional_Clauses_Section_278_v0_1.md`
+- سەرچاوە: Belelli (2021), §3.14.2.4, pp.208–211، نموونەکانی (454)–(463).
+- بابەت: protasis و apodosis؛ مەرجی ئەگەری؛ مەرجی داهاتوو بە ڕووداوی پێشینە؛ مەرجی دژەواقعیی ڕابردوو؛ a(ga)r، va šartī (ki)، ma(ga)r (ya ki)، arā na؛ جیاوازیی Present Subjunctive، Past Subjunctive، Indicative و Imperfective.
+- تێبینی: نموونەکانی Fattah لە نموونەکانی کۆرپەسی Belelli جیا کراونەتەوە؛ ڕێگەپێدانی Imperfective لە protasis نادیارە؛ پشکنینی وێنە و دەنگ ماوە. توێژینەوەی پێشکەشکراوە، نەک وانەی بڵاوکراوە.
