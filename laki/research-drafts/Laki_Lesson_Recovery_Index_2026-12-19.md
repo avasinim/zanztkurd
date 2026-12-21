@@ -7163,3 +7163,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - بابەت: پێکهاتەکانی `va/=a ... =(a)rā`، `va/=a ... =(i)rā`، `va/=a mil ... =arā`، `va/=a ... =ā`؛ گۆڕانی ئەگەری `=ava`؛ نموونەکانی (287)–(293)؛ بەکارهێنانی پاشگر بە تەنیا و پەیوەندیی ئەگەری بە پاشگرە کردارییەکان.
 - سەرچاوە: Belelli (2021), §3.11.3, pp.141–142; Fattah (2000:637) بە ناوبژیوانی Belelli.
 - Commitی بەش: `e2c865c8437350d03ee10a852bc628c90c07a8ac`
+
+
+## بەشی ٣٤٠ — هاوبەشگرەکان و هاوبەشکردنی وشە و گروپی وشە لە هەرسینی
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Conjunctions_Coordination_Section_340_v0_1.md`
+- بابەت: هاوبەشگری لکێنراوی `=ö`، دووبارەکردنەوە لە لیستدا، بەکارهێنانی لەگەڵ `=īš`، هاوبەشگرە دووبەشییەکانی `(h)am ... (h)am`، `či ... či`، `na ... na` و هاوبەشگری `yā`.
+- سەرچاوە: Belelli (2021), §3.12, pp.143–144, examples (294)–(300); بەڵگەی کتێب لە University of Bamberg repository.
+- Commitی بەش: `e020a2277121f5953ca3de88ede30a9678551714`
