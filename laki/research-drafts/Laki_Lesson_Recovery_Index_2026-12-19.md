@@ -6879,3 +6879,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), §3.14.1, pp.196–197; example (416), Chapter 6, Text 1 [1:68].
 - Analysis: discourse-linking items include `=īš` ‘too/also’, `anü` ‘then’, `faqat` ‘only/just’, `āxir` ‘finally’, `řāsī` ‘by the way’, and `yaʕnī` ‘that is to say’. Nameyna [1:68] presents three successive predicates without an overt conjunction between each clause, illustrating paratactic linkage.
 - Caveats: English ‘and’ in the translation does not license inserting Harsini `=ö` into the transcription. Do not classify all discourse particles as conjunctions or infer cause/purpose from narrative sequence.
+
+
+## Section 303 — Harsini clitics, conjunctions and morpheme boundaries
+- File: `laki/research-drafts/Course2_Harsini_Clitics_Conjunctions_Morpheme_Boundaries_Section_303_v0_1.md`
+- Verified blob SHA: `790452907cd1ecf88adf53fdb3c253e483ee01fc`
+- Scope: Belelli (2021), §§3.1.6.1–3.1.6.2, 3.12 and 3.14.1; examples (67)–(73), (294)–(296), [1:15], [4:126], [4:136], [5:18].
+- Analysis: distinguishes coordinating clitic `=ö` ‘and’, additive particle `=īš` ‘too/also’, relative particle `=ī`, bound pronouns, and demonstrative `=a`; records clitic stacking and host attachment.
+- Caveats: `=ī` is formally ambiguous with the indefinite marker and 3SG bound pronoun; `=a` is homophonous with other particles/copular forms. Resolve by syntax, host, distribution and gloss, not spelling alone. Examples from multiple texts and conversation are not all Nameyna tokens.
