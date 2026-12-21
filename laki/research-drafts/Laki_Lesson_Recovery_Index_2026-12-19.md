@@ -7458,3 +7458,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - سەرچاوە: Belelli (2021), §4.3.1, pp.220–222.
 - ناوەڕۆک: پێناسەی پێکهاتە هاوتاکان و شیکردنەوەی چوارڕەهەندیی `damřü`, `žinšü`, `darpeykar`, `šöso`, `daspā`, `taktanyā`, `kamkwitī`, `fitöfāmīl`, `qāčöqwil`, `damöřü`, `baraftāw`.
 - تێبینی: `daspā` بە نیشانەی گومان پارێزراوە؛ جیاوازیی پێکهاتەی بێ `=ö` و بە `=ö` تۆمار کراوە؛ نموونەی کردار-بنەما لە ماددەی بەردەستدا نییە. پاشکۆی توێژینەوەییە و `main` دەستکاری نەکراوە.
+
+
+## بەشی ٣٧٧ — پێکهاتە دیاریکەرە پشتبەستووەکانی هەرسین
+- فایل: laki/research-drafts/Course2_Laki_Harsini_Dependent_Determinative_Compounds_Four_Field_Audit_Section_377_v0_1.md
+- Commit: 0d6b0c633d4932711273cdb4f6f7603377f7cf5a
+- سەرچاوە: Belelli (2021), §4.3.2, pp.222–225؛ ئاماژەی بەراوردی Paul (2009:548) بۆ -r.
+- ناوەڕۆک: جیاکردنەوەی dependent compounds لە copulative؛ پەیوەندیی خاوەندارێتی/حاڵەتی؛ ڕیزبەندیی جیاوازی دیاریکەر و سەر؛ پێکهاتەی ناو+ناو، ناو+توخمە کردارەوە، وشەکانی خێزانی بە zā-، و پاشگری دووەمی -ī.
+- نموونەکان: šübirā، birāžin، bowažin، hāɫužin، mamužin، kwiř pādišā، kaf köwš، kwinā pit، pišt čam، sarā، šīrxwar، fātakar، xanabanān، ziɫatirik، hāɫuzā، birārzā، ditarzā، kwiřarzā، dasgīrānī، nāmzadī.
+- تێبینی: بۆشاییی نووسین پارێزراوە؛ gā(h) و xāna بەبێ بەڵگەی زیاتر وەک پاشگری گشتی دانەنراون؛ -r نیشانەیەکی کۆنی پەیوەندیی خێزانییە. پشکنینی وێنەی PDF و دەنگ هێشتا ماوە؛ main دەستکاری نەکراوە.
