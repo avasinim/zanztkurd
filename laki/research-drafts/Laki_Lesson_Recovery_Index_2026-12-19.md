@@ -6620,3 +6620,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Central syntax: all modal constructions in this subsection require a Subjunctive dependent verb. Impersonal forms do not encode the agent; absent an independent pronoun, its person is recovered from the dependent verb's personal ending. Negation is expressed on the dependent verb in the impersonal modal-particle constructions.
 - Examples (390)–(403) are recorded using the four-part method: source form, morphological segmentation, word-by-word gloss, and linguistic analysis. Corpus references remain source locators, not independently listened-to recordings.
 - Evidence cautions: Present `xā-` occurs once and is tentatively considered Persian-modelled; `eyt-/e-` is the more frequent Present form; Past `xās(t)-` is the only Past stem reported. Example (393) has an obscured/corrupted 3SG `bīn` form in searchable text extraction and requires visual page/audio verification. Harsini-specific research draft only; not learner-facing publication text.
+
+
+## بەشی ٢٧٢ — دۆخی جەستەیی، دەروونی و هەستی
+- فایل: `laki/research-drafts/Course2_Harsini_Expressions_of_Physical_Mental_Emotional_States_Section_272_v0_1.md`
+- سەرچاوە: Belelli (2021), §3.13.14, pp.193–195, examples (404)–(410).
+- بابەت: نەویستن، پەسەندکردن، برسێتی/تینوێتی، ئاگاداربون، تێگەیشتن؛ جێناوی لکێنراوی ئەزموەر و ڕۆڵی Subject.
+- دۆخ: توێژینەوەی پێشکەشکراو v0.1؛ پشکنینی وێنەی لاپەڕە، گوێگرتنی دەنگ و پشتڕاستکردنەوەی قسەکەر ماوە؛ بڵاو نەکراوەتەوە.
