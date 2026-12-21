@@ -7093,3 +7093,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: `6332d0a2e71d57ae08a50d99a6a580548265a42c`
 - سەرچاوە: Belelli (2021), §3.3.3, pp.100–103, Table 9, examples (121)–(129); Fattah (2000).
 - ناوەڕۆک: نیشانەی `wiž`، هاوئاماژەیی بە بکەر، کارکردەکانی بەرکاری/پێشگر/خاوەنداری، بەکارهێنانی جەختی و بابەتی، و `yak` بۆ واتای یەکتر؛ جیاکردنەوەی `yaktir(ik)ī`ی تۆمارکراوی فەتتاح لە داتای هەرسینی.
+
+
+## بەشی ٣٣٠ — جێناوە نادیارەکان و پێکهاتەکانی yak و tir
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Indefinite_Pronouns_Yak_Tir_Section_330_v0_1.md`
+- Commit: `5b942f8deb1532c6acee7339e0da01f1e99079f8`
+- سەرچاوە: Belelli (2021), §3.6, pp.111–120; §3.6.1, pp.118–120; examples (171)–(217); Fattah (2000).
+- ناوەڕۆک: yak(ī)/yek(ī)، -tir/-tirik، پێکهاتەکانی yak-tir-ī و yak-ī-tir؛ جیاوازیی «یەکێکی تر» لە «یەکتر»؛ شیکردنەوەی نیشانەی -ī و سنووری بەڵگە.
