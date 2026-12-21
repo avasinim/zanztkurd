@@ -6720,3 +6720,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - سەرچاوە: Belelli (2021), §3.13.8.1, pp.173–175، نموونەی [1:132–134]؛ Chapter 6, Text 1: Nameyna, pp.343–374؛ Corpus and Sound Files, DOI: 10.48564/unibafd-53x0k-zxv69.
 - بابەت: شیکردنەوەی چوار-ئاستیی فۆرمەکانی kird-im=a، hāt-im=a و biřī=a؛ پێکهاتەی Perfect؛ جیاوازیی مۆرفیم و کلیتیک بە نیشانەکانی - و =؛ واتای NA بە نەشیکراو.
 - سنووری بەڵگە: NA لە biř-ī=a وەک نەشیکراو پارێزراوە؛ شیکردنەوەکە تەنیا نموونەی [1:132–134] دەگرێتەوە و جێگرەوەی دەقنووسیی تەواوی Chapter 6 نییە. توێژینەوەی پێشکەشکراوە، بڵاو نەکراوەتەوە.
+
+
+## Section 284 — Nameyna: initial interlinear and morphological analysis
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Morphological_Analysis_Section_284_v0_1.md`
+- Commit: `4c8d8d402476c09bb84045f63b81b6463dd639d1`
+- Verified blob SHA: `36dfad0743c64d7fc857aefab401170c69d64c29`
+- Scope: selected opening units [6:1]–[6:48] from Belelli (2021), Chapter 6, pp. 343–370 onward; source transcription, interlinear morphology, clitic boundaries, verbal forms, indefinite marking, and methodological cautions.
+- Caveats: this is a partial analysis of the opening units only, not a full re-edition; retain uncertain strings and Persian code-switching as marked in the source; the author's transcription is provisional.
