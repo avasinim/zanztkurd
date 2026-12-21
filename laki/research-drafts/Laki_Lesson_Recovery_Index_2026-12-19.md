@@ -6887,3 +6887,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), §§3.1.6.1–3.1.6.2, 3.12 and 3.14.1; examples (67)–(73), (294)–(296), [1:15], [4:126], [4:136], [5:18].
 - Analysis: distinguishes coordinating clitic `=ö` ‘and’, additive particle `=īš` ‘too/also’, relative particle `=ī`, bound pronouns, and demonstrative `=a`; records clitic stacking and host attachment.
 - Caveats: `=ī` is formally ambiguous with the indefinite marker and 3SG bound pronoun; `=a` is homophonous with other particles/copular forms. Resolve by syntax, host, distribution and gloss, not spelling alone. Examples from multiple texts and conversation are not all Nameyna tokens.
+
+
+## Section 304 — Indefinite suffix, relative particle and 3SG bound pronoun
+- File: `laki/research-drafts/Course2_Harsini_Indefinite_Relative_BoundPronoun_Section_304_v0_1.md`
+- Verified blob SHA: `3936ac0f8c4b2257f30b99f436bb0bd4c5d6b68d`
+- Scope: Belelli (2021), §§2.5.3, 3.1.3.2, 3.1.6.1 and 3.3.2; examples (43)–(45), (67)–(68), (101)–(108).
+- Analysis: distinguishes indefinite suffix `-ī/-e`, relative particle `=ī`, and 3SG bound pronoun `=ī/=e` using host, syntax, gloss and discourse reference.
+- Caveats: Example (68) remains explicitly ambiguous (`INDF1/REL?`); the source does not establish a categorical gender distinction between 3SG forms `=ī` and `=e`. Examples come from multiple texts, not exclusively Nameyna.
