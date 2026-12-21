@@ -6829,3 +6829,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Analysis: Text 1 temporal adverbs include `baʕdan` ‘afterwards’, `dī` ‘then’, `so/sob(h)` ‘next day/morning’, `zü` ‘early’ and `duwāra` ‘again’. The temporal conjunctional phrase `iska gi` [1:134] marks immediate succession: ‘As soon as he found me, he slaughtered the kids.’
 - Evidence distinction: broader temporal constructions `ki`, `tā`, `baʕd (a ya) ki`, `vaxtī (ki)`, `zamānī (ki)` are described with comparative examples [2:3], [2:12], [2:54], [5:40], [6:186–188]; do not misattribute those examples to Text 1.
 - Caveats: temporal adverbs are not subordinate conjunctions; the [1:134] relation is immediate succession, not automatically cause or purpose.
+
+
+## Section 297 — Harsini causal clauses and reason marking
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Causal_Clauses_Section_297_v0_1.md`
+- Verified blob SHA: `f24adb0180bc3c3520cffdfb21e1c3fdbd02923c`
+- Scope: Belelli (2021), §3.14.2, pp.197–198; §3.14.2.3, pp.206–207; examples (450)–(452).
+- Analysis: causal adverbial clauses may be introduced by generalized complementizer `ki`, or conjunctional phrases `čü(n) (ki)`, `ařā (ya ki)`, and `bi xātir (ya ki)`. Examples (450)–(452) illustrate the patterns and their clause relations.
+- Evidence distinction: examples (450)–(452) are conversational corpus data, not Text 1 (*Nameyna*). No causal token is attributed to the folktale in this section. Paratactic relations may be inferred from context when a subordinating element is omitted.
+- Caveats: do not equate temporal succession with causation; `ki` is a generalized complementizer and its causal interpretation is contextual.
