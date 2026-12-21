@@ -6795,3 +6795,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), §2.5.2 p.67; §3.13.6.3 pp.167–169; Text 1 [1:66], [1:108]; comparative [4:151] and Fattah (2000:460).
 - Analysis: 2SG imperative ending `-ø`; epenthetic /t/ may break hiatus before a following bound pronoun/clitic; `bi-ka-t=ā` is comparative, not Nameyna.
 - Caveats: Nameyna imperatives [1:66], [1:108] do not attest the specific 2SG+clitic epenthesis environment; `ařā=m` [1:66] is a clitic on the preceding adpositional form; nasal /n/ example [4:151] is from Text 4 and is a separate process.
+
+
+## Section 293 — Nameyna: argument structure and oblique complements in imperative clauses
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Imperative_Argument_Structure_Section_293_v0_1.md`
+- Verified blob SHA: `b1af468fdff05388c99b8cc9bb3a67e171f7f21a`
+- Scope: Belelli (2021), Chapter 6, Text 1 [1:3], [1:7], [1:29], [1:66], [1:108].
+- Analysis: requested entity with ‘bring’ [1:3]; recipient `ař=e` [1:7]; benefactive `ařā=m` [1:29], [1:66]; result/material `nameyn-ī` [1:29]; instrumental `va pař` and locative `bin mil=yān` [1:108].
+- Caveats: clitics attach to prepositions where shown; do not turn prepositional clitics into verbal object suffixes; do not insert an unexpressed object into [1:108]; `nameyn-ī` is treated cautiously as result/material rather than conclusively as direct object.
