@@ -6838,3 +6838,11 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Analysis: causal adverbial clauses may be introduced by generalized complementizer `ki`, or conjunctional phrases `čü(n) (ki)`, `ařā (ya ki)`, and `bi xātir (ya ki)`. Examples (450)–(452) illustrate the patterns and their clause relations.
 - Evidence distinction: examples (450)–(452) are conversational corpus data, not Text 1 (*Nameyna*). No causal token is attributed to the folktale in this section. Paratactic relations may be inferred from context when a subordinating element is omitted.
 - Caveats: do not equate temporal succession with causation; `ki` is a generalized complementizer and its causal interpretation is contextual.
+
+
+## Section 298 — Nameyna: result clauses and consequence marking
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Result_Clauses_Section_298_v0_1.md`
+- Verified blob SHA: `26a56e0e6a4f6775c625ecd157119f77fdc0bcd6`
+- Scope: Belelli (2021), §3.14.2.3, pp.206–207; example (449), Chapter 6, Text 1 [6:85–86].
+- Analysis: Harsini result clauses may use `ki`, `va jürī (ki)` ‘in a way that’, or parataxis. Text 1 [6:85–86] is the paratactic example: `ī šü=a aqira kwišt-e=as-a=m […] ni-m-ā-m`, ‘this husband (of mine) has beaten me so much […] I won’t come (back)’. The scalar expression `aqira` ‘so much’ supports the consequence relation.
+- Caveats: preserve the source ellipsis; do not reconstruct omitted material or insert an unattested `ki`. Distinguish result from cause and purpose. `va jürī (ki)` is general Harsini description, not a Text 1 token established here.
