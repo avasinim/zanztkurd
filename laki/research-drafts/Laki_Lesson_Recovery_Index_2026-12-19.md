@@ -6820,3 +6820,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Analysis: `a(ga)r` is the most frequent conditional conjunction. Realizable present/immediate-future protases normally use Present Subjunctive, with Present Indicative or Imperative in the apodosis; conditions anterior to future consequences can use past forms interpreted as Past Subjunctive; counterfactual past protases use Past Subjunctive with Imperfective apodoses.
 - Evidence separation: [2:18] is Text 2; [5:39] Text 5; [6:166] Text 6; (459) is attributed to Fattah (2000). These are comparative Harsini data, not *Nameyna* tokens. No unverified conditional example has been inserted into Text 1.
 - Caveat: Belelli notes uncertainty about Imperfective use in the protasis instead of Past Subjunctive in counterfactual conditionals.
+
+
+## Section 296 — Nameyna: temporal clauses and narrative event sequencing
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Temporal_Clauses_Section_296_v0_1.md`
+- Verified blob SHA: `3d4369a0631f7088a5e8478de8a5202a57861395`
+- Scope: Belelli (2021), §3.9.2, p.127; §3.14.2.3, pp.202–205; Chapter 6, Text 1 [1:16], [1:63], [1:92], [1:103], [1:134].
+- Analysis: Text 1 temporal adverbs include `baʕdan` ‘afterwards’, `dī` ‘then’, `so/sob(h)` ‘next day/morning’, `zü` ‘early’ and `duwāra` ‘again’. The temporal conjunctional phrase `iska gi` [1:134] marks immediate succession: ‘As soon as he found me, he slaughtered the kids.’
+- Evidence distinction: broader temporal constructions `ki`, `tā`, `baʕd (a ya) ki`, `vaxtī (ki)`, `zamānī (ki)` are described with comparative examples [2:3], [2:12], [2:54], [5:40], [6:186–188]; do not misattribute those examples to Text 1.
+- Caveats: temporal adverbs are not subordinate conjunctions; the [1:134] relation is immediate succession, not automatically cause or purpose.
