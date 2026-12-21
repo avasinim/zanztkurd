@@ -6854,3 +6854,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), Chapter 6, Text 1 [1:30], [1:79], and lexicon entry `valī` with Text 2 example [2:10].
 - Analysis: Nameyna `valā` is translated ‘Well’ and functions as an interjection/discourse marker in [1:30] and [1:79]. The adversative conjunction `valī` means ‘but’ and is illustrated separately in Text 2 [2:10].
 - Caveats: do not conflate `valā` and `valī`; do not attribute [2:10] to Nameyna. The [2:10] verbal segmentation is explicitly provisional and requires verification against the full source gloss before teaching use. No concessive subordinate clause is claimed from these tokens.
+
+
+## Section 300 — Consolidated review of Harsini clause relations and discourse linkage
+- File: `laki/research-drafts/Course2_Harsini_Syntax_Clause_Types_Consolidated_Review_Section_300_v0_1.md`
+- Verified blob SHA: `fc6b08357824dc0b901a4c8de07a8156a1809b00`
+- Scope: Belelli (2021), §§3.14.1–3.14.2 and Chapter 6, Text 1; synthesis of Sections 274–299.
+- Contents: consolidated inventory of coordination, adversative linkage, complement and relative clauses, adverbial clauses, conditional, temporal, causal, purpose, result and discourse particles; evidence-provenance matrix separating Nameyna tokens from examples in other texts and conversation; decision procedure and four-field example-analysis template.
+- Key Nameyna evidence retained: purpose [1:132], temporal succession [1:134], result [6:85–86], and discourse-particle `valā` [1:30], [1:79].
+- Caveats: this is an editorial synthesis, not a new corpus transcription. Do not conflate `valā` and `valī`; do not attribute comparative examples to Nameyna; preserve source ellipses and uncertainties.
