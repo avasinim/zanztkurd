@@ -7079,3 +7079,10 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Commit: `56ef2d0e7f8cdd197c09bedbfb175742ae1f6391`
 - سەرچاوە: Belelli (2021), §3.3.2, pp.96–99, Table 8, examples (101)–(114).
 - ناوەڕۆک: خشتەی جێناوە بەستراوەکان؛ ئەڵۆمۆرفی =m/=t و =e/=y؛ نموونەکانی 101،102،109–114؛ ڕیزبەندیی کلیتیک و جیاکردنەوەی =aی IND.
+
+
+## بەشی ٣٢٨ — کارکردە ڕێزمانییەکانی جێناوە بەستراوەکانی هەرسینی
+- فایل: `laki/research-drafts/Course2_Laki_Harsini_Bound_Pronoun_Grammatical_Functions_Section_328_v0_1.md`
+- Commit: `40b928f34e145b006c711e7a0fad6ad089fd784f`
+- سەرچاوە: Belelli (2021), §3.3.2, pp.98–100, examples (115)–(120), with §3.13.14 cross-reference.
+- ناوەڕۆک: بەرکاری ڕاستەوخۆ، تەواوکەری پێشگر، خاوەندارێتی، بەشداربووی ناڕاستەوخۆ؛ جیاکردنەوەی کلیتیکی جێناوی لە ڕێککەوتنی بکەر و A-past.
