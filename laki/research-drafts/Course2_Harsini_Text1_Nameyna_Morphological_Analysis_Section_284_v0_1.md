@@ -62,7 +62,7 @@ The opening agreement is expressed in a conditional promise between the spouses.
 
 ## 5. Narrative progression: selected forms [6:17]–[6:25]
 The text then describes the man's search and the daughter's discovery. Selected source forms include:
-- `h uč_kas nīya` (printed as `hüč_kas nīya`): ‘there is no one’; the gloss includes negative copula.
+- `hüč_kas nīya` (printed as `hüč_kas nīya`): ‘there is no one’; the gloss includes negative copula.
 - `m-uš-e`: IND-say.PRS-3SG.
 - `dit-īk=a`: daughter-INDF1=DRCT.
 - `dir-in`: have.PRS-3PL.
