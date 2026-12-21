@@ -6811,3 +6811,12 @@ The hā- locative–existential paradigm and examples (378)–(380) belong to **
 - Scope: Belelli (2021), §3.13.6.2, §3.13.9.1, §3.14.2.3; Chapter 6, Text 1 [1:132].
 - Analysis: `tā` introduces the purpose reading ‘so that’; the dependent predicate `na-řas-e` is NEG-reach.PRS-3SG, a finite negative Present Subjunctive. The demonstrative/possessor phrase `ī bowa das=e=a` retains its nominal clitic and directional particle; `mi` is an independent 1SG form.
 - Caveats: only one *Nameyna* purpose token is analysed here; the general note about infinitival purpose clauses is not evidence that [1:132] is infinitival. Do not invent its matrix clause or broader discourse context.
+
+
+## Section 295 — Harsini conditional clauses: realizable, anterior and counterfactual conditions
+- File: `laki/research-drafts/Course2_Harsini_Text1_Nameyna_Conditional_Clauses_Section_295_v0_1.md`
+- Verified blob SHA: `efbf3a639632310f44a7f2655b62330fe08ccc46`
+- Scope: Belelli (2021), §3.14.2.4, pp.208–210; §3.13.8.1; examples (454)–(459).
+- Analysis: `a(ga)r` is the most frequent conditional conjunction. Realizable present/immediate-future protases normally use Present Subjunctive, with Present Indicative or Imperative in the apodosis; conditions anterior to future consequences can use past forms interpreted as Past Subjunctive; counterfactual past protases use Past Subjunctive with Imperfective apodoses.
+- Evidence separation: [2:18] is Text 2; [5:39] Text 5; [6:166] Text 6; (459) is attributed to Fattah (2000). These are comparative Harsini data, not *Nameyna* tokens. No unverified conditional example has been inserted into Text 1.
+- Caveat: Belelli notes uncertainty about Imperfective use in the protasis instead of Past Subjunctive in counterfactual conditionals.
