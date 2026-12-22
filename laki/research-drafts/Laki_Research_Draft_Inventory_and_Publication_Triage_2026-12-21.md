@@ -514,3 +514,39 @@ The searchable text comparison supports the inventory and the distinctions above
 No learner draft was silently rewritten in this audit. No course number, lessons/index.json, main, deployment, or live publication was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 30. Reduplication (§4.2, pp.218–220) — source-text audit and analytical boundaries (2026-12-22)
+
+Belelli (2021), §4.2, was checked against the searchable full text. This records a source-text audit, not a complete printed-page image audit or audio review.
+
+### 30.1. Patterns explicitly described by the source
+
+1. **Simple juxtaposition:** repeated bases can occur consecutively without an overt linker. The source examples include tön → töntön ‘very quickly’ and zü/zī → zīzī ‘very early’.
+2. **Onomatopoeia:** a subgroup repeats sound/noise expressions, including taktak, čiřčiř, wāpwāp, qwitqwit, and myowmyow.
+3. **Vocalic or conjunction linker:** the repeated terms may be linked by -a- or =ö, as in kiz → kizakiz and qwit → qwitöqāt.
+4. **The -e- case:** dür → düredür is the one cited instance. Belelli explicitly leaves open whether -e- is related to Persian ezāfe =e or is an occasional phonologically conditioned variant of -a-. Do not teach a productive -e- linker rule from this single uncertain example.
+5. **Broken-plural second member:** řasm → řasmřosüm ‘customs and traditions’ is described as having an Arabic broken plural in the second element. Keep this as a lexicalized pattern, not a general productive Laki template.
+6. **Vowel or initial-consonant alternation:** the second element may show vowel change (often to /ā/) or initial-consonant change (often to /m/), with or without a linker. The source examples include taɫāmaɫā, zařömař, ʕaxdömaxd, qāčāqömāčāq, and jaŋimaŋ. The /m/ pattern often conveys a generic plural-like sense (‘X and similar things’), but this is a tendency, not a universal gloss.
+7. **Echoic reduplication:** the author calls this very productive and gives xiftilīxiftān and nāzīlīnāzān from the Harsini texts as playful/neologistic examples. Do not conflate this productivity statement with the productivity of every other reduplication subtype.
+8. **Distributive repeated expressions with =a:** pairs such as māɫa māɫ, viɫāta viɫāt, šara šar, sarbāna sarbān, and yaka yak express ‘from X to X’ / ‘one by one’ type distribution. Here the source interprets =a as usually directional.
+9. **Full preposition va:** Fattah (2000:749) reports preservation of va between repeated terms; Belelli confirms one Harsini corpus example xana va xana [1:99]. The source cautions that the va may be motivated by the final -a of the repeated form, which could otherwise obscure a clitic =a.
+
+### 30.2. Editorial rules for the learner material
+
+- Present these as several formally distinct patterns, not one unrestricted “repeat a word” rule.
+- Separate semantic tendencies: intensification/repetition, sound imitation, generic ‘X and the like’, and distributive ‘from X to X’ constructions.
+- Preserve the source's uncertainty for düredür; do not identify -e- categorically with Persian ezāfe or assert a new Laki suffix.
+- Do not treat řasmřosüm as evidence that Arabic broken plurals are a productive Laki reduplication process.
+- Distinguish the clitic =a in distributive constructions from the vocalic linker -a- in forms such as kizakiz; their similar appearance does not establish identical morphological status.
+- Keep xana va xana tagged as the single cited corpus instance and retain its source line [1:99]; do not generalize from one token.
+- Preserve the author's separate statement about echoic productivity; avoid transferring it to all reduplication types.
+- Maintain the transcription exactly as printed in the source and place any segmentation or interpretive gloss in a separate analytical layer.
+
+### 30.3. Evidence boundary and next action
+
+The searchable text supports the pattern inventory and the analytical cautions above. It does not establish that all diacritics and glyphs have been checked against printed page images, that every example has been acoustically verified, or that the learner-facing Sorani terminology is final. The next bounded check is to compare the examples on pp.218–220 with the printed page images and, where the cited text/audio identifier permits, the corresponding corpus recording.
+
+No learner text was rewritten by this audit. No course numbering, lessons/index.json, main, deployment, or live publication was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
