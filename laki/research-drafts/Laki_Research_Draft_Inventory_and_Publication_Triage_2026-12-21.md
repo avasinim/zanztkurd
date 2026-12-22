@@ -895,3 +895,49 @@ The 24 files were fetched from the working branch and their visible topic headin
 No learner draft, official numbering, lessons/index.json, main, merge, deployment or live activation was changed in this pass. The 40-draft crosswalk and 24-theme coverage map remain provisional planning records, not an approved syllabus.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 39. Course 2 draft lessons 25–40 citation, example-provenance and editorial-risk triage (2026-12-22)
+
+This pass inspected the 16 learner-draft files numbered 25–40, including the separately named Lesson 40 file. It records source locators and visible editorial risks. It does not certify the examples against all printed pages or audio, and it does not settle the historical numbering conflict.
+
+### 39.1. Draft-to-source traceability snapshot
+
+| Draft no. | Topic | Locator stated in draft | Provenance / review flag |
+|---:|---|---|---|
+| 25 | Passive constructions | Belelli §3.13.1.4, pp.151–152; Fattah cited via Belelli | Distinguish simple-verb passive constructions from passive-like readings of complex predicates; keep Fattah-derived examples secondary. |
+| 26 | Reflexive and reciprocal forms | Belelli §3.3.3, pp.100–103; Fattah pp.292, 617 via Belelli | Fattah question/example is mediated comparative evidence; do not label it as an independently verified Harsini corpus sentence. |
+| 27 | Relative and demonstrative particles | Belelli §§3.1.6.1–3.1.6.2, pp.86–88; §3.4, pp.103–106; §3.14.2.2, pp.199–201 | Three separate grammatical areas are combined; check each function against its own section and do not imply one unified particle class without explicit analysis. |
+| 28 | Verb bīn ‘be/become’ | Belelli §3.13.11.2, pp.181–187; comparison with §§3.13.11.1 and 3.13.8; Fattah comparative | Preserve the distinction between lexical verb bīn and copular/existential constructions; Fattah is comparative, not direct Harsini corpus evidence. |
+| 29 | Modal and negative prefixes | Belelli §§3.13.3–3.13.4, pp.157–159; §2.5.1, pp.63–66; example (341), §3.13.6.3, p.168 | Several functions and a phonological process are combined; audit each prefix/function separately. The imperative example is construction-specific and should not be generalized. |
+| 30 | Adjectives used adverbially | Belelli §3.9.2, p.127 | Draft limits the claim to temporal adverbial use of certain adjectives; preserve that narrow scope and do not claim productive conversion unless demonstrated. |
+| 31 | Negative indefinites | Belelli §3.6, p.116, examples (196)–(200) | The draft says ahad(ī) is attested in the corpus only with hüč/hīč; do not teach independent use as an attested Harsini form. Searchable-text and source-register checks are documented, but audio/speaker validation remains open. |
+| 32 | Adpositional clitics and verbal particles | Belelli §§3.11.1–3.11.2, pp.131–141, example (238); §3.13.2.2, pp.155–157, examples (301)–(303), (308) | Keep adpositional clitic and verbal particle analyses distinct despite similar shapes. The locator/example-number pairing for (238) needs a direct page check; do not assume the broad page span validates it. |
+| 33 | Prepositions, bound pronouns and morphophonology | Belelli §3.11.1, pp.135–136, examples (248)–(252) | Source gloss includes unresolved EU?; draft correctly preserves it as uncertain rather than inventing an expansion. However, this unresolved gloss token appears in learner examples and quiz material, so the lesson is not learner-ready until resolved or explicitly removed from assessment. |
+| 34 | Circumpositions and postposed clitics | Belelli §3.11.3, pp.141–142, examples (287)–(293); §3.13.2.2, p.155 | Draft preserves seven source examples and notes that some lack an overt first preposition and are unclear in the source. Keep those uncertainty notes; do not fill missing elements. |
+| 35 | Secondary prepositions arin/varin | Belelli §3.11.2, pp.140–141, examples (282)–(284) | Draft correctly cautions that relation/translation varies by context; maintain source-specific case/role distinctions and avoid forcing a single equivalent. |
+| 36 | Disjunctive and negative paired conjunctions | Belelli §3.12, p.144, examples (299)–(300) | Draft explicitly notes that no full sentence example is supplied for na … (=ö) na on the cited page. Do not invent a sentence for the learner. |
+| 37 | Postverbal particles | Belelli §3.13.2.2, pp.155–157, examples (301)–(303), (308), plus =ow; Fattah examples labelled secondary | Draft labels the Fattah examples, including the imperative example, as external rather than core Harsini corpus evidence. Preserve this boundary and verify example numbering/page correspondence. |
+| 38 | Complex verbs, light verbs and lexical alternation | Belelli §§3.13.1.3–3.13.1.4, pp.150–152; §3.13.2.1, pp.153–155; example (331), §3.13.6.2, p.166 | Draft distinguishes passive-like readings in complex predicates from simple-verb passive morphology. Preserve the retracted/unsupported =a hypothesis as excluded; do not reintroduce it as a rule. |
+| 39 | Definite suffix vs clitic =a | Belelli §3.1.3.1, pp.74–75, examples (30)–(38) | Preserve distinction among stress-bearing definite suffix -a/-ka, clitic =a, and other homographic a forms. Existing cross-check against PR151 audit is cross-document consistency, not independent audio or full page-image validation. |
+| 40 | Indefinite suffixes -e, -ī, -īk | Belelli §3.1.3.2, pp.77–79, examples (43)–(50) | Draft explicitly avoids assigning a stable semantic contrast to -e and -ī where source evidence suggests near-free variation; preserve the limited Harsini scope. Prior PR151 cross-check is not independent audio/speaker validation. |
+
+### 39.2. Critical editorial findings
+
+1. **Lesson 33 contains unresolved source gloss code EU?.** The draft preserves the source uncertainty, which is methodologically preferable to guessing. But the token is still present in learner-facing segmentation and assessment prompts. Before release, either resolve it from the source gloss key and page image or remove/replace the affected assessed item with a verified example. Do not silently expand EU?.
+2. **Lesson 32 needs a direct locator check for example (238).** The cited section/page span and the example's placement must be checked against the printed page. The distinction between adpositional =ar and verbal =(a)r remains important and must not be collapsed.
+3. **Lessons 27 and 29 have multi-part scopes.** Their separate constructions/functions should be source-mapped independently rather than treated as a single uniform paradigm.
+4. **Lessons 34 and 36 correctly preserve source gaps.** Missing prepositions and absent full sentence examples must remain unresolved; do not supply reconstructed learner sentences as if attested.
+5. **Lessons 25, 26, 28 and 37 include mediated or comparative evidence.** Clearly label Fattah material as secondary/comparative and keep it outside the Harsini corpus inventory.
+6. **Lessons 39–40 have a useful prior cross-document check.** That is a consistency check between drafts and PR151 registers, not a replacement for page-image, audio, dialect-speaker and Sorani copy-edit review.
+
+### 39.3. Historical numbering and scope safeguard
+
+The file set contains draft files numbered 25–40, but these file numbers do not establish the authoritative historical course sequence. Prior recovery records still document a numbering conflict around lessons 35–40. The 40-file set is a working collection, not proof that the original course had 40 lessons or that each topic belongs at its current position. Do not renumber, merge, delete or publish based solely on this draft-file numbering.
+
+### 39.4. Verification limits and release status
+
+The 16 files were fetched from the working branch and their headings, cited source locators, source-origin notes and visible uncertainty markers were inspected. This pass did not independently inspect every printed page image, listen to every matched audio file, independently consult all cited Fattah pages, or complete Harsini speaker and Sorani editorial review. No such completion is claimed.
+
+No learner draft, course numbering, lessons/index.json, main, merge, deployment or live activation was changed in this pass. Course 2 remains a set of research-backed learner drafts awaiting source, curriculum and editorial gates.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
