@@ -20,6 +20,10 @@
 - Fattahi & Jafari (2026), “Phonological Opacity in the Relict of Progressive Prefix in Kalhori Kurdish”, Language Research 16(2), 241–266. [Magiran](https://www.magiran.com/paper/2985795/phonological-opacity-in-the-relict-of-progressive-prefix-in-kalhori-kurdish-an-optimality-theoretic-account?lang=en).
 - Jafari (2026), “Third-Person Singular Verbal Ending as a Zero Morpheme in Kalhori Kurdish”. [Academia](https://www.academia.edu/172471118/Third-Person_Singular_Verbal_Ending_as_a_Zero_Morpheme_in_Kalhori_Kurdish_A_Morphophonological_Analysis).
 
+
+- Jafari (٢٠٢٥), “The Effect of Phonological Context on Free Variation: A Case Study of Kalhori Kurdish Verbal Endings”, Journal of Linguistic Studies Theory and Practice. [Academia](https://www.academia.edu/145712742/The_EffeThe_Effect_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings_of_Phonological_Context_on_Free_Variation). لە ١٥ قسەکەری ئیسلام‌آباد غرب داتا کۆکراوەتەوە؛ کورتکردنەوەی هەندێک کۆتاییی کردار بە ژینگەی دەنگییەوە پەیوەستە.
+- Fattahi (٢٠٢٣), “Vowel Elision and Assimilation in Kalhori Kurdish Subjunctive/Imperative Prefix”, Journal of Western Iranian Languages and Dialects 11(41), 59–76. [Magiran](https://www.magiran.com/paper/2603840/vowel-elision-and-assimilation-in-kalhori-kurdish-subjunctive-imperative-prefix-an-optimality-theoretic-account?lang=en). فۆرمە دەنگییەکانی پێشگری /bə-/ لە شێوەی مەیلی/فەرماندا.
+
 ## سەرچاوە کتێبییە سەرەکییەکان
 - نیعمەت عەلی سایە، «ڕێزمانی زوانی کەڵهوڕی».
 - حەمید خانیان، «زوانی کەڵڕی».
