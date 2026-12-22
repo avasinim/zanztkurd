@@ -721,3 +721,43 @@ Prefixation is described as less widespread than suffixation; derived words gene
 No learner draft was edited. No lesson numbering, `lessons/index.json`, `main`, deployment or live publication was changed. Both Laki courses remain unactivated.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 35. Cross-course readiness reconciliation — current learner-draft inventory vs. publication gates (2026-12-22)
+
+This section reconciles the current branch's learner-draft directory, Course 1 proposed syllabus, Course 2 coverage maps, and the 2026-12-21 course-completion gap audit. It is a repository-state audit, not a claim that the linguistic content has passed final review.
+
+### 35.1. Verified draft inventory
+
+- **Course 1:** nine learner-facing Harsini phonology pilot drafts (Lessons 01–09) are present. Their topics cover sound/letter/phoneme, Harsini vowels and consonants, syllable structure, short /i/ deletion, vowel coalescence, /n/ insertion/retention, stress, and /t/ in the imperative.
+- **Course 1 writing/orthography:** the proposed 12-theme syllabus identifies essential learner-facing topics not supplied by those nine pilots: a verified alphabet/letter inventory; Avasin grapheme–sound conventions; orthographic rules; spacing and half-space; punctuation; and integrated reading/writing assessment. The syllabus remains explicitly proposed, not approved. The historical 25-topic sequence has not been recovered.
+- **Course 2:** 40 learner-facing Harsini grammar/morphology drafts are present, including the later additions 31–40. The 24-theme-to-40-draft map and 40-topic crosswalk are provisional coverage documents, not an authenticated official lesson sequence. The historical numbering conflict around 35–40 remains unresolved.
+- The presence of exercises, quizzes and answer material in the drafts is structural evidence only; it does not certify linguistic accuracy, dialect scope, Sorani pedagogical wording, or assessment validity.
+
+### 35.2. Publication-readiness decision
+
+| Gate | Course 1 | Course 2 |
+|---|---|---|
+| Learner drafts exist | 9 Harsini phonology pilots | 40 Harsini grammar/morphology drafts |
+| Scope matches course title | Not yet: basic writing/orthography sequence incomplete | Broadly related, but sequence and scope need approval |
+| Historical numbering authenticated | No | No; 35–40 conflict unresolved |
+| Source and dialect checks | Partial; bounded audits recorded, audio/speaker review open | Partial; multiple bounded audits, remaining source/audio/speaker and copy review |
+| Exercises and answer keys | Structural presence in pilots; pedagogical validation open | Structural presence in drafts; pedagogical validation open |
+| Final editorial approval | Open | Open |
+| Catalog activation | Not approved | Not approved |
+
+### 35.3. Required next work, in order
+
+1. **Course 1:** complete a learner-facing Avasin writing/orthography sequence, keeping Avasin editorial conventions distinct from Harsini phonological description; obtain approval for the syllabus before assigning final lesson numbers.
+2. **Course 2:** settle the authoritative syllabus and 35–40 numbering issue from original records, not from the current draft filenames; then map each learner draft to the approved sequence.
+3. **Both courses:** create a per-lesson evidence register containing source/page or corpus record, variety, example audit status, image/audio status, Sorani review status, assessment status and editorial sign-off.
+4. Complete page-image and audio/speaker checks where relevant, then conduct a single course-wide linguistic and pedagogical review.
+5. Only after explicit approval, update the live catalog on a reviewed branch and run navigation, accessibility, build and browser tests.
+
+### 35.4. Clear status
+
+The repository currently contains substantial draft material, but **neither Laki course is ready for catalog activation or live publication**. Course 1 has nine Harsini phonology pilots, not a complete basic Laki writing course. Course 2 has 40 Harsini learner drafts, but its official sequence, historical numbering and final quality gates are not closed. The pathway/preview pages on `main` remain distinct from completed learner-facing courses.
+
+No files in `main`, `lessons/index.json`, production data or the live site were changed in this audit. No merge, deployment or activation was performed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
