@@ -1849,3 +1849,15 @@ No catalog, official numbering, lessons/index.json, main, merge, deployment or l
 - Example (99) complete form recovered: mi bi-wāz-im=a tö, vagard mi ʕarusī bi-ke-y; English ‘I shall claim you (as my wife), you shall marry me’. Example (100) hidīya mi bi-gir-ø ‘Take my present’.
 - Lesson updated with full paradigms, examples (101)–(103), restored complete (99), and possessive construction note. SHA: 5d6d66d4ec0eb319ea5da94ddd7107fe52e98495; commit: 909c96c1e754c9b34720cacbd49b6e03496684a9.
 - Structural QA: one exercise section, one quiz section, answer key, one Avasin footer. Remaining: inspect printed page images pp.93–100, listen to corpus audio examples [6:78], [4:117], [2:61], [2:32], [2:92], [2:104], [7:34], [4:62], [4:86], [6:32], [1:72], [1:132], [2:63], [4:151]; check gloss/translations with Harsini speaker and Sorani editor. Draft only; no catalog, lessons/index.json, main, or live site changes.
+
+## §122 — پشکنینی سەرچاوەییی وانەی ٤: هاوبەستەرەکانی هارسین
+- سەرچاوە: Belelli (2021), §3.12 pp.143–144؛ §3.14.1 pp.195–196 بۆ هاوبەستەری ئاستی ڕستە. بەڵگەی دەقی: turn643602search24، turn643602search26، turn643602search25.
+- =ö «و» هاوبەستەری کلیتیکی سەرەکیی هارسینە. ئاراستەی گشتی دووبارەکردنەوەی دوای هەر ئەندامی لیستە؛ بەڵام juxtaposition بە وەستان و هێنانی هەڵبژاردەییی کلیتیک پێش ئەندامی کۆتایی ڕێگەپێدراوە. نموونە (294) [7:12] و (295) [7:10].
+- =ö دەتوانێت لەگەڵ =īš «هەروەها» بەکاربهێنرێت: (296) žin=ö pyā=yš maxlut=in [laki_conv_1, 4:19–4:21]. =īš زیادەییە، نە هاوبەستەری «و».
+- شێوە دووانەکان: (h)am … (=ö) (h)am «هەم … هەم»؛ či … (=ö) či «ئایا … یان» و «هەم … هەم» بە پێی کۆنتێکست؛ na … (=ö) na «نە … نە». نموونەکانی (297) [1:89] و (298) [laki_conv_1, 18:34–18:35].
+- na … (=ö) na لە §3.12دا تەنیا لیست کراوە، بەڵام نموونەی (412) لە §3.14.1 دەری دەخات: na jin=am na āyimīzā-yk=am ‘I’m neither a sprite nor a human being’ [1:46]. ئەمە لە وانەدا زیاد کرا.
+- yā «یان» دەتوانێت تەنیا یەک جار یان بە شێوەی yā … (=ö) yā «یان … یان» بێت؛ =öی ناوەڕاست هەڵبژاردەییە. نموونەکانی (299) [laki_conv_1, 5:15–5:18] و (300) [5:29].
+- هاوبەستەری ئاستی ڕستە: (411) =ö دوو کردار/ڕستە دەبەستێتەوە [4:136]؛ (413) či … či لەگەڵ دوو کردار [laki_conv_1, 6:57–6:59]؛ (414) yā … yā لەگەڵ گروپی ژمارەیی [laki_conv_1, 11:08–11:10]. valī «بەڵام/بەڵامەوە» لە §3.14دا وەک adversative connective ناسێنراوە.
+- چاکسازییەکان: گۆڕینی پێناسەی سەرەتایی بۆ ئەوەی وشە، گروپ، ڕستە و دەستەواژە بگرێتەوە؛ زیادکردنی واتای دووانەی či … či؛ زیادکردنی نموونەی ڕاستەوخۆی na … na لە §3.14؛ ڕوونکردنەوەی yā … (=ö) yā؛ زیادکردنی نموونەکانی ئاستی ڕستە و valī.
+- SHAی نوێی وانە: 4c2c0e7808713704c0c08510d924a21d38e8459c؛ commit: 476ef0cf441712339b4dca80aa57ae098c25dcf9.
+- QA: 5 ڕاهێنان، 4 پرسیاری تاقیکردنەوە، وەڵامەکان و یەک فۆتری Avasin هەن. پێویستییە ماوەکان: پشکنینی وێنەی چاپکراوی pp.143–144 و 195–196؛ گوێگرتنی دەنگی نموونەکان بە سەرچاوەی کۆرپەس؛ پەسەندکردنی قسەکەری هارسینی و ڕاستکردنەوەی سۆرانی. وانەکە ڕەشنووسە؛ هیچ کەتەلۆگ، lessons/index.json، main یان ماڵپەڕی زیندوو نەگۆڕدرا.
