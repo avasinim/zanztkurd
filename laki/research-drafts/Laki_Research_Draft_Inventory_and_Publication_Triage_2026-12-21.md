@@ -74,3 +74,17 @@ The existing Course 2 Lesson 40 learner draft was fetched from the working branc
 ### Release status unchanged
 
 No lesson catalog, `lessons/index.json`, production data, `main`, or deployed site was changed. The candidate plural lesson remains research-only pending the evidence checks above.
+
+
+## 8. Learner-draft structural spot check — 2026-12-22
+
+A read-only structural check was run against the learner-draft directory on the working branch. The directory listing contains 49 Markdown files: 9 Course 1 drafts and 40 Course 2 drafts.
+
+The first 20 files in directory order were fetched and checked for basic teaching structure:
+- Course 1 Lessons 1–9: exercise, short quiz, answer material, and the requested closing signature were present. Inline-code delimiters were balanced in all nine.
+- Course 2 Lessons 1–11: exercise, short quiz, answer material, and the requested closing signature were present. Inline-code delimiters were balanced in all eleven.
+- The automated source-heading keyword check initially flagged Course 1 Lesson 1 and Course 2 Lesson 1, but direct inspection confirmed that both contain source sections under headings whose wording differs from the search pattern. These are false positives, not missing references.
+
+**Scope limitation:** this was a structural spot check, not a linguistic proofread, source-page verification, dialect review, or complete audit of all 49 drafts. The remaining 29 files have not been covered by this pass. No lesson catalog or live site was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
