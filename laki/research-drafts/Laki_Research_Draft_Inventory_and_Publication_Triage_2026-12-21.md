@@ -215,3 +215,21 @@ Updated learner Lesson 38 to add this one corpus-backed example with exact sourc
 Commit: `20c306805f2520bcdbcbfb5574b449d0646b0e8a`. The updated file was fetched back and verified; inline-code delimiters are balanced. This is a source-alignment improvement, not a full printed-page/audio validation or approval for publication. Lesson 38 remains a draft, Harsini-specific. No catalog, main branch or deployment changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 17. Course 2 Lesson 39 — cross-check against the four-field source audit (2026-12-22)
+
+Compared the learner-facing Lesson 39 with the PR151 teacher-preparation audit for Belelli (2021), §3.1.3.1, pp.74–75, examples (30)–(38). Checked all nine source-form strings and their analyses:
+- (30)–(31): stressed nominal definite suffix `-á`.
+- (32): two distinct enclitic tokens `=a`, glossed IND and DRCT.
+- (33): coalescence of the definite suffix with noun-final /a/; no extra segmentable suffix is invented.
+- (34)–(35): `-ka` after /ā/, with the independent DRCT clitic in (34).
+- (36): source-specific deletion of the final vowel in `čirāwā` before `-ka`; learner text correctly cautions against generalizing from one token.
+- (37): definite suffix before possessive `=yān`, with separate `bi=a` glossed COP.PRS.3SG.
+- (38): definite `-a` followed by 2SG bound pronoun `=t`, distinct from verbal DRCT `=a`.
+
+All nine exact source-form strings from the research audit are present in the learner lesson. No mismatch was found in the checked forms, gloss labels or four-field organization. The lesson preserves the Harsini-only scope and cautions against deciding the function of written `a` from spelling alone. This is a cross-document consistency check against the research audit, not independent verification against printed page images or corpus audio; those checks and speaker review remain outstanding.
+
+No lesson content change was needed. No catalog, main branch, production data or deployment changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
