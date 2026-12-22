@@ -71,17 +71,7 @@
 - ج) دەنگی فیزیکی
 - **وەڵامی ڕاست: ب) پیت**
 
-### ٨. سەرچاوەکان
-1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press, §2.2, pp. 54–58. DOI: 10.20378/irb-51703.
-2. Geravand et al. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2): 295–314.
-3. Ahmadi et al. “Laki Speech Development.” *The Oxford Handbook of Speech Development in Languages of the World*, pp. 890–898. شێوەزار و بنەمای ژماردنی بزوێنەکان پێویستی بە پشکنینی دەقی تەواو هەیە.
-
-**تێبینیی کۆتایی:** ئەم وانەیە ڕەشنووسی فێرخوازانەیە. پێش بڵاوکردنەوەی فەرمی، دەبێت نیشانەکانی ٩ فۆنیمی بزوێن و نموونە وشەکان لە دەقی چاپکراو و وێنەی لاپەڕەکانەوە بگوازرێنەوە، پاشان لەگەڵ دەنگی کۆرپەس و شارەزای شێوەزاری هارسین پشکنین بکرێن.
-
-گردەکۆ و کۆکردنەوە: سابیر ژاکاو
-
-
-### ٩. وردەکاریی پشکنراوی inventory ـی بزوێنەکان
+### پاشکۆی پشکنینی inventory ـی بزوێنەکان
 
 بەپێی دەقی بەشی §2.2ی Belelli (2021، لاپەڕە 54–58)، inventory ـی سەرەکیی بزوێنەکانی هەرسین ئەم نۆ فۆنیمەیە لەخۆدەگرێت:
 
@@ -102,3 +92,11 @@ Belelli ڕوون دەکاتەوە کە جیاوازیی درێژیی بزوێن�
 **تێبینیی پێش پەسەندکردن:** خشتەی 5 و نموونە وشەکان دەبێت لە وێنەی لاپەڕەی چاپکراو و دەنگی کۆرپەسدا دووبارە بپشکنرێن. ئەم inventory ـە تایبەتە بە هەرسین؛ نابێت وەک ئەلفبێ یان ڕێنووسی ستانداردی هەموو لەکی بخوێندرێتەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+### ٨. سەرچاوەکان
+1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press, §2.2, pp. 54–58. DOI: 10.20378/irb-51703.
+2. Geravand et al. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2): 295–314.
+3. Ahmadi et al. “Laki Speech Development.” *The Oxford Handbook of Speech Development in Languages of the World*, pp. 890–898. شێوەزار و بنەمای ژماردنی بزوێنەکان پێویستی بە پشکنینی دەقی تەواو هەیە.
+
+**تێبینیی کۆتایی:** ئەم وانەیە ڕەشنووسی فێرخوازانەیە. پێش بڵاوکردنەوەی فەرمی، دەبێت نیشانەکانی ٩ فۆنیمی بزوێن و نموونە وشەکان لە دەقی چاپکراو و وێنەی لاپەڕەکانەوە بگوازرێنەوە، پاشان لەگەڵ دەنگی کۆرپەس و شارەزای شێوەزاری هارسین پشکنین بکرێن.
+
