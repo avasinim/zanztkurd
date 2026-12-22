@@ -365,3 +365,25 @@ The 1978 Qāmūs page-heading sequence remains a dictionary section map only; it
 No historical lesson numbers were assigned, no catalog entries were added, and no changes were made to `main`, production data, or the live website.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 24. Course 1 introductory module — teacher dossier ported to active work branch (2026-12-22)
+
+Created and fetched back:
+`laki/research-drafts/Course1_Intro_Language_Variety_Research_Method_Teacher_Dossier_v1_0_2026-12-22.md`
+
+The dossier preserves the recovered early “Language, dialect and research method” plan as an **unnumbered** module and separates its four intended parts: basic terminology; Harsini/Harsin source scope; separate Harsin and Kuhdasht evidence; and research data/corpus/transcription/audio documentation.
+
+Source status is explicit:
+- Grieve et al. (2025), §2: full-text inspected; supports a general framework for varieties, dialect/register/time dimensions, corpus sampling and representativeness, but does not classify Laki.
+- Penny (2000), ch. 2: publisher summary only; detailed claims remain restricted.
+- Belelli (2021): institutional record/abstract support Harsini/Harsin scope; exact page locator for this module remains pending.
+- Geravand et al. (2021): abstract only; full-text page-level teaching claims remain pending.
+- Bamberg Harsini corpus record: metadata only; files/checksums/listening not verified in this task.
+- Fampolitic interview: written text only, not an audio or controlled dialect corpus.
+
+The dossier includes learning outcomes, a source-provenance card, teacher assessment blueprint, bibliography, and pre-publication gates. It is not learner-facing Laki prose, and no quiz/answer key is authorized until reviewed Laki terminology and the learner text exist.
+
+No catalog or `lessons/index.json` entries were added; no `main`, production, or live-site changes.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
