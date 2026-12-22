@@ -482,3 +482,35 @@ Proceed with a page-image audit of the derivation section (§4.1, pp.213–218),
 No course numbering, `lessons/index.json`, `main`, deployment or live publication was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 29. Derivation section (§4.1, pp.213–218) — source-text audit and learner-draft corrections (2026-12-22)
+
+The source text of Belelli (2021), §4.1, was checked against the V4.11 word-formation draft and its learner-facing derivative. This is a **text-level source comparison** using the searchable publication text. The PDF page-image renderer was not accessible in this pass, so this section does not claim a glyph-by-glyph page-image audit.
+
+### 29.1. Affix inventory and source distinctions confirmed
+
+- **p.213 — scope/productivity:** Belelli says that several suffixes form nouns, adjectives and less frequently adverbs, but only a limited number are productive. The learner text correctly includes a caution against treating every attested form as a productive rule.
+- **pp.213–214 — -ī:** the source first describes noun formation from nouns/adjectives (abstract and concrete meanings), then function/activity nouns after occupational terms, and then relational adjectives. The source explicitly calls the relational-adjective use extremely productive. The draft's examples dözī, ʕarusī, xwašī, dirīžī, xubī, tawānāy, kwilfatī, döwɫamanī, harsīnī, and mašey are present in the source passage.
+- **p.214 — -ī(n) material/colour adjectives:** the source treats this as a distinct subsection and says the final nasal occurs variably. Examples include zařī, taɫāʔī, nameyn, čuwī(n), and sangīn. Keep this separate from the broader -ī noun/relational-adjective functions.
+- **pp.214–215 — -in and -a:** -in forms adjectives from nouns, adjectives or adverbs (bānin, čirkin). -a forms concrete nouns from nouns, adjectives and numerals; it also attaches to verbal stems to form action nouns (xana) and may follow complex lexemes containing verbal-origin elements.
+- **p.215 — diminutive/hypocoristic group:** the source lists -aɫa, -üla, -ik/-ka, -ak, -ča, -čik/-čka, -jik; it warns that many resulting forms are lexicalized and have little or no transparent diminutive meaning. The draft preserves this qualification.
+- **pp.216–217 — lower-productivity suffixes:** the source marks -gar and -čī as occasional borrowings/scarcely productive; attributes -(a)vān to Fattah (2000:814), not to the core Harsini corpus; and lists -(i)ssān, -dā(n), -man, -sān, -wāna/-wānik, -ar/-ān, followed by -kar/-dar/-xwar/-gīrān/-banān, -ānī, -(y)atī, -āna, and -akī. Do not imply equal productivity across this inventory.
+- **p.218 — prefixes:** hām-, its Persian-like variant ham-, nā-, the highly lexicalized Arabic-origin lā-, and the prepositional elements bī- and bā- are discussed. The source explicitly leaves room for analyzing bī-/bā- formations as copulative compounds as well as prefix-like formations.
+
+### 29.2. Specific editorial corrections / cautions for the learner draft
+
+1. **Simplify the heading for the material/colour suffix.** The table currently labels it -ī(n) / -īn. The source's subsection label is -ī(n); -ī has already been discussed separately, including relational adjectives. Use -ī(n) as the heading and explain that the final nasal is variable, rather than listing -īn as though it were a second independent suffix.
+2. **Keep the source's distinction between the two -ī functions.** Do not teach the highly productive relational-adjective function as merely a material/colour suffix. These are adjacent but separately described functions in the source.
+3. **Preserve the external-source label on -(a)vān.** The examples gāvān and bāqavān are attributed by Belelli to Fattah (2000:814); they must not be presented as independently attested examples from the seven-text Harsini corpus.
+4. **Keep bī-/bā- analytically open.** The source says these formations may also be analyzed as copulative compounds. The learner text should not present their status as a settled prefixation rule.
+5. **Source cross-reference anomaly:** the searchable text on p.218 points to copulative compounds as §4.2.1, but the book's contents and actual heading identify copulative compounds as §4.3.1. Treat this as an apparent internal cross-reference error in the source; use §4.3.1 in teaching references.
+6. **Do not convert attestation into productivity.** In particular, lexicalized diminutive-like forms and borrowed suffixes should remain examples of attested formations, not templates for unrestricted new-word creation.
+
+### 29.3. Verification boundary and next action
+
+The searchable text comparison supports the inventory and the distinctions above. The following are still not verified by this pass: every printed glyph on pp.213–218; every source-example gloss against page images; acoustic realization of the examples; and final Sorani editorial accuracy. The next review should compare the printed page images line by line, then check selected forms against the Harsini corpus audio where an audio token exists.
+
+No learner draft was silently rewritten in this audit. No course number, lessons/index.json, main, deployment, or live publication was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
