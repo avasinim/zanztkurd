@@ -145,3 +145,22 @@ The crosswalk groups the 40 learner-facing drafts into nominal morphology, prono
 No catalog, `lessons/index.json`, main branch, or live deployment was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 13. Proposed 24-theme coverage mapped to 40 learner drafts — 2026-12-22
+
+Recovered and reviewed the PR144 research records:
+- `Course2_Curriculum_Sequence_Reconciliation_2026-12-13.md`
+- `Course2_24Theme_ResearchCoverage_StatusRefresh_v1_0_2026-12-16.md`
+- `Course2_Baran_OfficialOutline_vs_Avasin_24Theme_Crosswalk_2026-12-15.md`
+
+These records clarify that the 24 themes are a proposed, unnumbered teaching architecture, not an authenticated official sequence. The Baran comparison relies on a seller's online outline and explicitly does not verify the book's printed contents or internal pages. The 2026-11-28 and 2026-12-06 records preserve different lesson 35–40 sequences; neither was silently overwritten.
+
+Created and fetched back:
+`laki/learner-drafts/Course2_24Theme_to_40Draft_Coverage_Map_v0_1.md`
+
+The map relates each of the proposed 24 themes to the closest current learner-draft file numbers, identifies strength/limits of coverage, and records missing or weakly represented areas. It identifies no dedicated learner draft for a balanced cross-variety unit, corpus-based word-order unit, or full subordinate-clause sequence; reduplication/compounding also needs a distinct learner treatment. These are topic-level judgments, not claims that the wider research archive contains no related material.
+
+**Critical distinction:** the 40 draft-file numbers are not official historical lesson numbers. This crosswalk does not settle the 35–40 conflict, approve a 24-lesson course, or certify full coverage. All 40 remain drafts pending source-level, dialect, language and editorial review. No live catalog, main branch, or deployment was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
