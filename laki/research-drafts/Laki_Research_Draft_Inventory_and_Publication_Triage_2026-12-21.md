@@ -181,3 +181,16 @@ The recovery audit also records that the two preserved ZIP packages did not cont
 No course numbering, live catalog or production content was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 15. Course 2 learner-draft formatting QA — Lessons 38–40 (2026-12-22)
+
+Fetched the current branch versions of Course 2 Lessons 38, 39 and 40 directly from GitHub.
+
+- **Lesson 38:** file exists; 5,965 characters. Its learner-facing structure includes exercises, a short quiz, answer material, source references and the requested closing signature. Inline-code delimiters are balanced. Its topic is complex verbs/light verbs and lexical alternation; deeper linguistic/source validation remains separate from this structural check.
+- **Lesson 39:** file exists; 7,728 characters before repair. A formatting defect was found: multiple inline-code spans had an opening backtick but closed with a right parenthesis, affecting the title, objectives, source forms, glosses, discussion and quiz. Repaired the malformed delimiters and fetched the file back. The exact updated content was verified; all lines now have balanced inline-code delimiters. Commit: `4ac77bca44e19bf1dd6d4919848d3b08c57b6382`.
+- **Lesson 40:** file exists; 6,793 characters. Its structure includes exercises, quiz, answer material, references and closing signature; inline-code delimiters are balanced. Earlier format repairs remain present.
+
+This is a formatting/structure check only. It does not validate every source transcription, grammatical explanation, Sorani wording, or dialect generalization. All three remain drafts; no catalog or live publication changes were made.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
