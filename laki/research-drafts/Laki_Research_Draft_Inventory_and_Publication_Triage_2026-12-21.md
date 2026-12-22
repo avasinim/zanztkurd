@@ -408,3 +408,24 @@ The dossier distinguishes Harsini from Kakavandi data gathered in the same broad
 This closes the previous pending task to identify the precise Part I page range for the Harsini/research-method introduction. It does not close learner-facing Laki translation, independent dialect-speaker review, or the remaining publication gates. No catalog, `lessons/index.json`, `main`, production data or live site was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 26. Course 2 nominal plural — direct source-text verification of examples (59)–(63) (2026-12-22)
+
+The five-form supplement `Course2_Harsini_Noun_Plural_Suffix_Allomorphs_59_63_Four_Field_Audit_v0_1.md` was compared against the searchable full text of Belelli (2021), §3.1.4, printed pp.80–81. The official publisher/institutional PDF search record exposes the full passage and exact examples (59)–(63); the parallel repository text was also compared. This is a **direct searchable-text check**, not a visual glyph-by-glyph page-image audit or audio validation.
+
+### Confirmed source statements and forms
+
+- The regular plural is the stressed suffix `-al`; `-l` is the stated allomorph after stems ending in /ā/ and /a/. Examples (59) and (60) are `āyl-al` and `čirāwā-l`.
+- The source calls `-el` a **marginal variant** in Texts 2 and 4. It says the available material appears to show it only with bound pronouns, but explicitly says the data are too limited to identify rules for this variation. Examples (61) and (62) are `dit-el=e` and `žin-el=yān=a`. Do not convert this observation into a categorical allomorphy rule.
+- In example (63), the source form is `āyl-il-á`; the explanation is that definite `-a` attracts word stress and the vowel /a/ of the plural suffix is reduced to /i/. Do not list `-il` as an unrelated plural suffix.
+- The source notes that mass/uncountable nouns normally do not occur in the plural, and contrasts generalized Harsini plural marking with Northern and Central Kurdish patterns. Any comparative teaching claim must remain attributed to the source and must not be expanded into a claim about all Laki varieties.
+- The source separately notes the plural suffix plus `-a` in the Harsini demonstrative pronouns `yānala` and `awānala`, cross-referring to §3.4.2. This is a useful cross-reference, not a reason to merge the plural suffix with the demonstrative marker.
+
+### Disposition
+
+The five source forms and core morphological explanations in the supplement agree with the searchable printed text. Keep the supplement marked as teacher/research material: the page-image check, corpus/audio alignment for [1:103], [1:48], [2:3], [4:165], [1:134], and independent Harsini speaker review remain outstanding. No lesson number, learner catalog entry, or course activation is inferred from this source check.
+
+Source locator: Belelli (2021), §3.1.4, pp.80–81, examples (59)–(63). Official full-text PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf. Official corpus record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
