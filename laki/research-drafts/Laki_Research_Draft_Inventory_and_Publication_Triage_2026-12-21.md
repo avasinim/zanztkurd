@@ -387,3 +387,24 @@ The dossier includes learning outcomes, a source-provenance card, teacher assess
 No catalog or `lessons/index.json` entries were added; no `main`, production, or live-site changes.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 25. Course 1 introductory dossier — exact Belelli Part I locators verified (2026-12-22)
+
+Updated and fetched back:
+`laki/research-drafts/Course1_Intro_Language_Variety_Research_Method_Teacher_Dossier_v1_0_2026-12-22.md`
+
+The open-access PDF of Belelli (2021) was inspected directly. Exact printed locators for the introductory module are now recorded:
+- §§1.0–1.2, pp.1–8: overview, Harsin geography and social composition.
+- §1.3, pp.8–30; especially §1.3.2, pp.21–25: linguistic milieu and Laki.
+- §1.4, pp.30–33: classification of Harsini.
+- §1.5, pp.33–36: fieldwork procedure.
+- §1.6, pp.36–37: research limitations and shortcomings.
+
+The dossier now records the methodological detail that the wider fieldwork included multiple locations and some Kakavandi material, while the monograph's selected Harsini corpus for the study consists of seven Harsini texts from Harsin/Parive (58:53 total). It also preserves the author's explicit limitations: uneven consultant sampling, narrative-heavy texts, limited genre diversity, and lack of adequate acoustic analysis. These details prevent the course from treating the corpus as a complete or statistically representative record of all Laki/Harsini speech.
+
+The dossier distinguishes Harsini from Kakavandi data gathered in the same broader fieldwork and presents the author's classification of Harsini as the author's analysis, not as an uncontested universal taxonomy.
+
+This closes the previous pending task to identify the precise Part I page range for the Harsini/research-method introduction. It does not close learner-facing Laki translation, independent dialect-speaker review, or the remaining publication gates. No catalog, `lessons/index.json`, `main`, production data or live site was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
