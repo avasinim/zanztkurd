@@ -328,3 +328,24 @@ They do **not** yet constitute a complete basic Laki spelling/writing course. In
 This is a structural and curriculum-coverage review, not a complete linguistic validation. The nine pilots remain drafts. No changes were made to lessons/index.json, catalog pages, main, production data or deployment.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 22. Course 1 basic writing/orthography — proposed syllabus framework (2026-12-22)
+
+Created and fetched back a new proposal:
+`laki/research-drafts/Course1_Basic_Laki_Writing_Proposed_Syllabus_and_Evidence_Gates_v0_1_2026-12-22.md`
+
+The proposal separates three layers that must not be conflated:
+1. Avasin orthographic conventions and writing instruction.
+2. Descriptive evidence from a specifically identified Laki variety (including Harsini and Kuhdasht separately).
+3. Learner practice built only from source-verified examples.
+
+The proposed coverage includes language/variety orientation; alphabet and letter forms; sound/letter/phoneme/grapheme; vowels and consonants; grapheme–phoneme correspondences; syllable and word boundaries; sound alternations; affixes versus clitics; spacing and half-space; punctuation; and integrated reading/writing review.
+
+The nine current Harsini drafts are cross-referenced as a phonology pilot set, not assigned final course numbers. The framework explicitly identifies the missing writing-system and orthography units and preserves the user's Avasin conventions as editorial rules, not as claims about every Laki variety.
+
+Important evidence limitation: the 1978 Qāmūs alphabetic-section index records dictionary section headings and their page spans only. It is not treated as a standardized Laki alphabet, a complete grapheme inventory, or an Avasin orthographic standard.
+
+This is a proposal, not an approved syllabus. Historical numbering remains unresolved; no lesson catalog, `lessons/index.json`, `main`, production data or live deployment was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
