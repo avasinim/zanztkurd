@@ -626,3 +626,40 @@ The source's p.225 headings contain an internal mismatch: under `Noun + Noun`, b
 No learner draft was edited in this pass. No course numbering, `lessons/index.json`, `main`, deployment, or live publication was changed. Both Laki courses remain unactivated pending their broader course-wide evidence and approval gates.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 33. Copulative-compound section source-text audit (§4.3.1, pp.220–222) — exact inventory and teaching limits (2026-12-22)
+
+This pass checks the searchable text of Belelli (2021), §4.3.1, against the copulative-compound subsection in the PR151 learner draft. The source text is available in the indexed Academia copy and the PDF's searchable extraction; this is a text-level comparison, not a new page-image audit. The direct official Bamberg PDF endpoint was inaccessible to the page-image tool during this pass, so no visual-page verification is claimed.
+
+### 33.1. Source structure and attested examples
+
+The source defines copulative compounds as two coordinated elements, usually nouns or adjectives, both semantic heads; the components are often synonymous or complementary and the resulting binomial generally expresses unity or totality. The searchable text lists:
+
+- Noun + Noun: `dam` + `řü` → `damřü` ‘face’; `žin` + `šü` → `žinšü` ‘wife and husband, married couple’; `dar` + `peykar` → `darpeykar` ‘whole door, whole house’; `šöw` + `so` → `šöso` ‘(early) morning, the next day/morning, tomorrow’; `das` + `pā` → `daspā` ‘arms and legs, hands and feet’ (?) .
+- Adjective + Adjective: `tak` + `tanyā` → `taktanyā` ‘all alone’; `kam` + `kwitī` → `kamkwitī` ‘in part, partially’.
+- Optional linking conjunction: `fit` + `fāmīl` → `fitöfāmīl` ‘(whole) family, relatives’; `qāč` + `qwil` → `qāčöqwil` ‘(whole) leg’; `damřü` ~ `damöřü` ‘face’, with and without the conjunction and no significant meaning difference reported.
+- Prepositional-origin element: `(gwiɫ` ‘flower’ +) `bar` ‘in front of, towards’ + `aftāw` ‘sun’ → `(gwiɫ) baraftāw` ‘sunflower’. The source notes that `gwiɫ` is parenthesized and that Harsini's ordinary word for ‘sun’ is `xwar`; `āftāw/aftāw` is also found in other Southern Kurdish varieties in the area (footnote 138).
+
+The source explicitly says that in the available material it has no attested copulative compounds involving verbal-origin members (participles, infinitives or verbal stems). This is a bounded statement about the author's available material, not a universal prohibition.
+
+### 33.2. Learner-draft consistency and cautions
+
+The learner draft's listed core examples broadly align with the searchable source inventory. The following editorial controls remain important:
+
+1. Preserve `daspā` with the source's uncertainty marker; do not teach a settled gloss or semantic analysis.
+2. Do not describe `=ö` as a general-purpose linker for all copulative compounds. The source calls it a clitic conjunction and says it occurs only sometimes; it is optional in at least some examples.
+3. Distinguish `=ö` in these compounds from the morphological linker `-a-` and from directional/demonstrative `=a`. Do not conflate a clitic conjunction with an internal compound linker.
+4. Preserve `(gwiɫ)` parentheses and the note that `aftāw` is not the ordinary Harsini lexeme for ‘sun’; do not present this as a straightforward productive native pattern.
+5. Keep the source's “no attested verbal-origin members in the available material” statement with its explicit corpus/material limitation.
+6. Ensure the source's definition is represented accurately: both elements are semantic heads, not a head-plus-qualifier structure. The learner draft should avoid implying that all examples simply express additive ‘A and B’; some denote totality or a lexicalized unit.
+
+### 33.3. Release boundary
+
+**Completed:** searchable-text inventory of §4.3.1 and comparison with the learner-draft examples and analyses.
+
+**Still open:** page-image comparison of pp.220–222; corpus/audio checks where a matching lexical item is present; independent Harsini speaker review; Sorani terminology and gloss approval; final learner-copy edit and assessment alignment. This pass does not certify the earlier §4.2 reduplication examples or §4.1 derivation inventory.
+
+No learner draft was edited. No numbering, catalog, `main`, deployment or live publication was changed. Both Laki courses remain unactivated.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
