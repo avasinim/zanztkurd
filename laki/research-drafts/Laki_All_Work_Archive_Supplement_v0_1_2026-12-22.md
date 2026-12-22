@@ -1,0 +1,219 @@
+# پاشکۆی یەکگرتوو و تۆماری ئارشیفیی هەموو کاری لەکی ئاڤاسین
+
+**وەشان:** 0.1 — 2026-12-22  
+**کۆگای کار:** `avasinim/zanztkurd`  
+**لقی کار:** `work/laki-course-completion-2026-12-21`  
+**مەبەست:** کۆکردنەوە و بەستنەوەی هەموو پەڕگەی فێرکاری، پشکنین، سیلابس، بەڵگە و ڕێکخستنی پڕۆژەی دوو کۆرسی لەکی، بۆ ئەوەی هیچ کاری پێشوو ون نەبێت یان بە هەڵە وەک وانەی بڵاوکراوە بناسرێت.
+
+## ١. سنووری ئەم پاشکۆیە
+
+ئەم پاشکۆیە لەسەر بنەمای لیستی ڕاستەوخۆی دوو بوخچەی `laki/learner-drafts/` و `laki/research-drafts/` لە لقی کارەکە دروست کراوە. لە کاتی تۆمارکردن:
+
+- **60 پەڕگە** لە بوخچەی `learner-drafts`.
+- **64 پەڕگە** لە بوخچەی `research-drafts`.
+- **کۆی گشتی: 124 پەڕگە** لە هەردوو بوخچەکەدا.
+
+ئەم ژمارانە ژمارەی پەڕگەی ناو ئەم دوو بوخچەیەن؛ بە مانای تەواوبوونی زانستی، فێرکاری یان بڵاوکردنەوە نین. پەڕگەیەک دەتوانێت ڕەشنووس، پشکنین، تۆمار، خشتەی بەراورد، یان ماددەی پشتیوان بێت.
+
+## ٢. ئەرشیفی پەڕگە فێرکارییەکان
+
+### ٢.١ کۆرسی یەکەم — ڕێنووسی سەرەتایی و لەکی
+
+1. `Course1_Intro_Language_Variety_and_Research_Method_Learner_Draft_2026-12-22.md`
+2. `Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md`
+3. `Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.md`
+4. `Course1_Lesson03_Harsin_Consonant_System_Learner_Draft_2026-12-21.md`
+5. `Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md`
+6. `Course1_Lesson05_Harsin_Short_I_Deletion_Learner_Draft_2026-12-21.md`
+7. `Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md`
+8. `Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md`
+9. `Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md`
+10. `Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md`
+11. `Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md`
+12. `Course1_Morphological_Boundaries_Hyphen_Clitic_Equals_Harsini_Learner_Draft_2026-12-22.md`
+13. `Course1_Punctuation_and_Editorial_Conventions_Avasin_Learner_Draft_2026-12-22.md`
+14. `Course1_Text_Composition_Revision_and_Editorial_Checklist_Avasin_Learner_Draft_2026-12-22.md`
+15. `Course1_Word_Boundaries_Spacing_and_Half_Space_Avasin_Draft_2026-12-22.md`
+16. `Course1_Writing_Systems_and_Avasin_Project_Orthography_Learner_Draft_2026-12-22.md`
+
+### ٢.٢ کۆرسی دووەم — ڕێزمان و مۆرفۆلۆجی لەکی
+
+1. `Course2_24Theme_to_40Draft_Coverage_Map_v0_1.md`
+2. `Course2_40_Learner_Drafts_Topic_Crosswalk_v0_1.md`
+3. `Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md`
+4. `Course2_Lesson02_Harsini_Nouns_Noun_Phrase_Ezafe_Learner_Draft_2026-12-21.md`
+5. `Course2_Lesson03_Harsini_Adpositions_Learner_Draft_2026-12-21.md`
+6. `Course2_Lesson04_Harsini_Conjunctions_Learner_Draft_2026-12-21.md`
+7. `Course2_Lesson05_Harsini_Independent_and_Bound_Personal_Pronouns_Learner_Draft_2026-12-21.md`
+8. `Course2_Lesson06_Harsini_Demonstrative_Adjectives_and_Pronouns_Learner_Draft_2026-12-21.md`
+9. `Course2_Lesson07_Harsini_Interrogatives_Learner_Draft_2026-12-21.md`
+10. `Course2_Lesson08_Harsini_Adverbs_Learner_Draft_2026-12-21.md`
+11. `Course2_Lesson09_Harsini_Adjectives_Comparison_Learner_Draft_2026-12-21.md`
+12. `Course2_Lesson10_Harsini_Cardinal_Ordinal_Numerals_Learner_Draft_2026-12-21.md`
+13. `Course2_Lesson11_Harsini_Classifiers_and_Measure_Words_Learner_Draft_2026-12-21.md`
+14. `Course2_Lesson12_Harsini_Indefinite_Pronouns_and_Adjectives_Learner_Draft_2026-12-21.md`
+15. `Course2_Lesson13_Harsini_Causative_and_Transitivizing_Verbs_Learner_Draft_2026-12-21.md`
+16. `Course2_Lesson14_Harsini_Complex_Verbs_Light_Verbs_and_Particles_Learner_Draft_2026-12-21.md`
+17. `Course2_Lesson15_Harsini_Present_Clitic_Copula_Learner_Draft_2026-12-21.md`
+18. `Course2_Lesson16_Harsini_Discourse_Particles_and_Additive_Clitic_Learner_Draft_2026-12-21.md`
+19. `Course2_Lesson17_Harsini_Personal_Endings_Learner_Draft_2026-12-21.md`
+20. `Course2_Lesson18_Harsini_Infinitive_and_Past_Participle_Learner_Draft_2026-12-21.md`
+21. `Course2_Lesson19_Harsini_Preterite_and_Imperfect_Learner_Draft_2026-12-21.md`
+22. `Course2_Lesson20_Harsini_Perfect_and_Pluperfect_Learner_Draft_2026-12-21.md`
+23. `Course2_Lesson21_Harsini_Existential_Forms_Learner_Draft_2026-12-21.md`
+24. `Course2_Lesson22_Harsini_Possessive_Verb_Dastin_Dir_Learner_Draft_2026-12-21.md`
+25. `Course2_Lesson23_Harsini_Present_Indicative_Subjunctive_Imperative_Learner_Draft_2026-12-21.md`
+26. `Course2_Lesson24_Harsini_Verbal_System_and_Stem_Alternations_Learner_Draft_2026-12-21.md`
+27. `Course2_Lesson25_Harsini_Passive_Constructions_Learner_Draft_2026-12-21.md`
+28. `Course2_Lesson26_Harsini_Reflexive_and_Reciprocal_Forms_Learner_Draft_2026-12-21.md`
+29. `Course2_Lesson27_Harsini_Relative_and_Demonstrative_Particles_Learner_Draft_2026-12-21.md`
+30. `Course2_Lesson28_Harsini_Verb_Bin_Become_Learner_Draft_2026-12-21.md`
+31. `Course2_Lesson29_Harsini_Modal_and_Negative_Prefixes_Learner_Draft_2026-12-21.md`
+32. `Course2_Lesson30_Harsini_Adjectives_Used_Adverbially_Learner_Draft_2026-12-22.md`
+33. `Course2_Lesson31_Harsini_Negative_Indefinites_Learner_Draft_2026-12-22.md`
+34. `Course2_Lesson32_Harsini_Adpositional_Clitics_and_Verbal_Particles_Learner_Draft_2026-12-22.md`
+35. `Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.md`
+36. `Course2_Lesson34_Harsini_Circumpositions_Postposed_Clitics_Learner_Draft_2026-12-22.md`
+37. `Course2_Lesson35_Harsini_Secondary_Prepositions_Arin_Varin_Learner_Draft_2026-12-22.md`
+38. `Course2_Lesson36_Harsini_Disjunctive_and_Negative_Paired_Conjunctions_Learner_Draft_2026-12-22.md`
+39. `Course2_Lesson37_Harsini_Postverbal_Particles_Functions_Learner_Draft_2026-12-22.md`
+40. `Course2_Lesson38_Harsini_Complex_Verbs_Light_Verb_Lexical_Alternation_Learner_Draft_2026-12-22.md`
+41. `Course2_Lesson39_Harsini_Definite_Suffix_vs_Clitic_A_Learner_Draft_2026-12-22.md`
+42. `Course2_Lesson40_Harsini_Indefinite_Suffixes_E_I_IK_Learner_Draft_2026-12-22.md`
+43. `Course2_Supplementary_Candidate_Harsini_Clause_Types_and_Subordination_Learner_Draft_2026-12-22.md`
+44. `Course2_Supplementary_Candidate_Reduplication_and_Compounding_Harsini_Learner_Draft_2026-12-22.md`
+
+## ٣. ئەرشیفی پەڕگەی توێژینەوە، پشکنین و بەڵگە
+
+### ٣.١ سیلابس، ڕێنووس، مێژووی وانە و دۆخی ئامادەبوون
+
+1. `Course1_Avasin_Grapheme_Inventory_Evidence_and_Decision_Register_v0_1_2026-12-22.md`
+2. `Course1_Basic_Laki_Writing_Proposed_Syllabus_and_Evidence_Gates_v0_1_2026-12-22.md`
+3. `Course1_Basic_Laki_Writing_Readiness_and_Gap_Register_v0_1_2026-12-22.md`
+4. `Course1_Historical_25_Topic_Sequence_Recovery_Audit_2026-12-22.md`
+5. `Course1_Intro_Language_Variety_Research_Method_Teacher_Dossier_v1_0_2026-12-22.md`
+6. `Course1_Known_Topic_Clusters_to_Current_Drafts_Crosswalk_v0_1_2026-12-22.md`
+7. `Course1_Laki_Writing_Fieldwork_Consent_and_Elicitation_Protocol_v0_1_2026-12-22.md`
+8. `Laki_Both_Courses_Consolidated_Review_and_Readiness_Register_v0_1_2026-12-22.md`
+9. `Laki_Course2_Lessons01-40_Final_Review_Checklist_v0_1_2026-12-22.md`
+10. `Laki_Course_Completion_Gap_Audit_2026-12-21.md`
+11. `Laki_Orthography_and_Writing_Standard_Evidence_Audit_2026-12-22.md`
+12. `Laki_Research_Draft_Inventory_and_Publication_Triage_2026-12-21.md`
+
+### ٣.٢ پشکنینی سەرچاوەی وانەکانی کۆرسی یەکەم
+
+1. `Course1_Lesson01_Sound_Letter_Phoneme_Concepts_Source_Audit_2026-12-22.md`
+2. `Course1_Lesson02_Harsin_Vowel_Inventory_Table5_Source_Audit_2026-12-22.md`
+3. `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12-22.md`
+4. `Course1_Lesson04_Harsin_Syllable_Structure_Source_Audit_2026-12-22.md`
+5. `Course1_Lesson05_Harsin_Short_I_Deletion_Source_Audit_2026-12-22.md`
+6. `Course1_Lesson06_Harsin_Vowel_Coalescence_Source_Audit_2026-12-22.md`
+7. `Course1_Lesson07_Harsin_N_Insertion_Retention_Source_Audit_2026-12-22.md`
+8. `Course1_Lesson08_Harsin_Stress_Source_Audit_2026-12-22.md`
+9. `Course1_Lesson09_Harsin_T_in_Imperative_Source_Audit_2026-12-22.md`
+
+### ٣.٣ پشکنینی سەرچاوەی وانەکانی کۆرسی دووەم
+
+1. `Course2_Lesson01_Word_Formation_Source_Audit_2026-12-22.md`
+2. `Course2_Lesson02_Nouns_Noun_Phrase_Ezafe_Source_Audit_2026-12-22.md`
+3. `Course2_Lesson03_Adpositions_Source_Audit_2026-12-22.md`
+4. `Course2_Lesson04_Conjunctions_Source_Audit_2026-12-22.md`
+5. `Course2_Lesson05_Personal_Pronouns_Source_Audit_2026-12-22.md`
+6. `Course2_Lesson06_Demonstratives_Source_Audit_2026-12-22.md`
+7. `Course2_Lesson07_Interrogatives_Source_Audit_2026-12-22.md`
+8. `Course2_Lesson08_Adverbs_Source_Audit_2026-12-22.md`
+9. `Course2_Lesson09_Adjectives_Comparison_Source_Audit_2026-12-22.md`
+10. `Course2_Lesson10_Numerals_Source_Audit_2026-12-22.md`
+11. `Course2_Lesson11_Classifiers_Measure_Words_Source_Audit_2026-12-22.md`
+12. `Course2_Lesson12_Indefinites_Source_Audit_2026-12-22.md`
+13. `Course2_Lesson13_Causative_Transitivizing_Verbs_Source_Audit_2026-12-22.md`
+14. `Course2_Lesson14_Complex_Verbs_and_Particles_Source_Audit_2026-12-22.md`
+15. `Course2_Lesson15_Present_Clitic_Copula_Source_Audit_2026-12-22.md`
+16. `Course2_Lesson16_Discourse_Particles_Source_Audit_2026-12-22.md`
+17. `Course2_Lesson17_Personal_Endings_Source_Audit_2026-12-22.md`
+18. `Course2_Lesson18_Infinitive_Past_Participle_Source_Audit_2026-12-22.md`
+19. `Course2_Lesson19_Preterite_Imperfect_Source_Audit_2026-12-22.md`
+20. `Course2_Lesson20_Perfect_Pluperfect_Source_Audit_2026-12-22.md`
+21. `Course2_Lesson21_Existential_Forms_Source_Audit_2026-12-22.md`
+22. `Course2_Lesson22_Possessive_Verb_Dastin_Dir_Source_Audit_2026-12-22.md`
+23. `Course2_Lesson23_Present_Indicative_Subjunctive_Imperative_Source_Audit_2026-12-22.md`
+24. `Course2_Lesson24_Verbal_System_Stem_Alternations_Source_Audit_2026-12-22.md`
+25. `Course2_Lesson25_Passive_Constructions_Source_Audit_2026-12-22.md`
+26. `Course2_Lesson26_Reflexive_Reciprocal_Forms_Source_Audit_2026-12-22.md`
+27. `Course2_Lesson27_Relative_and_Demonstrative_Particles_Source_Audit_2026-12-22.md`
+28. `Course2_Lesson28_Bin_Become_Source_Audit_2026-12-22.md`
+29. `Course2_Lesson29_Modal_Negative_Prefixes_Source_Audit_2026-12-22.md`
+30. `Course2_Lesson30_Adjectives_Used_Adverbially_Source_Audit_2026-12-22.md`
+31. `Course2_Lesson31_Negative_Indefinites_Source_Audit_2026-12-22.md`
+32. `Course2_Lesson32_Adpositional_Clitics_Verbal_Particles_Source_Audit_2026-12-22.md`
+33. `Course2_Lesson33_Prepositions_Bound_Pronouns_Morphophonology_Source_Audit_2026-12-22.md`
+34. `Course2_Lesson34_Circumpositions_Postposed_Clitics_Source_Audit_2026-12-22.md`
+35. `Course2_Lesson35_Secondary_Prepositions_Arin_Varin_Source_Audit_2026-12-22.md`
+36. `Course2_Lesson36_Disjunctive_Negative_Paired_Conjunctions_Source_Audit_2026-12-22.md`
+37. `Course2_Lesson37_Postverbal_Particles_Source_Audit_2026-12-22.md`
+38. `Course2_Lesson38_Complex_Verbs_Light_Verb_Lexical_Alternation_Source_Audit_2026-12-22.md`
+39. `Course2_Lesson39_Definite_Suffix_Clitic_A_Source_Audit_2026-12-22.md`
+40. `Course2_Lesson40_Indefinite_Suffixes_E_I_IK_Source_Audit_2026-12-22.md`
+
+### ٣.٤ توێژینەوەی ڕیزبەندی وشە و بەڵگەی بەراوردی
+
+1. `Harsini_Laki_Word_Order_Comparative_Evidence_Register_v0_1_2026-12-22.md`
+2. `Harsini_Laki_Word_Order_Corpus_Coding_Protocol_v0_1_2026-12-22.md`
+3. `Harsini_and_Laki_Word_Order_Comparative_Source_Audit_2026-12-22.md`
+
+## ٤. ئەرشیفی کاری پێشوو و پەڕگە سەرچاوەکان
+
+ئەم پەڕگانە لە قۆناغەکانی پێشووی پڕۆژەدا وەک سەرچاوەی ئارشیفی ناسێنراون؛ هەموویان بەشێک لە ١٢٤ پەڕگەی سەرەوە نین و نابێت بە هەڵە وەک پەڕگەی ناو ئەم لقە بناسرێن:
+
+- `Avasin_Laki_Research_Log_v0.3.docx`
+- `Avasin_Laki_Research_Archive_v1.3.docx`
+- `Avasin_Laki_Appendices_330-406_Archive_v1.0.docx`
+- `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx`
+- `Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx`
+- `Avasin_Laki_Project_Archive_2026-11-28.zip`
+- `Avasin_Laki_Project_Closeout_Pack_v2_2026-12-04.zip`
+
+هەروەها، PR 144 و PR 151 پێشینەی بەڵگەنامەیی پڕۆژەکەن: PR 144 ماددەی ڕێڕەو، پاشکۆ و ئەرشیفەکانی پێشوو لەخۆگرتووە؛ PR 151 پەڕگەی توێژینەوە و پشکنینی Harsiniی لەخۆگرتووە. بوونی ئەو PR ـانە بەڵگەی بڵاوکردنەوەی کۆرس نییە.
+
+## ٥. پێکهاتەی کاری کۆرسی یەکەم
+
+کۆرسی یەکەم لە ئێستادا تێکەڵەیەکە لە:
+
+1. ڕەشنووسی ناساندنی زمان، جۆری لەکی و ڕێبازی توێژینەوە.
+2. نۆ ڕەشنووسی فۆنۆلۆژیی هەرسین (وانەکانی ١–٩) و ڕاپۆرتی پشکنینی سەرچاوەیان.
+3. مۆدیولەکانی پیت/گرافیم/دەنگ، سیستەمی نووسین، سنووری وشە و نیم‌مەودا، سنووری مۆرفۆلۆژی، خاڵبەندی و نووسینی دەق.
+4. سیلابسی پێشنیارکراو، تۆماری ئامادەبوون، تۆماری بڕیاری گرافیم و پشکنینی ڕێنووس.
+5. پشکنینی مێژووی ٢٥ بابەت؛ ئەو پشکنینە دەڵێت لیستی تەواوی ژمارەدار لە بەڵگەی بەردەستدا نەدۆزرایەوە. بۆیە ژمارەی وانەکان بە خەیاڵ پڕ نەکراونەتەوە.
+
+**دۆخی کۆرسی یەکەم:** ڕەشنووس و پایلۆتی بەڵگەدارە؛ هێشتا کۆرسی ڕێنووسی تەواو و پەسەندکراو نییە. پێویستی بە دیاریکردنی سیستەمی پیت/گرافیم بە بەڵگەی قسەکەران، تەواوکردنی بابەتە بنەڕەتییەکانی ڕێنووس، پشکنینی دەنگ و وێنەی سەرچاوە، پێداچوونەوەی مامۆستا و قسەکەر، و تاقیکردنەوەی فێرخواز هەیە.
+
+## ٦. پێکهاتەی کاری کۆرسی دووەم
+
+- چل ڕەشنووسی وانەی ژمارەدار لە ١ تا ٤٠.
+- چل ڕاپۆرتی پشکنینی سەرچاوەی وانەکان.
+- خشتەی بەراوردی ٢٤ بابەت بۆ ٤٠ ڕەشنووس و تۆماری پەیوەندیی ناوەڕۆک.
+- دوو ڕەشنووسی تەواوکەرەوەی کاندید: جۆرەکانی ڕستەی لاوەکی و دووبارەبوونەوە/لێکدانی وشە.
+- چێک‌لیستی پشکنینی کۆتایی بۆ وانەکانی ١–٤٠.
+
+**دۆخی کۆرسی دووەم:** ٤٠ ڕەشنووسی وانە و ٤٠ ڕاپۆرتی پشکنینی دەقی سەرچاوە هەن؛ بەڵام ئەمە پەسەندی کۆتایی نییە. پشکنینی وێنەی لاپەڕە چاپکراوەکان، دەنگ و قسەکەر، پێداچوونەوەی سۆرانی، تاقیکردنەوەی فێرخواز و چارەسەری ناکۆکیی ژمارەدانانی پێشوو هێشتا پێویستن.
+
+## ٧. بنەماکانی پاراستنی بەڵگە
+
+- فۆرمی سەرچاوە بەبێ نۆرمالکردن بپارێزرێت.
+- دابەشکردنی مۆرفۆلۆژی، gloss، واتای وشەبەوشە و شیکردنەوەی زمانەوانی لە یەک جیا بکرێنەوە.
+- بەڵگەی Harsin بە بەڵگەی هەموو جۆرەکانی لەکی تێکەڵ نەکرێت.
+- هیچ پیت یان گرافیمێکی ئاڤاسین بەبێ داتای نووسراو و دەنگی، تاقیکردنەوە و پەسەندی کۆمەڵگا وەک ستاندارد دانەنرێت.
+- هەر گۆڕانکارییەک لە تۆماری پشکنین و commit ـی Git بەدواداچوونی بۆ بکرێت.
+- هیچ پەڕگەیەک بە هۆی بوونی لە ئەرشیفەوە وەک پەسەندکراو یان بڵاوکراوە ناژمێردرێت.
+
+## ٨. ڕێنمایی داهاتووی پاشکۆکردن
+
+هەر کارێکی نوێ دەبێت بە زیادکردنی بەشێکی نوێ بۆ تۆماری گونجاو (سیلابس، readiness register، consolidated register، یان inventory) و نوێکردنەوەی ئەم پاشکۆیە تۆمار بکرێت. پەڕگەی پێشوو مەسڕەوە؛ وەشانی نوێ و بەروار و commit ـی پەیوەندیدار زیاد بکە.
+
+## ٩. سەرچاوە بنەڕەتییەکان
+
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. DOI: 10.20378/irb-51703.
+- Ahmadi, Sina; Azin, Zahra; Belelli, Sara; Anastasopoulos, Antonios. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of SIGUL 2023*.
+- سەرچاوە و locator ـە تایبەتەکانی هەر وانەیەک لە ڕاپۆرتی پشکنینی تایبەت بەو وانەدا تۆمار کراون.
+
+**کۆتایی:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
