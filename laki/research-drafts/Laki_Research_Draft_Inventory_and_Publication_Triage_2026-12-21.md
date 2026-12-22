@@ -103,3 +103,17 @@ The structural checks covered the presence of exercise material, a short quiz, a
 **Publication status remains unchanged:** the 49 files are learner-facing drafts on the working branch, not approved course releases. No lessons/index.json, main, production data, merge, or live deployment was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 10. Course preview accuracy update — 2026-12-22
+
+The two course preview pages were stale relative to the newly inventoried learner drafts. Updated both pages on the working branch:
+- Course 1 preview now distinguishes the 9 learner-facing drafts from the earlier 9 teacher-preparation drafts, and states that source validation, official-sequence mapping, language review, and learner piloting remain outstanding.
+- Course 2 preview now records the 40 learner-facing drafts separately from the teacher-facing word-formation materials and the proposed 24-theme outline. It explicitly says the 40 drafts are not yet mapped to the final syllabus and that the historical 35–40 numbering conflict remains unresolved.
+- Both pages continue to state that learner lessons are not yet published. No lesson was added to the live catalog, and no public release was made.
+
+Files updated and fetched back successfully:
+- laki-course-1.html
+- laki-course-2.html
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
