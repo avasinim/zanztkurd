@@ -34,3 +34,5 @@
 2. نموونەی توێژینەوەی دەنگناسی بە نموونەی ڕێنووسی وانە تێکەڵ مەکە.
 3. هیچ نموونەیەک لە پوختەی وتارەوە مەهێنە ناو وانە تا دەقی تەواو و ڕەسەنی پشتڕاست نەکرێتەوە.
 4. کتێبەکانی سایە و خانیان سەرچاوەی سەرەکیی وانەی خوێندکارن؛ وتارەکان بەڵگەی پشتیوانی و ڕوونکردنەوەن.
+
+- Parvini Rad, Zahra; Masoud Dehghan; Akram Korani (٢٠٢٥), “The Polysemic Representation of the Verb /čijən/ in Kurdish Based on Cognitive Approach”, *Language Related Research* 16(6), 263–295. [Magiran](https://www.magiran.com/paper/2929283/the-polysemic-representation-of-the-verb-c-ij-n-in-kurdish-based-on-cognitive-approach?lang=en). لەسەر واتای فرەی کردار /čijən/ بە داتای گفتوگۆی ڕۆژانە؛ ٤٥ واتا لە شەش کۆمەڵەی واتاییدا.
