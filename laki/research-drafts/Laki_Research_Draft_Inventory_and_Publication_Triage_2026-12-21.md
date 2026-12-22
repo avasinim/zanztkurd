@@ -761,3 +761,43 @@ The repository currently contains substantial draft material, but **neither Laki
 No files in `main`, `lessons/index.json`, production data or the live site were changed in this audit. No merge, deployment or activation was performed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 36. Course 1 learner-draft citation-scope audit (Lessons 01–09) (2026-12-22)
+
+This pass fetched and inspected the nine current Course 1 learner drafts on the working branch and checked their cited Belelli section/page locators against the book's table of contents and searchable source text. It audits citation fit and scope, not the full accuracy of every pedagogical statement.
+
+### 36.1. Lesson-by-lesson locator check
+
+| Draft | Citation used | Locator fit | Required editorial action |
+|---|---|---|---|
+| 01 — Sound, letter, phoneme | Belelli §2.2, p.58 | **Narrow/insufficient for the lesson's general definitions.** The book's §2.2 is the vowel chapter; p.58 is within its minimal-pairs subsection. It may support a specific point about vowel phonemes/minimal pairs, but does not by itself source general definitions of sound, letter, phoneme or grapheme. | Add an appropriate introductory phonetics/phonology and writing-systems source for general terminology. Retain Belelli p.58 only for the specific Harsini vowel/minimal-pair point it actually supports. |
+| 02 — Harsin vowel system | Belelli §2.2, pp.54–58 | **Broadly aligned.** The TOC identifies §2.2 as Vowels, with phonetic realization and minimal pairs in this page range. | Keep Harsini scope explicit; do not treat vowel phonemes as a letter inventory. Check every IPA symbol and example against printed pages/audio before approval. |
+| 03 — Harsin consonant system | Belelli §2.1–§2.1.4, pp.39–53 | **Aligned.** The TOC identifies §2.1 as Consonants and its subsections across the cited range. | Preserve the draft's uncertainty flags for /ŋ/, /ɫ/ and /ř/; image/audio review remains open. |
+| 04 — Syllable structure | Belelli §2.4, pp.60–62 | **Aligned.** The TOC identifies §2.4 as Syllable structure and consonant clusters. | Do not add unattested Harsini cluster examples; complete printed-page and corpus checks. |
+| 05 — Short /i/ deletion | Belelli §2.5.3, p.68 | **Aligned.** The TOC identifies §2.5.3 as Deletion. | Keep the rule and examples provisional until the page and audio are checked. |
+| 06 — Vowel coarticulation/coalescence | Belelli §2.5.1, pp.63–66 | **Aligned.** The TOC identifies §2.5.1 as Vowel coarticulation and coalescence. | Keep the Harsini-only scope and verify each source form and segmentation. |
+| 07 — /n/ insertion/retention | Belelli §2.5.2, pp.67–68; §3.3.1, p.94 | **Potentially aligned, but split the claims.** §2.5.2 is Epenthesis, not a general heading for all /n/ retention; §3.3.1 must be checked against the exact retained-/n/ claim. | Attribute each example/rule to its exact source subsection; distinguish epenthetic insertion from morphological or lexical retention. |
+| 08 — Stress | Belelli §2.6, pp.69–70 | **Aligned.** The TOC identifies §2.6 as Stress patterns. | Preserve the distinction between stress, vowel duration and other phonetic correlates; verify marks against source pages/audio. |
+| 09 — /t/ in the imperative | Belelli §2.5.2, pp.67–68 | **Relevant but incomplete locator.** §2.5.2 is Epenthesis; the source's imperative/clitic discussion also occurs in §3.13.6.2, p.169, including the discussion around examples (340)–(341). | Cite both the phonological epenthesis discussion and the imperative/clitic discussion. Preserve the source's caution about whether the segment is euphonic; do not teach a categorical /t/ rule without the relevant grammatical context. |
+
+### 36.2. Confirmed source-structure evidence
+
+The searchable book table of contents gives the following relevant headings: §2.1 Consonants (p.39); §2.2 Vowels (p.54); §2.2.1 phonetic realization (p.54); §2.2.2 minimal pairs (p.58); §2.4 Syllable structure and consonant clusters (p.60); §2.5 Some morphophonological processes (p.63); §2.5.1 Vowel coarticulation and coalescence (p.63); §2.5.2 Epenthesis (p.67); §2.5.3 Deletion (p.68); and §2.6 Stress patterns (p.69). The source's later imperative discussion includes the /t/ segment between an imperative stem and a following clitic, and cross-refers to the epenthetic-/t/ discussion in §2.5.2.
+
+### 36.3. Priority corrections
+
+1. **Lesson 01 citation is not sufficient for its broad terminology.** Add a foundational phonetics/phonology and orthography source; do not imply Belelli §2.2 p.58 defines all four concepts.
+2. **Lesson 09 needs a second, grammar-specific citation:** Belelli §3.13.6.2, p.169, alongside §2.5.2, pp.67–68. The source discusses /t/ in imperative forms when followed by clitics, not as a free-standing imperative suffix.
+3. **Lesson 07 must distinguish insertion from retention** and map each claim to the correct cited subsection.
+4. For Lessons 02–08, locator alignment is a bibliographic fit only; it is not independent validation of the learner explanations, transcriptions, examples, or Sorani wording.
+
+### 36.4. Evidence and release status
+
+This audit used the nine draft files, the book's searchable table of contents, and searchable text for the imperative/clitic passage. It did not complete a visual glyph-by-glyph comparison of every printed page, audio listening, or Harsini speaker review. The book and corpus describe Harsini; they do not establish all-Laki rules.
+
+No learner draft was modified in this pass. The findings are recorded as editorial actions for the next revision. No numbering, `lessons/index.json`, `main`, merge, deployment or live activation was changed.
+
+**External source locators checked:** Belelli (2021), *The Laki Variety of Harsin*, DOI 10.20378/irb-51703, TOC and searchable text; imperative/clitic discussion §3.13.6.2, p.169; Harsini corpus DOI 10.48564/unibafd-53x0k-zxv69.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
