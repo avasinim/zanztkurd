@@ -34,7 +34,7 @@ Draft numbers below refer only to the current 40-file learner-draft set. They ar
 | 18. Non-finite forms and periphrasis | 18, 20 | Partial | Infinitive and past participle are covered; progressive/periphrastic constructions need an explicit coverage decision. |
 | 19. Complex predicates and verbal particles | 14, 28, 32, 37, 38 | Strong topic match, not complete | Multiple drafts overlap. Define separate units for light verbs, lexical alternations, preverbs and postverbal particles. |
 | 20. Word formation | 1, 38, 39, 40 | Partial | Draft 1 is general; specialized suffixes and complex verbs appear elsewhere. Derivation, conversion and productivity need separate evidence-based boundaries. |
-| 21. Reduplication and compounding | 1, 14, 38 | Weak/partial | Complex verbs are not proof of nominal/adjectival compounding or reduplication. No dedicated reduplication draft is clearly identified in the 40. |
+| 21. Reduplication and compounding | 1, 14, 38; supplementary unnumbered candidate | Partial (candidate added) | A separate Harsini candidate now covers reduplication and copulative/determinative compounds from Belelli §§4.2–4.3. It is not numbered or approved; visual-page, audio/speaker and editorial checks remain. |
 | 22. Sentence structure and word order | 2, 14, 25–27, 34 | Weak/partial | Clause-related material is distributed across constructions; no dedicated corpus-based word-order learner draft is clearly identified. |
 | 23. Subordination and clause types | 4, 27, 36 | Weak/partial | Relative/demonstrative particles and conjunctions are not a complete clause-type course. Complement, adverbial and conditional clauses need explicit treatment. |
 | 24. Dialect comparison and integrated review | None dedicated | Not covered as a learner unit | The 40 drafts are predominantly Harsini-focused. A comparative course needs independently sourced evidence for each variety; Harsini cannot stand for all Laki. |
@@ -52,7 +52,7 @@ These are editorial candidates, not automatic merges:
 
 ## Topics not adequately represented by the 40-draft set
 
-- A dedicated lesson on reduplication and nominal/adjectival compounding.
+- A dedicated, syllabus-approved lesson on reduplication and nominal/adjectival compounding (an unnumbered Harsini candidate has been drafted, pending validation and sequence approval).
 - A corpus-based lesson on sentence constituent order and information structure.
 - A systematic learner unit on subordinate clause types.
 - A balanced comparative Laki-variety unit.
@@ -73,6 +73,6 @@ Before any of these drafts enters the live catalog:
 - validate exercises, quizzes and answer keys;
 - complete language/editorial review and navigation/browser tests.
 
-**Release decision:** this is a coverage map only. It neither certifies the 40 drafts as a complete 24-theme course nor authorizes publication.
+**Release decision:** this is a coverage map only. The 40 numbered drafts plus the new unnumbered reduplication/compounding candidate do not yet certify a complete 24-theme course and do not authorize publication.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
