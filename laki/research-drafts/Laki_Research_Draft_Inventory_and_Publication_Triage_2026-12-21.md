@@ -941,3 +941,39 @@ The 16 files were fetched from the working branch and their headings, cited sour
 No learner draft, course numbering, lessons/index.json, main, merge, deployment or live activation was changed in this pass. Course 2 remains a set of research-backed learner drafts awaiting source, curriculum and editorial gates.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 40. Lesson 33 gloss-code resolution: EU? (2026-12-22)
+
+A targeted lookup of Belelli's own abbreviation table resolves the uncertainty recorded in §39 for Course 2 Lesson 33.
+
+### 40.1. Source key and interpretation
+
+Belelli's Table 3, “List of abbreviations and symbols,” defines:
+- EU = **euphonic**.
+- ? = **doubtful**.
+
+Therefore the source string EU? is not an unknown/unidentified gloss label. It is the abbreviation EU with a question mark qualifying the analysis: “euphonic?” / a doubtful euphonic analysis. The learner explanation must retain both pieces rather than translate the whole string as “unknown marker.”
+
+The source's §3.11.1 discussion on printed pp.135–136 explicitly uses EU? in examples (248)–(250), where the nasal /n/ appears between the preposition (or cliticized preposition) and the bound pronoun. The source key supports decoding the label, while the question mark still signals that the author's analysis is tentative.
+
+### 40.2. Lesson file revision
+
+Updated:
+laki/learner-drafts/Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.md
+
+The revision:
+1. explains EU as euphonic and ? as doubtful;
+2. no longer treats EU? as a wholly unknown gloss code;
+3. updates the teaching explanation and the short quiz so learners distinguish the abbreviation from its uncertainty marker;
+4. adds Table 3 to the lesson bibliography.
+
+Commit: 75be0dc52ecc8597806bd1101db95e4c7a17ce07. The updated lesson was fetched back from the working branch and the revised glossary explanation and quiz item were verified.
+
+### 40.3. Limits
+
+This resolves the **abbreviation**, not every linguistic question about the status of the inserted/retained nasal. The question mark must remain. The three example forms and their page-image details, corpus audio alignment, and Harsin speaker review remain subject to the broader release gates. No wider claim about all Laki varieties is licensed by this source.
+
+No course numbering, lessons/index.json, main, merge, deployment or live activation was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
