@@ -801,3 +801,40 @@ No learner draft was modified in this pass. The findings are recorded as editori
 **External source locators checked:** Belelli (2021), *The Laki Variety of Harsin*, DOI 10.20378/irb-51703, TOC and searchable text; imperative/clitic discussion §3.13.6.2, p.169; Harsini corpus DOI 10.48564/unibafd-53x0k-zxv69.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 37. Course 1 Lessons 01, 07 and 09 source-attribution revisions (2026-12-22)
+
+Following §36, three learner drafts were revised on the working branch to make their source claims narrower and more transparent.
+
+### 37.1. Lesson 01 — Sound, letter and phoneme
+
+- Removed the implication that Belelli §2.2, p.58 is the general source for definitions of sound, letter, phoneme and allophone.
+- Retained Belelli §2.2.2, p.58 only as a Harsini vowel/minimal-pair reference, with an explicit statement of that limited use.
+- Added a visible source gap: a foundational phonetics/phonology and writing-systems reference still needs to be selected and checked before the general definitions can be approved.
+- No substitute source was invented or silently added.
+
+### 37.2. Lesson 07 — /n/ insertion and retention
+
+- Rewrote the source notes to distinguish the function of Belelli §2.5.2 (Epenthesis) from the separate claim of /n/ retention.
+- §3.3.1, p.94 is now described as requiring exact claim-to-text verification; its section locator alone is not treated as proof of /n/ retention.
+- Added an explicit editorial gate: if the cited passage does not provide a clear retained-/n/ example, the claim must remain unconfirmed or be removed.
+- No Harsini examples or rules were fabricated.
+
+### 37.3. Lesson 09 — /t/ in imperative forms
+
+- Added Belelli §3.13.6.2, p.169, especially the discussion around examples (340)–(341), as the more direct grammatical locator for /t/ in imperative forms followed by a clitic.
+- Kept §2.5.2, pp.67–68 as the epenthesis background, not as a complete source for the imperative construction.
+- Tightened the scope note: do not teach /t/ as a general imperative suffix or as a general Laki rule; retain the source's construction-specific qualification.
+
+### 37.4. Verification and limits
+
+All three files were fetched before editing, updated using their current file SHAs, then fetched again. The revised blocks were present in the returned files.
+
+- Lesson 01 commit: `612b55591cf1f50659528f415909316b3cf17b7b`
+- Lesson 07 commit: `d9ba1de55da51eccbd75faac042d80509cd31083`
+- Lesson 09 commit: `9676a0eb730c400784266db082bb7a5b558a0202`
+
+This was a source-attribution and wording revision, not final linguistic validation. Printed-page image comparison, audio listening, Harsini speaker review, foundational-source selection for Lesson 01, and full Sorani pedagogical copy-edit remain open. No course numbering, catalog index, `main`, merge, deployment or live activation was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
