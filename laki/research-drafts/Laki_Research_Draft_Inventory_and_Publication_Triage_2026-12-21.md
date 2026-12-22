@@ -663,3 +663,61 @@ The learner draft's listed core examples broadly align with the searchable sourc
 No learner draft was edited. No numbering, catalog, `main`, deployment or live publication was changed. Both Laki courses remain unactivated.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 34. Derivation inventory audit (§4.1, pp.213–218) — suffixes, prefixes and evidence limits (2026-12-22)
+
+This pass checks the searchable text of Belelli (2021), §4.1, pp.213–218, against the derivational inventory already summarized in §29. It expands the bounded text audit and records distinctions that must remain explicit in any Harsini learner treatment. The Academia-hosted searchable copy provides the text at lines corresponding to printed pp.213–218. This is not a glyph-by-glyph page-image audit; the official PDF page-image route remained unavailable in the current inspection. Source: Belelli (2021), §4.1, pp.213–218.
+
+### 34.1. Productive and relatively frequent suffixes
+
+1. **`-ī`**: derives abstract or concrete nouns from nouns/adjectives; after trade names it can indicate a function or activity; it also derives relational adjectives (kind/origin). The relational-adjective use is described by the author as highly productive. Examples include `döz → dözī`, `ʕarus → ʕarusī`, `xwaš → xwašī`, `dirīž → dirīžī`, `xu(b) → xubī`, `tawānā → tawānāy`, `kwilfat → kwilfatī`, `döwɫaman → döwɫamanī`, `harsīn → harsīnī`, and `maša(d) → mašey`. Do not collapse these different semantic functions into a single gloss such as “makes an adjective.”
+2. **`-ī(n)`**: derives material/colour adjectives; the final nasal is variable in the cited forms. Examples include `zař → zařī`, `taɫā → taɫāʔī`, `nama(d) → nameyn`, `ču → čuwī(n)`, `saŋ → sangīn`. Preserve the attested alternation; do not impose one invariant surface ending or confuse this category with all uses of `-ī`.
+3. **`-in`**: derives adjectives from nouns, adjectives or adverbs: `bān → bānin`, `čirk → čirkin`.
+4. **`-a`**: derives concrete nouns from nouns, adjectives and numerals; it may follow `-īn` adjectives and may attach to verbal stems to form action nouns. Examples: `sifīd → sifīda xā`, `č(ih)el → čil(l)a`, `čuwīn → čuwīna`, `nameyn → nameyna`, `zard → zardīna xā`, `xan- → xana`. It can also follow complex lexemes containing verbal-origin elements to form concrete descriptive names/epithets. Avoid presenting every `-a` as one semantically uniform suffix without explaining these functions.
+
+### 34.2. Diminutive, hypocoristic and lexicalized forms
+
+The source lists `-aɫa`, `-üla`, `-ik/-ka`, `-ak`, `-ča`, `-čik/-čka`, `-jik` as suffixes occurring with nouns and, less often, adjectives. Examples include `büčik → büčkaɫa`, `mama(d) → mamüla`, `sar → sarik/sarka`, `pā → pāčik/pāčka/pāča`, and `qālī → qālīča`. The source explicitly warns that many resulting lexemes cannot occur independently without the suffix and have little or no diminutive meaning (e.g. `činjik`, `malüčik`, `tütik`, `mārmülik`, `xirtīnik`, `tatik`, `qomqomak`, `žīržīrnak`, `mamak`). Therefore do not teach these as uniformly productive “small-X” rules; distinguish transparent formations from lexicalized vocabulary.
+
+### 34.3. Less productive suffixes and borrowing
+
+- `-gar`, `-čī` (Turkic origin): trade/profession or agent nouns; examples `zař → zargar`, `qāčāq → qāčāxčī`.
+- `-(a)vān`: nearly unproductive; examples `gāvān`, `bāqavān` are explicitly cited via Fattah (2000:814), not presented as core Harsini-corpus attestations.
+- `-(i)ssān`: place/region nouns; examples `bīmārissān`, `lakissān`, `lořissān`; seasonal forms `zim(is)sān`, `tāw(is)sān`.
+- `-dā(n)`: container nouns, e.g. `āyl → āyldā(n)`.
+- `-man`: possession/quality, e.g. `döwla(t) → döwlaman`.
+- `-sān`: similarity, e.g. `ʕarus → ʕarusān`.
+- `-wāna/-wānik`: limited accessory/jewellery nouns related to a verbal base ‘bind/tie’, e.g. `kilik → kilkawāna`, `mil → milwānik`.
+- `-ar/-ān`: agent/action nouns from present stems; the source notes `-ān` is probably from Persian. The resulting forms often enter further complex lexemes: `-kar` ‘doer’, `-dar` ‘giver’, `-xwar` ‘eater’, `-gīrān` ‘taking’, `-banān` ‘application/blockage’. Do not list these as independent general-purpose suffixes without retaining their relation to the `-ar/-ān` discussion and their verbal-base function.
+- `-ānī`: noun-forming, e.g. `lif → lifānī`.
+- `-(y)atī`: a small number of nouns, e.g. `āzīyatī`.
+- `-āna`: nouns and adjective-adverbs, e.g. `čaq → čaqāna`; also part of `šabānaruz`.
+- `-akī`: adjectives/adverbs from nouns, adjectives or adverbs, e.g. `šöw → šöwakī`.
+- The source separately identifies occasional, unproductive borrowings: `-ā` (e.g. `dānā`), Arabic-origin `-īya` (e.g. `höseynīya`) and Arabic-origin `-an` (e.g. `asɫan`). These must not be described as productive native Harsini rules.
+
+### 34.4. Prefixation and prepositional elements
+
+Prefixation is described as less widespread than suffixation; derived words generally remain in the same lexical class as their base.
+
+- `hām-`: shared possession of a quality, usually with a nominal base; examples `sā → hāmsā`, `zāmā → hāmzāmā`, `böwī → hāmböwī`. The source notes a Persian-like variant `ham-` in `hamsāda/hamsāya`.
+- `nā-`: negative/opposite meaning, e.g. `xwaš → nāxwaš`, `řāhat → nāřāhat`.
+- `lā-`: Arabic-origin and occasional/highly lexicalized, e.g. `aqaɫ → lāaqaɫ`; not a productive counterpart to `nā-`.
+- `bī-` ‘without’ and `bā-` ‘with’ attach to nominal bases in forms such as `bīkār`, `bīčāra`, `bāxavar`, `bāhuš`. The author explicitly leaves open an alternative analysis as copulative compounds. Teach the descriptive forms, but do not claim the prefix analysis is the only possible one.
+
+### 34.5. Editorial and release controls
+
+1. Retain Harsini attribution throughout. These pages describe Harsini and do not independently establish a universal Laki-wide derivational system.
+2. Separate source-attested Harsini examples from forms explicitly attributed to Fattah or described as occasional borrowings.
+3. Mark productivity per suffix; the source's opening statement explicitly says only a limited number of the listed suffixes are productive.
+4. Preserve all source transcription variants and parentheses (e.g. `maša(d)`, `č(ih)el`, `döwla(t)`, `zim(is)sān`, `tāw(is)sān`) instead of silently normalizing them.
+5. The author’s cross-reference on p.218 to copulative compounds as §4.2.1 conflicts with the actual heading/contents, §4.3.1; retain a transparent editorial note rather than attributing the incorrect reference to the correct section.
+6. The present check verifies searchable text and the inventory above. It does not independently establish printed glyphs, corpus/audio pronunciation, consultant judgments, or the final Sorani pedagogical terminology.
+
+**Completed in this bounded pass:** searchable-text audit of the suffix and prefix inventory on pp.213–218, with source-vs-secondary attribution and productivity limits recorded.
+
+**Still open:** printed-page image comparison of pp.213–218; audio/corpus validation for identifiable forms; independent Harsini speaker review; Sorani gloss and terminology approval; learner-draft line-by-line correction and quiz/answer-key alignment; final editorial approval.
+
+No learner draft was edited. No lesson numbering, `lessons/index.json`, `main`, deployment or live publication was changed. Both Laki courses remain unactivated.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
