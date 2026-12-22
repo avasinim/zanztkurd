@@ -586,3 +586,43 @@ The searchable text supports the definition, listed examples, optionality, and s
 No learner draft was rewritten. No lesson numbering, catalog, main branch, deployment, or live publication was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 32. Determinative-compound audit reconciliation (§4.3.2, pp.222–225) — register, learner draft and release boundary (2026-12-22)
+
+This pass reconciles three separate artifacts on the PR151 research branch: the V4.11 teacher/research draft, the v0.1 learner-facing draft, and `Harsini_Determinative_Compounds_Source_Audit_Register.md`. It is a cross-document consistency review, not a new independent page-image or audio audit. The register explicitly records visual comparison of all 47 printed examples on pp.222–225; this specific evidence supersedes older generic QA wording that still described those 47 page-image checks as pending. It does not supersede pending audio, speaker, Sorani-gloss, or final editorial review.
+
+### 32.1. Evidence reconciliation
+
+1. The register contains 47 numbered examples, with source-form, page, four-field analysis and a clear distinction between printed forms and analytical segmentation.
+2. The register records page-image comparison for all 47 examples on pp.222–225. It also documents two source-internal classification-label/order inconsistencies on p.225; the source headings are preserved rather than silently corrected.
+3. The learner draft reproduces the same 47-item scope in the dependent and descriptive subsections. Its own note correctly says that source forms/glosses and page-image checks are distinct from corpus listening and final Sorani approval.
+4. The V4.11 teacher/research draft remains a separate upstream document. The crosswalk does not certify every derivational or reduplication example in that larger draft merely because the determinative-compound register is complete.
+5. The register's four-field table is explicitly an analytical appendix. Segmentation and head/qualifier order must not be represented as the author's formal segmentation where the book does not provide it.
+
+### 32.2. Source classification conflict and safe teaching treatment
+
+The source's p.225 headings contain an internal mismatch: under `Noun + Noun`, both subsections (a) and (b) are labelled `Qualifier + Qualified`, although examples in (b), such as `kaɫašer`, are analyzed as head/qualified + qualifier. Under `Noun + Adjective`, subsection (b) is labelled `Qualified + Qualifier`, while examples such as `kalāsyāw` and `pīramard` exhibit the opposite order. Therefore:
+
+- retain the source's printed headings in source quotations and the audit register;
+- explain the actual example-level relation separately as an editorial analysis;
+- do not infer a universal word-order rule from the inconsistent labels;
+- do not relabel the source's subsection headings without an explicit correction note.
+
+### 32.3. Additional controls for the learner draft
+
+- Keep the seven `zā-` family compounds (items 26–32) distinct from the morphological linker `-a-`; `zā-` is the past stem of ‘give birth’, and these forms are not `-a-` linker examples.
+- Preserve `nöwzā(d)` as an unsegmented source-listed form; do not create an unsupported internal segmentation.
+- Preserve the printed alternations and source forms `mīmzā`, `kalāsyāw`, `xwiš(h)āɫ`, and `řīčarmī`; any normalized base form belongs only in a separate analytical field.
+- Keep the four-dimensional comparison protocol: source form; morphological segmentation; word-by-word gloss; linguistic analysis. Mark inferential segmentation as analysis, not as source-certified morphology.
+- Retain the source's Harsini-specific scope. Do not turn these examples into universal Laki rules.
+
+### 32.4. Remaining gates and disposition
+
+**Completed for this bounded subsection:** searchable-text comparison of 47 source forms/glosses; printed-page image comparison of pp.222–225 as documented in the register; cross-document consistency review of the teacher draft, learner draft and register.
+
+**Still open:** corpus/audio listening review; independent Harsini speaker review; complete Sorani pedagogical-gloss approval; quiz/answer-key alignment against the final learner text; final editorial approval. This section does not certify the derivation pages pp.213–218, reduplication pages pp.218–220, or copulative-compound pages pp.220–222 as image-checked.
+
+No learner draft was edited in this pass. No course numbering, `lessons/index.json`, `main`, deployment, or live publication was changed. Both Laki courses remain unactivated pending their broader course-wide evidence and approval gates.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
