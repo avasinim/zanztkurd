@@ -295,3 +295,36 @@ The two preserved ZIP packages inspected in the recovery audit do not contain se
 Course 1 remains a research/draft track, not an approved 25-lesson sequence. No lesson numbering, `lessons/index.json`, course catalog, `main`, production data or deployment was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 21. Course 1 current learner-draft structural review — nine Harsini pilots (2026-12-22)
+
+Fetched all nine current Course 1 learner-facing draft files directly from the working branch and inspected their headings and required learning components.
+
+### Structural result
+
+- All nine files contain a lesson heading, learning objectives, at least one practice/exercise section, a short quiz, source/reference material, and the requested closing signature.
+- Lessons 01–08 explicitly include answer guidance/answer material in their practice or quiz sections.
+- Lesson 09 includes a dedicated “وەڵامەکان” (Answers) heading; the initial automated keyword check used the narrower string “وەڵامی” and did not recognize this heading. Manual heading inspection confirms the answer section exists.
+- All nine are labelled or framed as Harsin/Harsini-specific research/learning material, rather than silently claiming that the phenomena apply to every Laki variety.
+- Lesson 01 is the broadest conceptual introduction (sound, letter, phoneme), but explicitly withholds Laki example tokens pending source/corpus verification.
+
+### Curriculum coverage finding
+
+The nine drafts form a coherent **Harsini phonology pilot sequence**: sound/letter/phoneme; vowel system; consonant system; syllable structure; short /i/ deletion; vowel coalescence; /n/ insertion/retention; stress; and /t/ in imperatives.
+
+They do **not** yet constitute a complete basic Laki spelling/writing course. In particular, this set does not provide a complete learner sequence for the Avasin writing system, alphabet/letter forms, grapheme-to-sound conventions, orthographic rules, word boundaries/spacing, half-space use, punctuation, or a systematically approved spelling standard. The current files are therefore not sufficient to activate the requested Course 1 under the title “ڕێنووسی سەرەتایی و لەکی” without an approved syllabus bridge and additional source-grounded learner lessons.
+
+### Required next actions
+
+1. Preserve these nine as Harsini phonology pilots; do not renumber them as recovered historical Lessons 1–9.
+2. Build a separate, explicit learner-facing spelling/writing syllabus for Course 1, distinguishing Avasin orthographic conventions from descriptive facts about Harsini phonology.
+3. Audit each proposed spelling rule against the user's Avasin conventions and the relevant source evidence; do not invent Laki examples to fill teaching tables.
+4. Complete primary-page, audio/corpus and speaker checks where the lesson makes claims about Harsini speech.
+5. Only after the user-approved syllabus and lesson sequence are reconciled should the course catalog and activation pathway be prepared.
+
+### Publication status
+
+This is a structural and curriculum-coverage review, not a complete linguistic validation. The nine pilots remain drafts. No changes were made to lessons/index.json, catalog pages, main, production data or deployment.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
