@@ -117,3 +117,12 @@ Files updated and fetched back successfully:
 - laki-course-2.html
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 11. Reference-marker coverage scan — 2026-12-22
+
+A second read-only scan fetched all 49 learner drafts and checked for four reference markers: a Belelli citation, a DOI-form identifier, a page/section locator, and a source heading. All 49 files contained all four markers.
+
+This result confirms reference-marker presence only. It does not independently validate that each cited page supports every example or explanation, nor does it replace comparison with printed page images, corpus transcripts/audio, or dialect-speaker review.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
