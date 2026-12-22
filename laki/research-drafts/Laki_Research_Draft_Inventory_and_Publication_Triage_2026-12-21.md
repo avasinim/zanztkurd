@@ -88,3 +88,18 @@ The first 20 files in directory order were fetched and checked for basic teachin
 **Scope limitation:** this was a structural spot check, not a linguistic proofread, source-page verification, dialect review, or complete audit of all 49 drafts. The remaining 29 files have not been covered by this pass. No lesson catalog or live site was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 9. Full learner-draft structural pass — 2026-12-22
+
+The complete learner-drafts directory was enumerated on the working branch and all 49 Markdown drafts were fetched in batches: 9 Course 1 drafts and 40 Course 2 drafts.
+
+The structural checks covered the presence of exercise material, a short quiz, answer material, the requested closing signature, and even counts of inline-code delimiters on each line. Results:
+- All 49 drafts contain exercise material, a short quiz, answer material, and the closing signature.
+- Inline-code delimiter problems were found in Course 2 Lessons 33, 36, 37, and 38 during this pass. The delimiters were repaired and each affected file was fetched again; the final four files have no odd-backtick lines.
+- Course 2 Lesson 40 had already received a separate formatting repair recorded above.
+- The full pass is structural only. It does not establish that every example, gloss, translation, source locator, dialect claim, or pedagogical explanation is linguistically correct. Those still require source-level and editorial review.
+
+**Publication status remains unchanged:** the 49 files are learner-facing drafts on the working branch, not approved course releases. No lessons/index.json, main, production data, merge, or live deployment was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
