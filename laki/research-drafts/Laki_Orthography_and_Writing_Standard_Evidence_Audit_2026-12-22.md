@@ -5,7 +5,7 @@
 
 ## 1. سەرچاوەی سەرەکی
 
-Ahmadi, Sina; Azin, Zahra; Belelli, Sara; Anastasopoulos, Antonios. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the 2nd Annual Meeting of the Special Interest Group on Under-resourced Languages (SIGUL 2023)*, pp. ાવ? DOI/ACL Anthology: https://aclanthology.org/2023.fieldmatters-1.pdf
+Ahmadi, Sina; Azin, Zahra; Belelli, Sara; Anastasopoulos, Antonios. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the 2nd Annual Meeting of the Special Interest Group on Under-resourced Languages (SIGUL 2023)*. ACL Anthology: https://aclanthology.org/2023.fieldmatters-1.pdf
 
 ### بەڵگەی ڕاستەوخۆ
 
