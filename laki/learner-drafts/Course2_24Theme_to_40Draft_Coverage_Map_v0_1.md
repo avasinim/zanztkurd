@@ -1,0 +1,78 @@
+# Course 2 — Proposed 24-theme coverage against 40 learner-facing drafts
+
+**Course:** ڕێزمان و مۆرفۆلۆجی لەکی  
+**Status:** provisional curriculum-coverage map; not an approved syllabus or final lesson numbering.  
+**Branch:** `work/laki-course-completion-2026-12-21`
+
+## Evidence and interpretation
+
+This map uses the proposed 24-theme structure preserved in `Course2_Curriculum_Sequence_Reconciliation_2026-12-13.md` and updated in `Course2_24Theme_ResearchCoverage_StatusRefresh_v1_0_2026-12-16.md`. The historical records explicitly say the 24 themes are a proposed teaching architecture, not the recovered official sequence. The separate Baran comparison is based on an online seller outline, not the printed book contents or internal pages; it cannot authenticate the syllabus.
+
+Draft numbers below refer only to the current 40-file learner-draft set. They are not historical official lesson numbers. A draft is mapped to a theme by topic fit, not by proof that it fully covers the theme.
+
+## Coverage map
+
+| Proposed theme | Closest learner drafts | Coverage judgment | Main gap / decision |
+|---|---|---|---|
+| 1. Morphemes and word structure | 1, 2, 13, 14, 24, 38–40 | Partial | Draft 1 introduces word formation; morphology appears in later units, but no unified learner introduction to morpheme, stem, affix and clitic is demonstrated. |
+| 2. Nouns, number and definiteness | 2, 39, 40 | Partial | Definite/indefinite suffixes have focused drafts; plural allomorphs and unmarked nouns are not clearly covered as a complete system. |
+| 3. Nominal affixes and relations | 2, 5, 39, 40 | Partial | Ezafe, possessive relations and nominal suffixes need a consolidated sequence; suffixes must remain distinct from clitics. |
+| 4. Adjectives and comparison | 9, 30 | Partial | Comparison is covered in 9; adverbial use in 30. Need source-checked adjective formation, degree and category boundaries. |
+| 5. Pronouns and clitics | 5, 26, 33 | Partial | Independent/bound pronouns, reflexive/reciprocal forms and preposition-bound pronouns occur in separate drafts; need integrated paradigms and clear constructional distinctions. |
+| 6. Demonstratives, interrogatives and indefinites | 6, 7, 12, 31 | Strong topic match, not complete | The drafts divide form classes appropriately; source/corpus review and a clear sequence across demonstratives, question words and indefinites remain. |
+| 7. Numerals and classifiers | 10, 11 | Strong topic match, not complete | Numerals and classifiers are separated; ensure measure words and actual classifier evidence are not overgeneralized. |
+| 8. Adverbs and discourse particles | 8, 16, 30, 37 | Partial | Adverbs, additive/discourse particles, and postverbal particles are not one category; separate grammatical functions and attachment domains. |
+| 9. Adpositions and relational phrases | 3, 32–35 | Strong topic match, not complete | Foundational adpositions plus clitics, bound pronouns, circumpositions and secondary prepositions. Need consolidation and non-duplicative progression. |
+| 10. Conjunctions and coordination | 4, 36 | Partial | General conjunctions and paired negative/disjunctive conjunctions; clause coordination requires alignment with the syntax source audit. |
+| 11. Verbal roots and stems | 17, 18, 19, 23, 24, 28 | Partial | Current drafts cover selected finite/non-finite forms and one lexical verb; a complete present/past stem introduction is not clearly isolated. |
+| 12. Stem alternations, causatives and passives | 13, 24, 25, 38 | Partial | Causatives and passives have drafts; stem alternation evidence needs a systematic, source-grounded account. |
+| 13. Person, number and verbal agreement | 15, 17 | Partial | Personal endings and clitic copula are present; complete paradigms and construction-specific agreement need review. |
+| 14. Tense and aspect | 18–20, 23, 24 | Partial | Preterite/imperfect/perfect/pluperfect are represented, but sequence, paradigm completeness and aspectual contrasts need source validation. |
+| 15. Mood and modality | 23, 29 | Partial | Indicative/subjunctive/imperative and modal/negative prefixes are represented; prohibitive and past subjunctive coverage needs checking. |
+| 16. Negation | 29, 31, 36 | Partial | Verbal negative prefixes, negative indefinites and negative conjunctions are different phenomena; no single integrated negation unit is established. |
+| 17. Copula and existential constructions | 15, 21, 22, 28 | Partial | Copula, existential and possessive constructions are separated; ensure lexical verb bīn does not collapse into copular/existential functions without evidence. |
+| 18. Non-finite forms and periphrasis | 18, 20 | Partial | Infinitive and past participle are covered; progressive/periphrastic constructions need an explicit coverage decision. |
+| 19. Complex predicates and verbal particles | 14, 28, 32, 37, 38 | Strong topic match, not complete | Multiple drafts overlap. Define separate units for light verbs, lexical alternations, preverbs and postverbal particles. |
+| 20. Word formation | 1, 38, 39, 40 | Partial | Draft 1 is general; specialized suffixes and complex verbs appear elsewhere. Derivation, conversion and productivity need separate evidence-based boundaries. |
+| 21. Reduplication and compounding | 1, 14, 38 | Weak/partial | Complex verbs are not proof of nominal/adjectival compounding or reduplication. No dedicated reduplication draft is clearly identified in the 40. |
+| 22. Sentence structure and word order | 2, 14, 25–27, 34 | Weak/partial | Clause-related material is distributed across constructions; no dedicated corpus-based word-order learner draft is clearly identified. |
+| 23. Subordination and clause types | 4, 27, 36 | Weak/partial | Relative/demonstrative particles and conjunctions are not a complete clause-type course. Complement, adverbial and conditional clauses need explicit treatment. |
+| 24. Dialect comparison and integrated review | None dedicated | Not covered as a learner unit | The 40 drafts are predominantly Harsini-focused. A comparative course needs independently sourced evidence for each variety; Harsini cannot stand for all Laki. |
+
+## Consolidation candidates
+
+These are editorial candidates, not automatic merges:
+
+1. **Nominal progression:** 2 → 12 → 31 → 39/40, with plural morphology added only after source verification.
+2. **Adpositions:** 3 as foundation; 33–35 as specialized constructions; 32 as a bridge between adpositional clitics and verbal particles.
+3. **Conjunctions:** 4 as general introduction; 36 as focused paired constructions; clause-level coordination/subordination should be based on the syntax audit.
+4. **Verb constructions:** 13/14/38 need a clear division among valency, complex predicates and lexical alternation; 32/37 should remain distinct where their particles have different grammatical functions.
+5. **Modifiers:** 8/9/30 may be sequenced together, but adjective-to-adverb category flexibility must not be called productive conversion unless the source demonstrates it.
+6. **Negation:** 29, 31 and 36 should cross-reference one another without being collapsed into a single grammatical category.
+
+## Topics not adequately represented by the 40-draft set
+
+- A dedicated lesson on reduplication and nominal/adjectival compounding.
+- A corpus-based lesson on sentence constituent order and information structure.
+- A systematic learner unit on subordinate clause types.
+- A balanced comparative Laki-variety unit.
+- A unified introductory morphology lesson defining morphemes, stems, affixes and clitics.
+- A coherent full nominal plural/definiteness system, including source-checked plural allomorphs.
+
+## Historical numbering safeguard
+
+The 2026-11-28 closeout record and 2026-12-06 continuation checkpoint preserve conflicting content for lessons 35–40. The conflict is explicitly unresolved. This map therefore uses draft-file numbers only and does not assign final course lesson numbers. Do not shift, merge, delete or renumber the historical records based on thematic similarity.
+
+## Publication gate
+
+Before any of these drafts enters the live catalog:
+- recover and approve the authoritative course sequence;
+- check every example against the cited printed page and, where relevant, matched corpus transcript/audio;
+- retain source transcription, segmentation, word-by-word gloss, translation, analysis and variety label separately;
+- review learner-facing Laki prose and Avasin orthography;
+- validate exercises, quizzes and answer keys;
+- complete language/editorial review and navigation/browser tests.
+
+**Release decision:** this is a coverage map only. It neither certifies the 40 drafts as a complete 24-theme course nor authorizes publication.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
