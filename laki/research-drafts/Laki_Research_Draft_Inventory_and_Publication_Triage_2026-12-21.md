@@ -194,3 +194,24 @@ Fetched the current branch versions of Course 2 Lessons 38, 39 and 40 directly f
 This is a formatting/structure check only. It does not validate every source transcription, grammatical explanation, Sorani wording, or dialect generalization. All three remain drafts; no catalog or live publication changes were made.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 16. Course 2 Lesson 38 — source-audit correction and corpus example added (2026-12-22)
+
+Compared learner Lesson 38 against the PR151 teacher-preparation audits:
+- `Course2_Harsini_Complex_Verbs_Lexical_Voice_Alternation_Evidence_v0_1.md`
+- `Course2_Harsini_Complex_Verbs_Nominal_Component_Light_Verb_Evidence_Matrix_v0_1.md`
+- `Course2_Harsini_Complex_Verbs_Example_331_Four_Field_Audit_v0_1.md`
+- `Course2_Harsini_Complex_Verbs_CVC_Clitic_A_Morphosyntax_v0_1.md`
+
+Important correction carried forward: an earlier proposal that `=a` is a CVC-attached marker conditioned by the CVC's final vowel was explicitly retracted in the research audit. The correct reading treats `va/=a` in lexical pairings alongside the separate preposition/clitic discussion in §3.11; do not teach a CVC-attached `=a` rule. The learner Lesson 38 does not assert that retracted rule.
+
+Found a source-attested complete corpus sentence, example (331) [2:70], in Belelli §3.13.6.2, p.166:
+`mi arā=t ča diris ka-m?`
+The source audit supports the four-field treatment: `diris` is the nominal component, `ka-` is the light verb ‘do/make’, and `=t` attaches to `arā` ‘for’, not to the complex predicate. The source notes that the modal prefix may be omitted in the relevant Present Subjunctive construction with complex verbs; this is optional, not an unrestricted rule.
+
+Updated learner Lesson 38 to add this one corpus-backed example with exact source form, segmentation, gloss, source translation, analysis and evidence limits. Removed the former statement that the cited material contained no complete sentence example; that statement applied only to the lexical pairing list, not to the separate corpus example. Updated the reference locator to include §3.13.6.2, example (331), p.166.
+
+Commit: `20c306805f2520bcdbcbfb5574b449d0646b0e8a`. The updated file was fetched back and verified; inline-code delimiters are balanced. This is a source-alignment improvement, not a full printed-page/audio validation or approval for publication. Lesson 38 remains a draft, Harsini-specific. No catalog, main branch or deployment changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
