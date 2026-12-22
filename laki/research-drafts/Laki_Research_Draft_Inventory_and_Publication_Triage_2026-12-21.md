@@ -349,3 +349,19 @@ Important evidence limitation: the 1978 Qāmūs alphabetic-section index records
 This is a proposal, not an approved syllabus. Historical numbering remains unresolved; no lesson catalog, `lessons/index.json`, `main`, production data or live deployment was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 23. Course 1 — recovered early Lesson 1 plan and historical sequence boundary (2026-12-22)
+
+A further review of the PR144 historical recovery audit and its source records surfaced a bounded historical item: `Avasin_Laki_Research_Log_v0.3` contains a “Plan of Lesson One” titled “Language, dialect and research method.” Its four planned parts are general linguistic definitions; introduction to Harsini/Harsin using Belelli (2021); separation of Harsin and Kuhdasht evidence using distinct local studies; and data recording, corpus, transcription and sound files.
+
+The plan is evidence of an early Lesson 1 design, not a complete learner-facing lesson and not proof that the title/number remained unchanged in every later revision. Research Archive v1.3 identifies appendices 77–84 as a phonology research block but does not recover the full historical 25-lesson numbered sequence. Therefore, the historical 25-topic sequence remains unrecovered.
+
+The new Course 1 syllabus proposal was updated to include this evidence and to retain “Language, variety and research method” as a historically grounded candidate opening unit, pending editorial and source review:
+`laki/research-drafts/Course1_Basic_Laki_Writing_Proposed_Syllabus_and_Evidence_Gates_v0_1_2026-12-22.md`
+
+The 1978 Qāmūs page-heading sequence remains a dictionary section map only; it is not accepted as a standardized Laki alphabet or Avasin spelling system.
+
+No historical lesson numbers were assigned, no catalog entries were added, and no changes were made to `main`, production data, or the live website.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
