@@ -429,3 +429,31 @@ The five source forms and core morphological explanations in the supplement agre
 Source locator: Belelli (2021), §3.1.4, pp.80–81, examples (59)–(63). Official full-text PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf. Official corpus record: https://fd-repo.uni-bamberg.de/records/53x0k-zxv69.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 27. Course 2 / word formation — direct source check of compound marker `=a` against morphological linker `-a-` (2026-12-22)
+
+Belelli (2021), §3.1.5.2, printed p.85, was inspected in the full searchable PDF text (lines corresponding to printed pp.85–87). This resolves an important teaching distinction relevant to the word-formation draft and its cross-reference to p.85.
+
+### Four separate forms/functions must not be collapsed
+
+1. **Compound marker `=a` (CMPD), §3.1.5.2, p.85.** It links a head noun to a following determiner/modifier in an open/free-compound construction. The canonical example is `dit=a büčk-aɫ-a`, glossed `girl=CMPD little-DIM-DEF`, ‘the younger daughter’. The definite suffix `-a` follows the formed phrase; it is not the same morpheme as the compound marker `=a`.
+2. **Morphological linker `-a-`, pp.85–86 and Chapter 4.** This forms tightly integrated complex lexemes such as `māŋašöw` ‘moonlight night’ and `pīražin` ‘old woman’. The source contrasts it with the open-compound construction: the compound's head/modifier order is generally reversed, and the resulting lexeme can take indefinite suffixes, unlike noun phrases formed with CMPD `=a`.
+3. **Definite suffix `-a/-ka`, §3.1.3.1, pp.74–77.** This is a suffix on the noun/phrase and must be kept distinct from both `=a` and the internal linker `-a-`.
+4. **Demonstrative particle `=a`, §3.1.6.2, pp.87–88.** This is another homophonous particle, attaching to a noun phrase determined by a demonstrative adjective. It is formally indistinguishable in some contexts from other `=a` particles; identify it by syntax and the source gloss, not by spelling alone.
+
+The source explicitly says the semantic and grammatical conditions preferring CMPD `=a` over ezāfe are not fully clear; definiteness may be relevant, and semantic integration may also matter. Do not teach a categorical substitution rule.
+
+### Editorial implications for the learner draft
+
+- Keep the source form intact and show segmentation in a separate field.
+- Label each `=a` according to its source function: CMPD, DEM, IND, DRCT, COP or another attested analysis; never assign function from the letters alone.
+- In example (66), preserve both the CMPD marker and final DEF suffix in the segmentation and gloss.
+- Keep `māŋašöw` and `pīražin` as examples of the lexical/morphological linker analysis, not as open compounds with CMPD `=a`.
+- State that the open-compound analysis and the linker analysis are source-specific Harsini descriptions. Do not generalize them to all Laki varieties without independent evidence.
+
+**Audit boundary:** this is a direct searchable-text verification, not yet a visual glyph-by-glyph scan of the printed page image, audio validation, or independent Harsini speaker/editor approval.
+
+**Source:** Belelli (2021), §3.1.5.2, p.85; §3.1.6.2, pp.87–88; §4.3.2, pp.222–225. Official PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
