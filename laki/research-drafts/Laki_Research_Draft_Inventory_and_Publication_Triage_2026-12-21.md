@@ -252,3 +252,14 @@ All eight exact source-form strings from the research audit are present in the l
 This is a cross-document consistency check against the teacher-preparation audit, not independent verification against printed page images or corpus audio; those checks and speaker review remain outstanding. No learner content change was made in this pass. No catalog, main branch, production data or deployment changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 19. Course 2 Lessons 31–40 — cross-lesson structural QA and inline-code repairs (2026-12-22)
+
+Fetched all ten learner drafts (Lessons 31–40) from the working branch and checked for the learner-facing exercise, short quiz, answer key, source section, requested closing signature, and Harsini/dialect-scope statement. All ten contain those structural elements. All ten have balanced inline-code delimiters after repairs.
+
+The audit found malformed inline-code closers in Lessons 32, 34, 35 and 37: several code spans opened with a backtick but closed with `)` instead of a backtick. Repaired the malformed spans and fetched each updated file back from GitHub to verify the exact saved content. Lesson 34 repair commit: `f0f9a59005a05c1b0d020f0f0b377bbabb7651c5`; Lesson 32 repair commit: `28675a32a812d53d88f48415b85618600cb82a59`; Lesson 35 repair commits: `ce4f780e1ca2aa173265057cb8826c1dbd7c318a` and `49f50f74f6526d42c1b83197204b8af44cbdb1ab`; Lesson 37 repair commit: `17bc72dc368472e013a9a20e7454cb2223549ab7`.
+
+Lesson 31, 33, 36, 38, 39 and 40 had balanced inline-code delimiters in the final fetch. All ten have exercises, quiz, answers, source references and closing signature. This is structural QA, not validation of every grammatical claim, source transcription, translation, Sorani wording or corpus audio. The 40 drafts are Harsini-oriented; do not treat them as a completed general Laki syllabus or approved historical numbering. The known 35–40 historical numbering conflict and missing full Course 1 25-topic sequence remain unresolved. No lesson catalog, `lessons/index.json`, main branch, production data or deployment was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
