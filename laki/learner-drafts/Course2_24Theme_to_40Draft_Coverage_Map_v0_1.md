@@ -35,7 +35,7 @@ Draft numbers below refer only to the current 40-file learner-draft set. They ar
 | 19. Complex predicates and verbal particles | 14, 28, 32, 37, 38 | Strong topic match, not complete | Multiple drafts overlap. Define separate units for light verbs, lexical alternations, preverbs and postverbal particles. |
 | 20. Word formation | 1, 38, 39, 40 | Partial | Draft 1 is general; specialized suffixes and complex verbs appear elsewhere. Derivation, conversion and productivity need separate evidence-based boundaries. |
 | 21. Reduplication and compounding | 1, 14, 38; supplementary unnumbered candidate | Partial (candidate added) | A separate Harsini candidate now covers reduplication and copulative/determinative compounds from Belelli §§4.2–4.3. It is not numbered or approved; visual-page, audio/speaker and editorial checks remain. |
-| 22. Sentence structure and word order | 2, 14, 25–27, 34; supplementary clause candidate | Partial (clause candidate added; word-order evidence gap confirmed) | The candidate covers coordination/subordination and clause types from §3.14. A targeted search of Belelli §3.14 found no standalone statement of basic constituent order (e.g. SOV) or systematic information-structure account. Do not infer a general word-order rule from isolated examples; a separate corpus-based study and additional sources are required. |
+| 22. Sentence structure and word order | 2, 14, 25–27, 34; supplementary clause candidate; comparative source audit | Partial (independent typological sources identified; Harsini-specific learner unit pending) | Rasekh-Mahand (2024: 236) describes Laki as OV but tendentially head-initial; Kazemi (2020: 1062–1064) reports variable verb/PP order and special behavior of ha. These are not a single universal rule and their variety/sample scope must be preserved. Harsini corpus coding, source-variety identification and a systematic constituent-order account remain necessary; do not infer one rigid SOV rule. |
 | 23. Subordination and clause types | 4, 27, 36; supplementary clause candidate | Partial (candidate added) | Complement, relative, adverbial and conditional clauses are introduced from §3.14; clause-by-clause corpus validation and pedagogical review remain. |
 | 24. Dialect comparison and integrated review | None dedicated | Not covered as a learner unit | The 40 drafts are predominantly Harsini-focused. A comparative course needs independently sourced evidence for each variety; Harsini cannot stand for all Laki. |
 
@@ -53,7 +53,7 @@ These are editorial candidates, not automatic merges:
 ## Topics not adequately represented by the 40-draft set
 
 - A dedicated, syllabus-approved lesson on reduplication and nominal/adjectival compounding (an unnumbered Harsini candidate has been drafted, pending validation and sequence approval).
-- A corpus-based lesson on sentence constituent order and information structure (not covered by the new clause candidate).
+- A syllabus-approved learner unit on constituent order and information structure (comparative sources now identified; Harsini corpus coding, variety identification and pedagogical validation remain).
 - A systematic, syllabus-approved learner unit on subordinate clause types (an unnumbered Harsini candidate now exists, pending validation and sequence approval).
 - A balanced comparative Laki-variety unit.
 - A unified introductory morphology lesson defining morphemes, stems, affixes and clitics.
