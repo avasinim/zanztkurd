@@ -838,3 +838,60 @@ All three files were fetched before editing, updated using their current file SH
 This was a source-attribution and wording revision, not final linguistic validation. Printed-page image comparison, audio listening, Harsini speaker review, foundational-source selection for Lesson 01, and full Sorani pedagogical copy-edit remain open. No course numbering, catalog index, `main`, merge, deployment or live activation was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 38. Course 2 draft lessons 01–24 citation traceability and provenance triage (2026-12-22)
+
+This is a first-pass citation/provenance inventory of the 24 current Course 2 draft files. It records the locators and explicit source-origin cautions visible in each draft. It is **not** a page-image audit, example-by-example validation, or approval of the provisional numbering.
+
+### 38.1. Draft-to-source traceability snapshot
+
+| Draft no. | Topic | Locator stated in draft | Provenance / review flag |
+|---:|---|---|---|
+| 01 | Word formation introduction | Belelli Ch. 4, §§4.1–4.3, pp.213–226 | Broad chapter locator; align with separate derivation, reduplication and compounding audits. Some source categories remain disputed. |
+| 02 | Nouns, noun phrase, ezafe | Belelli Ch. 3, §§3.1–3.1.5, pp.71–85; Taghipour 2021 | Keep Harsini and the comparative Laki definiteness study distinct; the latter is not direct Harsin-corpus evidence. |
+| 03 | Adpositions | Belelli §§3.11–3.11.3, pp.131–142 | Fattah is secondary/comparative where cited through Belelli; do not present external forms as Harsini facts. |
+| 04 | Conjunctions | Belelli §3.12, pp.143–144 | Topic-specific locator; verify each paired form and preserve the limited Harsini evidence. |
+| 05 | Independent and bound personal pronouns | Belelli §§3.3.1–3.3.2, pp.93–100 | Draft withholds a complete paradigm pending printed-page checks; maintain that hold. |
+| 06 | Demonstratives | Belelli §3.4, pp.103–106; §3.1.6.2, pp.87–88 | Fattah form transferred via Belelli is not an independently checked Harsini corpus token. |
+| 07 | Interrogatives | Belelli §3.5, pp.107–111; Fattah pp.682, 686–687, 690 via Belelli | Separate Harsini forms from Fattah-derived examples; check rare forms and printed-page symbols. |
+| 08 | Adverbs | Belelli §§3.9–3.9.4, pp.126–128; Fattah p.654 via Belelli | The form zim(is)sānal is explicitly Fattah-derived, not a Belelli Harsini corpus example. |
+| 09 | Adjectives and comparison | Belelli §§3.2–3.2.1, pp.89–92 | Check comparative constructions and segmentation against printed pages and audio. |
+| 10 | Cardinal and ordinal numerals | Belelli §§3.7.1–3.7.2, pp.121–124; Fattah p.304 via Belelli | The -īn ordinal series is reported from Fattah and explicitly absent from Belelli's available Harsini data; do not present it as the Harsini paradigm. |
+| 11 | Classifiers and measure words | Belelli §3.7.1, pp.122–123; §3.8, pp.124–125; Fattah forms via Belelli pp.321–324 | External classifier forms need source-level confirmation; do not merge them with the Harsin inventory. |
+| 12 | Indefinite pronouns/adjectives | Belelli §3.6, pp.111–118; §3.6.1, pp.118–120; Fattah via Belelli | Check the cited passage for exact form and segmentation of tirik; keep mediated evidence labelled. |
+| 13 | Causative/transitivizing verbs | Belelli §3.13.1.3, pp.150–151 | Locator is focused; verify productivity claims and examples separately. |
+| 14 | Complex/light verbs and particles | Belelli §§3.13.2.1–3.13.2.2, pp.152–157; Fattah via Belelli | Distinguish corpus examples from Fattah-derived examples; do not treat the latter as independent Harsini attestations. |
+| 15 | Present clitic copula | Belelli §§3.13.8.1, pp.173–175; §3.13.11.1, pp.179–180; Fattah via Belelli | Check each copula form and syntactic environment against source tables and audio. |
+| 16 | Discourse particles/additive clitic | Belelli §§3.10–3.10.1, pp.129–130 | Preserve the discourse-function analysis as Harsini-specific and verify example segmentation. |
+| 17 | Personal endings | Belelli §3.13.5, pp.159–162, Tables 12–14, examples (319)–(328); Fattah-derived example (326) | Fattah item is mediated evidence; distinguish it from the monograph's own examples and table data. |
+| 18 | Infinitive and past participle | Belelli §3.13.1, p.145; §§3.13.9.1–3.13.9.2, pp.176–177; §3.14.2.3; Fattah-derived forms | Broad mixed locator; audit each construction separately. Forms attributed to Fattah (2000:513; 385ff.) remain secondary, not corpus tokens. |
+| 19 | Preterite and imperfect | Belelli §§3.13.7.1–3.13.7.2, pp.169–172, Table 14, examples (342)–(347); Fattah pp.376, 378 via Belelli | Keep the -ā- variant attributed to Fattah separate from Harsini paradigms; check tables and stem alternations. |
+| 20 | Perfect and pluperfect | Belelli §§3.13.8.1–3.13.8.2, pp.173–176, Tables 12–14, §3.13.11.1; Fattah p.379 via Belelli | Pluperfect illustration attributed to Fattah is mediated evidence; verify that the learner explanation does not overgeneralize. |
+| 21 | Existential forms | Belelli §3.13.11.3, pp.187–188; comparison §§3.13.11.1–3.13.11.2 and §3.1.3.2 | Keep existential forms distinct from copular and possessive constructions; exact paradigmatic claims need source check. |
+| 22 | Possessive verb dāštin / dir- | Belelli §§3.1.3.2, 3.3.2, 3.13.6.1–3.13.8, 3.13.12, pp.79–80, 96, 163–167, 189–190; Fattah p.505 via Belelli | Multi-section locator must be split claim-by-claim; continuous-aspect illustration is explicitly Fattah-derived. |
+| 23 | Present indicative, subjunctive and imperative | Belelli §3.13.6, pp.162–168, Tables 12–13, examples (329)–(341) | Check paradigm boundaries, person endings, imperative/clitic context and source caveats; do not infer a general rule from one construction. |
+| 24 | Verbal system and stem alternations | Belelli §§3.13–3.13.1.2, pp.144–150 | Broad overview locator; verify each stated alternation against its own table/example and audio. |
+
+### 38.2. Cross-draft provenance controls
+
+1. A form cited from Fattah through Belelli is **mediated secondary evidence** unless Fattah itself has been independently consulted. It must not be described as a token from Belelli's Harsini corpus.
+2. A DOI or chapter/page range establishes traceability, not that every claim in a learner paragraph is supported by that passage.
+3. Harsini evidence must remain explicitly labelled Harsini. Comparative or external Southern Kurdish material must be separately identified and must not be generalized to all Laki.
+4. Exact source form, segmentation, word-by-word gloss, translation, linguistic analysis and variety provenance remain separate fields for each teaching example.
+5. The source audit registers already completed for word formation are narrower than a full learner-lesson audit; their page-image coverage must not be generalized to unrelated grammar lessons.
+
+### 38.3. Priority checks identified
+
+- **High priority:** Lessons 01, 10, 11, 12, 14, 17–20 and 22 contain broad/mixed or mediated-source claims that need claim-by-claim separation and explicit provenance labels.
+- **Paradigm-sensitive:** Lessons 05, 15, 17, 19, 20, 21 and 23 need table/page-image review before their paradigms are treated as final.
+- **External-example controls:** Lessons 06–08, 10–12, 14, 17–20 and 22 must preserve Fattah-derived examples as secondary/comparative evidence.
+- **Curriculum status:** These are current draft-file numbers only. The official 24-theme sequence and historical numbering conflict around 35–40 remain unresolved. This audit does not authorize renumbering or activation.
+
+### 38.4. Verification limits and release status
+
+The 24 files were fetched from the working branch and their visible topic headings and cited locator/provenance notes were inspected. This pass did not compare every learner example with printed page images, independently consult every Fattah page, listen to matched corpus audio, or complete speaker/editor review. No claim of those checks is made.
+
+No learner draft, official numbering, lessons/index.json, main, merge, deployment or live activation was changed in this pass. The 40-draft crosswalk and 24-theme coverage map remain provisional planning records, not an approved syllabus.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
