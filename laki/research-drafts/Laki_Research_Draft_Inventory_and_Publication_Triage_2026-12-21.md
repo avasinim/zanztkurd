@@ -233,3 +233,22 @@ All nine exact source-form strings from the research audit are present in the le
 No lesson content change was needed. No catalog, main branch, production data or deployment changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 18. Course 2 Lesson 40 — cross-check against the four-field source audit (2026-12-22)
+
+Compared learner Lesson 40 against the PR151 teacher-preparation audit for Belelli (2021), §3.1.3.2, pp.77–79, examples (43)–(50). Checked all eight exact source-form strings and the corresponding segmentation/gloss distinctions:
+- (43): `put-ī` INDF1; verbal `=a` separately DRCT.
+- (44): `dit-ī` and `kwiř-ī`; conjunction `=ö` belongs to the verb.
+- (45): `mādar-e` INDF2; retain source gloss labels without asserting a fixed semantic contrast.
+- (46): `dit-īk=a`, with `=a` DRCT.
+- (47): `nařadö-īk=a`, with `=a` COP.PRS.3SG.
+- (48): `dit-ī=a` is an attested alternative to `-īk` before a following clitic; preserve it.
+- (49): suffix follows the modifier `gwijīn`, demonstrating phrase-final placement.
+- (50): suffix follows adjective `bīkār`, while `jawān=i` is linked by ezafe.
+
+All eight exact source-form strings from the research audit are present in the learner lesson. The lesson preserves the Harsini-specific scope, unresolved -e/-ī distribution, non-obligatory nature of -īk, phrase-final placement, and token-specific clitic glosses. No mismatch was found in the checked source forms or the key distinctions. The lesson could be strengthened by explicitly mentioning the source's qualification that indefiniteness, and occasionally singularity, is marked; the current learner text focuses on indefiniteness. This is a minor coverage note, not a source-form error.
+
+This is a cross-document consistency check against the teacher-preparation audit, not independent verification against printed page images or corpus audio; those checks and speaker review remain outstanding. No learner content change was made in this pass. No catalog, main branch, production data or deployment changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
