@@ -35,8 +35,8 @@ Draft numbers below refer only to the current 40-file learner-draft set. They ar
 | 19. Complex predicates and verbal particles | 14, 28, 32, 37, 38 | Strong topic match, not complete | Multiple drafts overlap. Define separate units for light verbs, lexical alternations, preverbs and postverbal particles. |
 | 20. Word formation | 1, 38, 39, 40 | Partial | Draft 1 is general; specialized suffixes and complex verbs appear elsewhere. Derivation, conversion and productivity need separate evidence-based boundaries. |
 | 21. Reduplication and compounding | 1, 14, 38; supplementary unnumbered candidate | Partial (candidate added) | A separate Harsini candidate now covers reduplication and copulative/determinative compounds from Belelli §§4.2–4.3. It is not numbered or approved; visual-page, audio/speaker and editorial checks remain. |
-| 22. Sentence structure and word order | 2, 14, 25–27, 34 | Weak/partial | Clause-related material is distributed across constructions; no dedicated corpus-based word-order learner draft is clearly identified. |
-| 23. Subordination and clause types | 4, 27, 36 | Weak/partial | Relative/demonstrative particles and conjunctions are not a complete clause-type course. Complement, adverbial and conditional clauses need explicit treatment. |
+| 22. Sentence structure and word order | 2, 14, 25–27, 34; supplementary clause candidate | Partial (clause candidate added) | The new candidate covers coordination/subordination and clause types from §3.14; it does not provide a complete constituent-order or information-structure unit. |
+| 23. Subordination and clause types | 4, 27, 36; supplementary clause candidate | Partial (candidate added) | Complement, relative, adverbial and conditional clauses are introduced from §3.14; clause-by-clause corpus validation and pedagogical review remain. |
 | 24. Dialect comparison and integrated review | None dedicated | Not covered as a learner unit | The 40 drafts are predominantly Harsini-focused. A comparative course needs independently sourced evidence for each variety; Harsini cannot stand for all Laki. |
 
 ## Consolidation candidates
@@ -53,8 +53,8 @@ These are editorial candidates, not automatic merges:
 ## Topics not adequately represented by the 40-draft set
 
 - A dedicated, syllabus-approved lesson on reduplication and nominal/adjectival compounding (an unnumbered Harsini candidate has been drafted, pending validation and sequence approval).
-- A corpus-based lesson on sentence constituent order and information structure.
-- A systematic learner unit on subordinate clause types.
+- A corpus-based lesson on sentence constituent order and information structure (not covered by the new clause candidate).
+- A systematic, syllabus-approved learner unit on subordinate clause types (an unnumbered Harsini candidate now exists, pending validation and sequence approval).
 - A balanced comparative Laki-variety unit.
 - A unified introductory morphology lesson defining morphemes, stems, affixes and clitics.
 - A coherent full nominal plural/definiteness system, including source-checked plural allomorphs.
@@ -73,6 +73,6 @@ Before any of these drafts enters the live catalog:
 - validate exercises, quizzes and answer keys;
 - complete language/editorial review and navigation/browser tests.
 
-**Release decision:** this is a coverage map only. The 40 numbered drafts plus the new unnumbered reduplication/compounding candidate do not yet certify a complete 24-theme course and do not authorize publication.
+**Release decision:** this is a coverage map only. The 40 numbered drafts plus the unnumbered reduplication/compounding and clause-structure candidates do not yet certify a complete 24-theme course and do not authorize publication.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
