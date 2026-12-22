@@ -126,3 +126,22 @@ A second read-only scan fetched all 49 learner drafts and checked for four refer
 This result confirms reference-marker presence only. It does not independently validate that each cited page supports every example or explanation, nor does it replace comparison with printed page images, corpus transcripts/audio, or dialect-speaker review.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 12. Course 2 provisional learner-draft crosswalk — 2026-12-22
+
+Created and fetched back a 40-row topic crosswalk:
+`laki/learner-drafts/Course2_40_Learner_Drafts_Topic_Crosswalk_v0_1.md`
+
+The crosswalk groups the 40 learner-facing drafts into nominal morphology, pronouns/determiners, adpositions/clitics, clause linking, modifiers/quantification, verbal inflection, verb constructions, predication, and voice/argument structure. It identifies overlap clusters and editorial decisions, including:
+- nominal topics 2, 12, 31, 39, 40;
+- adpositions/clitics 3, 32–35;
+- conjunctions 4 and 36;
+- verbal constructions 13, 14, 28, 32, 37, 38;
+- modifiers 8, 9, 30.
+
+**Important limitation:** this is a provisional grouping of the existing draft titles, not an authenticated 40-to-24 syllabus crosswalk. The archived 24-theme outline and authoritative lesson sequence still need recovery. The crosswalk does not resolve the historical 35–40 numbering conflict or authorize renumbering/publication. The candidate plural-allomorph topic remains on hold pending source-page and corpus/audio review.
+
+No catalog, `lessons/index.json`, main branch, or live deployment was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
