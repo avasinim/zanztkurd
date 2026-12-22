@@ -164,3 +164,20 @@ The map relates each of the proposed 24 themes to the closest current learner-dr
 **Critical distinction:** the 40 draft-file numbers are not official historical lesson numbers. This crosswalk does not settle the 35–40 conflict, approve a 24-lesson course, or certify full coverage. All 40 remain drafts pending source-level, dialect, language and editorial review. No live catalog, main branch, or deployment was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 14. Course 1 historical sequence recovery — archive audit findings preserved in PR144
+
+Re-opened the full recovery-audit record `Course1_Historical_25_Topic_Sequence_Recovery_Audit_2026-12-13.md`. It distinguishes three different evidence layers:
+
+1. **Early course plans:** Archive v1.0 records the broad title `ڕێنووسی و فۆنۆلۆژیی لەکی`; Appendix v0.1 records a preliminary plan `ڕێنووسی سەرەتاییی لەکی`. These are dated title variants, not proof of a final title.
+2. **One early Lesson 1 plan:** Research Log v0.3 preserves “Language, dialect and research method,” with separate treatment of Harsini/Harsin and Kuhdasht, research data, corpus and transcription. It is a plan, not a full learner-facing lesson and not proof it remained Lesson 1 in later revisions.
+3. **Appendix/topic blocks:** Research Archive v1.1/v1.2 indexes appendices 77–84 as Course 1 phonology topics; it records Course 2 topics in later ranges. The archive states the appendix entries are topic summaries and that complete appendix texts were not collated.
+
+The recovery audit also records that the two preserved ZIP packages did not contain separate Course 1 Lessons 1–25 files or a full numbered 1–25 title list. This is a bounded result for those packages, not proof that no other prior chat or Library artifact exists.
+
+**Decision:** the historical Course 1 25-topic sequence remains unrecovered. The nine current Harsini pilots 01–09 are a newer research track and must not be presented as recovered historical Lessons 1–9. The early Lesson 1 plan and appendix 77–84 topic block are preserved as separate evidence.
+
+No course numbering, live catalog or production content was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
