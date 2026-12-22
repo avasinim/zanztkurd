@@ -58,7 +58,7 @@
 | ١٥ | `Course2_Lesson15_Present_Clitic_Copula_Source_Audit_2026-12-22.md` | هەیە |
 | ١٦ | `Course2_Lesson16_Discourse_Particles_Source_Audit_2026-12-22.md` | هەیە |
 | ١٧ | `Course2_Lesson17_Personal_Endings_Source_Audit_2026-12-22.md` | هەیە |
-| ١٨–٤٠ | ڕاپۆرتی تایبەتی بۆ هەر وانە لەم لقەدا نەدۆزرایەوە | پێویستی بە دروستکردن و پشکنین هەیە |
+| ١٨ | `Course2_Lesson18_Infinitive_Past_Participle_Source_Audit_2026-12-22.md` | هەیە؛ پشکنینی دەقی PDF تەواو، وێنە/دەنگ/قسەکەر/زمان هێشتا نەکراوە |\n| ١٩–٤٠ | ڕاپۆرتی تایبەتی بۆ هەر وانە لەم لقەدا نەدۆزرایەوە | پێویستی بە دروستکردن و پشکنین هەیە |
 
 ### ٣.٢ سنووری ئەو پشکنینانەی هەن
 
