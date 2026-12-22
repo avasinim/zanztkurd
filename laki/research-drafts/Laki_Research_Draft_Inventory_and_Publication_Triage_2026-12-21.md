@@ -550,3 +550,39 @@ The searchable text supports the pattern inventory and the analytical cautions a
 No learner text was rewritten by this audit. No course numbering, lessons/index.json, main, deployment, or live publication was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 31. Copulative compounds (§4.3.1, pp.220–222) — source-text audit and teaching boundaries (2026-12-22)
+
+Belelli (2021), §4.3.1, was checked against the searchable full text. This is a source-text audit; it is not a completed printed-page image check, audio verification, or independent speaker review.
+
+### 31.1. Definition and attested structures
+
+The source defines copulative compounds as two coordinated elements, usually nouns or adjectives, where both elements are semantic heads. The elements are often synonymous or complementary, and the resulting binomial commonly expresses unity or totality.
+
+1. **Noun + Noun:** examples include dam + řü → damřü ‘face’; žin + šü → žinšü ‘wife and husband, married couple’; dar + peykar → darpeykar ‘whole door, whole house’; šöw + so → šöso ‘(early) morning, the next day/morning, tomorrow’. The form das + pā → daspā ‘arms and legs, hands and feet’ is explicitly marked doubtful by the author with (?); preserve that uncertainty.
+2. **Adjective + Adjective:** tak + tanyā → taktanyā ‘all alone’; kam + kwitī → kamkwitī ‘in part, partially’.
+3. **No attested verbal-origin members:** Belelli explicitly reports no cases in the available material involving participles, infinitives, or verbal stems. This is a bounded corpus statement, not proof that such forms are impossible throughout Laki.
+4. **Optional vocalic/conjunction linker:** some terms are joined by a vocalic element, usually the clitic conjunction =ö: fit + fāmīl → fitöfāmīl ‘(whole) family, relatives’; qāč + qwil → qāčöqwil ‘(whole) leg’. The source says that at least in some cases the conjunction is optional and gives damřü ~ damöřü ‘face’ as freely alternating variants without significant meaning difference.
+5. **Prepositional-origin element:** the source gives (gwiɫ +) bar + aftāw → (gwiɫ) baraftāw ‘sunflower’, with bar ‘in front of, towards’. Retain the parenthesized gwiɫ as optional/source presentation; do not recast this as a general productive compound template without further evidence.
+
+### 31.2. Editorial and analytical safeguards
+
+- Teach the semantic-head criterion: both coordinated elements contribute to the compound's meaning; do not confuse this with dependent determinative compounds, where one member qualifies the other.
+- Present unity/totality as the common semantic tendency described by the author, not a compulsory meaning for every possible combination.
+- Keep Noun + Noun and Adjective + Adjective examples distinct; do not add verbal-origin examples.
+- Retain the question mark attached to daspā and explicitly label the analysis/meaning as doubtful in the source.
+- Explain =ö as a conjunction/linking element in the cited examples, not as a universal mandatory compound suffix. Preserve the source's optionality and the damřü ~ damöřü alternation.
+- Do not conflate =ö with the morphological linker -a- or the open-compound marker =a discussed elsewhere.
+- The source's claim about absence of verbal-origin members is limited to the material available to the author; avoid turning it into an absolute grammatical prohibition.
+- Preserve the source transcription and its diacritics. Any Avasin-script rendering must be a separate editorial layer, not an unmarked replacement of the source form.
+
+### 31.3. Cross-reference and evidence boundary
+
+The searchable text at p.218 refers to copulative compounds as §4.2.1 in its discussion of bī-/bā- forms. The contents and actual heading establish the relevant section as §4.3.1; this is a source-internal cross-reference error and should be corrected editorially only with a transparent note, not silently attributed to the source.
+
+The searchable text supports the definition, listed examples, optionality, and stated limits above. It does not establish a glyph-by-glyph comparison with printed pp.220–222, acoustic verification of these lexical items, or final Sorani pedagogical terminology. Next bounded step: compare these exact forms against printed page images and consult the Harsini corpus/audio where an identifiable recording supports the item.
+
+No learner draft was rewritten. No lesson numbering, catalog, main branch, deployment, or live publication was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
