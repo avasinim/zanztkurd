@@ -41,6 +41,24 @@
 3. ل.2384 دەڵێت `ha` لە positive simple present و future «head-final»ە؛ ل.2400 هەمان ژینگە «head-initial» دەڵێت. ئەم دژبەرییە لە خودی سەرچاوەدا هەیە و پێویستی بە داواکاریی ڕوونکردنەوە یان سەرچاوەی پشتیوان هەیە.
 4. ناونیشانی «head parameter» لە وتاردا هەندێک جار بۆ شوێنی کردار بەرامبەر PP بەکاردێت؛ ئەمە بە تەنیا بەڵگەی S/O/V نییە. لە تۆمارەکاندا «predicate vs PP» لە «S/O/V» جیا بکرێتەوە.
 
+
+
+## 3A. نموونەکانی بندە بەستراو و پێکهاتەی کردار لە هەرسین
+
+ئەم بەشە بۆ پڕکردنەوەی بەشێک لە بۆشاییی ڕیزبەندیی ڕستەی سادە نییە؛ نموونەکان لە §3.14.2ی Belelli بۆ پەیوەندیی بندەکان و هەڵبژاردنی mood هاتوون. ئەمانە بەڵگەی clause-linking و complement selectionن، نە بەڵگەی SOVی گشتی.
+
+| نموونە/locator | فۆرمی سەرچاوە و وەرگێڕان | تۆماری پێشەکی | سنوور |
+|---|---|---|---|
+| Belelli (2021), (419), [2:58] | `šinaft-im=a e dīv-al=a šīša_ʕomr dir-ītin`; `hear.PST-1SG=DRCT PROX demon-PL=DEM bottle.of.life have.PRS-3PL`; “I’ve heard from these demons that you have bottles of life.” | بندێکی سەرەکیی `šinaft-im=a` “گوێم لێ بوو/بیستم” + تەواوکەری ناوی `e dīv-al=a` + ناوەڕۆکی بیستراو `šīša_ʕomr dir-ītin`. | سەرچاوە لە بەشی complement clausesدا هێناویەتی؛ بەڵام نیشانەی `ki` لە نموونەکەدا نییە. پێویستە لە دەنگدا سنووری بندەکان بپشکنرێت. |
+| Belelli (2021), (420), [Laki_conv_1, 8:38–8:43] | `ī jür etefāq-ī na-kat-e=a ... entezār kīšyā-n=a ki bi-kat-e na-kat-e=a`; “An event like this has not happened, but they expected it to happen (however) it has not happened.” | `ki` بە ڕوونی بندێکی تەواوکەر دەخاتەڕوو؛ کردارەکە `bi-kat-e` لە subjunctive، لەگەڵ دووبارەکردنەوەی `na-kat-e=a`. | زنجیرەیەکی چەندبەندییە؛ نابێت هەموو توخمەکان وەک یەک ڕستەی سادە کۆد بکرێن. وەرگێڕانی ئینگلیزیی سەرچاوە خۆی پێداچوونەوەی دەوێت. |
+| Belelli (2021), (421), [1:109] | `dī haq n-er-ī b-us-ī era`; `then right NEG-have.PRS-3SG SBJV-stay.PRS-3SG here`; “You don’t have the right to stay here anymore.” | ڕستەی سەرەکیی نەرێ `dī haq n-er-ī` + تەواوکەری subjunctive `b-us-ī era`. | سەرچاوە ئەمە لە نموونەکانی دوای هەمان باسدا هێناوە؛ لێکدانەوەی وردی سنووری complement لە دەنگدا پێویستی بە پشکنین هەیە. |
+
+### تێبینیی کۆدکردن
+- نموونەی (419) لە دەقی Harsiniی بەڵگەدارە و locatorی دەنگی هەیە؛ ئەمە باشترین نموونەی ئەم سێیەیە بۆ پشکنینی بندە تەواوکەرەکان.
+- نموونەی (420) لە `Laki_conv_1`ە؛ لە سەرچاوەدا بە Harsiniی هەمان corpus ناونەنراوە، بۆیە لە کۆدکردنی Harsinدا جیا و بە metadataی خۆی هەڵبگیرێت.
+- نموونەی (421) locatorی [1:109] هەیە، بەڵام بۆ پەسەندکردنی وردی segmentation و clause boundary گوێگرتن پێویستە.
+- لە هیچ کامیاندا تەنیا شوێنی predicate بەرامبەر complement نابێت وەک head-directionalityی هەموو زمانەکە هەژمار بکرێت.
+
 ## 4. کورتەی بڕیار
 
 - بۆ وانەی هەرسین: بەڵگەی بەردەست لە Belelli پێش هەموو شتێک پشتگیریی پشکنینی clitic، agreement و dislocation دەکات؛ بەڵام لەم تۆمارەدا هێشتا کۆرپەسێکی ڕێکخراوی ڕستەی سادەی ئەرێی چالاکی تێپەڕی بە فاعل و بەرکاری ئاشکرا کۆد نەکراوە. یاسای SOV بۆ هەرسین لەم تۆمارەوە ڕانەگەیەنراوە.
