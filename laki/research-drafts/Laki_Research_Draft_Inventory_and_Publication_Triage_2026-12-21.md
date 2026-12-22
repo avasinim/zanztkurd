@@ -977,3 +977,38 @@ This resolves the **abbreviation**, not every linguistic question about the stat
 No course numbering, lessons/index.json, main, merge, deployment or live activation was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 41. Course 2 Lesson 32 — direct source-location verification for example (238) (2026-12-22)
+
+A targeted inspection of the searchable full-text copy of Belelli (2021), §3.11.1, located example (238) in the paragraph immediately following the discussion of the directional clitic variant =ar.
+
+### 41.1. Exact source placement and contrast
+
+- Printed page: **134**.
+- Section: **§3.11.1, Primary prepositions**.
+- Example: **(238)**, corpus reference [5:50].
+- The preceding paragraph describes directional clitic =a and its possible variant =ar (=r after vowels), illustrating the prepositional use with baʕd=ar māŋ-hā ‘after (several) months’ [1:73].
+- The next sentence explicitly distinguishes an identical-looking form used with the verb dā-/de- ‘give’ to specify ‘hit, beat, strike’; example (238) then shows verbal =ar and =r glossed PART.
+
+This directly supports Lesson 32's central contrast: a prepositional/directional clitic and a verbal particle can be formally similar without sharing the same grammatical function. The exact page/example mismatch risk flagged in §39 is resolved at the searchable-text level.
+
+### 41.2. Lesson revision and verification
+
+Updated:
+laki/learner-drafts/Course2_Lesson32_Harsini_Adpositional_Clitics_and_Verbal_Particles_Learner_Draft_2026-12-22.md
+
+The lesson now:
+1. gives the precise locator §3.11.1, printed p.134, example (238);
+2. adds a source-placement note explaining the immediate contrast with the preceding prepositional =ar;
+3. narrows the bibliography entry for example (238) rather than leaving it inside a broad page range.
+
+Commit: 7e2aa3e5e108b7fd72af24edb254e887bd3d7ae8. The updated file was fetched back; the exact page locator and note were verified.
+
+### 41.3. Evidence limits
+
+The consulted full-text copy is a searchable text rendering of the monograph, not an independent inspection of the printed page image. Thus page-image typography, transcription glyphs, and layout still require visual verification. Audio [5:50] and speaker review remain open. The direct text check does not establish a rule for all Laki varieties.
+
+No catalog, official numbering, lessons/index.json, main, merge, deployment or live activation was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
