@@ -457,3 +457,28 @@ The source explicitly says the semantic and grammatical conditions preferring CM
 **Source:** Belelli (2021), §3.1.5.2, p.85; §3.1.6.2, pp.87–88; §4.3.2, pp.222–225. Official PDF: https://unora.unior.it/retrieve/dfd1bedd-a9ee-d55a-e053-3705fe0af723/fisba51703.pdf.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 28. Word-formation audit records reconciled — exact scope of page-image checks (2026-12-22)
+
+The PR151 companion records were compared with one another to resolve an apparent mismatch between the 2026-12-20 editorial QA checklist and the later source-audit register.
+
+### Confirmed work already recorded
+- `Harsini_Determinative_Compounds_Source_Audit_Register.md` states that all 47 forms and source glosses in §4.3.2, pp.222–225, were checked against searchable text **and printed page images**. It records a source-internal labelling inconsistency on p.225: two subsections under Noun + Noun both carry the label “Qualifier + Qualified”, although the examples in the second subsection show the opposite order; a similar mismatch appears in the Noun + Adjective subsection labels. The register deliberately preserves the source headings and records the conflict rather than silently correcting Belelli.
+- `Harsini_Word_Formation_Source_Crosscheck_2026-12-19.md` §§8–12 records the text-level audits for derivation (pp.213–218), reduplication (pp.218–220), copulative compounds (pp.220–222), and the four-field register for 47 determinative compounds (pp.222–225).
+- `Course2_Word_Formation_Learner_Draft_Editorial_QA_2026-12-20.md` §4 is an earlier checklist of work then pending. Its general “every row still needs page-image checking” statement is superseded **only for the 47 determinative-compound entries** by the later, specific register. It is not evidence that the whole chapter or all lesson examples have page-image verification.
+
+### Remaining evidence gates (do not overstate completion)
+1. Derivation inventory and examples: text-level audit recorded; complete page-image comparison of every suffix/prefix row is not evidenced by the current records.
+2. Reduplication: text-level audit recorded; complete page-image comparison of every example is not evidenced.
+3. Copulative compounds: text-level audit recorded; complete page-image comparison is not evidenced.
+4. Determinative compounds: 47 source forms/glosses checked against searchable text and printed page images; audio validation and final Sorani gloss review remain pending.
+5. All sections: corpus/audio listening and independent Harsini speaker/editor review remain pending; quiz/answer-key linguistic alignment and final Sorani copy-edit also remain open.
+6. Source transcription is provisional; retain the exact printed form and record analytical segmentation separately. Preserve the p.225 classification-label inconsistency as a source note.
+
+### Next bounded task
+Proceed with a page-image audit of the derivation section (§4.1, pp.213–218), recording each affix/example row against the printed page and marking uncertain glyphs or glosses explicitly. Do not promote the word-formation draft to the public lesson catalog based on the existing text-level audits alone.
+
+No course numbering, `lessons/index.json`, `main`, deployment or live publication was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
