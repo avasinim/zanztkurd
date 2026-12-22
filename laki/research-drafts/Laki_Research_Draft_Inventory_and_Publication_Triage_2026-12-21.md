@@ -263,3 +263,35 @@ The audit found malformed inline-code closers in Lessons 32, 34, 35 and 37: seve
 Lesson 31, 33, 36, 38, 39 and 40 had balanced inline-code delimiters in the final fetch. All ten have exercises, quiz, answers, source references and closing signature. This is structural QA, not validation of every grammatical claim, source transcription, translation, Sorani wording or corpus audio. The 40 drafts are Harsini-oriented; do not treat them as a completed general Laki syllabus or approved historical numbering. The known 35–40 historical numbering conflict and missing full Course 1 25-topic sequence remain unresolved. No lesson catalog, `lessons/index.json`, main branch, production data or deployment was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+
+## 20. Course 1 — historical sequence and current learner-track separation (2026-12-22)
+
+Revisited the PR144 historical recovery audit and its primary-record findings before assessing Course 1 readiness.
+
+### Evidence that can be retained
+
+- The historical closeout snapshot says that 25 preparatory Course 1 lessons had existed, but preserves only a broad thematic summary, not the exact 25 titles or their order.
+- Research Archive v1.0 preserves the broad course-title formulation `ڕێنووسی و فۆنۆلۆژیی لەکی`; Research Appendix v0.1 preserves a preliminary plan titled `ڕێنووسی سەرەتاییی لەکی`. These are dated formulations and must not be silently collapsed into one historically definitive title.
+- Research Log v0.3 preserves an early Lesson 1 plan, “Language, dialect and research method,” with planned coverage of linguistic concepts, Harsini/Harsin, the separate Kuhdasht evidence base, and corpus/transcription methods. It is a lesson plan, not a recovered verbatim learner lesson.
+- Appendix records 77–84 are a phonology topic block, not Course 1 lesson numbers 1–8.
+- The current nine Harsini-focused pilots are a newer source-audited research track. They cannot be assigned historical lesson numbers 1–9 without direct evidence.
+
+### Bounded archive finding
+
+The two preserved ZIP packages inspected in the recovery audit do not contain separate Course 1 Lessons 1–25 or a complete numbered title list. This negative result is limited to those packages and their included files; it is not proof that no other Library item or earlier conversation contains further material.
+
+### Course 1 readiness decision
+
+1. Keep the nine current Harsini pilots separate from the unrecovered historical 25-topic sequence.
+2. Do not invent lesson titles, numbering, or mappings to fill the historical gaps.
+3. Treat the early “Language, dialect and research method” plan as a candidate introductory lesson framework only; it needs a learner-facing draft and source/variety review before approval.
+4. Keep the broad Avasin orthography/writing-system strand distinct from the Harsini phonology pilots; the current pilot set does not by itself complete the writing/spelling course.
+5. Before activation, reconcile the intended current Course 1 syllabus with the user-approved scope, then audit each learner lesson for source forms, dialect labels, exercises, quiz, answer key, references and Avasin orthography.
+
+### Publication status
+
+Course 1 remains a research/draft track, not an approved 25-lesson sequence. No lesson numbering, `lessons/index.json`, course catalog, `main`, production data or deployment was changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
