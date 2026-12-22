@@ -57,3 +57,20 @@ The preserved material is broad but is not yet a single approved syllabus. It in
 **Neither course is ready to be represented as a complete published learner-facing course.** The repository contains substantial research work worth preserving, especially the nine Course 1 Harsini pilot topics and the Course 2 topic/example audits. The next task is controlled conversion and validation, not bulk publication.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 7. Follow-up audit — 2026-12-22
+
+### Course 2: nominal plural allomorphs (candidate next lesson)
+
+The PR151 research audit `Course2_Harsini_Noun_Plural_Suffix_Allomorphs_59_63_Four_Field_Audit_v0_1.md` was re-opened and its five source examples (59)–(63) reviewed. It records the Harsini plural forms `-al`, `-l`, marginal `-el`, and the plural-plus-definite sequence `-il-á`. It also preserves an apparent source-gloss number mismatch in example (59), rather than silently normalizing it.
+
+**Decision:** retain this as a candidate for Course 2 Lesson 41, but do not convert it to a learner lesson yet. The research audit itself explicitly requires checking the printed page images and aligning the corpus references [1:48], [1:103], [1:134], [2:3], and [4:165] with transcripts/audio, followed by speaker review. An attempt to access the source PDF directly during this follow-up did not succeed. Therefore the printed examples have not been independently re-verified in this pass.
+
+### Lesson 40 editorial repair
+
+The existing Course 2 Lesson 40 learner draft was fetched from the working branch. Its inline-code delimiters in the table and exercise answer line were malformed. These were corrected in two commits and the final file was fetched back to confirm the saved content and balanced delimiters. This is a formatting repair only; it does not constitute source/audio validation or editorial approval.
+
+### Release status unchanged
+
+No lesson catalog, `lessons/index.json`, production data, `main`, or deployed site was changed. The candidate plural lesson remains research-only pending the evidence checks above.
