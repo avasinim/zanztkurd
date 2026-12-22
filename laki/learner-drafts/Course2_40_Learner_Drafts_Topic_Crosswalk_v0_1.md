@@ -1,0 +1,84 @@
+# Course 2 — Crosswalk of 40 learner-facing drafts (provisional)
+
+**Course:** ڕێزمان و مۆرفۆلۆجی لەکی  
+**Evidence base:** filenames and content of the 40 learner-facing drafts currently on branch `work/laki-course-completion-2026-12-21`.  
+**Status:** editorial planning aid; NOT an approved syllabus, final numbering, or publication authorization.
+
+## Purpose and limits
+
+This crosswalk groups the existing 40 drafts into coherent grammatical strands and identifies overlaps that need an editorial decision. It does not claim that the historical 24-theme outline is authoritative or that all 40 topics must remain separate lessons. The source base is primarily Harsini (Belelli 2021); Harsini labels must remain explicit. Do not generalize these descriptions to all Laki varieties without comparative evidence.
+
+## Provisional topic crosswalk
+
+| Draft no. | Draft topic | Provisional strand | Editorial relationship / decision needed |
+|---:|---|---|---|
+| 1 | Word formation introduction | Word formation | Keep as the entry point; compare with dedicated derivation/compound research material before deciding scope. |
+| 2 | Harsini nouns, noun phrase, ezafe | Nominal phrase | Core noun-phrase lesson; avoid duplicating suffix details covered in 39–40. |
+| 3 | Adpositions | Adpositions | General introduction; distinguish from specialized clitic/circumposition lessons 32–35. |
+| 4 | Conjunctions | Clause linking | General conjunction inventory; compare with paired conjunction details in 36. |
+| 5 | Independent and bound personal pronouns | Pronouns and clitics | Core pronoun lesson; bound-pronoun morphophonology is extended in 33. |
+| 6 | Demonstrative adjectives and pronouns | Pronouns and determiners | Keep distinct from relative/demonstrative particles in 27 unless source review supports consolidation. |
+| 7 | Interrogatives | Pronouns and determiners | Core interrogative forms; cross-reference indefinite forms in 12 and 31. |
+| 8 | Adverbs | Modifiers | General adverb categories; compare with adverbial use of adjectives in 30. |
+| 9 | Adjectives and comparison | Modifiers | Core adjective lesson; compare with adverbial conversion in 30. |
+| 10 | Cardinal and ordinal numerals | Quantification | Core numeral lesson; check boundaries with classifiers/measure words in 11. |
+| 11 | Classifiers and measure words | Quantification | Keep separate only if examples and teaching outcomes justify it; cross-reference 10. |
+| 12 | Indefinite pronouns and adjectives | Pronouns and determiners | Distinguish nominal indefinites from negative indefinites in 31 and suffix morphology in 40. |
+| 13 | Causative and transitivizing verbs | Verb morphology and valency | Core valency lesson; compare with light-verb alternations in 38. |
+| 14 | Complex verbs, light verbs and particles | Verb constructions | Broad introductory topic; refine boundaries with 32, 37 and 38 to avoid duplication. |
+| 15 | Present clitic copula | Verbal inflection | Keep distinct from homographic/related clitic uses; source analysis must distinguish functions. |
+| 16 | Discourse particles and additive clitic | Discourse and clitics | Keep discourse function separate from postverbal verbal particles in 37. |
+| 17 | Personal endings | Verbal inflection | Core agreement lesson; align forms with tense/mood lessons 19, 23 and 24. |
+| 18 | Infinitive and past participle | Non-finite verb forms | Core non-finite forms; cross-reference past/perfect constructions. |
+| 19 | Preterite and imperfect | Tense and aspect | Core past-tense contrast; check overlap with perfect/pluperfect in 20. |
+| 20 | Perfect and pluperfect | Tense and aspect | Keep if source supports distinct constructions; align terminology with 19 and 23. |
+| 21 | Existential forms | Predication | Separate existential predicates from possessive verb constructions in 22. |
+| 22 | Possessive verb dāštin/dir | Predication and possession | Confirm lexical and dialect scope; compare with existential forms in 21. |
+| 23 | Present indicative, subjunctive and imperative | Mood and tense | Core mood lesson; coordinate with verbal personal endings in 17 and prefixes in 29. |
+| 24 | Verbal system and stem alternations | Verb morphology | Synthesis lesson; avoid repeating full paradigms from 17–23. |
+| 25 | Passive constructions | Voice and valency | Keep distinct from causative/transitivizing patterns in 13; contrast only where sourced. |
+| 26 | Reflexive and reciprocal forms | Voice and argument structure | Cross-reference bound pronouns in 5 and verb morphology in 24. |
+| 27 | Relative and demonstrative particles | Clause structure | Distinguish particles from demonstrative pronouns/adjectives in 6. |
+| 28 | Verb bīn ‘be/become’ | Lexical verb classes | Lexical/grammatical case study; compare with light-verb patterns in 14 and 38. |
+| 29 | Modal and negative prefixes | Verb morphology | Coordinate with mood lesson 23; do not duplicate negative indefinite forms in 31. |
+| 30 | Adjectives used adverbially | Modifiers | Likely a subsection or advanced extension of 8–9; decide whether independent lesson is pedagogically justified. |
+| 31 | Negative indefinites | Polarity and indefinites | Keep separate from general indefinites in 12; mark negative concord/polarity only where evidenced. |
+| 32 | Adpositional clitics and verbal particles | Clitics and particles | Specialized follow-up to 3 and 14; distinguish attachment domain and grammatical function. |
+| 33 | Prepositions, bound pronouns and morphophonology | Adpositions and clitics | Advanced detail for 3 and 5; retain source variants and morphophonological conditions. |
+| 34 | Circumpositions and postposed clitics | Adpositions and clitics | Specialized continuation of 3 and 32; preserve unclear source analyses as unresolved. |
+| 35 | Secondary prepositions arin/varin | Adpositions | Subtopic of 3/33; decide whether standalone lesson or section based on scope and assessment. |
+| 36 | Disjunctive and negative paired conjunctions | Clause linking | Specialized continuation of 4; avoid inventing unattested sentence examples. |
+| 37 | Postverbal particle functions | Clitics and particles | Advanced extension of 14/16/32; keep lexical particles separate from discourse particles. |
+| 38 | Complex verbs and light-verb lexical alternation | Verb constructions | Refines broad topic 14 and valency topic 13; decide whether to merge or retain as advanced lesson. |
+| 39 | Definite suffix versus clitic =a | Nominal morphology | Specialized nominal morphology; essential distinction from clitic homographs in verbal/discourse lessons. |
+| 40 | Indefinite suffixes -e, -ī, -īk | Nominal morphology | Specialized nominal morphology; cross-reference indefinites in 12 and the nominal phrase in 2. |
+
+## Main overlap decisions
+
+1. **Nominal system:** 2, 12, 31, 39, 40. Establish one coherent progression: noun phrase → determiners/indefinites → polarity-sensitive forms → definite and indefinite suffixes. Do not conflate lexical indefinite forms with suffixes.
+2. **Adpositions and clitics:** 3, 32, 33, 34, 35. Consider 3 as the foundational lesson and the others as separate advanced units or subsections, depending on the recovered official syllabus.
+3. **Conjunctions:** 4 and 36. Treat 36 as a focused extension rather than repeating the basic inventory.
+4. **Pronouns/demonstratives:** 5, 6, 7, 12, 26, 27, 33. Clarify whether each unit teaches a form class, syntactic function, or clitic behavior.
+5. **Verbal constructions:** 13, 14, 28, 32, 37, 38. Define the boundaries among valency, light verbs, lexical alternation, and postverbal particles.
+6. **Modifiers:** 8, 9, 30. Decide whether 30 is an independent learning outcome or an applied section in 8/9.
+7. **Verb paradigms:** 17–25 and 29. Sequence from forms and stems to tense/aspect/mood, then voice and polarity; verify all paradigms against source evidence before consolidating.
+
+## Unresolved syllabus questions
+
+- The archived 24-theme outline has not yet been authenticated as the final approved syllabus. This file therefore does not force a 40-to-24 mapping.
+- The historical numbering conflict around lessons 35–40 remains unresolved.
+- The candidate plural allomorph topic (-al, -l, marginal -el, -il-á) is not silently inserted as Lesson 41. It remains pending printed-page, corpus/audio, and speaker checks.
+- A Harsini source citation in every draft is evidence of traceability, not proof that each cited page supports every teaching claim.
+- Final lesson count, unit boundaries, prerequisites, and progression require recovery of the authoritative original course sequence and editorial approval.
+
+## Required next review
+
+1. Compare this provisional grouping against the recovered official Course 2 outline and original lesson texts.
+2. Mark each draft as keep / merge / split / move / hold, with a reason and source locator.
+3. Confirm every Harsini example against printed pages and matched corpus transcript/audio; retain source spelling, segmentation, gloss, translation, and analysis as separate fields.
+4. Obtain dialect-speaker and language-editor review.
+5. Only after approval, assign final lesson numbers and build the live catalog entries.
+
+**Release status:** all 40 items remain drafts on the working branch. This crosswalk is not authorization to publish.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
