@@ -825,3 +825,14 @@ Laki_Pilot_A_B_C_Field_Session_Operations_and_QA_Checklist_v0_1_2026-12-22.md
 - SHAی فایلە پشکنینکراوەکان: `learning.html` `7cf7ce046e400b5222a5ca91c4b45be480e788fe`؛ `lessons/catalog.html` `6bc97d847701b89f31a1a81a2803b83f873f4ac5`؛ `laki.html` `0f5f5d593c777fa5d47055d43e2e56201986c5fc`؛ `laki-course-1.html` `2879f2a6f764086a53a0f6ad78cf3c4907c338e6`؛ `laki-course-2.html` `b8bbc234d30d4a41453a937f86ed6f1382e13a65`؛ `lessons/index.json` `31fbda7326cc32b66b021430cb92ea00e75ae9ec`؛ `sitemap.xml` `4d503dffebde9e108890f87733f8249d5c5d3f1d`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 52. پشکنینی دۆخی PR و CIی پەڕەکانی کۆرسی لەکی — 2026-12-22
+
+- بەراوردی نوێی `main` و لقەی کار: `diverged`؛ لقەی کار ٧٣٢ کۆمیت پێشە و ٢ کۆمیت لە `main` دواوە. ئەمە ژمارەی کۆمیتەکانی پەیوەندیدار بە لەکی نییە؛ کۆی مێژووی لقەکەیە.
+- PR #144، «Activate the Avasin Laki academic pathway»، هێشتا Draft و نەیەکخراوە؛ GitHub `mergeable=false` پیشان دەدات. لە HEADی PR تەنیا Supabase Preview بە `skipped` تۆمار کرا؛ ئەمە CIی سەرکەوتوو بۆ هەموو ڕێڕەو نییە.
+- PR #148، «Publish separate Laki Course 1 and Course 2 programme pages»، Draft نییە بەڵام هێشتا نەیەکخراوە و `mergeable=false`ە. لە HEADی PR، `validate-laki-pathway` و `validate` سەرکەوتوون؛ بەڵام `kurmanji-package-integrity` شکستی هێناوە، بە تایبەتی هەنگاوی `Run north-circle browser regression tests`. Supabase Preview `skipped` بوو. ئەم شکستیە پێویستی بە لێکۆڵینەوەی جیاواز هەیە؛ بەڵگە نییە کە خودی پشکنینی ڕێڕەوی لەکی شکستی هێنابێت.
+- PR #151، «docs(laki): add Harsin corpus access audit»، Draft و نەیەکخراوە؛ `validate` و `validate-laki-pathway` سەرکەوتوون، Supabase Preview `skipped`ە و GitHub `mergeable=true` نیشان دەدات. ئەم PRە بەڵگەنامەی audit ـە، نەک بڵاوکردنەوەی کۆرسی فێرخواز.
+- هیچ یەک لەم PRانە کۆرسی تەواو و ئامادەی بڵاوکردنەوە نادات؛ هیچ merge، deployment یان گۆڕانکارییەک لە `main` ئەنجام نەدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
