@@ -64,3 +64,38 @@ checkpoint خۆی بەشی ٥دا بە ڕوونی دەڵێت ئەم زنجیرە
 **بڕیاری بڵاوکردنەوە:** هیچ. `main`، `lessons/index.json`، داتای بەرهەمهێنان و ماڵپەڕی زیندوو دەستکاری نەکراون.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ٧. پەیوەندیی ناکۆکیی ٣٥–٤٠ بە زنجیرەی گەورەتری ٣٥–٧٧
+
+خوێندنەوەی تەواوی بەشی ٣ی `Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx` (لاپەڕەکانی ١–٢) دەریدەخات کە ناکۆکییەکە تەنیا شەش وانە نییە؛ ئەو snapshotە زنجیرەیەکی فراوانتری ٣٥–٧٧ تۆمار دەکات:
+
+| ژمارە | زنجیرەی 2026-11-28 |
+|---:|---|
+| ٣٥–٤٠ | Complement clauses؛ adverbial clauses؛ conditionals؛ word formation؛ conversion؛ compounds |
+| ٤١–٤٦ | Noun number؛ definiteness/indefiniteness؛ grammatical gender؛ unmarked nouns؛ plural markers؛ Ezafe and nominal relations |
+| ٤٧–٥٤ | Adjectives؛ comparison؛ independent pronouns؛ bound pronouns؛ possession؛ reflexives/reciprocals؛ demonstratives؛ interrogatives |
+| ٥٥–٦٠ | Indefinites؛ -tir ‘other/another’؛ numerals؛ classifiers/measure words؛ adverbs؛ discourse particles |
+| ٦١–٦٥ | Adpositions؛ conjunctions؛ main/subordinate clauses؛ adverbial clauses؛ conditional clauses |
+| ٦٦–٧١ | Word formation overview؛ nouns/noun phrases؛ Ezafe؛ reduplication؛ compounding؛ derivational affixes |
+| ٧٢ | Complex words and multi-stage word formation؛ بە ڕوونی وەک تێبینی توێژینەوەیی، نەک وانەی فێرکاریی تەواو |
+| ٧٣–٧٧ | Verbal stems؛ present indicative/simple past؛ past imperfective؛ present subjunctive/imperative/prohibitive؛ past subjunctive |
+
+هەمان snapshot دەڵێت وانەکانی ٢٦–٣٤ و هەر ماددەی پێشوو کە لەم تۆمارەدا نەهاتووە، پێویستی بە گەڕاندنەوە لە تۆماری گفتوگۆی مێژوویی هەیە؛ ئەو لیستە تەنیا continuity index ـە، نەک جێگرەوەی دەقی ڕەسەنی وانەکان.
+
+Continuation Checkpointی 2026-12-06یش تۆماری جیاوازی ٢٠–٤٠ هەیە و بەشی ٥ی خۆی ئاماژە بە ناکۆکیی ٣٥–٤٠ دەکات. لەبەر ئەوە:
+
+- زنجیرەی ئێستای ٤٠ ڕەشنووسی ژمارەدار (01–40) لە لقەی 2026-12-22 نابێت بە تەنیا بەڵگەی زنجیرەی مێژوویی ١–٤٠ بێت.
+- هەبوونی ٤٠ audit بۆ ئەو ٤٠ ڕەشنووسە تەنیا هاوتاییی ناوخۆییی پەڕگەکان دەسەلمێنێت؛ سیلابسی مێژوویی یەکلا ناکاتەوە.
+- پێویستە تۆماری ٣٥–٧٧ی 2026-11-28، تۆماری ٢٠–٤٠ی 2026-12-06 و ڕەشنووسەکانی 01–40ی 2026-12-22 لە یەک ماتریسی crosswalkدا بەراورد بکرێن، بەبێ گۆڕینی ژمارە تا بڕیاری خاوەن پڕۆژە.
+
+## ٨. مەرجی زمانی و فێرکاری لە بەڵگەی Closeout
+
+Closeout Snapshotی 2026-11-28 (بەشی ١ و ٧) دەڵێت زۆربەی ماددەی دروستکراو لە گفتوگۆدا تێبینی و scaffold ـی توێژینەوە/فێرکاری بە سۆرانییە، نەک دەقی تەواوی وانە بە زمانی لەکی. پێویستی پڕۆژە ئەوەیە دەقی کۆتاییی فێرخواز بە زمانی لەکی بێت، لەسەر داتای پشتڕاستکراو دابمەزرێت و شێوەزارە دیاریکراوەکان بە جیاوازی بناسێنێت.
+
+بۆیە پەڕگەی learner-draft کە بە سۆرانی ڕوونکردنەوە دەکات و تەنیا فۆرم و نموونەی هەرسینی لەناوە، نابێت بە وانەی تەواوی زمانی لەکی هەژمار بکرێت. ئەم خاڵە وەک گەیتێکی جیاوازی بڵاوکردنەوە لە تۆماری یەکگرتووی ئامادەبووندا تۆمار کراوە؛ پشکنینی زمانیی هەموو ڕەشنووسەکان هێشتا ئەنجام نەدراوە.
+
+## ٩. دەرئەنجامی گشتی
+
+کۆرسی دووەم لە لقەی ئێستادا ٤٠ ڕەشنووسی ژمارەدار و ٤٠ auditی هاوتای هەیە، بەڵام بەڵگەی ئەرشیفی 2026-11-28 زنجیرەیەکی مێژوویی ٣٥–٧٧ تۆمار دەکات و checkpointی 2026-12-06یش ژمارەدانانی جیاوازی ٢٠–٤٠ هەیە. لە هەمان کاتدا، دەقی فێرخواز بە زمانی لەکی هێشتا گەیتی سەرەکیی بڵاوکردنەوەیە. بۆیە بڕیاری دروست: پاراستنی هەموو ڕەشنووسەکان، کراوەهێشتنی ژمارەدانانی مێژوویی، و نەچالاککردنی کاتالۆگ تا سیلابس و دەقی لەکی پەسەند بکرێن.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
