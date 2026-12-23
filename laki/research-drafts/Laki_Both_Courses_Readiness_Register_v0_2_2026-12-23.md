@@ -764,3 +764,10 @@
 - هیچ فۆرمێکی نوێ بۆ learner draft زیاد نەکرا. گەیتی ماوە: full text، IPA table، قسەکەر/WAV، acoustic analysis، print-image check و Sorani proofreading. CI پشتڕاست نییە؛ main/live نەگۆڕدرا؛ دۆخ HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+## ٦٩. گەڕانی ڕێگای full textی Geravand و سنووری دەستگەیشتن — 2026-12-23
+
+- گەڕانی exact-title بە فارسی/ئینگلیزی، ناوی نووسەران و PDF لە Magiran، Elmnet و web indexەکاندا دووبارە کرا؛ هیچ نوسخەی full-textی ئازاد و پشتڕاستکراو نەدۆزرایەوە.
+- Magiran issue contents وتارەکە و لاپەڕەکانی 295–314 پشتڕاست دەکاتەوە؛ full text بە subscription مەرجدارە. Elmnet metadata/abstract هەیە، بەڵام PDFی ئازاد نەدۆزرایەوە.
+- ResearchGateی Oxford chapter (2026) داوای Request Full-text PDF پیشان دەدات، بەڵام ئەوە بابەتێکی جیاوازە و هیچ بەڵگەیەک بۆ full textی Geravand نییە.
+- Auditی وانەی ٣ نوێ کرایەوە و fetch-back پشتڕاست کرا: `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12-22.md`، SHA `ea756e9700a828d476146c686935b9a0ec477a0e`.
+- ڕێگای داهاتوو: داوای نوسخەی نووسەر لە نووسەرەکان/گۆڤار؛ تا وەرگرتنی فایل، هیچ IPA inventory یان ڕوونکردنەوەی compound vowels لە خۆمانەوە زیاد ناکرێت. Learner draft و main/live نەگۆڕدرا؛ دۆخ HOLD.
