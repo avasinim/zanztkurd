@@ -1450,3 +1450,13 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 - هیچ نموونەی ساختەی لەکی یان یاسای گشتیی نوێ دروست نەکراوە؛ بەڵگەی هەرسین بە هەموو Laki گشت نەکراوەتەوە.
 - coverage map بابەتی ٢٤ نوێکرایەوە: ڕەشنووسی میتۆدی هەیە، بەڵام corpusی هاوتای شێوەزارە جیاوازەکان، پەسەندی قسەکەران و integrated review ماون.
 - هیچ بابەتێک لە سیلابسی فەرمی پەسەند نەکرا؛ `lessons/index.json`، `main`، داتای بەرهەمهێنان و deployment دەستکاری نەکران.
+
+
+## 113. پشکنینی ڕەشنووسی جۆرەکانی ڕستە و لکاندن — 2026-12-23
+
+- پەڕگەی `Course2_Supplementary_Candidate_Harsini_Clause_Types_and_Subordination_Learner_Draft_2026-12-22.md` پشکنرا؛ ڕیزبەندیی بابەتەکان لەگەڵ §3.14ی Belelli (2021) هاوتایە.
+- هەڵەی کەوانە لە دەستەواژەکانی `iska (ki))`, `baʕd (a ya) ki)`, `vaxtī (ki))`, `zamānī (ki))` چاک کران؛ fetch-backی پەڕگەی فێرخواز پشتڕاستی کردەوە.
+- ڕاپۆرتی `Course2_Clause_Types_and_Subordination_Draft_QA_Audit_v0_1_2026-12-23.md` دروست و fetch-back کرا. نموونەی (417)ی Fattah لە نموونەی corpus جیا کراوەتەوە؛ سنووری کەمی بەڵگەی Past Subjunctive پارێزراوە.
+- سەرچاوەی چاپکراو ناونیشانی §3.14 و بەشەکانی coordination/subordination پشتڕاست دەکاتەوە؛ نیشانەی ڕێژەیی =ī هەروەها لە §3.1.6.1 پشکنینی سەرچاوەیی هەیە. بەراوردی تەواوی وێنە، transcript/WAV، gloss و قسەکەر هێشتا ماوە.
+- بابەتی ٢٣ لە coverage map بە «partial» ماوەتەوە؛ هیچ وانەیەک لەم پشکنینەدا پەسەندی فەرمی یان چالاک نەکرا.
+- `lessons/index.json`، `main`، داتای بەرهەمهێنان و deployment دەستکاری نەکران.
