@@ -86,13 +86,21 @@
 
 پەڕەی چاپکراوی ١٣٧ی خانیان (وێنەی PDF، پەڕەی ١٤٦) بە وردی بینرا. ئەم هێڵانە تەنها وەک دەقی ڕەسەنی لاتینیی سەرچاوە تۆمار دەکرێن، نە وەک نووسینی ستاندارد یان نموونەی پەسەندکراوی خوێندکار:
 
-| شوێن | دەقی چاپکراو بە هەمان شێوە |
-|---|---|
-| پەڕە ١٣٧، هێڵی ١ | `hâtu nehât wal yakâ kafton ?aw rê` |
-| پەڕە ١٣٧، هێڵی ٢ | `tâ wa darê yânêg rasin` |
-| پەڕە ١٣٧، هێڵی ٣ | `bû. də dâr lawra` |
-| پەڕە ١٣٧، هێڵی ٤ | `waxta ya bû la yak bəcâyan.` |
-| پەڕە ١٣٧، هێڵی ٥ | `hât wat har ka wa yay rêyâ bçim.` |
+```text
+hâtu nehât wal yakâ kafton ?aw rê
+,tâ wa dərê yânêg rasin
+bû. də dâr lawra
+waxtə ya bû la yak bəcakyan.
+hât wat har ka wa yay rêyâ bçim.
+xway zânəs kâr nəhât cün ?âqbat
+La yag wa tanyâ bəcud řxê cəg.
+Cün tâ ?aw waxta har cəštəg
+?ərây bâtâd ?aw war
+hat kwəmâkê krod.
+wa ?əy xâtəra natwâs la hât bəcəkêd.
+hât wa har zurag bü qânay kərdu
+wa pê wat ?əgar har kâm la
+```
 
 **تێبینیی شیکردنەوە:** لەم قۆناغەدا تەنها شێوەی چاپکراو و شوێنی پەڕە تۆمار کراوە. هێڵبەندی، پێکهاتەی کردار، کەس/ژمارە، نهاد و گوزارە یان وەرگێڕانی وشەبەوشە دیاری نەکراون؛ چونکە پێویستیان بە خوێندنەوەی تەواوی دەوروبەر و پشتڕاستکردنەوەی قسەکەری کەڵهوڕی هەیە. هیچ گۆڕانکارییەکی لاتینی بۆ نووسینی کوردی-عەرەبی نەکراوە.
 
@@ -111,40 +119,40 @@
 **پەڕەی چاپکراوی ١٤١**
 
 ```text
-məzə karādis fara kama.
-nəhāt qabūl kərdu dasaw kār bū.
-?arwāw wat wa pē
-wa har jiyəgā sagə (saya) rəyanaga cəg
-bāyad taniš la šūnə bəcidu
-?aw jiyə wart bawərid.
-sagag jar mawqayēg wa jiyəlegā cəg
-nəhāt načūwanəs bəcud.
-?arwāwiš wa ?əy xātəra šəlāxa dāwu
-palpaylə saxt lē gart.
-waxtə nān xwārdan lē tawāš
-jurēg nān bəxwayd ke dawra nānaga ?āzā baminē.
-?agar jāmə mas ?ərāy hāwrdan.
-jurēg bəxwayd ke tuzā sarā masāga ?āzā baminē.
-nəhātiš way xātər yaga wa šəlax nakwšyēd.
+məzə kârediš fəra kama.
+nəhât qabul kêrdu dasaw kâr bü.
+?arwâw wat wa pê
+wa har jiyəgâ saga (saya) rəyanaga cəg
+bâyad təniš la šūnə bəcidu
+?aw jiya wart bəwərid.
+sagag jar mawqayêg wa jiyaylêgâ cəg
+nəhât načûwanəs bəcud.
+?arwâwiš wa ?əy xâtera šəlâxə dâwu
+palpaylə saxt lê gart.
+waxtə nân xwârdən lê təwâs
+jurêg nân bəxwayd kə dawra nânaga ?âzâ bəmine.
+?əgar jâmə mâs ?ərây hâwrdən.
+jurêg bəxwayd kə tuzə sarə mâsaga ?âzâ bəmine.
+nəhâtiš way xâter yaga wa šəlax nakwšyêd
 ```
 
 **پەڕەی چاپکراوی ١٤٢**
 
 ```text
-nān naxwārdu das la masišaw nayā.
-nūz wa nūz lāraw bū wu wa saxti ?aw sar barəd.
-Hat yay rūz kaft ?aw hūrə nəhāt.
-rāru paymān . ə bəcud wa ji ?ə tā g way xātəra kaft ?aw.
-waxtēg hāt wa ji qərārəyān rasi
-di dārə xway sawzaw
-dārə nəhāt zardu črūsyāga.
-fāmas rafīqə gan jurēg gir kaftəga.
-cəg la šūnē.
+nân naxwârdu das la masišaw nəya.
+ruž wa ruž lâraw bü wu wa saxti ?aw sar bərd.
+Hat yay ruž kaft ?aw hürə nəhât.
+râru paymân . ə bəcud wa ji qərê tâ g way xâtera kaft ?aw
+waxtêg hât wa ji qərârəyân rasi
+di dârê xway sawzaw
+dârə nəhât zardu crüšyâga.
+fâmas rafîqə gan jurêg gir kaftəga.
+cəg la šünə.
 gardiu gardi tə diyaway.
-waxtēg wa lāy rasi ?axarayəg giyānē bū.
-twās haqē la ?arwāw bəsənēd.
-ma təwām la lāy ta kār bokam ..wat wa ?arwāw
-?arwāw qabūl krod.
+waxtêg wa lâŷ rasi ?âxəraylə giyânê bü.
+twâs haqê la ?arwâw bəsənêd.
+ma təwâm la lâŷ ta kâr bəkam. .wat wa ?arwâw
+?arwâw qabul krəd.
 ```
 
 **سنووری شیکردنەوە:** ئەم تۆمارە تەنها گواستنەوەی یەکەمە لەسەر وێنەی پەڕەکان. هێڵبەندیی ڕستەکان، پێکهاتەی مۆرفیمی، واتای وشەکان و هاوتای نووسینی کوردی-عەرەبی هێشتا پشتڕاست نەکراونەتەوە. بە تایبەتی هەندێک فۆرم و نیشانەی چاپی لە پەڕەی ١٤٢ نادڵنیان؛ بۆیە پێویستیان بە پشکنینی وێنەی وردتر و قسەکەری شارەزای کەڵهوڕی هەیە. ئەم دەقە نابێت وەک نموونەی خوێندکاری پەسەندکراو یان وەک ڕێنووسی ستاندارد بەکاربهێنرێت.
