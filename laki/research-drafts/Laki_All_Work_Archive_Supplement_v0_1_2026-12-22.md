@@ -437,3 +437,10 @@
 - گەیتی وێنەی لاپەڕە، WAV، قسەکەری هەرسین، proofreadی سۆرانی و ژمارەی فەرمیی سیلابس هێشتا کراوەن؛ `HOLD`. `main`، catalog، manifest، production و live deployment نەگۆڕدراون.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## پاشکۆی ٨٥ — پاکسازیی پێشەکیی بنەماکانی مۆرفۆلۆژی — 2026-12-23
+
+- ڕەشنووسی فێرخواز: `Course2_Proposed_Foundations_of_Morphology_Morphemes_Stems_Affixes_Clitics_Learner_Draft_2026-12-23.md`؛ footerی دووبارەبووی ناوەڕاست لابرا؛ commit `3c36a9a392aa966adc3a3f7853c262a0a94508a6`.
+- ڕاپۆرتی پشکنین: `Course2_Foundations_Morphology_Source_Audit_Crosscheck_v0_1_2026-12-23.md`؛ نیشانەکانی Markdown چاک کران و سنووری QA تۆمار کرا؛ commit `b58d14c34683e40e7031792cd965def2d5431fc4`.
+- تۆماری ئامادەیی: بەشی ٨٣ زیاد کرا؛ ئەم پاشکۆیە پاشکەوتی کارە و بەڵگەی پەسەندی یان بڵاوکردنەوە نییە.
+- پشکنینی وێنەی چاپکراو، WAV و پەسەندی قسەکەر هێشتا ماوە؛ دۆخی وانە `HOLD`.
