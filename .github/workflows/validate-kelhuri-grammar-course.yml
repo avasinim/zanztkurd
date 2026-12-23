@@ -1,5 +1,7 @@
 name: Validate Kelhuri grammar course
 
+# Run the dedicated validator whenever course sources or validation rules change.
+
 on:
   pull_request:
     branches: ["main"]
