@@ -124,3 +124,7 @@ Taghipour (2021) داتای شێوەزاری کوهدەشتی (Lorestan) بەک�
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. §§3.1.1–3.1.5.2, pp.71–85. DOI: 10.20378/irb-51703.
 2. Taghipour, Sahar. 2021. “Definiteness in Laki: Its Interaction with Demonstratives and Number.” *Canadian Journal of Linguistics* 66(4): 548–575. DOI: 10.1017/cnj.2021.32. Data from Kuhdasht variety.
 3. Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
+
+## زیادکردنی پاشین — کلیلی ڕاهێنانی وانە
+
+لە 2026-12-22دا کلیلی وەڵامی بۆ هەموو پێنج پرسیاری ڕاهێنان زیاد کرا. وەڵامەکان لەگەڵ ناوەڕۆکی وانە و سنووری بەڵگەی هارسین/کوهدەشتی بەراورد کران؛ کلیلی تاقیکردنەوەی چوار پرسیارەکەش لە دەقی وانەدا هەیە و لەگەڵ هەڵبژاردە ڕاستەکان دەگونجێت. ئەمە پشکنینی پێکهاتە و هاوتاییی وەڵامەکانە، نەک پەسەندی قسەکەری هارسین یان پشکنینی دەنگ/وێنە. SHAی نوێی وانە: `11b86e09c84eefdd83ff862ec7799c18f8b15fcf`.
