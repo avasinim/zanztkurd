@@ -761,3 +761,26 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - داتا: 15 قسەکەری کەڵهوڕیی گیلان‌غرب و پرسیارنامەی دوو قسەکەر. ڕیزبەندیی ڕێکارەکان: زیادکردن، دروستکردنی glide، سڕینەوە؛ سڕینەوە وەک ڕێکاری کۆتایی.
 
 **پلەی دەستگەیشتن:** تەنها پوختە و metadataی Magiran پشکنراون؛ دەقی تەواو داوای ئەندامێتی دەکات. هیچ نموونەی لاتینی/IPA بۆ نووسینی کوردی-عەرەبی نەگوازراوەتەوە.
+
+
+### Fattahi (2023) — progressive prefix relict
+- Mehdi Fattahi. “The Investigation of the Progressive Prefix Relict in Kalhori Kurdish: A Comparative and Intralingual Approach.” *Journal of Iranian Dialects & Linguistics*, 7(2), 2023, pp. 113–122.
+- Magiran: https://www.magiran.com/paper/2597957/the-investigation-of-the-progressive-prefix-relict-in-kalhori-kurdish-a-comparative-and-intralingual-approach?lang=en
+- 10 speakers across dialect varieties interviewed. Prefix remnants identified in present continuous forms of “come,” “bring,” “see,” and negative present-continuous prefix. **Correction:** 2023 is the verified publication year; previous 2022 label was incorrect.
+
+### Fattahi & Jafari (2025) — opacity in progressive-prefix relic
+- “A Case Study of Opacity in the Progressive Prefix Relict in Kalhori Kurdish.” *Journal of Iranian Dialects & Linguistics*, 9(2), Autumn/Winter 1403, pp. 159–175.
+- Magiran: https://www.magiran.com/paper/2897331/
+- 12-hour interview corpus with 15 Kalhori speakers in Gilan-e Gharb. The remnant /t/ becomes [ʧ] before glide [j], then the glide is deleted; outputs include [ʧæɾem] (“I bring”) and [ʧæm] (“I come”).
+
+### Fattahi & Jafari (2026) — phonological opacity in progressive-prefix relic
+- “Phonological Opacity in the Relict of Progressive Prefix in Kalhori Kurdish: An Optimality theoretic Account.” *Language Research*, 16(2), Autumn–Winter 2026, pp. 241–266.
+- Magiran: https://www.magiran.com/paper/2985795/phonological-opacity-in-the-relict-of-progressive-prefix-in-kalhori-kurdish-an-optimality-theoretic-account?lang=en
+- 12-hour interview corpus with 15 native speakers from Gilan-e Gharb. In /tjæ-em/ → [ʧæm] (“I am coming”), /t/ assimilates to [ʧ] before [j], and [j] is absent in the surface form.
+
+### Fattahi & Jafari (1404) — third-person singular past as zero morpheme
+- «شناسهٔ سوم شخص مفرد به عنوان تکواژ صفر در کردی کلهری: تحلیلی صرفی واجی». *Journal of Iranian Dialects & Linguistics*, 10(4), Winter 1404, pp. 117–132.
+- Magiran: https://www.magiran.com/paper/3057869/
+- 15-hour interview corpus with 10 Kalhori speakers in Gilan-e Gharb and Eslamabad-e Gharb. Conclusion: third-person singular past agreement is a zero morpheme; /d/ in some past forms belongs to the preceding morpheme (past-forming suffix or verbal clitic), not an alternating 3sg marker.
+
+**Metadata correction note:** Older entries in this register that attribute Fattahi’s progressive-prefix-relict paper to 2022 should be read as 2023; the primary Magiran record confirms 2023.
