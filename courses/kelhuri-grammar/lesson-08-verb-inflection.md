@@ -247,8 +247,8 @@
 | دایەن — نقلی | dâma | dâya | dâğa | dâyma | dâyna | dâna |
 | خانەسەن — بەردەوامی | bexanəsâm | bexanəsay | bexanəsâ | bexanəsaym | bexanəsayn | bexanəsan |
 | خانەسەن — نقلی | xanəsama | xanəsiya | xanəsəga | xanəsima | xanəsina | xanəsana |
-| دەیەن — بەردەوامی | beyâtâm | beyâtây | beyâtâ | beyâtâym | beyâtâyn | beyâtân |
-| دەیەن — نقلی | dima | dida | diya | dima | dina | dina |
+| دەیەن — بەردەوامی | beyâtâm | beyâtây | beyâtâ | beyâtâm | beyâtân | beyâtân |
+| دەیەن — نقلی | dima | dida | diya | dina | dina | dina |
 
 ### ڕابردووی بعید و التزامی
 
@@ -260,7 +260,7 @@
 | دایەن — التزامی | dâwm | dâüd | dâwd | dâümən | dâün | dâwn |
 | خانەسەن — بعید | xanəsâm | xanəsüd | xanəsü | xanəsümən | xanəsün | xanəsün |
 | خانەسەن — التزامی | xanəsum | xanəsüd | xanəsu | xanəsümən | xanəsün | xanəsun |
-| دەیەن — بعید | düm | düd | dü(d) | dümən | dün | dün |
+| دەیەن — بعید | düm | dūd | du(d) | Düm / dümən | dūn | dūn |
 
 **خانە بەتاڵەکان:** لە خشتەی «بوون»دا ڕیزی ڕابردووی بعید و التزامی بەتاڵە؛ لە خشتەی «دەیەن»دا ڕیزی ڕابردووی التزامی بەتاڵە. ئەم بۆشاییانە بە فۆرمی کردارەکانی دیکە پڕ ناکرێنەوە.
 
