@@ -709,3 +709,14 @@
 - هیچ learner draft یان فایلێکی live دەستکاری نەکرا؛ دۆخ HOLD و CI پشتڕاست نەکراوە.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## ٦٤. وردەکاریی خشتەی بزوێنەکان و citationی سەرچاوەکان — 2026-12-23
+
+- Belelli 2021، §2.2، Table 5، چاپی پەڕە 54: ٩ فۆنیمی coreی Harsini (/ī, ü, u, i, e, ö, o, a, ā/)؛ دوو دەنگی نزیک بە /e,o/ لە وشە وەرگیراوە کەم‌گونجاوەکاندا marginal دانراون، نەک بە زیادکردنی سادە بۆ ژمارەی ٩. باسی نووسەر لە جیاوازیی timbre/lengthیش لە auditدا تۆمار کرا.
+- Geravand et al. 2021: پوختەی Magiran ٩ simple + ٦ compound vowels بۆ کوهدەشت پشتڕاست دەکاتەوە؛ دەقی تەواو بە subscription پێویستە، بۆیە compound بە diphthong نەگۆڕدرا.
+- Ahmadi et al. 2025 لە ECV proceedings و Oxford chapterی 28 May 2026 دوو بەڵگەی جیاوازن؛ هەردووکیان ٨ بزوێن لە پوختەدا دەڵێن. Oxford chapter 2026 citation کرا؛ scopeی شێوەزار/ڕێکاری ژماردن لە پوختەدا نادیارە.
+- Auditی پێشوو زیادەکرا و fetch-back پشتڕاست کرا: `Laki_Vowel_Inventory_Discrepancy_Addendum_v0_2_Source_Audit_2026-12-23.md`.
+- خشتەی یەکگرتووی Laki-wide و IPA inventory دروست نەکرا؛ دۆخ HOLD، هیچ learner draft/main/live change نەکرا.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
