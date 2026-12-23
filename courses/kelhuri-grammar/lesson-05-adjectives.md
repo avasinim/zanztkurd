@@ -97,7 +97,7 @@
 - **nuwəm**
 - **nuwəmin**
 - **sêyəm**
-- **sêyəmin**
+- **sêyemin**
 - **siyəm**
 - **siyəmin**
 - **hayšt yak**
