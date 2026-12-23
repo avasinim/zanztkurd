@@ -918,3 +918,9 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - The previous Lesson 08 transcription had mistakenly labeled some columns on the odd-numbered pages as present forms. That section was replaced with the corrected separation and the present subjunctive forms were normalized to the exact printed spacing.
 - Simple past and present forms are transcribed by person/number. Past continuous, evidential/perfect and pluperfect rows are retained only with explicit uncertainty where the source prints alternatives or unclear cells.
 - No Arabic-script conversion or native-speaker approval is claimed.
+
+
+#### Khanian pp.75–80 — second visual transcription and correction
+- Printed pp.75, 77, 79 contain past-tense paradigms; pp.76, 78, 80 contain present indicative, subjunctive and continuous paradigms. Earlier transcription had mislabelled some rows and misread forms; Lesson 08 now replaces that transcription with a second visual reading from upright high-resolution images.
+- Three infinitives: čēğən (pp.75–76), hāten (pp.77–78), rēšānen (pp.79–80). The source's printed alternatives are preserved in parentheses; blank cells remain blank.
+- Exact source Latin spellings retained. No conversion to Kurdish-Arabic script and no native-speaker validation claimed.
