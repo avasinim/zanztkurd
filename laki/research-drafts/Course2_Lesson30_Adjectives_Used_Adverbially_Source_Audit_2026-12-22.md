@@ -51,3 +51,8 @@
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §§3.9–3.9.2, pp.126–128; lexicon entry `zü`, p.457. DOI: https://doi.org/10.20378/irb-51703.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## ٧. پشکنینی فۆرماتی کۆتایی — 2026-12-22
+
+لە ڕەشنووسی وانەدا تێبینیی پێش بڵاوکردنەوە دوای footerی ئاڤاسین هاتبوو؛ ڕیزبەندی چاک کرا بۆ ئەوەی تێبینییەکە پێش footer بێت و `گردەکۆ و کۆکردنەوە: سابیر ژاکاو` دواهەمین دێڕی پەڕە بێت. ئەمە چاکسازیی فۆرماتە، هیچ فۆرم یان بەڵگەی زمانەوانی ناگۆڕێت. SHAی نوێی وانە: `17dc78d669fa34099c41b19a889038a894585fb2`.
