@@ -67,3 +67,7 @@ Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*:
 
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. §3.12, pp.143–144; §3.14.1, pp.195–196; §3.10.1, p.129. DOI: 10.20378/irb-51703.
 2. Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
+
+## زیادکراوی پشکنینی ڕاهێنان
+
+لە 2026-12-22دا کلیلی وەڵامی بۆ هەموو پێنج پرسیاری ڕاهێنان زیاد کرا. وەڵامەکان لەگەڵ جیاوازیی `=ö` و `=īš`، هەڵبژاردەییبوونی دووبارەکردنەوەی `=ö`، فرەواتاییی `či … či`، بەڵگەی سنوورداری `na … na` و جیاوازیی ئاستی وشە/ڕستە بەراورد کران. کلیلی چوار پرسیاری تاقیکردنەوەش لە دەقی وانەدا هەبوو و هاوتاییی سەرەتایی پشکنرا. SHAی نوێی وانە: `eaf591c58a5d14e117397653cad55b89f9818b61`. ئەمە پشکنینی ناوەڕۆکی ڕاهێنانە، نە پشکنینی وێنە، دەنگ یان پەسەندی قسەکەر.
