@@ -308,8 +308,8 @@
 
 | کەس و ژمارە | ئاخباری | التزامی | بەردەوام |
 |---|---|---|---|
-| یەکەمی تاک | ĉyam | bâ m | Lapasâ ĉyam |
-| دووەمی تاک | ĉyav | bâv | Lapasâ ĉyav |
+| یەکەمی تاک | ĉyam | bâm | Lapasâ ĉyam |
+| دووەمی تاک | ĉyay | bâv | Lapasâ ĉyay |
 | سێیەمی تاک | ĉyaê | bâê | Lapasâ ĉyaê |
 | یەکەمی کۆ | ĉyaym | bâym | Lapasâ ĉyaym |
 | دووەمی کۆ | ĉyayn | bâyn | Lapasâ ĉyayn |
@@ -600,7 +600,7 @@
 | کەس و ژمارە | ئێستای ئاخباری | ئێستای التزامی | ئێستای بەردەوام |
 |---|---|---|---|
 | یەکەمی تاک | čyam | bâm | Lapasâ čyam |
-| دووەمی تاک | čyay | bây | Lapasâ čyay |
+| دووەمی تاک | čyay | bâv | Lapasâ čyay |
 | سێیەمی تاک | čyaê | bâê | Lapasâ čyaê |
 | یەکەمی کۆ | čyaym | bâym | Lapasâ čyaym |
 | دووەمی کۆ | čyayn | bâyn | Lapasâ čyayn |
