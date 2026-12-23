@@ -2,7 +2,7 @@
 
 **وەشان:** v0.2 — 2026-12-23  
 **لقی کار:** work/laki-course-completion-2026-12-21  
-**کۆمیتی پشکنین:** 5f015bf783dc3f8488a78ca941d5e476292369d8  
+**کۆمیتی پشکنین:** 7d3b9b0441e9931311dd752638de55fc8402e91c  
 **دۆخ:** پشکنینی گشتی و ڕێکخستنی بەڵگە؛ پڕۆژە هێشتا بۆ چالاککردن/بڵاوکردنەوە ئامادە نییە.
 
 ## ١. پوختەی بڕیار
@@ -17,11 +17,11 @@
 ## ٢. پشکنینی کۆدەکان و کاتالۆگ
 
 - لقەی کار: work/laki-course-completion-2026-12-21
-- SHAی سەرەوەی لق: 5f015bf783dc3f8488a78ca941d5e476292369d8
+- SHAی سەرەوەی لق: 7d3b9b0441e9931311dd752638de55fc8402e91c
 - SHAی main لە کاتی پشکنین: d544c4ba12b34ec846296e077f353e089b264536
-- بەراوردی GitHub: لقەکە 1290 کۆمیت لەپێش و 2 کۆمیت لە دواوەی main بوو؛ دۆخی بەراورد diverged و ژمارەی پەڕگە جیاوازەکان 179 بوو.
+- بەراوردی GitHub: لقەکە 1332 کۆمیت لەپێش و 2 کۆمیت لە دواوەی main بوو؛ دۆخی بەراورد diverged و ژمارەی پەڕگە جیاوازەکان 179 بوو.
 - هیچ Pull Request ـێک بۆ ئەم لقەیە نەدۆزرایەوە.
-- CI: Workflowی Validate Laki draft publication manifest بۆ کۆمیتی سەرەوە تەواو بوو و success بوو (Run #542). ئەمە تەنیا پشکنینی manifest ـە؛ بەڵگەی تەواوی فێرکاری/زمانەوانی نییە.
+- CI: Workflowی Validate Laki draft publication manifest بۆ کۆمیتی سەرەوە تەواو بوو و success بوو (Run #584). ئەمە تەنیا پشکنینی manifest ـە؛ بەڵگەی تەواوی فێرکاری/زمانەوانی نییە.
 - lessons/index.json هیچ تۆمارێکی Laki تێدا نییە.
 - publication manifest هێشتا draft ـە؛ کۆرسی یەکەم original-lesson-text-recovery-required و کۆرسی دووەم canonical-sequence-unresolved ـە، و هیچ وانەیەک لە manifest ـەکەدا نییە.
 
