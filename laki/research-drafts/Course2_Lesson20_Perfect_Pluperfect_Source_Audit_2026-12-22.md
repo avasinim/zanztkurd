@@ -6,12 +6,12 @@
 **SHAی دەقی وانە دوای چاکسازی:** `5f361f8d2f43a138179f33325a04b93b34208c33`
 
 ## ١. سەرچاوە و مەودا
-Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §§3.13.8.1–3.13.8.2, pp.173–176؛ Table 15/خشتەی Perfect و Pluperfect؛ نموونەکانی (349)–(353)؛ DOI: 10.20378/irb-51703.
+Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §§3.13.8.1–3.13.8.2, pp.173–176؛ Table 14 بۆ کۆتاییە کەسییەکانی ڕابردوو؛ §3.13.11.1 بۆ clitic copula؛ نموونەکانی (349)–(353)؛ DOI: 10.20378/irb-51703.
 
 پشکنین لە دەقی گەڕان‌پذیری PDF کرا. وێنەی لاپەڕە چاپکراوەکان، فایلە دەنگییەکان و پەسەندکردنی قسەکەر لەم قۆناغەدا نەکراون.
 
 ## ٢. ڕابردووی تەواو
-سەرچاوە (§3.13.8.1، pp.173–175) پێکهاتەکە بە `PST stem + personal endings + 3SG present clitic copula` دەناسێنێت. خشتەی پێنج کردار و شەش کەس لە ڕەشنووسدا لەگەڵ خشتەی سەرچاوەدا هاوتایە:
+سەرچاوە (§3.13.8.1، pp.173–175) پێکهاتەکە بە `PST stem + personal endings + 3SG present clitic copula` دەناسێنێت. خشتەی فۆرمەکانی Perfect لە بەشی §3.13.8.1، pp.173–174، بەراورد کرا؛ ئەم پێکهاتەیە Table 14ی کۆتاییە کەسییەکانی ڕابردوو و §3.13.11.1ی clitic copula بەکار دەهێنێت:
 - `nīšt-`, `kird-`, `dā- (> yā-)`, `(h)āt-`, `dāšt- (> yāšt-)`.
 - فۆرمەکانی `(t)` و `(in)` لە شوێنی پێویستدا وەک شێوەی کەوانەیی پارێزراون.
 - نموونەی (349) `dī-m=as=e`، gloss `see.PST-1SG=COP.PRS.3SG=BP.3SG`، واتای “I have seen her”، locator `[2:106]` لە وانەدا بە شێوەیەکی گونجاو هاتووە.
@@ -20,7 +20,7 @@ Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §§
 - لە واتادا، سەرچاوە پەیوەندیی ئەنجامی ڕابردوو بە ئێستا باس دەکات، بەڵام هەروەها دەڵێت لە هارسین Perfect زۆرجار بۆ ڕووداوە ڕابردووەکان بە گشتی و بە تایبەتی کاتی نادیار بەکاردێت و زۆرجار لە Preterite پەسەندترە. ڕەشنووس ئەم سنوورەی پاراستووە.
 
 ## ٣. ڕابردووی پێشتر
-سەرچاوە (§3.13.8.2، pp.175–176) پێکهاتەکە بە `PST stem + conjugated Past clitic copula` دەناسێنێت. خشتەی پێنج کردار و شەش کەس لە ڕەشنووسدا لەگەڵ خشتەی سەرچاوە هاوتایە؛ لەوانە فۆرمە کەوانەییەکانی `nīštü(t)`, `kirdü(t)`, `dāü(t)`, `hātü(t)`, `dāštü(t)` و `dāštüm(in)`.
+سەرچاوە (§3.13.8.2، pp.175–176) پێکهاتەکە بە `PST stem + conjugated Past clitic copula` دەناسێنێت. خشتەی فۆرمەکانی Pluperfect لە §3.13.8.2، pp.175–176، بەراورد کرا؛ پێکهاتەکە بە PST stem + conjugated Past clitic copula پێناسە کراوە: لەوانە فۆرمە کەوانەییەکانی `nīštü(t)`, `kirdü(t)`, `dāü(t)`, `hātü(t)`, `dāštü(t)` و `dāštüm(in)`.
 - نموونەی (351) `kat=ün`، gloss `fall.PST=COP.PST.3PL` و واتای “they had fallen” لە Fattah (2000:379) وەک لە سەرچاوەی بێلەلی هاتووە.
 - نموونەی (352) `gwisn(a)=e bü, howl bü, xwird=ü mird=ü` و locator `[laki_conv_1, 31:19–31:21]` لە ڕەشنووسدا هاتووە. لە پشکنینی سەرچاوەدا ڕیزبەندیی کردارە کۆتاییەکان `xwird=ü` (خواردن) پێش `mird=ü` (مردن) ـە. گڵۆسی ڕەشنووسی سەرەتایی ئەم دوو واتایەی بە پێچەوانە نووسیبوو؛ چاککرا و گڵۆسەکە ئێستا ڕیزبەندیی فۆرمی سەرچاوە دەگرێتەوە.
 - سەرچاوە دەڵێت Pluperfect ڕووداوێک لە پێش کات/ڕووداوێکی ڕابردووی تر دادەنێت؛ وانە بە دروستی ئەم واتایەی دەربڕیوە.
@@ -46,3 +46,8 @@ Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §§
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg: University of Bamberg Press. §§3.13.8.1–3.13.8.2, pp.173–176; examples (349)–(353). DOI: 10.20378/irb-51703.
 
 **کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
+
+
+## ٦. چاککردنەوەی ئاماژەی خشتە — 2026-12-22
+
+لە سەرەتای audit ـدا بە هەڵە نووسرابوو `Table 15` خشتەی Perfect/Pluperfect ـە. بە پشکنینی List of tables و §3.13.8 لە PDF ـی سەرچاوەدا پشتڕاست کراوە کە Table 15 تەنیا `Synopsis of the Harsini texts` ـە؛ Table 14 خشتەی `Personal endings used for Past tenses` ـە. بۆیە ئاماژەی audit چاک کرا: Perfect لە §3.13.8.1 بە PST stem + personal endings (Table 14) + 3SG present clitic copula دروست دەبێت؛ Pluperfect لە §3.13.8.2 بە PST stem + conjugated Past clitic copula دروست دەبێت. خشتەی فۆرمەکانیان لە ناو دەقی بەشەکاندا هاتووە، نەک Table 15. SHAی نوێی وانە: `d8f175ea9c82b73456d15baf445b5ceb0e74952a`.
