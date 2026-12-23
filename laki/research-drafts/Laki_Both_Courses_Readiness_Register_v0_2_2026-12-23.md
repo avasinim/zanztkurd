@@ -697,3 +697,15 @@
 - دۆخ HOLD؛ هیچ activation، deployment، main/manifest/catalog change نەکراوە.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## ٦٣. پشکنینی جیاوازیی inventoryی بزوێنەکان — 2026-12-23
+
+- پاشکۆی `Avasin_Laki_Phonology_Addendum_v0.2.docx` بەراورد کرا؛ ٩ فۆنیمی بزوێنی Harsin (Belelli 2021)، ٩ بزوێنی سادە + ٦ بزوێنی پێکهاتووی Kuhdasht (Geravand et al. 2021)، و ٨ بزوێنی پوختەی Oxford بە inventoryی یەکسان ناژمێردرێن.
+- چاکسازیی citation: chapterی Oxford «Laki speech development» بەرواری فەرمی 28 May 2026 هەیە، نەک 2025. پوختەکە ٨ بزوێن دەڵێت، بەڵام scopeی شێوەزار و ڕێکاری ژماردن لە پوختەدا ڕوون نییە.
+- پوختەی Geravand پشتڕاست دەکاتەوە داتاکەی field studyی قسەکەرانی کوهدەشتە و ٩ simple vowels و ٦ compound vowels ڕاپۆرت دەکات؛ وشەی «compound» تا پشکنینی دەقی تەواو/خشتەکان بپارێزرێت.
+- پاشکۆی v0.2 لە تۆماری توێژینەوەدا دەمێنێتەوە؛ خشتەی IPAی یەکگرتوو یان inventoryی Laki-wide دروست ناکرێت. page/table locatorی Belelli و full textی Oxford/Geravand هێشتا پێویستن.
+- Audit: `Laki_Vowel_Inventory_Discrepancy_Addendum_v0_2_Source_Audit_2026-12-23.md`; fetch-back پشتڕاست کرا.
+- هیچ learner draft یان فایلێکی live دەستکاری نەکرا؛ دۆخ HOLD و CI پشتڕاست نەکراوە.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
