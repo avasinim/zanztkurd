@@ -1718,4 +1718,13 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 
 - `birārzā` بە «کوڕ یان کچی برا (nephew/niece)» ڕوونکرایەوە بۆ ئەوەی هەردوو واتای سەرچاوە بگرێتەوە؛ وەرگێڕانی «برازا» بە تەنیا تەنها کوڕ دەگەیەنێت.
 
+## 137. Descriptive determinative compounds: definition and source-aligned examples — 2026-12-23
+
+- §4.3.2ی Belelli (2021:225) پێناسەی descriptive determinative compounds دەدات: ناوی سەرەکی لەگەڵ ناوێکی apposition یان هاوەڵناوێکی وەسفکەر؛ `-a-` لە هەندێک پێکهاتەدا هەیە و لە هەندێکدا نییە؛ دیاریکەر دەتوانێت پێش یان دوای ناوی سەرەکی بێت.
+- نموونەکانی ئەم پۆلە لە learner draftدا لە dependent جیا کرانەوە و بە ناونیشانی 3.2.2 ڕێکخران: `dasabirā`, `māŋašöw`, `kaɫašer`, `dā kaɫiŋ`, `bowa kaɫiŋ`, `zuwān gwij(i)ra`, `kalāsyāw`, `bīvažin`, `pīramard`, `pīražin`, `kamdas`, `xwiš(h)āɫ`, `badbaxt`, `řīčarmī`, `lampiř`.
+- تێبینیی `zuwān gwij(i)ra`: سەرچاوە بە `apparently` پێشبینی دەکات `-a` لە کۆتایی پێکهاتەکەدا هەبێت؛ ڕەشنووس چاک کرا بۆ ئەوەی ئەم نادڵنیاییە بپارێزێت.
+- پێناسەی qualifier/head بۆ descriptive سنووردار کرا؛ نابێت بە dependent compounds بگوازرێتەوە. ئەم جیاکردنەوەیە لە بەشی 134دا بە وردی تۆمار کراوە.
+- سەرچاوە: Belelli (2021), §4.3.2, pp.225؛ extractی PDF lines 859–862.
+- دۆخی پشکنین: پشکنینی دەقی extract تەواوە؛ پشکنینی وێنەی چاپکراو، audio-text validation و پەسەندی قسەکەری هەرسین/مامۆستا هێشتا پێویستن.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
