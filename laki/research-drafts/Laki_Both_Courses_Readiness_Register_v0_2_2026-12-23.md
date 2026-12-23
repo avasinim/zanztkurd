@@ -303,3 +303,15 @@
 - هیچ گۆڕانکارییەک لە `main`، manifest، `lessons/index.json`، ماڵپەڕی زیندوو یان deployment نەکراوە.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## ٢٨. هاوتاکردنی SHAی وانەکانی ٣٧–٣٨ و cross-audit — 2026-12-23
+
+- وانەی ٣٧: learner draft `a9ee8a7ce90f61513b4f5b6f3126f9fe1defb978`؛ source audit `9adb9e339edd9489ef27a040c7ad9db0ca721a8d`.
+- وانەی ٣٨: learner draft `2dbbb92eab185d486c8d4495a75046abac8a0e48`؛ source audit `13524303bc8d06b446bedea6bb175faf57d1d029`.
+- Cross-auditی وانەکانی ٣٥–٣٨ نوێ کرایەوە و fetch-back کرا: `586ca87a40295d101fe735bf082e23ccc506b7a9`.
+- ئەم کارە کێشەی metadataی SHAی کۆن لە سەردێڕ و خشتەی cross-audit چارەسەر کرد؛ هیچ فۆرم یان ناوەڕۆکی فێرخواز نەگۆڕدرا.
+- پشکنینی دەقی وانەی ٣٨ هەیە؛ بەڵام پشکنینی وێنەی لاپەڕەکانی ١٥٢–١٥٣ و ١٦٦، گوێگرتن لە [2:70]، پەسەندی قسەکەری هارسین و proofreadی سۆرانی هێشتا ماون.
+- هیچ گۆڕانکارییەک لە `main`، manifest، `lessons/index.json`، ماڵپەڕی زیندوو یان deployment نەکراوە.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
