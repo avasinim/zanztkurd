@@ -1807,4 +1807,13 @@ GitHub Actions run `51293377820` بۆ commit `5b4a04d64a0ff2634f208baf96a14c5308
 
 **سنووری پشتڕاستکردنەوە:** ئەم CI ـە ناونیشان و شێوەی manifest دەسەلمێنێت؛ پشکنینی ناوەڕۆکی وانە، دروستی لەکی، پەسەندی قسەکەر، یان navigation و browser tests نییە. دۆخی هەردوو کۆرس هێشتا `draft` ـە و `lessons/index.json` بێ گۆڕان ماوەتەوە.
 
+
+## 145. پشکنینی سنووری validator و schema — 2026-12-23
+
+کۆدی `laki/scripts/validate_publication_manifest.py` و `laki/schemas/publication-manifest.schema.json` خوێندرایەوە. validator بە ئاشکرا structural validator ـە و خۆی دەڵێت پەسەندی ناوەڕۆکی زمانەوانی ناکات. JSON Schemaش دوو کۆرسی دیاریکراو، ژمارە و ناونیشان، دۆخی مانفیست و شێوەی وانەکان پشکنین دەکات؛ بەڵام دڵنیایی لە دروستی لەکی، هاوتایی دەنگ و transcript، پەسەندی قسەکەر، ڕیزبەندیی فێرکاری، accessibility یان browser navigation نادات.
+
+**CI:** GitHub Actions run `51293556166` بۆ commit `a82009e84acd754ac5123747fddab51a519af694` بە `completed / success` کۆتایی هات. ئەمە پشکنینی manifestی چاککراو و JSON Schema ـەکەی سەرکەوتوو کرد؛ هەرگیز بە تاقیکردنەوەی تەواوی دوو کۆرس هەژمار ناکرێت.
+
+**هەنگاوی پێویست بۆ داهاتوو:** پێش هەر بڵاوکردنەوەیەک، هەر وانەیەک دەبێت بە سەرچاوە و شێوەزارەکەی پەیوەست بکرێت، زمانەکەی لەلایەن قسەکەر/مامۆستای شارەزاوە پەسەند بکرێت، quiz و answer key تاقی بکرێنەوە، و تاقیکردنەوەی navigation/browser بۆ ماڵپەڕ ئەنجام بدرێت. `lessons/index.json` هێشتا بێ گۆڕانە و هەردوو کۆرس draft ـن.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
