@@ -904,3 +904,14 @@ Laki_Pilot_A_B_C_Field_Session_Operations_and_QA_Checklist_v0_1_2026-12-22.md
 - هیچ گۆڕانکاریی PR، `main`، catalog، داتای بەرهەمهێنان یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 59. پشکنینی PR #144 و هەڵسەنگاندنی گواستنەوەی پارێزراو — 2026-12-22
+
+- دۆخی PR #144 لە GitHub: open و Draft؛ head branch = `feat/avasin-laki-pathway-activation-2026-12-12`، head SHA = `8298a7cdfedcaedeacadaf1a05ce6ee5d2b89abf`.
+- بەراوردی `main...feat/avasin-laki-pathway-activation-2026-12-12`: `diverged`، ١٨٥٣ کۆمیت لە پێش و ٧ کۆمیت لە دواوە؛ ٢٩٧ فایل لە diff ـدا. GitHub `mergeable=false` و `mergeable_state=dirty` نیشان دەدات.
+- ناوەڕۆکی PR تێکەڵە لە پەڕەی ڕێڕەوی Laki، curriculum manifest، ئەرشیف، ڕاپۆرتی توێژینەوە و زۆر فایل؛ ئەمە PR ـێکی بچووک و ئاسان بۆ cherry-pick نییە. گواستنەوەی هەمووی مەترسیی دووبارەکردنەوە و تێکدانی پێکهاتەی ئێستای `main` هەیە.
+- بڕیار: هیچ merge، rebase، cherry-pick، گۆڕانکاریی PR #144، `main` یان deployment نەکرا. PR #144 وەک سەرچاوەی پشکنین دەمێنێتەوە؛ هەر فایلێکی دیاریکراوی بەسوود دەبێت سەربەخۆ بەرامبەر `main` بپشکنرێت پێش گواستنەوە.
+- ئەم پشکنینە تەنیا دۆخی Git و گواستنەوەی کۆدەکان دەسەلمێنێت؛ ئامادەبوونی دەقی فێرخواز، پشکنینی قسەکەر و مۆڵەتی بڵاوکردنەوە پشتڕاست ناکاتەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
