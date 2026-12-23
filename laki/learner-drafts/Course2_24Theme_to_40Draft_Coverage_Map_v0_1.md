@@ -37,7 +37,7 @@ Draft numbers below refer only to the current 40-file learner-draft set. They ar
 | 21. Reduplication and compounding | 1, 14, 38; supplementary unnumbered candidate | Partial (candidate added) | A separate Harsini candidate now covers reduplication and copulative/determinative compounds from Belelli §§4.2–4.3. It is not numbered or approved; visual-page, audio/speaker and editorial checks remain. |
 | 22. Sentence structure and word order | 2, 14, 25–27, 34; supplementary clause candidate; comparative source audit | Partial (independent typological sources identified; Harsini-specific learner unit pending) | Rasekh-Mahand (2024: 236) describes Laki as OV but tendentially head-initial; Kazemi (2020: 1062–1064) reports variable verb/PP order and special behavior of ha. These are not a single universal rule and their variety/sample scope must be preserved. Harsini corpus coding, source-variety identification and a systematic constituent-order account remain necessary; do not infer one rigid SOV rule. |
 | 23. Subordination and clause types | 4, 27, 36; supplementary clause candidate | Partial (candidate added) | Complement, relative, adverbial and conditional clauses are introduced from §3.14; clause-by-clause corpus validation and pedagogical review remain. |
-| 24. Dialect comparison and integrated review | None dedicated | Not covered as a learner unit | The 40 drafts are predominantly Harsini-focused. A comparative course needs independently sourced evidence for each variety; Harsini cannot stand for all Laki. |
+| 24. Dialect comparison and integrated review | Proposed unnumbered comparative-methodology learner draft | Partial (method unit drafted; variety-specific datasets and integrated review pending) | New draft teaches endonym/exonym, recording location vs speaker origin, matched samples, source metadata, confidence and limits on generalization. It contains no invented Laki forms and does not provide a complete sourced description of every variety. Community/speaker review and independently documented data from additional varieties remain necessary. |
 
 ## Consolidation candidates
 
@@ -55,7 +55,7 @@ These are editorial candidates, not automatic merges:
 - A dedicated, syllabus-approved lesson on reduplication and nominal/adjectival compounding (an unnumbered Harsini candidate has been drafted, pending validation and sequence approval).
 - A syllabus-approved learner unit on constituent order and information structure (comparative sources now identified; Harsini corpus coding, variety identification and pedagogical validation remain).
 - A systematic, syllabus-approved learner unit on subordinate clause types (an unnumbered Harsini candidate now exists, pending validation and sequence approval).
-- A balanced comparative Laki-variety unit.
+- A balanced comparative Laki-variety unit: a methodological learner draft now exists, but it does not yet supply validated parallel datasets or a full dialect atlas.
 - A unified introductory morphology lesson defining morphemes, stems, affixes and clitics.
 - A coherent full nominal plural/definiteness system, including source-checked plural allomorphs.
 
@@ -91,3 +91,12 @@ Before any of these drafts enters the live catalog:
 - ئەم پشکنینە تەنیا پێکهاتە و بوونی بەشەکان پشتڕاست دەکاتەوە؛ دروستیی زانستیی هەموو ڕستە و گڵۆس، پڕبوونی کلیلەوەڵام، پشکنینی دەنگ/وێنە و پەسەندکردنی قسەکەر بەوە پشتڕاست نەکراونەتەوە.
 - **بڕیاری ڕێکخستن:** هەموو ٤٠ پەڕگە هێشتا ڕەشنووسن. خشتەی پۆششی ٢٤ بابەت هێشتا پێشنیارییە؛ بابەتە نەماوەکان (مۆرفۆلۆژیی سەرەتایی، زنجیرەی ڕێکخراوی کۆی ناو، ڕێکخستنی ڕستە و زانستی بەراوردی شێوەزار) پێویستیان بە چارەسەری سەربەخۆ هەیە. ناکۆکیی ژمارەکردنی مێژوویی ٣٥–٤٠ هێشتا کراوەیە.
 - **هیچ** کەتەلۆگ، `lessons/index.json`، شاخەی `main` یان ماڵپەڕی زیندوو لەم پشکنینەدا نەگۆڕدرا.
+
+
+## پاشکۆی بابەتی بەراوردی شێوەزار — 2026-12-23
+
+- ڕەشنووسی پێشنیارکراوی `Course2_Proposed_Dialect_Comparison_and_Variation_Method_Learner_Draft_2026-12-23.md` زیاد کرا و fetch-back کرایەوە.
+- ناوەڕۆکەکە ڕێکاری بەراورد، endonym/exonym، جیاوازیی recording location و speaker origin، هاوتاکردنی sample، metadata، confidence و سنووری گشتاندن دەگرێتەوە.
+- بەڵگەی هەرسین لە بەڵگەی Češin و توێژینەوەکانی تر جیا کراوەتەوە؛ هیچ نموونەی ساختەی لەکی دروست نەکراوە و هیچ شێوەزارێک نوێنەری هەموو Laki دانەنراوە.
+- بڕیاری پۆششی بابەتی ٢٤ لە «هیچ یەکەیەکی تایبەت نییە» گۆڕا بۆ «ڕەشنووسی میتۆدی هەیە؛ بەڵگەی هاوتای شێوەزارەکان و پەسەندی کۆمەڵگا ماوە».
+- ئەم ڕەشنووسە سیلابسی فەرمی یان بابەتی پەسەندکراو نییە؛ هیچ `lessons/index.json`، `main`، داتای بەرهەمهێنان یان deployment دەستکاری نەکرا.
