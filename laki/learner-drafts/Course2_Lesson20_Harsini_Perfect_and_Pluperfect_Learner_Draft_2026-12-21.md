@@ -142,7 +142,7 @@ D) کۆتایی کەسی لە هارسین نییە
 - تاقیکردنەوە: ١-A، ٢-A، ٣-A، ٤-B، ٥-C.
 
 ### سەرچاوەکان
-- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §§3.13.8.1–3.13.8.2، لاپەڕەکانی 173–176؛ خشتەکانی 12–14؛ §3.13.11.1. DOI: 10.20378/irb-51703.
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §§3.13.8.1–3.13.8.2، لاپەڕەکانی 173–176؛ Table 14 بۆ کۆتاییە کەسییەکانی ڕابردوو و §3.13.11.1 بۆ فۆرمی clitic copula؛ §3.13.11.1. DOI: 10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. لاپەڕەی 379، وەک لەلایەن Belelli ـەوە بۆ نموونەی ڕابردووی پێشتر ئاماژەی پێدراوە.
 
 **پێش بڵاوکردنەوە:** خشتەکانی ڕابردووی تەواو و پێشتر و نموونەکانی (349)، (351)–(353) لە وێنەی لاپەڕە چاپکراوەکاندا بپشکنرێن؛ فۆرمەکان لەگەڵ دەقی کۆرپەس و فایلە دەنگییەکان بگونجێنرێن؛ پەسەندکردنی قسەکەری هارسین و پشکنینی زمانەوانیی کۆتایی ئەنجام بدرێت.
