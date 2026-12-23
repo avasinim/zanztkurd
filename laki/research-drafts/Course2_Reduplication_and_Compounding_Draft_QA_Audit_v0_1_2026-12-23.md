@@ -214,4 +214,15 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 - ڕەشنووسی فێرخواز نوێ کرایەوە بۆ ئەوەی ئەم بۆشاییە بە ڕوونی دیار بێت و هیچ نموونەیەکی بێ‌بەڵگە زیاد نەکرێت. دۆخ **partial QA**؛ پشکنینی چاپکراو، audio، و پەسەندی قسەکەر/مامۆستا ماون.
 - سەرچاوە: Belelli (2021), *The Laki Variety of Harsin*, §4.3.2, p.222؛ Table of Contents و دەقی دیجیتاڵی بەردەست. <https://doi.org/10.20378/irb-51703>.
 
+## 28. پشکنینی بەشی dependent determinative compounds — 2026-12-23
+
+**بەڵگەی نوێی بەردەست:** دەقی تەواوی §4.3.2 لە Academia extract، لاپەڕە چاپکراوەکانی 222–225، بە شێوەی ڕاستەوخۆ خوێندرایەوە (Belelli 2021). ئەمە کەلێنی پێشوو چارەسەر دەکات؛ تێبینیی پێشووی «نەهێنراوەتەوە» ئێستا بە دۆخی پێشوو تێپەڕاوە.
+
+- پێناسە: پەیوەندیی case، زۆرجار genitive، لەنێوان qualified semantic head (ناو/هاوەڵناو/بنەی کردار) و qualifier (ناو/هاوەڵناو/هاوەڵکار). Qualifier دەتوانێت پێش یان دوای head بێت؛ linker ـی دەنگی -a- یان -ā- زۆر بە دەگمەنە. پێکهاتەکان دەتوانن derivational affixes وەربگرن.
+- بەشی QA ئەم گرووپانەی تۆمار کرد: (1) N+N، qualifier-before-head و head-before-qualifier؛ (2) پێکهاتەکانی gā(h)/xāna کە سەرچاوە دەڵێت زۆرجار وەک nominal suffix تحلیل دەکرێن؛ (3) N/Adj/Adv + verbal element؛ (4) kinship compounds بە بنەی zā- و هەندێک -rی کۆنی oblique؛ (5) agent/action formations بە -kar, -dar, -gīrān, -ī و پاشگری -a.
+- نموونەکان لە learner draft زیاد کران بە فۆرم و gloss ـی سەرچاوە: šübirā, birāžin, bowažin, hāɫužin, mamužin, kwiř pādišā, kaf köwš, kaf das, mič das, kwinā pit, ban kilik, pišt čam, žīr baqaɫ, sarčupī, sarā, tafrīgā(h), mirdašurxāna, šīrxwar, fātakar, xanabanān, ziɫatirik, hāɫuzā, āmuzā, mīmzā, pīšazā, birārzā, ditarzā, kwiřarzā, qwitqwitkara, (māɫ)hāɫunīšāndara, dasgīrānī, nāmzadī.
+- تێبینی: سەرچاوە دەڵێت -r مۆرفیمی لاری کۆنە؛ gā(h) و xāna دەتوانرێن وەک پاشگر تحلیل بکرێن؛ بۆیە morphology و compounding لە هەندێک نموونەدا هاوپۆشن و نابێت بە شێوەی یەکسان و سادە نیشان بدرێن.
+- دۆخ: بەڵگەی دەقی دیجیتاڵی بەردەست و خوێندراوە؛ هێشتا وێنەی چاپکراو، audio-text alignment و پەسەندی قسەکەر/مامۆستا ماون. ئەمە source-text QA ـە، نەک validationی مەیدانی.
+- سەرچاوە: Belelli (2021), §4.3.2, pp.222–225؛ Academia extract lines 848–862. https://doi.org/10.20378/irb-51703.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
