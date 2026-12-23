@@ -210,7 +210,7 @@
 |---|---|---|---|---|---|---|
 | کردن (kərdən)، پەڕە ٨١ | kərdəm | kərdi | kərd | kərdim | kərdin | kərdən |
 | بوون (būwən)، پەڕە ٨٣ | būm | būd | bū | būm | būn | būn |
-| دایەن (dāyən)، پەڕە ٨٥ | dam | day | da | daym | dayn | dan |
+| دایەن (dāyən)، پەڕە ٨٥ | dâm | dây | dâ | dâym | dâyn | dân |
 | خانەسەن (xanesən)، پەڕە ٨٧ | xanəsəm | xanəsi | xanəs | xanəsim | xanəsin | xanəsən |
 | دەیەن (dəyən)، پەڕە ٨٩ | dim | did | di | dim | din | din |
 
@@ -224,7 +224,7 @@
 |---|---|---|---|---|---|---|
 | کردن | Lapasâ kərdâm | Lapasâ kərdi | Lapasâ kərd | Lapasâ kərdim | Lapasâ kərdin | Lapasâ kərdən |
 | بوون | Lapasâ būm | Lapasâ būd | Lapasâ bū | Lapasâ būm | Lapasâ būn | Lapasâ būn |
-| دایەن | Lapasâ dâm | Lapasâ dây | Lapasâ dâ | Lapasâ dâym | Lapasâ dâyn | Lapasâ dân |
+| دایەن | Lapasâ dam | Lapasâ day | Lapasâ da | Lapasâ daym | Lapasâ dayn | Lapasâ dan |
 | خانەسەن | Lapasâ xanəsâm | Lapasâ xanəsi | Lapasâ xanəs | Lapasâ xanəsim | Lapasâ xanəsin | Lapasâ xanəsən |
 | دەیەن | Lapasâ dim | Lapasâ did | Lapasâ di | Lapasâ dim | Lapasâ din | Lapasâ din |
 
