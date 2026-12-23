@@ -323,4 +323,20 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 - `sāhib ʕazā` لە سەرچاوەدا «relative of the deceased in charge of organizing the funeral» ـە. دەربڕینی کوردیی ڕەشنووسی پێشوو `خزمێکی مردوو` واتای «dead relative» دەگەیەنێت و هەڵەیە؛ چاککرا بۆ «خزمێکی کەسێکی مردوو کە ڕێکخستنی پرسەکە دەگرێتە ئەستۆ».
 - بەشی learner draft وەک پێشوو هەموو نموونە سەرچاوەییەکانی dependent لەخۆ دەگرێت؛ ئەم چاکسازییە تەنیا وردکردنەوەی واتای خزمایەتی و gloss ـە، نەک گۆڕینی پۆلێنکردن.
 
+## 38. پشکنینی ڕاستەوخۆی §4.3.2 لەگەڵ extract ـی کتێب — 2026-12-23
+
+**سەرچاوەی سەرەکی:** Belelli (2021), §4.3.2, pp.222–225؛ searchable full-text PDF extract `turn996644view0`, lines 847–862. ئەم extract ـە ڕیزبەندی و نموونەکانی dependent و descriptive بە ڕوونی دەخاتەڕوو.
+
+- L848–849: پێناسەی dependent؛ پەیوەندیی case، زۆرجار genitive، لەنێوان qualified semantic head و qualifier؛ جۆری سەرەکە noun/adjective/verbal stem و جۆری qualifier noun/adjective/adverb؛ qualifier دەتوانێت پێش یان دوای سەر بێت؛ پەیوەستکەری دەنگی بە دەگمەن.
+- L850–851: qualifier+qualified kinship examples و `gā(h)`/`xāna` heads؛ `tafrī(h)` لە سەرچاوەدا بە هەمان شێوەی نوسراو پارێزراوە، نەک بە `tafrī` ڕێکخراوە.
+- L852–853: qualified+qualifier list و owner heads `sā/sāhib`; `sā` و `sāhib` head ـن، بۆیە پرسیاری 12 وەڵامی `sā` ـە.
+- L853–858: verbal-element, kinship `zā-`, agent-noun suffix `-a`, و `-ī` groups؛ `sāhib ʕazā` glossی تەواوی «relative of the deceased in charge of organizing the funeral» ـە.
+- L859–862: پێناسە و لیستی descriptive؛ `zuwān` لە gloss ـدا «tongue» ـە، واتە ئەندامی دەم، نەک تەنیا «زمان/Language». لە learner draftدا بۆ ڕوونکردنەوە بە «زمان (ئەندامی دەم)» نووسرا.
+
+**چاکسازیی ئەم قۆناغە:** learner draft `zuwān`ی ڕوونکردەوە؛ پرسیاری 12 و 13 وردتر کراون؛ وەڵامنامەی 12–13 بە هۆکارەوە نووسرا. `tafrī(h)`ی چاپکراو بەبێ normalization پارێزرا.
+
+**دۆخی بەڵگە:** ئەم قۆناغە پشکنینی دەقی searchable PDF ـە. هێشتا image-level comparisonی پەڕە چاپکراوەکان و هاوتەریبکردنی نموونەکان لەگەڵ audio پێویستە؛ بۆیە لە پشکنینی وێنە و دەنگدا دۆخی pending هەیە.
+
+**پەیوەندیی corpus:** کتێبەکە دەڵێت audio و transcription ـی حەوت دەقی هەرسین بۆ پشکنینی خوێنەر بەردەستن؛ سەرچاوەی corpusی Bamberg: `turn156292search3`. ئەمە بەڵگەیە بۆ هەبوونی corpus، نەک بەڵگەی ئەوەی ئێستا هەموو audio ـەکانمان لەگەڵ ئەم وانەیەدا هاوتەریب کردووە.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
