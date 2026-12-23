@@ -266,4 +266,8 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 - `birārzā` بە جیاوازییەوە «nephew/niece» دەمێنێتەوە؛ `ditarzā` و `kwiřarzā`یش «grandchild» ـن. ئەم جیاوازییە گرنگە و نابێت هەموو پاشگری `-zā` بە یەک واتای خزمایەتی وەربگیرێت.
 - سەرچاوە: Belelli (2021), §4.3.2, pp.222–225؛ extractی PDFی کتێب `turn402657search24`.
 
+## 34. تەواوکردنی gloss ـی `birārzā` — 2026-12-23
+
+- `birārzā` لە سەرچاوەدا nephew/niece ـە؛ glossی کوردی بۆ هەردوو ڕەگەزی منداڵی برا ڕوون کرا: «کوڕ یان کچی برا». ئەمە لە «برازا»ی تەنیا وردترە و female niece لەبیر ناکات.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
