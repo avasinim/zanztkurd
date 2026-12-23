@@ -1763,4 +1763,14 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 - `sāhib ʕazā` = relative of the deceased in charge of organizing the funeral؛ دەربڕینی پێشووی «خزمێکی مردوو» واتای نادروستی هەبوو و بۆ «خزمێکی کەسێکی مردوو کە ڕێکخستنی پرسەکە دەگرێتە ئەستۆ» چاککرا.
 - ئەم چاکسازییانە لە learner draft، QA و registerدا هاوتا کران. Source: Belelli (2021), §4.3.2, pp.222–225؛ extractی searchable، `turn145415search0`.
 
+## 140. پشکنینی هێڵ‌به‌هێڵی §4.3.2 و وردکردنەوەی `zuwān` — 2026-12-23
+
+پشکنینی extractی searchable PDFی Belelli (2021)، lines 847–862، بە شێوەی ڕاستەوخۆ ئەنجام درا: L848–849 پێناسەی dependent؛ L850–858 نموونە و گرووپەکانی dependent؛ L859–862 پێناسە و نموونەکانی descriptive. ئەم پشکنینە پشتڕاستی کردەوە کە `sā māɫ` و `sāhib ʕazā` لە dependent ـدان، و `gā(h)`/`xāna` وەک head لە دوو پێکهاتەدا هاتوون.
+
+**چاکسازیی فێرخواز:** لە descriptive example `zuwān gwij(i)ra`دا `zuwān` بە «زمان (ئەندامی دەم)» ڕوونکرایەوە، چونکە gloss ـی سەرچاوە “tongue” ـە و مەبەست ئەندامی دەمە، نەک زمان وەک language. پرسیاری 12 و 13ی تاقیکردنەوە بە ڕوونکردنەوەی head/qualifier نوێ کرانەوە و وەڵامنامەکەش هۆکاری وەڵامەکان زیاد کرد.
+
+**سەرچاوە:** Belelli (2021), §4.3.2, pp.222–225؛ searchable PDF extract `turn996644view0`, lines 847–862. بۆ corpus/audio metadata: Bamberg dataset `turn156292search3`.
+
+**ماوە:** ئەم قۆناغە پشکنینی دەقی searchable PDF ـە؛ پشکنینی وێنەی چاپکراو، هاوتەریبکردنی audio و پەسەندی قسەکەری هەرسین/مامۆستا هێشتا pending ـە.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
