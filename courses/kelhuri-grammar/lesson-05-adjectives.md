@@ -96,8 +96,8 @@
 - **haftəmin Sūn**
 - **nuwəm**
 - **nuwəmin**
-- **sēyəm**
-- **sēyəmin**
+- **sêyəm**
+- **sêyəmin**
 - **siyəm**
 - **siyəmin**
 - **hayšt yak**
