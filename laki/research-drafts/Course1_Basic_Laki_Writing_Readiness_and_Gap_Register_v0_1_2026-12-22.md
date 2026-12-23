@@ -89,7 +89,7 @@
 
 ## ٨. سەرچاوەکان
 
-- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Prbss. DOI: 10.20378/irb-51703.
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. DOI: 10.20378/irb-51703.
 - Ahmadi, Sina; Azin, Zahra; Belelli, Sara; Anastasopoulos, Antonios. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” SIGUL 2023. https://aclanthology.org/2023.fieldmatters-1.pdf
 - Course1 proposed syllabus and evidence gates, v0.1, 2026-12-22.
 - Course1 orthography evidence audit, 2026-12-22.
@@ -213,11 +213,11 @@
 
 ## 18. مۆدیولی ناساندن — چاکسازیی شوێنی تۆمار و ڕەسەنی قسەکەر (2026-12-22)
 
-لە مۆدیولی فێرخوازدا ئەو ڕستەیە چاک کرا کە شوێنی تۆمارکردن و شوێنی ڕەسەنی قسەکەران لە یەک تێکەڵ دەکرد. تۆماری فەرمیی Bamberg حەوت دەقی تۆمارکراو لە شاری هەرسین دەستنیشان دەکات؛ Ahmadi bt al. (2023)، §4.3، دەڵێت چوار قسەکەری ئەو دەقانە خەڵکی هەرسین یان پاریڤە بوون و حەوت دەقەکە پێنج چیرۆکی نەریتی و دوو گێڕانەوەی کورتن. هەردوو زانیارییەکە لە مۆدیولی فێرخواز و دۆسیەی مامۆستادا جیا کراونەتەوە.
+لە مۆدیولی فێرخوازدا ئەو ڕستەیە چاک کرا کە شوێنی تۆمارکردن و شوێنی ڕەسەنی قسەکەران لە یەک تێکەڵ دەکرد. تۆماری فەرمیی Bamberg حەوت دەقی تۆمارکراو لە شاری هەرسین دەستنیشان دەکات؛ Ahmadi et al. (2023)، §4.3، دەڵێت چوار قسەکەری ئەو دەقانە خەڵکی هەرسین یان پاریڤە بوون و حەوت دەقەکە پێنج چیرۆکی نەریتی و دوو گێڕانەوەی کورتن. هەردوو زانیارییەکە لە مۆدیولی فێرخواز و دۆسیەی مامۆستادا جیا کراونەتەوە.
 
 - Learner draft SHA: `36d78b9c5bbd39056c6752c5cb5dd0167573c4b0`.
 - Teacher dossier SHA: `435513d8b9d245b1d356d050c513750b6b5aab56`.
-- سەرچاوە: Bamberg corpus DOI `10.48564/unibafd-53x0k-zxv69`؛ Ahmadi bt al. 2023, §4.3, pp.52–63, DOI `10.18653/v1/2023.fieldmatters-1.7`.
+- سەرچاوە: Bamberg corpus DOI `10.48564/unibafd-53x0k-zxv69`؛ Ahmadi et al. 2023, §4.3, pp.52–63, DOI `10.18653/v1/2023.fieldmatters-1.7`.
 - ئەم چاکسازییە تەنیا دەق/metadataی وانەی ناساندن ڕوون دەکاتەوە؛ پشکنینی دەنگ، وێنە و پەسەندی قسەکەر هێشتا گەیتە جیاوازن.
 
 
