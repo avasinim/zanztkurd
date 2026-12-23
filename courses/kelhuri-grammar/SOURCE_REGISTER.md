@@ -711,3 +711,12 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 **هۆکارسازی:** مۆرفۆلۆژی بە `-?n` (OCR نادڵنیا)؛ یاریدەدەری بە «کردن، گذاشتن، دادن»؛ وشەیی؛ لێکدراو بە «باعث شدن» و لە هەندێک حاڵەتدا `w? pi-` (OCR نادڵنیا).
 
 **پلەی بەڵگە:** پوختەی تەواوی نامە، نە دەقی تەواو. فۆرمەکانی `j?-`، `-?n` و `w? pi-` بە خەمڵاندن ڕاست ناکرێنەوە؛ بۆ دەقی خوێندکاری نموونەی پشتڕاستکراوی ڕێنووسیی کەڵهوڕی بەردەست نییە.
+
+
+## Fattahi — توێژینەوەی ڕاستەوخۆی گۆڕانی دەنگیی پێشگرە کردارەکان
+
+1. **Mehdi Fattahi (2023).** “Vowel Elision and Assimilation in Kalhori Kurdish Subjunctive/Imperative Prefix: An Optimality-Theoretic Account.” Journal of Western Iranian Languages and Dialects, 11(41), 59–76. پوختە: داتاکان لە چاوپێکەوتن لەگەڵ 10 قسەکەری کەڵهوڕیی ئیسلام‌آباد غرب کۆکراونەتەوە؛ مۆرفیمی بنەڕەتی /bə-/ و دەرکەوتەکانی [bə-], [b-], [bu-]، بە هۆی سڕینەوە و هاوگونجانی دەنگی، شیکراونەتەوە. سەرچاوەی کتێبخانەی Magiran: https://www.magiran.com/volume/203399.
+
+2. **Mehdi Fattahi (2022).** “The Investigation of Phonological Changes in the Negative Prefix of Kalhori Kurdish Preceding a Glide: a Serial Optimality Theoretic Account.” Journal of Western Iranian Languages and Dialects, 10(38), 67–87. پوختە: پێشگری نەرێتیی /na-/ لە پێش glide؛ دەمێنانەوە یان هاوگونجانی شوێنی دەنگیی بزوێنی پێشگر بە پێی ژینگەی دەنگی. سەرچاوەی کتێبخانەی Magiran: https://www.magiran.com/keyword/101111/assimilation.
+
+**پلەی بەڵگە:** هەردوو توێژینەوە ڕاستەوخۆ لەسەر کەڵهوڕین. یەکەمیان بە داتای 10 قسەکەری ئیسلام‌آباد غرب؛ دووەمیان تایبەت بە /na-/ لە پێش glide. فۆرمەکان لاتینی/IPA ـن؛ گواستنەوەیان بۆ ڕێنووسی کوردی-عەرەبی و پەسەندی قسەکەری شارەزا ماوە.
