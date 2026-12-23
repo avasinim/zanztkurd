@@ -932,3 +932,7 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Printed alternatives in the past anterior and past subjunctive 1PL cells are preserved as alternatives, not normalized.
 - Printed p.80 image confirms the six-person present indicative, subjunctive and continuous table as recorded in Lesson 08.
 - This is visual transcription only; no native-speaker validation or Arabic-script conversion is claimed.
+
+
+### Khanian — «زوانی کەڵڕی»، چاپکراوی پەڕەی ٨٩ (PDF p.98)
+خشتەی مصدر dəyən بە وێنەی ڕاستەوخۆ پشکنرا. شەش ڕیزی کەس/ژمارە و ستوونەکانی ڕابردووی سادە، بەردەوام، نقلی، بەعید، التزامی و مستمر هەن. فۆرمەکانی ستوونی التزامی بەتاڵن؛ خانەی دووخوێندنەوە و (d) لە ستوونی بەعیددا وەک چاپ پارێزراون. گواستنەوەکە لاتینییە و پەسەندکردنی قسەکەری شارەزا هێشتا پێویستە.
