@@ -901,3 +901,13 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Abstract lists assimilation, medial/final deletion, initial/medial insertion, lenition, fortition and metathesis; deletion and lenition are most frequent, insertion least frequent.
 - Source: https://www.magiran.com/paper/1216133/
 - Evidence status: abstract/metadata only. General consonant phonology; not direct evidence for a particular inflectional or derivational morpheme.
+
+
+#### Khanian — three further conjugation tables, visually inspected
+- حەمید خانیان، «زوانی کەڵڕی»، printed pp.75–80 (PDF pages 84–89).
+- The six scanned pages were rendered at 600 DPI and visually inspected. Three infinitive tables were identified: čēğən (pp.75–76), hāten (pp.77–78), and rēšānen (pp.79–80).
+- Clear forms for simple past and present indicative/subjunctive/continuous were transcribed in Lesson 08, preserving the source's Latin transcription and person/number order.
+- For čēğən, several past rows are unclear; the source's blank past-subjunctive row was left blank.
+- For hāten, the source note labels the verb «ناقص»; this is retained as a source note, not generalized.
+- For rēšānen, past-perfect/pluperfect/subjunctive rows contain ambiguous or alternative printed forms and were not normalized.
+- Evidence status: visual page inspection and transcription of legible cells; no conversion to Arabic/Kurdish script and no native-speaker approval yet.
