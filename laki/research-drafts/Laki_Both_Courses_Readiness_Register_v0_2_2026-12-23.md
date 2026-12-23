@@ -853,3 +853,11 @@
 - دۆخی پڕۆژە هەر `HOLD` ـە؛ CI پشتڕاست نەکراوە؛ هیچ گۆڕانکارییەک لە `main`، catalog، manifest، production data یان live deployment نەکرا.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+## ٧٩. وانەی ٨ — ڕێکخستن و ڕاهێنانی شیکاری — 2026-12-23
+
+- ژمارەی بەشەکانی learner draft چاک کرا: زنجیرەی ٧–١٥ جێی ٩–١٧ی پێشوو گرتەوە؛ چوار پرسیاری شیکاری زیاد کران بۆ جەخت/واتا، segmentationی مۆرفیمە جەخت‌هێنەرەکان، جەختی سەرەکی/لاوەکی و سنووری نیشانە دەنگییەکان.
+- Avasin orthography: triple-y=0؛ U+FFFD=0؛ bidi=0؛ footer هەیە. learner draft fetch-back SHA `d93aa21569640f20fee3327318e28ee594b90a63`؛ commitی کۆتایی `29b8a42b552398aad668ca7f85622fc0ec3c4496`.
+- Audit §14 زیاد کرا؛ fetch-back SHA `ce9f07da8f4940fbc9e931d9c70172c785c82f62`؛ commit `6a01dfefa9353adb2771f93a8d1ec4076b267f2a`.
+- هێشتا پشکنینی وێنەی pp.69–70، WAVی `[5:21]` و `[6:147]`، پەسەندی قسەکەری هەرسین، Sorani proofreading و QAی وێب ماون؛ CI پشتڕاست نەکراوە؛ main و live deployment نەگۆڕدراون؛ `HOLD`.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
