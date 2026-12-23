@@ -866,3 +866,20 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Attested forms transcribed in Lesson 11 include: قیژهکردن /qiʒӕ kɛrdɛn/ vs قیژانن /qiʒanɛn/; نیوزهکردن /nyzӕ kɛrdɛn/ vs نیوزانن /nyzanɛn/; جنگکردن /ʤӕŋ kɛrdɛn/ vs جنگین /ʤӕŋin/; گل دان /gɛl dan/; کۆناکردن /kona kɛrdɛn/ vs سمانن /sɛmanɛn/; پاککردن /pak kɛrdɛn/ vs سڕانن /sɛřanɛn/; ئاوکردن /?aw kɛrdɛn/ vs تاوانن /tawanɛn/; واکردن /wa kɛrdɛn/ vs چهکانن /tʃӕkanɛn/; گیرهکردن /girӕ kɛrdɛn/ vs گیرسن /girɛsɛn/.
 - The article describes both head-final and head-initial compound verbs, with distinct separability behavior; examples in Lesson 11 are preserved in source orthography and transliteration.
 - Important quality caveat: available full-text extraction is OCR-derived. Verify glyphs and table alignment against page images and seek native-speaker review before promoting examples as learner-facing standards. Do not generalize across all Kalhori varieties without further evidence.
+
+
+#### Hatami et al. — polysemy of two Kalhori action verbs (abstract only)
+- Title: «تبیین شناختی دو فعل «برین» و «سزیان» در گویش کردی کلهری».
+- *Journal of Iranian Dialects & Linguistics*, 8(2), serial 13, Autumn/Winter 1402, pp.71–96.
+- Authors listed by Magiran: Fatemeh Hatami, Marjan Taheri Eskoei, Behzad Rahbar, Seyedeh Nazanin Amirarjamandi, Hangameh Vaezi.
+- Abstract: /bǝrin/ has 35 identified senses and /sǝzyân/ 11; data from literary works, idioms/proverbs, and interviews/recordings of native speakers' everyday speech.
+- Source: https://www.magiran.com/paper/2728139/
+
+#### Hatami et al. — polysemy of خواردن، شوردن، نیشتن (abstract only)
+- Title: «بررسی چندمعنایی افعال کنشی «خواردن»، «شوردن» و «نیشتن» در گویش کردی کلهری بر اساس معنی‌شناسی شناختی».
+- *Journal of Iranian Dialects & Linguistics*, 6(2), serial 9, Autumn/Winter 1400, pp.101–132.
+- Authors listed by Magiran: Fatemeh Hatami, Behzad Rahbar, Marjan Taheri Eskoei, Hangameh Vaezi, Seyedeh Nazanin Amirarjamandi.
+- Abstract: 34 senses for خواردن /xwârdǝn/, 8 for شوردن /šurdǝn/, and 13 for نیشتن /ništǝn/; corpus includes common sentences, proverbs, and works by Kalhori poets. Body-part collocations differ by verb and contribute to meaning.
+- Source: https://www.magiran.com/paper/2441867/
+
+**Access/evidence note:** only Magiran metadata and abstracts were accessible; full texts require subscription. No individual senses, sentence examples, or collocations have been transcribed. These are semantic/lexical sources, not direct evidence for inflectional morphology or verb-stem formation.
