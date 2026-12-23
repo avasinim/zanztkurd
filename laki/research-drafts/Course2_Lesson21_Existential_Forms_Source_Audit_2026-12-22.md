@@ -3,7 +3,7 @@
 **بەروار:** 2026-12-22  
 **لق:** `work/laki-course-completion-2026-12-21`  
 **دەقی وانە:** `laki/learner-drafts/Course2_Lesson21_Harsini_Existential_Forms_Learner_Draft_2026-12-21.md`  
-**SHAی دەقی وانە:** `0ef645bb2d050396d4e224cf430f7cfd7dd6a807`
+**SHAی دەقی وانە:** `0c74479ee49644cef178b8c94bab391cf61da967`
 
 ## ١. سەرچاوە و مەودا
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. §3.13.11.3, pp.187–189؛ examples (378)–(382). بۆ جیاکردنەوەی کۆپولا و کرداری bīn، §3.13.11.1–3.13.11.2, pp.179–183.
