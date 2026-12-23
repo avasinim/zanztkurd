@@ -1696,17 +1696,19 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 - `ʕazā` وەک mourning/funeral observance ڕوونکرایەوە.
 - QAی دەقی دیجیتاڵی بەردەوامە؛ پەسەندی speaker/community و وێنەی چاپکراو هێشتا پێویستن.
 
-## 134. Correction: dependent vs descriptive evidence boundary — 2026-12-23
+## 134. پشکنینی پۆلێنی dependent و descriptive compounds — ڕاستکردنەوەی 2026-12-23
 
-**ئەم بەشە بەڵگەی ڕاستکەرەوەی بەشەکانی 131–133 ـە؛ هەر شوێنێک لەو بەشانەدا پێچەوانەی ئەم بەڵگەیە بێت، ئەم بەشەی نوێ پێشینەی هەیە.**
+**ڕاستکردنەوەی پشکنینی پێشوو:** دەقی §4.3.2ی Belelli (2021)، pp.222–225، dependent بە پەیوەندیی case (زۆرجار genitive) لەنێوان سەری واتایی و دیاریکەر پێناسە دەکات. دیاریکەر دەتوانێت پێش یان دوای سەر بێت؛ پەیوەستکەری دەنگی `-a-`/`-ā-` بە دەگمەن بەکار دێت.
 
-- §4.3.2ی Belelli (2021) دەڵێت determinative compounds دەتوانن dependent یان descriptive بن؛ بەڵام پێناسەی qualifier + qualified noun و جێگۆڕکێی پێش/دوای head بە ڕوونی بۆ **descriptive compounds** دەخاتەڕوو، نەک dependent. بۆ dependent نابێت ئەم پێناسەیە بەکاربهێنرێت.
-- نموونەی dependentی بەڵگەدار لە هەمان §4.3.2: `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, `kwiřarzā`, `nöwzā(d)`, `qwitqwitkara`, `(māɫ)hāɫunīšāndara`, `dasgīrānī`, `nāmzadī`.
-- `sā māɫ` و `sāhib ʕazā` تەنیا وەک lexical entries لە فەرهەنگدا هاتوون؛ بەڵگە نییە لە §4.3.2دا وەک dependent compound پۆلێن کرابن. پۆلێنکردنی پێشوویان لابرا.
-- فۆرمەکانی `šübirā`, `birāžin`, `bowažin`, `hāɫužin`, `mamužin` و نموونەکانی N+Nی تر لە لیستی dependentی §4.3.2 لابران؛ تا locatorی سەرچاوە و شیکردنەوەی جیاواز نەبێت، نابێت وەک نموونەی ئەو پۆلە بنووسرێن.
-- پرسیاری quizی qualifier/head بۆ dependent هەڵە بوو؛ ئێستا بە پرسیاری `-r`ی کۆنی oblique و ناسینەوەی `hāɫuzā` گۆڕدرا.
-- دۆخی ئێستا: learner draft و QA audit چاک کراون؛ source-text review لە extractی PDFی کتێبدا کراوە. پشکنینی وێنەی چاپکراو، audio-text alignment و پەسەندی قسەکەر/مامۆستا هێشتا پێویستن.
-- سەرچاوە: Belelli (2021), §4.3.2, pp.222–225؛ extractی PDFی کتێب.
+**لیستی dependent لە سەرچاوەدا:** `šübirā`, `birāžin`, `bowažin`, `hāɫužin`, `mamužin`; `tafrīgā(h)`, `mirdašurxāna`; `kwiř pādišā`, `kaf köwš`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `pišt čam`, `žīr baqaɫ`, `sarčupī`, `sarā`; `sā māɫ`, `sāhib ʕazā`; `šīrxwar`, `fātakar`, `xanabanān`, `ziɫatirik`; `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, `kwiřarzā`, `nöwzā(d)`; `qwitqwitkara`, `(māɫ)hāɫunīšāndara`, `dasgīrānī`, `nāmzadī`.
+
+**گرنگ:** `sā māɫ` و `sāhib ʕazā` لە p.223 بە ڕوونی لە ژێر dependent subgroup ـدان؛ بانگەشەی پێشوو کە تەنیا لە فەرهەنگدا هاتوون هەڵە بوو و لەم تۆمارەدا هەڵوەشێنرایەوە.
+
+**Descriptive** پێناسە و لیستی جیاوازی خۆی لە p.225 هەیە؛ نموونەکان لە learner draft section 3.2.2 پارێزراون. Kinship gloss ـەکانیش بە جیاوازی cousin، nephew/niece و grandchild ڕاست کراونەتەوە.
+
+ڕەشنووسی فێرخواز، QA audit و ئەم تۆمارە لەگەڵ یەکتر نوێ کرانەوە؛ پشکنینی وێنەی چاپکراو، audio-text alignment و پەسەندی قسەکەری هەرسین/مامۆستا هێشتا ماون.
+
+**سەرچاوە:** Belelli (2021), §4.3.2, pp.222–225، searchable extract lines 848–862.
 
 ## 135. Kinship gloss precision in dependent compounds — 2026-12-23
 
