@@ -784,3 +784,19 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - 15-hour interview corpus with 10 Kalhori speakers in Gilan-e Gharb and Eslamabad-e Gharb. Conclusion: third-person singular past agreement is a zero morpheme; /d/ in some past forms belongs to the preceding morpheme (past-forming suffix or verbal clitic), not an alternating 3sg marker.
 
 **Metadata correction note:** Older entries in this register that attribute Fattahi’s progressive-prefix-relict paper to 2022 should be read as 2023; the primary Magiran record confirms 2023.
+
+
+### Fattahi & Jafari (2025) — verbal ending variation
+- Mahdi Fattahi & Tahereh Jafari. “The Effect of Phonological Context on Free Variation: A Case Study of Kalhori Kurdish Verbal Endings.” *Journal of Linguistic Studies: Theory and Practice*, 4(2), Summer 2025, pp. 133–149. DOI: 10.22034/jls.2024.141616.1127.
+- Academia full-text record: https://www.academia.edu/145712742/The_EffeThe_Effect_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings
+- 15 Kalhori speakers from Eslamabad-e Gharb. /-imən/ may truncate to /-im/ except after [i], where deletion would merge 1PL with 1SG. 2SG forms [i], [id], [idən]; after past suffix /i/, [i] is blocked.
+
+### Jafari & Tafakkori Rezaei (2024) — t͡ʃəmɑn modal adverb
+- Tahereh Jafari & Shoja Tafakkori Rezaei. “The Investigation of Grammatical Category and Syntactic Position of ‘t͡ʃəmɑn’, a Modality Marker in Kalhori Kurdish.” *Research in Western Iranian Languages and Dialects*, 12(3), 2024, pp. 43–58. DOI: 10.22126/jlw.2024.9890.1736.
+- https://www.academia.edu/129104433/The_Investigation_of_Grammatical_Category_and_Syntactic_Position_of_t_%CA%83%C9%99m%C9%91n_a_Modality_Marker_in_Kalhori_Kurdish
+- Native-speaker intuition plus descriptive analysis. t͡ʃəmɑn is an epistemic modal adverb; optional, does not take negative prefixes, incompatible with subjunctive, and follows evaluative adverbs.
+
+### Dehghan, Davari & Badakhshan (2026) — possessive constructions
+- Masoud Dehghan, Hossein Davari & Ebrahim Badakhshan. “Possessive construction in the Kurdish language: A cognitive perspective.” *Review of Cognitive Linguistics*, 24(1), 2026, pp. 31–62. DOI: 10.1075/rcl.00181.deh. Published online 2 April 2024.
+- https://www.benjamins.com/catalog/rcl.00181.deh
+- Interviews with Kalhori Kurdish speakers in Iran. Predicative possession: B /hin-e/ and Be /ha/ for [−whole-part, −kinship], [+alienable]; H /dire/ for [+whole-part, +kinship], [±alienable]. Attributive possession includes possessor affixation to possessee. Abstract-level evidence only; full text requires publisher authorization.
