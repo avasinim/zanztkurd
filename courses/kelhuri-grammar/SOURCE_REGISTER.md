@@ -813,3 +813,10 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Descriptive-analytic research using observation, interviews, and fieldwork. Abstract reports that clitic doubling is not preferred; speakers prefer left/right dislocation of the related NP instead. Exact subregion is not stated in the abstract.
 
 **Evidence note:** Both records were inspected at the abstract and bibliographic level; full PDFs require Magiran subscription. No Arabic-script forms or new sentence examples were reconstructed from these abstracts.
+
+
+### Sara Farzin Yasami (2014) — passive in Kalhori Kurdish
+- “Passive in Kalhori Kurdish: A Typological Perspective.” *Namaeh Farhangistan*, 13(2), 2014, pp. 147–166.
+- Magiran: https://www.magiran.com/paper/1322860/passive-in-kalhori-kurdish-a-typological-perspective?lang=en
+- Abstract: identifies basic passive and passive of intransitive verbs; no non-basic passive in the data. In simple verbs, tense/person/passive agreement is normally on the verb. In compound verbs, present simple/progressive agreement is on the verb; past simple/progressive and present-perfect passive morphology is on the verbal element and agreement on the nominal element. Full text subscription required.
+- Do not conflate this typological analysis with Gowhari et al. (2020)'s ja clitic in Ilam Kalhori or assume ja = -ya without direct evidence.
