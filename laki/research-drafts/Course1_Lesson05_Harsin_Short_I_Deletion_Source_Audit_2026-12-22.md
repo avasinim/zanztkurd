@@ -10,8 +10,8 @@ Belelli دەڵێت بزوێنی ناوەندیی کورت /i/ زۆر نائار�
 ## ٢. نموونەکان
 | ژمارە | فۆرمی سەرچاوە | دەنگدراو | دابەشکردن/گڵۆس | locator |
 |---|---|---|---|---|
-| (20) | `xwaš=(i)m=a=yān=a` | `[ˈxwaˑʃmaˌjɑːna]` | `good=BP.1SG=DRCT=BP.3PL=IND` | [1:120] |
-| (21) | `tö hawās=(i)t=a` | `[haˈwɑːsta]` | `2SG attention=BP.2SG=DRCT` | [6:168] |
+| (20) | `xwaš=(i)m=a=yān=a m-āy` | `[ˈxwaˑʃmaˌjɑːna]` (دەنگدراوی زنجیرەی پێش `m-āy`) | `good=BP.1SG=DRCT=BP.3PL=IND IND-come.PRS.3SG` | [1:120] |
+| (21) | `tö hawās=(i)t=a darpeykar-il-a bu` | `[haˈwɑːsta]` (دەنگدراوی بەشی کلیتیک) | `2SG attention=BP.2SG=DRCT door.and.structure-PL-DEF be.PRS.SBJV.3SG` | [6:168] |
 | (22) | `āwird-īm(i)n=a` | `[ɒˑwɘɾˈdiːmna]` | `bring.PST-1PL=COP.PRS.3SG` | [2:24] |
 | (23) | `ma-š(i)k-an-in=ī` | `[maˑʃkaˈnɘniː]` | `IND-break.PRS-CAUS.PRS-3PL=BP.3SG` | [2:76] |
 
@@ -36,3 +36,10 @@ Belelli دەڵێت بزوێنی ناوەندیی کورت /i/ زۆر نائار�
 **سەرچاوەی داتا:** Belelli (2021), *The Laki variety of Harsin: Corpus and sound files*, DOI: 10.48564/unibafd-53x0k-zxv69.
 
 **کۆتایی:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٦. وردکردنەوەی گڵۆسی تەواوی نموونەکانی (20) و (21) — 2026-12-22
+
+- نموونەی (20) لە چاپکراوی p.68 دوای زنجیرەی کلیتیکەکان `m-āy` و گڵۆسی `IND-come.PRS.3SG` هەیە؛ ئەم کردارە لە خشتەی پشکنینی پێشوودا نەنووسرابوو. لە ڕەشنووسی فێرخوازدا زیاد کرا.
+- نموونەی (21) فۆرمی تەواوی `tö hawās=(i)t=a darpeykar-il-a bu` ـە؛ `[haˈwɑːsta]` تەنیا بەشی دەنگدراوی کلیتیکەکەیە. گڵۆسی `door.and.structure-PL-DEF be.PRS.SBJV.3SG` و وەسفی سنووری دەنگدراو ڕوون کرانەوە.
+- ئەم چاکسازییانە لە پشکنینی دەقی چاپکراوی PDF (Belelli 2021:68، examples 20–21) پشتگیری کراون؛ هیچ گوێگرتن لە WAV یان پشکنینی وێنەی لاپەڕە لەم هەنگاوەدا نەکراوە.
