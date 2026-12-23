@@ -224,3 +224,11 @@
 - وانەی ٣٩: `Course2_Lesson39_Harsini_Definite_Suffix_vs_Clitic_A_Learner_Draft_2026-12-22.md`؛ نموونەی (33) لە `kalā` بۆ `kalá` چاک کرا. SHAی پەڕگەی وانە: `bb267e03229bd46da082e36b1507f91339c9790d`. ڕاپۆرتی پشکنین: `Course2_Lesson39_Definite_Suffix_Clitic_A_Source_Audit_2026-12-22.md`؛ SHAی پەڕگەی ڕاپۆرت: `bbc55fa404a35c53fd7d140e2064385880a1cd9e`.
 - وانەی ٤٠: `Course2_Lesson40_Harsini_Indefinite_Suffixes_E_I_IK_Learner_Draft_2026-12-22.md`؛ پشکنینی دووبارەی ڕەشنووس و وەڵامەکان ئەنجام درا و چاکسازیی فۆرمی نوێ نەدۆزرایەوە. SHAی پەڕگەی وانە: `958057c032b813df54ff4088bbb4aa48dd3e0667`. ڕاپۆرتی پشکنین: `Course2_Lesson40_Indefinite_Suffixes_E_I_IK_Source_Audit_2026-12-22.md`؛ SHAی پەڕگەی ڕاپۆرت: `c53d43c6514ab1894e6ed496945c9041e99ecc95`.
 - چێک‌لیستی کۆتایی و تۆماری readiness نوێکرانەوە. ئەم کارە پشکنینی دەقی سەرچاوەیە و بە مانای پشکنینی وێنە/دەنگ، پشتڕاستکردنەوەی قسەکەر، پەسەندی فێرکاری یان بڵاوکردنەوە نییە.
+
+
+## پشکنینی جیاوازیی لقە و main — 2026-12-22
+
+- بەراوردی GitHub نیشانی دا لقەی کاری `work/laki-course-completion-2026-12-21` بەرامبەر `main` دۆخی `diverged`ی هەیە: لقەی کاری 559 commit لە پێشە و 2 commit لە دواوەی `main`ە.
+- دوو commit ـی نوێی `main` ئەمانەن: `e1579e6e3d4df0de779955545a959dbb0dafbb0d` (زیادکردنی auditی Harsini stress) و `d544c4ba12b34ec846296e077f353e089b264536` (لابردنی هەمان audit لە default branch و ڕاگواستنەوەی بۆ work branch). ئەم زنجیرەیە دەردەخات کە فایلەکە بە هەڵە چووبووە default branch و دواتر لابراوە.
+- دۆخی statusی commitی سەرەکیی لقەی کار `d284fb53ee6dcdf7fac57c9d16e5c0d495f7502a` هیچ status checkێکی تۆمارکراوی پیشان نادات؛ ئەمە بەڵگەی سەرکەوتنی CI نییە.
+- بۆ پاراستنی سنووری پڕۆژە، هیچ merge، rebase، force-push یان گۆڕانکاریی `main` ئەنجام نەدرا. پێویستە پێش هەر بڵاوکردنەوەیەک جیاوازیی دوو commitەکە بە هۆشیاری چارەسەر بکرێت.
