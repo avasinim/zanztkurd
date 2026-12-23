@@ -830,3 +830,11 @@
 - Audio gate = PENDING؛ printed-page image check = PENDING؛ Harsin speaker/teacher validation و Sorani proofreading = PENDING. CI پشتڕاست نەکراوە؛ main و live deployment نەگۆڕدراون؛ `HOLD`.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+## ٧٦. وانەی ٦ — ڕوونیی سنووری بابەت و ڕاهێنانی شیکاری — 2026-12-23
+
+- ناونیشانی learner draft نوێکرایەوە بۆ «گۆڕانە دەنگییە مەرجدارەکان و یەکگرتنی بزوێن لە هەرسین»؛ چونکە §2.5.1 لە Belelli (2021) تەنیا vowel coalescence نییە و گۆڕانی بزوێن، کۆنسۆنانت و نیمەبزوێن لەخۆدەگرێت.
+- دوو ڕاهێنانی شیکاری زیاد کران: جیاکردنەوەی فۆرمی چاپکراو (2) لە فۆرمی بازسازی‌کراوی ئەستێرەدار (8)، و هۆکاری نەگونجانی کورتکردنەوەی هەموو (1)–(13) بۆ یەک یاسا.
+- learner draft commit `77d4f2711a608f83757301ad9a6645746c12058d`; fetch-back SHA `63b1758c00eb74a8bf1b34fd562c536835c42380`. Audit §8 commit `9dc58bad66c409302535e4b7eddc27ace4990771`; fetch-back SHA `f99ebc07d86d3547964e655600f5968fc4281d00`.
+- هێشتا پشکنینی وێنەی pp.63–66، WAV، قسەکەری هەرسین، Sorani proofreading و QAی وێب ماون؛ CI پشتڕاست نەکراوە؛ main و live deployment نەگۆڕدراون؛ `HOLD`.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
