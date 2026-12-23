@@ -172,16 +172,16 @@
 #### نموونەکانی پێش‌تەواو (372)–(373)، لاپەڕەکانی ١٨٦–١٨٧
 
 **نموونەی (372)**
-- **فۆرمی سەرچاوە:** `gwisn(a)=e bü, howl bü`
+- **فۆرمی سەرچاوە:** `gwisn(a)=e bü, howl bü, xwird=ü mird=ü`
 - **دابەشکردنی مۆرفۆلۆژی:** `gwisn(a)=e / bü / howl / bü`.
-- **گڵۆس:** `hungry=BP.3SG become.PST.COP.PST.3SG / scared become.PST.COP.PST.3SG`.
-- **وەرگێڕانی سەرچاوە:** ‘she had become hungry, she had become scared’ [laki_conv_1, 31:19–31:23].
+- **گڵۆس:** `hungry=BP.3SG become.PST.COP.PST.3SG / scared become.PST.COP.PST.3SG / eat.PST=COP.PST.3SG / die.PST=COP.PST.3SG`.
+- **وەرگێڕانی سەرچاوە:** ‘she had become hungry, she had become scared, she had eaten (it and) she had died’ [laki_conv_1, 31:19–31:21].
 - **تێبینی:** کۆپولای ڕابردوو لەگەڵ بنەی ڕابردووی bīn پێکهاتەی Pluperfect دروست دەکات.
 
 **نموونەی (373)**
 - **فۆرمی سەرچاوە:** `īma bāx ī čī ni-ma-gir-īmin magar kas-ī ki har=a šar bü ...`
-- **دابەشکردنی مۆرفۆلۆژی:** `īma / bāx ī čī / ni-ma-gir-īmin / magar / kas-ī / ki / har=a šar bü`.
-- **گڵۆس:** `1PL garden PROX thing NEG-IND-take.PRS-1PL unless person-INDF1 COMPL just=DRCT city be.PST.COP.PST.3SG`.
+- **دابەشکردنی مۆرفۆلۆژی:** `īma / bāx ī čī / ni-ma-gir-īmin / magar / kas-ī / ki / har=a šar bü / masan ābādī jā n-(y)āšt=ü`.
+- **گڵۆس:** `1PL garden PROX thing NEG-IND-take.PRS-1PL unless person-INDF1 COMPL just=DRCT city be.PST.COP.PST.3SG for.instance village place NEG-have.PST=COP.PST.3SG`.
 - **وەرگێڕانی سەرچاوە:** ‘We don’t rent [lit. take] gardens and such things, unless someone who is just from the city, for instance, would not have a place (in) the village’ [Laki_conv_1, 4:02–4:09].
 - **تێبینی:** Pluperfect دەتوانێت لە ڕستەی مەرجیدا بە واتای مەیلی ئاماژەیی بەکاربهێنرێت؛ ئەمە نابێت بە یاسایەکی گشتی بۆ هەموو ڕستە مەرجییەکان گشتێندرێت.
 
