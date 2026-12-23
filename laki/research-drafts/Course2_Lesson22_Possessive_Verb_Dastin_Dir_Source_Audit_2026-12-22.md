@@ -3,7 +3,7 @@
 **بەروار:** 2026-12-22  
 **لق:** `work/laki-course-completion-2026-12-21`  
 **دەقی وانە:** `laki/learner-drafts/Course2_Lesson22_Harsini_Possessive_Verb_Dastin_Dir_Learner_Draft_2026-12-21.md`  
-**SHAی دەقی وانە:** `1c0903ffef69d62b5d32e6f3fc3325f1eaec7410`
+**SHAی دەقی وانە:** `e93c18282e8ecccc60a32c9b5d677fa0ade7cf05`
 
 ## ١. سەرچاوە و مەودا
 Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*:
