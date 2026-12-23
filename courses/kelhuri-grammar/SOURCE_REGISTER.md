@@ -839,3 +839,11 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Authors use descriptive/library research; data include Kurdish poetry books and recordings of native-speaker speech, matched and analyzed.
 - Abstract reports both endocentric/compositional and exocentric/idiomatic compound verbs, and both head-final and head-initial structures. It also notes historical expansion of compound verbs.
 - Evidence scope: abstract/metadata checked; exact lexical examples and full article not transcribed. Do not invent examples or generalize the structural patterns beyond the study's corpus. Obtain/inspect full text and native-speaker review before student-facing examples.
+
+
+### Masoud Dehghan & Kourosh Saberi (2024) — motion events in Kalhori verbs
+- “A typological study of motion event in Kurdish verbs.” *Onomázein*, 65 (September 2024), pp. 152–170. DOI: https://doi.org/10.7764/onomazein.65.08
+- Publisher page: https://onomazein.letras.uc.cl/index.php/onom/article/view/86664
+- Open-access license shown on publisher page: CC BY 4.0.
+- Qualitative study using 200 Kalhori motion verbs collected through unstructured interviews. Abstract reports nine conflation patterns; motion+manner and motion+path are most frequent, followed by the three-component motion+path+manner pattern. The authors characterize Kalhori as using both path-based and manner-based motion verbs and as bipartite in this typology.
+- Evidence scope: publisher abstract and metadata checked. Publisher PDF link was not accessible during this inspection. No lexical examples were transcribed. This is semantic/typological evidence, not verb inflection or stem morphology. Verify full text and native-speaker forms before adding examples.
