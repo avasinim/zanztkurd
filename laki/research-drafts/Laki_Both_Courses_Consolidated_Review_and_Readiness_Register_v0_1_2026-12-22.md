@@ -2250,3 +2250,24 @@ GitHub Actions run `51293943815` بۆ head commit `90732e14e13a839f0724774aac406
 **سنووری بەڵگە:** پشکنینی searchable text کراوە؛ وێنەی لاپەڕەی چاپکراو و پەسەندی قسەکەری هەرسین هێشتا pending ـن.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 171. پشکنینی gloss ـی descriptive compoundsی ماوە — 2026-12-23
+
+- لە `dā kaɫiŋ) و `bowa kaɫiŋ)دا واتای وشەبەوشەی «دایکی گەورە/باوکی گەورە» لەگەڵ gloss ـی مەبەستی «داپیر/باپیر» جیاکرانەوە.
+- `kalāsyāw): پێکهاتەی «کۆن/کاول + ئاسیاو» و gloss ـی “old mill” پارێزرا؛ وەرگێڕانی «ئاسیاوی کۆن» بە گونجاو دانرا.
+- `bīvažin) = “widow” → «بێوەژن»؛ `pīramard) = “old man” → «پیاوی پیر»؛ هەردوو وەرگێڕان گونجاون.
+- `kamdas) = “poor” → «هەژار»؛ واتای مەبەستە، نەک وەرگێڕانی وشەبەوشەی «دەستی کەم».
+- `badbaxt) = “poor, miserable”؛ gloss ـی کوردی بۆ «هەژار، بەدبەخت» فراوان کرا تا هەردوو واتا بپارێزرێت.
+- هیچ فۆرم، ڕیزبەندیی توخم، segmentation یان gloss ـی ئینگلیزیی سەرچاوە نەگۆڕدرا.
+
+**پەڕگەی learner:** `Course2_Supplementary_Candidate_Reduplication_and_Compounding_Harsini_Learner_Draft_2026-12-22.md`
+- SHA: `982c871a90fd585fc111da2969a3e737b5c0c310`
+- کۆمیت: `4e9a78bcf27a1e32121d34fa8f7ecda7c7ea6561`
+
+**ڕاپۆرتی QA:** `Course2_Reduplication_and_Compounding_Draft_QA_Audit_v0_1_2026-12-23.md`
+- بەشی 44 زیاد کرا؛ SHA: `aef7d7c4151d88685a1ee5cb8b3a7c6428f5c80d`
+
+**سنووری بەڵگە:** پشت بە searchable source textی Belelli (2021), §4.3.2, p.225 دەبەستێت؛ پشکنینی وێنەی چاپکراو و پەسەندی قسەکەری هەرسین هێشتا pending ـن.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
