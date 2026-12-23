@@ -812,3 +812,16 @@ Laki_Pilot_A_B_C_Field_Session_Operations_and_QA_Checklist_v0_1_2026-12-22.md
 - بڕیاری پاراستن: هیچ rebase، merge، push بۆ `main`، چالاککردنی کاتەلۆگ، یان deployment ئەنجام نەدرا. پێش هەر mergeێک پێویستە دوو کۆمیتی نوێی `main` بە شێوەیەکی کۆنترۆڵکراو لەگەڵ لقەی کار هاوتا بکرێن و CI لەسەر HEADی تازە جێبەجێ بکرێت.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 51. پشکنینی سەرچاوەییی ڕێڕەوی ماڵپەڕ و پەیوەندیی ناوخۆیی — 2026-12-23
+
+- پەڕگەکانی `learning.html`، `lessons/catalog.html`، `laki.html`، `laki-course-1.html`، `laki-course-2.html`، `lessons/index.json` و `sitemap.xml` لە HEADی لقەی کار وەرگیران و پشکنین کران.
+- JSONی `lessons/index.json` بە سەرکەوتوویی parse کرا؛ هیچ تۆمارێکی Laki/LKI لە فهرستی وانە زیندووەکەدا نییە.
+- دەرگای Laki لە پەڕەی فێربون و کاتەلۆگی وانەکان هەیە؛ canonical URL و ناونیشانی هەردوو پەڕەی کۆرس و پەڕەی سەرەکیی Laki هاوتان.
+- هەموو پەیوەندی و سەرچاوە ناوخۆییە دیاریکراوەکانی سێ پەڕەی Laki بەپێی درەختی Git دۆزرایەوە؛ هیچ broken local href/src لەو پشکنینەدا نەدۆزرایەوە.
+- `sitemap.xml` هەرسێ URLی گشتیی ڕێڕەوی Laki لەخۆ دەگرێت.
+- ئەم پشکنینە هاوتاییی ناوەڕۆکی فایلەکان و درەختی Gitە؛ جێبەجێکردنی `scripts/validate_laki_pathway.py` لە ژینگەی Python و browser runtime، visual accessibility، JavaScript runtime، و CI جێبەجێ نەکراون. بۆیە ئەنجامی ئەوان بانگەشە ناکرێت.
+- SHAی فایلە پشکنینکراوەکان: `learning.html` `7cf7ce046e400b5222a5ca91c4b45be480e788fe`؛ `lessons/catalog.html` `6bc97d847701b89f31a1a81a2803b83f873f4ac5`؛ `laki.html` `0f5f5d593c777fa5d47055d43e2e56201986c5fc`؛ `laki-course-1.html` `2879f2a6f764086a53a0f6ad78cf3c4907c338e6`؛ `laki-course-2.html` `b8bbc234d30d4a41453a937f86ed6f1382e13a65`؛ `lessons/index.json` `31fbda7326cc32b66b021430cb92ea00e75ae9ec`؛ `sitemap.xml` `4d503dffebde9e108890f87733f8249d5c5d3f1d`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
