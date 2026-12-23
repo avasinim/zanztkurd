@@ -954,3 +954,15 @@ Laki_Pilot_A_B_C_Field_Session_Operations_and_QA_Checklist_v0_1_2026-12-22.md
 - هیچ فایلێکی پڕۆژەیی نەگۆڕدرا؛ تەنیا ئەم ئەنجامە لە تۆماری پشکنین زیاد کرا. `main`، live index و deployment دەستکاری نەکران.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 63. دروستکردنی schema و template ـی جیاواز بۆ publication manifest — 2026-12-22
+
+- Schemaی JSON Schema 2020-12 زیاد کرا: `laki/schemas/publication-manifest.schema.json`، commit `69536ed31c2d34c81214374ed8695d7df70035eb`، fetch-back SHA `f9cada97d33037c26af43ad42e6fa25cccdbefd3`.
+- Template ـی جیاواز و بە دۆخی draft زیاد کرا: `laki/publication-manifest.draft-template.json`، commit `035d3849627a29dc5b1933cbbbce7655caf03774`، fetch-back SHA `90a5eb33e0d1c57b0f989656060b92b37d0c103a`.
+- Schema دوو course IDی دیاریکراو دەوێت، lesson number و title/status پشکنین دەکات، `lessonCount` دەتوانێت null بێت تا ژمارەسازی پشتڕاست بکرێتەوە، و `pagePath` بۆ وانەکان string یان null ـە. هەروەها progression status بە ئاستەکانی دیاریکراو سنووردار دەکات.
+- Template بە مەبەست هەردوو `lessonCount=null` و `lessons=[]` ـی هەیە؛ هیچ وانەیەکی ناپشتڕاستکراو ناونراوە. تێبینیی Course 1 لەسەر نەگەڕاندنەوەی دەقی مێژوویی و تێبینیی Course 2 لەسەر ناکۆکیی ژمارەسازی و لقە زیادەکەی 671–695 پارێزراون.
+- هەردوو فایل بە fetch-back و JSON.parse پشتڕاست کرانەوە. ئەمە تەنیا دروستی JSON و گەڕاندنەوەی فایل دەسەلمێنێت؛ پشکنینی واقعی بە JSON Schema validator، یان یەکخستن لە CI هێشتا ئەنجام نەدراوە.
+- هیچ گۆڕانکارییەک لە `lessons/index.json`، `main` یان deployment نەکرا؛ ئەم manifest ـە تەنیا بنەمای کار و ڕەشنووسە و بڕیاری بڵاوکردنەوە نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
