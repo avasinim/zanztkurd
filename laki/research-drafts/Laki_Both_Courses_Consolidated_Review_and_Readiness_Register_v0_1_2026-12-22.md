@@ -928,3 +928,16 @@ Laki_Pilot_A_B_C_Field_Session_Operations_and_QA_Checklist_v0_1_2026-12-22.md
 - هیچ merge، cherry-pick، گۆڕانکاریی main، index، catalog، داتای بەرهەمهێنان یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 61. پشکنینی هێڵ‌بەهێڵی Laki pathway validator و تۆماری curriculum — 2026-12-22
+
+- Validatorی `main` (`af9155b937e4703e2de2d231a0ca6286dfcd2c8a`, 157 هێڵ) بەرامبەر validatorی PR #144 (`4dc7830a5656efe35ffbbc2e32f371dab3b073d4`, 143 هێڵ) پشکنرا. وەشانی `main` پەڕەی پێشبینی Course 1 و Course 2، ناونیشانی فەرمی، canonical URL، metadataی RTL، ئاشکراکردنی نەبوونی وانەی تەواوی فێرخواز، جیاوازیی outlineی 24 بابەت لە ژمارەی فەرمی، sitemap و JSONی index دەپشکنێت.
+- وەشانی PR بە پێچەوانەوە `curriculum-status.json` و دۆخی draftی دوو کۆرس دەپشکنێت، بەڵام ئەو پشکنینانەی پەڕەی پێشبینیی دوو کۆرس و canonical title/URL لە validatorی `main` هەن، لە وەشانی PRدا نییە. کەواتە وەشانی PR جێگرەوەی validatorی `main` نییە؛ گەڕانەوە بۆ وەشانی کۆن مەترسیی کەمکردنەوەی coverageی CI هەیە.
+- `curriculum-status.json` schemaVersion=1 و status=`draft-content-register` هەیە. publicationPolicy بە ڕوونی زیادکردنی وانە بۆ `lessons/index.json` تا پێداچوونەوەی تەواوی دەق، سەرچاوە، پەڕەی فێرخواز و progression metadata ڕادەگرێت.
+- تۆماری Course 1 lessonCount=null و status=`original-lesson-text-recovery-required` ـە؛ خۆی دەڵێت 25 بابەتی ئامادەکاریی پێشوو دەقی فێرخواز بە وشەبەوشە نییە و ڕەشنووسی Sorani وانەی تەواوی Laki نییە.
+- Course 2 lessonCount=null و status=`proposed-syllabus-and-research-strands; canonical-sequence-unresolved` ـە. تۆماری 24 بابەت پێشنیارە، ژمارەسازیی 35–40 ناکۆکیی هەیە، و 671–695 بە ڕوونی تەنها لقێکی توێژینەوە/فێرکاریی زیادەی وشەسازییە، نە ژمارەی وانەی ماڵپەڕ.
+- پێشنیاری فنی: validatorی `main` وەک بنەمای پشکنینی پەڕە و ڕێڕەو بمێنێتەوە؛ پشکنینی manifestی PR بە شێوەی moduleی زیادە و بە diffی بچووک زیاد بکرێت، نە بە جێگرتنەوەی validator. پێش زیادکردنی ئەو module ـە، schemaی JSON و ژمارەی بابەتەکان بە تاقیکردنەوەی سەربەخۆ پشتڕاست بکرێنەوە.
+- هیچ کۆدێک گۆڕدراو نییە؛ هیچ merge، cherry-pick، گۆڕانکاریی `main`، index یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
