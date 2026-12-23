@@ -1688,4 +1688,12 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 - Gloss ـی پێنج وشەی خزمایەتی ڕوونتر کرا و English gloss ـی سەرچاوە لە کەوانەدا پارێزرا بۆ کەمکردنەوەی ناڕوونیی وەرگێڕان.
 - دۆخی پشکنین: دەقی دیجیتاڵی §4.3.2 خوێندراوەتەوە و نموونەکان بە learner draft و QA audit زیاد کراون؛ وێنەی چاپکراو، audio-text alignment و پەسەندی قسەکەر/مامۆستا هێشتا ماون.
 
+## 133. Lexical gloss corrections in dependent compounds — 2026-12-23
+
+- `ziɫa` → gallbladder (کیسەی زەردە)؛ glossی کۆن کە ناڕوون و دووبارەبوو ڕاستکرایەوە.
+- `fātakar` لەسەر glossی سەرچاوە «person who celebrates a funeral» ڕێکخرایەوە؛ پێناسەی فاتیحەخوێندن لابرا چونکە لە سەرچاوەدا نییە.
+- `(māɫ)hāɫunīšāndara` وەک ladybird پارێزرا و ناوی کوردیی پشتڕاست‌نەکراو دانەنرا.
+- `ʕazā` وەک mourning/funeral observance ڕوونکرایەوە.
+- QAی دەقی دیجیتاڵی بەردەوامە؛ پەسەندی speaker/community و وێنەی چاپکراو هێشتا پێویستن.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
