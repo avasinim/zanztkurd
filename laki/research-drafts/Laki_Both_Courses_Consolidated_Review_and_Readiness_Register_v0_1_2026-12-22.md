@@ -1756,3 +1756,11 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 **دۆخ:** پشکنینی دەقی چاپکراو بۆ هەموو پۆلەکە کرا؛ پشکنینی وێنەی لاپەڕە، هاوتەریبکردنی دەنگ و دەق، و پەسەندی قسەکەری هەرسین/مامۆستا هێشتا پێویستن.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 139. Kinship and funeral-role gloss precision — 2026-12-23
+
+- پشکنینی gloss لەگەڵ دەقی سەرچاوەدا وردتر کرا: `hāɫu` = maternal uncle («خاڵی دایک»)، `mamu` = paternal uncle («مام»). بۆیە gloss ـی `hāɫužin` و `hāɫuzā` لە learner draftدا ڕاستکرایەوە.
+- `sāhib ʕazā` = relative of the deceased in charge of organizing the funeral؛ دەربڕینی پێشووی «خزمێکی مردوو» واتای نادروستی هەبوو و بۆ «خزمێکی کەسێکی مردوو کە ڕێکخستنی پرسەکە دەگرێتە ئەستۆ» چاککرا.
+- ئەم چاکسازییانە لە learner draft، QA و registerدا هاوتا کران. Source: Belelli (2021), §4.3.2, pp.222–225؛ extractی searchable، `turn145415search0`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
