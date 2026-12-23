@@ -2,7 +2,7 @@
 
 **لق:** work/laki-course-completion-2026-12-21
 **پەڕگەی وانە:** `laki/learner-drafts/Course2_Lesson39_Harsini_Definite_Suffix_vs_Clitic_A_Learner_Draft_2026-12-22.md`
-**SHAی وانەی پشکنینکراو:** `bb267e03229bd46da082e36b1507f91339c9790d1`
+**SHAی وانەی پشکنینکراو:** `7d7700bbed2234ec5de27f5c492b8576e093aa4c1`
 **سەرچاوە:** Belelli (2021), §3.1.3.1، چاپکراو pp.74–76، نموونەکانی (30)–(42)، بە تایبەتی (30)–(38).
 
 ## ١. کورتەی ئەنجام
