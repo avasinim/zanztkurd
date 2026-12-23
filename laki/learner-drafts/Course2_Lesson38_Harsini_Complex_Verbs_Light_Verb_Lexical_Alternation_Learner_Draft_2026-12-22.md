@@ -107,6 +107,6 @@ Belelli پێکهاتەی پاسێڤی کردارە سادەکان بە جیاو�
 - تاقیکردنەوە: ١) أ. ٢) أ. ٣) ب. ٤) ب. ٥) ب.
 
 ### سەرچاوەکان
-Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.13.2.1، لاپەڕەی چاپکراوی ١٥٣ (کردارە ئاڵۆزەکان بە بەشی ناوەڕۆکیی ناوی و کردارە سووکەکان)؛ §3.13.6.2، لاپەڕەی چاپکراوی ١٦٦، نموونەی (٣٣١) (Present Subjunctive و هەڵبژاردەییبوونی پێشگری `bi-` لە کردارە ئاڵۆزەکان). §3.13.1.3–3.13.1.4 بۆ ئەم خشتەی کردارە سووکەکان سەرچاوەی ڕاستەوخۆ نین. DOI: https://doi.org/10.20378/irb-51703.
+Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.13.2.1، لاپەڕەی چاپکراوی ١٥٣ (کردارە ئاڵۆزەکان بە بەشی ناوەڕۆکیی ناوی و کردارە سووکەکان)؛ §3.13.6.2، لاپەڕەی چاپکراوی ١٦٥، نموونەی (٣٣١) (Present Subjunctive و هەڵبژاردەییبوونی پێشگری `bi-` لە کردارە ئاڵۆزەکان). §3.13.1.3–3.13.1.4 بۆ ئەم خشتەی کردارە سووکەکان سەرچاوەی ڕاستەوخۆ نین. DOI: https://doi.org/10.20378/irb-51703.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
