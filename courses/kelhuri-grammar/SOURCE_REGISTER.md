@@ -831,3 +831,11 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - “The Effect of Phonological Context on Free Variation: A Case Study of Kalhori Kurdish Verbal Endings.” *Journal of Linguistic Studies: Theory and Practice*, 4(2), Summer 2025, pp. 133–149. DOI: https://doi.org/10.22034/JLS.2024.141616.1127
 - Full text: https://www.academia.edu/145712742/The_EffeThe_Effect_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings
 - Interviews with 15 Kalhori speakers born and raised in Eslamabad-e Gharb. Studies full/truncated 2SG and 1PL endings; truncation is blocked in particular phonological contexts to avoid person/number ambiguity. Preserve IPA forms; do not convert to Arabic script without native validation.
+
+
+### Tahereh Afshar & Soroush Zarei (2017) — compound verbs in Kalhori
+- “Investigating Compound Verbs in Kurdish (Kalhori Dialect) Relying on Contemporary Literary Works.” *مطالعات زبان و گویش‌های غرب ایران* / *Studies in Western Iranian Languages and Dialects*, 3(15), 2017, pp. 41–54. DOI: https://doi.org/10.22126/jlw.2017.1193
+- Record and abstract: https://www.virascience.com/en/paper/بررسی-افعال-مرکّب-در-گویش-کلهری-زبان-کردی-با-تکیه-بر-آثار-ادبی-معاصر/
+- Authors use descriptive/library research; data include Kurdish poetry books and recordings of native-speaker speech, matched and analyzed.
+- Abstract reports both endocentric/compositional and exocentric/idiomatic compound verbs, and both head-final and head-initial structures. It also notes historical expansion of compound verbs.
+- Evidence scope: abstract/metadata checked; exact lexical examples and full article not transcribed. Do not invent examples or generalize the structural patterns beyond the study's corpus. Obtain/inspect full text and native-speaker review before student-facing examples.
