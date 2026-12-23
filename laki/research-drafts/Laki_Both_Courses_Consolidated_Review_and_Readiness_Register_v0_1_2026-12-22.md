@@ -2206,3 +2206,23 @@ GitHub Actions run `51293943815` بۆ head commit `90732e14e13a839f0724774aac406
 - بەشی 41 بۆ زاراوە و دووبارەبوونەوەی پرسیارەکان زیاد کرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 169. پشکنینی gloss ـی descriptive compounds — 2026-12-23
+
+- `dasabirā): هەردوو واتای “half-brother, best friend” لە وەرگێڕانی کوردیدا پارێزراون.
+- `māŋašöw): «شەوی مانگدار» هاوتایەکی گونجاوە بۆ “moonlight night”.
+- `kaɫašer): «کەڵەشێر» و واتای وشەبەوشەی «سەری شێر» پارێزراون؛ جیاوازیی `kala) لە segmentation و `kaɫa-) لە فۆرمی کۆکراوە بەبێ پشکنینی وێنەی چاپ normalize ناکرێت.
+- `pīražin): «ژنە پیر/پیرەژن» لەگەڵ “old woman, old lady” دەگونجێت.
+- لە وەڵامنامەی learnerدا ڕوونکردنەوەی `-a-) دوو جار نووسرابوو؛ دووبارەنووسینەکە سڕایەوە، ناوەڕۆکی زانستی نەگۆڕدرا.
+
+پەڕگەی learner:
+- `Course2_Supplementary_Candidate_Reduplication_and_Compounding_Harsini_Learner_Draft_2026-12-22.md`
+- SHAی کۆتایی: `25879afc932906c4fd8d320751a1a4760ac62b90`
+- کۆمیت: `a5c15bd64a9ffc2861c0bc9583e510b6e5b3d651`
+
+ڕاپۆرتی QA:
+- `Course2_Reduplication_and_Compounding_Draft_QA_Audit_v0_1_2026-12-23.md`
+- بەشی 42 زیاد کرا؛ پشکنینی وێنەی لاپەڕەی چاپکراو و پەسەندی قسەکەر هێشتا pending ـە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
