@@ -248,17 +248,20 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 - `ʕazā` لە نموونەی `sāhib ʕazā`دا بە «سوگواری/مەراسیمی مردن» ڕوونکرایەوە.
 - سەرچاوە: Belelli (2021), §4.3.2, pp.223–225، بە تایبەتی lines 853–858 لە دەقی دیجیتاڵی.
 
-## 32. چاککردنەوەی سنووری بەڵگەی dependent و descriptive — 2026-12-23
+## 32. پێداچوونەوەی dependent و descriptive determinative compounds — 2026-12-23
 
-**هۆکاری پێداچوونەوە:** بەراوردی ڕاستەوخۆی دەقی §4.3.2 لە extractی PDFی کتێبەکەدا پیشانی دا کە هەندێک نموونەی زیادکراوی پێشوو لە learner draftدا لە لیستی dependent ـی §4.3.2دا نییە. بۆیە پۆلێنکردنیان وەک بەڵگەی ئەو پۆلە ڕاست نییە و چاک کرا.
+**ڕاستکردنەوە:** بەراوردی ڕاستەوخۆی §4.3.2ی Belelli (2021)، pp.222–225، لە extractی PDFدا پیشانی دا کە هەندێک نموونە لە پشکنینی پێشوودا بە هەڵە لە dependent لابراون. پێناسەی dependent لە دەقی سەرچاوەدا هەیە: پەیوەندیی case، زۆرجار genitive، لەنێوان سەری واتایی و دیاریکەر؛ دیاریکەر دەتوانێت پێش یان دوای سەر بێت و پەیوەستکەری دەنگی `-a-`/`-ā-` بە دەگمەن بەکاربهێنرێت.
 
-- لە §4.3.2دا dependent و descriptive تەنیا وەک دوو لاوەکیی determinative compounds ناودەبرێن. لە دەقی سەرچاوەی بەردەستدا پێناسەیەکی گشتیی جیاواز بۆ dependent نەدراوە؛ پێناسەی qualifier/head و جێگۆڕکێی پێش/دوای head بە ڕوونی بۆ **descriptive compounds** هاتووە. بۆیە ئەو پێناسەیە لە dependent جیا کراوەتەوە.
-- نموونەکانی dependentی پشتڕاستکراو لە §4.3.2: پێکهاتە خزمایەتییەکان `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, `kwiřarzā`؛ فۆرمی خوازراوی `nöwzā(d)`؛ هەروەها پێکهاتەکانی agent noun `qwitqwitkara`, `(māɫ)hāɫunīšāndara`, `dasgīrānī`, `nāmzadī`.
-- `sā māɫ` و `sāhib ʕazā` لە فەرهەنگی کتێبدا وەک lexical entries هاتوون؛ بەڵام لە §4.3.2دا وەک نموونەی dependent compounds نیشان نەدراون. لە learner draftدا لە لیستی dependent لابران و تەنیا لە تێبینیی سنووری بەڵگەدا ئاماژەیان پێکرا.
-- `šübirā`, `birāžin`, `bowažin`, `hāɫužin`, `mamužin`, `kwiř pādišā`, `kaf köwš`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `pišt čam`, `žīr baqaɫ`, `sarčupī`, `sarā`, `tafrīgā(h)`, `mirdašurxāna`, `šīrxwar`, `fātakar`, `xanabanān`, `ziɫatirik` لە لیستی نموونەکانی dependent لابران؛ بۆ بەکارهێنانیان پێویستە locatorی فەرهەنگ/چیرۆک و پۆلێنکردنی سەربەخۆ هەبێت.
-- پرسیاری 10ی quiz گۆڕدرا بۆ ناسینەوەی `-r` وەک مۆرفیمی لاری کۆن؛ پرسیاری 11 گۆڕدرا بۆ نموونەی ڕاستەوخۆی `hāɫuzā`. پرسیاری پێشوو لەسەر qualifier/head بە dependent هەڵە بوو، چونکە ئەو پێناسەیە لە سەرچاوەدا بۆ descriptive ـە.
-- دۆخی پشکنین: پۆلێنی learner draft چاک کرا و QAی سەرچاوەیی نوێ کراوەتەوە. پشکنینی وێنەی چاپکراو، audio-text alignment و پەسەندی قسەکەری هەرسین/مامۆستا هێشتا ماون.
-- سەرچاوە: Belelli (2021), §4.3.2, pp.222–225؛ extractی PDFی کتێب، result `turn402657search24`.
+- dependent examples include the kinship qualifier+head group `šübirā`, `birāžin`, `bowažin`, `hāɫužin`, `mamužin`; `gā(h)`/`xāna` heads `tafrīgā(h)`, `mirdašurxāna`; and the qualified+qualifier group `kwiř pādišā`, `kaf köwš`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `pišt čam`, `žīr baqaɫ`, `sarčupī`, `sarā`.
+- The same dependent section explicitly includes owner-head forms `sā māɫ` and `sāhib ʕazā` (p.223); they are not merely dictionary entries.
+- Further dependent groups: `šīrxwar`, `fātakar`, `xanabanān`, `ziɫatirik`; kinship `zā-` forms `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, `kwiřarzā`, `nöwzā(d)`; and `qwitqwitkara`, `(māɫ)hāɫunīšāndara`, `dasgīrānī`, `nāmzadī`.
+- Descriptive compounds have a separate definition and examples in the following subsection (p.225): `dasabirā`, `māŋašöw`, `kaɫašer`, `dā kaɫiŋ`, `bowa kaɫiŋ`, `zuwān gwij(i)ra`, `kalāsyāw`, `bīvažin`, `pīramard`, `pīražin`, `kamdas`, `xwiš(h)āɫ`, `badbaxt`, `řīčarmī`, `lampiř`.
+- Kinship gloss QA: `hāɫuzā`, `āmuzā`, `mīmzā` = cousin; `birārzā` = nephew/niece; `ditarzā`, `kwiřarzā` = grandchild. Footnote 141 says `mamu` is the usual Harsini word for paternal uncle, while `āmu` is retained in the cited `āmuzā` form.
+- Learner draft section 3.2.1 was rewritten to restore the complete dependent inventory. Quiz Q12–13 test owner-head `sā` and the `gā(h)/xāna` subgroup. Section 36 records the complete correction.
+
+**ماوەکان:** printed page image comparison, audio-text alignment and validation by Harsini speakers/teachers remain pending. The examples describe Harsini of Harsin and must not be generalized to all Laki.
+
+**سەرچاوە:** Belelli (2021), §4.3.2, pp.222–225؛ searchable full-text extract lines 848–862، `turn474608view0`.
 
 ## 33. چاککردنی واتای ناوی خزمایەتی — 2026-12-23
 
