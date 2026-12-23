@@ -1708,4 +1708,10 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 - دۆخی ئێستا: learner draft و QA audit چاک کراون؛ source-text review لە extractی PDFی کتێبدا کراوە. پشکنینی وێنەی چاپکراو، audio-text alignment و پەسەندی قسەکەر/مامۆستا هێشتا پێویستن.
 - سەرچاوە: Belelli (2021), §4.3.2, pp.222–225؛ extractی PDFی کتێب.
 
+## 135. Kinship gloss precision in dependent compounds — 2026-12-23
+
+- `hāɫuzā`, `āmuzā`, `mīmzā` لە سەرچاوەدا «cousin» ـن (کوڕ/کچی مام/خاڵ یان پوور/خاڵە)، نەک nephew/niece؛ وەرگێڕانی کوردییان بە «هاوڕەچەڵەک» ڕاستکرایەوە.
+- `birārzā` بە جیاوازییەوە nephew/niece ـە؛ `ditarzā` و `kwiřarzā` grandchild ـن. لەبەر ئەوە نابێت `-zā` بە یەک واتای خزمایەتی گشتی وەربگیرێت.
+- learner draft و QA audit نوێ کرانەوە؛ هێشتا پەسەندی قسەکەری هەرسین/مامۆستا بۆ هاوتاکردنی زاراوەی خزمایەتی پێویستە.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
