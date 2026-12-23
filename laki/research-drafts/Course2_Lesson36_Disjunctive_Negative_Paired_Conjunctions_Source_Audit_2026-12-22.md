@@ -2,7 +2,7 @@
 
 **لق:** work/laki-course-completion-2026-12-21
 **پەڕگەی وانە:** `laki/learner-drafts/Course2_Lesson36_Harsini_Disjunctive_and_Negative_Paired_Conjunctions_Learner_Draft_2026-12-22.md`
-**SHAی وانەی ئێستا:** `a7beed85fe5eeadb5ed94f944f1146388e2cf0fd`
+**SHAی وانەی ئێستا:** `983f38d69a5331b0d2a67a02ef30dca43bfb29ce`
 **سەرچاوە:** Belelli (2021), §3.12، p.144، examples (298)–(300)؛ §3.14.1، pp.195–196، example (412).
 
 ## ١. کورتەی ئەنجام
@@ -49,3 +49,8 @@
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. §3.12, p.144, examples (298)–(300); §3.14.1, pp.195–196, example (412). DOI: https://doi.org/10.20378/irb-51703.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## ٧. چاکسازیی ئاماژەی زنجیرەی وانەکان
+
+لە دەقی سەرەتایی وانەدا وترا بوو «لە وانەی پێشوو» چەند جۆری هاوەڵبەندی باس کراون؛ بەڵام وانەی ٣٥ بابەتی `arin/varin` بوو، نەک وانەی هاوەڵبەندی. ئەم ئاماژەیە لە وانەدا لابرا و ڕستەکە بە ئاماژەی ڕاستەوخۆ بە §3.12ی سەرچاوە جێگیر کرا. ئەم چاکسازییە تەنیا ڕێکخستنی پەیوەندیی نێوان وانەکانە؛ هیچ فۆرم یان یاسایەکی زمانی ناگۆڕێت.
+- SHAی نوێی وانە: `983f38d69a5331b0d2a67a02ef30dca43bfb29ce`.
