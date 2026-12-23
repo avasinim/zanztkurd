@@ -196,7 +196,7 @@ Belelli نموونەی بەکارهێنانی پاشگری نەناسراویی 
 - تاقیکردنەوە: ١) أ. ٢) ب. ٣) أ. ٤) أ. ٥) ب.
 
 ### سەرچاوەکان
-- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.1.3.2، لاپەڕەکانی چاپکراوی ٧٧–٧٩، نموونەکانی (٤٣)–(٥٧) و پێناسەی ئارتیکڵی نزیکەیی `ye`. DOI: https://doi.org/10.20378/irb-51703.
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.1.3.2، لاپەڕەکانی چاپکراوی ٧٧–٨٠، نموونەکانی (٤٣)–(٥٨) و پێناسەی ئارتیکڵی نزیکەیی `ye`. DOI: https://doi.org/10.20378/irb-51703.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. University of Bamberg. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
