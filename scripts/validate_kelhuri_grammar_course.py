@@ -73,7 +73,7 @@ if "هیچ وانەیەک بە پێوەری دەقی خوێندکاریی تەو
     errors.append("CONTENT_AUDIT: دۆخی ئامادەیی خوێندکاران بە ڕوونی تۆمار نەکراوە")
 
 if errors:
-    print("\\n".join("ERROR: " + item for item in errors))
+    print("\n".join("ERROR: " + item for item in errors))
     sys.exit(1)
 
 print("OK: ٢٠ وانە، زاراوە یەکگرتووەکان، سنووری سەرچاوەکان و دۆخی پێش‌نووس پشکنران.")
