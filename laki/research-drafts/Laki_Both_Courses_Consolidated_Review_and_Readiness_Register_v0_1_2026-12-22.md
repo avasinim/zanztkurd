@@ -1727,4 +1727,30 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 - سەرچاوە: Belelli (2021), §4.3.2, pp.225؛ extractی PDF lines 859–862.
 - دۆخی پشکنین: پشکنینی دەقی extract تەواوە؛ پشکنینی وێنەی چاپکراو، audio-text validation و پەسەندی قسەکەری هەرسین/مامۆستا هێشتا پێویستن.
 
+## 138. Major correction: complete source-attested dependent determinative compounds — 2026-12-23
+
+**ئەم بەشە بەڵگەی ڕاستکەرەوەی بەشەکانی 134–137 ـە.** هەندێک نموونە لە بەشی 134دا بە هەڵە لە dependent لابراون؛ پشکنینی ڕاستەوخۆی §4.3.2، lines 848–858، پشتڕاستی کردەوە کە ئەو نموونانە بە ڕوونی لە dependent sub-groups دانراون. بۆیە هەر دژایەتییەک لە بەشە پێشووترەکاندا هەبێت، ئەم بەشە نوێیە پێشینەی هەیە.
+
+**پێناسە:** dependent determinative compounds پەیوەندیی case ـی (زۆرجار genitive) لەنێوان سەری واتایی (ناو، هاوەڵناو یان بنەی کرداری) و دیاریکەر (ناو، هاوەڵناو یان هاوەڵکار) دەردەبڕن. دیاریکەر دەتوانێت پێش یان دوای سەر بێت؛ پەیوەستکەری دەنگی `-a-`/`-ā-` بە دەگمەن بەکاردێت؛ پێکهاتەکان دەتوانن پاشگری دروستکردنی وشە وەربگرن.
+
+**گرووپە بەڵگەدارەکان:**
+- qualifier + qualified N+N: `šübirā`, `birāžin`, `bowažin`, `hāɫužin`, `mamužin`؛
+- heads `gā(h)`/`xāna`: `tafrīgā(h)`, `mirdašurxāna`؛
+- qualified + qualifier N+N: `kwiř pādišā`, `kaf köwš`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `pišt čam`, `žīr baqaɫ`, `sarčupī`, `sarā`؛
+- owner heads `sā/sāhib`: `sā māɫ`, `sāhib ʕazā`؛ ئەمانە بە ڕوونی لە §4.3.2، line 853دا هاتوون؛
+- noun/adjective/adverb + verbal element: `šīrxwar`, `fātakar`, `xanabanān`, `ziɫatirik`؛
+- kinship compounds with past stem `zā-`: `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, `kwiřarzā`, `nöwzā(d)`؛
+- agent noun + `-a`: `qwitqwitkara`, `(māɫ)hāɫunīšāndara`؛
+- verbal-derived compounds + `-ī`: `dasgīrānī`, `nāmzadī`.
+
+**چاکسازی:** learner draftی 3.2.1 بە تەواوی نووسرایەوە؛ هەموو ئەم گرووپانەی تێدا دانراون. Quiz بۆ owner-head `sā` و `gā(h)/xāna` زیاد کرا. QA audit بەشی 36 ئەم ڕاستکردنەوەیە بە وردی تۆمار دەکات.
+
+**جیاوازی descriptive:** بەڵگەکانی lines 859–862 لە بەشی 3.2.2دا جیاواز ماونەتەوە؛ نابێت نموونەکانی descriptive بە dependent تێکەڵ بکرێن.
+
+**Kinship gloss:** `hāɫuzā`, `āmuzā`, `mīmzā` = cousin؛ `birārzā` = nephew/niece؛ `ditarzā`, `kwiřarzā` = grandchild. Footnote 141: فۆرمی ئاسایی Harsini بۆ paternal uncle `mamu` ـە؛ `āmu` لە نموونەی چاپکراوی `āmuzā`دا پارێزراوە.
+
+**سەرچاوە:** Belelli (2021), §4.3.2, pp.222–225؛ searchable full-text extract lines 848–862.
+
+**دۆخ:** پشکنینی دەقی چاپکراو بۆ هەموو پۆلەکە کرا؛ پشکنینی وێنەی لاپەڕە، هاوتەریبکردنی دەنگ و دەق، و پەسەندی قسەکەری هەرسین/مامۆستا هێشتا پێویستن.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
