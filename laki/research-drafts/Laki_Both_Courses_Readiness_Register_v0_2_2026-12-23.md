@@ -745,3 +745,13 @@
 - هیچ گۆڕانکارییەک لە learner draft نەکرا؛ full text، پشکنینی IPA table، قسەکەر، دەنگ، Sorani proofreading و وێنەی چاپکراو هێشتا ماون. دۆخ HOLD؛ main/live deployment نەکرا.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+## ٦٧. نوێکاریی پوختەی فراوانی توێژینەوەی کوهدەشت — 2026-12-23
+
+- لە search indexی Elmnet و Magiran پوختەی فراوانتری Geravand et al. (2021) دۆزرایەوە؛ full text/IPA table نەدۆزرایەوە.
+- پوختە: ٢٧ کۆنسۆنانت؛ ٩ بزوێنی سادە + ٦ بزوێنی پێکهاتوو؛ هەجا C(C)V(C)(C)؛ clusterی زیاتر لە دوو کۆنسۆنانت نییە؛ /L, ŋ, r/ لە singleton onsetدا نایەن؛ لە onsetی CCدا segmentی دووەم تەنیا /w/ یان /y/ ـە.
+- ڕێکاری داتا: تۆمارکردنی قسەکەرانی 30–70 ساڵ، سەرچاوە نووسراوەکان، و زانیاریی زمانەوانیی یەک نووسەر کە قسەکەری ڕەسەنی کوهدەشتە؛ IPA بەکارهاتووە.
+- «compound vowels» بە «diphthongs» نەگۆڕدرا. /L/ی پوختە بە /ɫ/ی هەرسین یەکسان نەکرا. بەراوردی ژمارەی ٢٧ و ٢٤ بە بەراوردی phoneme inventoryی یەکسان نازانرێت.
+- Auditی وانەی ٣ نوێ کرایەوە و fetch-back پشتڕاست کرا: `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12-22.md`، SHA `09493ff4d7da1b32b95613b6a3f842cc513e351b`.
+- گەیتی ماوە: دەقی تەواو و خشتەی IPA، Sorani proofreading، WAV/speaker validation، acoustic analysis و print-image check. Learner draft و main/live دەستکاری نەکرا؛ دۆخ HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
