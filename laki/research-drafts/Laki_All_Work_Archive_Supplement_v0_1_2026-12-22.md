@@ -403,3 +403,14 @@
 - پشکنینی وێنەی pp.69–70، گوێگرتن لە `[5:21]` و `[6:147]`، speaker validation و Sorani proofreading هێشتا ماون. CI پشتڕاست نەکراوە؛ main و live deployment نەگۆڕدراون؛ `HOLD`.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+# زیادکراوی پاشکۆ — وانەی ٩: /t/ و /a/ لە فەرمان و کلیتیکدا — 2026-12-23
+
+- ڕەشنووسی وانەی ٩ و auditی سەرچاوە بەراورد کران. جیاوازیی /t/ دوای ستێمی بزوێندار و /a/ دوای ستێمی کۆنسۆنانت‌کۆتایی پارێزراوە؛ `EU?` و نادیاریی ڕۆڵی توخمەکان وەک خۆیان ماون.
+- پێنج پرسیاری شیکاری زیاد کران: (340)/(341)، دابەشکردنی `na-kwiš-a=m!`، جیاوازیی (340) و (14)، جۆری بەڵگەی Fattah بەرامبەر locatorی `[2:16]`، و سنووری نموونەکانی (15)–(16). هیچ نموونەی نوێی لەکی دروست نەکرا.
+- learner draft `Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md`; fetch-back SHA `a32716ed7c85725c1ae6a7a10ff761060f40fc12`.
+- source audit `Course1_Lesson09_Harsin_T_in_Imperative_Source_Audit_2026-12-22.md`; fetch-back SHA `01953399cc279fe6becd935da7f36105cc503e47`.
+- readiness register §80؛ fetch-back SHA `1f899d8cd1392fbf72b2774f889d5c5f5599e702`؛ commit `d0b6daff41abff0bd18546791fc9b35e78543c67`.
+- پشکنینی وێنەی pp.67–68 و pp.167–169، گوێگرتن لە `[2:15]`، `[2:16]` و `[laki_conv_1, 31:24–31:25]`، speaker validation و Sorani proofreading ماون؛ `HOLD`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
