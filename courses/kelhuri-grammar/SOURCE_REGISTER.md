@@ -720,3 +720,13 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 2. **Mehdi Fattahi (2022).** “The Investigation of Phonological Changes in the Negative Prefix of Kalhori Kurdish Preceding a Glide: a Serial Optimality Theoretic Account.” Journal of Western Iranian Languages and Dialects, 10(38), 67–87. پوختە: پێشگری نەرێتیی /na-/ لە پێش glide؛ دەمێنانەوە یان هاوگونجانی شوێنی دەنگیی بزوێنی پێشگر بە پێی ژینگەی دەنگی. سەرچاوەی کتێبخانەی Magiran: https://www.magiran.com/keyword/101111/assimilation.
 
 **پلەی بەڵگە:** هەردوو توێژینەوە ڕاستەوخۆ لەسەر کەڵهوڕین. یەکەمیان بە داتای 10 قسەکەری ئیسلام‌آباد غرب؛ دووەمیان تایبەت بە /na-/ لە پێش glide. فۆرمەکان لاتینی/IPA ـن؛ گواستنەوەیان بۆ ڕێنووسی کوردی-عەرەبی و پەسەندی قسەکەری شارەزا ماوە.
+
+
+### Metadataی پشتڕاستکراو و تێبینییەکانی دەستگەیشتن
+
+- **Fattahi (2023):** *Journal of Western Iranian Languages and Dialects*, 11(2), 59–76. DOI: 10.22126/jlw.2022.8157.1656. تۆماری ViRAScience: https://www.virascience.com/paper/حذف-و-همگونی-واکه-پیشوند-التزامی-امری-در-کردی-کلهری-تحلیلی-در-نظریه-بهینگی/
+- **Fattahi (2022):** *Journal of Western Iranian Languages and Dialects*, 10(3), 67–87. DOI: 10.22126/jlw.2021.6659.1563. تۆماری ViRAScience: https://www.virascience.com/paper/بررسی-تغییرات-واجی-واکه-پیشوند-منفیساز-کردی-کلهری-پیش-از-غلت-تحلیلی-در-بهینگی-متوالی/
+
+**وردەکاریی یاسای 2022:** /na-/ لە سیلابی کراودا دەمێنێتەوە؛ لە سیلابی داخراودا لەگەڵ glide هاوگونجانی شوێنی دەنگی دەکات، بە مەرجی ئەوەی دوو توخمە بەرزەکان لە یەک سیلابدا کۆنەبنەوە. داتا تێکەڵەی چاوپێکەوتنی کەڵهوڕی و توێژینەوەکانی پێشوو لە کەڵهوڕی و سۆرانییە؛ داتای سۆرانی لە بەڵگەی کەڵهوڕی جیا دەکرێتەوە.
+
+**دەستگەیشتن:** وتاری 2023 لە ViRAScience بە 19 لاپەڕەی نمایەکراو هەیە؛ بەڵام OCRی خشتەکان و نموونەکان بۆ گواستنەوەی وشەبەوشە ناتەواوە. Magiran تەنها پوختەی وتاری 2023 پیشان دەدات و دەقی تەواوی بە پارە/ئەندامێتی بەردەستە.
