@@ -1800,4 +1800,11 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 
 **سنووری گۆڕانکاری:** تەنیا ناونیشانی manifest چاککرا؛ status هێشتا `draft` ـە، `lessons` بەتاڵە، و هیچ entry ـیەک بۆ `lessons/index.json` زیاد نەکراوە. ئەم چاکسازییە گۆڕانکاریی ناونیشانە، نەک پەسەندی ناوەڕۆک یان ئامادەیی بڵاوکردنەوە.
 
+
+## 144. پشتڕاستکردنەوەی CI دوای چاکسازیی ناونیشانی کۆرسی یەکەم — 2026-12-23
+
+GitHub Actions run `51293377820` بۆ commit `5b4a04d64a0ff2634f208baf96a14c5308145907` بە دۆخی `completed` و ئەنجامی `success` کۆتایی هات. ئەمە پشتڕاست دەکاتەوە کە `laki/scripts/validate_publication_manifest.py` و پشکنینی JSON Schema بۆ manifest ـی نوێکراوە سەرکەوتوون.
+
+**سنووری پشتڕاستکردنەوە:** ئەم CI ـە ناونیشان و شێوەی manifest دەسەلمێنێت؛ پشکنینی ناوەڕۆکی وانە، دروستی لەکی، پەسەندی قسەکەر، یان navigation و browser tests نییە. دۆخی هەردوو کۆرس هێشتا `draft` ـە و `lessons/index.json` بێ گۆڕان ماوەتەوە.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
