@@ -735,3 +735,13 @@
 - هێشتا WAV listening، speaker validation، acoustic analysis، image-level print check و Sorani proofreading ماون. دۆخ HOLD؛ main/live deployment نەکرا.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## ٦٦. بەراوردی سنوورداری کۆنسۆنانتەکانی هەرسین و کوهدەشت — 2026-12-23
+
+- Geravand et al. (2021)، Journal of Iranian Dialects & Linguistics 5(2)، pp.295–314، لە پوختەی Magiran و Elmnetدا ٢٧ کۆنسۆنانت بۆ کوهدەشت ڕاپۆرت دەکات. قەیدەکانی onsetیش لە پوختەدا هەن: /L, ŋ, r/ لە singleton onsetدا نایەن؛ لە onsetی دوو کۆنسۆنانتی، کۆنسۆنانتی دووەم تەنیا /w/ یان /y/ دەبێت.
+- دەقی تەواوی وتار لە Magiran subscription داوا دەکات؛ Elmnet PDF بۆ login دەچێت و text-download لە کاتی پشکنین inactive بوو. لیستی IPA و دۆخی segment ـەکان نەتوانرا پشکنین بکرێن.
+- بەراورد لەگەڵ Belelli (2021) — Harsin، ٢٤ نیشانەی لیستی سەرەکی بە سێ نیشانەی نادڵنیا — تەنیا بە شێوەی metadata/abstract کرا. نابێت بڵێین کوهدەشت «٣ کۆنسۆنانتی زیاتر»ی هەیە؛ چونکە یەکسانیی پۆلێنکردن و جیاوازیی phoneme/allophone نادیارە. /L/ی پوختەی کوهدەشت بە /ɫ/ی هەرسین یەکسان نەکرا.
+- Auditی وانەی ٣ نوێ کرایەوە و fetch-back کرا: `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12-22.md`، SHA `f703d73e56842212689f79ad5df6be68007dc048`.
+- هیچ گۆڕانکارییەک لە learner draft نەکرا؛ full text، پشکنینی IPA table، قسەکەر، دەنگ، Sorani proofreading و وێنەی چاپکراو هێشتا ماون. دۆخ HOLD؛ main/live deployment نەکرا.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
