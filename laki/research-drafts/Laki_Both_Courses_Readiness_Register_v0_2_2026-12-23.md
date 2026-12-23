@@ -869,3 +869,10 @@
 - هێشتا پشکنینی وێنەی لاپەڕەکانی 67–68 و 167–169، گوێگرتن لە locatorەکانی دەنگ، speaker validation و Sorani proofreading ماون؛ CIی کۆمیتی پاشکۆ هێشتا پێویستی بە پشکنینەوە هەیە؛ `main` و live deployment نەگۆڕدراون؛ `HOLD`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+## ٨١. پشکنینی یەکپارچەیی ٤٠ ڕەشنووسی کۆرسی دووەم — 2026-12-23
+
+- treeی لقی کار پشکنرا: ٤٠ ڕەشنووسی فێرخوازانەی ژمارەدار و ٤٠ source auditی تایبەتی هەن؛ هەروەها crosswalkی ٢٤ بابەت، crosswalkی ٤٠ ڕەشنووس، crosswalkی مێژوویی ٣٥–٧٧، checklistی کۆتایی و priority gap roadmap هەن.
+- پشکنینی یەکپارچەیی نوێ دروست کرا: `Course2_40_Draft_Curriculum_Integrity_and_Publication_Gate_Audit_2026-12-23.md`؛ commit `666c3dd15dabf10928849b65c2047b331ae0e5c0`.
+- دەرئەنجام: ٤٠ draft و ٤٠ source audit بەڵگەی هەبوونی ڕەشنووسن، نە پەسەندی زانستی. هەموو ٢٤ بابەتی پێشنیارکراو نزیکترین draftیان هەیە، بەڵام coverage تەواو نییە؛ overlapی pronouns/clitics، adpositions، particles، verbal constructions و nominal suffixes پێویستی بە بڕیاری فێرکاری هەیە.
+- ناکۆکیی سیلابسی مێژوویی ٣٥–٤٠ هێشتا کراوەیە؛ هیچ ژمارەدانانەوە یان گواستنەوەی فایل ئەنجام نەدرا. گەیتی A–Hی checklist بۆ هەموو وانەکان تەواو نییە؛ B/C/D/G/H بە گشتی نەپشکنراون.
+- `main`، catalog، manifest، production data و live deployment نەگۆڕدراون؛ پەسەندی بڵاوکردنەوە نییە؛ `HOLD`.
