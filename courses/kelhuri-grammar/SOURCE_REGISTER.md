@@ -856,3 +856,13 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - The paper analyzes 200 simple, compound, and phrasal motion verbs, and identifies nine lexicalization patterns. Its analysis focuses on semantic components lexicalized in the verb root; it is not an inflection paradigm.
 - Transliteration is retained exactly as extracted from the paper; verify glyphs against page images before using as learner-facing forms. Do not transliterate into Arabic script without a Kalhori speaker's validation.
 - PDF endpoints: https://dialnet.unirioja.es/descarga/articulo/9829911.pdf and https://revistaapuntes.uc.cl/index.php/onom/article/download/86664/66248
+
+
+#### Full-text review — Afshar & Zarei (2017)
+- Full article: طاهره افشار & سروش زارعی, «بررسی افعال مرکّب در گویش کلهری زبان کردی با تکیه بر آثار ادبی معاصر», *مطالعات زبان و گویش‌های غرب ایران*, 3(15), 2017, pp.41–54, DOI: 10.22126/jlw.2017.1193.
+- Metadata and abstract verified on ViraScience: https://www.virascience.com/en/paper/بررسی-افعال-مرکب-در-گویش-کلهری-زبان-کردی-با-تکیه-بر-آثار-ادبی-معاصر/
+- Full-text copy inspected (14-page scan/text extraction): https://www.scribd.com/document/942508574/افعال-مرکّب-در-گویش-کەلهوری-زبان-کردی
+- The authors report using contemporary Kurdish poetry, the «خوهر ههالت» dictionary, and recordings of native speakers' speech. They identify 314 simple verbs in their comparative inventory and list 17 frequent light verbs used in compound formation.
+- Attested forms transcribed in Lesson 11 include: قیژهکردن /qiʒӕ kɛrdɛn/ vs قیژانن /qiʒanɛn/; نیوزهکردن /nyzӕ kɛrdɛn/ vs نیوزانن /nyzanɛn/; جنگکردن /ʤӕŋ kɛrdɛn/ vs جنگین /ʤӕŋin/; گل دان /gɛl dan/; کۆناکردن /kona kɛrdɛn/ vs سمانن /sɛmanɛn/; پاککردن /pak kɛrdɛn/ vs سڕانن /sɛřanɛn/; ئاوکردن /?aw kɛrdɛn/ vs تاوانن /tawanɛn/; واکردن /wa kɛrdɛn/ vs چهکانن /tʃӕkanɛn/; گیرهکردن /girӕ kɛrdɛn/ vs گیرسن /girɛsɛn/.
+- The article describes both head-final and head-initial compound verbs, with distinct separability behavior; examples in Lesson 11 are preserved in source orthography and transliteration.
+- Important quality caveat: available full-text extraction is OCR-derived. Verify glyphs and table alignment against page images and seek native-speaker review before promoting examples as learner-facing standards. Do not generalize across all Kalhori varieties without further evidence.
