@@ -427,3 +427,13 @@
 - بڕیار: `HOLD`؛ main/catalog/manifest/production/live نەگۆڕدراون.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+# زیادکراوی پاشکۆ — پێشەکیی بنەماکانی مۆرفۆلۆژی، 2026-12-23
+
+- ڕەشنووسی پێشنیاری بنەماکانی مۆرفۆلۆژی لەگەڵ auditەکانی وانەکانی ٢، ٥، ١٥، ١٧، ٣٣، ٣٩ و ٤٠ بەراورد کرا؛ crosscheck تەنیا QAی دەقی پەڕگەکانە، نە پشکنینی نوێی PDF/WAV یان پەسەندی قسەکەر.
+- نموونەی بەڵگەدار زیاد کرا: `dit-īk=a` و `dit-ī=a`، Belelli (2021), p.78, examples (46)/(48). گڵۆسی هەردووکیان `daughter-INDF1=DRCT` ـە؛ suffix و clitic بە نیشانە و گڵۆسی سەرچاوە جیاکراونەتەوە.
+- ئاگاداریی `=a`ی فرەکارکردی زیاد کرا: (46) `DRCT`، (47) `COP.PRS.3SG`. هەر توکنێک دەبێت بە کۆنتێکستی خۆی شیکرێتەوە.
+- learner draft commit `14fc0043ba6317fe4fcbd0628f5adb6a498fa574`; fetch-back SHA `ba61f0831ea2c3e267ab318a0771c6d506d3af6f`. Crosscheck commit `7b516f8418134fbded516111cd498a67b9d66f6e`; fetch-back SHA `05a300625a6f0b5f27175458f47a164b28dd1901`. Readiness §82 commit `3355f3843c88b9f8b330bd1e134fb28c71ab74ab`; fetch-back SHA `511f7b2810375a64564f61950fe83f9008a35aa7`.
+- گەیتی وێنەی لاپەڕە، WAV، قسەکەری هەرسین، proofreadی سۆرانی و ژمارەی فەرمیی سیلابس هێشتا کراوەن؛ `HOLD`. `main`، catalog، manifest، production و live deployment نەگۆڕدراون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
