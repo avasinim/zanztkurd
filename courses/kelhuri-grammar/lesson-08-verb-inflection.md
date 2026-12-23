@@ -225,7 +225,7 @@
 | کردن | Lapasâ kərdâm | Lapasâ kərdi | Lapasâ kərd | Lapasâ kərdim | Lapasâ kərdin | Lapasâ kərdən |
 | بوون | Lapasâ būm | Lapasâ būd | Lapasâ bū | Lapasâ būm | Lapasâ būn | Lapasâ būn |
 | دایەن | Lapasâ dam | Lapasâ day | Lapasâ da | Lapasâ daym | Lapasâ dayn | Lapasâ dan |
-| خانەسەن | Lapasâ xanəsəm | Lapasâ xanəsi | Lapasâ xanəs | Lapasâ xanəsim | Lapasâ xanəsin | Lapasâ xanəsən |
+| خانەسەن | Lapasâ xanəm | Lapasâ xani | Lapasâ xanê | Lapasâ xanim | Lapasâ xanin | Lapasâ xanon |
 | دەیەن | Lapasâ dim | Lapasâ did | Lapasâ di | Lapasâ dim | Lapasâ din | Lapasâ din |
 
 **تێبینیی ڕێزمانی:** لەم خشتانەدا «ماضی مستمر» ناونیشانی چاپکراوی سەرچاوەیە. لێرەدا بەبێ بەڵگەی توێژینەوەیی، ناونیشانەکە بە زاراوەیەکی نوێی ئاسپێکتی وەک یەکسانیی تەواو ناگۆڕدرێت.
