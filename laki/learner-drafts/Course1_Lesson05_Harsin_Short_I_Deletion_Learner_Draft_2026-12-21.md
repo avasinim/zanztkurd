@@ -221,7 +221,7 @@ Belelli لە §2.5.3، لاپەڕەی 68، دەڵێت بزوێنی ناوەند�
 ---
 
 
-### ٧. سەرچاوەکان
+### ١٦. سەرچاوەکان
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press, §2.5.3, p. 68. DOI: 10.20378/irb-51703.
 2. Belelli, Sara. 2021. Harsini corpus and sound files, University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
 
