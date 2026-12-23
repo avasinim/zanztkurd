@@ -69,3 +69,16 @@
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. §§3.4, 3.1.6.2, 3.3.1. DOI: 10.20378/irb-51703.
 2. Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: études linguistiques et dialectologiques*. Paris. p. 250 (وەک لە Belelli گوازراوەتەوە).
 3. Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
+
+## ٩. زیادکراوی شیکاری و سنووری بەڵگە — 2026-12-23
+
+سێ پرسیاری شیکاری لە ڕەشنووسی فێرخواز زیاد کران بۆ ئەوەی:
+1. `=a`ی ئاماژەیی لە `ī dit=a` لە `=a`ی کۆپولا لە `ya čī=a?` جیا بکرێتەوە؛
+2. نموونەی `yānala=ö awānala birā=n` بە ڕوونی وەک نموونەی Fattah (2000:250) بناسرێت، نەک بەڵگەی ڕاستەوخۆی کۆرپەسی هارسین؛
+3. `awāna` بە تەنیا پۆلێن نەکرێت و پێویستی بە کۆنتێکستی ڕستە و گفتوگۆ هەبێت.
+
+وەڵامی ڕێنمایی بۆ هەر سێ پرسیارەکە زیاد کرا. هیچ فۆرمێکی نوێی لەکی دروست نەکرا و هیچ یاسایەکی نوێی شێوەزاری گشتی پێشنیار نەکرا.
+
+**گەیتە ماوەکان:** وێنەی چاپکراوی pp.104–107 و 87–88، گوێگرتن لە WAV، پەسەندی قسەکەری هارسین، proofreadی سۆرانی و پشکنینی جیاوازیی `=a` لە هەموو کۆنتێکستەکان. دۆخ هێشتا `HOLD` ـە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
