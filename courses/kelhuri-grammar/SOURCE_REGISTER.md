@@ -800,3 +800,16 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Masoud Dehghan, Hossein Davari & Ebrahim Badakhshan. “Possessive construction in the Kurdish language: A cognitive perspective.” *Review of Cognitive Linguistics*, 24(1), 2026, pp. 31–62. DOI: 10.1075/rcl.00181.deh. Published online 2 April 2024.
 - https://www.benjamins.com/catalog/rcl.00181.deh
 - Interviews with Kalhori Kurdish speakers in Iran. Predicative possession: B /hin-e/ and Be /ha/ for [−whole-part, −kinship], [+alienable]; H /dire/ for [+whole-part, +kinship], [±alienable]. Attributive possession includes possessor affixation to possessee. Abstract-level evidence only; full text requires publisher authorization.
+
+
+### Gowhari, Mehdizade, Karimidoostan & Khoshbakht (2020) — clitics in Kalhori Kurdish of Ilam
+- “Clitic in Kalhori Kurdish of Ilam.” *Journal of Iranian Dialects & Linguistics*, 5(1), 2020, pp. 25–51.
+- Magiran: https://www.magiran.com/paper/2232866/clitic-in-kalhori-kurdish-of-ilam?lang=en
+- Descriptive-analytic study based on Kalhori-Ilam sources and authors' linguistic intuition. Identifies enclitic personal pronouns, object marker, linking verbs, indefinite-noun marker, past-perfect marker, and passive marker. The abstract identifies ɥ as a past-perfect auxiliary marker and ja as a passive marker. Personal pronominal clitics show agreement. Region-specific; do not generalize automatically to other Kalhori varieties.
+
+### Sara Ahmadi & Habib Gohari (2020) — clitic doubling and direct-object dislocation
+- “Clitic Doubling and Dislocation of Direct Object based on Evidence from Kalhori Kurdish.” *Journal of Language Science*, 7(11), 2020, pp. 351–386.
+- Magiran: https://www.magiran.com/paper/2212788/clitic-doubling-and-dislocation-of-direct-object-based-on-evidence-from-kalhori-kurdish?lang=en
+- Descriptive-analytic research using observation, interviews, and fieldwork. Abstract reports that clitic doubling is not preferred; speakers prefer left/right dislocation of the related NP instead. Exact subregion is not stated in the abstract.
+
+**Evidence note:** Both records were inspected at the abstract and bibliographic level; full PDFs require Magiran subscription. No Arabic-script forms or new sentence examples were reconstructed from these abstracts.
