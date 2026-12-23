@@ -286,4 +286,30 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 
 **سەرچاوە:** Belelli (2021), §4.3.2, pp.225؛ lines 859–862 لە extractی PDFی کتێب.
 
+## 36. ڕاستکردنەوەی تەواوی پۆلی dependent determinative compounds — 2026-12-23
+
+**ڕاستکردنەوەی گرنگی QAی پێشوو:** بەشی 32ی ئەم auditە و تۆماری پێشوو هەندێک نموونەی dependentیان بە هەڵە لە لیستی ئەو پۆلە دەرکردبوو. بەراوردی ڕاستەوخۆی lines 848–858ی extractی PDF پیشانی دا کە ئەو نموونانە بە ڕوونی لە §4.3.2دا لە dependent determinative compounds دانراون. ئەم بەشە نوێیە پێشینەی هەیە و ئەو هەڵانە ڕاست دەکاتەوە.
+
+**پێناسەی سەرچاوە، line 848:** پەیوەندیی case، زۆرجار genitive، لەنێوان سەری واتایی (ناو/هاوەڵناو/بنەی کرداری) و دیاریکەر (ناو/هاوەڵناو/هاوەڵکار). دیاریکەر دەتوانێت پێش یان دوای سەر بێت؛ پەیوەستکەری دەنگی `-a-` یان `-ā-` بە دەگمەن بەکاردێت؛ پێکهاتەکان دەتوانن پاشگری دروستکردنی وشە وەربگرن.
+
+**هەموو گرووپە بەڵگەدارەکان لە lines 850–858:**
+- N/N qualifier+qualified: `šübirā`, `birāžin`, `bowažin`, `hāɫužin`, `mamužin`؛
+- heads `gā(h)` و `xāna`: `tafrīgā(h)`, `mirdašurxāna`؛
+- N/N qualified+qualifier: `kwiř pādišā`, `kaf köwš`, `kaf das`, `mič das`, `kwinā pit`, `ban kilik`, `pišt čam`, `žīr baqaɫ`, `sarčupī`, `sarā`؛
+- owner heads `sā/sāhib`: `sā māɫ`, `sāhib ʕazā`؛ ئەمانە بە ڕاستی لە line 853دا لە dependent sub-group ـدا هاتوون، نەک تەنیا لە فەرهەنگدا؛
+- N/Adj/Adv + verbal element: `šīrxwar`, `fātakar`, `xanabanān`, `ziɫatirik`؛
+- kinship compounds with past stem `zā-`: `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, `kwiřarzā`, plus `nöwzā(d)`؛
+- agent nouns plus `-a`: `qwitqwitkara`, `(māɫ)hāɫunīšāndara`؛
+- further `-ī`: `dasgīrānī`, `nāmzadī`.
+
+**چاکسازیی learner draft:** بەشی 3.2.1 لە نوێوە بە هەموو گرووپە سەرچاوەییەکان نووسرایەوە؛ پێشکەشکردنی `sā māɫ` و `sāhib ʕazā` لە ژێر dependent گەڕێندرایەوە؛ نموونەکانی anatomical و `gā(h)/xāna` زیاد کران؛ quiz Q12–13 زیاد کران بۆ owner-head و derivational heads.
+
+**Kinship correction preserved:** `hāɫuzā`, `āmuzā`, `mīmzā` = cousin؛ `birārzā` = nephew/niece؛ `ditarzā`, `kwiřarzā` = grandchild. `mamu` فۆرمی ئاسایی هەرسینی بۆ paternal uncle ـە، بەڵام `āmu` لە `āmuzā`ی چاپکراودا پارێزراوە (footnote 141).
+
+**Descriptive distinction preserved:** lines 859–862 جیاوازن؛ پێناسەی descriptive و نموونەکانی `dasabirā`, `māŋašöw`, `kaɫašer`, `dā kaɫiŋ`, `bowa kaɫiŋ`, `zuwān gwij(i)ra`, `kalāsyāw`, `bīvažin`, `pīramard`, `pīražin`, `kamdas`, `xwiš(h)āɫ`, `badbaxt`, `řīčarmī`, `lampiř` لە بەشی 3.2.2دا ماونەتەوە.
+
+**سەرچاوە:** Belelli (2021), §4.3.2, pp.222–225؛ Academia searchable book extract lines 848–862، result `turn474608view0`.
+
+**دۆخی پشکنین:** هەموو گرووپەکانی چاپکراوی §4.3.2 لە دەقی learner draftدا نوێ کرانەوە؛ پشکنینی وێنەی چاپکراو، audio-text alignment و پەسەندی قسەکەری هەرسین/مامۆستا هێشتا پێویستن.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
