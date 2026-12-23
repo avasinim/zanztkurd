@@ -941,3 +941,16 @@ Laki_Pilot_A_B_C_Field_Session_Operations_and_QA_Checklist_v0_1_2026-12-22.md
 - هیچ کۆدێک گۆڕدراو نییە؛ هیچ merge، cherry-pick، گۆڕانکاریی `main`، index یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 62. پشکنینی ساختاریی curriculum-status.json — 2026-12-22
+
+- فایل بە JSONی دروست parse کرا؛ `schemaVersion=1`، `status=draft-content-register`، زمانەکانی سەرەکی جۆری دروستیان هەیە و `publicationPolicy` بەتاڵ نییە.
+- دوو کۆرس هەن و ID ـەکانیان جیاوازن: `laki-orthography` و `laki-morphology`. هەردووکیان `lessonCount=null` ـیان هەیە؛ ئەمە بە واتای ژمارەی وانەی فەرمیی پشتڕاستکراو نییە.
+- Course 1 هیچ `lessons[]` ـێکی نییە؛ تەنیا statusی `original-lesson-text-recovery-required` و تێبینییەکانی گەڕاندنەوەی وانەی مێژوویی هەیە.
+- Course 2 تەنیا 25 تۆماری 671–695 هەیە؛ ژمارەکان integer و دووبارە نەبوون، ناونیشانەکان بەتاڵ نین، و هەموو `pagePath` ـەکان null ـن. ئەم تۆمارانە بەگوێرەی notesی خۆی لقێکی زیادەی وشەسازی/توێژینەوەن، نە وانەی فەرمیی ماڵپەڕ.
+- لە پشکنینی ئێستادا 193 کلیل لە ئاستی سەرەوە هەن؛ تۆمارەکە تێکەڵەی status، audit و assessment blueprint ـە. JSONی دروست بوون بە تەنیا schemaی فەرمی یان یەکسانیی هەموو تۆمارە ناوخۆییەکان ناسەلمێنێت؛ پێویستە JSON Schema یان validatorی تایبەتی وەک پێش‌مەرج زیاد بکرێت.
+- بڕیار: فایلەکە وەک research register بپارێزرێت، نەک وەک manifestی publication یان source of truthی ژمارەسازیی وانەکان. پێش گواستنەوە، پێویستە schemaی جیاواز بۆ `courses`، `lessons`، `audit records` و `assessment blueprints` دیاری بکرێت و هەموو 193 کلیلەکە بە schema ـەکە بپشکنرێن.
+- هیچ فایلێکی پڕۆژەیی نەگۆڕدرا؛ تەنیا ئەم ئەنجامە لە تۆماری پشکنین زیاد کرا. `main`، live index و deployment دەستکاری نەکران.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
