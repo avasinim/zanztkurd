@@ -414,3 +414,18 @@ ViRAScience دەقی نمایەکراوی 19 لاپەڕە پیشان دەدات�
 
 ### سنووری بەڵگە
 ئەم زیادکراوە تەنها لەسەر پوختە و metadataی بڵاوکراوەکان دامەزراوە. هیچ نموونەی وشەیی، پاشگر یان یاسای وردی نوێ لە دەقی نەخوێندراوی وتارەکان دروست نەکراوە.
+
+
+## پاشکۆی بەڵگەی نوێی مۆرفۆفۆنۆلۆژی (توێژینەوەکانی 2025)
+
+### ١. هاوئاوازبوونی بزوێن — Fattahi & Belyaev
+وتار: “Vowel Harmony in the Optimality Theory-Candidate Chains and the Optimal Interleaving Models: A Case Study in Kalhori Kurdish”، *Journal of Western Iranian Languages and Dialects*، 13(50)، پاییزی 2025، 23–38. داتاکە لە 15 قسەکەری کەڵهوڕی کۆکراوەتەوە. تایبەتمەندیی [o] بە شێوەی دواوە تا لێواری چەپی کردار بڵاودەبێتەوە؛ بەڵام لە نێوان گیرەکی هاوبەندیی [=o] و کۆتایی کرداردا هاوئاوازبوون ڕوونادات. بۆ ڕوونکردنەوەی بوون و نەبوونی پرۆسەکە پێویستە ئاڵوگۆڕی قۆناغە مۆرفۆلۆژی و دەنگسازییەکان لەبەرچاو بگیرێن. Magiran: https://www.magiran.com/paper/2911076/vowel-harmony-in-the-optimality-theory-candidate-chains-and-the-optimal-interleaving-models-a-case-study-in-kalhori-kurdish?lang=en
+
+### ٢. جووڵەی مۆرفیم — Jafari & Fattahi
+وتار: “Morph Movement as a Vowel Hiatus Resolution in Kalhori Kurdish”، *Journal of Linguistics & Khorasan Dialects*، 16(37)، 2025، 87–110. 20 کاتژمێر چاوپێکەوتن لەگەڵ 15 قسەکەری کەڵهوڕی. گیرەکی جێناوی سێیەمی تاک لە هەندێک ژینگەدا دەگوازرێتەوە؛ ئەم جووڵەیە لە نزیکی گیرەکی کردار و گیرەکی جەخت، و لە کۆبوونەوەی دوو و سێ بزوێنیشدا ڕوودەدات. Magiran: https://www.magiran.com/paper/2840222/morph-movement-as-a-vowel-hiatus-resolution-in-kalhori-kurdish-an-optimality-theoretic-account?lang=en
+
+### ٣. ڕیزبەندیی ڕێکارەکانی چارەسەری کۆبوونەوەی بزوێن — Jafari & Fattahi
+وتار: “Preference in Strategies of Hiatus Resolutions”، *Journal of Language Science*، 12(21)، بەهاری-هاوینی 2025، 169–204. داتا لە 15 قسەکەری کەڵهوڕیی گیلان‌غرب و پرسیارنامەی دوو قسەکەر کۆکراوەتەوە. ڕیزبەندیی ڕێکارەکان: زیادکردن، دروستکردنی glide، سڕینەوە؛ سڕینەوە وەک ڕێکاری کۆتایی دەردەکەوێت. Magiran: https://www.magiran.com/paper/2894369/preference-in-strategies-of-hiatus-resolutions-an-optimality-theoretic-account-of-clitics-in-kalhori-kurdish?lang=en
+
+### سنووری پشکنین
+هەموو زانیارییەکان لە پوختە و metadataی بڵاوکراوەکان وەرگیراون؛ دەقی تەواو لە Magiran بە ئەندامێتی بەردەستە. هیچ نموونەی وشەبەوشە یان فۆرمی کوردی-عەرەبی لە پوختەوە دروست نەکراوە.
