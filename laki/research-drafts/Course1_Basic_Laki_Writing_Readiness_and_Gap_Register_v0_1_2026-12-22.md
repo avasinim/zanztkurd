@@ -389,3 +389,12 @@
   - Word boundaries/half-space: `71c6dc841b2ba4aacf1ce9be61d693f2bb1c730d`
   - Writing systems: `5fa2a88b78f87645514b3e67bfabea7f43aa6308`
 - دۆخی کار هێشتا ڕەشنووسە؛ تاقیکردنەوەی بینراوی وێبگەڕ/مۆبایل/چاپ و پەسەندی مامۆستا و قسەکەران پێویستە. هیچ گۆڕانکارییەک لە `main`، activation یان deployment نەکرا.
+
+
+## 103. پشکنینی CI و دۆخی تۆمارکردنی وانەکان — 2026-12-23
+
+- لە `lessons/index.json` لەسەر برانچی کاری ئێستا پشکنین کرا: JSON دروستە و هیچ `id`، `courseId` یان `language` ـێک بە `laki`/`lki` تۆمار نەکراوە. SHAی فایل: `31fbda7326cc32b66b021430cb92ea00e75ae9ec`.
+- `laki/publication-manifest.draft-template.json` هێشتا `status: draft` ـە؛ هەردوو کۆرس تۆمارن بەڵام `lessonCount: null` و `lessons: []` ـیان هەیە. ئەمە بە مەبەستە، چونکە ژمارە و زنجیرەی فەرمیی وانەکان هێشتا پشتڕاست نەکراونەتەوە.
+- GitHub Actions بۆ پشکنینی publication manifest لەسەر کۆمیتی `400cc2a19a52db7807f247094774793c0f86ae5f` سەرکەوتوو بوو؛ هەموو هەنگاوەکان، لەوانەش پشکنینی پێکهاتە و JSON Schema، `success` بوون. Run: `https://github.com/avasinim/zanztkurd/actions/runs/51277899174`.
+- ئەم CI ـە تەنیا دروستیی پێکهاتەی manifest دەسەلمێنێت؛ پەسەندی ناوەڕۆکی زمانەوانی، قسەکەر، مامۆستا، تاقیکردنەوەی فێرخواز یان مۆڵەتی بڵاوکردنەوە نییە.
+- پشکنینی pathway validator لە workflow ـی تایبەتی خۆیدا تەنیا بۆ `main` و Pull Request بۆ `main` دیاریکراوە؛ لەم برانچییەدا ئەو workflow ـە بەخۆکار جێبەجێ نەبوو. هیچ PR، merge، `main` change، activation یان deployment لەم هەنگاوەدا نەکرا.
