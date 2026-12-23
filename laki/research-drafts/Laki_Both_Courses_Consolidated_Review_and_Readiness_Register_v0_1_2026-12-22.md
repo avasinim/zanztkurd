@@ -977,3 +977,15 @@ Laki_Pilot_A_B_C_Field_Session_Operations_and_QA_Checklist_v0_1_2026-12-22.md
 - هیچ گۆڕانکارییەک لە `main`، `lessons/index.json` یان deployment نەکرا؛ تەنیا scriptی پشکنین زیاد کرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 65. CI ـی publication manifest و پشکنینی واقعیی schema — 2026-12-22
+
+- Workflowی `.github/workflows/validate-laki-publication-manifest.yml` زیاد کرا و fetch-back SHAی `07c789dcc7c27f7f9f8378b3bdde80d5a574f606` پشتڕاست کرا.
+- Runی یەکەم `51266415843` لە commitی `9fa702a258ced8ee9021c00096b09a91a243d18e` تاقیکردنەوەی ساختاریی Pythonی بە سەرکەوتوویی تەواو کرد.
+- Workflow نوێکرایەوە بۆ ئەوەی JSON Schema 2020-12 بە `jsonschema` package پشکنین بکات؛ commitی workflow `b3f99fe3d7513886771f874e762a54f51a82267f` ـە.
+- Runی دووەم `51266485503`، job `158360747437` بە دۆخی `completed/success` کۆتایی هات. هەردوو stepی `Validate draft publication manifest` و `Validate manifest against JSON Schema` سەرکەوتووبوون.
+- ئەمە یەکەم پشتڕاستکردنەوەی CI ـی واقعیی schema و ساختاری template ـە؛ بەڵام تەنیا templateی draft پشکنراوە، نە وانەکان و نە بڕیاری بڵاوکردنەوە.
+- Workflow لە push بۆ لقەی کار و pull request بۆ `main` کار دەکات. هیچ merge، گۆڕانکاریی `main`، زیادکردن بۆ `lessons/index.json` یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
