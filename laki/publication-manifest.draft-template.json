@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "language": "lki",
+  "status": "draft",
+  "publicationPolicy": "Draft only. Do not publish or add lesson entries to lessons/index.json until each learner-facing lesson has source review, variety attribution, language review, progression tests, and explicit publication approval.",
+  "courses": [
+    {
+      "id": "laki-orthography",
+      "number": 1,
+      "title": "ڕێنووسی سەرەتاییی لەکی",
+      "status": "original-lesson-text-recovery-required",
+      "lessonCount": null,
+      "lessons": [],
+      "notes": [
+        "Historical lesson sequence and original learner-facing text remain unrecovered; do not infer numbered lessons from research drafts.",
+        "Avasin orthography remains a project proposal, not a universal Laki standard."
+      ]
+    },
+    {
+      "id": "laki-morphology",
+      "number": 2,
+      "title": "ڕێزمان و مۆرفۆلۆژیی لەکی",
+      "status": "proposed-syllabus-and-research-strands; canonical-sequence-unresolved",
+      "lessonCount": null,
+      "lessons": [],
+      "notes": [
+        "The 24-theme outline is provisional; historical numbering conflicts remain unresolved.",
+        "Supplementary research strands numbered 671–695 are not canonical website lesson IDs."
+      ]
+    }
+  ]
+}
