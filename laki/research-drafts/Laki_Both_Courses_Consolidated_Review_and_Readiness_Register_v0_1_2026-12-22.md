@@ -966,3 +966,14 @@ Laki_Pilot_A_B_C_Field_Session_Operations_and_QA_Checklist_v0_1_2026-12-22.md
 - هیچ گۆڕانکارییەک لە `lessons/index.json`، `main` یان deployment نەکرا؛ ئەم manifest ـە تەنیا بنەمای کار و ڕەشنووسە و بڕیاری بڵاوکردنەوە نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 64. زیادکردنی validator ـی ساختاری بۆ draft publication manifest — 2026-12-22
+
+- Scriptی standard-library Python زیاد کرا: `laki/scripts/validate_publication_manifest.py`، commit `ac0f4af6d4160c9fcefc0827f65ae8623a6e0284`، fetch-back SHA `ff77eca8042a9b96877d8167d9230daa0872df84`.
+- Validator دوو course ID، ژمارەی کۆرس، title/status، lessonCount، ژمارەی دووبارە، pagePath، sourceRefs و progressionStatus دەپشکنێت؛ لە دۆخی draftدا lessonCount دەبێت null و pagePathی هیچ وانەیەک نابێت دیاری بکرێت.
+- Script فایلەکانی schema و draft template لە شوێنی دیاریکراو دەخوێنێتەوە و هەڵەکان بە exit code 1 ڕادەگەیەنێت. خۆی بە ئاشکرا دەڵێت کە جێگرەوەی JSON Schema validator نییە و ناوەڕۆکی وانە پەسەند ناکات.
+- Script fetch-back کرا و 121 هێڵی کۆدی گەڕێنراوە پشتڕاست کرایەوە. بەهۆی نەبوونی runtimeی ڕاستەوخۆی ئەم connector ـە بۆ جێبەجێکردنی Python لەسەر checkoutی لق، script لەم هەنگاوەدا نەکراوە؛ CIیش هێشتا پێوە نەبەستراوە. بۆیە هیچ بانگەشەیەک بۆ PASSی execution ناکرێت.
+- هیچ گۆڕانکارییەک لە `main`، `lessons/index.json` یان deployment نەکرا؛ تەنیا scriptی پشکنین زیاد کرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
