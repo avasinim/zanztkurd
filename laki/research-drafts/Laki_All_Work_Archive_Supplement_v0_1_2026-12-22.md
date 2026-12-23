@@ -414,3 +414,16 @@
 - پشکنینی وێنەی pp.67–68 و pp.167–169، گوێگرتن لە `[2:15]`، `[2:16]` و `[laki_conv_1, 31:24–31:25]`، speaker validation و Sorani proofreading ماون؛ `HOLD`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+# زیادکراوی پاشکۆ — پشکنینی یەکپارچەیی کۆرسی دووەم، 2026-12-23
+
+## ٤٠ ڕەشنووس، ٤٠ audit و سیلابسی پێشنیارکراو
+- treeی لقی کار پشکنرا: ٤٠ learner draftی ژمارەدار، ٤٠ source auditی تایبەتی، خشتەی ٢٤ بابەت، crosswalkی ٤٠ draft، crosswalkی مێژوویی ٣٥–٧٧، checklistی کۆتایی و priority gap roadmap هەن.
+- پشکنینی یەکپارچەیی: `Course2_40_Draft_Curriculum_Integrity_and_Publication_Gate_Audit_2026-12-23.md`؛ commit `666c3dd15dabf10928849b65c2047b331ae0e5c0`.
+- ٢٤ بابەتی پێشنیارکراو هەموویان نزیکترین ڕەشنووسیان هەیە، بەڵام هیچ‌کام بە تەواو و پەسەندکراو نیشان نەدراون. overlapی pronouns/clitics، adpositions، particles، complex predicates، adjectives/adverbs و nominal suffixes پێویستی بە بڕیاری فێرکاری و بەڵگەی ڕاستەوخۆ هەیە.
+- ناکۆکیی مێژوویی ژمارەکانی ٣٥–٤٠ هێشتا کراوەیە؛ ژمارەی فایلەکانی ئێستا بە ژمارەی فەرمیی وانە دانانرێت. هیچ فایلێک نەگوازرایەوە و دووبارە ژمارەدار نەکرا.
+- checklistی A–H بۆ هەموو وانەکان تەواو نییە؛ وێنە، دەنگ، قسەکەر، ژمارەی سیلابس و پەسەندی publication هێشتا گەیتی سەرەکیین.
+- readiness register §81؛ fetch-back SHA `102acab1edd1a696b0f08a4462ee4336a091e822`؛ commit `55a73b5e7065c091e1217f8a15340ce17c5f8598`.
+- بڕیار: `HOLD`؛ main/catalog/manifest/production/live نەگۆڕدراون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
