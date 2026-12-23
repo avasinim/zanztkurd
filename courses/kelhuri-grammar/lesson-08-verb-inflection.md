@@ -210,7 +210,7 @@
 |---|---|---|---|---|---|---|
 | کردن (kərdən)، پەڕە ٨١ | kərdəm | kərdi | kərd | kərdim | kərdin | kərdən |
 | بوون (būwən)، پەڕە ٨٣ | būm | būd | bū | būm | būn | būn |
-| دایەن (dāyən)، پەڕە ٨٥ | dâm | dây | dâ | dâym | dâyn | dân |
+| دایەن (dāyən)، پەڕە ٨٥ | dam | day | da | daym | dayn | dan |
 | خانەسەن (xanesən)، پەڕە ٨٧ | xanəsəm | xanəsi | xanəs | xanəsim | xanəsin | xanəsən |
 | دەیەن (dəyən)، پەڕە ٨٩ | dim | did | di | dim | din | din |
 
