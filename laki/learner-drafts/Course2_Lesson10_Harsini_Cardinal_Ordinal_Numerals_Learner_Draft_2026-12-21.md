@@ -163,7 +163,7 @@ Fattah (2000:304) زنجیرەیەکی جیاوازی ڕیزبەندی بە زی
 تاقیکردنەوە: ١. ڕاست. ٢. ڕاست. ٣. ڕاست. ٤. هەڵە. ٥. ڕاست.
 
 ## سەرچاوەکان
-Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.7.1، لاپەڕە چاپکراوەکانی 121–122؛ §3.7.2، لاپەڕە چاپکراوەکانی 123–124. DOI: 10.20378/irb-51703. DOI: 10.20378/irb-51703.
+Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.7.1، لاپەڕە چاپکراوەکانی 121–122؛ §3.7.2، لاپەڕە چاپکراوەکانی 123–124. DOI: 10.20378/irb-51703.
 Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: études linguistiques et dialectologiques*. پ. ٣٠٤ (وەک لە Belelli گوازراوەتەوە).
 
 **تێبینیی پەسەندکردن:** لاپەڕە چاپکراوەکانی ١٢١–١٢٤ بپشکنە؛ فۆرمە کۆرپەسییەکان لە فۆرمە ڕاپرسی/DoBeS ـەکان جیا بکەرەوە؛ نموونەی (٢١٨) و کورتبوونەوەی =ö بە دەنگ بپشکنە؛ دابەشکردنی نموونەکانی duān و گۆڕانی دەنگیی پاشگری ژمارەی ڕیزبەندی پشکنین بکە؛ زنجیرەی -īn بە شێوەی تێبینیی بەراوردی جیاواز بهێڵەوە؛ زمانەوانێکی شارەزا بە هارسینی و پێداچوونەوەی سۆرانی پەسەندی بکەن.
