@@ -1780,4 +1780,15 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 
 **بەڵگە و سنوور:** چاکسازییەکە تەنیا ڕوونیی وەڵامنامە زیاد دەکات. هەڵسەنگاندنی image-levelی لاپەڕەکان، هاوتەریبکردنی دەنگ و دەق، و پەسەندی قسەکەر/مامۆستا هێشتا pending ـن. هاوتای QA: بەشی 39.
 
+
+## 142. پشکنینی CI و دۆخی publication manifest — 2026-12-23
+
+**لقی کار:** `work/laki-course-completion-2026-12-21`؛ head commit لە کاتی پشکنین `3730aa0ca6ade504d26137a55ff6791ccc933f0b`.
+
+**CI:** GitHub Actions run `51293080543` بۆ head commit سەرکەوتوو بوو. دوو هەنگاوی سەرەکیی تاقیکردنەوە بە سەرکەوتوویی تەواو بوون: `python laki/scripts/validate_publication_manifest.py` و پشکنینی `laki/publication-manifest.draft-template.json` بە JSON Schema Draft 2020-12. ئەم CI ـە پشکنینی manifest و schema ـە؛ نابێت بە تاقیکردنەوەی زمان، دروستی وانەکان، پەیوەندیی navigation یان readinessی بڵاوکردنەوە هەڵە بگیرێت.
+
+**دۆخی catalog:** `lessons/index.json` لە لقی کارەکەوە خوێندرایەوە؛ blob SHA `31fbda7326cc32b66b021430cb92ea00e75ae9ec`؛ هیچ `laki` entry ـی تێدا نییە. Template ـی manifest blob SHA `90a5eb33e0d1c57b0f989656060b92b37d0c103a` هەردوو کۆرسی بە `status: draft` و `lessons: []` پیشان دەدات؛ بۆ کۆرسی یەکەم گەڕانەوەی دەقی مێژوویی و ڕیزبەندی پێویستە، بۆ کۆرسی دووەمیش ڕیزبەندیی 24 بابەت و ژمارەسازیی کۆن هێشتا یەکلاکەرەوە نییە.
+
+**بڕیاری ئەم پشکنینە:** CI سەرکەوتووە، بەڵام تەنیا manifest/schema validate کردووە. هیچ گۆڕانکارییەک لە `lessons/index.json`، `main`، deployment یان داتای بەرهەمهێنان نەکراوە. هەردوو کۆرس هێشتا draft ـن و بڵاوکردنەوەیان ڕێگەپێدراو نییە تا مەرجەکانی سەرچاوە، زمان، ڕیزبەندی و پەسەندی فەرمی تەواو بن.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
