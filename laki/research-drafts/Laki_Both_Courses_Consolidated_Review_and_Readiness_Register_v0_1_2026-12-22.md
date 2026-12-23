@@ -1365,3 +1365,13 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 - ماتریسی `Course2_Historical_35-77_to_Current_40_Drafts_Crosswalk_v0_1_2026-12-22.md` بە بەشی ٤ی خۆی ژمارەکانی checkpointی 2026-12-06 بۆ ٣٥–٤٠ ڕوون دەکاتەوە: Past Subjunctive، Present Perfect، Pluperfect، Infinitive/Past Participle، Verbal-system summary، Coordination. ئەمانە لەگەڵ وانەکانی ئێستا ٣٥–٤٠ (arin/varin، disjunctive/negative conjunctions، postverbal particles، complex verbs، definite suffix/clitic، indefinite suffixes) هاوتا نین.
 - Closeout Snapshotی 2026-11-28 زنجیرەی ٣٥–٤٠ی جیاوازی هەیە: Complement clauses، Adverbial clauses، Conditionals، Word formation، Conversion، Compounds. ئەمیش لەگەڵ زنجیرەی checkpoint و ڕەشنووسە ئێستاکان جیاوازە. ژمارەی مێژوویی بە هیچ ڕەشنووسێکی ئێستا نەدراوەتەوە.
 - بڕیاری کار: هیچ ژمارەدانان، گواستنەوە، یەکخستن یان سڕینەوەی وانەکان ناکرێت تا سەرچاوەی مێژوویی و سیلابسی فەرمی بە بڕیاری پەسەندکراو یەکلا نەکرێنەوە. ٢٤ بابەت هێشتا پێشنیارە؛ ٤٠ ڕەشنووسیش هێشتا ڕەشنووسن. هیچ `lessons/index.json`، `main`، deployment یان production data نەگۆڕدرا.
+
+
+## 105. زیادکردنی ڕەشنووسی وانەی پێشنیاری ١٥ — 2026-12-23
+
+- ڕەشنووسی فێرخواز دروست کرا: `Course1_Proposed_Topic15_Sound_Writing_Correspondence_Evidence_Learner_Draft_2026-12-23.md`.
+- ناوەڕۆک: جیاکردنەوەی دەنگ/فۆنیم/گرافیم/فۆرمی سەرچاوە؛ ڕێکاری ٩-خانەیی بۆ هەر نموونە؛ پشکنینی کۆنتراستی فۆنیمی، دابەشبوونی دەنگ، ناوچە و جۆری سەرچاوە؛ ڕاپۆرتکردنی ناکۆکی؛ چالاکی؛ ٥ پرسیاری تاقیکردنەوە و کلیلەوەڵام.
+- نموونەکانی DEMO-01 و DEMO-02 بە ڕوونی ساختەی ڕێکارین، نەک وشەی لەکی. هیچ هاوتاییی گرافیم/دەنگ، inventory یان ستانداردێک پەسەند نەکراوە.
+- فایلی نوێ دووبارە هێنرایەوە؛ بەشی کلیلەوەڵام و کۆتاییی ئاڤاسین لە دوا هێڵ پشتڕاست کرانەوە.
+- پشکنینی مامۆستا، قسەکەران، سەرچاوەی لاپەڕە/دەنگ و پەسەندی پڕۆژە هێشتا پێویستن. ڕەشنووسەکە بڵاوکراوە نییە.
+- هیچ گۆڕانکارییەک لە `lessons/index.json`، `main`، داتای بەرهەمهێنان یان deployment نەکرا.
