@@ -1,0 +1,20 @@
+name: Validate Laki draft publication manifest
+
+on:
+  push:
+    branches: ["work/laki-course-completion-2026-12-21"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  validate-laki-publication-manifest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Validate draft publication manifest
+        run: python laki/scripts/validate_publication_manifest.py
