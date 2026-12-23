@@ -218,3 +218,66 @@ ma təwām la lāy ta kār bokam ..wat wa ?arwāw
 
 ### بەشی کۆتایی پاشکۆی خانیان — پەڕەکانی ١٣٢–١٤٢
 پشکنینی وێنەییی پەڕە چاپکراوەکانی ١٣٢–١٤٢ (PDF ١٤١–١٥١) ئەم ڕیزبەندییەی پشتڕاست کردەوە: پەڕەکانی ١٣٢–١٣٣ بەردەوامی شیعرن؛ ١٣٤–١٣٦ بەشە شیعرییە جیاوازەکانن؛ لە ١٣٧ەوە سەردێڕی «داستان» و دەقی چیرۆک دەست پێدەکات و تا دوا پەڕەی فایل، واتە پەڕەی چاپکراوی ١٤٢، بەردەوامە. پەڕەی ١٤٢ دوا پەڕەی PDF ـە، بەڵام کۆتایی کتێب یان کۆلوفۆن بە ڕوونی دیار نیە؛ بۆیە ئەمە تەنها سنووری فایلە بەردەستەکەیە. ئەم دەقانە بۆ پاراستنی پاشکۆی ئەدەبی هەڵدەگیرێن، نەک وەک بەڵگەی ڕاستەوخۆی وانەکانی ڕێزمان و مۆرفۆلۆژی.
+
+## گواستنەوەی وشەبەوشەی چیرۆک — پەڕەکانی ١٣٨–١٤٠
+
+وێنەی ڕاستەوخۆی PDF پەڕەکانی ١٤٧–١٤٩ (پەڕە چاپکراوەکانی ١٣٨–١٤٠) بە ٣٠٠ dpi خوێندرایەوە. هێڵەکانی خوارەوە تەنها وەک گواستنەوەی دەقی لاتینیی چاپکراو تۆمار کراون؛ نیشانەکانی ?، بزوێنە درێژەکان، پیتە گەورە/بچووک و خاڵبەندی تا ئەو جێیەی لە وێنەدا دیارن پارێزراون.
+
+**پەڕەی چاپکراوی ١٣٨ (PDF p.147)**
+
+```text
+, bəcud ?ima wa yay rêyâ
+balkəm kârê xâsêg bûnêdaw
+?əgariš gicalêg ?ərâmân payâ bü
+?əwaka bâyad ?aw kwəmâkê
+?əy də dâriša šâtmân bun.
+,dârê lâ râs baxtə mənə
+dâr lâ cap la baxtə ta bud.
+,har kam lay dârayla sawnz man
+nišânə yasa xâwanê xwašbaxta.
+,gar zard büwu cərüšyâ
+bzân xâwanê bad baxtaw gərftâra.
+bâyad cəg ?aw məayâtê
+,wa ?əy paymâna la yak cakyân
+```
+
+**پەڕەی چاپکراوی ١٣٩ (PDF p.148)**
+
+```text
+hât wa rê lâ râsâ Ceg
+nəhâtiš wa rê lâ capâ
+can
+,řužu can šaw rê kərdən
+tâ yag har kâm yân kâreg payâ kərd.
+,hât la lâŷ tâjrêg dasê cəgaw kâr
+?aw tâjara mnâl nayâšt
+hât bü wa kwərê.
+Can sâlêg la lâŷ kâr kərd tâ
+xway bü wa tâjər zəwar dasêg.
+wasyat kərd.waxtêg tâjər mərd
+dârâyə wa hât bərasê
+?əy jura hât wa zənay xâsêg das payâ kərd.
+, nəhât wa rê ganêgâ cüd
+Rêg ga gstê küwaw kwəcag bü
+```
+
+**پەڕەی چاپکراوی ١٤٠ (PDF p.149)**
+
+```text
+Cəyanəgu wərsəg wa dəyakayg rasi.
+têr xwârdu šakatiyə dârcəg düwây yag
+mənay kâr kərd.
+yakəg la mərdəmə ?aw dəyaka
+?adrəsə ?arwâwêg dâ wa pê
+?arwâw kârg araylə fərayg dâšt .
+?əy qərə saxt wa payân gərtüd
+kasêg walyâ ?aw sar nawər düd
+nəhât cəg wa lâŷ ?ərâ kâr.
+?arwâw kwl cəštêg wat wa pê
+Wat ?əgar layra bətwây kâr bəkayd
+bâyad har cəga ma ?üšm
+bê cünu cərâ ?anjâm baydu
+dangiş nakayd
+```
+
+**سنووری گواستنەوە:** ئەم هێڵانە گواستنەوەی بینراوی چاپن، نە نووسینی ستاندارد یان دەقی پەسەندکراوی خوێندکار. لە چەند شوێنێکدا جیاوازیی نیشانە و شێوەی پیت لە چاپەکەدا هەیە؛ بۆیە پێویستە پێش شیکردنەوەی مۆرفۆلۆژی، واتایی یان گواستنەوە بۆ نووسینی کوردی-عەرەبی لەلایەن قسەکەری شارەزاوە پشتڕاست بکرێنەوە. هیچ وەرگێڕان، ڕێکخستنی ڕستە یان فۆرمی نوێ زیاد نەکراوە.
