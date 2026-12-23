@@ -771,3 +771,14 @@
 - ResearchGateی Oxford chapter (2026) داوای Request Full-text PDF پیشان دەدات، بەڵام ئەوە بابەتێکی جیاوازە و هیچ بەڵگەیەک بۆ full textی Geravand نییە.
 - Auditی وانەی ٣ نوێ کرایەوە و fetch-back پشتڕاست کرا: `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12-22.md`، SHA `ea756e9700a828d476146c686935b9a0ec477a0e`.
 - ڕێگای داهاتوو: داوای نوسخەی نووسەر لە نووسەرەکان/گۆڤار؛ تا وەرگرتنی فایل، هیچ IPA inventory یان ڕوونکردنەوەی compound vowels لە خۆمانەوە زیاد ناکرێت. Learner draft و main/live نەگۆڕدرا؛ دۆخ HOLD.
+
+## ٧٠. Auditی سەرچاوەی وانەی ٢ — سیستەمی بزوێنەکانی هەرسین — 2026-12-23
+
+- Belelli (2021)، §2.2، p.54، inventoryی نۆ فۆنیمی core پشتڕاست دەکاتەوە: /ī, ü, u, i, e, ö, o, a, ā/. §2.2.1، pp.55–58، دوو شێوەی laxی نزیک بە /e,o/ لە وشە قەرزگیراوە کەمتر یەکخراوەکاندا وەک marginal جیا دەکاتەوە.
+- کێشەی دۆزراوە لە learner draft: لە Table 5دا (e),(o) وەک نیشانەی marginal لێکدراونەتەوە؛ ئەمە نابێت بە دڵنیایی بکرێت، چونکە /e,o/ لە لیستی نۆ فۆنیمی core دان و §2.2.1 شێوە lax ـە marginal ـەکان جیا دەکاتەوە. پێویستە نادڵنیایی نێوان table typography و prose بپارێزرێت تا وێنەی چاپی پشکنین بکرێت.
+- §2.2.2، pp.58–59، minimal/near-minimal pairsی نموونەکانی وانە (dir/dīr، si/se، si/so، piř/pař) پشتڕاست دەکاتەوە؛ gloss و exact form هێشتا پێویستی بە proofreadingی ورد هەیە.
+- §2.3، pp.59–60، «diphthong-like sequences» دەناسێنێت، بەڵام لە زۆربەی دۆخەکاندا وەک VC/CV cluster شیکاریان دەکات؛ /ey/ و /wi/ لەم توێژینەوەیەدا فۆنیمی سەربەخۆ نین.
+- Auditی نوێ دروست کرا: `Course1_Lesson02_Harsin_Vowel_System_Source_Audit_2026-12-23.md`؛ commit `b93c8ae7a11b7cd1e24b38b250be4bee04c561df`.
+- کارە ماوەکان: وێنەی چاپی pp.54–59، چاکسازی learner draft، پشکنینی چوارخانەییی فۆرم/segmentation/gloss/analysis، پرسیاری تحلیلی، Sorani proofreading، WAV listening و Harsin speaker validation. لەم پاسەدا learner draft نەگۆڕدرا؛ main/live deployment نەکرا؛ دۆخ HOLD؛ CI پشتڕاست نەکراوە.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
