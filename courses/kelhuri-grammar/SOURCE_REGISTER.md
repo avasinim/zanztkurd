@@ -730,3 +730,16 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 **وردەکاریی یاسای 2022:** /na-/ لە سیلابی کراودا دەمێنێتەوە؛ لە سیلابی داخراودا لەگەڵ glide هاوگونجانی شوێنی دەنگی دەکات، بە مەرجی ئەوەی دوو توخمە بەرزەکان لە یەک سیلابدا کۆنەبنەوە. داتا تێکەڵەی چاوپێکەوتنی کەڵهوڕی و توێژینەوەکانی پێشوو لە کەڵهوڕی و سۆرانییە؛ داتای سۆرانی لە بەڵگەی کەڵهوڕی جیا دەکرێتەوە.
 
 **دەستگەیشتن:** وتاری 2023 لە ViRAScience بە 19 لاپەڕەی نمایەکراو هەیە؛ بەڵام OCRی خشتەکان و نموونەکان بۆ گواستنەوەی وشەبەوشە ناتەواوە. Magiran تەنها پوختەی وتاری 2023 پیشان دەدات و دەقی تەواوی بە پارە/ئەندامێتی بەردەستە.
+
+
+### Karami, Tafakkori Rezai & Gheitury (2020) — conversion
+- Elham Karami, Shojaa Tafakkori Rezai, Amer Gheitury. “A Study of Conversion in Kalhori Kurdish.” *Journal of Iranian Dialects & Linguistics*, 5(1), 2020, pp. 135–154.
+- Magiran: https://www.magiran.com/paper/2232870/a-study-of-conversion-in-kalhori-kurdish?lang=en
+- داتا لە دوو فەرهەنگ کۆکراوەتەوە: Karimpur, *Xowrhalaat* (1380) و Jalilijan, *Baashur* (1385). پوختە ئاراستەکانی ناو→کردار، هاوەڵناو→کردار و کردار→ناو دەستنیشان دەکات.
+- دەقی تەواو لە Magiran بە ئەندامێتی بەردەستە؛ لەم پشکنینەدا تەنها پوختە و metadata خوێندراوەتەوە. نموونەی وشەیی لە دەقی تەواو وەرنەگیراوە.
+
+### Sajjadifa & Kasani (2023) — complex word formation
+- Vahid Sajjadifa, Nastaran Kasani. “Analysing Word-Formation Processes of Complex Words in Folk Poems and Songs in Kalhori Kurdish Language: Based on Samples form Analysing Ganjinehay-e Bar Bad-e Yad.” *Journal of Kurdish Literature*, 9(2), 2023, pp. 263–296.
+- Magiran: https://www.magiran.com/paper/2686638/analysing-word-formation-processes-of-complex-words-in-folk-poems-and-songs-in-kalhori-kurdish-language-based-on-samples-form-analysing-ganjinehay-e-bar-bad-e-yad?lang=en
+- داتا: شیعر و گۆرانیی کەڵهوڕی لە کۆکراوەی ئیبراهیم ڕەحیمی زەنگەنە و هاوکارانی. چوارچێوە: سێزدە پرۆسەی Shaghaghi (2007). ئەنجامی پوختە: لێکدان، داڕێژان، لێکدان-داڕێژان، دووبارەکردنەوە و کورتکردنەوە؛ پۆلەکان ناو، هاوەڵناو، ئاوەڵکار و چاوگ؛ پێکهاتەکان بە پایگانی پێناسە کراون.
+- دەقی تەواو لە Magiran بە ئەندامێتی بەردەستە؛ لەم پشکنینەدا پوختە و metadata پشکنراون، نە نموونە و خشتەکانی دەقی تەواو.
