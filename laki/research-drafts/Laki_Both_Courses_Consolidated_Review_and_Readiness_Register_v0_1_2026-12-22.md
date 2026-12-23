@@ -1696,4 +1696,16 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 - `ʕazā` وەک mourning/funeral observance ڕوونکرایەوە.
 - QAی دەقی دیجیتاڵی بەردەوامە؛ پەسەندی speaker/community و وێنەی چاپکراو هێشتا پێویستن.
 
+## 134. Correction: dependent vs descriptive evidence boundary — 2026-12-23
+
+**ئەم بەشە بەڵگەی ڕاستکەرەوەی بەشەکانی 131–133 ـە؛ هەر شوێنێک لەو بەشانەدا پێچەوانەی ئەم بەڵگەیە بێت، ئەم بەشەی نوێ پێشینەی هەیە.**
+
+- §4.3.2ی Belelli (2021) دەڵێت determinative compounds دەتوانن dependent یان descriptive بن؛ بەڵام پێناسەی qualifier + qualified noun و جێگۆڕکێی پێش/دوای head بە ڕوونی بۆ **descriptive compounds** دەخاتەڕوو، نەک dependent. بۆ dependent نابێت ئەم پێناسەیە بەکاربهێنرێت.
+- نموونەی dependentی بەڵگەدار لە هەمان §4.3.2: `hāɫuzā`, `āmuzā`, `mīmzā`, `pīšazā`, `birārzā`, `ditarzā`, `kwiřarzā`, `nöwzā(d)`, `qwitqwitkara`, `(māɫ)hāɫunīšāndara`, `dasgīrānī`, `nāmzadī`.
+- `sā māɫ` و `sāhib ʕazā` تەنیا وەک lexical entries لە فەرهەنگدا هاتوون؛ بەڵگە نییە لە §4.3.2دا وەک dependent compound پۆلێن کرابن. پۆلێنکردنی پێشوویان لابرا.
+- فۆرمەکانی `šübirā`, `birāžin`, `bowažin`, `hāɫužin`, `mamužin` و نموونەکانی N+Nی تر لە لیستی dependentی §4.3.2 لابران؛ تا locatorی سەرچاوە و شیکردنەوەی جیاواز نەبێت، نابێت وەک نموونەی ئەو پۆلە بنووسرێن.
+- پرسیاری quizی qualifier/head بۆ dependent هەڵە بوو؛ ئێستا بە پرسیاری `-r`ی کۆنی oblique و ناسینەوەی `hāɫuzā` گۆڕدرا.
+- دۆخی ئێستا: learner draft و QA audit چاک کراون؛ source-text review لە extractی PDFی کتێبدا کراوە. پشکنینی وێنەی چاپکراو، audio-text alignment و پەسەندی قسەکەر/مامۆستا هێشتا پێویستن.
+- سەرچاوە: Belelli (2021), §4.3.2, pp.222–225؛ extractی PDFی کتێب.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
