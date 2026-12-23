@@ -784,3 +784,14 @@
 - کارە ماوەکان: وێنەی چاپی pp.54–59، پشکنینی چوارخانەییی فۆرم/segmentation/gloss/analysis، پرسیاری تحلیلی، Sorani proofreading، WAV listening و Harsin speaker validation. main/live deployment نەکرا؛ دۆخ HOLD؛ CI پشتڕاست نەکراوە.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## ٧١. وانەی ٢ — پشکنینی بەشی §2.2.1 و نموونە فۆنیمییەکان — 2026-12-23
+
+- دەقی PDFی Belelli (2021)، pp.54–58، پشتڕاست دەکاتەوە کە ٩ فۆنیمی core هەن و دوو دەنگی marginalی زیادە لە وشە قەرزگیراوە کەمتر یەکخراوەکاندا هەن. marginal ـەکان لە ترانسکریپشن بە <e>/<o> و لە Table 5 بە (e)/(o) نیشان دراون؛ لە §2.2.1دا [e̞] و [o̞] بە نموونەی ezdevāj، ejāza و ostoxān ڕوون کراونەتەوە. نابێت ئەم دوو marginal ـە بە inventoryی نۆ فۆنیمی core زیاد بکرێن.
+- بەهای coreی /e/ و /o/ لەگەڵ marginal [e̞]/[o̞] لە ڕەشنووسی فێرخوازدا ڕوونتر کراوەتەوە؛ نووسینی لاتینی هاوشێوە لە transcriptionدا بە دۆخ جیا دەکرێتەوە.
+- نموونەکانی §2.2.2، p.58 پشکنران: dir/dīr، si/sī، si/se، si/so، piř/pař. واتاکانی سەرچاوە پارێزراون، لەوانەش sī ‘thirty’ (also ‘black’). خشتەی نموونەکان بە خانەکانی فۆرمی سەرچاوە، دابەشکردنی مۆرفۆلۆژی، واتای وشەبەوشە و شیکردنەوەی زمانەوانی فراوان کرا.
+- learner draft commitی نموونەکان: e36ccb2ada8e41550d47fcf2b3a2b443e4fc6cb7؛ چاکسازیی ڕوونکردنەوەی core/marginal: d75ab5c2cdb99847fcaa30da1af830d3d754f8ac؛ fetch-back SHAی learner draft پێش گۆڕانکاریی نموونەکان 0102ea78636b6a3859bb6c45bf56349badb138df. پێویستە SHAی کۆتاییی learner draft لە fetch-backی دواوەدا بپشکنرێت.
+- Auditی سەرچاوە نوێکرایەوە، بەشی ٧ زیاد کرا؛ commit 26e4a24b37dbed0eb9052c9c2d8028966d9aea46؛ fetch-back SHA 95aace54d2fcb63c718417c026136457cb33e50b.
+- هێشتا screenshotی چاپی پەڕەکان، پشکنینی WAV، پەسەندکردنی قسەکەری هەرسین، Sorani proofreading و QAی وێب/Unicode ماون. CI پشتڕاست نەکراوە؛ main و live deployment نەگۆڕدراون؛ دۆخ HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
