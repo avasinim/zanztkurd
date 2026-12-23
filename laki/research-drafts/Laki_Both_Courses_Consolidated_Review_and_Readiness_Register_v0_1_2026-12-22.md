@@ -2358,3 +2358,24 @@ GitHub Actions run `51293943815` بۆ head commit `90732e14e13a839f0724774aac406
 - SHA: `7a4b77e09c744a2d714618b8392247d5747be73e`
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 177. جیاکردنەوەی `=a`ی پێشەندی لە `=a`ی لێکدان — 2026-12-23
+
+- لە نموونە دابەشکەرەکانی `māɫa māɫ`، `viɫāta viɫāt`، `šara šar` و `sarbāna sarbān`، `=a` وەک کلیتیکی پێشەندی `va` و gloss ـی `DRCT` ڕوون کرایەوە؛ لە نیشانەی لێکدانی `=a` جیا کرا.
+- `yaka yak` لە گرووپی پێشەندی `=a` لابرا و وەک دەربڕینی هاوەڵکاریی دووبارەکراو تۆمار کرا.
+- `xana va xana` بە پێشەندی تەواوی `va` لە کلیتیکی `=a` جیا کرایەوە.
+- learner draft و ڕاپۆرتی QA نوێ کرانەوە؛ هیچ فۆرمی لەکی normalize نەکرا.
+
+Learner:
+- `Course2_Supplementary_Candidate_Reduplication_and_Compounding_Harsini_Learner_Draft_2026-12-22.md`
+- کۆمیت: `dc375481e1647545c38f6ed8930ce4880ac2bcb9`
+- SHA: `6d19bec1ca3f89306bb29536f27d2158274bea78`
+
+QA:
+- `Course2_Reduplication_and_Compounding_Draft_QA_Audit_v0_1_2026-12-23.md`
+- کۆمیت: `765bc71edb222de7c62bc98150906e495b9ac197`
+- SHA: `919f6c741668627a872a6390ef764b413ddf5630`
+
+**سنووری بەڵگە:** پشتبەستوو بە Belelli (2021)، §3.9.1، p.127 و §3.11.1، pp.131–132 و §4.2، p.220؛ پشکنینی دەنگی قسەکەر هێشتا pending ـە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
