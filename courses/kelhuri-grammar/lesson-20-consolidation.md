@@ -102,3 +102,49 @@
 وێنەی پەڕە چاپکراوەکانی ١٣٨، ١٣٩ و ١٤٠ (PDF پەڕەکانی ١٤٧–١٤٩) بینران. ئەم پەڕانە بەردەوامی هەمان چیرۆکن و دەقی لاتینیی کەڵهوڕی لەگەڵ ڕوونکردنەوەی فارسی لە تەنیشت هەیە. لە پەڕەی ١٣٨دا چەند ڕستەی وەسفی و هەڵسەنگاندن، لە پەڕەی ١٣٩دا بەردەوامی چیرۆکی ڕووداوەکان و لە پەڕەی ١٤٠دا بەشی کۆتاییی ئەو بەشە دەبینرێت.
 
 لەبەر ئەوەی هەندێک نیشانە و پەیوەندیی وشەکان لە وێنەی ئێستادا پێویستیان بە وردبینیی زیاتر هەیە، هیچ ڕستەیەکی نوێ وەک دەقی وشەبەوشەی پشتڕاستکراو زیاد نەکرا. تەنها سنووری پەڕەکان و بەردەوامیی کۆرپەس پشتڕاست کرا؛ شیکردنەوەی ڕێزمانی و گواستنەوە بۆ نووسینی کوردی-عەرەبی هێشتا کراوەیە.
+
+
+## تۆماری وشەبەوشەی بەردەوامی چیرۆک — پەڕەکانی ١٤١–١٤٢
+
+وێنەی پەڕە چاپکراوەکانی ١٤١ و ١٤٢ی کتێبی خانیان (PDF pp.150–151) بینرا. هێڵەکانی خوارەوە بە نووسینی لاتینیی چاپکراو تۆمار کراون؛ نیشانە و شێوە نادڵنیایەکان بە خەمڵاندن ڕاست نەکراونەتەوە.
+
+**پەڕەی چاپکراوی ١٤١**
+
+```text
+məzə karādis fara kama.
+nəhāt qabūl kərdu dasaw kār bū.
+?arwāw wat wa pē
+wa har jiyəgā sagə (saya) rəyanaga cəg
+bāyad taniš la šūnə bəcidu
+?aw jiyə wart bawərid.
+sagag jar mawqayēg wa jiyəlegā cəg
+nəhāt načūwanəs bəcud.
+?arwāwiš wa ?əy xātəra šəlāxa dāwu
+palpaylə saxt lē gart.
+waxtə nān xwārdan lē tawāš
+jurēg nān bəxwayd ke dawra nānaga ?āzā baminē.
+?agar jāmə mas ?ərāy hāwrdan.
+jurēg bəxwayd ke tuzā sarā masāga ?āzā baminē.
+nəhātiš way xātər yaga wa šəlax nakwšyēd.
+```
+
+**پەڕەی چاپکراوی ١٤٢**
+
+```text
+nān naxwārdu das la masišaw nayā.
+nūz wa nūz lāraw bū wu wa saxti ?aw sar barəd.
+Hat yay rūz kaft ?aw hūrə nəhāt.
+rāru paymān . ə bəcud wa ji ?ə tā g way xātəra kaft ?aw.
+waxtēg hāt wa ji qərārəyān rasi
+di dārə xway sawzaw
+dārə nəhāt zardu črūsyāga.
+fāmas rafīqə gan jurēg gir kaftəga.
+cəg la šūnē.
+gardiu gardi tə diyaway.
+waxtēg wa lāy rasi ?axarayəg giyānē bū.
+twās haqē la ?arwāw bəsənēd.
+ma təwām la lāy ta kār bokam ..wat wa ?arwāw
+?arwāw qabūl krod.
+```
+
+**سنووری شیکردنەوە:** ئەم تۆمارە تەنها گواستنەوەی یەکەمە لەسەر وێنەی پەڕەکان. هێڵبەندیی ڕستەکان، پێکهاتەی مۆرفیمی، واتای وشەکان و هاوتای نووسینی کوردی-عەرەبی هێشتا پشتڕاست نەکراونەتەوە. بە تایبەتی هەندێک فۆرم و نیشانەی چاپی لە پەڕەی ١٤٢ نادڵنیان؛ بۆیە پێویستیان بە پشکنینی وێنەی وردتر و قسەکەری شارەزای کەڵهوڕی هەیە. ئەم دەقە نابێت وەک نموونەی خوێندکاری پەسەندکراو یان وەک ڕێنووسی ستاندارد بەکاربهێنرێت.
