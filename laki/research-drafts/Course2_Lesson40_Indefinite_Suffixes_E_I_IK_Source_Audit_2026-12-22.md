@@ -2,7 +2,8 @@
 
 **لق:** `work/laki-course-completion-2026-12-21`  
 **وانەی پشکنینکراو:** `laki/learner-drafts/Course2_Lesson40_Harsini_Indefinite_Suffixes_E_I_IK_Learner_Draft_2026-12-22.md`  
-**سەرچاوەی سەرەکی:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.1.3.2, چاپی لاپەڕە 77–79، نموونەکانی (43)–(58). DOI: 10.20378/irb-51703.
+**SHAی وانەی پشکنینکراو:** `9f877f50ac88271cd78979375c68e57298600f56`  
+**سەرچاوەی سەرەکی:** Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*, §3.1.3.2, چاپی لاپەڕە 77–80، نموونەکانی (43)–(58). DOI: 10.20378/irb-51703.
 
 ## ١. ئەنجامی گشتی
 
