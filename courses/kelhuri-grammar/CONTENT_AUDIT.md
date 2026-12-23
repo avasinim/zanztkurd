@@ -657,3 +657,18 @@ PDFی تەواوی وتارەکە لە Dialnet و پەڕەی گۆڤار دۆزر
 - «بررسی چندمعنایی افعال کنشی خواردن، شوردن و نیشتن...»، هەمان گۆڤار، ساڵی ٦، ژمارە ٢ (١٤٠٠)، لاپەڕە ١٠١–١٣٢. پوختەکە بە ڕیزەوە ٣٤، ٨ و ١٣ واتا دەستنیشان دەکات و کاریگەریی هاوئاهەنگیی کردار لەگەڵ ناوی ئەندامی جەستە و وشە تایبەتەکان باس دەکات.
 
 **پشکنینی سنوور:** دەقی تەواوی هەردوو وتارەکە لە Magiran بە پارە/ئەندامبوونەوە بەردەستە؛ تەنها پوختەکان خوێندراونەتەوە. بۆیە هیچ نموونەی ڕستە، لیستی واتا یان هاوئاهەنگیی دیاریکراو زیاد نەکراوە. ئەم بەڵگەیە واتاییە و نابێت وەک بەڵگەی مۆرفۆلۆژی یان گەردانی کردار بەکاربهێنرێت.
+
+
+## نوێکردنەوەی بەڵگە — پاشگری کردار و پرۆسە فۆنۆلۆژییەکان
+
+### Fattahi & Choubsaz (2025; conference abstract)
+- Book of Abstracts, 1st Eurasian Congress of Linguists, abstract p.177 (PDF printed page 177).
+- Data: 50 Kalhori speakers in Kermanshah.
+- Direct forms in the abstract: [xwan-em], [daw-em], [now-m]; underlying representation /na-bu-em/.
+- The abstract analyzes an exceptional deletion of the initial vowel of /-em/ in [now-m], despite retention in [daw-em]. It attributes this to counter-bleeding interaction of glide formation and vowel deletion.
+- Status: conference abstract, not a full journal article. Keep as contextual evidence; do not generalize to all verbal endings.
+
+### Kamoozia & Thabati (2014)
+- Magiran abstract: 13 native speakers; consonant processes include assimilation, medial/final deletion, initial/medial insertion, lenition, fortition and metathesis.
+- Deletion and lenition are described as most frequent; insertion least frequent.
+- Status: abstract only, general consonant phonology. Not evidence for a specific verbal morpheme or inflection rule.
