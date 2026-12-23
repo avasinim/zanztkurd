@@ -222,10 +222,10 @@
 
 | کردار | یەکەمی تاک | دووەمی تاک | سێیەمی تاک | یەکەمی کۆ | دووەمی کۆ | سێیەمی کۆ |
 |---|---|---|---|---|---|---|
-| کردن | Lapasâ kərdâm | Lapasâ kərdi | Lapasâ kərd | Lapasâ kərdim | Lapasâ kərdin | Lapasâ kərdən |
+| کردن | Lapasâ kərdam | Lapasâ kərdi | Lapasâ kərd | Lapasâ kərdim | Lapasâ kərdin | Lapasâ kərdən |
 | بوون | Lapasâ būm | Lapasâ būd | Lapasâ bū | Lapasâ būm | Lapasâ būn | Lapasâ būn |
 | دایەن | Lapasâ dam | Lapasâ day | Lapasâ da | Lapasâ daym | Lapasâ dayn | Lapasâ dan |
-| خانەسەن | Lapasâ xanəm | Lapasâ xani | Lapasâ xanê | Lapasâ xanim | Lapasâ xanin | Lapasâ xanon |
+| خانەسەن | Lapasâ xanasəm | Lapasâ xanəsi | Lapasâ xanes | Lapasâ xanasim | Lapasâ xanasin | Lapasâ xanasan |
 | دەیەن | Lapasâ dim | Lapasâ did | Lapasâ di | Lapasâ dim | Lapasâ din | Lapasâ din |
 
 **تێبینیی ڕێزمانی:** لەم خشتانەدا «ماضی مستمر» ناونیشانی چاپکراوی سەرچاوەیە. لێرەدا بەبێ بەڵگەی توێژینەوەیی، ناونیشانەکە بە زاراوەیەکی نوێی ئاسپێکتی وەک یەکسانیی تەواو ناگۆڕدرێت.
