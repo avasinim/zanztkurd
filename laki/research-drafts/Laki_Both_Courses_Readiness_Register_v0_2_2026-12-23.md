@@ -780,6 +780,7 @@
 - §2.3، pp.59–60، «diphthong-like sequences» دەناسێنێت، بەڵام لە زۆربەی دۆخەکاندا وەک VC/CV cluster شیکاریان دەکات؛ /ey/ و /wi/ لەم توێژینەوەیەدا فۆنیمی سەربەخۆ نین.
 - Auditی نوێ دروست کرا: `Course1_Lesson02_Harsin_Vowel_System_Source_Audit_2026-12-23.md`؛ commit `b93c8ae7a11b7cd1e24b38b250be4bee04c561df`.
 - learner draft لە بەشی Table 5 چاک کرا: core /e,o/ لە inventoryی نۆ فۆنیمەکەدا جیا کراونەتەوە لە lax marginal realizations؛ نادڵنیاییی کەوانەکانی Table 5 پارێزراوە. Commit: `863850c055f16beadcd59f1f8292768a6c047fb1`؛ fetch-back SHA: `c78ec7b33b1e69e1d45a88b3bf80a37100e9e534`.
+- دوو پرسیاری تحلیلی نوێ زیاد کران: جیاکردنەوەی core /e,o/ لە lax marginal realizations و هۆکاری نەناسینی /ey, wi/ بە خۆکارانە وەک diphthong/فۆنیمی سەربەخۆ. ڕاهێنانی چوارەمیش زیاد کرا. Commit: `73e534de3dfe55f38716fa7f241120d9ad707535`؛ fetch-back SHA: `7c65abc1bbb8a9c6893e519a4f97cb09aeec5c2d`.
 - کارە ماوەکان: وێنەی چاپی pp.54–59، پشکنینی چوارخانەییی فۆرم/segmentation/gloss/analysis، پرسیاری تحلیلی، Sorani proofreading، WAV listening و Harsin speaker validation. main/live deployment نەکرا؛ دۆخ HOLD؛ CI پشتڕاست نەکراوە.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
