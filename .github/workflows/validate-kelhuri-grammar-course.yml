@@ -1,0 +1,24 @@
+name: Validate Kelhuri grammar course
+
+on:
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "courses/kelhuri-grammar/**"
+      - "scripts/validate_kelhuri_grammar_course.py"
+      - ".github/workflows/validate-kelhuri-grammar-course.yml"
+  push:
+    branches: ["main"]
+    paths:
+      - "courses/kelhuri-grammar/**"
+      - "scripts/validate_kelhuri_grammar_course.py"
+      - ".github/workflows/validate-kelhuri-grammar-course.yml"
+
+jobs:
+  validate-kelhuri-grammar-course:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Validate 20-lesson Kelhuri grammar course
+        run: python scripts/validate_kelhuri_grammar_course.py
