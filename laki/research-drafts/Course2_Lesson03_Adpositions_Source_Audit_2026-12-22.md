@@ -95,3 +95,7 @@ Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*:
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. §3.11.1, pp.131–136; §3.11.2, pp.136–141; §3.11.3, pp.141–142. DOI: 10.20378/irb-51703.
 2. Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
 3. Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. بە شێوەی سەرچاوەی بەراوردی لەلایەن Belelli بەکارهاتووە؛ نابێت بەڵگەکانی ئەو بۆ هارسین یەکسان دابنرێن.
+
+## زیادکراوی پشکنینی ڕاهێنان
+
+لە 2026-12-22دا کلیلی وەڵامی بۆ هەموو پێنج پرسیاری ڕاهێنان زیاد کرا. وەڵامەکان لەگەڵ بەشی پێشگرە سەرەکییەکان، جیاوازیی `va` و `=a`، بەکارهێنانی `ařā` و ئاگاداریی سنووری بەڵگە بەراورد کران. کلیلی چوار پرسیاری تاقیکردنەوەش پێشتر لە دەقی وانەدا هەبوو و لەگەڵ پرسیارەکان دەگونجێت. SHAی نوێی وانە: `6a0c0d39c3c410004f06c1a2a830629c38f6e997`. ئەمە پشکنینی ناوەڕۆکی ڕاهێنانە، نە پشکنینی وێنە، دەنگ یان پەسەندی قسەکەر.
