@@ -743,3 +743,21 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Magiran: https://www.magiran.com/paper/2686638/analysing-word-formation-processes-of-complex-words-in-folk-poems-and-songs-in-kalhori-kurdish-language-based-on-samples-form-analysing-ganjinehay-e-bar-bad-e-yad?lang=en
 - داتا: شیعر و گۆرانیی کەڵهوڕی لە کۆکراوەی ئیبراهیم ڕەحیمی زەنگەنە و هاوکارانی. چوارچێوە: سێزدە پرۆسەی Shaghaghi (2007). ئەنجامی پوختە: لێکدان، داڕێژان، لێکدان-داڕێژان، دووبارەکردنەوە و کورتکردنەوە؛ پۆلەکان ناو، هاوەڵناو، ئاوەڵکار و چاوگ؛ پێکهاتەکان بە پایگانی پێناسە کراون.
 - دەقی تەواو لە Magiran بە ئەندامێتی بەردەستە؛ لەم پشکنینەدا پوختە و metadata پشکنراون، نە نموونە و خشتەکانی دەقی تەواو.
+
+
+### Fattahi & Belyaev (2025) — vowel harmony in Kalhori
+- Mehdi Fattahi & Oleg Belyaev. “Vowel Harmony in the Optimality Theory-Candidate Chains and the Optimal Interleaving Models: A Case Study in Kalhori Kurdish.” *Journal of Western Iranian Languages and Dialects*, 13(50), Autumn 2025, pp. 23–38.
+- Magiran: https://www.magiran.com/paper/2911076/vowel-harmony-in-the-optimality-theory-candidate-chains-and-the-optimal-interleaving-models-a-case-study-in-kalhori-kurdish?lang=en
+- داتا لە 15 قسەکەری کەڵهوڕی. تایبەتمەندیی [o] بە شێوەی دواوە تا لێواری چەپی کردار بڵاودەبێتەوە؛ لە پەیوەندیی [=o] و کۆتایی کرداردا هاوئاوازبوون نییە. پوختە پشکنراوە؛ دەقی تەواو بە ئەندامێتیی Magiran بەردەستە.
+
+### Jafari & Fattahi (2025) — morph movement
+- Tahereh Jafari & Mehdi Fattahi. “Morph Movement as a Vowel Hiatus Resolution in Kalhori Kurdish: An Optimality-Theoretic Account.” *Journal of Linguistics & Khorasan Dialects*, 16(37), 2025, pp. 87–110.
+- Magiran: https://www.magiran.com/paper/2840222/morph-movement-as-a-vowel-hiatus-resolution-in-kalhori-kurdish-an-optimality-theoretic-account?lang=en
+- داتا: 20 کاتژمێر چاوپێکەوتن لەگەڵ 15 قسەکەری کەڵهوڕی. جووڵەی گیرەکی جێناوی سێیەمی تاک بۆ چارەسەری کۆبوونەوەی بزوێن؛ لە نزیکی گیرەکی کردار و گیرەکی جەخت، و لە کۆبوونەوەی دوو و سێ بزوێنیشدا.
+
+### Jafari & Fattahi (2025) — hiatus resolution strategies
+- Tahereh Jafari & Mehdi Fattahi. “Preference in Strategies of Hiatus Resolutions: An Optimality Theoretic Account of Clitics in Kalhori Kurdish.” *Journal of Language Science*, 12(21), Spring–Summer 2025, pp. 169–204.
+- Magiran: https://www.magiran.com/paper/2894369/preference-in-strategies-of-hiatus-resolutions-an-optimality-theoretic-account-of-clitics-in-kalhori-kurdish?lang=en
+- داتا: 15 قسەکەری کەڵهوڕیی گیلان‌غرب و پرسیارنامەی دوو قسەکەر. ڕیزبەندیی ڕێکارەکان: زیادکردن، دروستکردنی glide، سڕینەوە؛ سڕینەوە وەک ڕێکاری کۆتایی.
+
+**پلەی دەستگەیشتن:** تەنها پوختە و metadataی Magiran پشکنراون؛ دەقی تەواو داوای ئەندامێتی دەکات. هیچ نموونەی لاتینی/IPA بۆ نووسینی کوردی-عەرەبی نەگوازراوەتەوە.
