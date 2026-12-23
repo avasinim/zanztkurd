@@ -1674,4 +1674,11 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 - ڕەشنووسی زیادەی کۆرسی دووەم بەشەکەی descriptive بە نموونەی سەرچاوە هەیە؛ بەشی dependent هێشتا پشکنینی ڕاستەوخۆی پێویستە. نابێت `dependent` بە `=a` یەکسان بکرێت یان بە نموونەی descriptive پڕ بکرێتەوە.
 - هەوڵی داگرتنی PDF لەم قۆناغەدا سەرکەوتوو نەبوو؛ بۆیە پێناسە و نموونەکانی dependent بەبێ بەڵگە زیاد نەکران. دۆخ **partial QA**؛ وێنەی لاپەڕە چاپکراوەکان، دەنگ و پەسەندی قسەکەر/مامۆستا ماون.
 
+## 131. Dependent determinative compounds — source audit update, 2026-12-23
+
+- دەقی §4.3.2ی Belelli (2021)، pp.222–225، لە Academia extract بە تەواوی خوێندرایەوە؛ کەلێنی بەڵگەی dependent چارەسەر کرا. پێناسەکە پەیوەندیی case، زۆرجار genitive، لەنێوان qualified head و qualifier دەخاتەڕوو؛ qualifier دەتوانێت پێش یان دوای head بێت و linker ـی دەنگی زۆر بە دەگمەنە.
+- learner draft نموونەکانی dependentی لە هەموو پۆلە سەرەکییەکان زیاد کرد: N+N، gā(h)/xāna، verbal elements، kinship compounds بە zā-، agent/action forms.
+- پۆلێنی morphology/compounding لە هەندێک نموونەدا هاوپۆشە؛ -r وەک مۆرفیمی لاری کۆن و gā(h)/xāna وەک پاشگرانی ئەگەری پارێزراون. هیچ نموونەی =a بە خۆکار dependent ناونەنراوە.
+- تێبینیی پێشووی «dependent بە دەقی بەردەست نەهێنراوەتەوە» بە دۆخی پێشوو تێپەڕاوە. دۆخی ئێستا: source-text QA بۆ §4.3.2 کراوە؛ وێنەی چاپکراو، audio-text alignment و پەسەندی قسەکەر/مامۆستا هێشتا ماون.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
