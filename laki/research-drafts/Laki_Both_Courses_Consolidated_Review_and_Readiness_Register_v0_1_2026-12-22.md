@@ -847,3 +847,13 @@ Laki_Pilot_A_B_C_Field_Session_Operations_and_QA_Checklist_v0_1_2026-12-22.md
 - هیچ گۆڕانکارییەک لە test یان HTML نەکرا؛ لە PRی کۆن یان لقەی کاردا fixێکی گومانەڵاو زیاد نەکرا. هەنگاوی داهاتوو: دووبارە جێبەجێکردنی تاقیکردنەوە لە commitی PR و پشکنینی DOM/navigation؛ ئەگەر timing بوو، explicit wait بۆ سەردێڕ دابنرێت و هەموو ٨ test دووبارە بکرێنەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 54. پشکنینی دوای چاکسازیی browser test لە PR #148 — 2026-12-23
+
+- چاکسازیی `wait_for(state="visible", timeout=10000)` بۆ سەردێڕی هەردوو کۆرس لە فایل `scripts/test_north_circle_ui.py` لە کۆمیتی `b3d3aa8e1a5b7ccd225e4febd505a7165ea688a9` تۆمار و fetch-back کرا.
+- HEADی PR #148 ئێستا هەمان کۆمیتە؛ بەڵام GitHub Actions تەنیا سێ runی کۆنی پێش چاکسازی پیشان دەدات (دوو success و یەک failure لە SHAی `d9176638a2f364ae516bd26c0e11c166388f1d3e`). هیچ runێکی نوێ بۆ SHAی چاککراو نەدۆزرایەوە؛ بۆیە چاکسازییەکە CIی سەرکەوتووی پشتڕاستکراوەی نییە.
+- PR #148 لە دۆخی open و `mergeable=false` ماوەتەوە. بەراوردی PR branch لەگەڵ `main`: ٨ کۆمیت ahead و ٤ کۆمیت behind، `diverged`. ئەم ژمارانە تەنیا بۆ PR #148 ـن، نەک لقەی گشتیی کار.
+- هیچ rebase، merge، push بۆ `main` یان deployment ئەنجام نەدرا. هەنگاوی داهاتوو: دەستپێکردنی CI بۆ SHAی نوێ و پشکنینی جیاوازیی ٤ کۆمیتی دواوە بە شێوەی پارێزراو پێش هەر یەکخستنێک.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
