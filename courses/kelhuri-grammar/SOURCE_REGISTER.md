@@ -820,3 +820,14 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Magiran: https://www.magiran.com/paper/1322860/passive-in-kalhori-kurdish-a-typological-perspective?lang=en
 - Abstract: identifies basic passive and passive of intransitive verbs; no non-basic passive in the data. In simple verbs, tense/person/passive agreement is normally on the verb. In compound verbs, present simple/progressive agreement is on the verb; past simple/progressive and present-perfect passive morphology is on the verbal element and agreement on the nominal element. Full text subscription required.
 - Do not conflate this typological analysis with Gowhari et al. (2020)'s ja clitic in Ilam Kalhori or assume ja = -ya without direct evidence.
+
+
+### Mehdi Fattahi & Tahereh Jafari (2026) — third-person singular zero morpheme
+- “Third-Person Singular Verbal Ending as a Zero Morpheme in Kalhori Kurdish: A Morphophonological Analysis.” *Journal of Linguistics & Iranian Languages*, 10(4), Winter 2026, pp. 117–132. DOI: https://doi.org/10.22099/JLIL.2026.56201.1474
+- Full extended abstract/article text: https://www.academia.edu/172471118/Third_Person_Singular_Verbal_Ending_as_a_Zero_Morpheme_in_Kalhori_Kurdish_A_Morphophonological_Analysis
+- 15 hours of interviews with 10 Kalhori speakers from Gilan-e Gharb and Eslamabad-e Gharb. Argues past 3SG agreement is zero; /d/ belongs to preceding past suffix or verbal clitic and is deleted intervocalically. Do not list /d/ as a 3SG ending.
+
+### Mehdi Fattahi & Tahereh Jafari (2025) — phonological context and free variation
+- “The Effect of Phonological Context on Free Variation: A Case Study of Kalhori Kurdish Verbal Endings.” *Journal of Linguistic Studies: Theory and Practice*, 4(2), Summer 2025, pp. 133–149. DOI: https://doi.org/10.22034/JLS.2024.141616.1127
+- Full text: https://www.academia.edu/145712742/The_EffeThe_Effect_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings
+- Interviews with 15 Kalhori speakers born and raised in Eslamabad-e Gharb. Studies full/truncated 2SG and 1PL endings; truncation is blocked in particular phonological contexts to avoid person/number ambiguity. Preserve IPA forms; do not convert to Arabic script without native validation.
