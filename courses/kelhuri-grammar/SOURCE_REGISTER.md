@@ -847,3 +847,12 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Open-access license shown on publisher page: CC BY 4.0.
 - Qualitative study using 200 Kalhori motion verbs collected through unstructured interviews. Abstract reports nine conflation patterns; motion+manner and motion+path are most frequent, followed by the three-component motion+path+manner pattern. The authors characterize Kalhori as using both path-based and manner-based motion verbs and as bipartite in this typology.
 - Evidence scope: publisher abstract and metadata checked. Publisher PDF link was not accessible during this inspection. No lexical examples were transcribed. This is semantic/typological evidence, not verb inflection or stem morphology. Verify full text and native-speaker forms before adding examples.
+
+
+#### Full-text inspection update — Dehghan & Saberi (2024)
+- Full PDF located through Dialnet and the journal download endpoint. Relevant inspected pages: printed pp. 159–163 and 168 (PDF extraction lines 190–379 and conclusion).
+- Source-attested forms explicitly discussed include pæɹin, waɹin, tef keɹdən, daʤemin, ʤomeʤul keɹdən, gærdin, kæftən, telanən, peʃkanən, ræsimɛn, ʧijæ, and dærawerd.
+- Sentence example: dir wæxt ræsimɛn (“We arrived/will arrive late”), printed p.162.
+- The paper analyzes 200 simple, compound, and phrasal motion verbs, and identifies nine lexicalization patterns. Its analysis focuses on semantic components lexicalized in the verb root; it is not an inflection paradigm.
+- Transliteration is retained exactly as extracted from the paper; verify glyphs against page images before using as learner-facing forms. Do not transliterate into Arabic script without a Kalhori speaker's validation.
+- PDF endpoints: https://dialnet.unirioja.es/descarga/articulo/9829911.pdf and https://revistaapuntes.uc.cl/index.php/onom/article/download/86664/66248
