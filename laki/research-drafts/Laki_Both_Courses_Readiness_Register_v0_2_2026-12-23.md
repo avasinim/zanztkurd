@@ -876,3 +876,10 @@
 - دەرئەنجام: ٤٠ draft و ٤٠ source audit بەڵگەی هەبوونی ڕەشنووسن، نە پەسەندی زانستی. هەموو ٢٤ بابەتی پێشنیارکراو نزیکترین draftیان هەیە، بەڵام coverage تەواو نییە؛ overlapی pronouns/clitics، adpositions، particles، verbal constructions و nominal suffixes پێویستی بە بڕیاری فێرکاری هەیە.
 - ناکۆکیی سیلابسی مێژوویی ٣٥–٤٠ هێشتا کراوەیە؛ هیچ ژمارەدانانەوە یان گواستنەوەی فایل ئەنجام نەدرا. گەیتی A–Hی checklist بۆ هەموو وانەکان تەواو نییە؛ B/C/D/G/H بە گشتی نەپشکنراون.
 - `main`، catalog، manifest، production data و live deployment نەگۆڕدراون؛ پەسەندی بڵاوکردنەوە نییە؛ `HOLD`.
+## ٨٢. پێشەکیی بنەماکانی مۆرفۆلۆژی — نموونەی بەڵگەدار زیادکرا
+
+- ڕەشنووسی پێشنیاری `Course2_Proposed_Foundations_of_Morphology_Morphemes_Stems_Affixes_Clitics_Learner_Draft_2026-12-23.md` لەسەر بنەمای پشکنینی auditەکانی وانەکانی ٢، ٥، ١٥، ١٧، ٣٣، ٣٩ و ٤٠ هەڵسەنگێنرا.
+- بەشی ١٤ زیاد کرا: نموونەکانی هارسین (46) `dit-īk=a` و (48) `dit-ī=a`، p.78، لە Belelli (2021)؛ segmentation و gloss جیاکراونەتەوە و پرسیار/وەڵامی شیکاری زیاد کرا.
+- ئاگادارییەکی بەڵگەدار زیاد کرا: `=a` لە (46) `DRCT` ـە، بەڵام لە (47) `COP.PRS.3SG`؛ هاوشێوەیی نووسین بەڵگەی یەک کارکرد نییە.
+- پەڕگەی learner commit `14fc0043ba6317fe4fcbd0628f5adb6a498fa574`؛ fetch-back SHA `ba61f0831ea2c3e267ab318a0771c6d506d3af6f`. Crosscheck audit commit `7b516f8418134fbded516111cd498a67b9d66f6e`؛ fetch-back SHA `05a300625a6f0b5f27175458f47a164b28dd1901`.
+- دۆخی publication ناگۆڕێت: سیلابسی فەرمی و ژمارەی وانە دیاری نەکراوە؛ پشکنینی وێنە، WAV، قسەکەر و proofreadی سۆرانی هێشتا ماون؛ `HOLD`.
