@@ -50,8 +50,8 @@
 ## ٥. تۆماری بڕیار
 
 - هیچ گۆڕانکارییەک لە main یان ماڵپەڕی زیندوو نەکراوە.
-- Workflowی Validate Laki draft publication manifest بۆ کۆمیتی 5f015bf783dc3f8488a78ca941d5e476292369d8 سەرکەوتوو بوو؛ ئەمە تەنیا CIی manifest ـە.
-- لقەکە 1290 کۆمیت لەپێش و 2 کۆمیت لە دواوەی main بوو و diverged ـە؛ merge/rebase بەبێ پشکنینی جیاوازییەکان مەکەن.
+- Workflowی Validate Laki draft publication manifest بۆ کۆمیتی 7d3b9b0441e9931311dd752638de55fc8402e91c سەرکەوتوو بوو؛ ئەمە تەنیا CIی manifest ـە.
+- لقەکە 1332 کۆمیت لەپێش و 2 کۆمیت لە دواوەی main بوو و diverged ـە؛ merge/rebase بەبێ پشکنینی جیاوازییەکان مەکەن.
 - تۆماری کۆنی v0.1 وەک بەڵگەی مێژوویی هەڵدەگیرێت؛ ئەم v0.2 ـە وەشانی پاک و ڕێکخراوی ئێستایە.
 
 **بڕیاری ئێستا:** هەردوو کۆرس RESEARCH DRAFT / NOT PUBLISHABLE ـن.
