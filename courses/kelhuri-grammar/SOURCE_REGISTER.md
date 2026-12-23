@@ -883,3 +883,21 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Source: https://www.magiran.com/paper/2441867/
 
 **Access/evidence note:** only Magiran metadata and abstracts were accessible; full texts require subscription. No individual senses, sentence examples, or collocations have been transcribed. These are semantic/lexical sources, not direct evidence for inflectional morphology or verb-stem formation.
+
+
+#### Fattahi & Choubsaz — Post-glide vowel deletion overapplication (conference abstract)
+- Mehdi Fattahi & Yassaman Choubsaz, “Post-Glide Vowel Deletion Overapplication in Kalhori Kurdish Verbal Endings: A Comparative Optimality-Theoretic Account of Parallel OT, HS, and OT-CC.”
+- In: *1st Eurasian Congress of Linguists, Book of Abstracts*, Moscow, 2025, abstract p.177 (congress held 9–13 Dec 2024).
+- Data: 50 Kalhori speakers living in Kermanshah.
+- Abstract examples: [xwan-em] ‘I read’, [daw-em] ‘I run’, [now-m] ‘if I am not’; underlying representation /na-bu-em/. The authors analyze vowel deletion in [now-m] as counter-bleeding interaction between glide formation and vowel deletion; vowel remains in [daw-em].
+- Source: https://pureportal.spbu.ru/files/137654149/eacl_v19.pdf#page=178
+- Evidence status: conference abstract only. Do not treat as a full peer-reviewed journal article or a general deletion rule.
+
+#### Kamoozia & Thabati (2014) — consonant phonological processes in Kalhori
+- Title: «فرایندهای واجی همخوانی در گویش کردی کلهری».
+- Authors: عالیه کرد زعفرانلو کامبوزیا and الهام ثباتی.
+- *جستارهای زبانی*, 5(1), serial 17, Spring 1393/2014, pp.191–222.
+- Data from 13 native speakers across age and educational groups; IPA transcription; descriptive-analytic method.
+- Abstract lists assimilation, medial/final deletion, initial/medial insertion, lenition, fortition and metathesis; deletion and lenition are most frequent, insertion least frequent.
+- Source: https://www.magiran.com/paper/1216133/
+- Evidence status: abstract/metadata only. General consonant phonology; not direct evidence for a particular inflectional or derivational morpheme.
