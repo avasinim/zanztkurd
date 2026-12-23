@@ -55,7 +55,7 @@
 - نیعمەت عەلی سایە، «ڕێزمانی کوردی زاری کەڵهوڕی»، بەشی کردار و کەس/ژمارە.
 - Dehghan & Badakhshan (٢٠٢٠), pp.107–124.
 - Jafari (٢٠٢٥)، توێژینەوەی کۆتاییی کردار و گۆڕانی فۆرم.
-- Jafari (٢٠٢٦)، “Third-Person Singular Verbal Ending as a Zero Morpheme in Kalhori Kurdish”.
+- Mehdi Fattahi & Tahereh Jafari (٢٠٢٦)، “Third-Person Singular Verbal Ending as a Zero Morpheme in Kalhori Kurdish: A Morphophonological Analysis”, *Journal of Linguistics & Iranian Languages* 10(4), 117–132، DOI: 10.22099/JLIL.2026.56201.1474.
 
 **دۆخ:** پێش‌نووسی بەڵگەدار؛ خشتەی ڕابردوو و سێ شێوەی ئێستای پێنج کردار لە خانیان، هەندێک فۆرمی ڕەگی «هات» لە سایە، خشتەی ٣٤٤ ڕیزی گەردان و خشتەی جیاوازیی ١١ ڕیزی ڕێژەی ناتەواو تۆمار کراون. هەروەها فۆرمەکانی توێژینەوەی Dehghan و Badakhshan (٢٠٢٠) بە نووسینی لاتینی/IPAی خۆیان هێنراونەتەوە. هەموو ئەم تۆمارانە گواستنەوەی سەرچاوەن، نە ستانداردکردنی ڕێنووس؛ پشکنینی قسەکەری کەڵهوڕی و یەکخستنی هەموو خانەکان هێشتا پێویستە.
 
