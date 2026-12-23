@@ -5,7 +5,7 @@
 ## گیرەک، جێناو و ڕستە
 - Gowhari et al. (2020), “Clitic in Kalhori Kurdish of Ilam”, Journal of Iranian Dialects & Linguistics 5(1), 25–51. [Magiran](https://www.magiran.com/paper/2232866/clitic-in-kalhori-kurdish-of-ilam?lang=en). داتاکە تایبەتە بە کەڵهوڕیی ئیلام.
 - Ahmadi & Gohari (2020), “Clitic Doubling and Dislocation of Direct Object based on Evidence from Kalhori Kurdish”, Journal of Language Science 7(11), 351–386. [Magiran](https://www.magiran.com/paper/2212788/clitic-doubling-and-dislocation-of-direct-object-based-on-evidence-from-kalhori-kurdish?lang=en).
-- Dehghan & Saberi (2020), “Focus Construction in Kalhori Kurdish”. [DOI](https://doi.org/10.22126/JLW.2019.4567.1352). نیشانەکانی جەخت /ke/ و /xo/ و بەکارهێنانیان لە جۆرەکانی ڕستەدا.
+- Dehghan, Masoud & Kourosh Saberi (2020), “Focus Construction in Kurdish”, *Journal of Western Iranian Languages and Dialects*, 8(1) [Issue 28], pp.1–13. [DOI](https://doi.org/10.22126/JLW.2019.4567.1352). داتای مەیدانی لە قسەکەرانی کەڵهوڕیی کرماشان؛ نیشانەکانی جەخت /ke/ و /xo/. دابەشبوونی وردیان بە پێی جۆری ڕستە بە سنووری توێژینەوەکەوە تۆمار بکرێت.
 - Jafari & Fattahi (2025), “Morph Movement as a Vowel Hiatus Resolution in Kalhori Kurdish”, pp.87–110. [Magiran](https://www.magiran.com/paper/2840222/morph-movement-as-a-vowel-hiatus-resolution-in-kalhori-kurdish-an-optimality-theoretic-account?lang=en).
 
 ## وشەسازی و کردار
