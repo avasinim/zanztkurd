@@ -755,3 +755,12 @@
 - گەیتی ماوە: دەقی تەواو و خشتەی IPA، Sorani proofreading، WAV/speaker validation، acoustic analysis و print-image check. Learner draft و main/live دەستکاری نەکرا؛ دۆخ HOLD.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+## ٦٨. پشکنینی پەڕەی وتاری Geravand و سنووری full text — 2026-12-23
+
+- پەڕەی تایبەتی Magiran و issue contents پشکنران؛ پوختەی فارسی/ئینگلیزی هەمان ئەنجامەکان دەدەن: ٢٧ کۆنسۆنانت، ٩ simple vowels + ٦ compound vowels، C(C)V(C)(C)، و قەیدەکانی onset.
+- metadata: Journal of Iranian Dialects & Linguistics، Volume 5 Issue 2 (2021)، pp.295–314؛ Magiran issue date 1400/04/16. هەمان وتار لە issue contentsدا بە ناوی فارسی و نووسەرەکان پشتڕاست کرا.
+- Magiran بە ڕوونی لە پەڕەی وتاردا subscription بۆ خوێندنەوەی full text داوا دەکات. هیچ PDF/full text بەردەست نەبوو؛ بۆیە inventoryی segment-by-segment و پێناسەی compound vowels ناتوانرێن پشتڕاست بکرێنەوە.
+- Auditی وانەی ٣ نوێ کرایەوە و fetch-back پشتڕاست کرا: `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12-22.md`، SHA `490d8ddcf0f7afd75c56d9d1acf88d8d028fe117`.
+- هیچ فۆرمێکی نوێ بۆ learner draft زیاد نەکرا. گەیتی ماوە: full text، IPA table، قسەکەر/WAV، acoustic analysis، print-image check و Sorani proofreading. CI پشتڕاست نییە؛ main/live نەگۆڕدرا؛ دۆخ HOLD.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
