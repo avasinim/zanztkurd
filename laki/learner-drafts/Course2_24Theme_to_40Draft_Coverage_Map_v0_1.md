@@ -36,7 +36,7 @@ Draft numbers below refer only to the current 40-file learner-draft set. They ar
 | 20. Word formation | 1, 38, 39, 40 | Partial | Draft 1 is general; specialized suffixes and complex verbs appear elsewhere. Derivation, conversion and productivity need separate evidence-based boundaries. |
 | 21. Reduplication and compounding | 1, 14, 38; supplementary unnumbered candidate | Partial (candidate added) | A separate Harsini candidate now covers reduplication and copulative/determinative compounds from Belelli §§4.2–4.3. It is not numbered or approved; visual-page, audio/speaker and editorial checks remain. |
 | 22. Sentence structure and word order | 2, 14, 25–27, 34; supplementary clause candidate; comparative source audit | Partial (independent typological sources identified; Harsini-specific learner unit pending) | Rasekh-Mahand (2024: 236) describes Laki as OV but tendentially head-initial; Kazemi (2020: 1062–1064) reports variable verb/PP order and special behavior of ha. These are not a single universal rule and their variety/sample scope must be preserved. Harsini corpus coding, source-variety identification and a systematic constituent-order account remain necessary; do not infer one rigid SOV rule. |
-| 23. Subordination and clause types | 4, 27, 36; supplementary clause candidate | Partial (candidate added) | Complement, relative, adverbial and conditional clauses are introduced from §3.14; clause-by-clause corpus validation and pedagogical review remain. |
+| 23. Subordination and clause types | 4, 27, 36; supplementary Harsini clause candidate plus QA audit | Partial (candidate and bounded text QA done; full source/audio validation pending) | Coordination, complement, relative, adverbial and conditional clauses are represented from Belelli §3.14. A malformed optional-conjunction parenthesis was corrected. Secondary Fattah examples are identified separately; corpus locators and glosses still need page-image, transcript/audio and speaker review. |
 | 24. Dialect comparison and integrated review | Proposed unnumbered comparative-methodology learner draft | Partial (method unit drafted; variety-specific datasets and integrated review pending) | New draft teaches endonym/exonym, recording location vs speaker origin, matched samples, source metadata, confidence and limits on generalization. It contains no invented Laki forms and does not provide a complete sourced description of every variety. Community/speaker review and independently documented data from additional varieties remain necessary. |
 
 ## Consolidation candidates
@@ -100,3 +100,10 @@ Before any of these drafts enters the live catalog:
 - بەڵگەی هەرسین لە بەڵگەی Češin و توێژینەوەکانی تر جیا کراوەتەوە؛ هیچ نموونەی ساختەی لەکی دروست نەکراوە و هیچ شێوەزارێک نوێنەری هەموو Laki دانەنراوە.
 - بڕیاری پۆششی بابەتی ٢٤ لە «هیچ یەکەیەکی تایبەت نییە» گۆڕا بۆ «ڕەشنووسی میتۆدی هەیە؛ بەڵگەی هاوتای شێوەزارەکان و پەسەندی کۆمەڵگا ماوە».
 - ئەم ڕەشنووسە سیلابسی فەرمی یان بابەتی پەسەندکراو نییە؛ هیچ `lessons/index.json`، `main`، داتای بەرهەمهێنان یان deployment دەستکاری نەکرا.
+
+
+## پاشکۆی پشکنینی ڕەشنووسی ڕستە لکێنراوەکان — 2026-12-23
+
+- ڕەشنووسی هاوپەیوەندی و جۆرەکانی ڕستەی لکێنراو لە هەرسین دووبارە پشکنرا؛ هەڵەی کەوانە لە دەستەواژەکانی `iska (ki)`, `baʕd (a ya) ki`, `vaxtī (ki)` و `zamānī (ki)` چاک کرا.
+- ڕاپۆرتی QAی سنووردار زیاد کرا: `Course2_Clause_Types_and_Subordination_Draft_QA_Audit_v0_1_2026-12-23.md`؛ نموونەی Fattah لە نموونەی corpus جیا کراوەتەوە و سنووری provisionalی Past Subjunctive پارێزراوە.
+- بابەتی ٢٣ هێشتا partial ـە؛ پشکنینی وێنەی لاپەڕە، WAV/transcript، gloss، قسەکەر و مامۆستا ماون. ئەم پشکنینە مۆڵەتی چالاککردن نییە.
