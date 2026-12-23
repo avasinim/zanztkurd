@@ -924,3 +924,11 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - Printed pp.75, 77, 79 contain past-tense paradigms; pp.76, 78, 80 contain present indicative, subjunctive and continuous paradigms. Earlier transcription had mislabelled some rows and misread forms; Lesson 08 now replaces that transcription with a second visual reading from upright high-resolution images.
 - Three infinitives: čēğən (pp.75–76), hāten (pp.77–78), rēšānen (pp.79–80). The source's printed alternatives are preserved in parentheses; blank cells remain blank.
 - Exact source Latin spellings retained. No conversion to Kurdish-Arabic script and no native-speaker validation claimed.
+
+
+#### Upright image recheck — Khanian printed pp.79–80 (rēšānen)
+- The upright high-resolution image of p.79 clearly shows all five past rows, including the previously omitted past subjunctive row.
+- Corrected past continuous 1PL and 2PL: `bərēšānâym` and `bərēšānâyn`; earlier transcription had these wrong.
+- Printed alternatives in the past anterior and past subjunctive 1PL cells are preserved as alternatives, not normalized.
+- Printed p.80 image confirms the six-person present indicative, subjunctive and continuous table as recorded in Lesson 08.
+- This is visual transcription only; no native-speaker validation or Arabic-script conversion is claimed.
