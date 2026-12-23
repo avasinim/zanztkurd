@@ -53,7 +53,7 @@ for number, filename in enumerate(EXPECTED, start=1):
     for term in FORBIDDEN:
         if term in content:
             errors.append(f"{filename}: زاراوەی کۆنی قەدەغەکراو هەیە: {term}")
-    if re.search(r"^#{1,6}\\s*(?:ڕاهێنان|تاقیکردنەوە|پرسیاری خوێندکار)", content, re.M):
+    if re.search(r"^#{1,6}\s*(?:ڕاهێنان|تاقیکردنەوە|پرسیاری خوێندکار)", content, re.M):
         errors.append(f"{filename}: سەردێڕی ڕاهێنان/تاقیکردنەوە لە وانەدا هەیە")
 
 readme = (COURSE / "README.md").read_text(encoding="utf-8")
