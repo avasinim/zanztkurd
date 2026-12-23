@@ -151,9 +151,9 @@ D) dāšt-
 **تاقیکردنەوە:** ١-B، ٢-B، ٣-B، ٤-A، ٥-هەڵە.
 
 ### ١١. سەرچاوەکان
-- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703. §3.13.11.3، لاپەڕەکانی ١٨٧–١٨٨؛ بۆ بەراوردکردن §3.13.11.1–§3.13.11.2 و §3.1.3.2.
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703. §3.13.11.3، لاپەڕەکانی ١٨٧–١٨٩؛ بۆ بەراوردکردن §3.13.11.1–§3.13.11.2 و §3.1.3.2.
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. University of Bamberg. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
 
-**تێبینیی بڵاوکردنەوە:** ئەم وانەیە ڕەشنووسی فێرکاریی تایبەت بە هارسینە. پشکنینی وێنەی لاپەڕەکانی ١٨٧–١٨٨، دەنگ و دەقی کۆرپەس، پەسەندکردنی قسەکەری هارسین و پشکنینی دەقی کوردی پێش بڵاوکردنەوە ماونەتەوە.
+**تێبینیی بڵاوکردنەوە:** ئەم وانەیە ڕەشنووسی فێرکاریی تایبەت بە هارسینە. پشکنینی وێنەی لاپەڕەکانی ١٨٧–١٨٩، دەنگ و دەقی کۆرپەس، پەسەندکردنی قسەکەری هارسین و پشکنینی دەقی کوردی پێش بڵاوکردنەوە ماونەتەوە.
