@@ -911,3 +911,10 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 - For hāten, the source note labels the verb «ناقص»; this is retained as a source note, not generalized.
 - For rēšānen, past-perfect/pluperfect/subjunctive rows contain ambiguous or alternative printed forms and were not normalized.
 - Evidence status: visual page inspection and transcription of legible cells; no conversion to Arabic/Kurdish script and no native-speaker approval yet.
+
+
+#### Khanian — corrected page-to-table classification, printed pp.75–80
+- A second visual review established the correct page pairing: printed pp.75, 77, 79 contain past-tense category tables; printed pp.76, 78, 80 contain present indicative, subjunctive and continuous tables.
+- The previous Lesson 08 transcription had mistakenly labeled some columns on the odd-numbered pages as present forms. That section was replaced with the corrected separation and the present subjunctive forms were normalized to the exact printed spacing.
+- Simple past and present forms are transcribed by person/number. Past continuous, evidential/perfect and pluperfect rows are retained only with explicit uncertainty where the source prints alternatives or unclear cells.
+- No Arabic-script conversion or native-speaker approval is claimed.
