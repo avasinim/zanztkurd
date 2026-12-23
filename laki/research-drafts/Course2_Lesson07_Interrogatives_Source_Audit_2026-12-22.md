@@ -50,3 +50,7 @@
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. §3.5, pp. 107–111. DOI: 10.20378/irb-51703.
 2. Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: études linguistiques et dialectologiques*. Paris: Association pour l'avancement des études iraniennes. لەو شوێنانەی لەلایەن Belelli ـەوە ئاماژەیان پێکراوە.
 3. Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. Bamberg: University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
+
+## زیادکراوی پشکنینی کلیلی هەڵسەنگاندن
+
+لە 2026-12-22دا کلیلی شەش پرسیاری ڕاهێنان و پێنج پرسیاری تاقیکردنەوە لە دەقی فێرخوازدا دووبارە خوێندرایەوە. هاوتاییی وەڵامەکان لەگەڵ خاڵە سەرەکییەکانی وانە پشکنرا؛ سنووری بەڵگەی فۆرمی `kām` و نموونە گوازراوەکانی Fattah وەک خاڵی کراوە پارێزراوە. ئەمە تەنها پشکنینی کلیلی هەڵسەنگاندنە؛ پشکنینی وێنە، دەنگ، قسەکەری هارسین و پێداچوونەوەی سۆرانی ماون.
