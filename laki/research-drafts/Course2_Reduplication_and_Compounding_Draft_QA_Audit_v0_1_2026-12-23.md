@@ -270,4 +270,20 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 
 - `birārzā` لە سەرچاوەدا nephew/niece ـە؛ glossی کوردی بۆ هەردوو ڕەگەزی منداڵی برا ڕوون کرا: «کوڕ یان کچی برا». ئەمە لە «برازا»ی تەنیا وردترە و female niece لەبیر ناکات.
 
+## 35. پشکنینی descriptive determinative compounds لە pp.225 — 2026-12-23
+
+**پشتڕاستکردنەوەی سەرچاوە:** لە §4.3.2، لاپەڕەی 225، پێناسەی descriptive ئەوەیە کە ناوی سەرەکی لەگەڵ ناوێکی apposition یان هاوەڵناوێکی وەسفکەر دێت؛ پەیوەستکەری `-a-` هەندێک جار هەیە و هەندێک جار نییە؛ دیاریکەر دەتوانێت پێش یان دوای ناوی سەرەکی بێت. ئەم پێناسەیە بە dependent compounds تێکەڵ ناکرێت.
+
+**پشکنینی نموونەکان:**
+- `dasabirā` = `das` «hand» + `birā` «brother»؛ source gloss: “half-brother, best friend”. ڕەشنووسی فێرخواز هەردوو واتای سەرچاوەی پاراستووە.
+- `māŋašöw` = `māŋ` «moon» + `šöw` «night»؛ source gloss “moonlight night”.
+- `kaɫašer` = `kala` «head» + `šer` «lion»؛ source gloss “rooster [lit. lion-head]”.
+- `dā kaɫiŋ`, `bowa kaɫiŋ`: source glosses grandmother/grandfather؛ وەرگێڕانی «داپیر/باپیر» پارێزراوە.
+- `zuwān gwij(i)ra`: source دەڵێت `-a` لە کۆتایی پێکهاتەکەدا apparently attached؛ gloss “uvula [lit. small tongue]”. ڕەشنووس ئەم نیشانەی گومان/پێشبینییە بە وشەی «دەستنیشان دەکات» لە دەقی ئێستادا کەمێک بەهێزتر دەڵێت؛ دەبێت بە `بە شێوەی گومان‌هەڵگر دەستنیشان دەکات` بگۆڕدرێت.
+- `kalāsyāw` “old mill”; `bīvažin` “widow”; `pīramard` “old man”; `pīražin` “old woman, old lady”; `kamdas` “poor”; `xwiš(h)āɫ` “happy”; `badbaxt` “poor, miserable”; `řīčarmī` “old man”; `lampiř` “pregnant”. پێکهاتە و gloss ـەکان لە سەرچاوەدا بە هەمان ڕیزبەندیی qualified+qualifier یان head+modifier تۆمار کراون.
+
+**گۆڕانکاریی پێویست/کراو:** نموونەکانی descriptive لە ناونیشانی گشتیی determinative جیا کرانەوە و بە ناونیشانی 3.2.2 خرانەڕوو؛ پێناسەی سەرچاوەیی descriptive زیاد کرا. هێشتا دەبێت وشەی `apparently` لە تێبینیی `-a`دا بە ڕوونی وەرگێڕدرێت و هەڵەی وەرگێڕانی احتمالی نەبێت.
+
+**سەرچاوە:** Belelli (2021), §4.3.2, pp.225؛ lines 859–862 لە extractی PDFی کتێب.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
