@@ -69,7 +69,7 @@ if "٩٧–١٠٦" not in lesson3 or "١٠٧–١٠٩" not in lesson12 or "١١�
     errors.append("سنووری پەڕەکان لە وانەکانی ٣، ١٢ و ١٣ لەگەڵ تۆماری سەرچاوە ناگونجێت")
 if "٩٧–١٠٦" not in sources or "١٠٧–١٠٩" not in sources or "١١٠–١١٢" not in sources or "١١٣" not in sources:
     errors.append("SOURCE_REGISTER: تۆماری سنووری پەڕەکانی ٩٧–١١٣ ناتەواوە")
-if "هیچ وانەیەک بە پێوەری دەقی خوێندکاری تەواو پەسەند نەکراوە" not in audit:
+if "هیچ وانەیەک بە پێوەری دەقی خوێندکاریی تەواو پەسەند نەکراوە" not in audit:
     errors.append("CONTENT_AUDIT: دۆخی ئامادەیی خوێندکاران بە ڕوونی تۆمار نەکراوە")
 
 if errors:
