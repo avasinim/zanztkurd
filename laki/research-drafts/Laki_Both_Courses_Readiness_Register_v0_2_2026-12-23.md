@@ -308,8 +308,8 @@
 ## ٢٨. هاوتاکردنی SHAی وانەکانی ٣٧–٣٨ و cross-audit — 2026-12-23
 
 - وانەی ٣٧: learner draft `a9ee8a7ce90f61513b4f5b6f3126f9fe1defb978`؛ source audit `9adb9e339edd9489ef27a040c7ad9db0ca721a8d`.
-- وانەی ٣٨: learner draft `2dbbb92eab185d486c8d4495a75046abac8a0e48`؛ source audit `13524303bc8d06b446bedea6bb175faf57d1d029`.
-- Cross-auditی وانەکانی ٣٥–٣٨ نوێ کرایەوە و fetch-back کرا: `586ca87a40295d101fe735bf082e23ccc506b7a9`.
+- وانەی ٣٨: learner draft `2dbbb92eab185d486c8d4495a75046abac8a0e48`؛ source audit `2dcfd19ee5c4f6b3ea4d4e8efc0d0c2f2c622681`.
+- Cross-auditی وانەکانی ٣٥–٣٨ نوێ کرایەوە و fetch-back کرا: `a3f66388f804752bc2340479f445bf93df1d82c9`.
 - ئەم کارە کێشەی metadataی SHAی کۆن لە سەردێڕ و خشتەی cross-audit چارەسەر کرد؛ هیچ فۆرم یان ناوەڕۆکی فێرخواز نەگۆڕدرا.
 - پشکنینی دەقی وانەی ٣٨ هەیە؛ بەڵام پشکنینی وێنەی لاپەڕەکانی ١٥٢–١٥٣ و ١٦٦، گوێگرتن لە [2:70]، پەسەندی قسەکەری هارسین و proofreadی سۆرانی هێشتا ماون.
 - هیچ گۆڕانکارییەک لە `main`، manifest، `lessons/index.json`، ماڵپەڕی زیندوو یان deployment نەکراوە.
@@ -322,6 +322,17 @@
 - کۆرپەسی ڕەسمیی Belelli (2021) حەوت دەقی تۆمارکراوی هەرسین و transcriptی PDF و فایلە WAVەکان لەخۆ دەگرێت؛ پەڕگەی `laki-harsin_all-texts.pdf` و ZIPی دەنگ لە تۆماری زانکۆی بامبێرگ لیست کراون.
 - transcriptی [2:70] ڕستەی `mi ařāt ča diris kam?` لە (06:04) تۆمار دەکات؛ نموونەی (331) لە گرامەر هەمان locator بە `mi ařā=t ča diris ka-m?` دەدات. جیاوازیی نووسین و segmentation پارێزراوە و بڕیاری چاکسازی نەدراوە.
 - ئەم بەراوردە تەنیا transcript/text ـە؛ گوێگرتن لە WAV و پشکنینی وێنەی چاپکراو هێشتا پێویستە.
+- هیچ گۆڕانکارییەک لە `main`، manifest، catalog، ماڵپەڕی زیندوو یان deployment نەکراوە.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## ٣٠. هاوتاکردنی SHAی cross-audit و auditی وانەی ٣٨ — 2026-12-23
+
+- SHAی auditی وانەی ٣٨ دوای زیادکردنی بەڵگەی transcript: `2dcfd19ee5c4f6b3ea4d4e8efc0d0c2f2c622681`.
+- SHAی cross-auditی وانەکانی ٣٥–٣٨ دوای چاککردنی خشتەی SHA و زیادکردنی بەڵگەی transcript: `a3f66388f804752bc2340479f445bf93df1d82c9`.
+- خشتەی cross-audit بە SHAی ڕاستیی auditی وانەی ٣٧ و ٣٨ نوێ کرایەوە؛ fetch-back پشتڕاستی کردەوە.
+- پشکنینی دەنگی WAV، پشکنینی وێنەی چاپکراو، پەسەندی قسەکەر و proofreadی سۆرانی هێشتا کراوەن. CI workflow ئەنجامی نەگەڕاندەوە.
 - هیچ گۆڕانکارییەک لە `main`، manifest، catalog، ماڵپەڕی زیندوو یان deployment نەکراوە.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
