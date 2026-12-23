@@ -892,3 +892,15 @@ Laki_Pilot_A_B_C_Field_Session_Operations_and_QA_Checklist_v0_1_2026-12-22.md
 - هیچ merge، rebase، cherry-pick، گۆڕانکاریی main یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 58. پشکنینی CIی PR #151 بۆ HEADی ئێستا — 2026-12-23
+
+- HEADی ڕاستەقینەی PR #151 لە کاتی پشکنین `48cdafdb0a8cec305c16e4b0ed04ea283cad9728` بوو؛ ئەمە لەگەڵ SHAی کۆنی ناو دەقی کۆمێنتی PR جیاوازە، بۆیە دۆخی تاقیکردنەوە بە SHAی ڕاستەقینە پشکنرا.
+- `Validate lesson navigation`: Run `50617844239`, دۆخی `completed/success`; jobی `validate` سەرکەوتوو.
+- `Validate Avasin Laki pathway integration`: Run `50617844237`, دۆخی `completed/success`; jobی `validate-laki-pathway` سەرکەوتوو.
+- ئەم دوو run ـە هەردووکیان بە هەمان HEADی `48cdafdb...` پەیوەستن؛ ئەمە CIی تەکنیکیی ئەو کۆمیتە پشتڕاست دەکاتەوە، نە تەواوبوونی وانەکان یان مۆڵەتی بڵاوکردنەوە.
+- PR #151 هێشتا Draft ـە، وەک پشکنینی corpus و ڕەشنووسی Harsini؛ دەقی Sorani، هاوتاییی هەڵسەنگاندن، پشکنینی دەنگ/کۆرپەس و پێداچوونەوەی کۆتایی هێشتا کراوەن. لەبەر ئەوە لە Draft دەمێنێتەوە.
+- هیچ گۆڕانکاریی PR، `main`، catalog، داتای بەرهەمهێنان یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
