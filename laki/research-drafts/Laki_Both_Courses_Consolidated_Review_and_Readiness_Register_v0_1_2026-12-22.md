@@ -1215,3 +1215,15 @@ Laki_Pilot_A_B_C_Fiel5_Session_Operations_an5_QA_Checklist_v0_1_202b-12-22.m5
 
 
 **چاکسازیی وردی L3:** /p/ لە خانەی Labial ـی ڕیزی وەستاو/ئەفریکەیت ـ بێدەنگی خشتەی فێرخوازدا دانرا و fetchback پشتڕاستی کردەوە.
+
+
+## تۆماری پەسەندکراوی SHA ـی کۆتایی بۆ وانەکانی ٢ و ٣ — 2026-12-22
+
+ئەم بەشە جێگرەوەی هەر SHA ـی کۆن یان هەڵەی نووسراو لە تۆمارە پێشووەکانە:
+
+- Course1 Lesson02 learner: `bdaf975825df0364a12d4ae7d8131355b3a80553`
+- Course1 Lesson02 source audit: `ebea0a0aa699aa7d7a18e10b0c7b4715b11fa8fa`
+- Course1 Lesson03 learner: `6fbc448a4f04a8fcd35f5137c04e8c418438b8dd`
+- Course1 Lesson03 source audit: `6b7b3011b9672cec237ced8f97742999895b41c9`
+
+هەموو چوار پەڕگە fetch-back کران و footerی فێرخواز و auditەکان پشتڕاست کرانەوە. وانەی ٢ خشتەی ڕاستەوخۆی Table 5 و وانەی ٣ خشتەی ڕاستەوخۆی Table 4یان هەیە. ئەم تۆمارە نوێیە بنەمای بەکارهێنانی SHA ـەکانە.
