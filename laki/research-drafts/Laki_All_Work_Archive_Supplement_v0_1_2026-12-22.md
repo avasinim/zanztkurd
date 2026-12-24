@@ -1579,3 +1579,12 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - هەردوو کۆرس: HOLD. پەسەندی سیلابس، قسەکەر/مامۆستا، سەرچاوە، proofreading، progression tests و UI QA پێویستن. `main`، catalog، production و live site untouched.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢١٦ — CIی سەرکەوتوو بۆ publication manifest validator
+
+- Run ID `51566004520`، کۆمیت `6c07ac7247f02f961a4d111d84fa94d0289304d4`، دۆخ `completed/success`.
+- ئەنجامەکە تەنیا validatorی manifest دەگرێتەوە؛ هیچ publication approval یان language/source QAی نوێ نییە.
+- دۆخی بڵاوکردنەوەی هەردوو کۆرس `HOLD` دەمێنێتەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
