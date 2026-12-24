@@ -2222,3 +2222,15 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix303 — ئەرشیفی پشکنینی وانەی ٣٩ — 2026-12-24
+
+- Learner draft: `Course2_Lesson39_Harsini_Definite_Suffix_vs_Clitic_A_Learner_Draft_2026-12-22.md`; SHA `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280`. ناوەڕۆکی فێرخواز نەگۆڕدرا.
+- Audit: `Course2_Lesson39_Definite_Suffix_Clitic_A_Source_Audit_2026-12-22.md`؛ QAی ستاتیکی زیاد کرا. پشکنینی دەقی PDFی pp.74–77 پێشتر لە auditدا تۆمار کراوە.
+- QA: 12,107 پیت؛ footer 1؛ triple-ya 0؛ replacement 0؛ bidi 0؛ نیم‌مەودا 9؛ 5 quiz/key؛ 4 analytical/key؛ 58 جووت bold؛ هیچ نیشانەی boldی بێ‌ناوەڕۆک نییە.
+- DEF `-a/-ka` لە کلیتیکی `=a` جیا کراوەتەوە؛ `IND`، `DRCT` و `COP.PRS.3SG` بە پێی نموونە پارێزراون. (39)–(40) نادیارن؛ (41)–(42) `VOC` ـن، نەک `DEF`.
+- پشکنینی پیکسێلی pp.74–77، WAV و alignmentی هەشت locator، قسەکەری هارسین و Sorani proofreading ماونەتەوە. ژمارەی وانە لە ڕیزبەندی فەرمی کۆرسدا هێشتا پشتڕاست نەکراوەتەوە؛ دۆخ `HOLD`.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ activation/deployment نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
