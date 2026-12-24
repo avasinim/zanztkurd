@@ -2551,3 +2551,10 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - New learner blob SHA: `0a87d29c9f22e1b0847ffd662ee0273541e00a9e`; fetch-back verified, footer count now 1.
 - Triple-`ی` and U+FFFD counts remain 0. Starred reconstructed forms and the source gloss/translation mismatch in example (12) were not changed.
 - Print-page image verification, WAV listening, Harsin speaker validation and Sorani proofreading remain open. Lesson06 remains HOLD; no catalog/main/production/deployment change.
+
+## §259 — Course1 Lesson07 structural and evidence-alignment QA — 2026-12-24
+
+- Current learner draft SHA re-fetched: `0fa1716f0d8955908a84f60284b5a57b5a4681f2`.
+- Structural scan: Avasin footer once; triple-`ی` zero; U+FFFD zero; bidi controls zero; three half-spaces retained.
+- Examples (17)–(19), example (93), shared locator `[4:151]`, and uncertainty gloss `EU?` remain present and aligned with the audit. (17) and (93) are two source analyses of the same corpus occurrence, not independent recordings.
+- Printed pp.67–68 were inspected earlier; pp.93–94 image review, WAV checks at `[4:151]`, `[2:58]`, `[laki_conv_1, 3:20]`, Harsin speaker validation and Sorani proofreading remain open. No learner content edit was needed. Lesson07 remains HOLD; no catalog/main/production/deployment change.
