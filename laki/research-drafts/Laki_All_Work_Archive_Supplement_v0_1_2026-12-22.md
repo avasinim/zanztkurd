@@ -2257,3 +2257,13 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نەکراوە؛ بڵاوکردنەوە/چالاککردن نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix306 — پلانی گۆڕینی زمانی فێرخواز و پایلۆتی Course2 — 2026-12-24
+
+- بەڵگەی بنەڕەت: `Course2_Learner_Language_Readiness_Full_Inventory_Audit_2026-12-24.md`؛ دەرئەنجام ٤٠/٤٠ ڕەشنووسی ئێستا scaffoldی ڕوونکردنەوەی سۆرانییە و فۆرم/داتای لەکی بە لاتینی لەخۆدەگرێت، نە دەقی فێرخواز بە زمانی لەکی.
+- پلانی نوێ: `Course2_Laki_Learner_Language_Conversion_and_Pilot_Readiness_Plan_v0_1_2026-12-24.md`؛ کۆمیتی دروستکردن `03ea3e54cca177df94efc7aed48e88ceb9e3d650`.
+- هیچ گۆڕینی ئۆتۆماتیکی ناکرێت. پێش نووسینی دەقی لەکی دەبێت variety، audience، conventionی نووسین/transcription و قسەکەر/نووسەری شارەزا دیاری و پەسەند بکرێن. پایلۆت تەنیا بۆ یەک وانە و بە پەسەندی خاوەن پڕۆژە دەبێت.
+- هیچ دەقی لەکیی نوێ، learner draft، ژمارەدانانەوە، یان گۆڕانکاریی main/catalog/manifest/production/live site ئەنجام نەدرا. Course2 `HOLD` ـە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
