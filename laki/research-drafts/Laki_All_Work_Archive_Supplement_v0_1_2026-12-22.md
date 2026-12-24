@@ -2366,3 +2366,10 @@ Created Course1_Lesson05_Examples_20_23_Form_Gloss_and_Audio_Scope_Cross_Audit_v
 Created Course1_Lesson04_Table6_and_Syllable_Boundary_Variant_Cross_Audit_v0_1_2026-12-24.md (commit 8f68e3ce97a6f2458956302efb29aa1a35a6f2e8). Compared learner draft and source audit: ten Table 6 forms/glosses align (six basic and four marginal syllable patterns); four syllabification pairs align, with the dot retained as syllable boundary rather than morpheme boundary or orthographic space. The kilik transcription aligns as [kʰɘˈlɘk]/[klɘk]. The OCR variant gwi.rān.xwan/qwi.rān.xwan remains unresolved and no form was selected. Printed-image inspection pp.60–63, WAV listening/alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson04 remains HOLD. No learner draft edit, renumbering, catalog, manifest, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix318 — Course1 Lesson03 consonant inventory and Table 4 cross-audit — 2026-12-24
+
+Created Course1_Lesson03_Inventory_Table4_and_Learner_Presentation_Cross_Audit_v0_1_2026-12-24.md (commit 0da9f6dedc9f0f712f02d57e57fc656a7d79b743). Compared learner draft SHA f5ee915a2ee1b8a983998ecae79098c8c50dc2cc and source audit SHA f6f46aac66271bef5b7449d95bb831d4c59e8212. The 24-item main consonant list aligns; /ŋ/, /ɫ/, /ř/ remain uncertain; /w/, /y/ remain separate semivowels; /ʔ/, /ġ/, /ʕ/ remain marginal. Four §2.1.2 contrast pairs are retained with source uncertainty. Repetition across learner sections 2–5 and 10–12 is recorded as a possible concision issue, not a proven linguistic error; no learner edit was made. Visual Table 4/page-image check, printed p.50 example check, WAV listening/alignment, Harsin speaker validation and Laki learner-language review remain pending. Lesson03 remains HOLD. No renumbering, catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
