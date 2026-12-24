@@ -2205,3 +2205,15 @@
 - هەردوو کۆرس HOLD؛ هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا. هەنگاوی داهاتوو خشتەی source-to-draft mapping ـە بە ستوونی source، current candidate، variety، locator، status و conflict؛ نابێت کەلێنەکان بە خەیاڵ پڕ بکرێنەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §223 — خشتەی هاوتاکردنی سیلابسی مێژوویی و ڕەشنووسە ئێستاییەکان — 2026-12-24
+
+- بۆ Course2 خشتەی ٤٠ ڕەشنووس بە ٢٤ themeی پێشنیارکراو و continuity indexی ٣٥–٧٧ دروست کرا؛ هەر خانەیەک بە `candidate thematic overlap`، `no direct match` یان `conflict` دیاری کرا. ژمارەی مێژوویی بە گومان دانەنرا.
+- بۆ Course1 خشتەی هەموو ٢١ پەڕگە بە مەودای مێژوویی Lessons1–25 دروست کرا؛ جیاوازیی Lesson1ی مێژوویی (زمان، شێوەزار و شێوازی توێژینەوە) و Lesson01ی ئێستا کە ناونیشانی ناوەوەی پێشنیاری Lesson5 ـە، بە ڕوونی پارێزرا.
+- Course2 crosswalk: Course2_24_Theme_to_40_Draft_and_Historical_35_77_Crosswalk_2026-12-24.md؛ SHA `d2be5f46845ffdd5c9c158827e1590cd4e48ea63`.
+- Course1 crosswalk: Course1_Historical_25_Lesson_Scope_to_21_Current_Files_Crosswalk_2026-12-24.md؛ SHA `275fff68528b12a86aa287cac4a0c8fc5093820b0`.
+- دەرئەنجام: هیچ یەک لە ٤٠ draftی Course2 بە یەک بە یەک بە ٢٤ theme یان indexی ٣٥–٧٧ نەبەستراوەتەوە؛ پەیوەندییەکان thematic candidate ـن. لە Course1یش ٢١ فایل بە ٢١ وانەی پەسەندکراو ناژمێردرێن.
+- بڕیاری خاوەن پڕۆژە پێویستە بۆ سیلابسی فەرمی، ناهاوتاییی ژمارەدانان، overlapی وانەکان و شوێنی بەڵگەی شێوەزارەکان. هەردوو کۆرس HOLD؛ هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
