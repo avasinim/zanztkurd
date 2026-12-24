@@ -646,3 +646,12 @@
 - source audit commits: L37 `53e1532218cd40116a50e81fe2facafbe4398e80`; L38 `c8d7d4a7a575c5cc265b5c175a605f66af15084c`; L39 `73108489f8cdcc0d9f09fb52242c096a69ee4821`; L40 `0e41f5754d979ae16a6553a9a063671a2ad4302d`.
 - learner draftەکانی ٣٧–٤٠ و auditەکانی ٣٨ و ٤٠ بە Avasin دوو «یی» چاک کران. Cross-audit commits: 35–38 `7dd223cad4e24e1d84e5470d5c3ecd8a3c39e032`; 39–40 `4a6e6e114555746235c6522165f7d18bc589aa84`.
 - پشکنینی وێنە، WAV، قسەکەر و proofreadی سۆرانی هێشتا ماون؛ دۆخ `HOLD`. activation/deployment نەکرا.
+
+
+## پاشکۆی ١١٤ — پشکنینی سەرنووسەریی ٤٠ ڕەشنووسی کۆرسی دووەم — 2026-12-23
+
+- ٤٠ learner draft و ٤٠ source audit لە لقەی کاردا هەن؛ crosswalkی ٤٠ وانە تەنها ئامرازی پلاندانانە و سیلابسی فەرمی نییە.
+- پەڕگەی پشکنینی سنووری بابەت و ڕیزبەندی دروست کرا: `Course2_40_Drafts_Editorial_Boundary_and_Progression_Audit_v0_1_2026-12-23.md`؛ commit `8bda437e3c02fc3a989132f3637b368abc473bc1`.
+- پشکنینەکە پەیوەندیی بابەتە هاوشێوەکان، پێشنیاری ڕیزبەندی، سنووری suffix/clitic و Harsini، و گەیتە ماوەکانی سیلابس/چاپ/WAV/قسەکەر/proofread/QA تۆمار دەکات.
+- هیچ وانەی ٤١ زیاد نەکرا و هیچ ژمارەیەک ناگۆڕدرێت تا سیلابسی مێژوویی پشتڕاست بکرێتەوە. هەموو ٤٠ ڕەشنووس لە دۆخی `HOLD` دان.
+- تۆماری ئامادەیی بە §١١٢ نوێ کرایەوە؛ activation/deployment نەکرا.
