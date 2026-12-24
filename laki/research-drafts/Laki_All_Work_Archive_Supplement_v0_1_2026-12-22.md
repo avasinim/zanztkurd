@@ -934,3 +934,5 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - کەلێنە پێشینەدارەکان: مۆرفۆلۆژیی سەرەتایی، plural/nominal relations، word orderی هەرسینی بە corpus coding، clause types و verbal paradigms.
 - Cross-audit commit: 57753b85cfc0234d2ec43ccf9cff233e0550746e؛ readiness commit: 10bf5d612f83777a26ddc1d5bb7be9a60c492b6d.
 - بڕیاری پاراستن: کاندیدەکان بێ‌ژمارە بمێننەوە؛ هیچ merge، renumber، deletion یان publication نەکرێت تا پشکنینی PDF/audio، قسەکەر، زمان و پەسەندی سیلابس. Course2 HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
