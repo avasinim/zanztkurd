@@ -3084,3 +3084,10 @@ A direct comparison of both learner drafts and their source audits separated the
 Created Course1_L07_L09_Epenthesis_Examples_Cross_Audit_v0_1_2026-12-24.md (commit 1c14fda0bf525c88d68645a2c0d34cb0fbbb70e2). No learner draft changed. L07 pp.93–94 print-image check, all listed WAV listening/alignment, Harsin speaker validation and Sorani proofreading remain pending. L09 printed-page checks for pp.67–68 and pp.168–169 are recorded as complete; WAV listening/alignment, speaker validation and Sorani proofreading remain pending. Both lessons remain HOLD. No numbering, catalog, manifest, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §314 — Course1 Lesson08 print/digital text discrepancy cross-audit — 2026-12-24
+
+Cross-checked the current L08 learner draft (SHA 57b112ba3b24bb0ef8e7392c49afbb21d7847db2) against its source audit (SHA 6ef0c94e3a2c43f1e98a071fd37f1efe5776d09f). The source audit §16 records printed-image inspection of pp.69–70 and reports discrepancies against searchable Bamberg PDF text: bowá/bowú, yáʕnī/yáʃní, döwím/dōwīm, maxār-àl-ī-tír/maxār-àl-ì-tír, and žín-ī/žīn-ī. The learner draft currently follows searchable digital forms for the first four; žīn-ī is not independently located in the learner draft. Thus the learner draft header/endnote saying printed images were not inspected is stale and conflicts with the source audit. Created Course1_Lesson08_Print_Digital_Text_Discrepancy_Cross_Audit_v0_1_2026-12-24.md (commit aff63b99edc091401efbd520fcfa25b05dead374). No learner draft edit; no diacritic normalization. Owner decision on which source representation to teach, WAV [5:21]/[6:147], Harsin speaker validation and Sorani proofreading remain pending. L08 HOLD. No numbering, catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
