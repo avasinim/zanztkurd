@@ -51,9 +51,9 @@
 فۆرمی نەرێ و فەرمانی نەرێ لە وانەی ١٦دا بە جیا دەخوێندرێنەوە؛ نیشانەی نەرێکردن نابێت لە نیشانەکانی کەس و ژمارە تێکەڵ بکرێت.
 
 ## سەرچاوەکان
-- حەمید خانیان، «زوانی کەڵڕی»، پەڕە چاپکراوەکانی ٦٤–٦٧ و ٨١–٨٩؛ PDF پەڕەکانی ٧٣–٧٦ و ٩٠–٩٨.
+- حەمید خانیان، «زوانی کەڵڕی».
 - نیعمەت عەلی سایە، «ڕێزمانی کوردی زاری کەڵهوڕی»، بەشی کردار و کەس/ژمارە.
-- Dehghan & Badakhshan (٢٠٢٠), pp.107–124.
+- Dehghan & Badakhshan (٢٠٢٠).
 - Jafari (٢٠٢٥)، توێژینەوەی کۆتاییی کردار و گۆڕانی فۆرم.
 - Mehdi Fattahi & Tahereh Jafari (٢٠٢٦)، “Third-Person Singular Verbal Ending as a Zero Morpheme in Kalhori Kurdish: A Morphophonological Analysis”, *Journal of Linguistics & Iranian Languages* 10(4), 117–132، DOI: 10.22099/JLIL.2026.56201.1474.
 
