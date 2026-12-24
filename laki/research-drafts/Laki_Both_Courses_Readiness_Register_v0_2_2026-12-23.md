@@ -2651,3 +2651,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Cross-reference issue: source audit identifies (165) as Fattah-derived `vere ku`; learner draft lists `vere ku / vere kura` in a general table but has no separately numbered complete example (165), while (166) `vere kura?` is present. Keep as a printed-page verification item; do not reconstruct it without source evidence. Example (161) also retains a documented attribution ambiguity with Fattah (2000:682).
 - Audit append commit `281e458dccb1cf327cd34e75fffdf1d9acc2e84a`, audit blob `f06b4032f6cc0286e960ed029d08376d8000d494`. No learner edit made.
 - Printed pp.107–111, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson07 remains HOLD. No main/catalog/manifest/production/live-site change.
+
+## §272 — Course2 Lesson08 adverbs static QA — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson08_Harsini_Adverbs_Learner_Draft_2026-12-21.md`, SHA `25b67eb801f6fa7bbe8dbe5a09fcc02088c9c080`.
+- Static QA: one Avasin footer; zero triple-ی; zero U+FFFD; zero bidi controls; four half-spaces; five true/false quiz items, answer section and sources present; cross-course links to Lessons09 and 30 present.
+- `zü` occurs twice, correctly reflecting its context-dependent manner/time functions. `zim(is)sānal` is identified as Fattah-derived, not direct Harsin corpus evidence. Three functions of `har` remain distinct, with the reduplication analysis explicitly tentative.
+- Audit append commit `2d8e7bc0fe87762b9a9a755f3339855c6357865b`, audit blob `dfce742a9b1a2cc19e5c5b57fea3ab22426422ec`. No learner edit made.
+- Printed pp.126–128, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson08 remains HOLD. No main/catalog/manifest/production/live-site change.
