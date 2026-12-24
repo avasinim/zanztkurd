@@ -121,7 +121,7 @@ A) زۆر و تەواو  B) کەم و سنووردار  C) هیچ بەڵگەیە
 - ٣. `manire` فۆرمی تۆمارکراوی PRS passive ـە [4:30]؛ `*niryā-` PST passive stem ـی پێشنیارکراوە. سەرچاوە بەڵگەی زیادە بۆ پشتڕاستکردنەوەی ئەم یاسایە نادات و خۆی ئەم پەیوەندییە بە گریمانەیەکی نادڵنیا دەزانێت.
 - ٤. سەرچاوە بە تایبەتی دەڵێت لە causatives ـە ئاڵۆزەکاندا passive بە شێوەی وشەیی و بە هەڵبژاردنی light verb دەردەبڕدرێت؛ ئەم تێبینییە بۆ هەموو جۆرەکانی کردارە ئاڵۆزەکان گشت ناکرێت.
 
-### ١٠. سەرچاوەکان
+### ١١. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §3.13.1.4، لاپەڕەی چاپکراوی ١٥١–١٥٢ (لە PDFدا ١٧٢–١٧٣). DOI: https://doi.org/10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. (وەک لەلایەن بێلێلی 2021، لاپەڕە ١٥١–١٥٢ ئاماژەی پێدراوە.)
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
