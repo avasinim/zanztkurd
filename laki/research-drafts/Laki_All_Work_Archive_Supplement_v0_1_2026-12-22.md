@@ -1904,3 +1904,9 @@ Rechecked the learner draft structure and SHA `261a30e4772ab47e2c5a92027b5ed8bdb
 Re-fetched the Course1 Lesson05 learner draft from the active work branch. Current blob SHA: `df48dc48c85343ab9865f810155bba74e79e7bf6`, superseding the older SHA recorded in earlier notes for current branch lineage. Structural scan: Avasin footer once; triple-`ی` count zero; U+FFFD count zero. No new linguistic or source claim was made and no audio was heard. Printed page 68, WAV locators [1:120], [6:168], [2:24], [2:76], Harsin speaker validation and Sorani proofreading remain open. Lesson05 remains HOLD; no catalog, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 258 — Course1 Lesson06 duplicate-footer correction (2026-12-24)
+
+A structural scan found two Avasin footer instances in the Course1 Lesson06 learner draft. The premature middle footer before the final evidence note was removed; the final footer remains. New learner SHA: `0a87d29c9f22e1b0847ffd662ee0273541e00a9e`; fetch-back verified and footer count is one. Triple-`ی` and U+FFFD counts remain zero. No linguistic forms, starred reconstructions, or the example (12) source discrepancy were altered. Print-page image inspection, WAV listening, Harsin speaker validation and Sorani proofreading remain open; Lesson06 remains HOLD. No main, catalog, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
