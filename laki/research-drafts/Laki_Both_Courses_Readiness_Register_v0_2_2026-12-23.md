@@ -2643,3 +2643,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Example references for ranges (130–135) and (136–141) are not individually numbered on every learner table/list row; preserve this as a source-image cross-check item, do not invent missing numbering. The Fattah-derived example `yānala=ö awānala birā=n` is correctly distinguished from direct Harsin corpus examples.
 - No learner edit made. Audit append commit `a3292c5307355ce34943c63026354d47f84c38f0`, audit blob `29d36a10eab43080af814df931e272bc6b6e059d`.
 - Printed page images pp.103–107 and pp.87–88, WAV listening, Harsin speaker approval, Sorani proofreading, and full context audit of `=a` remain pending. Lesson06 remains HOLD. No main/catalog/manifest/production/live-site change.
+
+## §271 — Course2 Lesson07 interrogatives static QA — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson07_Harsini_Interrogatives_Learner_Draft_2026-12-21.md`, SHA `814c4391c1c3ce81a7324f05380b65d63b651ff1`.
+- Static QA: one Avasin footer; zero triple-ی; zero U+FFFD; zero bidi controls; three half-spaces; five true/false quiz items and answer key present.
+- Cross-reference issue: source audit identifies (165) as Fattah-derived `vere ku`; learner draft lists `vere ku / vere kura` in a general table but has no separately numbered complete example (165), while (166) `vere kura?` is present. Keep as a printed-page verification item; do not reconstruct it without source evidence. Example (161) also retains a documented attribution ambiguity with Fattah (2000:682).
+- Audit append commit `281e458dccb1cf327cd34e75fffdf1d9acc2e84a`, audit blob `f06b4032f6cc0286e960ed029d08376d8000d494`. No learner edit made.
+- Printed pp.107–111, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson07 remains HOLD. No main/catalog/manifest/production/live-site change.
