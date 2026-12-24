@@ -1959,3 +1959,10 @@ Re-fetched the Course2 Lesson02 Harsini nouns, noun phrase and ezafe learner dra
 Re-fetched the Course2 Lesson03 Harsini adpositions learner draft (blob SHA `cea2f969c77f8569971bcc8c870bebc8144fe28b`). Static QA: one Avasin footer, zero triple-`ی`, zero replacement characters, zero bidi controls, five half-spaces, and five quiz questions with answer key. Three complete circumposition examples with locators [5:52], [1:116], and [2:14] are present in the five-column analysis table. The source audit's unresolved evidence gap remains: source examples (287)–(291) are referenced, but only three complete examples are in the learner draft; two further examples and (292)–(293) need recovery from the original §3.11.3 text. No guessed forms or glosses were added and the learner draft was not edited. Printed pp.131–142 image inspection, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson03 remains HOLD. No main, catalog, manifest, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 267 — Course2 Lesson03 recovery of source examples 287–293 (2026-12-24)
+
+Recovered the source text of Belelli (2021), §3.11.3, printed pp.141–142. The learner draft now contains all five circumposition examples (287)–(291), and separately records (292)–(293), where the postposed element occurs alone and its function is explicitly unclear in the source. Example (290) was corrected to source spelling `šöso=rā` rather than the earlier learner variant `šöšo=rā`. No unsupported function or morphological rule was inferred. Learner blob SHA: `cfc3cae55873563e93ee4c89081ddc4320a88df3`; learner commit: `86cb8d3995587b8ea64bcee0808547f5b1a65305`; source audit commit: `3ffecb2b334888c5facad12c13d0c2aa37c91097`. This was source-text recovery, not visual inspection of printed page images. WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson03 remains HOLD; no main/catalog/manifest/production/live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
