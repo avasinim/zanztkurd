@@ -1459,3 +1459,18 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٠٦ — جێناوی کەسی، نادیار، خۆگەڕ، یەکتری و نەناسراوە نەرێنییەکان
+
+- L05 جێناوی سەربەخۆ و کلیتیک لە L26 `wiž`ی خۆگەڕ جیا کرانەوە؛ ئەرکی بەرکاری `tö` بە یاسای گشتی بۆ کلیتیک نەگوازرایەوە.
+- L12 `yak`ی دابەشکەر/reciprocal لە `yak-tir-ī`ی «یەکێکی تر» جیا کرا؛ `yaktir(ik)ī`ی Fattah بەڵگەی ناوبژیوانەیە و لە کۆرپەسی هارسین پشتڕاست نەکراوەتەوە.
+- `kas(ī)`ی نادیار لە L12 لە `hīčka`, `hüč_kas`, `hīč_ahad-ī`ی L31 جیا کرا؛ واتای نەرێنیی kas لە کۆنتێکستەوە دێت.
+- `hīčka` وەک فۆرمی سەرچاوە پارێزرا؛ دابەشکردنی `hīč-ka` پشتڕاست نییە. `ahad(ī)` لە کۆرپەسدا تەنیا لەگەڵ `hüč/hīč` هاتووە.
+- `=e` لە نموونەی L12 وەک BP.3SG پارێزرا، نەک کۆپولا؛ `=a`ی DRCT و `ni-`ی NEG لە L31 جیاوازن.
+- Cross-audit `Course2_Lessons05_12_26_31_Personal_Indefinite_Reflexive_Reciprocal_Cross_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- SHAی learner: L05 `f2fd440597c309e4e4e51f2d457599524c08a67e`; L12 `a4db24c5f0e2f855639b31cf2de0ecac8abcfd35`; L26 `88a6e15a1b32a247d37a4b483744f8a421a23449`; L31 `c06dcf4708a8b5f4081032cc97d61ff611f76078`.
+- SHAی source audit: L05 `12bc3fe83a6844da57f7ef6a209b65d4ee6f035d`; L12 `af6d5bb0337f778e009f918f76969f141f6e64d0`; L26 `33c8015801038bc3c1b716ef76fe84322d242c96`; L31 `511a77dc38758a86b6daa6e3a4c351f236c2d7c8`.
+- وێنە/WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. `main`, catalog, production و live site untouched.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
