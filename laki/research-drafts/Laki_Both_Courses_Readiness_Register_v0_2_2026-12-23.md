@@ -1159,3 +1159,11 @@
 - Cross-audit: `Course2_Lessons13_14_28_37_38_Complex_Verbs_Cross_Audit_v0_1_2026-12-23.md`؛ commit `873202f7a74bf78c29746a4fa8dacb1a9daafa55`.
 - QAی سادە لە پێنج ڕەشنووسەکەدا: زنجیرەی سێ «ی» سفر و U+FFFD سفر.
 - گەیتە ماوەکان: وێنەی چاپ pp.153–160، 182–187 و 165؛ WAV؛ پەسەندی قسەکەری هەرسین؛ proofreadی سۆرانی و QAی فنی. دۆخ `HOLD`؛ activation/deployment نەکرا.
+
+
+## ١١٧. پشکنینی بەراوردی وانەکانی ١٧–٢٥ و ٢٩ — 2026-12-23
+
+- Cross-reference لە دە وانەی سیستەمی کرداردا زیاد کرا و fetch-back کرا: L17 `573b809ab3d7a59439e3dc92806652464579e472`؛ L18 `4ed008c34574eeca6989ccd7290943f649ccda7c`؛ L19 `41ab0a05fd5ea4c89fa0f5b68431d8ed7163717d`؛ L20 `b69967111db82f3e14f1587b260036a49f23a042`؛ L21 `9e062d4b6439b9ea8c339bb03c423bf570ef9f11`؛ L22 `48d97a4db7b008d3e4f7523a0e9ca1bab9de2ad7`؛ L23 `1dcd75f9e82a686b935f00f66c65bb3b9ce200c2`؛ L24 `75833964c332e674cc39ca20013a1048c19f75ca`؛ L25 `c7f312d7117e5e86b638dbc134fca254df2fd894`؛ L29 `27a25cc7c4ce91fffcde04ca2b3352f895ed6805`.
+- Cross-audit: `Course2_Lessons17_25_29_Verbal_System_Cross_Audit_v0_1_2026-12-23.md`؛ commit `10776f8fde9e4a93f44449f06f14515d8c224382`.
+- سنووری kۆتاییە کەسییەکان، بنەڕەتەکانی ئێستا/ڕابردوو، Perfect/Pluperfect، existential forms، dāštin/dir-، پێشگرە مۆدالی و نەرێنییەکان و passive پارێزرا؛ بەڵگەی Fattah و بازسازی لە کۆرپەسی هەرسین جیا کراوەتەوە.
+- QAی سادە: زنجیرەی سێ «ی» سفر لە هەر دە ڕەشنووسەکەدا. گەیتە چاپ/WAV/قسەکەر/proofread/QAی فنی ماون؛ دۆخ `HOLD`، activation/deployment نەکرا.
