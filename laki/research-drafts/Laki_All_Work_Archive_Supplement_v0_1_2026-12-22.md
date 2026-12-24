@@ -882,3 +882,11 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - ماتریسی cross-audit commit `c2e7c915054d62204fa2f75d54ed173531d6e6b0`؛ authoritative syllabus audit update commit `a7f68550dbccffa4b4c3bf040c61bbcfb456b03c`؛ historical audit update commit `26d85f86e06e0f8098a08ccc70bb29d0ea513f77`.
 - Lesson36ی ئێستا بە نموونەی (412)ی §3.14.1 p.196 بە Coordinationی Checkpoint Lesson40 پەیوەندیی سەرچاوەیی هەیە؛ ئەمە بە تەنیا بڕیاری یەکخستن یان ژمارەدانان نییە.
 - بڵاوکردنەوە و چالاککردن HOLD ـە؛ هیچ گۆڕانکارییەک لە main/production نەکراوە.
+
+
+## پاشکۆی ١٥٠ — پشکنینی دووبارەبوونی وانەکانی ٤ و ٣٦ — 2026-12-23
+
+- پشکنینی هەردوو learner draft دۆزییەوە کە Lesson04 و Lesson36 سێ پێکهاتە و نموونەی سەرچاوەی هاوبەشیان هەیە: (299)، (300)، (412).
+- جیاوازیی ئەرک: Lesson04 وانەی فراوانی پێشەکی؛ Lesson36 شیکردنەوەی وردتر و بەڵگەی locatorی §3.14.1. دووبارەبوونەوە ڕاستەوخۆیە، بەڵام دەکرێت بە دوو ئاستی فێرکاری ڕێکبخرێت.
+- پێشنیاری کار، نە بڕیاری پەسەندکراو: Lesson04 بنەڕەتی، Lesson36 کارگەی شیکاری؛ بڕیاری کۆتایی لە خاوەن پڕۆژەوە دەوێت.
+- Cross-audit commit `99a39117f519916ebd9c1b9d2c358869679b0078`; هیچ ژمارەدانانێک نەگۆڕدرا و Course2 HOLD ـە.
