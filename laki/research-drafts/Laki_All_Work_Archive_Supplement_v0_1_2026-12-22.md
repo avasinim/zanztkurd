@@ -1916,3 +1916,9 @@ A structural scan found two Avasin footer instances in the Course1 Lesson06 lear
 Re-fetched the Course1 Lesson07 learner draft from the active work branch (SHA `0fa1716f0d8955908a84f60284b5a57b5a4681f2`). Structural scan: one Avasin footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; three half-spaces retained. Examples (17)–(19), example (93), shared locator `[4:151]`, and `EU?` uncertainty marker remain present. The repeated `[4:151]` is the same corpus occurrence under two source analyses, not two independent recordings. Printed pp.67–68 had already been inspected; pp.93–94 image review, WAV checks at `[4:151]`, `[2:58]`, `[laki_conv_1, 3:20]`, Harsin speaker validation and Sorani proofreading remain open. No learner content edit was required. Lesson07 remains HOLD; no main, catalog, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 260 — Course1 Lesson08 structural and source-form alignment QA (2026-12-24)
+
+Re-fetched Course1 Lesson08 learner draft (SHA `57b112ba3b24bb0ef8e7392c49afbb21d7847db2`). Static QA: one Avasin footer, zero triple-`ی`, zero U+FFFD, zero bidi controls, and 14 half-spaces retained. Numbered sections run continuously 1–15; analytical exercises Q4–Q7 and additional test Q1–Q7 are present. The learner draft retains the searchable Bamberg digital readings `bowá`, `yáʕnī`, `döwím`, `maxār-àl-ī-tír`. Differing print-copy readings `bowú`, `yáʃní`, `dōwīm`, `maxār-àl-ì-tír`, and `žīn-ī` remain unresolved edition/transcription discrepancies; no silent normalization or substitution was made. No learner content edit was necessary. WAV checks `[5:21]`, `[6:147]`, Harsin speaker validation and Sorani proofreading remain pending. Lesson08 remains HOLD. No main, catalog, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
