@@ -3046,3 +3046,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Course1 HOLD؛ Course2 HOLD. main/catalog/manifest/production/live site دەستکاری نەکراون.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+
+### §310 — 2026-12-24 Course1 primary source files read
+- Read the complete 3-page `Avasin_Laki_Research_Log_v0.3.docx` and 2-page `Avasin_Laki_Phonology_Addendum_v0.2.docx` from the Library, plus the 7-page `Avasin_Laki_Research_Archive_v1.3.docx` progress summary.
+- Reconfirmed historical Course1 Lesson1 plan: «زمان، شێوەزار و شێوازی توێژینەوە», four parts covering concepts/variety, Harsin, Harsin–Kuhdasht comparison and corpus/transcription practice. It is not a full learner lesson.
+- Confirmed the source-reported vowel inventories remain separate: Harsin 9 vowel phonemes (Belelli 2021); Kuhdasht 9 simple vowels + 6 diphthongs (Geravand et al. 2021); Oxford Handbook 8 vowels (Ahmadi et al. 2025; variety/counting method still needs full-text review).
+- Research Archive v1.3 records grouped appendix subject ranges 77–84, 85–101, 102–128, 129–132, 133–155 and 156–160, but not a verified lesson-by-lesson mapping for historical Course1 Lessons2–25. Do not convert these groupings into invented lesson titles or numbers.
+- Harsin corpus metadata lists seven texts and associated PDF/audio ZIP; actual download, transcript reading and audio verification remain incomplete. No token-level or audio claims made.
+- Updated Course1 evidence matrix with these source findings. No learner lesson edit or renumbering. Course1 HOLD; Course2 HOLD; no publication/activation/deployment.
+
