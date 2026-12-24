@@ -77,3 +77,10 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## تۆماری فۆرمات — 2026-12-24
+
+- Learner draftی هاوتاکراو: `c06dcf4708a8b5f4081032cc97d61ff611f76078`.
+- چاکسازی تەنیا نیشانەی Markdownی بێ‌جوت بوو؛ هیچ نموونە، gloss، segmentation یان یاسای زمانەوانی نەگۆڕدرا.
+- QAی فۆرمات تەنیا؛ دۆخی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
