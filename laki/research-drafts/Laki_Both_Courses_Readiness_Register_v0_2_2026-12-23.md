@@ -2610,3 +2610,12 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Three complete circumposition examples with locators [5:52], [1:116], [2:14] appear in the five-column analysis table. The audit already identifies that source examples (287)–(291) include two further examples not yet fully recovered into the learner draft; source examples (292)–(293) also require original-context recovery. No guessed forms/glosses added and no learner edit made.
 - Audit appended and verified in commit `c5123423ae10ead0165c6a51fa960909ca632c13` (audit blob `00ec337399ec3fa27de02c79db379d1248c70d9d`).
 - Printed pp.131–142 image inspection, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson03 remains HOLD. No main/catalog/manifest/production/live-site change.
+
+
+## §267 — Course2 Lesson03 source recovery and completion of circumposition examples — 2026-12-24
+
+- Recovered source text for Belelli (2021), §3.11.3, printed pp.141–142, and checked examples (287)–(293).
+- Learner draft now includes all five circumposition examples (287)–(291), with the source spelling/gloss preserved, and separately records (292)–(293) where `=POST` occurs alone and its function is explicitly unclear in the source.
+- Important transcription correction: example (290) follows source `šöso=rā`, not the earlier learner variant `šöšo=rā`. No new morphological rule was inferred.
+- Learner draft blob SHA: `cfc3cae55873563e93ee4c89081ddc4320a88df3`; learner commit: `86cb8d3995587b8ea64bcee0808547f5b1a65305`. Source audit commit: `3ffecb2b334888c5facad12c13d0c2aa37c91097`.
+- Source-text recovery is complete for this example set, but printed-page image inspection, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson03 remains HOLD; no main/catalog/manifest/production/live-site change.
