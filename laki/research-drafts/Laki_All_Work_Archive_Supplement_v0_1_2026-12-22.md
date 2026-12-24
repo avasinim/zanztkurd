@@ -1789,3 +1789,10 @@ Text-level comparison against Belelli (2021), §3.6, printed pp.111–117 and §
 Removed an extraneous Markdown heading marker from the bold phonology note label in the Lesson31 learner draft. No linguistic content, examples, morphology or analysis changed. Source audit and readiness register were aligned with the updated learner SHA. Print-image inspection, WAV listening, Harsin speaker review and Sorani proofreading remain open; Course2 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 242 — Lesson 01 Avasin double-ya correction (2026-12-24)
+
+Replaced the triple-ya spelling `کۆتاییی` with `کۆتایی` in the Course2 Lesson01 learner draft, in accordance with the Avasin orthographic instruction to use two yeh letters rather than three. The example and linguistic analysis were not changed. Learner blob SHA: `82901fab1e6ab12da2ca63dd1f8ed8b608636221`. Source audit and readiness register were aligned. This is orthographic QA only; Course2 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
