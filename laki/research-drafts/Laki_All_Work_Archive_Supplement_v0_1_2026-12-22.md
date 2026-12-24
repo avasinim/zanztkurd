@@ -615,3 +615,11 @@
 - source auditەکان: L25 `749e11658776d54b20a8fb8a91d538243fa182f0`; L26 `e3fea6a89da504a05c055cca7a5bd916c70a22fe`; L27 `e7ae2c18241773e601d9017c826adc6f9109fb55`; L28 `7f151dfcb1ae5e71a6f1a6a429d967a44e25a5b9`. auditەکانی ٢٦ و ٢٧ بە دوو «یی» چاک کران؛ پاش چاکسازی triple-y=0 و U+FFFD=0.
 - Cross-auditەکان: 23–26 commit `221a91ec1fb2105b57cdfef7cdc23043121234c9`; 27–30 commit `f36d88491ae34a5c4401597866504a0c5a7314f6`.
 - پشکنینی چاپ، WAV، قسەکەری هارسین، proofreadی سۆرانی و QAی تەکنیکی هێشتا ماون؛ دۆخ `HOLD`. هیچ activation/deployment نەکرا.
+
+## پاشکۆی ١١٠ — QA و چاکسازیی ڕێنووسی وانەکانی ٢٩–٣٢ی کۆرسی دووەم — 2026-12-23
+
+- وانەکانی ٢٩–٣٢ هەر یەک ٤ پرسیاری شیکاری و ٥ تاقیکردنەوەیان هەیە؛ کۆی گشتی ١٦ + ٢٠.
+- learner drafts fetch-back و Unicode QA کران: L29 `5f5b90bf9fd3936d1a95813bbf151e3ccd0c6d21`; L30 `8232ee2a5c2a06378cdae45946207b2f6441ba76`; L31 `e080519300a073072043c8101347b6dd21d6dc56`; L32 `41e77553944be44b7a0951e31284a37681f37025`. triple-y=0، U+FFFD=0 و footer لە هەموویان هەیە.
+- source auditەکان: L29 `d31845bba834577cfc2c71c827df80689641a2a6`; L30 `762e9f1357740e19bbed756794faeb16d2ca27a3`; L31 `a62916b858fc982a736fd8b1dc7eb5d0b22b2a9c`; L32 `33e3a2af7b36e505bfd32302dd6593060d616b12`. auditی L31 بە دوو «یی» چاک کرا؛ پاش چاکسازی triple-y=0 و U+FFFD=0.
+- Cross-auditەکان: 27–30 commit `35225929fdea6d044efe42512c0d11263b705141`; 31–34 commit `7bf671270976cb92fdf38b3474a71a6c42dca8a2`.
+- پشکنینی چاپ، WAV، قسەکەری هارسین، proofreadی سۆرانی و QAی تەکنیکی هێشتا ماون؛ دۆخ `HOLD`. هیچ activation/deployment نەکرا.
