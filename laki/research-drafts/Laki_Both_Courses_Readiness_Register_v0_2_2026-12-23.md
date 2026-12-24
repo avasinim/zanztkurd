@@ -1849,3 +1849,15 @@
 - هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §195 — پشکنینی بەراوردی Course2 Lessons15–16 — 2026-12-24
+
+- L15: کۆپولای بەستراوی ئێستا، کۆپولای Perfect و جێناوی بەستراوی 3SG لە یەکتر جیا پارێزران؛ ناهاوتاییی `žin.šü=an` و نادڵنیاییی `=ya` هەر کراوەن.
+- L16: بەستراوی زیادکەرەوەی `=īš/=īž` لە کۆپولا و لە `=ī`ی پەیوەندی، `=ö`ی هاوبەستەر و `-ī`ی نەناسراویی جیا کرا؛ `(h)am` وەک فۆرمی فارسی پارێزرا.
+- Cross-audit: `laki/research-drafts/Course2_Lessons15_16_Present_Copula_and_Discourse_Clitic_Boundary_Cross_Audit_v0_1_2026-12-24.md`؛ commit `6998cc5a6c2125e4678c0ee119f68be9745aa6a6`.
+- SHAی learnerی ئێستا: L15 `9985663cbf2cd81815982e9feeac4028887a29ab`; L16 `a174acd5f239eec36627e457ec42df3457dcfb87`.
+- SHAی auditی نوێ: L15 `5d47ad9267271c11e99456ea5e6988688cbbfc41`; L16 `2c12a8499e2db41ff1c1e484c532e67f74016e84`.
+- پشکنینی وێنە، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
