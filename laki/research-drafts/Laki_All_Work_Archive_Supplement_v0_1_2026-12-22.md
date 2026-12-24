@@ -1838,3 +1838,10 @@ Rechecked the searchable PDF text of Belelli (2021), §3.6 (printed pp.111–118
 Inspected the printed images of Belelli (2021), pp.93–94 (PDF pages 114–115). Table 7 gives the 2SG form as `tō(n)`, and example (93) is `tōn=īž=a`; p.94 explicitly states that final /n/ on 1SG/2SG pronouns is optional and is more often retained before another morphological element. Corrected every `tö` to `tō` in the Course1 Lesson07 learner draft and its source audit (10 and 11 occurrences respectively). No segmentation or linguistic interpretation was changed. Learner SHA: `e10b6383c8dc563f4d2c626238489012877b8725`; source-audit SHA: `b000fd111ee0775b9e921659e37a774a907d80f2`; both fetch-back verified, no old `tö` spelling remains. Visual inspection of pp.93–94 is complete; pp.67–68, WAV listening, Harsin speaker review and Sorani proofreading remain open. Course1 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+### Correction to Appendix 248 — 2026-12-24
+
+The earlier claim that print images verified `tō(n)` was incorrect; the page images were not successfully inspected in this check. Searchable PDF text explicitly gives `tö-n` in example (17), `tö(n)` in Table 7, and `tön=īž=a` in example (93). Therefore the source spelling `tö` is restored. Reverted 10 occurrences in the learner draft and 11 in the source audit. Verified learner SHA `0fa1716f0d8955908a84f60284b5a57b5a4681f2`; audit SHA `c97a069f3e17342ef3670c416f9087deed17f36f`; fetch-back confirms no `tō` remains. PDF text also confirms examples (18) `mi va-n=ī` and (19) `har si-n=īš`; these concern a preposition and a numeral respectively, not personal pronouns. Print-image inspection of pp.67–68, WAV listening, Harsin speaker review and Sorani proofreading remain open. The original Appendix 248 statement must be read with this correction; its claim of visual inspection is withdrawn.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
