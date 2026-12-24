@@ -51,3 +51,15 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 ## ٦. چاککردنەوەی ئاماژەی خشتە — 2026-12-22
 
 لە سەرەتای audit ـدا بە هەڵە نووسرابوو `Table 15` خشتەی Perfect/Pluperfect ـە. بە پشکنینی List of tables و §3.13.8 لە PDF ـی سەرچاوەدا پشتڕاست کراوە کە Table 15 تەنیا `Synopsis of the Harsini texts` ـە؛ Table 14 خشتەی `Personal endings used for Past tenses` ـە. بۆیە ئاماژەی audit چاک کرا: Perfect لە §3.13.8.1 بە PST stem + personal endings (Table 14) + 3SG present clitic copula دروست دەبێت؛ Pluperfect لە §3.13.8.2 بە PST stem + conjugated Past clitic copula دروست دەبێت. خشتەی فۆرمەکانیان لە ناو دەقی بەشەکاندا هاتووە، نەک Table 15. SHAی نوێی وانە: `d8f175ea9c82b73456d15baf445b5ceb0e74952a`.
+
+## زیادکراوی پرسیارە شیکارییەکان — 2026-12-23
+
+چوار پرسیاری شیکاری و وەڵامی ڕێنمایی زیاد کران:
+1. جیاکردنەوەی پێکهاتەی Perfect (کۆتایی کەسیی ڕابردوو + 3SG present clitic copula) لە Pluperfect (past clitic copula بە پێی کەس).
+2. پاراستنی `/ī/` وەک `NA` و مەرجی دەرکەوتنی /s/ لە `=as`.
+3. جیاکردنەوەی نموونەی ناوبژیوانی Fattah (351) لە نموونەی کۆرپەسی (352)، و پاراستنی ڕیزبەندیی `xwird=ü` پێش `mird=ü`.
+4. جیاکردنەوەی واتای کۆنتێکستی نزیک بە Past Subjunctive لە شیکردنەوەی مۆرفۆلۆژیی Pluperfect لە (353).
+
+**کۆمیتی ڕەشنووسی فێرخواز:** `a31a60db90021585454bef1ab64740a5a6a18505`.
+
+ئەم زیادکراوە جیاوازیی سەرچاوە و کۆنتێکست دەپارێزێت و نادڵنیاییی مۆرفۆلۆژی بە یاسای دڵنیا ناگۆڕێت. پشکنینی وێنەی pp.173–176، WAV، قسەکەری هارسین و proofreadی سۆرانی هێشتا کراوەن؛ دۆخ `HOLD`.
