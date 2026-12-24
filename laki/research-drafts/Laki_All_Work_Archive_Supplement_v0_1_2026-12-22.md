@@ -1151,4 +1151,11 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - چاکسازیی ڕێنووسی triple-yaی L10، footerی L11 و Markdown/footerی L12 ئەنجام درا.
 - Source audit ـەکان بۆ وەشانی ئێستا نوێ کرانەوە؛ publication HOLD بەهۆی گەیتە ماوەکانی وێنە، WAV، speaker و proofread.
 
+## پاشکۆی ١٨٠ — QAی پێکهاتە و lineageی وانەکانی ١٣–١٦ — 2026-12-24
+
+- L13–L16 هەر یەک ٥ پرسیاری تاقیکردنەوە و ٤ پرسیاری شیکارییان هەیە؛ footer و Unicode پشکنران.
+- Learner SHA: L13 `230c6bcecf2b4ba8f88549efe67d068586341813`; L14 `e7557af802ee903e80065791cf0a7421b28e63df`; L15 `7277fc9edba41cdd5ef8d7b01ca4c49498ce0602`; L16 `b8855701b69ef6ffe1a4129821639bbeac93f760`.
+- Source audit blob: L13 `442e032c960703579aa5afab57ddcdb0200f7b96`; L14 `3d81aeabfd8d6a09834aa04791e3a98266d3c5e4`; L15 `3bbff77ccbaf377661c94e28507d08fa6ccfdf37`; L16 `0d35318bd942e6c055e3ca0aa155d66075330d55`.
+- SHAی audit ـەکان هاوتا کران؛ publication HOLD بەهۆی گەیتە ماوەکانی وێنە، WAV، speaker و proofread.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
