@@ -114,3 +114,10 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 - ئەم هەنگاوە QAی پێکهاتە و lineage ـە، نە پشکنینی نوێی وێنە/دەنگ؛ WAV، speaker validation و Sorani proofreading ماون. publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## تۆماری پاککردنەوەی فۆرمات — 2026-12-24
+
+- Learner draftی هاوتاکراو: `1fe59be625c25a055267125536c5608e4ecc0939`.
+- تەنیا نیشانەی Markdownی `**`ی بێ‌جوت لە پێش بەشی پەیوەندی لابرا؛ ناوەڕۆکی زمانەوانی نەگۆڕدرا.
+- QAی فۆرمات تەنیا؛ پشکنینی سەرچاوە/دەنگ و پەسەندی قسەکەری هارسین هێشتا پێویستن.
