@@ -21,7 +21,7 @@
 - Fattahi, Mehdi & Tahereh Jafari (2026), “Third-Person Singular Verbal Ending as a Zero Morpheme in Kalhori Kurdish: A Morphophonological Analysis”, *Journal of Linguistics & Iranian Languages* 10(4), Winter 2026, 117–132. DOI: [10.22099/JLIL.2026.56201.1474](https://doi.org/10.22099/JLIL.2026.56201.1474). [Academia record](https://www.academia.edu/172471118/Third_Person_Singular_Verbal_Ending_as_a_Zero_Morpheme_in_Kalhori_Kurdish_A_Morphophonological_Analysis).
 
 
-- Jafari (٢٠٢٥), “The Effect of Phonological Context on Free Variation: A Case Study of Kalhori Kurdish Verbal Endings”, Journal of Linguistic Studies Theory and Practice. [Academia](https://www.academia.edu/145712742/The_EffeThe_Effect_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings_of_Phonological_Context_on_Free_Variation). لە ١٥ قسەکەری ئیسلام‌آباد غرب داتا کۆکراوەتەوە؛ کورتکردنەوەی هەندێک کۆتاییی کردار بە ژینگەی دەنگییەوە پەیوەستە.
+- Jafari (٢٠٢٥), “The Effect of Phonological Context on Free Variation: A Case Study of Kalhori Kurdish Verbal Endings”, Journal of Linguistic Studies Theory and Practice. [لینکی دەقی تەواو پشتڕاست نەکراوەتەوە]. لە ١٥ قسەکەری ئیسلام‌آباد غرب داتا کۆکراوەتەوە؛ کورتکردنەوەی هەندێک کۆتاییی کردار بە ژینگەی دەنگییەوە پەیوەستە.
 - Fattahi (٢٠٢٣), “Vowel Elision and Assimilation in Kalhori Kurdish Subjunctive/Imperative Prefix”, Journal of Western Iranian Languages and Dialects 11(41), 59–76. [Magiran](https://www.magiran.com/paper/2603840/vowel-elision-and-assimilation-in-kalhori-kurdish-subjunctive-imperative-prefix-an-optimality-theoretic-account?lang=en). فۆرمە دەنگییەکانی پێشگری /bə-/ لە شێوەی مەیلی/فەرماندا.
 
 ## سەرچاوە کتێبییە سەرەکییەکان
@@ -791,7 +791,7 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 
 ### Fattahi & Jafari (2025) — verbal ending variation
 - Mahdi Fattahi & Tahereh Jafari. “The Effect of Phonological Context on Free Variation: A Case Study of Kalhori Kurdish Verbal Endings.” *Journal of Linguistic Studies: Theory and Practice*, 4(2), Summer 2025, pp. 133–149. DOI: 10.22034/jls.2024.141616.1127.
-- Academia full-text record: https://www.academia.edu/145712742/The_EffeThe_Effect_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings
+- Academia full-text record: لینک پشتڕاست نەکراوەتەوە؛ پێویستی بە پشکنینە.
 - 15 Kalhori speakers from Eslamabad-e Gharb. /-imən/ may truncate to /-im/ except after [i], where deletion would merge 1PL with 1SG. 2SG forms [i], [id], [idən]; after past suffix /i/, [i] is blocked.
 
 ### Jafari & Tafakkori Rezaei (2024) — t͡ʃəmɑn modal adverb
@@ -832,7 +832,7 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 
 ### Mehdi Fattahi & Tahereh Jafari (2025) — phonological context and free variation
 - “The Effect of Phonological Context on Free Variation: A Case Study of Kalhori Kurdish Verbal Endings.” *Journal of Linguistic Studies: Theory and Practice*, 4(2), Summer 2025, pp. 133–149. DOI: https://doi.org/10.22034/JLS.2024.141616.1127
-- Full text: https://www.academia.edu/145712742/The_EffeThe_Effect_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings_of_Phonological_Context_on_Free_Variation_A_Case_Study_of_Kalhori_Kurdish_Verbal_Endings
+- Full text: لینک پشتڕاست نەکراوەتەوە؛ پێویستی بە پشکنینە.
 - Interviews with 15 Kalhori speakers born and raised in Eslamabad-e Gharb. Studies full/truncated 2SG and 1PL endings; truncation is blocked in particular phonological contexts to avoid person/number ambiguity. Preserve IPA forms; do not convert to Arabic script without native validation.
 
 
