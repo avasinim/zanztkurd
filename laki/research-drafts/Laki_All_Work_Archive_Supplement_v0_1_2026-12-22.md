@@ -2055,3 +2055,10 @@ Learner draft `laki/learner-drafts/Course2_Lesson16_Harsini_Discourse_Particles_
 Learner draft `laki/learner-drafts/Course2_Lesson17_Harsini_Personal_Endings_Learner_Draft_2026-12-21.md` re-fetched after formatting cleanup; SHA `24ce491173455de0a6e95632227707ba20732db0`. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; two half-spaces; five quiz items and key; four analytical questions and guidance; sources present. Unmatched Markdown `**` after footer removed; no linguistic content changed. Paradigm boundaries retained: past 3SG `-ø`; imperative table limited to 2SG/2PL; `řasī-tin` mediated via Fattah distinguished from Harsin corpus examples `čī-min`, `heywāy-min`; uncertainty marker in `bī-t?` retained. Printed Tables 12–14 and pp.159–162, WAV, Harsin speaker validation and Sorani proofreading pending. Lesson17 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 282 — Course2 Lesson18 infinitive and past participle static QA (2026-12-24)
+
+Learner draft `laki/learner-drafts/Course2_Lesson18_Harsini_Infinitive_and_Past_Participle_Learner_Draft_2026-12-21.md` re-fetched after formatting cleanup; SHA `23b87911546d41b431cdb5ebea88b57f988c6046`. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; three half-spaces; five quiz items and key; five exercises; four analytical questions and guidance; sources present. Unmatched Markdown `**` after footer removed; no linguistic content changed. `-(i)n` preserved as environment-conditioned; past-participle allomorphy distinguished by stem-final segment. Fattah-mediated `āyl āwird-in za(h)mat=a` separated from direct Harsin corpus evidence; example (355) remains low-frequency evidence, not proof of productive tense. Printed pp.176–177 and examples (354)–(355), WAV, Harsin speaker validation and Sorani proofreading pending. Lesson18 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
