@@ -29,22 +29,22 @@
 
 | کەس | ئاخباری | التزامی | بەردەوام |
 |---|---|---|---|
-| یەکەمی تاک | kam | bakâm | Lapasâ kam |
-| دووەمی تاک | kay | bakay | Lapasâ kay |
-| سێیەمی تاک | kaê | bakaê | Lapasâ kaê |
-| یەکەمی کۆ | kaym | bakaym | Lapasâ kaym |
-| دووەمی کۆ | kayn | bakayn | Lapasâ kayn |
+| یەکەمی تاک | kam | bəkam | Lapasâ kam |
+| دووەمی تاک | kay | bəkay | Lapasâ kay |
+| سێیەمی تاک | kaê | bəkâê | Lapasâ kaê |
+| یەکەمی کۆ | kaym | bəkaym | Lapasâ kaym |
+| دووەمی کۆ | kayn | bəkayn | Lapasâ kayn |
 | سێیەمی کۆ | kan | bakan | Lapasâ kan |
 
 #### کرداری «دایەن»
 
 | کەس | ئاخباری | التزامی | بەردەوام |
 |---|---|---|---|
-| یەکەمی تاک | dam | bayam | Lapasâ dam |
-| دووەمی تاک | day(d) | bayay | Lapasâ day |
-| سێیەمی تاک | daê | bayaê | Lapasâ daê |
-| یەکەمی کۆ | daym | bayaym | Lapasâ daym |
-| دووەمی کۆ | dayn | bayayn | Lapasâ dayn |
+| یەکەمی تاک | dam | bəyam | Lapasâ dam |
+| دووەمی تاک | day(d) | bəyay | Lapasâ day |
+| سێیەمی تاک | daê | bəyâê | Lapasâ daê |
+| یەکەمی کۆ | daym | bəyaym | Lapasâ daym |
+| دووەمی کۆ | dayn | bəyayn | Lapasâ dayn |
 | سێیەمی کۆ | dan | bayan | Lapasâ dan |
 
 #### کرداری «خانەسەن»
