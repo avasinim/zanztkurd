@@ -2025,3 +2025,17 @@
 - وێنە/WAV، speaker validation و Sorani proofreading بۆ چوار وانەکە هێشتا تەواو نین؛ سیلابس/ژمارەدانانیش پێویستی بە بڕیاری خاوەن پڕۆژە هەیە. publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §208 — پشکنینی بەراوردی Course2 Lessons21–22–23–24 — 2026-12-24
+
+- L21: hā-ی بوونی شوێنی لە ha-ی بوونی گشتی جیا کرا؛ تەواوکەری شوێن لەگەڵ hā- بە شێوەی ناچاری دوای کردار دێت؛ hasim تەنیا یەک جار تۆمار کراوە و نابێت بۆ پارادایمێکی بەرهەمهێنەر گشتاندن بکرێت.
+- L22: dāšt-ی PST و dir-ی PRSی خاوەندارێتی لە hā-/ha- جیاوازن؛ dir-ی یاریدەدەری progressive ئەرکێکی جیاوازە. هاوشێوەیی 2SG/3SG پارێزرا.
+- L23: ma-ی ئاماژەیی، bi-ی لەنگەری/فەرمان و na-ی نەفی لە یەکتر جیا کران؛ Present Subjunctiveی dāštin لە ڕووی فۆرمەوە لە Pluperfect جیا ناکرێتەوە؛ =aی IND لە DRCT جیا پارێزرا.
+- L24: سیستەمی دوو بنەڕەتی PRS/PST و یاساکانی سنوورداری هاوتایی لەگەڵ فۆرمە ناپێشبینی‌کراوەکان بەراورد کران؛ dī-/yī- هێشتا نادڵنیا و پێویستی بە پشکنینی وێنە/قسەکەر هەیە.
+- Cross-audit: Course2_Lessons21_22_23_24_Existential_Possessive_Mood_and_Verb_Stem_System_Cross_Audit_v0_1_2026-12-24.md؛ commit b1727d2d7d75e4781dc902a8b953e167e7c09072.
+- SHAی learner: L21 b7c71d23cc86751d512b95dd40fb2923778d740b؛ L22 899136b721bb376d07c81d82e286abaa64a3c1e3؛ L23 ac53dfb018b9becbf4d05f7c84b84649d2632da6؛ L24 3ccf2e6a8226f429e3d3b47dbb14e5f14216ab04.
+- SHAی source audit: L21 b00e9552d6267c45d081808d80d781deb9a4080b؛ L22 94b3afb0dceb2d20d31f39b1e034e6c65bb48191؛ L23 57b1790c12d0e4a552538b8fce5948b263603ed6؛ L24 ed7fd25be331baa55f059349a5c47242fdb1308f.
+- وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
