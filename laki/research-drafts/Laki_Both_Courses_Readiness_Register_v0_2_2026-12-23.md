@@ -2367,3 +2367,5 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Learner draftی نوێ fetch-back پێویستە؛ پشکنینی وێنە، WAV، قسەکەری هارسین و proofreadingی سۆرانی هێشتا کراوەن. Course2 publication `HOLD`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+- **Fetch-back verification:** learner draft SHA `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7`؛ source-audit SHA دوای هاوتاکردن lineage تۆمار دەکرێت. QAی Unicode: footer=1، triple-ya=0، replacement-character=0. CI بۆ کۆمیتی کۆتاییی نوێ هێشتا runێکی نوێی نیشان نەداوە؛ سەرکەوتن پشتڕاست نییە.
