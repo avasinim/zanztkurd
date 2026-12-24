@@ -2104,3 +2104,10 @@ Learner draft `laki/learner-drafts/Course2_Lesson23_Harsini_Present_Indicative_S
 Learner draft `laki/learner-drafts/Course2_Lesson24_Harsini_Verbal_System_and_Stem_Alternations_Learner_Draft_2026-12-21.md`, revised SHA `72e80064fb4e1bd6d0f888ca1b5edf0e394fb0eb`. Removed a standalone `****` Markdown artefact; no linguistic forms, glosses, analyses or source claims changed. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; 22 half-spaces; five quiz items and key; four analytical questions and guidance; source section present. Source audit confirms the prior corrections `*tünis(t)- → tün-` and `*řis(t)- → řis-`, and the separately retained `dī-/yī-` note; recorded example `meywāy` [6:87] is included. Printed pp.145–150, WAV/transcript alignment, Harsin speaker validation, resolution of `dī-/yī-`, and Sorani proofreading remain pending. Lesson24 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 289 — Course2 Lesson25 passive constructions QA (2026-12-24)
+
+Learner draft `laki/learner-drafts/Course2_Lesson25_Harsini_Passive_Constructions_Learner_Draft_2026-12-21.md`, SHA `0e9c7a6e09068619939f1b74e7cabc721de190f4`; no learner edit required. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; 12 half-spaces; five quiz items and key; four analytical questions and guidance; source section present; 58 bold markers balanced; sample table has four rows with a valid separator. Existing source audit retains the distinction between simple-verb passive PRS -ir- and PST -yā-, reconstructed *biř-, *biřir-, *niryā- and recorded möwřī, böwřire, manire; the complex-verb note is correctly restricted to causatives. Printed pp.151–152, WAV/transcript alignment for [1:90], [1:93], [1:102], [4:30], Harsin speaker validation and Sorani proofreading remain pending. Lesson25 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
