@@ -2936,3 +2936,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ publication/activation نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §300 — وانەی ٣٦: هاوەڵبەندیی هەڵبژاردن و پێکهاتەی na…na — 2026-12-24
+
+- Learner draft: `laki/learner-drafts/Course2_Lesson36_Harsini_Disjunctive_and_Negative_Paired_Conjunctions_Learner_Draft_2026-12-22.md`; SHA `c94a80793e118358dbe82eab91d6dc9a34b256bf`. ناوەڕۆکی فێرخواز نەگۆڕدرا.
+- QAی ستاتیکی: 7,801 پیت؛ footer 1؛ triple-ya 0؛ U+FFFD 0؛ bidi controls 0؛ U+200C 1؛ 5 quiz items/key؛ 4 analytical questions/key؛ sources present؛ 24 جووت bold.
+- نموونەکانی (299) و (300) و پێکهاتەی `na … na` لە (412) لە دەقی learner draftدا بە locatorی جیاواز پارێزراون. `=ö` لە فۆرمی ڕاستەقینەی (300) زیاد نەکراوە؛ `=a` بە `IND` جیا کراوەتەوە.
+- پشکنینی وێنەی pp.144 و 196، WAV/transcriptی [laki_conv_1, 5:15–5:18], [5:29], [1:46]، پەسەندی قسەکەری هارسین و Sorani/teaching proofreading ماونەتەوە. Lesson36 `HOLD`؛ CI success پشتڕاست نەکراوەتەوە.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ publication/activation نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
