@@ -873,3 +873,12 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وانەکانی ٢–٩ بەڵگەکانیان بۆ شێوەزاری هەرسین سنووردارە؛ بە یاسای گشتیی لەکی یان ڕێنووسی ئاڤاسین ناژمێردرێن.
 - cross-audit commit `ec45c874925465bc3ecf7867ec40d6deff55618c`؛ هەموو گەیتەکانی print/WAV/speaker/proofread/QA و بڕیاری سیلابس ماون.
 - بڵاوکردنەوە و چالاککردن HOLD ـە؛ هیچ گۆڕانکارییەک لە main/production نەکراوە.
+
+
+## پاشکۆی ١٤٩ — Checkpointی 2026-12-06 و ناکۆکیی ژمارەدانانی ٣٥–٤٠ — 2026-12-23
+
+- Checkpointی ڕەسەنی ٤ لاپەڕەیی دۆزرایەوە و تەواو خوێندرایەوە؛ خشتەی 20–40 و تێبینییەکانی 35–40 پشتڕاست کرانەوە.
+- Closeoutی 28-11، Checkpointی 06-12 و ڕەشنووسە ئێستاکانی 35–40 سێ زنجیرەی جیاوازن؛ لە هیچکامدا ژمارەکان بە خۆکار ناگۆڕدرێن.
+- ماتریسی cross-audit commit `c2e7c915054d62204fa2f75d54ed173531d6e6b0`؛ authoritative syllabus audit update commit `a7f68550dbccffa4b4c3bf040c61bbcfb456b03c`؛ historical audit update commit `26d85f86e06e0f8098a08ccc70bb29d0ea513f77`.
+- Lesson36ی ئێستا بە نموونەی (412)ی §3.14.1 p.196 بە Coordinationی Checkpoint Lesson40 پەیوەندیی سەرچاوەیی هەیە؛ ئەمە بە تەنیا بڕیاری یەکخستن یان ژمارەدانان نییە.
+- بڵاوکردنەوە و چالاککردن HOLD ـە؛ هیچ گۆڕانکارییەک لە main/production نەکراوە.
