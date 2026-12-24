@@ -157,7 +157,7 @@ A) تەنیا ڕابردووی تەواو  B) داهاتوو  C) تەنیا فە
 - ٣. خشتەی فەرمان تەنیا 2SG و 2PL دەگرێتەوە؛ بەڵام فۆرمی 2PL دەتوانێت لە کۆنتێکستێکدا لەگەڵ 3PL Subjunctive هاوشێوە بێت. بۆیە واتای ڕستە و کۆنتێکستی گوتار بۆ دیاریکردنی کەس/ئەرک پێویستن.
 - ٤. سەرچاوە لە ئەرکی /t/ و /a/ لەگەڵ لکێنراو نادڵنیايە کە تەنیا euphonic بن یان مۆرفیمی تایبەت؛ بۆیە `EU?` دەبێت بپارێزرێت. `na-kwiš-a=m!` نموونەی کۆرپەسی هەرسینە؛ `bi-ka-t=e!` لە Fattah (2000:286) گێڕدراوەتەوە و نابێت بە نموونەی ڕاستەوخۆی کۆرپەس بناسرێت.
 
-### ٩. سەرچاوەکان
+### ١٠. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703. §§3.13.3–3.13.6.3، لاپەڕە چاپکراوەکانی ١٥٧–١٦٩ (بەتایبەتی ١٦٢–١٦٨)؛ خشتەکانی ١٢–١٣؛ نموونەکانی (329)–(341).
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
 
