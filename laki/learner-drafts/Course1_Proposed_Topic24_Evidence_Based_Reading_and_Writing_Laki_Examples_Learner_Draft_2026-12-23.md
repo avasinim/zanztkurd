@@ -127,7 +127,7 @@
 ٥. ب؛ جیاوازییەکان دەبێت بە ئاشکرا تۆمار بکرێن.
 
 
-## ١٢. ڕاهێنانی پراکتیکی
+## ١١. ڕاهێنانی پراکتیکی
 
 **ڕاهێنانی ١ — پشکنینی سەرچاوە**
 
@@ -155,7 +155,7 @@
 
 ٤. glossی نووسەری سەرچاوە لە خانەی «glossی سەرچاوە» و شیکردنەوەی فێرخواز لە خانەی «شیکردنەوەی فێرخواز» دەنوسرێت. هیچ کامیان نابێت بە بێ تێبینی جێگای ئەوی تر بگرێتەوە؛ جیاوازییەکە دەبێت بە ڕوونی باس بکرێت.
 
-## ١٤. پێوەری هەڵسەنگاندنی چالاکییەکان — ١٠ خاڵ
+## ١٣. پێوەری هەڵسەنگاندنی چالاکییەکان — ١٠ خاڵ
 
 | پێوەر | خاڵ |
 |---|---:|
@@ -169,7 +169,7 @@
 **پێوەری پێشنیارکراوی تێپەڕبوون:** ٧/١٠. هەر وەڵامێک کە OCR وەک بەڵگەی کۆتایی دابنێت، یان لە نموونەی تاکەوە یاسای هەموو لەکی دەردەهێنێت، پێویستی بە چاکسازی و دووبارەکردنەوەی ڕاهێنانی ١ و ٣ هەیە.
 
 
-## ١٥. سەرچاوەکان و سنووری بەڵگە
+## ١٤. سەرچاوەکان و سنووری بەڵگە
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. DOI: 10.20378/irb-51703. بۆ نموونە و locatorی شێوەزاری هەرسین؛ نابێت بێ بەڵگە بۆ هەموو لەکی گشتێندرێت.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. DOI: 10.48564/unibafd-53x0k-zxv69.
 - Ahmadi, Sina; Azin, Zahra; Belelli, Sara; Anastasopoulos, Antonios. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the Second Workshop on NLP Applications to Field Linguistics*, pp. 52–63. https://aclanthology.org/2023.fieldmatters-1.7/.
