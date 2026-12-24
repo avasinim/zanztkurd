@@ -2345,3 +2345,10 @@ No learner draft changed. L07 pp.93–94 print-image inspection, WAV listening/a
 Created Course1_Lesson08_Print_Digital_Text_Discrepancy_Cross_Audit_v0_1_2026-12-24.md (commit aff63b99edc091401efbd520fcfa25b05dead374). Compared L08 learner draft and its source audit. The source audit §16 records printed-image inspection of pp.69–70 and notes differences from searchable Bamberg text: bowá/bowú, yáʕnī/yáʃní, döwím/dōwīm, maxār-àl-ī-tír/maxār-àl-ì-tír, and žín-ī/žīn-ī. Current learner draft follows the digital text for the first four; the fifth form was not independently located in the learner draft. Its header and endnote still say printed images were not inspected, so the status description is stale. No learner draft edit and no diacritic normalization. Owner decision, WAV [5:21]/[6:147], Harsin speaker validation and Sorani proofreading remain pending. L08 remains HOLD. No numbering, catalog, manifest, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix315 — Course1 Lesson06 examples (1)–(13) evidence and gloss cross-audit — 2026-12-24
+
+Created Course1_Lesson06_Examples_1_13_Evidence_and_Gloss_Cross_Audit_v0_1_2026-12-24.md (commit bc6f77d290c54cf4cd3850f11a03b9f27d82e7b8). Compared learner draft and source audit; all 13 forms and corpus locators align. Examples (1)–(7) are printed source forms; (8)–(13) are starred reconstructed/internal forms, not direct spoken attestations. Example (12) preserves the mismatch between source gloss IND-see.PRS-1PL and printed translation ‘They see’; neither was silently corrected. The learner-facing title reflects the broader §2.5.1 scope, while the repository filename retains its older Vowel_Coalescence label and was not renamed. Printed-image inspection pp.63–66, WAV listening/alignment, §3.13.1 contextual check, Harsin speaker validation and Sorani proofreading remain pending. Lesson06 remains HOLD. No learner draft edit, renumbering, catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
