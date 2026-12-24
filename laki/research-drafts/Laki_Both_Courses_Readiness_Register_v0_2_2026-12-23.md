@@ -1676,4 +1676,14 @@
 - Source audit ـەکان بۆ هەموو چوار وەشانی ئێستا نوێ کرانەوە.
 - print-image، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD.
 
+## ١٨٠. QAی پێکهاتە و lineageی وانەکانی ١٣–١٦ — 2026-12-24
+
+- هەر چوار وانە ٥ پرسیاری تاقیکردنەوە و ٤ پرسیاری شیکاری و کلیلی وەڵامیان هەیە؛ footer لە کۆتاییی فایلە و triple-ya/U+FFFD صفرن.
+- L13 learner `230c6bcecf2b4ba8f88549efe67d068586341813`; audit `442e032c960703579aa5afab57ddcdb0200f7b96`.
+- L14 learner `e7557af802ee903e80065791cf0a7421b28e63df`; audit `3d81aeabfd8d6a09834aa04791e3a98266d3c5e4`.
+- L15 learner `7277fc9edba41cdd5ef8d7b01ca4c49498ce0602`; audit `3bbff77ccbaf377661c94e28507d08fa6ccfdf37`.
+- L16 learner `b8855701b69ef6ffe1a4129821639bbeac93f760`; audit `0d35318bd942e6c055e3ca0aa155d66075330d55`.
+- SHAی audit ـەکان بۆ وەشانی learnerی ئێستا نوێ کرانەوە؛ هیچ فۆرم یان ناوەڕۆکی زمانەوانی لەم QA ـەدا نەگۆڕدرا.
+- پشکنینی وێنە، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
