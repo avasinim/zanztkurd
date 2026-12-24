@@ -100,3 +100,10 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - کۆی وانەکانی ٣٣–٣٤: ٨ پرسیاری شیکاری، ١٠ ڕاهێنان و ١٠ تاقیکردنەوە.
 - پشکنینی Unicode: learner draft و source auditەکانی هەردوو وانە triple-y=0 و U+FFFD=0یان هەیە؛ footerی ئاڤاسین پارێزراوە.
 - گەیتە ماوەکان: وێنەی pp.68، 135–136 و p.142؛ WAVی locatorەکان؛ قسەکەری هارسین و proofreadی سۆرانی. دۆخ `HOLD`.
+
+## ٨. تصحيح SHA بعد QAی دوو-یی — 2026-12-23
+
+بەدوای چاکسازیی ڕێنووسی learner draftەکانی ٣٣–٣٥، SHAی پێشوو لە §7 مێژوویی بوو. SHAی ئێستا:
+- L33 learner: `08806e84d88c8983466eca96696a37b77129fc5a`; audit: `b8f7930f28c1fcb780264aeeee803dbc4d3946a7`.
+- L34 learner: `2beab83cb64251872cb29b8120b47a820dfa91bc`; audit: `65547abab92d4366aed70182f83d1053e912b137`.
+- لە هەردوو learner draft و auditی ٣٣–٣٤: triple-y=0 و U+FFFD=0.
