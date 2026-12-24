@@ -1448,3 +1448,13 @@
 - بڕیار: مۆدیولە پێشنیارەکان وەک candidatesی بێ‌ژمارە بمێننەوە؛ هیچ merge، renumber، deletion یان publication نەکرێت تا سیلابس، PDF/audio، قسەکەر و پێداچوونەوەی زمان تەواو بێت. Course2 HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ١٥٦. پشکنینی زنجیرەی فێرکاری و پێش‌مەرجی وانەکانی ١٧–٢٥ — 2026-12-23
+
+- وانەکانی ١٧–٢٥ و پشکنینە سەرچاوەییەکانیان بەراورد کران؛ ماتریسی ئەرکی وانە، پێش‌مەرج، دووبارەبوونەوە و گەیتەکانی بەڵگە دروست کرا.
+- ڕێکخستنی پێشنیارکراو: ١٧ referenceی کۆتاییە کەسییەکان؛ ٢٤ referenceی بنەڕەتەکانی PRS/PST؛ ١٩ Preterite/Imperfect؛ ٢٠ Perfect/Pluperfect؛ ٢٢ possessive/progressive dāštin/dir-؛ ٢٣ بەکارهێنانی پێشگر و کۆتایی لە present/imperative؛ ١٨ non-finite؛ ٢١ existential؛ ٢٥ passive.
+- خاڵە سنووردارەکان: `-ā-`ی (346) بە `IMPF?`، `bī-t?` بە گومان، past participle بە بەڵگەی Fattah، `dī-/yī-` بە جیاوازیی نادیار، و `*niryā-` بە پێشنیاری ناوبژیوانە پارێزراون.
+- Cross-audit: `Course2_Lessons17_25_Pedagogical_Sequence_Prerequisites_and_Duplication_Audit_v0_1_2026-12-23.md`; commit `828bfe5162e54e38c3c8a1a840540a3a6cdc0e48`.
+- هیچ وانەیەک گۆڕانکاریی ناوەڕۆکی نەکرا؛ تەنیا پشکنینی ڕیزبەندی/پێش‌مەرج. وێنە، WAV، قسەکەر و proofread هێشتا کراوەن؛ Course2 HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
