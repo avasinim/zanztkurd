@@ -105,7 +105,7 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 ## QAی فۆرمات و هاوتاکردنی SHA — 2026-12-24
 
 - لە learner draftدا `#**تێبینیی دەنگناسی:**` وەک هێڵێکی Markdownی نادروست دەرکەوت؛ `#`ی زیادە لابرا و لیبێڵەکە وەک دەقی bold ڕێکخرایەوە. ناوەڕۆکی زمانەوانی نەگۆڕدرا.
-- SHAی learner draftی نوێ: `undefined`.
+- SHAی blobی learner draftی نوێ: `2ddaa9bc230046fc803bb02b17e4c2e95675c6a9`.
 - پشکنینی فۆرمات تەنیا ئەم هەڵەیەی دۆزییەوە؛ پشکنینی وێنە، WAV، قسەکەر و Sorani proofreading هێشتا کراوەن. دۆخ `HOLD`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
