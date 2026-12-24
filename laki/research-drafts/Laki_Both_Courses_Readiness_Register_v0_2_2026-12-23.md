@@ -2492,3 +2492,10 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 لە Belelli (2021)، §2.5.1، p.66، نموونەی (12) `*ma-wīn-in [møɥ'nɘn]` گڵۆسی `IND-see.PRS-1PL` هەیە، بەڵام وەرگێڕانی چاپکراوی ‘They see’ ـە. ئەمە ناکۆکیی کەسی ژمارەیە؛ هیچ کامەیان بەبێ بەڵگە چاک نەکراوە. وەرگێڕانی چاپکراوی نموونەکانی (11) و (13)یش لە learner draftدا زیاد کراون. Learner SHA `a7d765fef0be9d1b99d61e0f1c725134eec5045e`؛ source audit SHA `33a10c01ac022c91520103bb663a62cb671f5182`. پشکنینی دەقی PDF کراوە؛ وێنەی pp.63–66 و WAV و speaker review و Sorani proofreading ماون. Course1 HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+### §251 — پشکنینی وێنەی pp.69–70 بۆ Course1 L08 — 2026-12-24
+
+وێنەی چاپکراوی لاپەڕەکانی 69–70 لە کۆپییەکی دەستپێگەیشتووی کتێبی Belelli (2021) پشکنران. بەراوردی وێنەکان لەگەڵ دەقی گەڕان‌پذیری PDFی فەرمیی Bamberg جیاوازیی diacritic لە فۆرمەکانی `bowú/bowá`، `yáʃní/yáʕnī`، `dōwīm/döwím`، `maxār-àl-ì-tír/maxār-àl-ī-tír` و `žīn-ī/žín-ī` دەرخست. ئەم جیاوازییانە تا بەراوردی وەشانی فەرمی/چاپی فیزیکی بە هەڵەی OCR یان چاپ ناونانرێن. Learner draft بە ئەنقەست نەگۆڕدرا؛ audit SHA `22d689b84c7230795c1788bccfb3abc1b0827f03`. یاساکانی §2.6 لە دەقی دیجیتاڵی پشکنران، بەڵام diacritics unresolved ـن. WAVی [5:21] و [6:147]، speaker validation و Sorani proofreading ماون. Course1 HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
