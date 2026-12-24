@@ -1874,3 +1874,16 @@
 - وێنە، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §197 — پشکنینی بەراوردی Course2 Lessons19–20 — 2026-12-24
+
+- L19: Preterite = PST stem + personal ending؛ Imperfect = `ma-` + PST stem + personal ending. سنووری گروپی لەکی-کرماشان و نادڵنیاییی `-ā-` پارێزرا.
+- L20: Perfect = PST stem + personal ending + 3SG present clitic copula؛ Pluperfect = PST stem + past clitic copula بە پێی کەس.
+- جیاوازیی `=a`ی IND لە `=ā`ی نادڵنیا، و جیاوازیی پێشگرەکانی نەفی و `ma-` پارێزرا؛ نموونەی (352) بە ڕیزبەندیی فۆرمی سەرچاوە هێڵدرایەوە.
+- Cross-audit: `Course2_Lessons19_20_Preterite_Imperfect_Perfect_Pluperfect_Boundary_Cross_Audit_v0_1_2026-12-24.md`؛ commit `543a8ddf32a4d343edec48ce287b6eb84784676b`.
+- SHAی learnerی ئێستا: L19 `673f01b11570c255de64cef95bc8be241ffab4bb`; L20 `b82a6a4650cdaf8c7d8c614e94bb2ba984ff60f4`.
+- SHAی source audit: L19 `4f889250f13fb6e9e67a5753044e9311c77f66c6`; L20 `cd8c3d265f84f67be3bdf60ca07c32491a75467c`.
+- وێنە، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
