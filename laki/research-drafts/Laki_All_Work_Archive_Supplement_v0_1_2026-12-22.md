@@ -1946,3 +1946,9 @@ Re-fetched the Course1 sound/letter/phoneme learner draft and its audit. The fil
 Course2 Lesson01 was re-fetched and compared with the existing Harsini word-formation correction patch and cross-artifact consistency register. Corrected the gloss of `šübirā` from «براژنی مێرد» to «براکەی مێرد» (husband’s brother), keeping `birāžin` distinct as brother’s wife. Added the controlled analyses `fitöfāmīl` = `fit + =ö + fāmīl` and `qāčöqwil` = `qāč + =ö + qwil`, and clarified that `=ö` is a conjoining clitic, distinct from `-a-` and `=a`. Learner blob SHA `0a2f60bef604502883cd36902426fbd752dfafb3`; fetch-back verified. This aligns the learner draft with existing project evidence; it does not represent fresh visual inspection of printed source pages or new WAV review. Harsini speaker review, Sorani proofreading and independent pedagogical review remain pending. HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 265 — Course2 Lesson02 nominal morphology and ezafe structural QA (2026-12-24)
+
+Re-fetched the Course2 Lesson02 Harsini nouns, noun phrase and ezafe learner draft (blob SHA `f48d939d3b42a19eba41aa600232e834fe10042f`). Static QA confirmed one footer, zero triple-`ی`, zero replacement characters, zero bidi controls, 17 half-spaces, five quiz questions with an answer key, and one cross-reference each to Lessons39 and 40. The learner draft keeps the definite stressed suffix `-á`, open-compound clitic `=a`, ezafe clitic `=i`, and plural `-al/-l` distinct. No new text-level contradiction requiring a learner edit was confirmed; learner draft remains unchanged. This does not certify printed-page image inspection pp.71–85, WAV review, Harsini speaker approval or Sorani proofreading. HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
