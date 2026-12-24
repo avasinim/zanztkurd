@@ -2048,3 +2048,10 @@ Learner draft `laki/learner-drafts/Course2_Lesson15_Harsini_Present_Clitic_Copul
 Learner draft `laki/learner-drafts/Course2_Lesson16_Harsini_Discourse_Particles_and_Additive_Clitic_Learner_Draft_2026-12-21.md` re-fetched after formatting cleanup; SHA `abed85ec2943af91b6447fad168ca5ce6a39d27f`. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; two half-spaces; five quiz items and key; four analytical questions and guidance; sources present. Unmatched Markdown `**` after footer removed; no linguistic content changed. Evidence distinctions retained: environment-sensitive allomorphy of `=īš`; Persian `(h)am` is not the same morpheme; three functions of `har` distinguished; corpus forms `yāna/(ya)hāna` preserved without invented context. Printed pp.129–130, examples (223)–(228), WAV listening, Harsin speaker validation and Sorani proofreading pending. Lesson16 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 281 — Course2 Lesson17 personal endings static QA (2026-12-24)
+
+Learner draft `laki/learner-drafts/Course2_Lesson17_Harsini_Personal_Endings_Learner_Draft_2026-12-21.md` re-fetched after formatting cleanup; SHA `24ce491173455de0a6e95632227707ba20732db0`. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; two half-spaces; five quiz items and key; four analytical questions and guidance; sources present. Unmatched Markdown `**` after footer removed; no linguistic content changed. Paradigm boundaries retained: past 3SG `-ø`; imperative table limited to 2SG/2PL; `řasī-tin` mediated via Fattah distinguished from Harsin corpus examples `čī-min`, `heywāy-min`; uncertainty marker in `bī-t?` retained. Printed Tables 12–14 and pp.159–162, WAV, Harsin speaker validation and Sorani proofreading pending. Lesson17 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
