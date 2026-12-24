@@ -1997,3 +1997,17 @@
 - وێنە، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. هیچ learner draft، syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §206 — پشکنینی بەراوردی Course2 Lessons05–12–26–31 — 2026-12-24
+
+- جێناوی کەسیی سەربەخۆ و کلیتیک لە L05 لە نیشانەی خۆگەڕی `wiž` لە L26 جیا کرانەوە؛ ئەرکی بەرکاری ڕاستەوخۆی `tö` لە `har tö dir-im` بۆ کلیتیک بە یاسای گشتی نەگوازرایەوە.
+- `yak`ی دابەشکەر/reciprocal لە L12 لە `yak-tir-ī`ی «یەکێکی تر» جیا کرا؛ `yaktir(ik)ī`ی Fattah لە بەڵگەی ڕاستەوخۆی کۆرپەسی هارسین جیا پارێزرا.
+- `kas(ī)`ی نادیار لە L12 لە نەناسراوە نەرێنییەکانی L31 جیا کرا؛ واتای نەرێنیی `kas` بە کۆنتێکستی کردارە نەرییەکەوە بەسترا، نە بە وشەکە بە تەنیا.
+- `hīčka` وەک فۆرمی سەرچاوە پارێزرا؛ دابەشکردنی `hīč-ka` پشتڕاست نەکراوە. `ahad(ī)` تەنیا لەگەڵ `hüč/hīč` لە کۆرپەسدا تۆمار کراوە.
+- Cross-audit: `Course2_Lessons05_12_26_31_Personal_Indefinite_Reflexive_Reciprocal_Cross_Audit_v0_1_2026-12-24.md`؛ commit `0995384848086a1bf3da0e616e07576dceaa12fb`.
+- SHAی learner: L05 `f2fd440597c309e4e4e51f2d457599524c08a67e`; L12 `a4db24c5f0e2f855639b31cf2de0ecac8abcfd35`; L26 `88a6e15a1b32a247d37a4b483744f8a421a23449`; L31 `c06dcf4708a8b5f4081032cc97d61ff611f76078`.
+- SHAی source audit: L05 `12bc3fe83a6844da57f7ef6a209b65d4ee6f035d`; L12 `af6d5bb0337f778e009f918f76969f141f6e64d0`; L26 `33c8015801038bc3c1b716ef76fe84322d242c96`; L31 `511a77dc38758a86b6daa6e3a4c351f236c2d7c8`.
+- وێنە، WAV، speaker validation، Sorani proofreading و syllabus mapping ماون؛ publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
