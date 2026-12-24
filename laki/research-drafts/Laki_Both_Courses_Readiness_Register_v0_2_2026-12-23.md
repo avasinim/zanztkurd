@@ -1132,3 +1132,12 @@
 - پەڕگەی cross-audit: `Course2_Lessons02_12_39_40_Nominal_Indefiniteness_Cross_Audit_v0_1_2026-12-23.md`؛ commit `82d2d01cfe2f91562941c58b02c6e4484591f071`.
 - چاکسازیی دوو «ی» لە وانەی ١٢ کرا؛ QAی سادەی Unicode بۆ ئەو چوار ڕەشنووسەیە زنجیرەی سێ «ی» و U+FFFDی نەدۆزییەوە.
 - گەیتە ماوەکان: وێنەی لاپەڕە چاپکراو، WAV، قسەکەری هەرسین، proofreadی سۆرانی و QAی فنی. دۆخ `HOLD`؛ activation/deployment نەکرا.
+
+
+## ١١٤. پشکنینی بەراوردی وانەکانی ٣، ٥، ٣٢، ٣٣ و ٣٤ — 2026-12-23
+
+- Cross-reference لە هەر پێنج ڕەشنووسەکەدا زیاد کرا و fetch-back کرا؛ SHAی blob: L3 `dc518c425d5381cbed67d58abd88b5f3c53bf721`؛ L5 `c46aa1d3e29030ce0829f94602eee4485375ad1c`؛ L32 `e008b18d0df6da3ec66baf1eb6641bc83ba3dc1b`؛ L33 `75bfd33c658c670cd0cfe9b0fa40e9fdf414e992`؛ L34 `cd453979d72953f360256c15dbab27faabb2f2de`.
+- جیاوازیی `DRCT`، `PART`، `POST` و `IND` پارێزرا؛ /n/ی نێوان هاوەڵپێوەند و جێناوی، فۆرمی `ařyān`، سنووری بەڵگەی `=ow` و نادیاریی `=rā` تۆمار کرا.
+- cross-audit: `Course2_Lessons03_05_32_33_34_Adpositions_Clitics_Cross_Audit_v0_1_2026-12-23.md`؛ commit `b16bf588e1eeb25ee18f3d8ce13c057e8f32baf5`.
+- QAی سادەی Unicode لە پێنج ڕەشنووسەکەدا: زنجیرەی سێ «ی» سفر و U+FFFD سفر.
+- گەیتە ماوەکان: وێنەی چاپ، WAV، قسەکەری هەرسین، proofreadی سۆرانی و QAی فنی. دۆخ `HOLD`؛ activation/deployment نەکرا.
