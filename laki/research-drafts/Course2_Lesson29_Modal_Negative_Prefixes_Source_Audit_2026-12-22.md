@@ -92,3 +92,11 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - Learner draftی هاوتاکراو: `5163c7f184c599a47c17ba807d9f502aa1de3ec2`.
 - چاکسازی تەنیا نیشانەی Markdownی بێ‌جوت/فۆتری دووبارە بوو؛ هیچ نموونە، gloss، segmentation یان یاسای زمانەوانی نەگۆڕدرا.
 - QAی فۆرمات تەنیا؛ دۆخی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
+
+
+## هاوتاکردنی lineageی learner — 2026-12-24
+
+- SHAی learner draftی وەشانی ئێستا: `5163c7f184c599a47c17ba807d9f502aa1de3ec2`.
+- ئەم تۆمارە تەنیا lineage/وەشانە؛ پشکنینی نوێی وێنە، WAV، قسەکەری هارسین یان Sorani proofreading نییە. دۆخی پشکنینی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
