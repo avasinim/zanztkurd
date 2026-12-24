@@ -1673,3 +1673,12 @@ Course2 crosswalk: Course2_24_Theme_to_40_Draft_and_Historical_35_77_Crosswalk_2
 Structural inventory OK؛ publication HOLD. هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٢٦ — ڕیزبەندیی کارەکانی گەڕاندنەوەی سەرچاوە و کۆسپەکانی بڵاوکردنەوە — 2026-12-24
+
+پەڕگەی priority queue دروست کرا بۆ ڕیزبەندیی کۆسپەکان لە چوار قۆناغدا: بڕیاری سیلابس/ژمارەدانان؛ گەڕاندنەوەی دەقی ڕەسەنی وانە و پاشکۆ؛ پشکنینی سەرچاوە و کۆرپەس؛ و pilotی دەقی فێرخواز بە لەکی لەگەڵ پەسەندی قسەکەر و QAی تەکنیکی. کەلێنی Lessons1–34، پوختەبوونی پاشکۆکانی 77–160، خشتەی کردارە نادڵنیاکان، هاوتاکردنی دەنگ و دەق، و شێوەزارە جیاوازەکان تۆمار کراون.
+
+پەڕگە: Laki_Source_Recovery_and_Publication_Blocker_Queue_2026-12-24.md؛ SHA `86f67de2020bf3b403ef8c83cc26db49544e1a14`. publication هەردوو کۆرس HOLD ـە؛ هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
