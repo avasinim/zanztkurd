@@ -1686,4 +1686,14 @@
 - SHAی audit ـەکان بۆ وەشانی learnerی ئێستا نوێ کرانەوە؛ هیچ فۆرم یان ناوەڕۆکی زمانەوانی لەم QA ـەدا نەگۆڕدرا.
 - پشکنینی وێنە، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD.
 
+## ١٨١. QAی پێکهاتە و lineageی وانەکانی ١٧–٢٠ — 2026-12-24
+
+- L17–L20 هەر یەک ٥ پرسیاری تاقیکردنەوە، ٤ پرسیاری شیکاری و کلیلی وەڵامیان هەیە؛ footer لە کۆتاییی فایلە و triple-ya/U+FFFD صفرن.
+- L17 learner `8174b1ac2e81925ee95c9cbc3a02587b06e11f73`; audit `cd7c84c573b6ae6a7b31ecaa22cd4a9d60601949`.
+- L18 learner `08516f1cc60a915f9744a94bb4f1da4ace52f92f`; audit `31394b46a8c50751434310d054656cf0f467bde2`.
+- L19 learner `f683656c500c70792754156663c1b64fd79333ff`; audit `ca450a634ba73a8eb72f67c1cb26a1de8a9bf509`.
+- L20 learner `8635fd4445a4b00d6adf6d4e4e512da831ae0a46`; audit `777cf444fe2e961f40b49e03f57da338888a1db6`.
+- SHAی source audit ـەکان بۆ وەشانی ئێستا نوێ کرانەوە؛ هیچ فۆرم یان ناوەڕۆکی زمانەوانی لەم QA ـەدا نەگۆڕدرا.
+- پشکنینی وێنە، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
