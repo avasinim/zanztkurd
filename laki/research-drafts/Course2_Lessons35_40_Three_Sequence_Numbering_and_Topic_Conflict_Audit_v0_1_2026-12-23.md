@@ -52,4 +52,23 @@
 
 **کۆتایی:** ناکۆکیی 35–40 بە بەڵگەی ڕاستەوخۆتر وردتر تۆمار کرا، بەڵام هێشتا چارەسەر نەکراوە. Course 2 وەک ڕەشنووس دەمێنێتەوە؛ بڵاوکردنەوە و چالاککردن HOLD ـە.
 
+
+
+## ٧. پشکنینی lineageی وەشانی ڕەشنووسەکانی ٣٥–٤٠ — 2026-12-23
+
+لە fetchی ڕاستەوخۆی هەموو شەش learner draft لە لقەی کاردا، SHAی ئێستا بەم شێوەیە پشتڕاست کرایەوە:
+
+| ناسنامەی ئەرشیفی | SHAی learner draftی ئێستا |
+|---|---|
+| Lesson35 — arin/varin | `e5bd20aeea9851bfe15cc7f3a03af3d4845d7212` |
+| Lesson36 — conjunctions | `c94a80793e118358dbe82eab91d6dc9a34b256bf` |
+| Lesson37 — postverbal particles | `28ce7de1f0d397e1dc0e1e6f35d12328a97c95b6` |
+| Lesson38 — complex/light verbs | `64b28b63903e2ce85f07fc0f92c3ba29273cff7e` |
+| Lesson39 — definite suffix/clitic | `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280` |
+| Lesson40 — indefinite suffixes | `83acee7bd2384a9fe05d86ab17326450b41d4be4` |
+
+**دۆزینەوەی lineage:** SHAی تۆمارکراو لە source audit ـەکان بە SHAی ئێستای learner draft هاوتا نییە بۆ هەموو/زۆربەی وانەکان. نموونە: L35 audit SHAی `6538db6ec2f70274643de341fcf0f844075342ac7` و L37 audit SHAی `a9ee8a7ce90f61513b4f5b6f3126f9fe1defb978` دەهێنێتەوە، بەڵام فایلە ئێستا فێچکراوەکان SHAی سەرەوەیان هەیە. ئەم جیاوازییە نابێت بە خۆکار بە هەڵەی ناوەڕۆک یان تەنیا هەڵەی metadata دابنرێت.
+
+**بڕیاری QA:** پێویستە source audit ـی هەر وانەیەک بە learner draftی ئێستا line-by-line دووبارە هاوتا بکرێتەوە؛ پاشان SHAی نوێ تۆمار بکرێت. تا ئەو کاتە، ئەو بەشانەی audit کە تەنیا بە SHAی کۆن پشتگیری دەکرێن ناتوانرێن وەک پشکنینی تەواوی وەشانی ئێستا هەژمار بکرێن. هیچ فۆرم، ژمارە، ناونیشان یان ناوەڕۆکی learner draft لەم هەنگاوەدا نەگۆڕدرا.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
