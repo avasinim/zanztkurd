@@ -139,4 +139,10 @@ Belelli دەڵێت کاتێک `ařā` لەگەڵ جێناوی بەستراوی �
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Table 3, “List of abbreviations and symbols”: `EU` = euphonic; `?` = doubtful. DOI: https://doi.org/10.20378/irb-51703.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.11.1، لاپەڕەکانی ١٣٥–١٣٦، نموونەکانی (٢٤٨)–(٢٥٢). DOI: https://doi.org/10.20378/irb-51703.
 
-**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+**
+
+### پەیوەندی بە وانەکانی ٣، ٥، ٣٢ و ٣٤
+
+وانەی ٣ پێشەکیی هاوەڵپێوەندەکانە و وانەی ٥ سیستەمی جێناوی بەستراو دەناسێنێت؛ ئەم وانەیە تەنها ئەو کاتە دەگرێتەوە کە هاوەڵپێوەند/نیشانەی ئاراستە لەگەڵ جێناوی بەستراو پێکەوە دێن و /n/ لە نێوانیاندا دەردەکەوێت. وانەی ٣٢ جیاوازیی `DRCT` و `PART` دەخاتەڕوو؛ وانەی ٣٤ `POST` لە `DRCT` و `PART` جیا دەکاتەوە. لە نموونەی (٢٥٠)دا دوو `=a`ی جیاواز هەن: یەکەمیان `DRCT` و کۆتاییەکە `IND`ە؛ ئەم جیاوازییە بە شوێن و گڵۆس دەپارێزرێت.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
