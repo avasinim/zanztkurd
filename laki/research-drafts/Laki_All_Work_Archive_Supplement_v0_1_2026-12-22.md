@@ -2373,3 +2373,10 @@ Created Course1_Lesson04_Table6_and_Syllable_Boundary_Variant_Cross_Audit_v0_1_2
 Created Course1_Lesson03_Inventory_Table4_and_Learner_Presentation_Cross_Audit_v0_1_2026-12-24.md (commit 0da9f6dedc9f0f712f02d57e57fc656a7d79b743). Compared learner draft SHA f5ee915a2ee1b8a983998ecae79098c8c50dc2cc and source audit SHA f6f46aac66271bef5b7449d95bb831d4c59e8212. The 24-item main consonant list aligns; /ŋ/, /ɫ/, /ř/ remain uncertain; /w/, /y/ remain separate semivowels; /ʔ/, /ġ/, /ʕ/ remain marginal. Four §2.1.2 contrast pairs are retained with source uncertainty. Repetition across learner sections 2–5 and 10–12 is recorded as a possible concision issue, not a proven linguistic error; no learner edit was made. Visual Table 4/page-image check, printed p.50 example check, WAV listening/alignment, Harsin speaker validation and Laki learner-language review remain pending. Lesson03 remains HOLD. No renumbering, catalog, manifest, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix319 — Course1 Lesson02 Table 5 row/column and core/marginal vowel cross-audit — 2026-12-24
+
+Created Course1_Lesson02_Table5_Row_Column_and_Core_Marginal_Vowel_Cross_Audit_v0_1_2026-12-24.md (commit b364a4dd6380b9ac4244e2b3ef1c38258078d1c6). Compared learner draft SHA bb9aab5b245f32704d98ce3fdac3743c223917fb and source audits SHA 10f6ea33189866f15e4974dd9650a5ec2caf0ccf / 8d40a6b260fa1c339e34175118c801bb35edefde. Nine core Harsin vowel phonemes and two marginal lax vowel qualities are consistently distinguished; the printed Table 5 placement of /i/ remains unresolved due to conflicting learner/audit row readings and non-layout-preserving PDF text extraction. §2.2.1 textual description [ɘ] alone does not determine the table cell. No learner edit was made. Printed image pp.54–59, corpus WAV/transcript alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson02 remains HOLD. No renumbering, catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
