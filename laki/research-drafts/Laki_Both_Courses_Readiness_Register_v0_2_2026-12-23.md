@@ -2627,3 +2627,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Source examples (294)–(300) and (411)–(414) are present (rendered with Kurdish numerals). Example (415) is not reproduced as a full learner example; the learner only gives a bounded note about `valī` as adversative coordinator, while the audit records source (415). This is not treated as a blocker for the §3.12-focused lesson, but should be covered if/when a dedicated clause-coordination lesson is built.
 - No learner edit made. Audit append commit `05dadde5e7197681e34b219aca7c57c85efc47c8`, audit blob `14dbd80c7bd866f21cb7d4087260cea55edc61bb`.
 - Printed page images pp.143–144 and pp.195–196, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson04 remains HOLD. No main/catalog/manifest/production/live-site change.
+
+## §269 — Course2 Lesson05 independent and bound personal pronouns static QA — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson05_Harsini_Independent_and_Bound_Personal_Pronouns_Learner_Draft_2026-12-21.md`, SHA `ff1a69f64d11e3ef001a2cf469b8f0c727bd0f6e`.
+- Static QA: one Avasin footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; two half-spaces; quiz and answer key present.
+- Table 8 bound-pronoun forms are present. Full independent-pronoun Table 7 is intentionally not inserted until printed-image inspection; do not infer missing table details from PDF text alone.
+- No learner edit made. Source audit append commit `132970570d7cfc7a1de29a883bdace74211845bf`, audit blob `9c9d4dd66bea6c10e0ffbf2fae8fc021556c2027`.
+- Printed Table 7/Table 8 and pp.97–100 image inspection, corpus WAV listening, Harsin speaker approval, and Sorani proofreading remain pending. Review of `awāna` context and `bad=yān=a` gloss also remains open. Lesson05 remains HOLD. No main/catalog/manifest/production/live-site change.
