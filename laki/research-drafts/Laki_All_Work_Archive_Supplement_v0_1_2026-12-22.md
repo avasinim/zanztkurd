@@ -737,3 +737,8 @@
 ## پاشکۆی ١٢٦ — هاوتاییی مۆدیولی ناساندن و پلانی مێژوویی Lesson1 — 2026-12-23
 
 مۆدیولی ناساندن وەک پێشەکیی بێ‌ژمارە پارێزرا؛ ناوەڕۆکی نزیک بە Research Log v0.3ی «زمان، شێوەزار و شێوازی توێژینەوە» هەیە، بەڵام Lesson01ی ئێستا «دەنگ، پیت و فۆنیم» بابەتێکی جیاوازە. Cross-reference زیاد کرا و fetch-back SHAی learner: 84f1a67b2a28e8082e1744509413a1223954844b. پشکنینی بەراوردی: Course1_Intro_Module_Historical_Lesson1_Alignment_Audit_v0_1_2026-12-23.md؛ commit 1fea15fdc60dd1cc6151c3fca6961988f2a8c6c7. ژمارەی مێژوویی نەگۆڕدرا؛ دۆخ HOLD. تۆماری ئامادەیی: بەشی ١٢٤.
+
+
+## پاشکۆی ١٢٧ — چاکسازیی دوو «ی» لە پشکنینی مۆدیولی ناساندن — 2026-12-23
+
+سێ زنجیرەی سێ «ی» لە پشکنینی Course1_Intro_Module_Historical_Lesson1_Alignment_Audit چاک کران؛ fetch-back SHA f0d2bcf4d2f4d9163d4dea8cb6304196e1587c02؛ triple-y=0، U+FFFD=0. تۆماری ئامادەیی: بەشی ١٢٥.
