@@ -2805,3 +2805,13 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.78–79, 149, 163–164, 169, 179, 189–190; WAV/transcript alignment; Harsin speaker validation and Sorani proofreading remain pending. Lesson22 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §287 — QAی وانەی ٢٣ی کۆرسی دووەم — 2026-12-24
+
+- Learner SHA: `1ac380edec6afe9fb2b4e69b3be62cd348f0b264`؛ هێڵی تەنها `****` لابرا و هیچ ناوەڕۆکی زمانەوانی نەگۆڕدرا.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ five quiz items and key؛ four analytical questions and guidance؛ source section present؛ Markdown bold balanced؛ five tables structurally checked.
+- Auditی دەقی PDF پێشتر خشتەکانی ma-/bi-/na-، dāštin، maču، Imperative/Prohibitive و examples (329)–(341)ی پشکنیوە. (341) corpus و (340) Fattah-mediated ـە؛ EU? بە نادڵنیایی ماوەتەوە.
+- Printed pp.157–169 و Tables 12–13، WAV/transcript alignment، Harsin speaker validation و Sorani proofreading pending. Lesson23 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
