@@ -2210,3 +2210,15 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ deployment/activation نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix302 — ئەرشیفی پشکنینی وانەی ٣٨ — 2026-12-24
+
+- Learner draft: `Course2_Lesson38_Harsini_Complex_Verbs_Light_Verb_Lexical_Alternation_Learner_Draft_2026-12-22.md`; SHA `5c3623e22ac91081a76ccc73ae3223511b69512f`. هیچ دەستکاریی ناوەڕۆکی فێرخواز نەکرا.
+- Auditی سەرچاوە: `Course2_Lesson38_Complex_Verbs_Light_Verb_Lexical_Alternation_Source_Audit_2026-12-22.md`؛ QAی ستاتیکی وەشان زیاد کرا. پشکنینی وێنەی pp.152–153 و 165–166 لە auditی پێشوو تۆمار کراوە.
+- QA: 9,871 پیت؛ footer 1؛ triple-ya 0؛ replacement 0؛ bidi 0؛ نیم‌مەودا 10؛ 5 quiz/key؛ 4 analytical/key؛ 18 جووت bold؛ نیشانەی boldی بێ‌ناوەڕۆک نییە.
+- بابەت: جیاوازیی `kird-/ka-` و `bī-/bu-` لە کردارە ئاڵۆزەکانی هارسین؛ خشتەی CVC + light verb بەڵگەی lexical pairing ـە، نەک یاسایەکی بێ‌مەرج. نموونەی (331) و شوێنی `=t` پارێزراون.
+- WAVی [2:70] گوێی لێنەگیراوە؛ پەسەندی قسەکەری هارسین و proofreadingی سۆرانی/فێرکاری ماونەتەوە. دۆخ `HOLD`؛ publication/activation نەکراوە.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
