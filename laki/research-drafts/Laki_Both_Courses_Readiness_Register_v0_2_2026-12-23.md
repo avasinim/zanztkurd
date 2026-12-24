@@ -1900,3 +1900,16 @@
 - وێنە، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §199 — پشکنینی بەراوردی Course2 Lessons22–23–24 — 2026-12-24
+
+- L22 گەردانی وردی dāštin/dir-، خاوەندارێتی، نەفیی ner- و progressive دەخاتەڕوو؛ L23 چوارچێوەی Indicative/Subjunctive/Imperative و استثنای dāštin؛ L24 سیستەمی PRS/PST و بنەڕەتە ناپێشبینی‌کراوەکان.
+- دووبارەبوونەوەی خشتەی Present Subjunctiveی dāštin لە L22/L23 دیاریکرا؛ پێشنیاری cross-reference بۆ L23 و L24 تۆمار کرا، بەڵام هیچ learner draft نەگۆڕدرا و پەسەندی خاوەن پڕۆژە پێویستە.
+- جیاوازیی `dir-`ی Indicative لە `dāšt-`ی Present Subjunctive/Pluperfect و جیاوازیی `*yāšt-`, `*y(i)r-`ی بازسازی‌کراو لە بنەڕەتە تۆمارکراوەکان پارێزرا.
+- Cross-audit: `Course2_Lessons22_23_24_Dastin_Conjugation_and_Verb_Stem_System_Cross_Audit_v0_1_2026-12-24.md`؛ commit `a390b1654f1760e3925258695c4ae9f75b7c497e`.
+- SHAی learner: L22 `899136b721bb376d07c81d82e286abaa64a3c1e3`; L23 `ac53dfb018b9becbf4d05f7c84b84649d2632da6`; L24 `3ccf2e6a8226f429e3d3b47dbb14e5f14216ab04`.
+- SHAی audit: L23 `57b1790c12d0e4a552538b8fce5948b263603ed6`; L24 `ed7fd25be331baa55f059349a5c47242fdb1308f`.
+- وێنە، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
