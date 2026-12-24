@@ -2825,3 +2825,13 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.145–150، WAV/transcript alignment، Harsin speaker validation، ڕوونکردنەوەی `dī-/yī-` و Sorani proofreading ماونەتەوە. Lesson24 `HOLD`؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §289 — QAی وانەی ٢٥ی کۆرسی دووەم — 2026-12-24
+
+- Learner draft SHA: `0e9c7a6e09068619939f1b74e7cabc721de190f4`؛ دەستکاریی learner draft پێویست نەبوو.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 12؛ five quiz items and key؛ four analytical questions and guidance؛ source section present؛ bold markers balanced؛ sample table structurally valid.
+- Source auditی پێشوو `-ir-` (PRS passive) و `-yā-` (PST passive) بۆ کردارە سادەکان، فۆرمە بازسازی‌کراوەکانی `*biř-`, `*biřir-`, `*niryā-` لە فۆرمە تۆمارکراوەکانی `möwřī`, `böwřire`, `manire` جیا دەکاتەوە؛ تێبینیی کردارە ئاڵۆزەکان بە causatives سنووردارە.
+- Printed pp.151–152، WAV/transcript alignment، Harsin speaker validation و Sorani proofreading pending. Lesson25 HOLD؛ CI success لەم قۆناغەدا پشتڕاست نەکراوەتەوە. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
