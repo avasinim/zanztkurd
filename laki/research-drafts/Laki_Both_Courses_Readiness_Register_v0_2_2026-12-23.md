@@ -2420,3 +2420,13 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Course2 هێشتا HOLD بەهۆی کێشەکانی syllabus/numbering و پشکنینی وێنە، دەنگ، قسەکەر و proofread.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §244 — نوێکردنەوەی lineageی پشکنینی بەراوردی وانەکانی ٥، ١٢، ٢٦ و ٣١ — 2026-12-24
+
+- SHAی چوار learner draft و چوار source audit لە cross-auditدا لەگەڵ treeی ئێستای لقەکە پشکنران و نوێکرانەوە.
+- SHAی learner: L05 `f2fd440597c309e4e4e51f2d457599524c08a67e`؛ L12 `a4db24c5f0e2f855639b31cf2de0ecac8abcfd35`؛ L26 `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7`؛ L31 `2ddaa9bc230046fc803bb02b17e4c2e95675c6a9`.
+- SHAی source audit: L05 `d2f811d2b1867b4e69c06a76713e263f7c520c73`؛ L12 `af6d5bb0337f778e009f918f76969f141f6e64d0`؛ L26 `68f963a99c228624a44a6b2d30254441332afb6c`؛ L31 `b3cd93f6f4d1fe7b45035667671bbe31b70139b7`.
+- تەنیا lineage/provenance نوێکرایەوە؛ ناوەڕۆکی وانەکان نەگۆڕدرا. پشکنینی وێنە، WAV، قسەکەر و proofread هێشتا کراوە؛ Course2 HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
