@@ -1502,3 +1502,15 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation، Sorani proofreading و بڕیاری سیلابس ماونەتەوە؛ publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٠٩ — ئاماژە، پرسیار، ژمارە و پۆلێنکەر لە Course2 Lessons06–07–10–11
+
+- L06: هاوەڵناوی ئاماژەیی و جێناوی ئاماژەیی لە یەکتر جیاوازن؛ `=a`ی ئاماژەیی لە `=a`ی کۆپولا جیا کرا. `awāna` پێویستی بە کۆنتێکستی ڕستە و گفتوگۆ هەیە.
+- L07: `ča` جێناوە، `če` هاوەڵناوە، و `čī` لە نموونەی بەردەستدا لەگەڵ کۆپولا هاتووە؛ `čan(ī)`ی ناونیشان و `čanī`ی نموونە پارێزراون. نموونەکانی Fattah لە داتای ڕاستەوخۆی هارسین جیا کراون.
+- L10: ژمارەی ڕەها و ڕیزبەندی لە ژمارەی نزیکەیی جیا کران؛ `ye`ی quasi-article لە `yak`ی ژمارەی «یەک» جیا کرا؛ `duān` و زنجیرەی Fattah بە نادڵنیایی/بەڵگەی ناوبژیوانی پارێزراون.
+- L11: `gila` پۆلێنکەری بەڵگەدارە؛ `man`, `kīlu`, `mitr`, `qāšoq` وشەی پێوانەن. فۆرمەکانی فەتاح بە بەڵگەی کۆرپەسی هارسین گشتگیر نەکران.
+- Cross-audit: `Course2_Lessons06_07_10_11_Demonstratives_Interrogatives_Numerals_and_Classifiers_Cross_Audit_v0_1_2026-12-24.md`؛ commit `2f9dead0b8c2b40e33ddc8ff4de9382c8480ba4d`.
+- چاپ، دەنگ، قسەکەری هارسین، پێداچوونەوەی سۆرانی و بڕیاری سیلابس ماون؛ publication HOLD. هیچ گۆڕانکارییەک لە `main`، catalog، production یان live site نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
