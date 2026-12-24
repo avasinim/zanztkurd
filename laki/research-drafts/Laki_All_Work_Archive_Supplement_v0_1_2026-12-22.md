@@ -631,3 +631,10 @@
 - source audit commits: L33 `1fafbadf4ae2985a737f974e7f616196e568d18c`; L34 `1ff0eb6a8d1079331e5fefe73a1dad6e0e87f915`; L35 `1f27093e0c7fb0cd6bea4a15b74f1c9cbedb09a2`; L36 `3d8024420d780ab7884538aea30917b56c0804e0`. چاکسازیی دو-یی بۆ auditی L34 و L36 ئەنجام درا.
 - Cross-auditەکان: 31–34 commit `e9eb42d535f24f27a2fe3e6596f0299e35d1e5d2`; 35–38 commit `6c3cca86db79bec438576ed43eac0fec08070687`.
 - learner و auditەکان triple-y=0، U+FFFD=0 و footerی ئاڤاسینیان هەیە. پشکنینی چاپ، WAV، قسەکەر و proofreadی سۆرانی هێشتا ماون؛ دۆخ `HOLD`. activation/deployment نەکرا.
+
+## پاشکۆی ١١٢ — چاکسازیی دوو-یی و SHAی کۆتایی بۆ وانەکانی ٣٣–٣٦ — 2026-12-23
+
+- زنجیرە سێ‌-ییەکانی learner draftەکانی L33، L34، L35 و source auditەکانی L33 و L35 چاک کران بۆ دوو «یی».
+- SHAی کۆتایی: L33 learner `08806e84d88c8983466eca96696a37b77129fc5a`, audit `b8f7930f28c1fcb780264aeeee803dbc4d3946a7`; L34 learner `2beab83cb64251872cb29b8120b47a820dfa91bc`, audit `65547abab92d4366aed70182f83d1053e912b137`; L35 learner `f76a8662f95985173764cc6bd60e59a33ade8618`, audit `145c1301229b2a81b7e8ca47ce27be4b64e65668`; L36 learner `975ccd2e9887d43b08aa8ad5df307767c57a9b49`, audit `771b64a53837e9719e4f5583146b0960cd4057a5`.
+- Cross-auditەکانی 31–34 و 35–38 SHAی نوێیان وەرگرت: `de5052660e7089263756e5ab8132d18ca7528831` و `3bd25b2a8a4cd48968d204f29651e4e91f7a1238`.
+- پاش چاکسازی، learner و auditەکانی ٣٣–٣٦ triple-y=0 و U+FFFD=0یان هەیە. پشکنینی چاپ، WAV، قسەکەر و proofread هێشتا ماون؛ دۆخ `HOLD`.
