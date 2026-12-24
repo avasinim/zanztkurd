@@ -109,3 +109,13 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - پشکنینی فۆرمات تەنیا ئەم هەڵەیەی دۆزییەوە؛ پشکنینی وێنە، WAV، قسەکەر و Sorani proofreading هێشتا کراوەن. دۆخ `HOLD`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## QAی ساختاری و lineage — 2026-12-24
+
+- Learner draftی پشکنراو: `laki/learner-drafts/Course2_Lesson31_Harsini_Negative_Indefinites_Learner_Draft_2026-12-22.md`؛ SHA `2ddaa9bc230046fc803bb02b17e4c2e95675c6a9`. دەقی فێرخواز لەم هەنگاوەدا دەستکاری نەکرا.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 6؛ پێنج ڕاهێنان؛ پێنج پرسیاری تاقیکردنەوە و کلیلی وەڵام؛ چوار پرسیاری شیکاری و کلیلی وەڵام؛ بەشی سەرچاوە هەیە؛ 68 نیشانەی bold ژمارەیەکی جووتە؛ خشتەی بەراوردی 5 ڕیزی داتا و separatorی دروستی هەیە.
+- بەراوردی lineage پشتڕاست دەکاتەوە کە فۆرمی (198) `hīčka` ـە؛ دابەشکردنی ناوخۆیی `hīč-ka` بەڵگەی نییە و فۆرمەکە وەک یەکەیەک پارێزراوە. `-y` لە نموونەی (197) لەسەر `xwidā-y` ـە؛ `=a` لە (199) بە `DRCT` جیا لە `ni-`ی نەرێنیی کردار هەڵسەنگێنراوە؛ `ahad(ī)` وەک وشەی سەربەخۆی هارسینی گشتێنراوە نییە.
+- پشکنینی ئێستا static/lineage ـە؛ وێنەی printed pp.116–117 و p.55، WAV/transcript locators [4:139], [7:2], [4:129], [1:18], [3:14]، Harsin speaker validation و Sorani/teaching proofreading هێشتا ماون. Lesson31 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
+
+**کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
