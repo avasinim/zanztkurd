@@ -1892,3 +1892,9 @@ Rechecked Belelli (2021), §2.2, pp.54–58 and §2.2.2, p.58 against the search
 Rechecked the official searchable PDF text of Belelli (2021), §2.1, pp.39–41, and §2.1.2, pp.48–50. The 24-consonant inventory, uncertainty markers on /ŋ, ɫ, ř/, two semivowels /w, y/, and three marginal phonemes /ʔ, ġ, ʕ/ are explicit in the source; footnote 87 explains the asterisk and parentheses. The learner's examples `mān/māŋ`, `bār/bāɫ`, `pař/pal`, and `parī/pařī` and their meanings align with the source. Sorani «مانگ» captures the source's ‘moon, month’ for māŋ; the learner retains both ‘leaf’ and ‘feather’ for pal. No learner edit was warranted. The official PDF screenshot attempt for Table 4 failed, so exact visual row/column placement remains unverified. WAV listening, Harsin speaker validation and Sorani proofreading remain open; Lesson03 remains HOLD. No numbering, catalog, manifest, main, production or live-site changes.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 256 — Course1 Lesson04 structural QA (2026-12-24)
+
+Rechecked the learner draft structure and SHA `261a30e4772ab47e2c5a92027b5ed8bdbbc7ad0f`. The Avasin footer occurs once; triple-`ی` and U+FFFD counts are zero. Superseded `kilik` IPA forms `[kʰəˈlək]` and `[klək]` are absent; current `[kʰɘˈlɘk]` and `[klɘk]` forms occur twice. Both `gwi.rān.xwan` and `qwi.rān.xwan` are retained as unresolved variants pending printed-page inspection. This is structural QA, not new linguistic verification. WAV listening, Harsin speaker validation and Sorani proofreading remain open; Lesson04 remains HOLD. No main, catalog, production or live-site changes.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
