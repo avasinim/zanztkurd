@@ -2691,3 +2691,15 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Lineage note: Lesson12 overlaps in topic lineage with Appendix382; Appendix406 is a related duplicate/alternate record, while entry349 is broader. Keep these records distinct pending original-text and official-numbering resolution; no merge, deletion, or renumbering.
 - Source-audit append commit `d784647a4d234c4dc0e4cfb98048b0b6e5ac4ccd`, blob `9380a7b72db91aba81a61312a3b9640243e8a039`. No learner edit made.
 - Printed pp.111–120, WAV listening, Harsin speaker validation, Sorani proofreading and primary Fattah source checks remain pending. Lesson12 remains HOLD. No main/catalog/manifest/production/live-site change.
+
+
+## §277 — QAی پێکهاتە و پاراستنی بەڵگەی وانەی ١٣ی کۆرسی دووەم — 2026-12-24
+
+- Learner draft: `laki/learner-drafts/Course2_Lesson13_Harsini_Causative_and_Transitivizing_Verbs_Learner_Draft_2026-12-21.md`, SHA `de9414ad408b977f900054f5c0e1449b43a371a5`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ half-spaces 16؛ 4 core exercises؛ 4 analytical questions; 5 multiple-choice questions; answer keys and sources present.
+- Audit append commit/blob recorded in the archive supplement. A small unmatched closing parenthesis after `möwršine` was corrected in the audit note only; learner draft was not edited.
+- Source-critical limits retained: `-in-` present stem vs `-ān-` past stem; grammatical transitivization distinct from semantic causation; `-an-` is a single restricted attestation in “break”; reconstructed starred stems remain distinct from corpus-attested forms.
+- Printed pp.150–151 image inspection, WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson13 remains HOLD.
+- No main/catalog/manifest/production/live-site change; no publication or activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
