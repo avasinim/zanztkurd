@@ -1865,3 +1865,10 @@ Belelli (2021), §2.5.1, p.66, example (12) prints `*ma-wīn-in [møɥ'nɘn]` wi
 Printed images of pp.69–70 were inspected in an accessible copy of Belelli (2021). Compared with the searchable official Bamberg PDF text, visible diacritic/transcription differences occur, including `bowú` vs `bowá`, `yáʃní` vs `yáʕnī`, `dōwīm` vs `döwím`, `maxār-àl-ì-tír` vs `maxār-àl-ī-tír`, and `žīn-ī` vs `žín-ī`. These are recorded as unresolved copy/version or transcription discrepancies, not automatically classified as OCR errors or authorial corrections. The learner draft was deliberately left unchanged. Source audit SHA `22d689b84c7230795c1788bccfb3abc1b0827f03`. A page-image comparison against the official Bamberg copy or physical print, WAV listening at [5:21] and [6:147], Harsin speaker validation and Sorani proofreading remain open. Course1 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 252 — Course1 Lesson09 print check and form correction (2026-12-24)
+
+Printed pages 168–169 of Belelli (2021) were inspected. Example (341) is printed `na-kwīš-a=m!`; the learner draft had `na-kwiš-a=m!`. All five occurrences in the learner draft were corrected to preserve long /ī/, and the bound-pronoun gloss was aligned to the printed `BP1SG`. New learner blob SHA: `d94498d6bc9ce70c4b30356822ee530d4357d1ee` (fetch-back verified). The affirmative/negative imperative tables and the author's uncertainty about `EU?` match the print. Pages 67–68, audio locators, Harsin speaker validation and Sorani proofreading remain open. Lesson09 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
