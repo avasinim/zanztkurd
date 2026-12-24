@@ -1858,3 +1858,10 @@ Inspected the actual printed images of pp.67–68 in Belelli (2021). Page 67 sta
 Belelli (2021), §2.5.1, p.66, example (12) prints `*ma-wīn-in [møɥ'nɘn]` with gloss `IND-see.PRS-1PL` but English translation ‘They see’. The first-person plural gloss and third-person plural translation do not match. The learner draft now preserves both source fields and explicitly flags the discrepancy without silently correcting either. Printed translations for examples (11) (‘her shape would not be evident’) and (13) (‘Don’t you see?’) were also added. Learner SHA `a7d765fef0be9d1b99d61e0f1c725134eec5045e`; source audit SHA `33a10c01ac022c91520103bb663a62cb671f5182`. Searchable PDF text was reviewed; print images pp.63–66, corpus WAV, Harsin speaker review and Sorani proofreading remain pending. Course1 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 251 — Course1 Lesson08 print-image comparison (2026-12-24)
+
+Printed images of pp.69–70 were inspected in an accessible copy of Belelli (2021). Compared with the searchable official Bamberg PDF text, visible diacritic/transcription differences occur, including `bowú` vs `bowá`, `yáʃní` vs `yáʕnī`, `dōwīm` vs `döwím`, `maxār-àl-ì-tír` vs `maxār-àl-ī-tír`, and `žīn-ī` vs `žín-ī`. These are recorded as unresolved copy/version or transcription discrepancies, not automatically classified as OCR errors or authorial corrections. The learner draft was deliberately left unchanged. Source audit SHA `22d689b84c7230795c1788bccfb3abc1b0827f03`. A page-image comparison against the official Bamberg copy or physical print, WAV listening at [5:21] and [6:147], Harsin speaker validation and Sorani proofreading remain open. Course1 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
