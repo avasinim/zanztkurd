@@ -2268,3 +2268,9 @@ No learner draft or source audit was edited in this triage step. Course 2 remain
 
  
 A fresh reading of the searchable book PDF confirmed Belelli (2021), §3.8, printed pp.124–125 and checked the draft against the primary source text at PDF text lines 7015–7078. The definition and syntax of classifiers, the single attested corpus classifier gila, all three cited classifier examples and locators, the Fattah-reported unattested classifier list, the measure-word list and both cited examples, and the exceptional dö gila huř birsāq construction all align with the current learner draft. No learner edit was needed. This is searchable-PDF text verification only, not a print-page image inspection or a separate corpus-transcript/WAV review. The corpus PDF retrieval attempt was inaccessible in this step. Speaker validation and Sorani proofreading remain open; Lesson 11 stays HOLD. Official book DOI: https://doi.org/10.20378/irb-51703 ; corpus DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69. No catalog, manifest, main branch, production data, or live site changed.
+
+
+## §230 — Course 2 Lesson 24 attested /y/-final stem example added (2026-12-24)
+
+ 
+A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an attested example omitted from the learner draft: PST (h)eywāy-, PRS eywā-, attested meywāy [6:87], ‘to escape, run away’ (IND PRS 3SG). The source-backed example was added to the learner draft and its source audit; current learner SHA: 4bab66e89eda8bcc17da384097608ad068149d69. This adds evidence for the /y/-final PST pattern without inventing a form. PDF text was checked; print-page image, WAV, Harsin speaker validation and Sorani proofreading remain open. Lesson 24 remains HOLD. No catalog, manifest, main branch, production data, or live site changed.
