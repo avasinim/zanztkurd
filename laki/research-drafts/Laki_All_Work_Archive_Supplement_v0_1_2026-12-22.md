@@ -1131,4 +1131,11 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - پرسیارە زیادکراوەکان بە بەڵگەی سەرچاوە سنووردار کران؛ کلیلی وەڵامەکان هاوتا کرا.
 - پشکنینی نوێی وێنە، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD.
 
+## پاشکۆی ١٧٧ — چاکسازیی ڕێنووسی Avasin لە وانەکانی ٦–٧ — 2026-12-24
+
+- L06 و L07 بە شێوەی دوو `یی` ڕێکخران؛ چوار دەرکەوتنی سێ `ی` لابران، بەبێ گۆڕینی ناوەڕۆکی زمانەوانی.
+- Learner SHA: L06 `d0ee21026165ba93a622651a42e45af0e549a52d`; L07 `814c4391c1c3ce81a7324f05380b65d63b651ff1`.
+- Source audit blob: L06 `dd5e7350da8b45b3a78a373ee1ee360d67c775b6`; L07 `cad610d724c62c95baaafce956ae40407a0f4864`.
+- Triple-ya = 0 و U+FFFD = 0 پشتڕاست کران؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
