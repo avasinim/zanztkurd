@@ -1775,3 +1775,10 @@ Belelli (2021), §3.3.3, pp.101–103, explicitly lists direct-object use of Har
 The current Lesson05 learner draft already includes the note that final /n/ in `mi(n)` and `tö(n)` is optional, often deleted, and may be retained before another morphological element. An older source-audit paragraph still said this note was absent; that statement was stale. The source audit and readiness register were updated to reflect the current learner draft SHA. This does not verify the printed Table 7 image, audio, speaker acceptability or Sorani proofreading; publication remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 240 — Lessons 12 and 31 direct-source cross-audit (2026-12-24)
+
+Text-level comparison against Belelli (2021), §3.6, printed pp.111–117 and §3.6.1, pp.118–120, confirms that the current learner drafts correctly distinguish `kas(ī)`/`ahad(ī)`, distributive/reciprocal `yak(ī)` from `yak-tir-ī` ‘another one’, and the negative indefinites `hīčka`, `hüč_kas`, `hīč_ahad(ī)`. The gloss of `=ī` in example (198) is BP.3SG; `=a` in (199) is DRCT; `nīya` is negative copula. The source's conditional interpretation of `har` with vs. without an indefinite suffix is also preserved. No learner edits were required. This was PDF text extraction only, not print-image inspection or WAV listening. Harsini-only scope remains; image/audio/speaker/Sorani review and publication HOLD remain. Detailed report: `Course2_Lessons12_31_Indefinites_and_Negative_Indefinites_Source_Cross_Audit_2026-12-24.md`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
