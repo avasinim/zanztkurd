@@ -2371,3 +2371,12 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - **Fetch-back verification:** learner draft SHA `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7`؛ source-audit SHA دوای هاوتاکردن lineage تۆمار دەکرێت. QAی Unicode: footer=1، triple-ya=0، replacement-character=0. CI بۆ کۆمیتی کۆتاییی نوێ هێشتا runێکی نوێی نیشان نەداوە؛ سەرکەوتن پشتڕاست نییە.
 
 - **SHAی ڕاپۆرتی پشکنینی سەرچاوە دوای هاوتاکردن:** `68f963a99c228624a44a6b2d30254441332afb6c`.
+
+
+## §239 — هاوتاکردنی تۆماری /n/ لە وانەی ٥ — 2026-12-24
+
+- پشکنینی learner draftی ئێستا نیشانیدا کە تێبینیی هەڵبژاردەییبوونی /n/ لە `mi(n)` و `tö(n)` و مانەوەی لە پێش مۆرفیم لە دەقی فێرخوازدا هەیە؛ بۆیە تێبینیی کۆنی source audit کە دەڵێت ئەم خاڵە لە draftدا نییە، نوێ نەبوو.
+- Source audit بە SHAی learnerی ڕاستەوخۆ نوێ کرایەوە و تێبینیی کۆن ڕاست کرایەوە. SHAی learner: `f2fd440597c309e4e4e51f2d457599524c08a67e`.
+- ئەمە lineage/content-status correction ـە، نە پشکنینی وێنەی Table 7. پشکنینی چاپ، WAV، قسەکەر و proofreading هێشتا کراوەن. Course2 `HOLD`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
