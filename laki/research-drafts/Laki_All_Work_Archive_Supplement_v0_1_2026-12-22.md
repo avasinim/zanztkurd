@@ -1415,3 +1415,18 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٠٣ — هاوەڵپێوەند، نیشانەی ئاراستە، پارچەکردار و جێناوی بەستراو لە Course2 Lessons03–32–33–34–35
+
+- L03 پێشگری `va` و کلیتیکی `=a`؛ L32 جیاوازیی `=DRCT` و `=PART`؛ L33 دەرکەوتنی /n/ی `EU?`؛ L34 پێکهاتەی `=POST`؛ L35 هاوەڵپێوەندی `arin/varin`.
+- `=a` لە `dīv=a` بە IND و لە `ma-č-u=a` بە DRCT گڵۆس کراوە؛ فۆرم بە تەنیا ئەرک دیاری ناکات.
+- `=ar`ی DRCT لە `baʕd=ar` لە `=ar`ی PARTی کردار جیا کرا؛ `=POST` لە هەردووکیان جیا پارێزرا.
+- `va-n=ī` و `=a-n=ī` بە /n/ی `EU?`؛ `arin/varin` هاوەڵپێوەندیی لاوەکییە و هاوشێوەیی /n/ یەکسانیی مۆرفۆلۆژی ناسەلمێنێت.
+- `varin=ī=a` لە (284)دا `=a`ی کۆتایی IND ـە؛ `=(i)rā/=(a)rā` لە Fattah بەڵگەی ناوبژیوانییە و `=ow` تەنیا یەک نموونەی هارسینی هەیە.
+- Cross-audit `Course2_Lessons03_32_33_34_35_Adpositions_Directional_Particles_Postpositions_and_Bound_Pronouns_Cross_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- SHAی learner: L03 `cea2f969c77f8569971bcc8c870bebc8144fe28b`; L32 `77d306c23fff99e6692f3d9939363cbc44ef6071`; L33 `7e19ffb3d9cf1af017c38db7aee7f5787ec75c1b`; L34 `86f5d8f30c20ccf8faaa1a41c5ee126442ddcb28`; L35 `e5bd20aeea9851bfe15cc7f3a03af3d4845d7212`.
+- SHAی audit: L03 `8b06a4fad4860b24f254d6c86277060bf58ea74a`; L32 `0689b415be74a8e5b2ea824dfdb4498b468c1363`; L33 `2dcf40631b4a6949c0c73a228789034779799a0c`; L34 `690a647ba5c00b6650862baf923e247ec2bfd56a`; L35 `96ccdfec21a89bb37c7bf2860b7b4bcc5ec06323`.
+- وێنە/WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
