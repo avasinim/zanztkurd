@@ -1114,5 +1114,13 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - خشتەی CVC + کردارە سووکەکان و نموونەی (331) لەگەڵ تۆماری سەرچاوە هاوتان؛ چاکسازیی فۆرم، gloss یان segmentation پێویست نەبوو.
 - پەیوەندیی L38 بە L13/L14/L28/L37 بەراورد کرا؛ `bī-/bu-`ی کردارە سووک لە `bīn`ی سەربەخۆ جیا دەمێنێتەوە.
 - WAVی [2:70]، پەسەندی قسەکەری هارسین و Sorani proofreading ماون؛ publication HOLD.
+ 
+## پاشکۆی ١٧٥ — پشکنین و یەکسانکردنی تاقیکردنەوەی وانەکانی ١–٤ — 2026-12-24
+
+- تاقیکردنەوەی L01–L04 بۆ هەر وانە ٥ پرسیار کرا؛ L01 لە ٤ بۆ ٥ ڕاهێنان گەیشت.
+- SHAی learner: L01 `07e5ae37d301b2ceddfc608abb7a38f5fec34721`; L02 `f48d939d3b42a19eba41aa600232e834fe10042f`; L03 `866767130d938fa97e9bb6672733e81f5d6400f3`; L04 `2a1fdab98c2dac5170fc4ab05aafeae3b7bda4e4`.
+- Source audit blob: L01 `0cde27bdf0991fb14bf365665a0c2e1514539172`; L02 `55d1ea3eb1fd9c6a00d39ff24952b9d53e7af40b`; L03 `d34f389372b651d3f27ef1c92ee7895e4dbf3f32`; L04 `3059a039ece89a524333669ccfcef60b0bdaddc0`.
+- پرسیارە زیادکراوەکان بە سنووری سەرچاوە و پەیوەندیی بابەتەکان گونجاندران؛ کلیلی وەڵامەکان چاک و fetch-back کران.
+- Footer، triple-ya=0 و U+FFFD=0 پشتڕاست کران. Print-image، WAV، speaker validation و Sorani proofreading هێشتا کراوەن؛ publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
