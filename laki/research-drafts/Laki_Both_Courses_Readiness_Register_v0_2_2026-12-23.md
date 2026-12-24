@@ -2227,3 +2227,13 @@
 - هیچ ژمارەدانانەوە، گواستنەوە، سڕینەوە یان بڕیاری سیلابس نەدرا؛ پێویستی بە گەڕاندنەوەی دەقی سەرەتایی وانەکان و بڕیاری خاوەن پڕۆژە هەیە. هەردوو کۆرس HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §225 — هاوتاکردنی ژمارەی learner draft و source audit — 2026-12-24
+
+- پشکنینی recursive treeی لقەی کار: Course2، ٤٠ learner draftی ژمارەدار (L01–L40) و ٤٠ source auditی ژمارەدار هەیە؛ ژمارەی دووبارە یان ژمارەی ونبوو لە نێوانیاندا نەدۆزرایەوە.
+- Course1، ٩ learner draftی ژمارەدار (L01–L09) و ١٠ source audit هەیە؛ دوو audit بۆ Lesson02 هەن (وەشانی خشتەی vowel inventory و auditی سیستەمی بزوێن). ئەمە بە مانای ١٠ وانە نییە.
+- ئەم پشکنینە تەنیا بوونی فایل و ژمارەی audit/draft پشتڕاست دەکاتەوە؛ lineageی SHA بۆ هەموو ٤٠ جفت، پشکنینی ناوەڕۆکی هەموو auditەکان، و پەسەندی زمانەوانی بە تەنیا لەم tree check ـەوە ناسەلمێنرێن.
+- بڕیار: structural inventory OK؛ publication HOLD. هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
