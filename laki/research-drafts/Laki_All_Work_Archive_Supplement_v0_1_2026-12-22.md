@@ -732,3 +732,8 @@
 ## پاشکۆی ١٢٥ — پاککردنەوەی cross-referenceی دووبارە لە L13، L14، L28، L37 و L38 — 2026-12-23
 
 بەشی کۆنی cross-reference لە هەر پێنج ڕەشنووسەکە لابرا و بەشی نوێ پارێزرا. SHAی fetch-back: L13 230c6bcecf2b4ba8f88549efe67d068586341813؛ L14 e7557af802ee903e80065791cf0a7421b28e63df؛ L28 6af984b04474dba0c15bcad3865d5045d9a1cac6؛ L37 a724497dc0a9ef9523dfc69f2372744809644c57؛ L38 2a3eddc1f379259b682ab91c899c3e7a3168829a. هەر یەک تەنیا یەک سەردێڕی cross-reference هەیە؛ triple-y=0، U+FFFD=0. تۆماری ئامادەیی: بەشی ١٢٣. دۆخ HOLD؛ activation/deployment نەکرا.
+
+
+## پاشکۆی ١٢٦ — هاوتاییی مۆدیولی ناساندن و پلانی مێژوویی Lesson1 — 2026-12-23
+
+مۆدیولی ناساندن وەک پێشەکیی بێ‌ژمارە پارێزرا؛ ناوەڕۆکی نزیک بە Research Log v0.3ی «زمان، شێوەزار و شێوازی توێژینەوە» هەیە، بەڵام Lesson01ی ئێستا «دەنگ، پیت و فۆنیم» بابەتێکی جیاوازە. Cross-reference زیاد کرا و fetch-back SHAی learner: 84f1a67b2a28e8082e1744509413a1223954844b. پشکنینی بەراوردی: Course1_Intro_Module_Historical_Lesson1_Alignment_Audit_v0_1_2026-12-23.md؛ commit 1fea15fdc60dd1cc6151c3fca6961988f2a8c6c7. ژمارەی مێژوویی نەگۆڕدرا؛ دۆخ HOLD. تۆماری ئامادەیی: بەشی ١٢٤.
