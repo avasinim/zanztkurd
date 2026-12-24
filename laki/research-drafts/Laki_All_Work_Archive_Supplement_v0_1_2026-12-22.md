@@ -2198,3 +2198,15 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ deployment/activation نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix301 — ئەرشیفی پشکنینی وانەی ٣٧ — 2026-12-24
+
+- وانە: Course2_Lesson37_Harsini_Postverbal_Particles_Functions_Learner_Draft_2026-12-22.md؛ SHA 28ce7de1f0d397e1dc0e1e6f35d12328a97c95b6؛ ناوەڕۆکی فێرخواز نەگۆڕدرا.
+- Audit: Course2_Lesson37_Postverbal_Particles_Source_Audit_2026-12-22.md؛ QAی ستاتیکی زیاد کرا. Auditی پێشوو پشکنینی وێنەی pp.155–157 و چاکسازیی transcript تۆمار دەکات.
+- QA: 7,801 پیت؛ footer 1؛ triple-ya 0؛ replacement 0؛ bidi 0؛ نیم‌مەودا 1؛ 5 quiz/key؛ 4 analytical/key؛ 24 جووت bold.
+- =ōr بەرەوسەر؛ =ī جێناوی بەستراو؛ =as کوپولا؛ =er پارچەکردار؛ =e جێناوی بەستراو؛ =ā واتای گەڕانەوە/دووبارە/گۆڕانی دۆخ لە پێناسەی گشتی؛ =ow تەنیا یەک بەڵگەی هارسینی. Fattah (307)/(309) بەڵگەی لاوەکین.
+- گوێگرتن و alignmentی WAVی [5:46], [5:28], [6:48], [6:113], [4:134]، پەسەندی قسەکەری هارسین و proofreadingی سۆرانی/فێرکاری ماونەتەوە. دۆخ HOLD؛ CI success پشتڕاست نەکراوەتەوە.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ deployment/activation نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
