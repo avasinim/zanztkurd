@@ -1758,3 +1758,10 @@ Inspected Research Log v0.3 (SHA-256 `0a70018d6bf2344fe35b68d3fe041ac14eff56e9ee
 Located and checked three suitable sources to address the theoretical-source gap in the historical Lesson 1 plan: (1) Chambers & Trudgill (1998), *Dialectology*, 2nd ed., ch.1 pp.3–5; (2) Anderson et al., *Essentials of Linguistics*, 2nd ed., eCampusOntario, ch.10 §10.2 p.606 and ch.1 (CC BY-NC-SA 4.0); (3) Wardhaugh & Fuller (2015), *An Introduction to Sociolinguistics*, 7th ed., ch.2 pp.27–38. These support careful treatment of language/dialect/variety and language variation. The learner module has not yet been edited to include them; page-specific citation, editorial integration, and Laki-language adaptation remain. Do not use mutual intelligibility alone as a rigid universal boundary between language and dialect. Detailed report: Course1_Historical_Lesson1_Plan_to_Intro_Module_Content_Audit_2026-12-24.md. No learner draft, numbering, syllabus manifest, catalog, main, production data or live site changed. Course1 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 238 — Course2 Lesson 26 direct-object evidence alignment (2026-12-24)
+
+Belelli (2021), §3.3.3, pp.101–103, explicitly lists direct-object use of Harsini `wiž` (PDF lines 5445–5450), but the lesson's examples (121)–(127) do not directly exemplify that function: (121) is an adposition complement, (122–123) possession, (124) emphatic subject, (125/127) secondary Fattah citations, and (126) topic/possessor-related. The learner objective was revised to align with functions actually illustrated, while direct-object use remains clearly labelled as a source-reported function without an example in this lesson. No example was invented. Learner draft and source audit updated; image/audio/speaker review remains open and publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
