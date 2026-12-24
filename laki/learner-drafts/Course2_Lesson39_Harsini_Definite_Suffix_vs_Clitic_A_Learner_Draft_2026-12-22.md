@@ -182,4 +182,10 @@
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.1.3.1، لاپەڕەکانی چاپکراوی ٧٤–٧٧، نموونەکانی (٣٠)–(٤٢). DOI: https://doi.org/10.20378/irb-51703.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. University of Bamberg. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
 
-**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+**
+
+### پەیوەندی بە وانەکانی ٢ و ٤٠
+
+وانەی ٢ بنەمای گروپی ناوی و جیاوازیی پاشگر و کلیتیک دەخاتەڕوو؛ ئەم وانەیە ئەو جیاوازییە بە تایبەتی لە نێوان پاشگری ناسراویی `-a/-ka` و کلیتیکە هاوشێوەنووسەکانی `=a`دا ورد دەکاتەوە. وانەی ٤٠ بە جیا پاشگرە نادیارییەکانی `-e/-ī/-īk` دەخوێنێتەوە؛ هاوشێوەیی هێمای `a` نابێت ببێتە هۆی تێکەڵکردنی ئەم مۆرفیمانە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
