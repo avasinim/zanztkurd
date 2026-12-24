@@ -120,7 +120,7 @@
 
 ### بەراوردی خشتەکانی کردار — خانیان، چاپ ٨١–٨٩
 - PDF پەڕەی ٩٠ = چاپ ٨١: خشتەی گۆڕانی «کردن» لە کات و شێوە جیاوازەکاندا.
-- PDF پەڕەی ٩١ = چاپ ٨٢: خشتەی بەردەوامی «کردن»؛ سێ ستوونی جیاواز بە شەش ڕیزی کەس/ژمارە: ئاخباری **kam، kay، kaê، kaym، kayn، kan**؛ التزامی **bakâm، bakay، bakaê، bakaym، bakayn، bakan**؛ بەردەوام **Lapasâ kam، Lapasâ kay، Lapasâ kaê، Lapasâ kaym، Lapasâ kayn، Lapasâ kan**.
+- PDF پەڕەی ٩١ = چاپ ٨٢: خشتەی بەردەوامی «کردن»؛ سێ ستوونی جیاواز بە شەش ڕیزی کەس/ژمارە: ئاخباری **kam، kay، kaê، kaym، kayn، kan**؛ التزامی **bəkam، bəkay، bəkâê، bəkaym، bəkayn، bəkan**؛ بەردەوام **Lapasâ kam، Lapasâ kay، Lapasâ kaê، Lapasâ kaym، Lapasâ kayn، Lapasâ kan**.
 - PDF پەڕەکانی ٩٢–٩٣ = چاپ ٨٣–٨٤: خشتەی «بوون» و بەردەوامی فۆرمەکانی.
 - PDF پەڕەکانی ٩٤–٩٥ = چاپ ٨٥–٨٦: خشتەی «دایەن».
 - PDF پەڕەکانی ٩٦–٩٧ = چاپ ٨٧–٨٨: خشتەی «خانەسەن».
@@ -149,8 +149,8 @@
 
 
 ### خشتەکانی «دایەن» و «خانەسەن» — خانیان، چاپ ٨٥–٨٨
-- PDF ٩٤ = چاپ ٨٥ و PDF ٩٥ = چاپ ٨٦: خشتەی «دایەن»؛ ئاخباری: **dam، day(d)، daê، daym، dayn، dan**؛ التزامی: **bayam، bayay، bayaê، bayaym، bayayn، bayan**؛ بەردەوام: **Lapasâ dam، Lapasâ day، Lapasâ daê، Lapasâ daym، Lapasâ dayn، Lapasâ dan**. نیشانەی (d) وەک چاپەکە پارێزراوە.
-- PDF ٩٦ = چاپ ٨٧ و PDF ٩٧ = چاپ ٨٨: خشتەی «خانەسەن»؛ ئاخباری: **xanəm، xani، xanê، xanim، xanin، xanon**؛ التزامی: **baxanəm، baxani، baxanê، baxanim، baxanin، baxanon**؛ بەردەوام: **Lapasâ xanəm، Lapasâ xani، Lapasâ xanê، Lapasâ xanim، Lapasâ xanin، Lapasâ xanon**.
+- PDF ٩٤ = چاپ ٨٥ و PDF ٩٥ = چاپ ٨٦: خشتەی «دایەن»؛ ئاخباری: **dam، day(d)، daê، daym، dayn، dan**؛ التزامی: **bəyam، bəyay، bəyâê، bəyaym، bəyayn، bəyan**؛ بەردەوام: **Lapasâ dam، Lapasâ day، Lapasâ daê، Lapasâ daym، Lapasâ dayn، Lapasâ dan**. نیشانەی (d) وەک چاپەکە پارێزراوە.
+- PDF ٩٦ = چاپ ٨٧ و PDF ٩٧ = چاپ ٨٨: خشتەی «خانەسەن»؛ ئاخباری: **xanəm، xani، xanê، xanim، xanin، xanən**؛ التزامی: **baxanəm، baxani، baxanê، baxanim، baxanin، bəxanən**؛ بەردەوام: **Lapasâ xanەم، Lapasâ xani، Lapasâ xanê، Lapasâ xanim، Lapasâ xanin، Lapasâ xanən**.
 - هەردوو خشتەکە بە وێنەی ڕەسەنی PDF پشکنراون. فۆرمەکان بە نووسینی چاپکراو پارێزراون؛ نیشانەی (d) شیکراوەتەوە نییە و هیچ یاسایەکی گشتی لە خشتە تاکەکانەوە دەرنەهێنراوە.
 
 
