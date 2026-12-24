@@ -2994,3 +2994,13 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §305 — پشکنینی یەکگرتووی وانەکانی ٣٥–٤٠ — 2026-12-24
+
+- شەش learner draftی ٣٥–٤٠ و auditەکانیان بە SHA پشتڕاست کرانەوە؛ learner draftەکان نەگۆڕدران. پاشکۆی بەروژکراوی integrated audit لە `Course2_Lessons01_40_Integrated_Topic_Overlap_Terminology_and_Sequence_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- QAی تۆمارکراو لە §§299–304: هەموو شەش وانە footerی Avasin و سەرچاوەیان هەیە؛ triple-ya، U+FFFD و bidi controls صفرن؛ پرسیار و کلیلی وەڵام لە هەموو وانەکاندا هەن. ئەمە QAی ساختارییە، نەک پەسەندی تەواوی زمان.
+- ناکۆکیی sequenceی ٣٥–٤٠ هێشتا چارەسەر نەکراوە: ناونیشانی learner draftەکانی ئێستا لەگەڵ تێبینیی sequenceی پێشوو و grouped indexی Closeout Snapshotی 2026-11-28 یەک ناگرن. هیچ ژمارەدانانەوە یان گواستنەوەیەک نەکرا.
+- هەموو وانەکانی ٣٥–٤٠ `HOLD`؛ WAV/alignment، هەندێک پشکنینی وێنەی چاپکراو، قسەکەری هارسین، Sorani proofreading و بڕیاری خاوەن پڕۆژە ماونەتەوە. main/catalog/manifest/production/live site دەستکاری نەکراون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
