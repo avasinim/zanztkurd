@@ -1970,3 +1970,16 @@
 - وێنە، WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ learner draft، syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §204 — پشکنینی بەراوردی Course2 Lessons02–39–40 — 2026-12-24
+
+- L02: `-á`ی DEF لە `=a`ی CMPD جیا کرا؛ `-e/-ī`ی INDF لە `-á` و کلیتیکەکان جیا پارێزرا.
+- L39: `-a/-ka`ی DEF لە `=a`ی IND، DRCT و COP.PRS.3SG جیا کرانەوە؛ `-a/-ka`ی VOC و فۆرمە نادیارەکانی (39)–(40) پارێزراون.
+- L40: `-e/-ī`ی بێ‌ستڕێس لە بەڵگەی هارسین نزیک لە جێگۆڕکێی ئازادن؛ `-īk` زۆرجار پێش کلیتیک دێت بەڵام `-ī` دەتوانێت جێگەی بگرێتەوە. `=a` لە (46) DRCT و لە (47)/(51) COP.PRS.3SG ـە؛ `=ö` CONJ ـە.
+- Cross-audit: `Course2_Lessons02_39_40_Definiteness_Indefiniteness_and_Clitic_Boundaries_Cross_Audit_v0_1_2026-12-24.md`؛ commit `2927edda99045c43d339a894c853d933c5eb1e84`.
+- SHAی learner: L02 `f48d939d3b42a19eba41aa600232e834fe10042f`; L39 `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280`; L40 `83acee7bd2384a9fe05d86ab17326450b41d4be4`.
+- SHAی audit: L02 `bebecaa842422d5687d0775e0db2ce28ad5733e1`; L39 `2d857fa193d0f94c0f64f307cffcba84b0201350`; L40 `9cda77854481f12b8da249b88c31a96192f83b25`.
+- وێنە، WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ learner draft، syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
