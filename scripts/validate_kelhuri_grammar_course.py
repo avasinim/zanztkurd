@@ -59,14 +59,9 @@ for number, filename in enumerate(EXPECTED, start=1):
 readme = (COURSE / "README.md").read_text(encoding="utf-8")
 audit = (COURSE / "CONTENT_AUDIT.md").read_text(encoding="utf-8")
 sources = (COURSE / "SOURCE_REGISTER.md").read_text(encoding="utf-8")
-lesson3 = (COURSE / "lesson-03-word-formation.md").read_text(encoding="utf-8")
-lesson12 = (COURSE / "lesson-12-verbal-noun-infinitive.md").read_text(encoding="utf-8")
-lesson13 = (COURSE / "lesson-13-verb-stem.md").read_text(encoding="utf-8")
-
 if "چالاک نییە" not in readme or "دەقی خوێندکاریی کەڵهوڕی" not in readme:
     errors.append("README: دۆخی پێش‌نووس/ناچالاکبوونی کۆرس بە ڕوونی دیاری نییە")
-if "٩٧–١٠٦" not in lesson3 or "١٠٧–١٠٩" not in lesson12 or "١١٠–١١٢" not in lesson13:
-    errors.append("سنووری پەڕەکان لە وانەکانی ٣، ١٢ و ١٣ لەگەڵ تۆماری سەرچاوە ناگونجێت")
+# Printed-page ranges belong in the internal source register, not student-facing lessons.
 if "٩٧–١٠٦" not in sources or "١٠٧–١٠٩" not in sources or "١١٠–١١٢" not in sources or "١١٣" not in sources:
     errors.append("SOURCE_REGISTER: تۆماری سنووری پەڕەکانی ٩٧–١١٣ ناتەواوە")
 if "هیچ وانەیەک بە پێوەری دەقی خوێندکاریی تەواو پەسەند نەکراوە" not in audit:
