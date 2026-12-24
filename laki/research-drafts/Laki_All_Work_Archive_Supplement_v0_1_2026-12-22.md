@@ -2111,3 +2111,10 @@ Learner draft `laki/learner-drafts/Course2_Lesson24_Harsini_Verbal_System_and_St
 Learner draft `laki/learner-drafts/Course2_Lesson25_Harsini_Passive_Constructions_Learner_Draft_2026-12-21.md`, SHA `0e9c7a6e09068619939f1b74e7cabc721de190f4`; no learner edit required. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; 12 half-spaces; five quiz items and key; four analytical questions and guidance; source section present; 58 bold markers balanced; sample table has four rows with a valid separator. Existing source audit retains the distinction between simple-verb passive PRS -ir- and PST -yā-, reconstructed *biř-, *biřir-, *niryā- and recorded möwřī, böwřire, manire; the complex-verb note is correctly restricted to causatives. Printed pp.151–152, WAV/transcript alignment for [1:90], [1:93], [1:102], [4:30], Harsin speaker validation and Sorani proofreading remain pending. Lesson25 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 290 — Course2 Lesson26 reflexive and reciprocal forms QA (2026-12-24)
+
+Learner draft `laki/learner-drafts/Course2_Lesson26_Harsini_Reflexive_and_Reciprocal_Forms_Learner_Draft_2026-12-21.md`, SHA `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7`; no learner edit required. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; 12 half-spaces; five quiz items/key; four analytical questions/key; sources present; balanced bold markers; Table 9 and example tables checked for Markdown structure. The lesson preserves `wiž` paradigmatic enclitics, the evidence distinction between corpus `yak` and Fattah's `yaktir(ik)ī`, and the `=a` functions CMPD/IND/DRCT. Printed pp.100–103, Table 9, footnotes 114–115, WAV/transcript alignment, `laki_conv_1` audio 14:57–15:01, Harsin speaker validation and Sorani proofreading remain pending. Lesson26 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
