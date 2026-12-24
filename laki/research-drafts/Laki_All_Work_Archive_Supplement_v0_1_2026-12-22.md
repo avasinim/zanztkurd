@@ -2174,3 +2174,15 @@ Learner draft `laki/learner-drafts/Course2_Lesson33_Harsini_Prepositions_Bound_P
 Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Postposed_Clitics_Learner_Draft_2026-12-22.md`, SHA `86f5d8f30c20ccf8faaa1a41c5ee126442ddcb28`; no learner edit in this QA step. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; zero half-spaces; five quiz items/key; four analytical questions/key; source section present; 90 bold markers balanced; summary table has seven data rows and valid separator. Existing source audit compares examples (287)–(293); `=POST` remains distinct from `=DRCT`, `=IND` and `=PART`; uncertain functions in (292)/(293) and possible southern Kurdish `=ava` remain qualified. No text correction required. Printed p.142 and WAV/transcript locators [5:52], [2:78], [1:116], [6:71], [2:14], [4:68], [7:67] were not newly inspected/listened to in this step; Harsin speaker validation and Sorani/teaching proofreading remain pending. Lesson34 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix299 — ئەرشیفی پشکنینی وانەی ٣٥ — 2026-12-24
+
+- وانە: `Course2_Lesson35_Harsini_Secondary_Prepositions_Arin_Varin_Learner_Draft_2026-12-22.md`; SHA `e5bd20aeea9851bfe15cc7f3a03af3d4845d7212`؛ ناوەڕۆکی فێرخواز نەگۆڕدرا.
+- Audit: `Course2_Lesson35_Secondary_Prepositions_Arin_Varin_Source_Audit_2026-12-22.md`؛ پاشکۆی QAی ستاتیکی زیاد کرا. پشکنینی دەقی PDF/OCR پێشتر نموونەکانی (282)–(284) پشتڕاست کردووەتەوە.
+- جیاوازیی واتایی و مۆرفۆلۆژی: `arin=e` Goal/Recipient؛ `arin=ī` Source/Origin؛ `varin=ī=a` Means/Instrument، کە `=a`ی کۆتایی `IND` ـە. هەموو ئەمانە هەرسینییە و نابێت بۆ هەموو لەکی بگشتێندرێن.
+- QA: 7,739 پیت؛ footer 1؛ triple-ya 0؛ replacement 0؛ bidi 0؛ نیم‌مەودا 4؛ 5 quiz/key؛ 4 analytical/key؛ 25 جووت bold؛ خشتەی بەراورد 3 ڕیزی داتا.
+- پشکنینی وێنەی pp.136–141 و فەرهەنگ p.448، WAV/transcriptی [1:101]، [4:62]، [5:43]، قسەکەری هارسین و proofreadingی سۆرانی/فێرکاری ماونەتەوە. دۆخ `HOLD`؛ CI success پشتڕاست نەکراوەتەوە.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ deployment/activation نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
