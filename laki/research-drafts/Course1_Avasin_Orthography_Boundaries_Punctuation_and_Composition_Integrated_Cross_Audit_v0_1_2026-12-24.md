@@ -1,0 +1,57 @@
+# Course1 Avasin Support Modules: Writing System, Boundaries, Punctuation and Composition — Integrated Cross-Audit v0.1
+
+**Date:** 2026-12-24  
+**Branch:** `work/laki-course-completion-2026-12-21`  
+**Scope:** Compare five unnumbered learner-support modules and their source/quality audits. The modules concern project editorial practice, not a standardized Laki orthography or variety-wide grammar.
+
+## 1. Four distinct layers that must not be collapsed
+
+1. **Writing system and orthography:** the conventions by which written forms are selected and represented. The cited 2023 study reports no established standard Laki writing system/orthography in its scope. Avasin rules therefore remain internal project conventions unless separately approved by the language community/authority.
+2. **Morphological analysis:** hyphen `-` and equals `=` in Belelli's transcription/gloss distinguish bound morphological material and clitic boundaries. They are analytical notation, not automatic learner-facing spacing instructions.
+3. **Word spacing and half-space:** ordinary space, no space and U+200C half-space are editorial choices in a writing system. The Avasin example `دەست‌کاری` is a project convention, not a universal Laki rule and not equivalent to a morpheme/clitic boundary.
+4. **Punctuation and composition:** punctuation, paragraph structure, drafting and revision are editorial/pedagogical tools. They do not establish phonological, morphological or lexical facts about Laki.
+
+## 2. Important boundary distinctions
+
+- Source `-á` (e.g. a stress-bearing definite suffix) is not the same morpheme as clitic `=a`; the latter has context-sensitive glosses such as IND, DRCT and COP.PRS.3SG. Similar spelling does not establish identity.
+- `-ī` as an indefinite suffix is not automatically identical to derivational `-ī`, adjectival `-ī(n)), or any clitic with a similar surface form. Function, position, stress and source gloss must be checked.
+- The source notation `-` versus `=` must be preserved in linguistic analysis, but must not be mechanically converted to a hyphen or space in Avasin prose.
+- U+200C is a zero-width editorial character. It must not be treated as a morpheme, phoneme, clitic or evidence for a word boundary in the source.
+- Punctuation conventions (including comma, semicolon, colon, dash and ellipsis) remain proposals for Avasin editorial copy. They need a stable style guide and rendering checks; they do not carry universal Laki-specific status.
+
+## 3. Source scope and generalization safeguards
+
+- Ahmadi et al. (2023) §2.4 supports the claim that Laki lacked a standardized writing system/orthography in the study's stated scope/date. It does not certify Avasin's current conventions as a community standard.
+- Ahmadi et al. §5.2 discusses tokenization/spacing issues in Southern Kurdish corpus material. Those examples must not be re-labelled as direct Harsin/Laki spacing rules.
+- Belelli's hyphen/equal signs belong to the cited linguistic transcription and morphological glossing framework. They do not, by themselves, prescribe the spelling of learner-facing Laki text.
+- The composition/revision module is deliberately language-neutral and must not invent Laki examples, forms, spellings or grammatical rules. A rubric for writing process is not a rubric for linguistic correctness.
+
+## 4. Pedagogical relationship and proposed order
+
+1. Introduce the distinction between writing system, orthography, transcription and source form.
+2. Teach source morphological notation (`-` and `=`) as linguistic analysis.
+3. Teach word spacing and U+200C as separate project editorial conventions.
+4. Teach punctuation and editorial consistency.
+5. Apply the conventions through drafting, revision, change logs and final proofreading.
+
+This order is a support-module proposal, not an approved numbered syllabus. All five modules currently identify themselves as unnumbered drafts or project guidance.
+
+## 5. Source-audit lineage and remaining QA
+
+- The current Writing Systems learner draft SHA is `fac7972e1a3d4b02492be87f9b7b5593574eea3d`, while its source audit records an older learner SHA `5fa2a88b78f87645514b3e67bfabea7f43aa6308`. Refresh the audit's learner-lineage reference before treating the pair as final.
+- The current Text Composition learner draft SHA is `7b0f62a44fa822fe5f80945aca0b72f4c72d2c6a`, while its audit records older SHA `9f9c6e8f06588607874e9244eaf0168f69866752`. Refresh its lineage reference and confirm whether later learner changes affect the audit findings.
+- The morphological-boundary source audit states that direct PDF/source verification was not performed in that audit; do not treat its cited page locators as independently re-verified.
+- Complete unified style-guide approval, exact U+200C preservation checks, RTL/mobile/print rendering QA, Sorani proofreading and owner approval of project conventions.
+- Add a final practical copy-edit exercise with tracked changes, but do not use it to assess unverified Laki lexical/morphological forms.
+
+**Publication decision: HOLD.** These support modules are not numbered or approved as final lessons. No catalog edit, deployment, publication, or change to `main` is authorized.
+
+## 6. Exact learner versions reviewed
+
+- Writing Systems and Avasin Orthography: `fac7972e1a3d4b02492be87f9b7b5593574eea3d`
+- Word Boundaries, Spacing and Half-Space: `71c6dc841b2ba4aacf1ce9be61d693f2bb1c730d`
+- Morphological Boundaries, Hyphen and Clitic Equals: `60537bb613395fb0d230aa78fb8186ae41329304`
+- Punctuation and Editorial Conventions: `c04cf474e32a844dc00562aedf843ea48ec8d4e9`
+- Text Composition, Revision and Editorial Checklist: `7b0f62a44fa822fe5f80945aca0b72f4c72d2c6a`
+
+**Footer:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
