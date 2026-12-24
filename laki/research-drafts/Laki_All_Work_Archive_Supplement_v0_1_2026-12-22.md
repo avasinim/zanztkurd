@@ -1767,3 +1767,4 @@ Belelli (2021), §3.3.3, pp.101–103, explicitly lists direct-object use of Har
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
 
 - Learner draft fetch-back SHA after objective alignment: `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7`; source audit lineage synchronized in follow-up. Unicode structural check: one Avasin footer, no triple-ya sequence, no replacement character. CI for latest head not yet returned a new run.
+- Source-audit SHA after lineage synchronization: `68f963a99c228624a44a6b2d30254441332afb6c`.
