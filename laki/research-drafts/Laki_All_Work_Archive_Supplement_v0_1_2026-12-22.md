@@ -2329,3 +2329,12 @@ The first Chapter 2 source map described §2.5.2 too narrowly as only /t/-epenth
 The Chapter 2 source map was corrected in place; no learner draft changed. Historical Course1 numbering remains unresolved. Both courses remain HOLD; no catalog, manifest, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix313 — Course1 L07/L09 epenthesis example cross-audit — 2026-12-24
+
+A cross-audit artifact was added at laki/research-drafts/Course1_L07_L09_Epenthesis_Examples_Cross_Audit_v0_1_2026-12-24.md (commit 1c14fda0bf525c88d68645a2c0d34cb0fbbb70e2). It distinguishes L07 /n/ evidence in §2.5.2 examples (17)–(19) from L09 /t/ and clitic-boundary evidence in §2.5.2 examples (14)–(16) and §3.13.6.3 examples (340)–(341). L07 examples (17) and (93) are the same [4:151] corpus recording with two analyses, not two independent recordings. L09 examples (14) and (340) are cited from Fattah (2000:460) and Fattah (2000:286), while (341) has Harsini corpus locator [2:16]; examples (15)–(16) are not imperative forms. The /a/ in (341) must not be confused with /t/.
+
+No learner draft changed. L07 pp.93–94 print-image inspection, WAV listening/alignment for both lessons, Harsin speaker validation and Sorani proofreading remain outstanding. L09 print-image checks pp.67–68 and pp.168–169 are recorded complete. Both lessons remain HOLD; no course numbering, catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
