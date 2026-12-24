@@ -2135,3 +2135,15 @@
 - هەردوو کۆرس هەروا `HOLD` ـن؛ `main`، catalog، production و live site untouched.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §216 — پشتڕاستکردنەوەی CIی publication manifest validator — 2026-12-24
+
+- Run ID: `51566278782`؛ workflow: `Validate Laki draft publication manifest`.
+- کۆمیتی پشکنراو: `9bf178f45b5a1408db8ed447491b5e5259e4a8e5`.
+- دۆخی کۆتایی: `completed`؛ ئەنجام: `success`.
+- ئەم workflow ـە تەنیا validatorی publication manifest دەخاتە تاقیکردنەوە؛ پەسەندی زمانەوانی، سەرچاوە، سیلابس یان مۆڵەتی publication نییە.
+- بۆ تۆماری ئێستا، کۆمیتی دواتر لە دوای زیادکردنی §215/پاشکۆی 216ی ئەرشیف جیاوازە و CIی خۆی لە کاتی تۆمارکردن `queued` ـە؛ نابێت سەرکەوتنی ئەم Run ـە بە کۆمیتی دواتر بگوازرێتەوە.
+- دۆخی هەردوو کۆرس `HOLD` دەمێنێتەوە؛ `main`، catalog، production و live site untouched.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
