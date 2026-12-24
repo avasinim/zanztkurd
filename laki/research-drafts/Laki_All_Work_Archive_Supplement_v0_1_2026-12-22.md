@@ -1910,3 +1910,9 @@ Re-fetched the Course1 Lesson05 learner draft from the active work branch. Curre
 A structural scan found two Avasin footer instances in the Course1 Lesson06 learner draft. The premature middle footer before the final evidence note was removed; the final footer remains. New learner SHA: `0a87d29c9f22e1b0847ffd662ee0273541e00a9e`; fetch-back verified and footer count is one. Triple-`ی` and U+FFFD counts remain zero. No linguistic forms, starred reconstructions, or the example (12) source discrepancy were altered. Print-page image inspection, WAV listening, Harsin speaker validation and Sorani proofreading remain open; Lesson06 remains HOLD. No main, catalog, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 259 — Course1 Lesson07 structural and evidence-alignment QA (2026-12-24)
+
+Re-fetched the Course1 Lesson07 learner draft from the active work branch (SHA `0fa1716f0d8955908a84f60284b5a57b5a4681f2`). Structural scan: one Avasin footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; three half-spaces retained. Examples (17)–(19), example (93), shared locator `[4:151]`, and `EU?` uncertainty marker remain present. The repeated `[4:151]` is the same corpus occurrence under two source analyses, not two independent recordings. Printed pp.67–68 had already been inspected; pp.93–94 image review, WAV checks at `[4:151]`, `[2:58]`, `[laki_conv_1, 3:20]`, Harsin speaker validation and Sorani proofreading remain open. No learner content edit was required. Lesson07 remains HOLD; no main, catalog, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
