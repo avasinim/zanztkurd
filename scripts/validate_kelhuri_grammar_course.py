@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate the Kelhuri grammar/morphology research package (20 lessons)."""
+"""Validate research-source files only; this is not a student-release validator."""
 from pathlib import Path
 import re
 import sys
@@ -29,7 +29,18 @@ EXPECTED = [
     "lesson-20-consolidation.md",
 ]
 FORBIDDEN = ("دەرهاوێژراو", "ڕاناو", "قید", "چاوک", "واژەبەست")
+LEARNER_DRAFTS = COURSE / "learner-drafts"
+EXPECTED_DRAFTS = [f"lesson-{number:02d}.md" for number in range(1, 21)]
 errors = []
+
+drafts = sorted(p.name for p in LEARNER_DRAFTS.glob("lesson-*.md")) if LEARNER_DRAFTS.is_dir() else []
+if drafts != EXPECTED_DRAFTS:
+    missing = sorted(set(EXPECTED_DRAFTS) - set(drafts))
+    extra = sorted(set(drafts) - set(EXPECTED_DRAFTS))
+    if missing:
+        errors.append("پێش‌نووسی خوێندکار ونە: " + ", ".join(missing))
+    if extra:
+        errors.append("پێش‌نووسی خوێندکاریی زیادە/ناچاوەڕوانکراو: " + ", ".join(extra))
 
 actual = sorted(p.name for p in COURSE.glob("lesson-*.md"))
 if actual != sorted(EXPECTED):
@@ -71,4 +82,4 @@ if errors:
     print("\n".join("ERROR: " + item for item in errors))
     sys.exit(1)
 
-print("OK: ٢٠ وانە، زاراوە یەکگرتووەکان، سنووری سەرچاوەکان و دۆخی پێش‌نووس پشکنران.")
+print("OK: پەکیجی توێژینەوە و ٢٠ پێش‌نووس پشکنران؛ ئەمە تاقیکەرەوەی ئامادەیی بڵاوکردنەوەی خوێندکار نییە.")
