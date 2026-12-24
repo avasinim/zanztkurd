@@ -742,3 +742,8 @@
 ## پاشکۆی ١٢٧ — چاکسازیی دوو «ی» لە پشکنینی مۆدیولی ناساندن — 2026-12-23
 
 سێ زنجیرەی سێ «ی» لە پشکنینی Course1_Intro_Module_Historical_Lesson1_Alignment_Audit چاک کران؛ fetch-back SHA f0d2bcf4d2f4d9163d4dea8cb6304196e1587c02؛ triple-y=0، U+FFFD=0. تۆماری ئامادەیی: بەشی ١٢٥.
+
+
+## پاشکۆی ١٢٨ — ڕاهێنان و rubric بۆ بابەتی گرافیم — 2026-12-23
+
+بابەتی `Course1_Proposed_Topic06_Grapheme_Evidence_and_Inventory_Method_Learner_Draft_2026-12-23.md` بە چوار ڕاهێنانی پراکتیکی، کلیلی وەڵام و rubric ـی ١٠ خاڵی پەرەپێدرا. دۆخەکان ساختەن و هیچ وشە/گرافیمی لەکی پێشنیار ناکەن. Fetch-back blob `5588d1574a9f462a9af98822bb5c61afcc8d9de5`; triple-y=0، U+FFFD=0. تۆماری ئامادەیی: بەشی ١٢٦. دۆخی سیلابس HOLD.
