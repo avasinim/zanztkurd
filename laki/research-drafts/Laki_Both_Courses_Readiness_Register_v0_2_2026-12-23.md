@@ -1446,3 +1446,5 @@
 - کەلێنە پێشینەدارەکان: مۆرفۆلۆژیی سەرەتایی، سیستەمی plural/nominal relations، word orderی هەرسینی بە systematic corpus coding، clause types، و paradigmی تەواوی verbal agreement/tense/aspect/mood.
 - Cross-audit: Course2_24_Themes_Coverage_Gap_Prioritization_and_Supplementary_Candidates_Audit_v0_1_2026-12-23.md؛ commit 57753b85cfc0234d2ec43ccf9cff233e0550746e.
 - بڕیار: مۆدیولە پێشنیارەکان وەک candidatesی بێ‌ژمارە بمێننەوە؛ هیچ merge، renumber، deletion یان publication نەکرێت تا سیلابس، PDF/audio، قسەکەر و پێداچوونەوەی زمان تەواو بێت. Course2 HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
