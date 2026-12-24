@@ -1934,3 +1934,9 @@ A re-fetch of the Course1 Lesson09 learner draft found two residual `BP.1SG` glo
 A cross-check of the Course1 Lesson02 learner draft and its two Table 5 audits found an unresolved /i/ row-position discrepancy. The learner chart places /i/ in a “near-high/mid” row, while the separate Table 5 audit §7 records /i/ as a continuation of the “high” row. The main Lesson02 audit addendum dated 2026-12-24 says the extracted text does not fully establish the row/column layout and that the table image was not visually inspected. No learner edit was made; the correct placement must be verified directly against the printed Table 5 image before approval. Lesson02 remains HOLD. WAV listening, Harsin speaker validation and Sorani proofreading remain pending. No main, catalog, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 263 — Course1 Lesson01 identity and syllabus-numbering mismatch (2026-12-24)
+
+Re-fetched the Course1 sound/letter/phoneme learner draft and its audit. The file path/header may suggest Lesson01, but the body explicitly identifies it as a proposed conceptual Lesson05 module and says this numbering is not historical. The Course1 historical scope/numbering cross-audit records historical Lesson01 as “Language, dialect and research methodology.” The current conceptual module therefore must not be presented as the official first learner lesson or as a replacement for the historical topic. No title, numbering, catalog, manifest, main, production or live-site edit was made. Static QA: one footer, zero triple-`ی`, zero U+FFFD, zero bidi controls, zero half-spaces (no compound requiring one identified). Laki examples, Harsin audio/speaker validation and independent pedagogical review remain pending. HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
