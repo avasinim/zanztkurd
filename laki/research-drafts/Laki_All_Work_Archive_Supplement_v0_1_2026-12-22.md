@@ -1768,3 +1768,10 @@ Belelli (2021), §3.3.3, pp.101–103, explicitly lists direct-object use of Har
 
 - Learner draft fetch-back SHA after objective alignment: `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7`; source audit lineage synchronized in follow-up. Unicode structural check: one Avasin footer, no triple-ya sequence, no replacement character. CI for latest head not yet returned a new run.
 - Source-audit SHA after lineage synchronization: `68f963a99c228624a44a6b2d30254441332afb6c`.
+
+
+## Appendix 239 — Course2 Lesson 05 optional /n note status (2026-12-24)
+
+The current Lesson05 learner draft already includes the note that final /n/ in `mi(n)` and `tö(n)` is optional, often deleted, and may be retained before another morphological element. An older source-audit paragraph still said this note was absent; that statement was stale. The source audit and readiness register were updated to reflect the current learner draft SHA. This does not verify the printed Table 7 image, audio, speaker acceptability or Sorani proofreading; publication remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
