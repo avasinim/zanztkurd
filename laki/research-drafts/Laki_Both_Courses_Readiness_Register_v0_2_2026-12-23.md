@@ -3066,3 +3066,12 @@ A direct PDF contents/Chapter 2 inspection recovered exact printed-page locators
 Created and fetchback-verified `Course1_Belelli_2021_Chapter2_Phono_Source_Section_Map_v0_1_2026-12-24.md` (fetchback blob SHA `ec05beb671d1a895ffb9ef801f2b168c6cd63522`). This is a source-locator map for current Harsin phonology drafts, not the historical Course1 2–25 syllabus and not proof of every learner example. L05 deletion, L06 coalescence, L08 stress and L09 context-bound t-epenthesis remain distinct; L07 N insertion/retention still requires an independent exact source locator. Audio and speaker validation remain open. No learner draft, numbering, syllabus manifest, catalog, main, production data or live site changed. Course1 HOLD; Course2 HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §312 — Correction to §2.5.2 source map: both /n/ and /t/ epenthesis — 2026-12-24
+
+A cross-check of the current Course1 L07 and L09 learner drafts and their source audits found that the previous Chapter 2 locator map had over-narrowly assigned §2.5.2 only to /t/ and L09. The section includes the /n/ discussion (example 17, p.67; examples 18–19, p.68) as well as a distinct /t/ discussion in a special 2SG imperative hiatus environment (example 14; examples 15–16 are related clitic-boundary examples, not imperative examples). L07 and L09 therefore both have source connections to §2.5.2, but the phenomena and evidence types must remain separate. L09 additionally relies on §3.13.6.3, pp.167–169. §2.5.3 p.68 remains the separate short /i/ deletion section.
+
+Corrected `Course1_Belelli_2021_Chapter2_Phono_Source_Section_Map_v0_1_2026-12-24.md`; fetchback verification pending. No learner draft was changed. Historical numbering unresolved; Course1 HOLD and Course2 HOLD. No main/catalog/manifest/production/live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
