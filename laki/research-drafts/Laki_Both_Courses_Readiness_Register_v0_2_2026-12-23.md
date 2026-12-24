@@ -2726,3 +2726,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.179–180, audio comparison, Harsin speaker validation and Sorani proofreading remain pending. Lesson15 HOLD. No main/catalog/manifest/production/live-site change; no publication or activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §280 — QAی پێکهاتەی وانەی ١٦ی کۆرسی دووەم — 2026-12-24
+
+- Learner: `laki/learner-drafts/Course2_Lesson16_Harsini_Discourse_Particles_and_Additive_Clitic_Learner_Draft_2026-12-21.md`, SHA `abed85ec2943af91b6447fad168ca5ce6a39d27f`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ half-spaces 2؛ five quiz items and key; four analytical questions and guidance; sources present.
+- Unmatched Markdown `**` after the footer removed as formatting-only correction; linguistic content unchanged.
+- Evidence distinctions retained: allomorphy of `=īš` is environment-sensitive; `(h)am` is Persian and not the same morpheme; three functions of `har` distinguished; corpus examples `yāna/(ya)hāna` preserved without invented context.
+- Printed pp.129–130 and examples (223)–(228), WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson16 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
