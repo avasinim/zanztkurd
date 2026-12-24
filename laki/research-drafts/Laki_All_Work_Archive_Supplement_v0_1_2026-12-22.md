@@ -1879,3 +1879,10 @@ Printed pages 168–169 of Belelli (2021) were inspected. Example (341) is print
 Printed pages 67–68 of Belelli (2021) were inspected. Examples (14)–(19), their source locators, and footnote 99 were visually checked. The forms and locators in the learner draft/audit broadly match the printed source. Footnote 99 confirms the dialect boundary: most Southern Kurdish varieties insert /r/ where Harsini has /t/; this is not generalized to all Laki. Together with the earlier inspection of pp.168–169, all cited print sections central to Lesson09 have now been visually checked. WAV locators [2:15], [2:16] and [laki_conv_1, 31:24–31:25], Harsin speaker validation and Sorani proofreading remain open. Lesson09 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 254 — Course1 Lesson02 textual source recheck (2026-12-24)
+
+Rechecked Belelli (2021), §2.2, pp.54–58 and §2.2.2, p.58 against the searchable official PDF text. The nine core Harsini vowel phonemes and two marginal loanword vowel sounds remain distinguished. The description of /i/ [ɘ] as a central close-mid/near-close vowel and the learner-selected pairs `dir/dīr`, `si/sī`, `si/se`, `si/so`, `piř/pař` match the source text. No definite new form/gloss error was found; learner draft was not changed. The Table 5 page-image screenshot attempt failed because the PDF endpoint was inaccessible, so the table's exact visual row/column placement remains unverified. Audio listening, Harsin speaker review and Sorani proofreading remain pending. Lesson02 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
