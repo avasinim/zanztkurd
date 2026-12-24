@@ -989,3 +989,13 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - Course2 هێشتا HOLD ـە؛ deployment و main دەستکاری نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## پاشکۆی ١٦١ — چاکسازیی بنەی کرداری وانەی ٢٨ — 2026-12-23
+
+- `bīn-`ی §3.13.1.2 (pp.149–150) کردارێکی جیاوازە بە واتای «بینین»؛ کردارەکەی «بوون/بوونە» PST `bī-` و PRS `bu-`یە لە §3.13.11.2 (pp.181–187).
+- ناونیشان و هەموو ئاماژەکانی learner draft بۆ `bī-/bu-` چاک کران؛ `bin=(y)ān` لە نموونەی (364) بە دروستی وەک هاوەڵپێوەند + جێناوی بەستراو ڕوون کرایەوە.
+- Source audit و progression cross-audit نوێ کرانەوە؛ هیچ نموونەی زمانیی نوێ زیاد نەکرا.
+- دەقی PDF پشکنرا؛ print-image review، WAV، قسەکەری هەرسین و پێداچوونەوەی سۆرانی هێشتا ماون. Course2 HOLD ـە.
+- Learner commit: `cede487afd260892b7c1ed803f5e86287470da19`; source audit commit: `ce5f3eac700dbca5c34f0c0fcf74f1939ff77288`; cross-audit commit: `6439952620483dc3ac7d9c6631321e5add76852c`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
