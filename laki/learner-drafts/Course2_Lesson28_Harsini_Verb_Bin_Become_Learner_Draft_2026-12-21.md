@@ -247,7 +247,7 @@ D) فۆرمی ڕابردوو تەنیا واتای «بوونە»ی هەیە.
 - ٣. (368) لە بەشی Preterite و p.184 هاتووە؛ (375) لە p.187 لە بەشی گفتوگۆی کۆنتراکشنی /wī/ بۆ /ü/دا دووبارە هاتووە. ژمارە و شوێنی هەر بەکارهێنانێک دەبێت بە بەشی خۆیەوە ببەسترێت.
 - ٤. سەرچاوە `=ā` بە پارتیکڵێکی هەڵبژاردەیی بۆ جەختکردنەوە لە گەشەی ڕووداو یان گۆڕانی دۆخ دەناسێنێت؛ ئەمە مۆرفیمی گەردان یان نیشانەی کات نییە.
 
-### ١٣. سەرچاوەکان
+### ١٤. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.13.11.2، لاپەڕەکانی ١٨١–١٨٦. DOI: https://doi.org/10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. تەنیا وەک سەرچاوەی بەراورد و بازسازی، بە پێی ئاماژەکانی Belelli.
 
