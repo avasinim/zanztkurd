@@ -2091,3 +2091,15 @@
 - پەسەندی style guide، QAی U+200C و RTL/mobile/print، Sorani proofreading و بڕیاری خاوەن پڕۆژە ماون؛ publication HOLD. هیچ catalog، main، production یان live site نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §213 — چاککردنی lineageی دوو پشکنینی سەرچاوەی Course1 — 2026-12-24
+
+- Source Auditی Writing Systems نوێ کرایەوە: SHAی learner لە `5fa2a88b78f87645514b3e67bfabea7f43aa6308` بۆ `fac7972e1a3d4b02492be87f9b7b5593574eea3d` گۆڕا؛ ناوەڕۆکی learner draft نەگۆڕدرا.
+- Source Auditی Text Composition نوێ کرایەوە: SHAی learner لە `9f9c6e8f06588607874e9244eaf0168f69866752` بۆ `7b0f62a44fa822fe5f80945aca0b72f4c72d2c6a` گۆڕا؛ ناوەڕۆکی learner draft نەگۆڕدرا.
+- Fetch-backی هەردوو learner draft و هەردوو source audit کرا؛ SHAی ئێستا لە هەر audit ـێکدا بە learnerی هاوتای خۆی دەگونجێت.
+- تەنیا lineage metadata نوێ کرایەوە؛ هیچ هەڵسەنگاندنی نوێی زمانەوانی، سەرچاوەیی یان publication approval زیاد نەکرا.
+- Cross-auditی پەیوەندیدار: `Course1_Avasin_Orthography_Boundaries_Punctuation_and_Composition_Integrated_Cross_Audit_v0_1_2026-12-24.md`.
+- کێشەی SHAی کۆن چارەسەر کرا؛ پێداویستییەکانی style guide، QAی RTL/Unicode/چاپ، Sorani proofreading و پەسەندی خاوەن پڕۆژە هەروا ماون. Publication HOLD؛ main، catalog و live site untouched.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
