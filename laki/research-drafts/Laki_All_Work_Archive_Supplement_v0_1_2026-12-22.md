@@ -775,3 +775,9 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 ### زیادکراوی QAی ڕێنووسی Lesson03 audit
 
 چوار زنجیرەی سێ «ی» لە auditی Lesson03 چاک کران بۆ دوو «یی». Fetch-back blob `4bfb755a6d404780f598e93754cad649bc309484`؛ triple-y=0 و U+FFFD=0. Commit `d3b78ef99981243a7899d0ca644b0608ef9802e0`.
+
+## پاشکۆی ١٣٥ — چاکسازیی پێکهاتەی وانەکانی ٢ و ٣ — 2026-12-23
+
+- Lesson02: پاشکۆی inventory دوای پرسیارە شیکارییەکان و پێش سەرچاوەکان دانرا؛ commit `af5e4a391fce67933f1b855b9d905c816f3c8e3c`، blob `bb9aab5b245f32704d98ce3fdac3743c223917fb`.
+- Lesson03: دوو لیستی سەرچاوە یەکخرا، سەرچاوەی corpus لە لیستی کۆتایی پارێزرا، footer بۆ کۆتایی گوازرایەوە و ژمارەی بەشەکان ڕێکخران؛ commit `1b3158d4124832e9c0c7b17799d902a21b9dff3b`، blob `ff99c420fdae79c74341e09aedc50b49b8769423`.
+- هیچ دەستکارییەکی ناوەڕۆکی زانستی نەکرا؛ گەیتەکانی source-image/audio/speaker/proofread هێشتا HOLD ـن.
