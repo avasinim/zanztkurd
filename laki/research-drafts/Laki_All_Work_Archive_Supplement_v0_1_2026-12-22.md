@@ -1526,3 +1526,15 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە، دەنگ، قسەکەر و پێداچوونەوەی سۆرانی ماون؛ publication HOLD. main، catalog و live site untouched.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢١١ — پشکنینی یەکگرتووی دەنگ و پڕۆسەکانی هارسین لە Course1
+
+- مۆدیولی ناساندنی زمان/شێوەزار/ڕێبازی توێژینەوە بێ‌ژمارەیە؛ فایلەکەی Lesson01 خۆی بە مۆدیولی پێشنیاری وانەی ٥ ناساندووە، نەک وانەی مێژوویی ١.
+- Lesson05 سڕینەوەی /i/ی کورتە؛ Lesson06 گۆڕانە مەرجدارەکان و coalescence ـە؛ Lesson07 /n/ی زیادکراو یان پارێزراو لێک دەداتەوە. ئەمانە یەک دیاردە نین.
+- Lesson08 جەختی وشەیی دەخاتەڕوو؛ Lesson09 /t/ی پەیوەندیدار بە فەرمان و کلیتیک دەخاتەڕوو، بەڵام شیکردنەوەی مۆرفیمیی /t/ هێشتا نادیارە.
+- Lessons02–04 inventory و هەجا تایبەت بە هارسینن؛ نابێت بە ستانداردی گشتیی لەکی یان ڕێنووسی ئاڤاسین یەکسان بکرێن.
+- Cross-audit: `Course1_Intro_Lessons01_09_Phonological_Concepts_and_Harsin_Sound_Processes_Integrated_Cross_Audit_v0_1_2026-12-24.md`؛ commit `03fe1382ab041149fd36c2c03f75309da4a7cc81`.
+- پشکنینی وێنە، دەنگ، قسەکەر، proofreading و بڕیاری ژمارەدانان ماون؛ publication HOLD؛ main، catalog و live site untouched.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
