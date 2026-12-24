@@ -2407,3 +2407,10 @@ Consolidated index for the work recorded in readiness §§232, 300–321 and the
 **Global status:** both courses remain HOLD. No learner publication, catalog/manifest edit, main-branch change, production-data change or live-site activation was made. Queued or absent CI workflow runs are not CI success. No official numbering, universal Laki orthography or unsupported variety-wide rule is inferred. Preserve Avasin conventions, half-spaces, source spellings, morphological segmentation, glosses, translations and regional attribution as separate evidence fields.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix323 — Course2 Lessons35–40 source-audit lineage refresh — 2026-12-24
+
+Created `Course2_Lessons35_40_Source_Audit_Learner_Draft_Lineage_Refresh_v0_1_2026-12-24.md` (commit a35391a32ba7385471c7c484c90e082558bc49d9). This audit compares current learner-draft SHAs with the primary audited SHAs at the top of the six corresponding source audits. L38 matches; L35, L36, L37, L39 and L40 show stale primary SHA headers, although their current SHA appears elsewhere in several audit bodies. This does not prove a linguistic error or prove complete re-audit of the latest text. Preserve as a lineage/metadata issue; inspect diffs for those five drafts and rerun source review only where examples, glosses, translations, locators or analyses changed. No learner content or numbering changed. Course2 remains HOLD; no catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
