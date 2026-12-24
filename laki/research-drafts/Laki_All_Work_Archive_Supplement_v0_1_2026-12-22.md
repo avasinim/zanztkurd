@@ -2300,3 +2300,14 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - دەقی ڕەسەنی وانەکانی 2–25، ڕیزبەندیی تاکەوانە، پەڕە و خشتەی تەواو و audio/transcript alignment هێشتا دەبێت بگەڕێندرێنەوە. Course1 و Course2 هەردووکیان HOLD ـن؛ بڵاوکردنەوە و activation نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+
+### Appendix310 — Course1 primary source-file recovery
+- Primary files read: `Avasin_Laki_Research_Log_v0.3.docx` (3 pages), `Avasin_Laki_Phonology_Addendum_v0.2.docx` (2 pages), and `Avasin_Laki_Research_Archive_v1.3.docx` (7 pages).
+- Historical Course1 Lesson1 plan confirmed as «زمان، شێوەزار و شێوازی توێژینەوە», with four planned sections: language/variety/data-region concepts; Harsini/Harsin introduction based on Belelli Part I; Harsin vs Kuhdasht with separate regional sources; and corpus/transcription/audio documentation. This remains a plan, not a complete learner lesson.
+- Vowel evidence preserved as separate source claims: Harsin 9 vowel phonemes; Kuhdasht 9 simple vowels + 6 diphthongs; Oxford Handbook 8 vowels. Full Oxford section and source/audio verification still required.
+- Archive v1.3 provides only grouped appendix ranges and topic summaries, not complete appendix texts or an exact 2–25 lesson sequence. No invented mapping created.
+- Corpus record metadata lists seven Harsin texts and PDF/WAV archive; assets have not been successfully downloaded, inspected or listened to in this step.
+- Course1 evidence matrix updated; no learner drafts, numbering, catalog, manifest, main, production or live website changed. Both courses remain HOLD.
+
