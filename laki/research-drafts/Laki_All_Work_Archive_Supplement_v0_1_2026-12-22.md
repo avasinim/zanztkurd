@@ -926,3 +926,11 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - پرسیاری دروست بۆ ماتریسی داهاتوو: ٢٤ theme ↔ ٤٠ ڕەشنووسی ئێستا ↔ continuity indexی ٣٥–٧٧. هیچ ڕەشنووسێک بە هۆی ژمارەی ٣٢ ناسڕدرێتەوە و هیچ وانەی ٤١+ زیاد ناکرێت.
 - Audit correction commit: 470c5817bbe0d6134a742e53e1c4efc20c115728؛ readiness update commit: 619d9089cab20c1bb83c753e2e021b9f4e38ad65.
 - Course2 HOLD؛ main، catalog، manifest و production دەستکاری نەکراون.
+
+## پاشکۆی ١٥٥ — پێشینەبەندیی کەلێنی ٢٤ theme و مۆدیولە پێشنیارەکان — 2026-12-23
+
+- چوار مۆدیولی پێشنیارکراو پشکنران: Foundations of Morphology، Reduplication and Compounding، Clause Types and Subordination، Dialect Comparison Method.
+- پەیوەندییان بە ٢٤ theme: foundations→1؛ reduplication/compounding→21؛ clause candidate→23 و پەیوەندییەکی سنووردار بە 10؛ dialect-method→24. هیچکام ژمارەی فەرمی نییە.
+- کەلێنە پێشینەدارەکان: مۆرفۆلۆژیی سەرەتایی، plural/nominal relations، word orderی هەرسینی بە corpus coding، clause types و verbal paradigms.
+- Cross-audit commit: 57753b85cfc0234d2ec43ccf9cff233e0550746e؛ readiness commit: 10bf5d612f83777a26ddc1d5bb7be9a60c492b6d.
+- بڕیاری پاراستن: کاندیدەکان بێ‌ژمارە بمێننەوە؛ هیچ merge، renumber، deletion یان publication نەکرێت تا پشکنینی PDF/audio، قسەکەر، زمان و پەسەندی سیلابس. Course2 HOLD.
