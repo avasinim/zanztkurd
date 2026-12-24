@@ -1782,3 +1782,10 @@ The current Lesson05 learner draft already includes the note that final /n/ in `
 Text-level comparison against Belelli (2021), §3.6, printed pp.111–117 and §3.6.1, pp.118–120, confirms that the current learner drafts correctly distinguish `kas(ī)`/`ahad(ī)`, distributive/reciprocal `yak(ī)` from `yak-tir-ī` ‘another one’, and the negative indefinites `hīčka`, `hüč_kas`, `hīč_ahad(ī)`. The gloss of `=ī` in example (198) is BP.3SG; `=a` in (199) is DRCT; `nīya` is negative copula. The source's conditional interpretation of `har` with vs. without an indefinite suffix is also preserved. No learner edits were required. This was PDF text extraction only, not print-image inspection or WAV listening. Harsini-only scope remains; image/audio/speaker/Sorani review and publication HOLD remain. Detailed report: `Course2_Lessons12_31_Indefinites_and_Negative_Indefinites_Source_Cross_Audit_2026-12-24.md`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 241 — Lesson 31 Markdown formatting correction (2026-12-24)
+
+Removed an extraneous Markdown heading marker from the bold phonology note label in the Lesson31 learner draft. No linguistic content, examples, morphology or analysis changed. Source audit and readiness register were aligned with the updated learner SHA. Print-image inspection, WAV listening, Harsin speaker review and Sorani proofreading remain open; Course2 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
