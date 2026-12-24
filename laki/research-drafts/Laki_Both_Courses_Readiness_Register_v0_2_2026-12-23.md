@@ -2537,3 +2537,10 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Old `kilik` IPA forms `[kʰəˈlək]` and `[klək]` count 0; current source-aligned forms `[kʰɘˈlɘk]` and `[klɘk]` count 2.
 - Both `gwi.rān.xwan` and `qwi.rān.xwan` remain present as unresolved variants; neither was silently selected.
 - Structural QA only; printed-page inspection, corpus WAV listening, Harsin speaker validation and Sorani proofreading remain open. Lesson04 remains HOLD; no catalog/main/production/deployment change.
+
+## §257 — Course1 Lesson05 current learner SHA and structural QA — 2026-12-24
+
+- Re-fetched learner draft on active work branch; current blob SHA is `df48dc48c85343ab9865f810155bba74e79e7bf6`. This differs from a prior recorded SHA; the current branch value supersedes the older record for present lineage.
+- Avasin footer count: 1. Triple-`ی` count: 0. U+FFFD replacement-character count: 0.
+- This was structural and SHA-lineage QA only; no new linguistic/source verification and no audio listening.
+- Printed p.68 image inspection, WAV checks at [1:120], [6:168], [2:24], [2:76], Harsin speaker validation and Sorani proofreading remain open. Lesson05 remains HOLD. No main/catalog/production/deployment change.
