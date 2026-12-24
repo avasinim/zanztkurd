@@ -100,3 +100,13 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - ئەم تۆمارە تەنیا lineage/وەشانە؛ پشکنینی نوێی وێنە، WAV، قسەکەری هارسین یان Sorani proofreading نییە. دۆخی پشکنینی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## QAی ساختاری و lineage — 2026-12-24
+
+- Learner draftی پشکنراو: `laki/learner-drafts/Course2_Lesson29_Harsini_Modal_and_Negative_Prefixes_Learner_Draft_2026-12-21.md`؛ SHA `5163c7f184c599a47c17ba807d9f502aa1de3ec2`. دەقی فێرخواز لەم پشکنینەدا دەستکاری نەکرا.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 3؛ پێنج پرسیاری تاقیکردنەوە؛ چوار پرسیاری شیکاری لە بەشی 11 و چوار خاڵی کلیلی وەڵام؛ بەشی سەرچاوە هەیە؛ 92 نیشانەی bold ژمارەیەکی جووتە؛ خشتەی فەرمانی ئەرێنی 4 ڕیزی داتا و separatorی دروستی هەیە.
+- خشتەی چاپکراوی Imperativeی ئەرێنی لە Prohibitive جیا پارێزراوە؛ هیچ خشتەی نەرێنیی مشتەقکراو وەک بەڵگەی سەرچاوە نیشان نەدراوە. `ni-ma-` و `na-` لە مەودای کات/مەیل جیا کرانەوە؛ `=IND` لە نموونەی (314)ی `=DRCT` جیا کراوەتەوە؛ `-a`ی `EU?` لە نموونەی (341) وەک نادیار پارێزراوە.
+- پشکنینی ئێستا تەنیا دەقی PDFی گەڕان‌پذیر و ساختاری دەگرێتەوە؛ وێنەی چاپکراو و WAV نەبینراون/گوێیان لێنەگیراوە. Printed pp.157–159, 162–169, 170–172, 63–66؛ examples (311)–(318), (341)؛ audio locators [2:80], [6:188], [1:131], [2:27], [2:4], [4:139], [2:16]؛ Harsin speaker validation و Sorani proofreading ماون. Lesson29 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
+
+**کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
