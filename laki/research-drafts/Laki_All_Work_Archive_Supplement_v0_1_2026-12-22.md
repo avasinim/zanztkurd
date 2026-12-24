@@ -747,3 +747,7 @@
 ## پاشکۆی ١٢٨ — ڕاهێنان و rubric بۆ بابەتی گرافیم — 2026-12-23
 
 بابەتی `Course1_Proposed_Topic06_Grapheme_Evidence_and_Inventory_Method_Learner_Draft_2026-12-23.md` بە چوار ڕاهێنانی پراکتیکی، کلیلی وەڵام و rubric ـی ١٠ خاڵی پەرەپێدرا. دۆخەکان ساختەن و هیچ وشە/گرافیمی لەکی پێشنیار ناکەن. Fetch-back blob `5588d1574a9f462a9af98822bb5c61afcc8d9de5`; triple-y=0، U+FFFD=0. تۆماری ئامادەیی: بەشی ١٢٦. دۆخی سیلابس HOLD.
+
+## پاشکۆی ١٢٩ — ڕاهێنان و rubric بۆ بابەتی هاوتایی دەنگ و نووسین — 2026-12-23
+
+ڕەشنووسی `Course1_Proposed_Topic15_Sound_Writing_Correspondence_Evidence_Learner_Draft_2026-12-23.md` بە چوار ڕاهێنانی شیکاری، کلیلی وەڵام و rubric ـی ١٠ خاڵی پەرەپێدرا. چوار ڕاهێنانەکە سنووری دەنگ/فۆنیم/گرافیم، گشتاندنی داتای هەرسین، تۆماری بەڵگە و پێشنیاری گرافیم دەهەڵسەنگێنن. نموونەکان ساختەن و هیچ فۆرم یان یاسایەکی لەکی دروست ناکەن. Fetch-back blob `155a34d8e782cca90fc91fcd713902674b21e5af`؛ triple-y=0؛ U+FFFD=0. تۆماری ئامادەیی: بەشی ١٢٧. دۆخ HOLD؛ activation/deployment نەکرا.
