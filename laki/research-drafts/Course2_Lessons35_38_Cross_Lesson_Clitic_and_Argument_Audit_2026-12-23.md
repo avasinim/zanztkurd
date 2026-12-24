@@ -77,3 +77,15 @@ Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude ling
 - L35 learner: `f76a8662f95985173764cc6bd60e59a33ade8618`; audit: `145c1301229b2a81b7e8ca47ce27be4b64e65668`.
 - L36 learner: `975ccd2e9887d43b08aa8ad5df307767c57a9b49`; audit: `771b64a53837e9719e4f5583146b0960cd4057a5`.
 - لە هەردوو learner draft و auditی ٣٥–٣٦: triple-y=0 و U+FFFD=0.
+
+## ٩. پشکنینی نوێی وەشان و پرسیارە شیکارییەکان بۆ وانەکانی ٣٧–٣٨ — 2026-12-23
+
+| وانە | SHAی ئێستای learner draft | SHAی source auditی ئێستا |
+|---|---|---|
+| ٣٧ | `9f584d6c30b3f4b3702baa38f594152bc3a7d128` | `aa465abbc541e7fb3ec3f95a6ec0acdfd0712a12` |
+| ٣٨ | `ef6fba02a9f371ad3bf2078b63f2d88c9f741d89` | `bf25b3064df891e65572ada5a846ed5be9258842` |
+
+- بۆ هەر وانە ٤ پرسیاری شیکاری و وەڵامی ڕێنمایی زیاد کرا؛ لەگەڵ ٥ ڕاهێنان و ٥ تاقیکردنەوەی پێشوو.
+- کۆی وانەکانی ٣٧–٣٨: ٨ پرسیاری شیکاری، ١٠ ڕاهێنان و ١٠ تاقیکردنەوە.
+- پاش QAی دوو-یی، learner draft و auditەکانی هەردوو وانە triple-y=0 و U+FFFD=0یان هەیە؛ footerی ئاڤاسین پارێزراوە.
+- گوێگرتن لە WAV، قسەکەری هارسین و proofreadی سۆرانی هێشتا کراوەن؛ دۆخ `HOLD`.
