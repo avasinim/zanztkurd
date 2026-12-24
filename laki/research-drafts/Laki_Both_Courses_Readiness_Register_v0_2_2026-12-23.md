@@ -2982,3 +2982,15 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §304 — وانەی ٤٠: نیشانەکانی نەناسراویی -e/-ī/-īk — 2026-12-24
+
+- Learner draft: `laki/learner-drafts/Course2_Lesson40_Harsini_Indefinite_Suffixes_E_I_IK_Learner_Draft_2026-12-22.md`; SHA `83acee7bd2384a9fe05d86ab17326450b41d4be4`. ناوەڕۆکی فێرخواز نەگۆڕدرا.
+- QAی ستاتیکی: 13,455 پیت؛ footer 1؛ triple-ya 0؛ U+FFFD 0؛ bidi 0؛ U+200C 6؛ 7 ڕاهێنان؛ 5 quiz/key؛ 4 analytical/key؛ sources present؛ 86 جووت bold؛ هیچ boldی بێ‌ناوەڕۆک نییە.
+- `-e` و `-ī` وەک دوو شێوەی بێ‌ستڕێسی نەناسراویی پارێزراون، بەبێ جیاوازیی واتاییی بێ‌بەڵگە. `-īk` گرایشێکە لە پێش توخمێکی لکێنراوی دوایی، نەک یاسایەکی بێ‌هەڵبژاردە؛ نموونەی (48) `dit-ī=a` جێگرەوەی ئەوەیە.
+- `ye` لە پاشگر جیا کراوەتەوە؛ پاشگری نەناسراویی لە کۆتایی گروپی ناو و لەگەڵ کوانتایفایەرەکان بەڵگەدارە. `=a` و `=ö` بە گڵۆسی هەر توکنێک پارێزراون؛ (58) بە `INDF1?` نادیار ماوەتەوە.
+- دەقی PDFی pp.77–80 پێشتر خوێندراوەتەوە؛ پشکنینی پیکسێلی وێنە، WAV/alignment، پەسەندی قسەکەری هارسین و Sorani/teaching proofreading ماونەتەوە. ژمارەی ٤٠ ژمارەی ڕەشنووسە، نەک ژمارەی فەرمیی پەسەندکراو. Lesson40 `HOLD`؛ publication/activation نەکراوە.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
