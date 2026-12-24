@@ -1803,3 +1803,10 @@ Replaced the triple-ya spelling `کۆتاییی` with `کۆتایی` in the Cour
 All 40 Course2 learner drafts were scanned for footer count, malformed `#**` headings, empty/unclosed bold markers, triple-ya sequence, Unicode replacement character, and placeholder tokens. One orthographic issue was found in Lesson01: `کۆتاییی` was changed to `کۆتایی` under the Avasin double-ya instruction. Recheck confirmed the triple-ya sequence was gone and the footer occurred once. Lessons02–40 had no hits for these scanned patterns. This is structural/orthographic QA only, not full linguistic or source approval. Course2 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 244 — Four-lesson cross-audit lineage refresh (2026-12-24)
+
+Refreshed and verified the current learner-draft and source-audit blob SHAs for Course2 Lessons05, 12, 26, and 31 in `Course2_Lessons05_12_26_31_Personal_Indefinite_Reflexive_Reciprocal_Cross_Audit_v0_1_2026-12-24.md`. The table now reflects the current branch versions, including the latest Lesson26 learner revision and Lesson31 Markdown-only correction. No learner lesson content was changed in this provenance update. Print-image inspection, WAV listening, Harsin speaker validation, and Sorani proofreading remain open; publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
