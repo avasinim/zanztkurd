@@ -2520,3 +2520,12 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 دەقی PDFی Belelli (2021)، §2.2، pp.54–58 و §2.2.2، p.58 دووبارە پشکنرا. نۆ فۆنیمی core و دوو دەنگی marginal، وەسفی /i/ [ɘ] و جوتەکانی `dir/dīr`, `si/sī`, `si/se`, `si/so`, `piř/pař` لەگەڵ دەقی سەرچاوە هاوتان. لە فۆرم/واتای ئەم جوتانەدا هەڵەیەکی دڵنیای نوێ نەدۆزرایەوە؛ learner draft نەگۆڕدرا. بەڵام screenshotی Table 5 بە هۆی کێشەی دەستگەیشتنی PDF endpoint سەرکەوتوو نەبوو، بۆیە شوێنی گرافیکیی هێڵ و ستوونەکان بە وێنە پشتڕاست نەکرا. Audio gate، speaker review و Sorani proofreading هێشتا pending ـن. Course1 L02 HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## §255 — Course1 Lesson03: پشکنینی دەقی فەرمیی Table 4 و نموونەکانی کۆنسۆنانت — 2026-12-24
+
+- دەقی PDFی فەرمیی Belelli (2021)، §2.1، pp.39–41 و §2.1.2، pp.48–50، دووبارە پشکنرا. inventoryی ٢٤ کۆنسۆنانت، سێ نیشانەی نادڵنیا `/ŋ, ɫ, ř/`، دوو نیمەبزوێن `/w, y/` و سێ فۆنیمی سنووری `/ʔ, ġ, ʕ/` لە دەقی سەرچاوەدا پشتڕاست کران.
+- نموونەکانی `mān/māŋ`, `bār/bāɫ`, `pař/pal`, `parī/pařī` و واتاکانیان لەگەڵ learner draft هاوتان؛ هیچ گۆڕانکاریی فێرخواز پێویست نەبوو.
+- Screenshotی Table 4 لە PDFی فەرمی بەهۆی نەگەیشتنی endpoint سەرکەوتوو نەبوو؛ بۆیە ڕیزبەندیی گرافیکیی خشتە بە وێنە پشتڕاست نەکرا. WAV، speaker validation و Sorani proofreading ماون.
+- Source audit نوێکرایەوە؛ learner draft بە هەمان SHAی پێشوو `f5ee915a2ee1b8a983998ecae79098c8c50dc2cc` مایەوە. Lesson03 و Course1 هێشتا HOLD؛ هیچ activation/deployment یان گۆڕانکاریی main/catalog/production نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
