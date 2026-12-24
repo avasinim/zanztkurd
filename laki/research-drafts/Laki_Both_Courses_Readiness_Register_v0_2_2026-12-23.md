@@ -2124,3 +2124,14 @@
 هەردوو کۆرس هێشتا بۆ publication/activation ئامادە نین. Templateی publication manifest بە دۆخی draft هەیە؛ لە کاتێکدا `lessonCount` بۆ هەردوو کۆرس null ـە و `lessons` بەتاڵە. هیچ entryی وانە بۆ `lessons/index.json` زیاد نەکراوە؛ `main`، catalog، production و live site untouched.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §215 — پشتڕاستکردنەوەی CI بۆ کۆمیتی ئەرشیفی 2026-12-24
+
+- Workflow: `Validate Laki draft publication manifest`.
+- Run ID: `51566004520`؛ کۆمیت: `6c07ac7247f02f961a4d111d84fa94d0289304d4`.
+- دۆخ: `completed`؛ ئەنجام: `success`.
+- ئەم سەرکەوتنە تەنیا تاقیکردنەوەی publication-manifest validator ـە؛ بە مانای پەسەندی زمانەوانی، تەواوبوونی وانەکان یان مۆڵەتی publication نییە.
+- هەردوو کۆرس هەروا `HOLD` ـن؛ `main`، catalog، production و live site untouched.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
