@@ -56,3 +56,13 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - پەڕگەی فێرخواز: `laki/learner-drafts/Course2_Lesson11_Harsini_Classifiers_and_Measure_Words_Learner_Draft_2026-12-21.md`
 - SHAی blobی ڕەشنووسی پشتڕاستکراو: `24c11acc0a4fca36bd56fcb5ee58642c9df73e2b`
 - دۆخ: SHA لە لقەکەوە دووبارە خوێندرایەوە و لە تۆماری پشکنینی سەرچاوەدا تۆمار کرا؛ ئەمە بەڵگەی پشکنینی وێنە، دەنگ یان پەسەندی قسەکەر نییە.
+
+
+## QAی پێکهاتە، وەشان و ڕێنووس — 2026-12-24
+
+- SHAی learner draftی وەشانی ئێستا: `2103ac42b79369723917358d49aef5c18cf9eda0`.
+- پرسیاری پێنجەم لەسەر qāšoq وەک وشەی پێوانە زیاد کرا؛ کلیلی وەڵام بۆ ٥ پرسیار نوێ کرایەوە و footer ڕێکخرایەوە.
+- پێنج پرسیاری تاقیکردنەوە و کلیلی وەڵام پشکنران؛ footer و نیشانەی Unicode بەراورد کران.
+- پشکنینی نوێی وێنە، WAV، قسەکەری هارسین و Sorani proofreading ئەنجام نەدرا؛ publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
