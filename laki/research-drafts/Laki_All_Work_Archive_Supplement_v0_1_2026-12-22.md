@@ -1898,3 +1898,9 @@ Rechecked the official searchable PDF text of Belelli (2021), §2.1, pp.39–41,
 Rechecked the learner draft structure and SHA `261a30e4772ab47e2c5a92027b5ed8bdbbc7ad0f`. The Avasin footer occurs once; triple-`ی` and U+FFFD counts are zero. Superseded `kilik` IPA forms `[kʰəˈlək]` and `[klək]` are absent; current `[kʰɘˈlɘk]` and `[klɘk]` forms occur twice. Both `gwi.rān.xwan` and `qwi.rān.xwan` are retained as unresolved variants pending printed-page inspection. This is structural QA, not new linguistic verification. WAV listening, Harsin speaker validation and Sorani proofreading remain open; Lesson04 remains HOLD. No main, catalog, production or live-site changes.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 257 — Course1 Lesson05 current SHA and structural QA (2026-12-24)
+
+Re-fetched the Course1 Lesson05 learner draft from the active work branch. Current blob SHA: `df48dc48c85343ab9865f810155bba74e79e7bf6`, superseding the older SHA recorded in earlier notes for current branch lineage. Structural scan: Avasin footer once; triple-`ی` count zero; U+FFFD count zero. No new linguistic or source claim was made and no audio was heard. Printed page 68, WAV locators [1:120], [6:168], [2:24], [2:76], Harsin speaker validation and Sorani proofreading remain open. Lesson05 remains HOLD; no catalog, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
