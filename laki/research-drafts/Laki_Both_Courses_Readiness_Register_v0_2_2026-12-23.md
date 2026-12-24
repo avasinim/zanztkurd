@@ -1096,3 +1096,11 @@
 - auditەکانی L34 و L36 زنجیرە سێ‌-ییەکانیان چاک کران بۆ دوو «یی». پشکنینی Unicode لە learner draft و auditەکانی ٣٣–٣٦: triple-y=0 و U+FFFD=0؛ footerی ئاڤاسین هەیە.
 - Cross-auditی 31–34 نوێ کرایەوە: `e9eb42d535f24f27a2fe3e6596f0299e35d1e5d2`; Cross-auditی 35–38 نوێ کرایەوە: `6c3cca86db79bec438576ed43eac0fec08070687`.
 - گەیتە ماوەکان: وێنەی pp.68، 135–144 و p.196؛ WAV و بەراوردی دەنگ/دەق؛ پەسەندی قسەکەری هارسین؛ proofreadی سۆرانی و QAی تەکنیکی. دۆخ `HOLD`; هیچ بڵاوکردنەوەیەک لە `main` یان production نەکرا.
+
+## ١١٠. QAی دوو-یی و نوێکردنەوەی SHA بۆ وانەکانی ٣٣–٣٦ — 2026-12-23
+
+- لە پشکنینی دووبارەدا زنجیرە سێ‌-ییەکانی دەقی سۆرانی لە learner draftەکانی ٣٣، ٣٤، ٣٥ و source auditەکانی ٣٣ و ٣٥ دۆزرایەوە؛ هەموویان بەپێی ڕێنمایی ئاڤاسین بۆ دوو «یی» چاک کران.
+- SHAی ئێستا: L33 learner `08806e84d88c8983466eca96696a37b77129fc5a`, audit `b8f7930f28c1fcb780264aeeee803dbc4d3946a7`; L34 learner `2beab83cb64251872cb29b8120b47a820dfa91bc`, audit `65547abab92d4366aed70182f83d1053e912b137`; L35 learner `f76a8662f95985173764cc6bd60e59a33ade8618`, audit `145c1301229b2a81b7e8ca47ce27be4b64e65668`; L36 learner `975ccd2e9887d43b08aa8ad5df307767c57a9b49`, audit `771b64a53837e9719e4f5583146b0960cd4057a5`.
+- دو cross-audit نوێکرانەوە بۆ SHAی کۆتایی: 31–34 commit `de5052660e7089263756e5ab8132d18ca7528831`; 35–38 commit `3bd25b2a8a4cd48968d204f29651e4e91f7a1238`.
+- QAی دووبارە: هەموو learner draft و auditەکانی ٣٣–٣٦ triple-y=0 و U+FFFD=0یان هەیە؛ footerی ئاڤاسین پارێزراوە.
+- گەیتە ماوەکان: چاپ، WAV، قسەکەری هارسین، proofreadی سۆرانی و QAی تەکنیکی هێشتا کراوەن. دۆخ `HOLD`; activation/deployment نەکرا.
