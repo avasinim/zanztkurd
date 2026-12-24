@@ -4,7 +4,7 @@
 **لق:** `work/laki-course-completion-2026-12-21`  
 **وانە:** `laki/learner-drafts/Course2_Lesson25_Harsini_Passive_Constructions_Learner_Draft_2026-12-21.md`  
 **SHAی پێش چاکسازی:** `073027b6676dbf2728f9493c14dee54040112712`  
-**SHAی دەقی وانەی پشکنراوی ئێستا:** `ad0cd5849e3a0f3aae02bf38b1862052aab4d5dd`
+**SHAی دەقی وانەی پشکنراوی ئێستا:** `0e9c7a6e09068619939f1b74e7cabc721de190f4`
 
 ## ١. سەرچاوە و مەودا
 Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*:
@@ -87,3 +87,11 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - Learner draftی هاوتاکراو: `0e9c7a6e09068619939f1b74e7cabc721de190f4`.
 - چاکسازی تەنیا نیشانەی Markdownی بێ‌جوت/فۆتری دووبارە بوو؛ هیچ نموونە، gloss، segmentation یان یاسای زمانەوانی نەگۆڕدرا.
 - QAی فۆرمات تەنیا؛ دۆخی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
+
+
+## هاوتاکردنی lineageی learner — 2026-12-24
+
+- SHAی ڕاستەوخۆی learner draftی وەشانی ئێستا: `0e9c7a6e09068619939f1b74e7cabc721de190f4`.
+- ئەم نوێکردنەوەیە تۆماری وەشانە؛ پشکنینی نوێی وێنە/WAV یان پەسەندی قسەکەر نییە. کارە ماوەکانی سەرچاوە و Sorani proofreading هەر بەردەوامن؛ publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
