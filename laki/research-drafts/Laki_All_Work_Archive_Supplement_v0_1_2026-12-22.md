@@ -663,3 +663,10 @@
 - cross-reference بۆ هەر چوار ڕەشنووس زیاد کرا؛ SHAی fetch-backی وانەکان لە تۆماری ئامادەیی §١١٣ هەیە.
 - cross-audit: `Course2_Lessons02_12_39_40_Nominal_Indefiniteness_Cross_Audit_v0_1_2026-12-23.md`؛ commit `82d2d01cfe2f91562941c58b02c6e4484591f071`.
 - گەیتە چاپ/WAV/قسەکەر/proofread/QA ماون؛ دۆخ `HOLD`. هیچ بڵاوکردنەوەیەک نەکرا.
+
+
+## پاشکۆی ١١٦ — پشکنینی بەراوردی وانەکانی ٣، ٥، ٣٢، ٣٣ و ٣٤ — 2026-12-23
+
+- Cross-reference لە پێنج ڕەشنووسی وانەکاندا زیاد کرا؛ جیاوازیی DRCT/PART/POST/IND و /n/ی پێش جێناوی بەستراو پارێزرا.
+- پەڕگەی پشکنینی بەراوردی: `Course2_Lessons03_05_32_33_34_Adpositions_Clitics_Cross_Audit_v0_1_2026-12-23.md`؛ commit `b16bf588e1eeb25ee18f3d8ce13c057e8f32baf5`.
+- گەیتە چاپ/WAV/قسەکەر/proofread/QA ماون؛ دۆخ `HOLD`. هیچ بڵاوکردنەوەیەک نەکرا.
