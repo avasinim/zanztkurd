@@ -917,3 +917,12 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - Cross-audit commit: 89a34a9aeea44f9965525b68d4aa0f159c5e88e7؛ readiness update commit: d4dee07231c490cb5180dde2f85fa5b060dd3acc.
 - ماتریسی ٣٢↔٤٠، بەڵگەی سیلابسی ڕەسەن و بڕیاری خاوەن پڕۆژە ماون. نە زیادکردنی Lesson41 و نە سڕینەوەی ٨ ڕەشنووس ڕێگەپێدراو نییە تا ئەو پشکنینە تەواو بێت.
 - هیچ گۆڕانکاریی learner draft، main، catalog، manifest یان production نەکرا؛ Course2 HOLD.
+
+## پاشکۆی ١٥٤ — چاکسازیی ژمارەی کۆرسی دووەم: ٢٤ theme و continuity indexی ٣٥–٧٧ — 2026-12-23
+
+- Closeout Snapshotی 2026-11-28، لاپەڕەی ٢، Course 2 outline بە ٢٤ theme دەناسێنێت؛ بە ڕوونی دەڵێت proposed outline ـە، نەک ٢٤ وانەی پەسەندکراو.
+- زنجیرەی ژمارەی ٣٥–٧٧ لە هەمان لاپەڕە continuity index ـە؛ وانەکانی ٢٦–٣٤ و ماددەی پێشوو هێشتا پێویستیان بە گەڕاندنەوەی تۆماری مێژوویی هەیە.
+- بۆ ٣٢ وانەی فەرمیی Course 2 هیچ بەڵگەیەک لەم snapshot ـەدا نییە؛ ژمارەی ٣٢ی تۆماری پێشوو هەڵوەشێندرایەوە و وەک پشتڕاست‌نەکراو نیشان کرا.
+- پرسیاری دروست بۆ ماتریسی داهاتوو: ٢٤ theme ↔ ٤٠ ڕەشنووسی ئێستا ↔ continuity indexی ٣٥–٧٧. هیچ ڕەشنووسێک بە هۆی ژمارەی ٣٢ ناسڕدرێتەوە و هیچ وانەی ٤١+ زیاد ناکرێت.
+- Audit correction commit: 470c5817bbe0d6134a742e53e1c4efc20c115728؛ readiness update commit: 619d9089cab20c1bb83c753e2e021b9f4e38ad65.
+- Course2 HOLD؛ main، catalog، manifest و production دەستکاری نەکراون.
