@@ -2090,3 +2090,10 @@ Learner draft `laki/learner-drafts/Course2_Lesson21_Harsini_Existential_Forms_Le
 Learner draft `laki/learner-drafts/Course2_Lesson22_Harsini_Possessive_Verb_Dastin_Dir_Learner_Draft_2026-12-21.md`, SHA `899136b721bb376d07c81d82e286abaa64a3c1e3`. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; three half-spaces; five quiz items and key; four analytical questions and guidance; source section present; Markdown bold balanced. Five table separators inspected; no malformed table start. No learner edit required. `dir-` present stem and `dāšt-` past stem retained; 2SG/3SG `dirī(t)` homophony preserved; `ner-` and reconstructed `*yir-` distinguished. Possessive `dir-` distinguished from progressive auxiliary `dir-`. Harsin corpus examples (383)–(384) kept separate from Fattah-mediated examples (385)–(386). Printed pp.78–79, 149, 163–164, 169, 179, 189–190; WAV/transcript alignment; Harsin speaker validation and Sorani proofreading pending. Lesson22 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 287 — Course2 Lesson23 present indicative/subjunctive/imperative QA (2026-12-24)
+
+Learner draft `laki/learner-drafts/Course2_Lesson23_Harsini_Present_Indicative_Subjunctive_Imperative_Learner_Draft_2026-12-21.md`, SHA `1ac380edec6afe9fb2b4e69b3be62cd348f0b264`. Removed a standalone `****` Markdown artefact; no linguistic content changed. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; five quiz items and key; four analytical questions and guidance; source section present; Markdown bold balanced; five tables structurally checked. Prior PDF text audit covered ma-/bi-/na- paradigms, irregular dāštin, maču, imperative/prohibitive, examples (329)–(341). Example (341) is Harsin corpus; (340) is mediated from Fattah (2000:286); EU? uncertainty retained. Printed pp.157–169 and Tables 12–13, WAV/transcript alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson23 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
