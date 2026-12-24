@@ -1709,3 +1709,10 @@ A fresh reading of the searchable book PDF confirmed Belelli (2021), §3.8, prin
 
  
 A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an attested example omitted from the learner draft: PST (h)eywāy-, PRS eywā-, attested meywāy [6:87], ‘to escape, run away’ (IND PRS 3SG). The source-backed example was added to the learner draft and its source audit; current learner SHA: 4bab66e89eda8bcc17da384097608ad068149d69. This adds evidence for the /y/-final PST pattern without inventing a form. PDF text was checked; print-page image, WAV, Harsin speaker validation and Sorani proofreading remain open. Lesson 24 remains HOLD. No catalog, manifest, main branch, production data, or live site changed.
+
+
+## Appendix 231 — Official Harsin corpus access-route verification (2026-12-24)
+
+The official University of Bamberg publication record for Belelli (2021) was checked and its link to the Multi-CAST Harsin resource page was confirmed: https://multicast.aspra.uni-bamberg.de/resources/kurdish/#laki. The official research-data record (DOI 10.48564/unibafd-53x0k-zxv69) confirms seven Harsin texts with WAV recordings and PDF transcriptions, recorded in Harsin from 2014-01-10 to 2014-02-27. The Multi-CAST host could not be opened by the retrieval service in this step; no PDF/WAV bytes were downloaded, no transcript was inspected, and no audio was heard. Library search did not surface the corpus files, and the current project branch contains no corpus PDF/WAV assets. Thus the official route and existence of the corpus are verified, but retrieval and locator-level transcript/audio review remain open. Lessons 11, 24 and 30 retain their relevant HOLD gates. Detailed record: Harsin_Corpus_Official_Access_Route_Verification_2026-12-24.md; SHA efbe92e8e2a36682a6f31cb2b93110bee26776a4. No learner draft, numbering, catalog, manifest, main, production data, or live site changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
