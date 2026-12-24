@@ -2970,3 +2970,15 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §303 — وانەی ٣٩: نیشانەی ناسراویی -a/-ka و کلیتیکی =a — 2026-12-24
+
+- Learner draft: `laki/learner-drafts/Course2_Lesson39_Harsini_Definite_Suffix_vs_Clitic_A_Learner_Draft_2026-12-22.md`; SHA `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280`. ناوەڕۆکی فێرخواز نەگۆڕدرا.
+- QAی ستاتیکی: 12,107 پیت؛ footer 1؛ triple-ya 0؛ U+FFFD 0؛ bidi 0؛ U+200C 9؛ 5 quiz/key؛ 4 analytical/key؛ sources present؛ 58 جووت bold؛ هیچ boldی بێ‌ناوەڕۆک نییە.
+- DEF `-a/-ka` لە کلیتیکی `=a` بە ستڕێس، شوێن و گڵۆسی سەرچاوە جیا کراوەتەوە. لە (32) دوو `=a` بە `IND` و `DRCT`؛ لە (37) `=a` بە `COP.PRS.3SG`؛ لە (38) `=a` بە `DRCT` پارێزراون.
+- (39)–(40) نادیارن و بێ بڕیاری کۆتایی ماونەتەوە؛ (41)–(42) بە `VOC` جیا لە `DEF` هاتوون. سەرچاوەی دەقی PDFی pp.74–77 پێشتر خوێندراوەتەوە؛ پشکنینی وێنە، WAVی هەشت locator، پەسەندی قسەکەری هارسین و Sorani/teaching proofreading ماونەتەوە.
+- ژمارەی ٣٩ ناوی ڕەشنووسی ئێستایە، نەک پشتڕاستکردنەوەی ژمارەی فەرمیی کۆرس. Lesson39 `HOLD`؛ publication/activation نەکراوە.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
