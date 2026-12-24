@@ -2958,3 +2958,15 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ publication/activation نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §302 — وانەی ٣٨: کردارە ئاڵۆزەکان و کردارە سووکەکان — 2026-12-24
+
+- Learner draft: `laki/learner-drafts/Course2_Lesson38_Harsini_Complex_Verbs_Light_Verb_Lexical_Alternation_Learner_Draft_2026-12-22.md`; SHA `5c3623e22ac91081a76ccc73ae3223511b69512f`. ناوەڕۆکی فێرخواز لەم هەنگاوەدا نەگۆڕدرا.
+- QAی ستاتیکی: 9,871 پیت؛ footer 1؛ triple-ya 0؛ U+FFFD 0؛ bidi 0؛ U+200C 10؛ 5 quiz/key؛ 4 analytical/key؛ sources present؛ 18 جووت bold؛ هیچ boldی بێ‌ناوەڕۆک نییە.
+- خشتەی `tamām`، `gwim` و `řad` بە لیستی وشەیی سەرچاوە سنووردارە؛ `—` واتای نەهاتنی هاوبەشە لەو بەشەی سەرچاوەدا، نەک ناشیاوی. `kird-/ka-` و `bī-/bu-` نابێت بە یاسایەکی بێ‌مەرج بگشتێندرێن.
+- نموونەی (331) بە `ařā=t` و segmentationی `for=BP.2SG` پارێزراوە؛ کلیتیکی `=t` بە پێشگرەکەوە بەستراوە، نەک بە کردارە ئاڵۆزەکە.
+- audit پشکنینی وێنەی pp.152–153 و 165–166 تۆمار دەکات؛ WAVی [2:70] گوێی لێنەگیراوە، پەسەندی قسەکەری هارسین و Sorani/teaching proofreading ماونەتەوە. Lesson38 `HOLD`؛ publication/activation نەکراوە.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
