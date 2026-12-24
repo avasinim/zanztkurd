@@ -36,3 +36,23 @@ The current numbered Course1_Lesson01_Sound_Letter_Phoneme file treats sound/let
 Course1: HOLD. This matrix is an archival research aid, not publication approval. Course2 remains HOLD independently. No learner draft, catalog, manifest, main branch, production data or live website was changed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+
+## 2026-12-24 source-document recovery addendum
+
+### Primary records directly read
+
+1. **Avasin_Laki_Research_Log_v0.3.docx** (3 pages; Library file id `libfile_3f578de28d7c8191af7ea2f4709dd778`). The record confirms the bibliographic identity and scope of Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (DOI 10.20378/irb-51703), and the broad book structure: Part I p.1, Part II p.39, Morphosyntax p.71, Word formation p.213, Part III p.227, glossed text p.343, Part IV p.375, References p.505. These are section start points only; the log explicitly warns against inventing subsection titles or detail before reading the PDF.
+2. The same log documents the Harsin corpus metadata: seven texts, recorded 2014-01-10 to 2014-02-27; PDF `laki-harsin_all-texts.pdf` and audio ZIP `laki-harsin_audio-files.zip`. The original log states that download and reading of the PDF/ZIP had not succeeded; no corpus token or audio verification is claimed here.
+3. **Historical Lesson 1 plan** is explicitly titled «زمان، شێوەزار و شێوازی توێژینەوە». Its four parts are: distinguish language/variety/data region and general linguistic concepts; introduce Harsini/Harsin with Belelli (2021), especially Part I; compare Harsin and Kuhdasht using separate regional sources; introduce data recording, corpus, transcription and sound files. Exercise requires recording region, page/file locator and data type. This is a plan, not a recovered full learner lesson.
+4. **Avasin_Laki_Phonology_Addendum_v0.2.docx** (2 pages; Library file id `libfile_59409df31e3c8191b5d4724ad5c050bf`) records three non-equivalent vowel reports: Belelli (2021), Harsin: 9 vowel phonemes; Geravand et al. (2021), Kuhdasht: 9 simple vowels plus 6 diphthongs; Ahmadi et al. (2025), Oxford Handbook: 8 vowels. The addendum says the full Oxford section must be read to identify its variety and counting method. Do not combine these into a universal Laki inventory. IPA tables require source-text and audio confirmation; each example needs variety, source, page/file locator and transcription method.
+5. **Avasin_Laki_Research_Archive_v1.3.docx** (7 pages; Library file id `libfile_52b8979b20d081919dab78c735a8c2ec`) is an archival progress/topic summary, not the complete text of appendices 77–160. Its grouped records identify broad subject clusters only: appendices 77–84 phonology; 85–101 nominal morphology; 102–128 verbal system; 129–132 word formation; 133–155 phonology/verb/mood/tense; 156–160 modality, states, coordination/subordination and synthesis. It does not provide an approved one-to-one Course1 lesson-number mapping for Lessons 2–25.
+
+### Evidence boundary and next recovery
+
+- Exact historical titles and complete texts for Lessons 2–25 remain unrecovered. The broad archive clusters cannot be relabelled as numbered lessons.
+- The Research Log and Phonology Addendum reinforce the Harsin/Kuhdasht/Oxford separation and the need for direct source-page and audio checks.
+- Next source recovery should retrieve the actual archived appendices/source pages and the full Belelli PDF; for the Harsin corpus, obtain and inspect the transcript PDF and WAV files before using examples or IPA claims.
+- No learner draft, numbering, course architecture, catalog, manifest, main branch, production data or live website was changed. Course1 remains HOLD.
+
