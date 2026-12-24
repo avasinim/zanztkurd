@@ -58,3 +58,15 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. بەڵگە لاوەکییەکان تەنیا بە ناوبژیوانیی Belelli (2021) ئاماژەیان پێدراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ٧. پشکنینی نوێی وەشان و پرسیارە شیکارییەکان بۆ وانەکانی ٣٥–٣٦ — 2026-12-23
+
+| وانە | SHAی ئێستای learner draft | SHAی source auditی ئێستا |
+|---|---|---|
+| ٣٥ | `f8f632eb106e8ea348521b4af7fd6d89d45a728a` | `0987ca8b819ad75670ee92411cf01081f1090e8e` |
+| ٣٦ | `975ccd2e9887d43b08aa8ad5df307767c57a9b49` | `771b64a53837e9719e4f5583146b0960cd4057a5` |
+
+- بۆ هەر وانە ٤ پرسیاری شیکاری و وەڵامی ڕێنمایی زیاد کرا؛ لەگەڵ ٥ ڕاهێنان و ٥ تاقیکردنەوەی پێشوو.
+- کۆی وانەکانی ٣٥–٣٦: ٨ پرسیاری شیکاری، ١٠ ڕاهێنان و ١٠ تاقیکردنەوە.
+- پشکنینی Unicode: learner draft و source auditەکانی هەردوو وانە triple-y=0 و U+FFFD=0یان هەیە؛ footerی ئاڤاسین پارێزراوە.
+- گەیتە ماوەکان: وێنەی pp.136–144 و p.196؛ WAVی locatorەکان؛ قسەکەری هارسین و proofreadی سۆرانی. دۆخ `HOLD`.
