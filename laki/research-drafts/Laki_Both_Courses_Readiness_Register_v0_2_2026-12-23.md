@@ -2566,3 +2566,10 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Numbered lesson sections run continuously from 1 to 15. Analytical exercises Q4–Q7 and additional test Q1–Q7 are present.
 - The draft retains searchable Bamberg digital forms `bowá`, `yáʕnī`, `döwím`, `maxār-àl-ī-tír`; print-copy readings `bowú`, `yáʃní`, `dōwīm`, `maxār-àl-ì-tír`, `žīn-ī` remain documented as unresolved edition/transcription discrepancies and were not silently substituted.
 - No learner content edit was made. WAV checks `[5:21]`, `[6:147]`, Harsin speaker validation and Sorani proofreading remain pending. Lesson08 stays HOLD; no catalog/main/production/live-site change.
+
+## §261 — Course1 Lesson09 source-gloss consistency and structural QA — 2026-12-24
+
+- Re-fetched learner draft and found two residual `BP.1SG` glosses despite the earlier p.169 source-image audit recording the source form as `BP1SG`.
+- Both occurrences were corrected to `BP1SG`; no morphological interpretation was changed. New learner blob SHA `4c4331eff20bb5152a57b16edfe2f549bbb09209`; fetch-back verified.
+- Post-fix structural scan: footer once; triple-`ی` zero; U+FFFD zero; bidi controls zero; seven half-spaces retained; `na-kwīš-a=m!` five occurrences; short `na-kwiš-a=m!` zero; `BP1SG` two; `BP.1SG` zero.
+- Printed pp.67–68 and pp.168–169 had previously been inspected. WAV checks `[2:15]`, `[2:16]`, `[laki_conv_1, 31:24–31:25]`, Harsin speaker validation and Sorani proofreading remain pending. Lesson09 remains HOLD. No main/catalog/production/live-site change.
