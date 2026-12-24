@@ -1438,3 +1438,11 @@
 - بڕیاری نوێ: ماتریسی داهاتوو دەبێت ٢٤ theme ↔ ٤٠ ڕەشنووس ↔ continuity indexی ٣٥–٧٧ بەراورد بکات. هیچ ژمارەدانان، سڕینەوە یان زیادکردنی وانە بەخۆکار ناکرێت.
 - چاکسازیی audit: Course2_Lessons41Plus_Absence_and_32_vs_40_Curriculum_Boundary_Audit_v0_1_2026-12-23.md؛ commit 470c5817bbe0d6134a742e53e1c4efc20c115728.
 - Course2 هێشتا HOLD؛ هیچ گۆڕانکاریی main/production نەکرا.
+
+## ١٥٥. پێشینەبەندیی کەلێنی ٢٤ theme و مۆدیولە پێشنیارەکان — 2026-12-23
+
+- پشکنینی ٢٤-theme map و crosswalkی ٤٠ ڕەشنووس لەگەڵ چوار مۆدیولی پێشنیارکراو ئەنجام درا: بنەماکانی مۆرفۆلۆژی، دووبارەبوونەوە/لێکدان، clause types/subordination، و میتۆدی بەراوردی شێوەزار.
+- بنەماکانی مۆرفۆلۆژی بە theme 1 پەیوەندیدارە؛ reduplication/compounding بە theme 21؛ clause candidate بە theme 23 و تا ڕادەیەک theme 10؛ dialect-method بە theme 24. هیچکام ژمارەی فەرمی وەرناگرن.
+- کەلێنە پێشینەدارەکان: مۆرفۆلۆژیی سەرەتایی، سیستەمی plural/nominal relations، word orderی هەرسینی بە systematic corpus coding، clause types، و paradigmی تەواوی verbal agreement/tense/aspect/mood.
+- Cross-audit: Course2_24_Themes_Coverage_Gap_Prioritization_and_Supplementary_Candidates_Audit_v0_1_2026-12-23.md؛ commit 57753b85cfc0234d2ec43ccf9cff233e0550746e.
+- بڕیار: مۆدیولە پێشنیارەکان وەک candidatesی بێ‌ژمارە بمێننەوە؛ هیچ merge، renumber، deletion یان publication نەکرێت تا سیلابس، PDF/audio، قسەکەر و پێداچوونەوەی زمان تەواو بێت. Course2 HOLD.
