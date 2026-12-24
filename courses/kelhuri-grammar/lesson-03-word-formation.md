@@ -19,9 +19,9 @@
 ئەم وانەیە لەسەر دروستبوونی ناو و پۆلگۆڕینە؛ دروستکردنی کردار لە ڕەگی کردار لە وانەی ١٠دا بە وردیتر دەخوێندرێت.
 
 ## سەرچاوەکان
-- نیعمەت عەلی سایە، «ڕێزمانی کوردی زاری کەڵهوڕی»، پەڕە چاپکراوەکانی ٩٧–١٠٦. پەڕەی ١٠٧ تەنها وەک خاڵی سنووری بابەتی چاوگ ئاماژەی پێ کراوە.
-- Karami, Tafakkori Rezai & Gheitury (٢٠٢٠), “A Study of Conversion in Kalhori Kurdish”, pp.135–154.
-- Sajjadifa & Kasani (٢٠٢٣), “Analysing Word-Formation Processes of Complex Words in Folk Poems and Songs in Kalhori Kurdish Language”, pp.263–296.
+- نیعمەت عەلی سایە، «ڕێزمانی کوردی زاری کەڵهوڕی».
+- Karami, Tafakkori Rezai & Gheitury (٢٠٢٠), “A Study of Conversion in Kalhori Kurdish”.
+- Sajjadifa & Kasani (٢٠٢٣), “Analysing Word-Formation Processes of Complex Words in Folk Poems and Songs in Kalhori Kurdish Language”.
 
 **دۆخ:** پێش‌نووسی بەڵگەدار؛ پەڕەکان و جۆرەکانی پێکهاتە پشتڕاست کراونەتەوە، بەڵام نموونەکانی خشتەکان هێشتا دەبێت وشەبەوشە لەگەڵ چاپی کتێب بپشکنرێن و بگوازرێنەوە.
 
