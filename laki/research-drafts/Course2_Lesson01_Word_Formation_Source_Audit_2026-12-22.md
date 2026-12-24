@@ -108,3 +108,13 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 ## سەرچاوە
 
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. Chapter 4, §§4.1–4.3.2, pp.213–226. DOI: 10.20378/irb-51703.
+
+
+## QAی پێکهاتەی ڕاهێنان و تاقیکردنەوە — 2026-12-24
+
+- SHAی learner draftی وەشانی نوێ: `07e5ae37d301b2ceddfc608abb7a38f5fec34721`.
+- تاقیکردنەوە بۆ ٥ پرسیار یەکسان کرا؛ پرسیارە زیادکراوەکان لە سنووری بەڵگەی سەرچاوەدان: ئەرکی ڕەچەڵەکیی -ī و نادیاریی -e- لە düredür.
+- ڕاهێنان بۆ ٥ دانە تەواو کرا؛ کلیلی وەڵام لەگەڵ پرسیارە زیادکراوەکان هاوتا کرا.
+- ئەمە QAی پێکهاتە و هاوتاییی پرسیار/وەڵامە؛ پشکنینی نوێی وێنەی چاپ، WAV، قسەکەری هارسین و Sorani proofreading ئەنجام نەدرا. publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
