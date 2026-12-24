@@ -2770,3 +2770,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.169–172/Table14, WAV, Harsin speaker validation and Sorani proofreading remain pending. Lesson19 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §284 — QAی پێکهاتەی وانەی ٢٠ی کۆرسی دووەم — 2026-12-24
+
+- Learner SHA: `c4f71762ca4a6f9aad2b3d9fd54d4e5f24d4955a`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ half-spaces 0؛ five quiz items and answer key; four analytical questions and guidance; sources present.
+- Unmatched Markdown `**` after the footer removed; no linguistic content changed. Three Markdown tables were inspected in the source text; separators are correctly placed.
+- Perfect/Pluperfect morphology distinguished; /ī/ in 3SG retained as `NA`; conditioned /s/ in `=as` retained. Fattah-mediated example (351) kept separate from direct Harsin corpus example (352); `xwird=ü` before `mird=ü` preserved. Contextual meaning in (353) does not override the source's Pluperfect morphological analysis.
+- Printed pp.173–176 and examples (349), (351)–(353), WAV, Harsin speaker validation and Sorani proofreading remain pending. Lesson20 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
