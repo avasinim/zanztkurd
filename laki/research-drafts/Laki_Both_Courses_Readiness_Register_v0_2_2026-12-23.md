@@ -2667,3 +2667,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Source-sensitive distinctions retained: `-tirik` is not taught as a free universal alternant of `-tir`; `čü` remains tentative; `be(h)tarīn řī` is the sole direct corpus superlative token in the cited material, while `nizīktirīn` and `dürtirīn` are explanatory forms. Long example (84) remains excluded pending full text/audio verification.
 - Audit append commit `43cc8543e393d528be2672a22cf778d710659872`, audit blob `91c409ee629bd9b860219cc487b2c7d3b6af19e5`. No learner edit made.
 - Printed pp.89–93, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson09 remains HOLD. No main/catalog/manifest/production/live-site change.
+
+## §274 — Course2 Lesson10 numerals static QA — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson10_Harsini_Cardinal_Ordinal_Numerals_Learner_Draft_2026-12-21.md`, SHA `109a7168104187fd975b503cddad664701181dd6`.
+- Static QA: one Avasin footer; zero triple-ی; zero U+FFFD; zero bidi controls; three half-spaces; five true/false quiz items, answer section and sources present; cross-course link section present.
+- Source-critical caveats retained: corpus tokens distinguished from elicitation/DoBeS list forms; approximate number readings distinguished from exact sums; `duān` partitive interpretation remains uncertain; `-im/-om + -īn` remains a comparative note attributed to Fattah, not the Harsin core paradigm.
+- Audit append commit `a5a2bbb897cef42141a92aa473bc1c9b22c44b07`, audit blob `11fbeb655147b7cfa079edef34c62f481ed64f62`. No learner edit made.
+- Printed pp.121–124, WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson10 remains HOLD. No main/catalog/manifest/production/live-site change.
