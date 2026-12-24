@@ -159,7 +159,7 @@ Belelli ڕوون دەکاتەوە کە بزوێنەکانی هەرسین لە ڕ
 - ٣. سەرچاوە ئەم زنجیرانە بە گشتی وەک پێکهاتەی VC/CV یان کۆمەڵەی دەنگی شیکردووەتەوە، نەک وەک فۆنیمی سەربەخۆی دووگۆیی؛ بۆیە نابێت لە inventory ـدا وەک فۆنیمی نوێ زیاد بکرێن.
 - ٤. درێژیی فۆنێتیکی لە دەنگی ڕاستەقینەدا دەتوانێت بە پێی کۆنتێکست و جەخت بگۆڕێت؛ بەڵام سەرچاوە جیاوازیی درێژی بە ئاستی کۆنتراستی فۆنیمیی یەکسان و سادە نادەستنیشانێت. ئەمە بە تەنیا بڕیارێکی ڕێنووسی دروست ناکات.
 
-### ٩. سەرچاوەکان
+### ١٠. سەرچاوەکان
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press, §2.2, pp. 54–58, especially Table 5 and §2.2.1. DOI: 10.20378/irb-51703.
 2. Geravand et al. 2021. “Phonological System of Laki Dialect in Kouhdasht: A Survey.” *Journal of Iranian Dialects & Linguistics* 5(2): 295–314.
 3. Ahmadi et al. “Laki Speech Development.” *The Oxford Handbook of Speech Development in Languages of the World*, pp. 890–898. شێوەزار و بنەمای ژماردنی بزوێنەکان پێویستی بە پشکنینی دەقی تەواو هەیە.
