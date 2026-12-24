@@ -1952,3 +1952,10 @@ Course2 Lesson01 was re-fetched and compared with the existing Harsini word-form
 Re-fetched the Course2 Lesson02 Harsini nouns, noun phrase and ezafe learner draft (blob SHA `f48d939d3b42a19eba41aa600232e834fe10042f`). Static QA confirmed one footer, zero triple-`ی`, zero replacement characters, zero bidi controls, 17 half-spaces, five quiz questions with an answer key, and one cross-reference each to Lessons39 and 40. The learner draft keeps the definite stressed suffix `-á`, open-compound clitic `=a`, ezafe clitic `=i`, and plural `-al/-l` distinct. No new text-level contradiction requiring a learner edit was confirmed; learner draft remains unchanged. This does not certify printed-page image inspection pp.71–85, WAV review, Harsini speaker approval or Sorani proofreading. HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 266 — Course2 Lesson03 adpositions structural QA and circumposition evidence gap (2026-12-24)
+
+Re-fetched the Course2 Lesson03 Harsini adpositions learner draft (blob SHA `cea2f969c77f8569971bcc8c870bebc8144fe28b`). Static QA: one Avasin footer, zero triple-`ی`, zero replacement characters, zero bidi controls, five half-spaces, and five quiz questions with answer key. Three complete circumposition examples with locators [5:52], [1:116], and [2:14] are present in the five-column analysis table. The source audit's unresolved evidence gap remains: source examples (287)–(291) are referenced, but only three complete examples are in the learner draft; two further examples and (292)–(293) need recovery from the original §3.11.3 text. No guessed forms or glosses were added and the learner draft was not edited. Printed pp.131–142 image inspection, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson03 remains HOLD. No main, catalog, manifest, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
