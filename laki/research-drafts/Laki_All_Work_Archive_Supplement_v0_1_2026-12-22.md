@@ -2289,3 +2289,14 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - دۆخی هەردوو کۆرس `HOLD`؛ هیچ activation/deployment/main/catalog/manifest/production change نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix309 — ئەرشیفی ماتریسی بەڵگەی سەرچاوە بۆ Course1 — 2026-12-24
+
+- پەڕگەی نوێ: Course1_Historical_25_Lesson_Source_Evidence_Recovery_Matrix_v0_1_2026-12-24.md؛ پەڕگەیەکی توێژینەوەییە، نە سیلابسی پەسەندکراو.
+- بەڵگەی دۆزراوە: Research Log v0.3 پلانی Lesson1ی مێژوویی بە ناونیشانی «زمان، شێوەزار و شێوازی توێژینەوە» هەڵگرتووە؛ Closeout Snapshot 2026-11-28 تەنیا بابەتە گشتییەکانی 1–25 دەدات، نە ناونیشان و دەقی تاکەوانەکان.
+- Phonology Addendum v0.2 پێداگری دەکات لە جیاکردنەوەی Harsin، Kuhdasht و Oxford، پشتڕاستکردنەوەی IPA بە دەق و دەنگ، و دانانی شوێن/سەرچاوە/locator بۆ هەر نموونە.
+- جیاوازیی ژمارەی بزوێنەکان بە جیاوازیی سەرچاوە و ناوچە پارێزرا: 9 بزوێنی Harsini، 8 لە سەرچاوەیەکی تر، 9 بزوێنی سادە + 6 diphthong لە Kuhdasht. هیچ یەکگرتنێکی نادروست نەکرا.
+- دەقی ڕەسەنی وانەکانی 2–25، ڕیزبەندیی تاکەوانە، پەڕە و خشتەی تەواو و audio/transcript alignment هێشتا دەبێت بگەڕێندرێنەوە. Course1 و Course2 هەردووکیان HOLD ـن؛ بڵاوکردنەوە و activation نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
