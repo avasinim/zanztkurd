@@ -1831,3 +1831,10 @@ The source locator for optional final /n/ in `mi(n)` and `tö(n)` was corrected.
 Rechecked the searchable PDF text of Belelli (2021), §3.6 (printed pp.111–118) and §3.6.1 (pp.118–120), against the four-lesson cross-audit. Confirmed the source boundaries and the descriptions of kas(ī)/ahad(ī), yak(ī), har, hüč and hīčka. The source itself describes its transcription as provisional and acknowledges possible minor inconsistencies; therefore source forms, segmentation, gloss and analysis must remain separate, with no unsupported normalization. No learner-draft change was warranted. Updated cross-audit blob SHA: `877ab629e58101960553943d1b8f980a0da5a18f`. Print-image inspection, WAV listening, Harsin speaker review and Sorani proofreading remain open; publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 248 — Lesson 07 source transcription corrected after print-image inspection (2026-12-24)
+
+Inspected the printed images of Belelli (2021), pp.93–94 (PDF pages 114–115). Table 7 gives the 2SG form as `tō(n)`, and example (93) is `tōn=īž=a`; p.94 explicitly states that final /n/ on 1SG/2SG pronouns is optional and is more often retained before another morphological element. Corrected every `tö` to `tō` in the Course1 Lesson07 learner draft and its source audit (10 and 11 occurrences respectively). No segmentation or linguistic interpretation was changed. Learner SHA: `e10b6383c8dc563f4d2c626238489012877b8725`; source-audit SHA: `b000fd111ee0775b9e921659e37a774a907d80f2`; both fetch-back verified, no old `tö` spelling remains. Visual inspection of pp.93–94 is complete; pp.67–68, WAV listening, Harsin speaker review and Sorani proofreading remain open. Course1 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
