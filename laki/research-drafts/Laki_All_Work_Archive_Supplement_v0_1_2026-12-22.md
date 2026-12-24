@@ -1083,4 +1083,11 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - فۆرم و segmentationی نموونەکانی خشتە و (331) نەگۆڕدرا؛ footerی فێرخواز و audit لە دواهێڵدا یەکسان کرا.
 - WAVی [2:70]، پەسەندی قسەکەر و proofreadی سۆرانی ماون؛ publication HOLD.
 
+## پاشکۆی ١٧١ — پشکنینی وەشانی ئێستای وانەی ٣٩ — 2026-12-24
+
+- Learner draft SHA: `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280`; source audit blob: `e95fa3117ccfda7bc6362fb068b42a34e7cd092b`.
+- جیاوازیی نیشانەی ناسراویی `-a/-ka` و کلیتیکی `=a` بە پێی ستڕێس و گڵۆسی سەرچاوە پارێزراوە. `IND`، `DRCT` و `COP.PRS.3SG` لە نموونەکاندا تێکەڵ نەکراون.
+- (39)–(40) بە نادیاری ماون؛ (41)–(42) بە `VOC` شیکراونەتەوە. ٥ ڕاهێنان، ٥ تاقیکردنەوە و ٤ پرسیاری شیکاری هەن.
+- SHAی audit چاک کرا و fetch-back پشتڕاست کرا. پشکنینی وێنە، WAV، speaker validation و proofreadی سۆرانی ماون؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
