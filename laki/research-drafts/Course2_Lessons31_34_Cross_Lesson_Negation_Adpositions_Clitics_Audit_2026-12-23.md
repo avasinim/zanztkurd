@@ -76,3 +76,15 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - Course2_Lesson34_Circumpositions_Postposed_Clitics_Source_Audit_2026-12-22.md
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## ٦. پشکنینی نوێی وەشان و Unicode بۆ وانەکانی ٣١–٣٢ — 2026-12-23
+
+| وانە | SHAی ئێستای learner draft | SHAی source auditی ئێستا |
+|---|---|---|
+| ٣١ | `e080519300a073072043c8101347b6dd21d6dc56` | `a62916b858fc982a736fd8b1dc7eb5d0b22b2a9c` |
+| ٣٢ | `41e77553944be44b7a0951e31284a37681f37025` | `33e3a2af7b36e505bfd32302dd6593060d616b12` |
+
+- هەر وانەیەک ٤ پرسیاری شیکاری و ٥ پرسیاری تاقیکردنەوەی هەیە؛ کۆی وانەکانی ٣١–٣٢: ٨ پرسیاری شیکاری و ١٠ تاقیکردنەوە.
+- پشکنینی Unicodeی learner draftەکان: triple-y=0 و U+FFFD=0؛ footerی ئاڤاسین هەیە.
+- زنجیرە سێ‌-ییەکی دەقی سۆرانی لە source auditی وانەی ٣١ چاک کرا بۆ دوو «یی»؛ پاش چاکسازی triple-y=0 و U+FFFD=0 لە auditی ٣١ و ٣٢.
+- پشکنینی چاپ، WAV، قسەکەری هارسین و proofreadی سۆرانی هێشتا کراوەن؛ دۆخ `HOLD`.
