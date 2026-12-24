@@ -1175,3 +1175,11 @@
 - Cross-audit: `Course2_Lessons26_27_31_39_40_Pronouns_Particles_Nominal_Morphology_Cross_Audit_v0_1_2026-12-23.md`؛ commit `4d65bfcfe20eab444ebc53f8cc3b4f0d3c5da998`.
 - جیاوازیی wiž/yak، =īی REL لە -īی INDF و =īی جێناوی، نەناسراوە نەرێنییەکان، -a/-kaی DEF لە =aی کلیتیکی، و -e/-ī/-īk لە ye پارێزرا.
 - QAی سادە: زنجیرەی سێ «ی» سفر لە هەر پێنج ڕەشنووسەکەدا. گەیتە چاپ/WAV/قسەکەر/proofread/QAی فنی ماون؛ دۆخ `HOLD`، activation/deployment نەکرا.
+
+
+## ١١٩. پشکنینی بەراوردی وانەکانی ٤ و ٣٦ — 2026-12-23
+
+- Cross-reference لە هەردوو وانەکەدا زیاد کرا و fetch-back کرا: L4 `097720de5d84d0119958a0b019d1e06a8f7ad23c`؛ L36 `b9fd3c75b0bc84791db8a1824473833a10df3f4d`.
+- Cross-audit: `Course2_Lessons04_36_Conjunctions_Cross_Audit_v0_1_2026-12-23.md`؛ commit `1f7772ee3fb595f4ea3a05a31f5634bdcf0144e5`.
+- جیاوازیی =ö و =īš، yāی تاک و دووبارەکراو، و na … (=ö) na پارێزرا؛ نموونەی (412) بە locatorی ڕاستەقینەی §3.14.1 (p.196) هێڵدرایەوە، نەک §3.12.
+- QAی سادە: زنجیرەی سێ «ی» سفر لە هەردوو ڕەشنووسەکەدا. گەیتە چاپ/WAV/قسەکەر/proofread/QAی فنی ماون؛ دۆخ `HOLD`، activation/deployment نەکرا.
