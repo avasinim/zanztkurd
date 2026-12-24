@@ -2594,3 +2594,10 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Added the already-controlled analyses `fitöfāmīl` = `fit + =ö + fāmīl` and `qāčöqwil` = `qāč + =ö + qwil`; clarified `=ö` as a conjoining clitic and distinguished it from `-a-` and `=a`.
 - Learner blob SHA `0a2f60bef604502883cd36902426fbd752dfafb3`; fetch-back verified. No main/catalog/manifest/production/live-site change.
 - These are alignment corrections against existing project evidence, not fresh visual inspection of Belelli pp.213–226 or new WAV verification. Harsini speaker review, Sorani proofreading and independent pedagogical review remain pending. HOLD.
+
+## §265 — Course2 Lesson02 nominal morphology and ezafe structural QA — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson02_Harsini_Nouns_Noun_Phrase_Ezafe_Learner_Draft_2026-12-21.md`, blob SHA `f48d939d3b42a19eba41aa600232e834fe10042f`.
+- Static QA: one Avasin footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; 17 half-spaces; five quiz questions with answer key; cross-references to Lessons39 and 40 each present once.
+- Confirmed the draft distinguishes definite stressed `-á`, open-compound clitic `=a`, ezafe clitic `=i`, and plural `-al/-l`. No new text-level contradiction requiring a learner edit was confirmed, so learner draft unchanged.
+- This is structural QA, not fresh visual inspection of Belelli pp.71–85, audio verification, Harsini speaker approval or Sorani proofreading. HOLD. No main/catalog/manifest/production/live-site change.
