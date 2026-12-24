@@ -1633,3 +1633,14 @@ Auditی ورد و SHAی هەر پەڕگە: Course1_Learner_Language_Readiness_Fu
 Course1 و Course2 هەردوو HOLD؛ سیلابسی ڕەسەن، ژمارەدانان، دەقی فێرخواز بە لەکی، پەسەندی قسەکەر/مامۆستا، سەرچاوە/وێنە/دەنگ، proofreading و UI QA ماون. هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٢٢ — گەڕاندنەوە و هاوتاکردنی بەڵگەی سیلابسی مێژوویی — 2026-12-24
+
+دوو تۆماری پێشوو لە Library گەڕێنرانەوە: Avasin_Laki_Research_Archive_v1.3.docx و Avasin_Laki_Research_Log_v0.3.docx؛ Closeout Snapshotی 2026-11-28یش بەراورد کرا. Research Log v0.3 وانەی مێژوویی ١ی Course1 بە «زمان، شێوەزار و شێوازی توێژینەوە» دیاری دەکات؛ بەڵام فایلە ئێستاییەکەی Course1_Lesson01 ناونیشانی مۆدیولی چەمکیی پێشنیاری وانەی ٥ی هەیە. ناهاوتایییەکە پشتڕاستە و هیچ ژمارەدانانەوە نەکرا.
+
+Archive v1.3 مەودای گشتیی هەردوو کۆرس تۆمار دەکات؛ Closeout Snapshot ٢٤ themeی پێشنیاری Course2 و continuity indexی مێژوویی ٣٥–٧٧ تۆمار دەکات. خۆی جەخت دەکاتەوە کە index ـەکە جێگرەوەی دەقی تەواوی وانەکان نییە. بۆیە ٢٤ theme، ٤٠ draftی ئێستا و indexی ٣٥–٧٧ بە سێ تۆماری جیاواز پارێزراون؛ ناهاوتاییی بابەتەکانی ٣٥–٤٠ چارەسەر نەکراوە.
+
+Auditی ورد: Laki_Historical_Syllabus_Source_Reconciliation_Audit_2026-12-24.md؛ SHA `dd92ad77678e6a7c6a6e1764655e54621842a8b0`. هەردوو کۆرس HOLD؛ هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا. هەنگاوی داهاتوو source-to-draft mapping ـە بە بەڵگە و locator، بەبێ پڕکردنەوەی کەلێنەکان بە خەیاڵ.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
