@@ -88,3 +88,11 @@ Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude ling
 - Learner draftی هاوتاکراو: `77d306c23fff99e6692f3d9939363cbc44ef6071`.
 - چاکسازی تەنیا نیشانەی Markdownی بێ‌جوت بوو؛ هیچ نموونە، gloss، segmentation یان یاسای زمانەوانی نەگۆڕدرا.
 - QAی فۆرمات تەنیا؛ دۆخی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
+
+
+## هاوتاکردنی lineageی learner — 2026-12-24
+
+- SHAی learner draftی وەشانی ئێستا: `77d306c23fff99e6692f3d9939363cbc44ef6071`.
+- ئەم تۆمارە تەنیا lineage/وەشانە؛ پشکنینی نوێی وێنە، WAV، قسەکەری هارسین یان Sorani proofreading نییە. دۆخی پشکنینی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
