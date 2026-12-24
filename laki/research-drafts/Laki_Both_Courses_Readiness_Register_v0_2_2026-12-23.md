@@ -1191,3 +1191,11 @@
 - Cross-audit: `Course2_Lessons01_15_16_35_Word_Formation_Copula_Discourse_Clitics_Cross_Audit_v0_1_2026-12-23.md`؛ commit `f4973cb8efd03617f273d409b2516ccb148a7c45`.
 - سنووری وشەسازی/گەردان/کلیتیک، کۆپولای بەستراو/جێناوی بەستراو، =īš/هاوبەستەر، و arin/varin لە va-n=ī جیا کرانەوە. ناهاوتاییی žin.šü=an بە نادڵنیایی ماوەتەوە.
 - QAی سادە: زنجیرەی سێ «ی» سفر لە هەر چوار ڕەشنووسەکەدا. گەیتە چاپ/WAV/قسەکەر/proofread/QAی فنی ماون؛ دۆخ `HOLD`، activation/deployment نەکرا.
+
+
+## ١٢١. پشکنینی بەراوردی وانەکانی ١٣، ١٤، ٢٨، ٣٧ و ٣٨ — 2026-12-23
+
+- Cross-reference لە هەموو پێنج وانەکەدا زیاد کرا و fetch-back کرا: L13 `dbfa5ef839990a86e32bfa49d2dba1ae49d3507e`؛ L14 `5380dc1528b5656e49c0b76d639ea58e1409666a`؛ L28 `1f3920dd924bba934844ba58806a0c5b4d60e570`؛ L37 `269e57fd404587d7627fbe66233621fa4552bf5c`؛ L38 `de4f2c8d24774ed908c2bdd2c7013b142e7a0230`.
+- Cross-audit: `Course2_Lessons13_14_28_37_38_Causatives_Complex_Verbs_Particles_Cross_Audit_v0_1_2026-12-23.md`؛ commit `b24fe8d3a218534b0c4dc4f0815ae8aa944612d2`.
+- جیاوازیی -in-/-ān- لە -an-ی تاک، کرداری سەربەخۆی bīn لە کرداری سووکی bī-/bu-، و پارچەکردارەکانی =ōr/=(e)r/=ā/=ow پارێزرا. نموونەکانی Fattah و فۆرمە بازسازی‌کراوەکان لە بەڵگەی ڕاستەوخۆی هارسین جیا کرانەوە.
+- QAی سادە: زنجیرەی سێ «ی» سفر لە هەر پێنج ڕەشنووسەکەدا. گەیتە WAV/قسەکەری هارسین/proofread/QAی فنی ماون؛ دۆخ `HOLD`، activation/deployment نەکرا.
