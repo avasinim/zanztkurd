@@ -93,3 +93,13 @@ footerی ئاڤاسین لە دەقی فێرخوازدا پێش تێبینیی �
 - ئەم تۆمارە تەنیا lineage/وەشانە؛ پشکنینی نوێی وێنە، WAV، قسەکەری هارسین یان Sorani proofreading نییە. دۆخی پشکنینی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## QAی ساختاری و lineage — 2026-12-24
+
+- Learner draft SHAی پشکنراو: `b4ae77c94260a329d35da550844daf261bab8635`؛ لەم قۆناغەدا دەقی فێرخواز دەستکاری نەکرا.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 4؛ پێنج پرسیاری تاقیکردنەوە و کلیلی وەڵام؛ چوار پرسیاری شیکاری و کلیلی ڕێنمایی؛ بەشی سەرچاوە هەیە؛ 68 نیشانەی bold ژمارەیەکی جووتە؛ خشتەی نموونەکان 6 ڕیزی هەیە و separatorی Markdownی دروستە.
+- جیاوازیی `=ī`ی پەیوەندی، `-ī`ی نەناسراو و `=ī`ی جێناوی پەیوەست پارێزراوە؛ `=a`ی DEM لە `=a`ی DRCTی نموونەی (426) جیا کراوەتەوە. `gi` وەک complementizer ناونراوە، نە پارتیکڵێکی گشتی.
+- Printed pp.86–88, 104–106, 199–201، Tables 10–11، footnotes 105–106، نموونەکانی (67)–(74), (130)–(145), (423)–(428)، WAV/transcript alignment، Harsin speaker validation و Sorani proofreading هێشتا ماون. Lesson27 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
+
+**کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
