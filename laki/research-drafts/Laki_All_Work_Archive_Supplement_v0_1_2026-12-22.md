@@ -1323,3 +1323,16 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ١٩٦ — سنووری کۆپولا، کۆتاییە کەسییەکان و فۆرمە ناتەواوەکان لە Course2 Lessons15–17–18
+
+- L15 `=im`ی کۆپولا لە L17 `-im`ی کۆتایی کەسی جیا کرا؛ هەمان نووسین/دەنگ بەڵگەی هەمان مۆرفیم نییە.
+- L17 `-in`ی کۆتایی کەسی لە L18 `-(i)n`ی بکەری ناوی جیا کرا؛ بکەری ناوی و بەشداربووی ڕابردووش بە پاشگر و ئەرکیان جیاوازن.
+- نموونەی Fattah `řasī-tin` و `āyl āwird-in za(h)mat=a` لە بەڵگەی ڕاستەوخۆی کۆرپەسی هارسین جیا پارێزران.
+- Cross-audit `Course2_Lessons15_17_18_Finite_Endings_Copula_and_Nonfinite_Forms_Cross_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- SHAی learner: L15 `9985663cbf2cd81815982e9feeac4028887a29ab`; L17 `b448fe7724f8965f290ed30c6c62bbd2832e1352`; L18 `1fe59be625c25a055267125536c5608e4ecc0939`.
+- SHAی audit: L17 `14b366734d55bb7365db99619f5c16b84b882870`; L18 `8b4b1fe0bba1aae1a4f6ffc59a92e18a062741ed`.
+- وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
