@@ -1872,3 +1872,10 @@ Printed images of pp.69–70 were inspected in an accessible copy of Belelli (20
 Printed pages 168–169 of Belelli (2021) were inspected. Example (341) is printed `na-kwīš-a=m!`; the learner draft had `na-kwiš-a=m!`. All five occurrences in the learner draft were corrected to preserve long /ī/, and the bound-pronoun gloss was aligned to the printed `BP1SG`. New learner blob SHA: `d94498d6bc9ce70c4b30356822ee530d4357d1ee` (fetch-back verified). The affirmative/negative imperative tables and the author's uncertainty about `EU?` match the print. Pages 67–68, audio locators, Harsin speaker validation and Sorani proofreading remain open. Lesson09 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 253 — Course1 Lesson09 print-image check for pp.67–68 (2026-12-24)
+
+Printed pages 67–68 of Belelli (2021) were inspected. Examples (14)–(19), their source locators, and footnote 99 were visually checked. The forms and locators in the learner draft/audit broadly match the printed source. Footnote 99 confirms the dialect boundary: most Southern Kurdish varieties insert /r/ where Harsini has /t/; this is not generalized to all Laki. Together with the earlier inspection of pp.168–169, all cited print sections central to Lesson09 have now been visually checked. WAV locators [2:15], [2:16] and [laki_conv_1, 31:24–31:25], Harsin speaker validation and Sorani proofreading remain open. Lesson09 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
