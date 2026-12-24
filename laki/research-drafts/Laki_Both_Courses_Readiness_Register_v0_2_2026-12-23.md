@@ -2449,3 +2449,13 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - پشکنینی وێنەی چاپکراوی Table 7/8، WAV، قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ Course2 HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §247 — پشکنینی ڕاستەوخۆی PDF بۆ L12/L31 و cross-auditی چوار وانە — 2026-12-24
+
+- بەشی Belelli (2021) §3.6، pp.111–118 و §3.6.1، pp.118–120 لە دەقی گەڕان‌پێکراوی PDFدا دووبارە پشکنرا. خاڵەکانی kas(ī)/ahad(ī)، yak(ī)، har، hüč و هۆکاری پاراستنی hīčka بەراورد کران.
+- نووسەر خۆی سیستەمی transcription بە provisional دەناسێنێت و بوونی ناڕێکیی بچووک دەخاتەڕوو؛ بۆیە فۆرمی سەرچاوە، segmentation، gloss و شیکردنەوە دەبێت جیا بپارێزرێن و normalizationی بێ‌بەڵگە نەکرێت.
+- هیچ گۆڕانکارییەکی learner draft لەم هەنگاوەدا پێویست نەبوو. Cross-auditی نوێکراو: `Course2_Lessons05_12_26_31_Personal_Indefinite_Reflexive_Reciprocal_Cross_Audit_v0_1_2026-12-24.md`؛ SHAی blob: `877ab629e58101960553943d1b8f980a0da5a18f`.
+- پشکنینی وێنەی چاپکراو، WAV، قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
