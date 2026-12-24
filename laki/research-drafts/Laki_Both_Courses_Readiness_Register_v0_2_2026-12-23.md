@@ -1167,3 +1167,11 @@
 - Cross-audit: `Course2_Lessons17_25_29_Verbal_System_Cross_Audit_v0_1_2026-12-23.md`؛ commit `10776f8fde9e4a93f44449f06f14515d8c224382`.
 - سنووری kۆتاییە کەسییەکان، بنەڕەتەکانی ئێستا/ڕابردوو، Perfect/Pluperfect، existential forms، dāštin/dir-، پێشگرە مۆدالی و نەرێنییەکان و passive پارێزرا؛ بەڵگەی Fattah و بازسازی لە کۆرپەسی هەرسین جیا کراوەتەوە.
 - QAی سادە: زنجیرەی سێ «ی» سفر لە هەر دە ڕەشنووسەکەدا. گەیتە چاپ/WAV/قسەکەر/proofread/QAی فنی ماون؛ دۆخ `HOLD`، activation/deployment نەکرا.
+
+
+## ١١٨. پشکنینی بەراوردی وانەکانی ٢٦، ٢٧، ٣١، ٣٩ و ٤٠ — 2026-12-23
+
+- Cross-reference لە L26، L27 و L31 زیاد کرا؛ بەشە پێشووترەکانی L39 و L40 فراوان کران و fetch-back کرا: L26 `978e711a9730d78350a5841462b3c161dead2589`؛ L27 `6f28ee4548fd7ef280cddf0949f25a9b28b677c9`؛ L31 `56d355203b1c6b6374b13a47e41ede69389a5b35`؛ L39 `67a5cdaa381366cbf72f20f50330696aae0e51e4`؛ L40 `25bea929920187a4d7aec549d8d990f1b34df8dd`.
+- Cross-audit: `Course2_Lessons26_27_31_39_40_Pronouns_Particles_Nominal_Morphology_Cross_Audit_v0_1_2026-12-23.md`؛ commit `4d65bfcfe20eab444ebc53f8cc3b4f0d3c5da998`.
+- جیاوازیی wiž/yak، =īی REL لە -īی INDF و =īی جێناوی، نەناسراوە نەرێنییەکان، -a/-kaی DEF لە =aی کلیتیکی، و -e/-ī/-īk لە ye پارێزرا.
+- QAی سادە: زنجیرەی سێ «ی» سفر لە هەر پێنج ڕەشنووسەکەدا. گەیتە چاپ/WAV/قسەکەر/proofread/QAی فنی ماون؛ دۆخ `HOLD`، activation/deployment نەکرا.
