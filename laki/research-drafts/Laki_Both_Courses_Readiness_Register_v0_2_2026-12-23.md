@@ -2274,3 +2274,15 @@ A fresh reading of the searchable book PDF confirmed Belelli (2021), §3.8, prin
 
  
 A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an attested example omitted from the learner draft: PST (h)eywāy-, PRS eywā-, attested meywāy [6:87], ‘to escape, run away’ (IND PRS 3SG). The source-backed example was added to the learner draft and its source audit; current learner SHA: 4bab66e89eda8bcc17da384097608ad068149d69. This adds evidence for the /y/-final PST pattern without inventing a form. PDF text was checked; print-page image, WAV, Harsin speaker validation and Sorani proofreading remain open. Lesson 24 remains HOLD. No catalog, manifest, main branch, production data, or live site changed.
+
+
+## §231 — پشتڕاستکردنەوەی ڕێگای فەرمیی دەستگەیشتن بە کۆرپەسی هەرسین — 2026-12-24
+
+- پەڕەی فەرمیی زانکۆی بامبێر بۆ کتێبی Belelli (2021) دووبارە پشکنرا؛ ئەو پەڕەیە بە ڕوونی بەستەری Multi-CAST بۆ فایلە دەنگییەکانی کۆرپەس دەدات: https://multicast.aspra.uni-bamberg.de/resources/kurdish/#laki.
+- تۆماری فەرمیی research data بە DOIی 10.48564/unibafd-53x0k-zxv69 بوونی ٧ دەقی هەرسین و فایلەکانی WAV و PDF پشتڕاست دەکاتەوە؛ تۆمارەکە مەودای کۆرپەسەکە بە تۆمارکراوەکانی هەرسین لە 2014-01-10 تا 2014-02-27 دیاری دەکات.
+- هەوڵی کردنەوەی hostی Multi-CAST لە ئامرازی گەڕاندا بە هەڵەی دەستگەیشتن کۆتایی هات؛ هیچ PDF/WAVێک دابەزێنرا، نەخوێندرایەوە و گوێی لێنەگیرا. گەڕانی Libraryیش فایلەکانی کۆرپەسی نەدۆزییەوە. treeی لقی کار هیچ فایلێکی transcript/WAVی کۆرپەسی تێدا نییە.
+- locator ـەکانی Lesson30 ([1:63]، [2:106]، [2:36]) و Lesson11 (شەش locator) لە ئاستی transcript/audio هێشتا پشتڕاست نەکراون؛ [6:87]ی Lesson24یش لە ئاستی دەنگ ماوەتەوە.
+- پەڕگەی ورد: Harsin_Corpus_Official_Access_Route_Verification_2026-12-24.md؛ SHA efbe92e8e2a36682a6f31cb2b93110bee26776a4. ئەم کارە تەنیا ڕێگای فەرمی و کۆسپی دەستگەیشتن پشتڕاست دەکاتەوە، نەک گەڕاندنەوە یان پشکنینی خودی فایلەکان.
+- دۆخی وانە پەیوەندیدارەکان HOLD؛ هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
