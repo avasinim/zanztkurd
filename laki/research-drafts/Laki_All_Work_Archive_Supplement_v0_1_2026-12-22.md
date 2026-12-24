@@ -1123,4 +1123,12 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - پرسیارە زیادکراوەکان بە سنووری سەرچاوە و پەیوەندیی بابەتەکان گونجاندران؛ کلیلی وەڵامەکان چاک و fetch-back کران.
 - Footer، triple-ya=0 و U+FFFD=0 پشتڕاست کران. Print-image، WAV، speaker validation و Sorani proofreading هێشتا کراوەن؛ publication HOLD.
 
+## پاشکۆی ١٧٦ — پشکنینی تاقیکردنەوە و lineageی وانەکانی ٥–٨ — 2026-12-24
+
+- L05 و L06 بۆ هەر یەک ٥ پرسیاری تاقیکردنەوەیان تەواو کرا؛ L07 و L08 پێنج پرسیارییان هەبوو و پشکنین کرا.
+- Learner SHA: L05 `c92e7aa8e4b67baa286e6171e0f59c244336803f`; L06 `9ac194ab95c3a1437b6d33205dae95fd0f09bc3b`; L07 `23fcea7250bfbbc3858f378b5423ef6539819b1c`; L08 `25b67eb801f6fa7bbe8dbe5a09fcc02088c9c080`.
+- Source audit blob: L05 `05d6610e0d9acb104428ac53f75caf69421b4057`; L06 `a725042ecd84d18e912b90be80b7c04764451348`; L07 `220ec3ccd79d21a915289da53aba185609a9a5bc`; L08 `621199d29e00a4460def1e8ccfb6384b7d5cdf7b`.
+- پرسیارە زیادکراوەکان بە بەڵگەی سەرچاوە سنووردار کران؛ کلیلی وەڵامەکان هاوتا کرا.
+- پشکنینی نوێی وێنە، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
