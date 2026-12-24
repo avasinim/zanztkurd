@@ -49,7 +49,7 @@ QAی زنجیرەی سێ «ی» لە هەر چوار ڕەشنووسەکەدا س
 
 ## ٥. دەرئەنجام
 
-Cross-reference زیاد کرا؛ سنووری derivation، inflection، clitic، discourse particle و adposition پارێزرا. ناهاوتایییە بەڵگەییەکانی کۆپولا و فۆرمە ناوبژیوانەکان بە نادڵنیایی ماونەتەوە.
+Cross-reference زیاد کرا؛ سنووری derivation، inflection، clitic، discourse particle و adposition پارێزرا. ناهاوتاییە بەڵگەییەکانی کۆپولا و فۆرمە ناوبژیوانەکان بە نادڵنیایی ماونەتەوە.
 
 **دۆخی بڵاوکردنەوە:** HOLD  
 **گردەکۆ و کۆکردنەوە:** سابیر ژاکاو
