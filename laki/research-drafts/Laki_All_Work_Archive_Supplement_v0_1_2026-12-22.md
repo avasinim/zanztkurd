@@ -1940,3 +1940,9 @@ A cross-check of the Course1 Lesson02 learner draft and its two Table 5 audits f
 Re-fetched the Course1 sound/letter/phoneme learner draft and its audit. The file path/header may suggest Lesson01, but the body explicitly identifies it as a proposed conceptual Lesson05 module and says this numbering is not historical. The Course1 historical scope/numbering cross-audit records historical Lesson01 as “Language, dialect and research methodology.” The current conceptual module therefore must not be presented as the official first learner lesson or as a replacement for the historical topic. No title, numbering, catalog, manifest, main, production or live-site edit was made. Static QA: one footer, zero triple-`ی`, zero U+FFFD, zero bidi controls, zero half-spaces (no compound requiring one identified). Laki examples, Harsin audio/speaker validation and independent pedagogical review remain pending. HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 264 — Course2 Lesson01 compound gloss and segmentation corrections (2026-12-24)
+
+Course2 Lesson01 was re-fetched and compared with the existing Harsini word-formation correction patch and cross-artifact consistency register. Corrected the gloss of `šübirā` from «براژنی مێرد» to «براکەی مێرد» (husband’s brother), keeping `birāžin` distinct as brother’s wife. Added the controlled analyses `fitöfāmīl` = `fit + =ö + fāmīl` and `qāčöqwil` = `qāč + =ö + qwil`, and clarified that `=ö` is a conjoining clitic, distinct from `-a-` and `=a`. Learner blob SHA `0a2f60bef604502883cd36902426fbd752dfafb3`; fetch-back verified. This aligns the learner draft with existing project evidence; it does not represent fresh visual inspection of printed source pages or new WAV review. Harsini speaker review, Sorani proofreading and independent pedagogical review remain pending. HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
