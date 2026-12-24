@@ -3140,3 +3140,27 @@ Compared current Lesson01 learner draft SHA 6b3a184179af8d44e8f493e1b9a8897a82a6
 Created Course1_Lessons03_09_Terminology_and_Sequence_Cross_Audit_v0_1_2026-12-24.md (commit 104f32e75c39e68414b2ce6ba8a2bd2cbdeb16a7). Compared the seven current learner drafts: L03 consonant inventory, L04 syllable structure, L05 short /i/ deletion, L06 vowel coalescence, L07 /n/ insertion/retention, L08 stress, and L09 /t,a/ in imperative–clitic contexts. The internal order L03→L04→L05–07→L08→L09 is pedagogically plausible as a sequence of Harsin phonology modules, but it is not evidence of the official 25-lesson syllabus. Key distinctions documented: phoneme vs transcription vs orthography; semivowel role vs consonant inventory; syllable boundary vs morpheme boundary; short /i/ deletion vs vowel coalescence; competing /n/ analyses; primary/secondary stress vs vowel length; and L09 /t/ examples from Fattah vs Harsin corpus, preserving EU? uncertainty. Major course-level gap remains: current L03–09 are Harsin research modules, not a complete basic Laki orthography curriculum. Print-image, WAV/transcript alignment, Harsin speaker validation and Sorani/pedagogical review remain pending per individual lesson audits. No learner edits, renumbering, catalog, manifest, main, production or live-site change. Course1 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §322 — Cumulative two-course work checkpoint and archive index — 2026-12-24
+
+This entry consolidates the work already recorded in §§232, 300–321 and the corresponding archive appendices; it is an index/checkpoint, not a claim that the courses are publication-ready.
+
+### Course 1 — ڕێنووسی سەرەتایی و لەکی
+- Historical 25-lesson scope vs 21 current files crosswalk and the historical source-evidence recovery matrix were created. Historical Lesson1 «زمان، شێوازار و شێوازی توێژینەوە» was recovered as a plan, while current Sound/Letter/Phoneme material is internally marked as a proposed Lesson5 concept; no renumbering was made.
+- Language-readiness inventories and the learner-language/syllabus recovery plan show the current materials are primarily Sorani teaching scaffolds with Laki data, not a complete Laki-language learner course. Variety, learner audience, orthographic policy and speaker/author approval remain unresolved.
+- Source maps and cross-audits were added for L01–L09: L01 historical-vs-proposed numbering; L02 Table5 vowel row/column and core/marginal vowels; L03 Table4 consonant inventory; L04 Table6/syllable boundaries; L05 examples 20–23 and audio scope; L06 examples 1–13/gloss evidence; L07/L09 epenthesis examples and source distinctions; L08 print/digital text discrepancies; and L03–L09 terminology/sequence cohesion. These are bounded research audits, not complete line-by-line proofreading or speaker approval.
+- Belelli 2021 Chapter 2 source-section map records source page/section locators and corrections, including distinct /n/ and /t/ discussions in §2.5.2. The Harsin-specific status of the phonological analyses is retained; no generalization to all Laki varieties was made.
+- Unresolved: historical lesson titles/texts and official sequence; exact source-page/table image checks where flagged; corpus transcript/WAV alignment and listening; Harsin speaker validation; Sorani and pedagogical proofreading; approved orthography and owner approval.
+
+### Course 2 — ڕێزمان و مۆرفۆلۆجی لەکی
+- The 40 current learner drafts and their audits were inventoried; an integrated Lessons01–40 topic-overlap, terminology and sequence audit was created. A 24-theme/40-draft/historical 35–77 crosswalk preserves the distinction between proposed themes, draft numbering and historical continuity indexes.
+- The 35–40 numbering conflict remains open: current drafts, earlier checkpoint notes and the historical Closeout Snapshot do not provide one consistent one-to-one mapping. No numbering was changed and no unsupported 32-lesson claim was adopted.
+- Library archive recovery, Appendix382/Lesson349/Lesson406/Lesson12 deduplication, learner-language readiness inventories, and the Laki learner-language conversion/pilot plan were recorded. Research Archive v1.3 and the historical indexes are not substitutes for missing verbatim original lessons/appendices.
+- Source-recovery priorities include original lessons 1–34 and appendix texts; source validation for appendices 77–160; Harsin corpus PDF/transcript/WAV recovery and alignment; variety-specific evidence; and a reviewed one-lesson learner-language pilot.
+- Unresolved: official course architecture and lesson numbering; original texts and source locators; audio/transcript evidence; variety attribution; speaker/author review; Sorani/pedagogical review; owner approval.
+
+### Publication and safety boundary
+Both courses remain **HOLD**. No catalog, manifest, main branch, production data or live website was changed; no publication/activation was performed. Existing lesson-level checks are not equivalent to full course QA. CI results recorded as queued or with no workflow runs are not to be represented as successful. Avasin orthographic preferences and source-form distinctions remain preserved; no silent normalization or speculative Laki forms were introduced.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
