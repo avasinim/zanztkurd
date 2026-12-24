@@ -1029,4 +1029,13 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - Source audit ـەکان نوێ کرانەوە، SHAی learnerی ئێستایان تێدا تۆمار کرا و footerەکانیان بۆ دواهێڵ گوازرانەوە. SHAی learner: L32 `194891468883d2ed47792756364402aa490dc3ce`؛ L33 `6bb11627637f35c17e6c719373d663db93a2ea1a`؛ L34 `146c6159ab3fe14d79f439b8287c2310a81d04f8`.
 - پشکنینی وێنە، دەنگ، قسەکەر و proofreadی سۆرانی ماون؛ دۆخی هەرسێ وانەکە HOLD ـە. هیچ گۆڕانکارییەک لە main، کاتەلۆگ، deployment یان ماڵپەڕی زیندوو نەکرا.
 
+
+
+## پاشکۆی ١٦٥ — کەلێنی lineageی وانەکانی ٣٥–٤٠ — 2026-12-23
+
+- SHAی fetchکراوی learner draft ـەکانی ٣٥–٤٠: L35 `e5bd20aeea9851bfe15cc7f3a03af3d4845d7212`؛ L36 `c94a80793e118358dbe82eab91d6dc9a34b256bf`؛ L37 `28ce7de1f0d397e1dc0e1e6f35d12328a97c95b6`؛ L38 `64b28b63903e2ce85f07fc0f92c3ba29273cff7e`؛ L39 `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280`؛ L40 `83acee7bd2384a9fe05d86ab17326450b41d4be4`.
+- SHAی ناو source audit ـەکان کۆنە و لەگەڵ learner draftی ئێستا هاوتا نییە. ئەمە کەلێنی lineage ـە و پێویستی بە پشکنینی ناوەڕۆکی هەر وەشانێک هەیە؛ SHA نوێکردنەوە بە تەنیا بەڵگەی پشکنین نییە.
+- ناکۆکیی سێ زنجیرەی ٣٥–٤٠ هێشتا چارەسەر نەکراوە. هیچ گۆڕانکارییەک لە ژمارەدانان، فایلەکان، main یان ماڵپەڕی زیندوو نەکرا.
+- دۆخی publication HOLD ـە؛ print-image، WAV، speaker validation و Sorani proofreading هێشتا بە پێی وانەکان ماون.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
