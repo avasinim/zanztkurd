@@ -2322,3 +2322,12 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - هەموو چوار وانە تەنیا هارسینی هەرسینن. وێنەی چاپکراو، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا گەیتە کراوەن؛ دۆخی بڵاوکردنەوە HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §235 — هاوتاکردنی lineage لە cross-auditی هاوتەریب — 2026-12-24
+
+- cross-auditی هاوتەریبی L05/L12/L26/L31 بە ناوی `Course2_Lessons05_12_26_31_Personal_Indefinite_Reflexive_Reciprocal_Cross_Audit_v0_1_2026-12-24.md`یش پشکنرا؛ ئەویش هەمان چوار SHAی کۆنی source auditی تێدا بوو.
+- خشتەی lineageی ئەو فایلەش بە SHAی ئێستا نوێکرایەوە؛ learner SHA ـەکان نەگۆڕان. SHAی نوێی cross-audit: `14ea2fd9be4afd6735a823d9f885a63ec82ef7db`.
+- هەردوو cross-auditی هاوتەریب ئێستا بە SHAی ئێستای چوار source-audit هاوتاکراون. ئەمە چاکسازیی provenance ـە؛ ناوەڕۆکی وانەکان نەگۆڕدرا. HOLD و هەموو گەیتەکانی وێنە/WAV/قسەکەر/proofread هەر دەمێننەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
