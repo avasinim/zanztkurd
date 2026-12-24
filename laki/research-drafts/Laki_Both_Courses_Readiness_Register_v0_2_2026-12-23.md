@@ -1468,3 +1468,14 @@
 - بڕیار: current drafts EXIST؛ historical recovery OPEN؛ numbering UNRESOLVED؛ Course2 HOLD. هیچ ژمارەدانان، deletion، main، catalog یان production گۆڕانکاری نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ١٥٨. پشکنینی ڕیزبەندی و سنووری مۆرفۆلۆژیی وانەکانی ٢٦–٣٤ — 2026-12-23
+
+- ٩ learner draft و ٩ source audit خوێندرانەوە و cross-auditی ڕیزبەندی/دووبارەبوونەوە/مۆرفیمە هاوشێوەکان دروست کرا.
+- دەرئەنجام: ڕیزبەندیی ٢٦–٣٤ وەک پێشنیاری فێرکاریی کاتی دەتوانێت کار بکات، بەڵام بەڵگەی سیلابسی ڕەسەن نییە. ٢٦–٢٧ جێناو و پارتیکڵ؛ ٢٨–٢٩ ڕێزمانی کردار و نەرێنی/مۆد؛ ٣٠–٣١ ئەرکی هاوەڵکاری و نەناسراوە نەرێنی؛ ٣٢–٣٤ پێشەوەند، clitic و particle.
+- خاڵە سنوورییە سەرەکییەکان: `wiž` بەرامبەر `yak`؛ `=ī`ی پەیوەندی بەرامبەر `-ī` و `=ī`ی BP؛ `bī-/bu-` بەرامبەر فۆرمە بازسازی‌کراوەکان؛ imperative بەرامبەر prohibitive؛ adverbial use بەرامبەر conversion؛ `hīčka` بەبێ دابەشکردنی نەپشتڕاستکراو؛ `=ar`ی DRCT بەرامبەر `=ar`ی PART؛ /n/ بە insertion/retentionی نادڵنیا؛ `=POST` بەرامبەر `=PART`.
+- هیچ هەڵەی نوێی فۆرمی زمانی/گڵۆسی سەرچاوە نەدۆزرایەوە کە لەم cross-audit ـەدا دەستکاریی learner draftی پێویست بێت. چاکسازییە پێشووەکان لە auditە هاوتاکاندا تۆمار کراون.
+- Cross-audit: `Course2_Lessons26_34_Pedagogical_Progression_and_Morphology_Boundary_Cross_Audit_v0_1_2026-12-23.md`; commit `e0033b81b8cee1759236d12dcc88be233585a765`.
+- پشکنینی وێنەی چاپکراو، WAV، قسەکەری هەرسین، proofreadی سۆرانی و QAی تەکنیکی هێشتا کراوەن. دۆخ: Course2 HOLD؛ ژمارەدانانی مێژوویی UNRESOLVED.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
