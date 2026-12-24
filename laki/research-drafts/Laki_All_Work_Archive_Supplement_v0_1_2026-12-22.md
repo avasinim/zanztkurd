@@ -771,3 +771,7 @@ Auditی `Course1_Lessons01_06_07_Numbering_Structure_and_Evidence_Gate_Audit_v0_
 ## پاشکۆی ١٣٤ — چاکسازیی ژمارەکردنی auditی Lesson03 — 2026-12-23
 
 Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12-22.md` دوو سەردێڕی ژمارە ٩ی هەبوو. بەشەکانی دواتر ڕێکخران بۆ زنجیرەی ١–١٥؛ fetch-back blob `23113e4d98a592fede378afc62e1c5e00f2f1146`. Commit `a66bd568d2d905de630cd4ab07fbafbb00165ee1`. ناوەڕۆکی زانستی نەگۆڕدرا؛ گەیتەکانی وێنە، WAV، قسەکەر و proofread ماون. دۆخی HOLD.
+
+### زیادکراوی QAی ڕێنووسی Lesson03 audit
+
+چوار زنجیرەی سێ «ی» لە auditی Lesson03 چاک کران بۆ دوو «یی». Fetch-back blob `4bfb755a6d404780f598e93754cad649bc309484`؛ triple-y=0 و U+FFFD=0. Commit `d3b78ef99981243a7899d0ca644b0608ef9802e0`.
