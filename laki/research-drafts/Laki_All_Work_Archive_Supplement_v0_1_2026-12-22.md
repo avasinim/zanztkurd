@@ -1144,4 +1144,11 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - Source audit blob: `4936a9d44533ebdb1dccb0bdb88c93745b42639e`.
 - Triple-ya = 0 و U+FFFD = 0 پشتڕاست کران؛ publication HOLD.
 
+## پاشکۆی ١٧٩ — پشکنینی وانەکانی ٩–١٢ و چاکسازیی فۆرمات — 2026-12-24
+
+- L09 learner `26d54e875afc1d2d825a19fcaf0849084c8234be`; L10 learner `109a7168104187fd975b503cddad664701181dd6`; L11 learner `2103ac42b79369723917358d49aef5c18cf9eda0`; L12 learner `a4db24c5f0e2f855639b31cf2de0ecac8abcfd35`.
+- تاقیکردنەوەی L09، L10، L11، L12 هەر یەک ٥ پرسیار و کلیلیان هەیە؛ L11 پرسیاری qāšoq وەک وشەی پێوانە وەریگرت.
+- چاکسازیی ڕێنووسی triple-yaی L10، footerی L11 و Markdown/footerی L12 ئەنجام درا.
+- Source audit ـەکان بۆ وەشانی ئێستا نوێ کرانەوە؛ publication HOLD بەهۆی گەیتە ماوەکانی وێنە، WAV، speaker و proofread.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
