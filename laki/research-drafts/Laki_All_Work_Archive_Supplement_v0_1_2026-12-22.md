@@ -1744,3 +1744,10 @@ The cross-audit for Course2 L05/L12/L26/L31 was checked against the current bran
 The companion cross-audit `Course2_Lessons05_12_26_31_Personal_Indefinite_Reflexive_Reciprocal_Cross_Audit_v0_1_2026-12-24.md` also contained stale source-audit SHAs for L05/L12/L26/L31. Its lineage table was aligned to the same current source-audit blobs documented in Appendix 234. New companion cross-audit SHA: 14ea2fd9be4afd6735a823d9f885a63ec82ef7db. This was a provenance-only correction; learner drafts, language analysis, examples, numbering, catalogue, manifest, main, production data and live site were unchanged. Publication remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 236 — Course1 historical Lesson 1 plan vs current introduction module (2026-12-24)
+
+Inspected Research Log v0.3 (SHA-256 `0a70018d6bf2344fe35b68d3fe041ac14eff56e9ee4cdca4fe21c997de8498f1`), Closeout Snapshot (SHA-256 `1957fd2e3358de4c87972bf0ef24863617a73399917e9633423a70928dcbb852`), current introduction module and numbered Lesson01. Research Log paragraphs 41–48 contain a plan for historical Lesson 1 (“language, variety and research method”), not its full verbatim lesson text. The current unnumbered intro module exists and covers the plan's six elements; it is the strongest current candidate for L1 but is a later draft, not recovered original wording. Two blockers remain: the general-linguistics theoretical source required by the Research Log is not yet explicitly supplied/verified, and the module is in Sorani while the project closeout requires final learner lessons in Laki. Current numbered Lesson01 (“sound, letter, phoneme, grapheme”) remains separate and labels itself proposed Lesson 5. No renumbering or learner-text changes. Detailed audit: `Course1_Historical_Lesson1_Plan_to_Intro_Module_Content_Audit_2026-12-24.md`, SHA ${rep.result.sha}. Course1 remains HOLD; Course2 unchanged.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
