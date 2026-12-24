@@ -141,3 +141,11 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 - SHAی نوێی learner draft: `fbd4fb0ed0787d54dc409a156222fc7133f34ec3`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## هاوتاکردنی lineageی learner — 2026-12-24
+
+- SHAی learner draftی وەشانی ئێستا: `fbd4fb0ed0787d54dc409a156222fc7133f34ec3`.
+- ئەم تۆمارە تەنیا lineage/وەشانە؛ پشکنینی نوێی وێنە، WAV، قسەکەری هارسین یان Sorani proofreading نییە. دۆخی پشکنینی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
