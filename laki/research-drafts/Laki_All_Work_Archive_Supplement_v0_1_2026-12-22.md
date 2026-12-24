@@ -1158,4 +1158,11 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - Source audit blob: L13 `442e032c960703579aa5afab57ddcdb0200f7b96`; L14 `3d81aeabfd8d6a09834aa04791e3a98266d3c5e4`; L15 `3bbff77ccbaf377661c94e28507d08fa6ccfdf37`; L16 `0d35318bd942e6c055e3ca0aa155d66075330d55`.
 - SHAی audit ـەکان هاوتا کران؛ publication HOLD بەهۆی گەیتە ماوەکانی وێنە، WAV، speaker و proofread.
 
+## پاشکۆی ١٨١ — QAی پێکهاتە و lineageی وانەکانی ١٧–٢٠ — 2026-12-24
+
+- L17–L20 هەر یەک ٥ پرسیاری تاقیکردنەوە و ٤ پرسیاری شیکارییان هەیە؛ footer و Unicode پشکنران.
+- Learner SHA: L17 `8174b1ac2e81925ee95c9cbc3a02587b06e11f73`; L18 `08516f1cc60a915f9744a94bb4f1da4ace52f92f`; L19 `f683656c500c70792754156663c1b64fd79333ff`; L20 `8635fd4445a4b00d6adf6d4e4e512da831ae0a46`.
+- Source audit blob: L17 `cd7c84c573b6ae6a7b31ecaa22cd4a9d60601949`; L18 `31394b46a8c50751434310d054656cf0f467bde2`; L19 `ca450a634ba73a8eb72f67c1cb26a1de8a9bf509`; L20 `777cf444fe2e961f40b49e03f57da338888a1db6`.
+- SHAی audit ـەکان هاوتا کران؛ publication HOLD بەهۆی گەیتە ماوەکانی وێنە، WAV، speaker و proofread.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
