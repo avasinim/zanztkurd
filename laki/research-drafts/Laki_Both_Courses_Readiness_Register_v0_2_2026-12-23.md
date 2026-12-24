@@ -2915,3 +2915,13 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.68, 135–136؛ WAV/transcript locators [2:58], [4:62], [3:6], [3:20], [6:11], [1:52], [2:91], [7:17]؛ Harsin speaker validation و Sorani/teaching proofreading pending. Lesson33 HOLD؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §298 — QAی وانەی ٣٤ی کۆرسی دووەم — 2026-12-24
+
+- Learner draft SHA: `86f5d8f30c20ccf8faaa1a41c5ee126442ddcb28`؛ دەقی فێرخواز دەستکاری نەکرا.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 0؛ five quiz items/key؛ four analytical questions/key؛ sources present؛ 90 bold markers balanced؛ summary table has seven data rows and valid separator.
+- حەوت نموونەی (287)–(293) لە auditی پێشوو بەراورد کراون؛ `=POST` لە `=DRCT`, `=IND` و `=PART` جیا پارێزراوە؛ فەرمانی نادیاری (292)/(293) و گۆڕاوی ئەگەری `=ava` بە سنووری سەرچاوە پارێزراون. چاکسازیی دەقی پێویست نەدۆزرایەوە.
+- Printed p.142 و WAV/transcriptی [5:52], [2:78], [1:116], [6:71], [2:14], [4:68], [7:67] نوێ پشکنین/گوێگرتن نەکراون؛ Harsin speaker validation و Sorani/teaching proofreading pending. Lesson34 HOLD؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
