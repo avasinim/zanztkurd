@@ -2397,6 +2397,6 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 ## §241 — چاکسازیی فۆرماتی وانەی ٣١ — 2026-12-24
 
 - لیبێڵی `#**تێبینیی دەنگناسی:**` لە learner draftدا هەڵەی Markdown بوو؛ `#`ی زیادە لابرا و لیبێڵەکە بە bold پارێزرا. هیچ فۆرم، نموونە یان شیکردنەوەی زمانەوانی نەگۆڕدرا.
-- Source audit بە SHAی learnerی نوێ هاوتا کرا. دۆخی وانەکە هێشتا HOLD بەهۆی پشکنینی وێنە، WAV، قسەکەر و proofread.
+- SHAی blobی learner draftی fetch-back کراو: `2ddaa9bc230046fc803bb02b17e4c2e95675c6a9`؛ source audit بە هەمان SHA هاوتا کرا. دۆخی وانەکە هێشتا HOLD بەهۆی پشکنینی وێنە، WAV، قسەکەر و proofread.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
