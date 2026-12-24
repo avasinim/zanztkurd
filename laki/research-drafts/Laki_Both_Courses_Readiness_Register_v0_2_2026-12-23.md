@@ -2947,3 +2947,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ publication/activation نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §301 — وانەی ٣٧: پارچەکردارییەکانی دوای کردار — 2026-12-24
+
+- Learner draft: laki/learner-drafts/Course2_Lesson37_Harsini_Postverbal_Particles_Functions_Learner_Draft_2026-12-22.md؛ SHA 28ce7de1f0d397e1dc0e1e6f35d12328a97c95b6. هیچ دەستکاریی ناوەڕۆکی فێرخواز پێویست نەبوو.
+- QAی ستاتیکی: 7,801 پیت؛ footer 1؛ triple-ya 0؛ U+FFFD 0؛ bidi 0؛ U+200C 1؛ 5 quiz/key؛ 4 analytical/key؛ sources present؛ 24 جووت bold.
+- فۆرمەکانی (301)–(303)، (307)–(310) و جیاوازیی =ōr, =ī, =as, =er, =e, =ā, =ow پارێزراون. نموونەکانی Fattah (307)/(309) بەڵگەی لاوەکین.
+- auditی پێشوو پشکنینی وێنەی pp.155–157 تۆمار دەکات؛ گوێگرتن و alignmentی WAVی [5:46], [5:28], [6:48], [6:113], [4:134]، قسەکەری هارسین و Sorani/teaching proofreading ماونەتەوە. Lesson37 HOLD؛ CI success پشتڕاست نەکراوەتەوە.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ publication/activation نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
