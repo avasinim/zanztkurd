@@ -108,7 +108,7 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 
 ## QAی پێکهاتە و هاوتاکردنی وەشان — 2026-12-24
 
-- SHAی learner draftی وەشانی ئێستا: `08516f1cc60a915f9744a94bb4f1da4ace52f92f`.
+- SHAی learner draftی وەشانی ئێستا: `1fe59be625c25a055267125536c5608e4ecc0939`.
 - پێنج پرسیاری تاقیکردنەوە و کلیلی وەڵام لە learner draftدا هەن؛ چوار پرسیاری شیکاری و وەڵامی ڕێنماییش تۆمار کراون.
 - Footer لە کۆتاییی فایلە؛ triple-ya = 0 و U+FFFD = 0.
 - ئەم هەنگاوە QAی پێکهاتە و lineage ـە، نە پشکنینی نوێی وێنە/دەنگ؛ WAV، speaker validation و Sorani proofreading ماون. publication HOLD.
@@ -121,3 +121,12 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 - Learner draftی هاوتاکراو: `1fe59be625c25a055267125536c5608e4ecc0939`.
 - تەنیا نیشانەی Markdownی `**`ی بێ‌جوت لە پێش بەشی پەیوەندی لابرا؛ ناوەڕۆکی زمانەوانی نەگۆڕدرا.
 - QAی فۆرمات تەنیا؛ پشکنینی سەرچاوە/دەنگ و پەسەندی قسەکەری هارسین هێشتا پێویستن.
+
+
+## نوێکردنەوەی lineage دوای پاککردنەوەی فۆرمات — 2026-12-24
+
+- SHAی ڕاستەوخۆی learner draftی ئێستا `1fe59be625c25a055267125536c5608e4ecc0939` ـە؛ SHAی پێشوو `08516f1cc60a915f9744a94bb4f1da4ace52f92f` تەنیا وەشانی پێش پاککردنەوەی فۆرمات بوو.
+- پاککردنەوەکە تەنیا نیشانەی Markdownی بێ‌جوتی لابردووە؛ `-(i)n`، پاشگرەکانی past participle و نموونەکان نەگۆڕدراون.
+- وێنەی pp.176–177، WAV، قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
