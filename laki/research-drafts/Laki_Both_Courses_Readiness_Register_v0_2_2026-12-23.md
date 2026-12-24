@@ -2053,3 +2053,16 @@
 - وێنەی چاپکراو، WAV، speaker validation، Sorani proofreading و بڕیاری سیلابس/ژمارەدانان ماون؛ publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §210 — پشکنینی بەراوردی Course1 Lessons02–03–04 — 2026-12-24
+
+- L02: نۆ فۆنیمی بزوێنی core لە دوو دەنگی marginalی `(e)/(o)` جیا کرانەوە؛ inventoryی هارسین بە یازدە فۆنیمی core نەناسێنرا.
+- L03: لیستی ٢٤ نیشانەی کۆنسۆنانت لە ٢١ نیشانەی دڵنیاتر و سێ نیشانەی نادڵنیای `/ŋ/ /ɫ/ /ř/` جیا کرا؛ `/w,y/` نیمەبزوێنن و `/(ʔ),(ġ),(ʕ)/` فۆنیمی سنوورین.
+- L04: شێوە بنەڕەتییەکانی هەجا لە شێوە سنوورییەکان جیا کرانەوە؛ `deyšt` تەنیا نموونەی پشتڕاستکراوی CVCCC ـە، نەک بەڵگەیەکی بەرهەمداری گشتی.
+- سنووری هارسین و جیاوازیی فۆنۆلۆژی لە ڕێنووسی ئاڤاسین/ستانداردی گشتیی لەکی پارێزرا؛ خاڵی هەجا لە سنووری مۆرفیم و بۆشایی جیا کرا.
+- Cross-audit: `Course1_Lessons02_03_04_Vowel_Consonant_and_Syllable_System_Cross_Audit_v0_1_2026-12-24.md`؛ commit `18520e8e5c91a5c578435c437c895d15e44e632c`.
+- SHAی learner: L02 `bb9aab5b245f32704d98ce3fdac3743c223917fb`; L03 `f5ee915a2ee1b8a983998ecae79098c8c50dc2cc`; L04 `261a30e4772ab47e2c5a92027b5ed8bdbbc7ad0f`.
+- وێنەی چاپکراو، WAV، speaker validation، Sorani proofreading و بڕیاری scope/numbering ماون؛ publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
