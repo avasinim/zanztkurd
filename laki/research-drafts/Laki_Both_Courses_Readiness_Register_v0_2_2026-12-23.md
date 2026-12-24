@@ -2895,3 +2895,13 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.116–117 و p.55؛ audio/transcript locators [4:139], [7:2], [4:129], [1:18], [3:14]؛ Harsin speaker validation و Sorani/teaching proofreading pending. Lesson31 HOLD؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §296 — QAی وانەی ٣٢ی کۆرسی دووەم — 2026-12-24
+
+- Learner draft SHA: `77d306c23fff99e6692f3d9939363cbc44ef6071`؛ دەقی فێرخواز دەستکاری نەکرا.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 0؛ five exercises؛ five quiz items/key؛ four analytical questions/key؛ sources present؛ 98 bold markers balanced؛ comparison table structurally valid.
+- `=ar`ی `DRCT` لە `=ar`ی `PART` بە گڵۆس و ئەرکی ڕێزمانی جیا کراوەتەوە؛ `=ī`ی `BP.3SG` لە `=ör` جیا؛ `=ow` تەنیا بە یەک نموونەی هارسینی پشتگیری دەکرێت؛ (307) بەڵگەی لاوەکیی Fattah ـە.
+- Printed pp.133, 155–157؛ audio/transcript locators [1:73], [5:50], [5:46], [5:28], [6:48], [6:113], [4:134]؛ Harsin speaker validation، Sorani proofreading و pedagogical review pending. Lesson32 HOLD؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
