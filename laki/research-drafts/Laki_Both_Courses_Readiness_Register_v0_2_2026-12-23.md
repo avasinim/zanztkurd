@@ -2748,3 +2748,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed Tables 12–14 and pp.159–162, WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson17 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §282 — QAی پێکهاتەی وانەی ١٨ی کۆرسی دووەم — 2026-12-24
+
+- Learner: `laki/learner-drafts/Course2_Lesson18_Harsini_Infinitive_and_Past_Participle_Learner_Draft_2026-12-21.md`, SHA `23b87911546d41b431cdb5ebea88b57f988c6046`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ half-spaces 3؛ five quiz items and key; five exercises; four analytical questions and guidance; sources present.
+- Unmatched Markdown `**` after the footer removed as formatting-only correction; linguistic content unchanged.
+- `-(i)n` preserved as environment-conditioned; past-participle allomorphy distinguished by stem-final segment. Fattah-mediated `āyl āwird-in za(h)mat=a` separated from direct Harsin corpus evidence; example (355) remains low-frequency evidence, not proof of productive tense.
+- Printed pp.176–177 and examples (354)–(355), WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson18 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
