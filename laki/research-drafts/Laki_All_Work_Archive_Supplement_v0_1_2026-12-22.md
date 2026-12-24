@@ -1588,3 +1588,10 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - دۆخی بڵاوکردنەوەی هەردوو کۆرس `HOLD` دەمێنێتەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢١٧ — CIی سەرکەوتوو بۆ کۆمیتی 9bf178f
+
+Run `51566278782` بۆ workflowی `Validate Laki draft publication manifest` بە دۆخی `completed/success` تەواو بوو؛ کۆمیتی پشتڕاستکراو `9bf178f45b5a1408db8ed447491b5e5259e4a8e5` بوو. ئەنجامەکە تەنیا validatorی manifest دەگرێتەوە، نە پەسەندی ناوەڕۆک یان publication. هەردوو کۆرس `HOLD` ـن.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
