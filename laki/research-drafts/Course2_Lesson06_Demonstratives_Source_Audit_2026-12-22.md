@@ -95,4 +95,11 @@
 - پشکنینی Unicode: triple-ya = 0؛ U+FFFD = 0. تاقیکردنەوەی وانە ٥ پرسیارە.
 - پشکنینی وێنە، WAV، قسەکەری هارسین و Sorani proofreading ماون؛ publication HOLD.
 
+## پاشکۆی چاکسازیی ڕێنووسی دوو `یی` — 2026-12-24
+
+- SHAی learner draftی وەشانی ئێستا: `41747a181b6d5ecd80f5e8d282a28ecc0d2fa5fa`.
+- دوو دەرکەوتنی `ئاماژەییی` بۆ `ئاماژەیی` ڕێکخران؛ ئەم چاکسازییە تەنیا ڕێنووسییە.
+- پشکنینی Unicodeی learner draft: triple-ya = 0؛ U+FFFD = 0. تاقیکردنەوە ٥ پرسیارە.
+- پشکنینی وێنە، WAV، قسەکەری هارسین و Sorani proofreading ماون؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
