@@ -1138,4 +1138,10 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - Source audit blob: L06 `dd5e7350da8b45b3a78a373ee1ee360d67c775b6`; L07 `cad610d724c62c95baaafce956ae40407a0f4864`.
 - Triple-ya = 0 و U+FFFD = 0 پشتڕاست کران؛ publication HOLD.
 
+## پاشکۆی ١٧٨ — کۆتایی‌کردنی چاکسازیی triple-ya لە وانەی ٦ — 2026-12-24
+
+- دوو دەرکەوتنی ماوەی `ئاماژەییی` بۆ `ئاماژەیی` چاک کران؛ learner SHA: `41747a181b6d5ecd80f5e8d282a28ecc0d2fa5fa`.
+- Source audit blob: `4936a9d44533ebdb1dccb0bdb88c93745b42639e`.
+- Triple-ya = 0 و U+FFFD = 0 پشتڕاست کران؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
