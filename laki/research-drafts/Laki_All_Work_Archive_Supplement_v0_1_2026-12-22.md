@@ -1401,3 +1401,17 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٠٢ — کلیتیک، کۆپولا، پێشگر و ئەرکی هاوەڵکاری لە Course2 Lessons27–30
+
+- L27 جیاوازیی `=ī`ی پەیوەندی، `=ī`ی جێناوی و `-ī`ی INDF1، هەروەها `=a`ی DEM، پارێزرا.
+- L29 `=a`ی IND و DRCT لە DEM جیا کرا؛ `ni-ma-` و `na-` لە مەودای کات/مەیلدا جیاوازن؛ دۆخی dāštin و سنووری نموونەی Prohibitive پارێزرا.
+- L28 `bī-/bu-` لە `bīn-`ی «بینین» جیا کرا؛ `*/wu-/` بازسازییە. ناڕوونیی پۆلێنی (369) تۆمار کرا، بەبێ چاکسازیی بێ‌وێنە.
+- L30 `zü`ی کاتی/چۆنیەتی و `dīr` /ī/ بەرامبەر `dir` /i/ جیا کرانەوە؛ gloss/segmentationی ناتۆمارکراو زیاد نەکرا.
+- Cross-audit `Course2_Lessons27_28_29_30_Clitics_Copula_Modal_Negation_and_Adverbial_Function_Cross_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- SHAی learner: L27 `b4ae77c94260a329d35da550844daf261bab8635`; L28 `e15f6772b5df5dbe15670c9bd1b54d47e44e30c9`; L29 `5163c7f184c599a47c17ba807d9f502aa1de3ec2`; L30 `e1a510f45a43ed2b4a050f7199693fa10ab57c31`.
+- SHAی audit: L27 `f571b5f06cebe76364a4dc84a816a4c80258fede`; L28 `e3c44d2cd57c5274f10a9368f478263c378e1966`; L29 `8a69e343f728f2b4bcdb85e35acbdb3c053f4055`; L30 `e875e66f2574117e4e181da91fe86d41b704b9cb`.
+- وێنە/WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
