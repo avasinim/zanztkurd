@@ -2586,3 +2586,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Draft filename/header suggests Course1 Lesson01, but its actual heading calls it “proposed conceptual module Lesson05” and explicitly says the numbering is not historical. The Course1 historical scope/numbering cross-audit records historical Lesson01 as “Language, dialect and research methodology,” not sound/letter/phoneme concepts.
 - Therefore do not treat this file as the official first learner lesson or replace historical Lesson01 with it. Preserve as a proposed conceptual module until owner confirms curriculum mapping. No renumbering, catalog, manifest, main, production or live-site change.
 - Static scan: one footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; zero half-spaces (no compound requiring one identified). Conceptual-source audit exists, but Laki examples, Harsin audio/speaker validation and independent pedagogical review remain pending. HOLD.
+
+## §264 — Course2 Lesson01 compound gloss and clitic segmentation corrections — 2026-12-24
+
+- Re-fetched Course2 Lesson01 learner draft and compared against the Library project control record `Harsini_Word_Formation_Glossary_Correction_Patch_1_2_2026-12-09.md` and the cross-artifact consistency register.
+- Found and corrected `šübirā`: prior Sorani gloss «براژنی مێرد» conflicted with controlled meaning “husband’s brother”; revised to «براکەی مێرد». `birāžin` remains a distinct “brother’s wife” item.
+- Added the already-controlled analyses `fitöfāmīl` = `fit + =ö + fāmīl` and `qāčöqwil` = `qāč + =ö + qwil`; clarified `=ö` as a conjoining clitic and distinguished it from `-a-` and `=a`.
+- Learner blob SHA `0a2f60bef604502883cd36902426fbd752dfafb3`; fetch-back verified. No main/catalog/manifest/production/live-site change.
+- These are alignment corrections against existing project evidence, not fresh visual inspection of Belelli pp.213–226 or new WAV verification. Harsini speaker review, Sorani proofreading and independent pedagogical review remain pending. HOLD.
