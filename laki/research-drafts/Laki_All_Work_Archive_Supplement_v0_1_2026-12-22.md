@@ -1682,3 +1682,9 @@ Structural inventory OK؛ publication HOLD. هیچ learner draft، numbering، c
 پەڕگە: Laki_Source_Recovery_and_Publication_Blocker_Queue_2026-12-24.md؛ SHA `86f67de2020bf3b403ef8c83cc26db49544e1a14`. publication هەردوو کۆرس HOLD ـە؛ هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 227 — Course 2 Lessons 01–40 SHA-lineage verification (2026-12-24)
+
+
+A complete batch verification compared the current Git tree blob SHA for each of the 40 Course 2 learner drafts in `laki/learner-drafts/` with the 40 corresponding source-audit files in `laki/research-drafts/`. Every current learner SHA was found among the 40 matching audit files' recorded 40-character hashes (Lessons 01–40: 40/40 matched; no unmatched lesson). Some audit files also retain earlier SHA values as historical lineage; these are not failures because the current SHA is present. This verifies file-level learner-to-audit linkage only; it does not validate source locators, linguistic accuracy, examples, or prove that every audit claim has been rechecked. Course 2 remains HOLD for publication because curriculum numbering, source recovery, variety validation, and learner-language QA blockers remain open. No learner draft, numbering, catalog, manifest, main branch, or live site was changed by this audit.
