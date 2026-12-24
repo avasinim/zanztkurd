@@ -2069,3 +2069,10 @@ Learner draft `laki/learner-drafts/Course2_Lesson18_Harsini_Infinitive_and_Past_
 Learner draft `laki/learner-drafts/Course2_Lesson19_Harsini_Preterite_and_Imperfect_Learner_Draft_2026-12-21.md`, SHA `52640914b718e3c671dd69fcdba995e7ed3bb13d`. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; 3 half-spaces; five quiz items and key; four analytical questions and guidance; sources present. Repaired malformed Markdown table structure by moving separator directly under paradigm header and relocating explanatory note after table; removed unmatched bold marker after footer. No linguistic forms/glosses changed. Retained `yā-`/`yāšt-` alternants, uncertainty of `-ā-` (346), and `=a` IND vs DEM distinction. Printed pp.169–172/Table14, WAV listening, Harsin speaker validation and Sorani proofreading pending. Lesson19 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 284 — Course2 Lesson20 Perfect/Pluperfect static QA (2026-12-24)
+
+Learner draft `laki/learner-drafts/Course2_Lesson20_Harsini_Perfect_and_Pluperfect_Learner_Draft_2026-12-21.md`, SHA `c4f71762ca4a6f9aad2b3d9fd54d4e5f24d4955a`. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; 0 half-spaces; five quiz items and key; four analytical questions and guidance; sources present. Removed unmatched Markdown `**` after footer; no linguistic content changed. Three Markdown tables inspected and separators correctly placed. Perfect/Pluperfect distinction retained; /ī/ in 3SG kept as `NA`; conditioned /s/ in `=as` retained. Fattah-mediated (351) separated from direct Harsin corpus example (352); source order `xwird=ü` before `mird=ü` preserved; contextual interpretation in (353) does not alter morphological Pluperfect analysis. Printed pp.173–176 and examples (349), (351)–(353), WAV listening, Harsin speaker validation and Sorani proofreading pending. Lesson20 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
