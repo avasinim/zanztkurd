@@ -52,3 +52,16 @@ However, this does **not** recover the original historical Lesson 1 wording. The
 Research-only audit. No learner draft, numbering, syllabus manifest, catalog, `main`, production data, or live site changed. Course1 remains HOLD; Course2 status is unchanged.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 8. Follow-up: suitable general-linguistics sources located (2026-12-24)
+
+The theoretical-source gap was investigated after this audit was drafted. Two suitable academic sources were located and their relevant sections checked:
+
+1. Chambers, J. K., and Peter Trudgill. 1998. *Dialectology*, 2nd ed. Cambridge University Press, Chapter 1 “Dialect and language”, especially pp. 3–5. The publisher excerpt directly supports treating “variety” as a neutral descriptive label, explains that language/dialect boundaries are not determined by mutual intelligibility alone, and distinguishes accent from dialect. Official publisher excerpt: https://assets.cambridge.org/97805215/93786/excerpt/9780521593786_excerpt.pdf.
+2. Anderson, Catherine; Bronwyn Bjorkman; Derek Denis; Julianne Doner; Margaret Grant; Nathan Sanders; and Ai Taniguchi. *Essentials of Linguistics*, 2nd ed. eCampusOntario, CC BY-NC-SA 4.0. Chapter 10, especially §10.2 “Language varies” (printed p.606), introduces language/dialect/variety and emphasizes variation within and across varieties. The book also provides introductory discussion of scientific language study and corpora in Chapter 1. Open textbook: https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/.
+3. Wardhaugh, Ronald, and Janet M. Fuller. 2015. *An Introduction to Sociolinguistics*, 7th ed. Wiley Blackwell, Chapter 2 “Languages, Dialects, and Varieties”, especially pp. 27–38. This is a useful additional reference for the broad cover-term “variety” and the social/geographical dimensions of variation. Publisher/book preview: https://cur.ac.rw/mis/main/library/documents/book_file/digital-6478680e1ec3e8.70699086.pdf.
+
+**Updated finding:** the project no longer lacks an identifiable general-linguistics source. The remaining gap is editorial integration and page-specific citation into the Sorani module, followed by accurate Laki-language adaptation. The module itself was not edited in this follow-up; no theoretical wording is represented as already source-checked inside the learner draft. Do not define “language” and “dialect” as a rigid universal binary; explicitly note that mutual intelligibility alone is insufficient and that social, historical, political and cultural factors can also shape labels.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
