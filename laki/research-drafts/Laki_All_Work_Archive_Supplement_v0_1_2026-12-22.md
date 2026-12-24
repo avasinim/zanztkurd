@@ -1644,3 +1644,14 @@ Archive v1.3 مەودای گشتیی هەردوو کۆرس تۆمار دەکات
 Auditی ورد: Laki_Historical_Syllabus_Source_Reconciliation_Audit_2026-12-24.md؛ SHA `dd92ad77678e6a7c6a6e1764655e54621842a8b0`. هەردوو کۆرس HOLD؛ هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا. هەنگاوی داهاتوو source-to-draft mapping ـە بە بەڵگە و locator، بەبێ پڕکردنەوەی کەلێنەکان بە خەیاڵ.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٢٣ — خشتەی هاوتاکردنی سیلابسی مێژوویی و ڕەشنووسە ئێستاییەکان — 2026-12-24
+
+دوو crosswalkی تەواو دروست کران: Course2، ٤٠ ڕەشنووس بە theme ـە پێشنیارکراوەکان و continuity indexی ٣٥–٧٧ بەستراوەتەوە بە شێوەی candidate overlap، no direct match یان conflict؛ Course1، ٢١ پەڕگە بە مەودای مێژوویی Lessons1–25 بەستراونەتەوە. هیچ پەیوەندییەکی thematic وەک هاوتاییی ژمارەییی دڵنیا پیشان نەدراوە.
+
+Course2 crosswalk: Course2_24_Theme_to_40_Draft_and_Historical_35_77_Crosswalk_2026-12-24.md؛ SHA `d2be5f46845ffdd5c9c158827e1590cd4e48ea63`. Course1 crosswalk: Course1_Historical_25_Lesson_Scope_to_21_Current_Files_Crosswalk_2026-12-24.md؛ SHA `275fff68528b12a86aa287cac4a0c8fc5093820b0`.
+
+ناهاوتاییی مێژوویی Lesson1ی Course1 و Lesson01ی ئێستا، overlapی L03/L32–35، L04/L36، L14/L38 و ناهاوتاییی ٣٥–٤٠ی Course2 بەبێ بڕیاری خاوەن پڕۆژە چارەسەر نەکراون. هەردوو کۆرس HOLD؛ هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
