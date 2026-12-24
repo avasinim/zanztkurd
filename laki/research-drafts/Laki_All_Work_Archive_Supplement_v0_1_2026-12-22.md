@@ -1810,3 +1810,10 @@ All 40 Course2 learner drafts were scanned for footer count, malformed `#**` hea
 Refreshed and verified the current learner-draft and source-audit blob SHAs for Course2 Lessons05, 12, 26, and 31 in `Course2_Lessons05_12_26_31_Personal_Indefinite_Reflexive_Reciprocal_Cross_Audit_v0_1_2026-12-24.md`. The table now reflects the current branch versions, including the latest Lesson26 learner revision and Lesson31 Markdown-only correction. No learner lesson content was changed in this provenance update. Print-image inspection, WAV listening, Harsin speaker validation, and Sorani proofreading remain open; publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 245 — Lesson05 source-audit stale /n/ statement corrected (2026-12-24)
+
+Corrected a stale sentence in the Lesson05 source audit that said the final-/n/ note in `mi(n)` and `tö(n)` was absent from the learner draft. The current learner draft already contains the evidence-limited note; the audit now reflects the 2026-12-23 addition and retains print-image inspection of Table 7 as pending. No learner-facing text or linguistic analysis changed. Source-audit blob SHA after fetch-back: `cec628a3992eee25a70f90b403229e7984b9d9c1`. The stale contradictory sentence is no longer present. WAV listening, Harsin speaker review, and Sorani proofreading remain open; Course2 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
