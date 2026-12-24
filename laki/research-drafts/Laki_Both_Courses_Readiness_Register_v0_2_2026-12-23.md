@@ -2635,3 +2635,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Table 8 bound-pronoun forms are present. Full independent-pronoun Table 7 is intentionally not inserted until printed-image inspection; do not infer missing table details from PDF text alone.
 - No learner edit made. Source audit append commit `132970570d7cfc7a1de29a883bdace74211845bf`, audit blob `9c9d4dd66bea6c10e0ffbf2fae8fc021556c2027`.
 - Printed Table 7/Table 8 and pp.97–100 image inspection, corpus WAV listening, Harsin speaker approval, and Sorani proofreading remain pending. Review of `awāna` context and `bad=yān=a` gloss also remains open. Lesson05 remains HOLD. No main/catalog/manifest/production/live-site change.
+
+## §270 — Course2 Lesson06 demonstratives static QA — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson06_Harsini_Demonstrative_Adjectives_and_Pronouns_Learner_Draft_2026-12-21.md`, SHA `41747a181b6d5ecd80f5e8d282a28ecc0d2fa5fa`.
+- Static QA: one Avasin footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; three half-spaces; Tables 10 and 11 present; quiz and answer key present.
+- Example references for ranges (130–135) and (136–141) are not individually numbered on every learner table/list row; preserve this as a source-image cross-check item, do not invent missing numbering. The Fattah-derived example `yānala=ö awānala birā=n` is correctly distinguished from direct Harsin corpus examples.
+- No learner edit made. Audit append commit `a3292c5307355ce34943c63026354d47f84c38f0`, audit blob `29d36a10eab43080af814df931e272bc6b6e059d`.
+- Printed page images pp.103–107 and pp.87–88, WAV listening, Harsin speaker approval, Sorani proofreading, and full context audit of `=a` remain pending. Lesson06 remains HOLD. No main/catalog/manifest/production/live-site change.
