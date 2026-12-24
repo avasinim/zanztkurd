@@ -117,3 +117,14 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - ئەم نوێکردنەوەیە تەنیا lineageی نوێی learner draft و تۆماری چاکسازیی پێشوو دەگرێتەوە؛ پشکنینی وێنە/WAV و پەسەندی قسەکەر نییە. دۆخی بڵاوکردنەوە `HOLD`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## QAی ساختاری و lineage — 2026-12-24
+
+- Learner draft SHAی پشکنراو: `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7`؛ لەم پشکنینەدا دەقی فێرخواز دەستکاری نەکرا.
+- Static QA: یەک footer؛ triple-ی = 0؛ U+FFFD = 0؛ bidi controls = 0؛ نیم‌مەودا 12؛ پێنج پرسیاری تاقیکردنەوە و کلیلی وەڵام؛ چوار پرسیاری شیکاری و کلیلی وەڵام؛ بەشی سەرچاوە هەیە؛ نیشانەکانی bold ژمارەیەکی جووتن؛ خشتەی Table 9 و خشتەی نموونەکان لە Markdownدا پشکنران.
+- چوار پرسیاری شیکارییەکان لە کۆتایی وانەدا بە ژمارەی کوردی هاتوون؛ پشکنینی دەقەکە پشتڕاستی کردەوە کە هەموویان هەن. نیشانەی `=`، جیاوازیی `yak` و `yaktir(ik)ī`، و جیاوازیی `=a`ی CMPD/IND/DRCT پارێزراون.
+- هیچ فۆرم یان نموونەی نوێ زیاد نەکرا؛ بەڵگەی بەرکاری ڕاستەوخۆ لە وەسفی سەرچاوە جیا کراوەتەوە لەو نموونانەی لەم وانەدا بە ڕاستەوخۆ پیشان دراون.
+- Printed pp.100–103، Table 9 و footnotes 114–115، WAV/transcript alignment بۆ نموونەکان، پشکنینی گفتوگۆی `laki_conv_1` 14:57–15:01، Harsin speaker validation و Sorani proofreading هێشتا ماون. Lesson26 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
+
+**کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
