@@ -1,0 +1,86 @@
+# Course2 Crosswalk: Proposed 24 Themes, Current 40 Drafts, Historical Lessons 35–77
+Date: 2026-12-24
+Branch: `work/laki-course-completion-2026-12-21`
+
+## Source basis
+- `Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx`, §3, pp.1–2: Course2's proposed outline is described as 24 themes; the historical 35–77 continuity index is separately described as an index, not original lesson texts.
+- `README_Avasin_Laki_Update_2026-12-06.txt`: a later continuation checkpoint assigns a different topic sequence to 35–40 and explicitly warns of conflict with the 2026-11-28 snapshot.
+- Current branch inventory: exactly 40 numbered Course2 learner-draft files (Lessons01–40).
+- The proposed outline is presented in the snapshot as grouped topic areas, not as a verified numbered list of 24 individual lesson titles. This crosswalk therefore uses thematic clusters, not fabricated theme numbers.
+
+## Status definitions
+- **Candidate thematic overlap:** topic appears related to a proposed theme and/or historical continuity block; this does not establish a one-to-one mapping.
+- **No direct match established:** the recovered 35–77 index does not provide an explicit title that can safely be matched.
+- **Conflict:** current branch numbering differs from the later 2026-12-06 checkpoint. No renumbering is authorized by this audit.
+
+## Current 40-draft crosswalk
+
+| Current draft | Current topic | Proposed theme cluster(s) | Historical 35–77 index relation | Mapping status / caveat |
+|---:|---|---|---|---|
+| 01 | Word formation introduction | Morphemes and word structure; word formation | 66–72 (word formation, reduplication, compounding, derivational affixes; related but not identical) | Candidate thematic overlap; not a historical lesson-number match |
+| 02 | Nouns, noun phrase, Ezafe | Nouns, number, gender, definiteness; nominal relations | 41–46 (noun number, definiteness, gender, unmarked nouns, plural, Ezafe); 66–71 (NP/Ezafe) | Candidate overlap; exact source and dialect mapping required |
+| 03 | Adpositions | Adpositions | 61–65 (adpositions and clauses) | Candidate overlap; later advanced adposition drafts may overlap |
+| 04 | Conjunctions | Coordination, subordination, clause types | 61–65 (conjunctions, main/subordinate clauses) | Foundational/advanced overlap with L36; owner decision if one official slot |
+| 05 | Independent and bound personal pronouns | Pronouns and clitics | 47–54 (independent/bound pronouns, possession, reflexives) | Candidate overlap; preserve subject affix vs object clitic distinction |
+| 06 | Demonstrative adjectives and pronouns | Pronouns and clitics | 47–54 (demonstratives) | Candidate overlap |
+| 07 | Interrogatives | Pronouns and clitics | 47–54 (interrogatives) | Candidate overlap |
+| 08 | Adverbs | Adjectives/comparison; adverbs/discourse particles | 55–60 (adverbs, discourse particles) | Candidate overlap |
+| 09 | Adjectives and comparison | Adjectives and comparison | 47–54 (adjectives and comparison) | Candidate overlap; compare with L30 adverbial use |
+| 10 | Cardinal and ordinal numerals | Numerals and classifiers | 55–60 (numerals, classifiers, measure words) | Candidate overlap |
+| 11 | Classifiers and measure words | Numerals and classifiers | 55–60 (classifiers and measure words) | Candidate overlap |
+| 12 | Indefinite pronouns and adjectives | Pronouns/clitics; nominal definiteness | 55–60 (indefinites) | Candidate overlap; compare L31 and L40 |
+| 13 | Causative and transitivizing verbs | Verbal roots/stems; complex predicates/auxiliaries | 73–77 (verbal paradigms) | Broad verbal relation only; historical index has no explicit causative lesson title |
+| 14 | Complex verbs, light verbs, particles | Complex predicates/auxiliaries; word formation | 35–40 (word formation/conversion/compounds); 66–72 (complex word formation) | Broad relation; historical sequence does not confirm same lesson number |
+| 15 | Present clitic copula | Person/number; tense/aspect; verbal inflection | 73–77 (verbal paradigms) | Broad verbal relation; keep COP and clitic categories distinct |
+| 16 | Discourse particles and additive clitic | Discourse particles; pronouns/clitics | 55–60 (discourse particles) | Candidate overlap; compare L37 |
+| 17 | Personal endings | Person/number; verbal inflection | 73–77 (person and verbal paradigms) | Candidate overlap |
+| 18 | Infinitive and past participle | Verbal roots/stems; tense/aspect | 73–77 (verbal sequence; no explicit historical non-finite title) | Broad relation; historical exact placement not established |
+| 19 | Preterite and imperfect | Tense and aspect; verbal inflection | 73–75 (present/past paradigms, imperfective) | Candidate overlap |
+| 20 | Perfect and pluperfect | Tense and aspect; verbal inflection | 73–75 (verbal paradigms; exact perfect/pluperfect slot not explicit) | Broad relation; check continuation checkpoint conflict |
+| 21 | Existential forms | Sentence structure; nominal predicates | No exact historical lesson title in 35–77 index | No direct match established |
+| 22 | Possessive verb dāštin/dir- | Complex predicates/auxiliaries; verbal inflection | No exact historical lesson title in 35–77 index | No direct match established; variety-specific evidence required |
+| 23 | Present indicative, subjunctive, imperative | Mood; tense/aspect; negation | 76–77 (present subjunctive, imperative, prohibitive; past subjunctive) | Candidate overlap; preserve distinctions between present indicative and moods |
+| 24 | Verbal system and stem alternations | Verbal roots/stems; tense/aspect | 73–77 (verbal stems and paradigms) | Candidate overlap |
+| 25 | Passive constructions | Verbal inflection; sentence structure | No exact historical lesson title in 35–77 index | No direct match established |
+| 26 | Reflexive and reciprocal forms | Pronouns and clitics | 47–54 (reflexives/reciprocals) | Candidate overlap |
+| 27 | Relative and demonstrative particles | Pronouns/clitics; clause types | 47–54 (demonstratives); 61–65 (main/subordinate clauses) | Cross-domain candidate; exact slot unresolved |
+| 28 | Verb bīn/become | Complex predicates and auxiliaries; verbal roots/stems | No exact historical lesson title in 35–77 index | No direct match established |
+| 29 | Modal and negative prefixes | Mood; negation | 76–77 (mood/imperative/prohibitive); 73–77 (verbal paradigms) | Candidate overlap; negative morphology not separately numbered |
+| 30 | Adjectives used adverbially | Adjectives and comparison; adverbs | 47–60 (adjectives, adverbs) | Candidate overlap; grammatical conversion vs syntactic function requires evidence |
+| 31 | Negative indefinites | Negation; pronouns/clitics | 55–60 (indefinites) | Candidate overlap; negative scope needs separate analysis |
+| 32 | Adpositional clitics and verbal particles | Adpositions; pronouns/clitics; clause structure | 61–65 (adpositions/clauses); 55–60 (discourse particles) | Cross-domain candidate; compare L03, L33–35, L37 |
+| 33 | Prepositions, bound pronouns, morphophonology | Adpositions; pronouns/clitics | 47–54 (bound pronouns); 61–65 (adpositions) | Candidate overlap; keep clitic attachment and sound alternation separate |
+| 34 | Circumpositions and postposed clitics | Adpositions; pronouns/clitics | 61–65 (adpositions and clauses) | Candidate overlap |
+| 35 | Secondary prepositions arin/varin | Adpositions | 61–65 (adpositions) | Conflicts with earlier checkpoint's Past Subjunctive label for Lesson35 |
+| 36 | Disjunctive and negative paired conjunctions | Coordination, subordination | 61–65 (conjunctions/clauses) | Overlaps L04; conflicts with earlier checkpoint's Present Perfect label for Lesson36 |
+| 37 | Postverbal particles and functions | Discourse particles; clitics | 55–60 (discourse particles) | Conflicts with earlier checkpoint's Pluperfect label for Lesson37 |
+| 38 | Complex verbs, light verbs, lexical alternation | Complex predicates/auxiliaries; word formation | 35–40 (word formation/conversion/compounds); 66–72 (complex word formation) | Overlaps L14; conflicts with earlier checkpoint's Non-finite Verbal Forms label for Lesson38 |
+| 39 | Definite suffix vs clitic =a | Nouns, definiteness; nominal affixes | 41–46 (definiteness, noun morphology) | Candidate overlap; preserve suffix vs clitic distinction; conflicts with earlier checkpoint's verbal-system summary label for Lesson39 |
+| 40 | Indefinite suffixes -e/-ī/-īk | Nouns, definiteness; nominal affixes | 41–46 (indefiniteness/noun morphology); 55–60 (indefinites) | Candidate overlap; preserve uncertain analyses; conflicts with earlier checkpoint's Coordination label for Lesson40 |
+
+## Structural conclusions
+1. The 40 current drafts cover several proposed Course2 theme clusters, but the available source records do not establish that the current 40-file sequence is the official implementation of the proposed 24-theme outline.
+2. The historical 35–77 continuity index is a separate historical record. It contains broad groupings for 35–72 and verbal paradigms 73–77; it is not the source text for every lesson.
+3. Current Lessons35–40 conflict with the 2026-12-06 continuation checkpoint:
+   - Current branch: secondary prepositions; paired conjunctions; postverbal particles; complex/light verbs; definiteness suffix vs clitic; indefiniteness suffixes.
+   - 2026-12-06 checkpoint: past subjunctive; present perfect; pluperfect; non-finite forms; verbal-system summary; coordination.
+   These cannot be reconciled by guessing. Preserve both records until the owner selects the authoritative sequence or earlier source texts are recovered.
+4. Overlap clusters needing a curriculum decision include L03 ↔ L32–35 (adpositions); L04 ↔ L36 (conjunctions); L14 ↔ L38 (complex/light verbs); L05/L12/L26/L31 (pronouns, indefinites, reflexives); L02 ↔ L39/L40 (nominal definiteness/indefiniteness); L08/L09 ↔ L30 (adjective/adverb functions).
+5. No direct historical 35–77 title is established for current L21, L22, L25, or L28 from the recovered index. Do not invent a historical number for these topics.
+6. Source-level validation remains separate from this curriculum crosswalk. The crosswalk does not certify every Laki form, gloss, analysis, or dialect attribution.
+
+## Decisions required before official Course2 sequencing
+- Confirm whether the intended learner curriculum is 24 thematic units, 40 lessons, or a new approved structure.
+- Confirm whether the 2026-12-06 35–40 sequence supersedes the current branch sequence, or whether the current 35–40 sequence is authoritative.
+- Decide whether L36 is an advanced conjunction workshop or should be merged into/placed after L04.
+- Decide the boundary between foundational adpositions (L03) and advanced adpositional clitics/circumpositions (L32–35).
+- Decide whether L14 and L38 are separate (general overview vs lexical alternation workshop) or duplicate.
+- Confirm dialect coverage and the role of Harsin-only evidence in the final course.
+
+## Controlled next step
+Create the corresponding Course1 source-to-draft map, then conduct owner-level curriculum decisions. After those decisions, prepare an approved syllabus manifest and only then restructure learner-facing lessons. No automatic translation of Sorani scaffolding into Laki is authorized.
+
+## Safety and change record
+This is a research-only crosswalk. No learner draft, numbering, syllabus manifest, catalog, `main`, production data, or live site was changed. Course2 remains **HOLD**.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
