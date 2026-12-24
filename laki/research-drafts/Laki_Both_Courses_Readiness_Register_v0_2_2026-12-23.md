@@ -1183,3 +1183,11 @@
 - Cross-audit: `Course2_Lessons04_36_Conjunctions_Cross_Audit_v0_1_2026-12-23.md`؛ commit `1f7772ee3fb595f4ea3a05a31f5634bdcf0144e5`.
 - جیاوازیی =ö و =īš، yāی تاک و دووبارەکراو، و na … (=ö) na پارێزرا؛ نموونەی (412) بە locatorی ڕاستەقینەی §3.14.1 (p.196) هێڵدرایەوە، نەک §3.12.
 - QAی سادە: زنجیرەی سێ «ی» سفر لە هەردوو ڕەشنووسەکەدا. گەیتە چاپ/WAV/قسەکەر/proofread/QAی فنی ماون؛ دۆخ `HOLD`، activation/deployment نەکرا.
+
+
+## ١٢٠. پشکنینی بەراوردی وانەکانی ١، ١٥، ١٦ و ٣٥ — 2026-12-23
+
+- Cross-reference لە هەر چوار وانەکەدا زیاد کرا و fetch-back کرا: L1 `19452dc86517c6ec902e9495d847d6dbd2d0a525`؛ L15 `7277fc9edba41cdd5ef8d7b01ca4c49498ce0602`؛ L16 `b8855701b69ef6ffe1a4129821639bbeac93f760`؛ L35 `73bd9cd4ee2bb680418153b84a5aea285131176d`.
+- Cross-audit: `Course2_Lessons01_15_16_35_Word_Formation_Copula_Discourse_Clitics_Cross_Audit_v0_1_2026-12-23.md`؛ commit `f4973cb8efd03617f273d409b2516ccb148a7c45`.
+- سنووری وشەسازی/گەردان/کلیتیک، کۆپولای بەستراو/جێناوی بەستراو، =īš/هاوبەستەر، و arin/varin لە va-n=ī جیا کرانەوە. ناهاوتاییی žin.šü=an بە نادڵنیایی ماوەتەوە.
+- QAی سادە: زنجیرەی سێ «ی» سفر لە هەر چوار ڕەشنووسەکەدا. گەیتە چاپ/WAV/قسەکەر/proofread/QAی فنی ماون؛ دۆخ `HOLD`، activation/deployment نەکرا.
