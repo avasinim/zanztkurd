@@ -97,3 +97,13 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 - ئەم تۆمارە تەنیا lineage/وەشانە؛ پشکنینی نوێی وێنە، WAV، قسەکەری هارسین یان Sorani proofreading نییە. دۆخی پشکنینی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## QAی ساختاری و lineage — 2026-12-24
+
+- Learner draftی پشکنراو: `laki/learner-drafts/Course2_Lesson30_Harsini_Adjectives_Used_Adverbially_Learner_Draft_2026-12-22.md`؛ SHA `e1a510f45a43ed2b4a050f7199693fa10ab57c31`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 1؛ پێنج پرسیاری تاقیکردنەوە و کلیلی وەڵام؛ چوار پرسیاری شیکاری و کلیلی وەڵام؛ بەشی سەرچاوە هەیە؛ 48 نیشانەی bold ژمارەیەکی جووتە؛ خشتەی نموونەکان 2 ڕیزی داتا و separatorی دروستی هەیە؛ fenced-code markers هاوتان.
+- جیاوازیی `zü`ی کاتی ‘early’ لە `zü`ی چۆنیەتی ‘quickly’ پارێزراوە؛ `dīr` ‘late’ لە `dir` ‘outside’ بە نیشانەی درێژیی دەنگ جیا کراوەتەوە. بۆ [1:63] ڕستەی تەواو دروست نەکراوە؛ بۆ [2:106] فۆرمی فەرهەنگی و وەرگێڕانی سەرچاوە هاتووە بەبێ segmentation/glossی داهێنراو.
+- Printed pp.126–127، lexicon p.457، transcript locators [1:63], [2:106], [2:36]، WAV/transcript alignment، Harsin speaker validation و Sorani proofreading هێشتا ماون. ئەم QAیە تەنیا ساختارییە؛ پشکنینی نوێی وێنە و دەنگ نییە. Lesson30 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
+
+**کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
