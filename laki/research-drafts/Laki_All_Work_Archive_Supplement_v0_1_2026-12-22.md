@@ -1288,3 +1288,14 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - هیچ نموونەی نوێ یان یاسای گشتیی نوێ زیاد نەکرا؛ پشکنینی وێنە، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ١٩٣ — بەراوردی ژمارە و پۆلێنکەر لە Course2 Lessons10–11
+
+- `si čwār gila āyl` [5:45] لە L10 و L11 بە دوو ئەرکی تەواوکەر شیکراوەتەوە: مەودای ژمارەیی «سێ یان چوار» و پۆلێنکەری `gila`. ناوی ژمێردراو `āyl` بە تاک دەمێنێتەوە.
+- تەنیا `gila` وەک پۆلێنکەری کۆرپەسیی بەردەست پشتڕاست کراوەتەوە؛ فۆرمەکانی Fattah بە بەڵگەی ناوبژیوانی هەژمار دەکرێن.
+- SHAی L10 learner: `109a7168104187fd975b503cddad664701181dd6`; SHAی L10 source audit: `05b7dee16a46758a400907c60427f092a77e878d`; SHAی L11 learner: `2103ac42b79369723917358d49aef5c18cf9eda0`.
+- Cross-auditی L09–12 نوێ کرایەوە و SHAی کۆنی L10 لە تۆماری lineage ڕاست کرایەوە: `26c57fe03a3cf7917c2ece1784d3bdf9a3613491`.
+- هیچ گۆڕانکارییەک لە learner draft، main، catalog یان production نەکرا. پشکنینی وێنە، WAV، قسەکەری هارسین و Sorani proofreading هێشتا ماون؛ publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
