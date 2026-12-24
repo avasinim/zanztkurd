@@ -82,3 +82,10 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## تۆماری فۆرمات — 2026-12-24
+
+- Learner draftی هاوتاکراو: `e1a510f45a43ed2b4a050f7199693fa10ab57c31`.
+- چاکسازی تەنیا نیشانەی Markdownی بێ‌جوت بوو؛ هیچ نموونە، gloss، segmentation یان یاسای زمانەوانی نەگۆڕدرا.
+- QAی فۆرمات تەنیا؛ دۆخی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
