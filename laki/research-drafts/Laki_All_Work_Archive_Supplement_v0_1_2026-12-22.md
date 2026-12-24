@@ -1056,4 +1056,13 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - SHAی کۆنی audit بە SHAی ڕاستی وەشانی ئێستا جێگرەوە کرا و پشکنینی ناوەڕۆکی نوێ تۆمار کرا؛ audit blob: `a85adcd1df2ed99c2ba4a21275a198c52451e33a`.
 - print-imageی p.141، فەرهەنگ p.448، WAV، پەسەندی قسەکەر و proofreadی سۆرانی ماون؛ publication HOLD.
 
+
+
+## پاشکۆی ١٦٨ — پشکنینی ناوەڕۆکی وانەی ٣٦ — 2026-12-24
+
+- SHAی learner draftی وانەی ٣٦: `c94a80793e118358dbe82eab91d6dc9a34b256bf`؛ نموونەکانی (299)–(300) لە §3.12، p.144 بە دەقی PDF بەراورد کران و هاوتا بوون.
+- `baʕdan=a` و `řün=a` بە `IND` گڵۆس کراون؛ `řün` = butter؛ `=ö` لە فۆرمی ڕاستەقینەی (300) نییە و زیاد نەکراوە.
+- SHAی کۆنی audit چاک کرا؛ blobی نوێ `59942e8cb773b2b1a95c71731cef13f09aa6b95e`.
+- نموونەی (412) لەم هەنگاوەدا دووبارە نەخوێندرایەوە؛ پشکنینی print-image، WAV، قسەکەر و proofreadی سۆرانی ماون. publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
