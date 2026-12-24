@@ -2925,3 +2925,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed p.142 و WAV/transcriptی [5:52], [2:78], [1:116], [6:71], [2:14], [4:68], [7:67] نوێ پشکنین/گوێگرتن نەکراون؛ Harsin speaker validation و Sorani/teaching proofreading pending. Lesson34 HOLD؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §299 — وانەی ٣٥: هاوەڵپێوەندە لاوەکییەکانی arin/varin — 2026-12-24
+
+- Learner draft: `laki/learner-drafts/Course2_Lesson35_Harsini_Secondary_Prepositions_Arin_Varin_Learner_Draft_2026-12-22.md`; SHA `e5bd20aeea9851bfe15cc7f3a03af3d4845d7212`. هیچ دەستکاریی ناوەڕۆکی فێرخواز پێویست نەبوو.
+- QAی ستاتیکی: 7,739 پیت؛ footer 1؛ triple-ya 0؛ U+FFFD 0؛ bidi controls 0؛ U+200C 4؛ 5 quiz items؛ 4 analytical questions/key؛ source section؛ 25 جووت bold؛ خشتەی بەراورد 3 ڕیزی داتا.
+- نموونەکانی (282)–(284) و جیاوازیی `arin=e` (Goal/Recipient)، `arin=ī` (Source/Origin)، `varin=ī=a` (Means/Instrument + IND) لە auditی دەقی سەرچاوەدا هاوتا بوون؛ هیچ فۆرمێک زیاد یان normalize نەکرا.
+- پشکنینی وێنەی چاپکراو، فەرهەنگ p.448، WAV/transcript [1:101], [4:62], [5:43]، قسەکەری هارسین و Sorani/teaching proofreading ماونەتەوە. Lesson35 `HOLD`؛ CI success پشتڕاست نەکراوەتەوە.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ publication/activation نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
