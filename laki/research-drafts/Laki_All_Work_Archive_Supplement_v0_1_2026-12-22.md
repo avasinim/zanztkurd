@@ -1038,4 +1038,13 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - ناکۆکیی سێ زنجیرەی ٣٥–٤٠ هێشتا چارەسەر نەکراوە. هیچ گۆڕانکارییەک لە ژمارەدانان، فایلەکان، main یان ماڵپەڕی زیندوو نەکرا.
 - دۆخی publication HOLD ـە؛ print-image، WAV، speaker validation و Sorani proofreading هێشتا بە پێی وانەکان ماون.
 
+
+
+## پاشکۆی ١٦٦ — QAی ساختاریی وانەکانی ٣٥–٤٠ — 2026-12-23
+
+- L35–L39 هەر یەک ٥ ڕاهێنان، ٥ تاقیکردنەوە و ٤ پرسیاری شیکارییان هەیە.
+- L40: ٧ ڕاهێنان، ٥ تاقیکردنەوە و ٤ پرسیاری شیکاری؛ ئەم ژمارەیە بە تایبەتی جیاوازە.
+- هەموو ٦ فایلەکە footerی کۆتاییان هەیە؛ triple-ya = 0؛ نیشانەی U+FFFD = 0.
+- QAی ساختاری بەڵگەی دروستی ناوەڕۆکی زمانەوانی نییە. Lineageی source audit، سیلابسی فەرمی، print-image، WAV، speaker validation و proofreadی سۆرانی هێشتا کراوەن؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
