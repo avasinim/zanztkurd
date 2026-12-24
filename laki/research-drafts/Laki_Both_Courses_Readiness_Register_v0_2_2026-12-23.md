@@ -1660,4 +1660,11 @@
 - QAی Unicode دووبارە کرا: triple-ya = 0 و U+FFFD = 0 لە هەردوو learner draft.
 - print-image، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD.
 
+## ١٧٨. کۆتایی‌کردنی چاکسازیی triple-ya لە وانەی ٦ — 2026-12-24
+
+- دوو دەرکەوتنی ماوەی `ئاماژەییی` بۆ `ئاماژەیی` ڕێکخران؛ SHAی learner draft: `41747a181b6d5ecd80f5e8d282a28ecc0d2fa5fa`.
+- Source audit blob: `4936a9d44533ebdb1dccb0bdb88c93745b42639e`.
+- پشکنینی دووبارەی Unicode: triple-ya = 0 و U+FFFD = 0. هیچ ناوەڕۆکی زمانەوانی نەگۆڕدرا.
+- پشکنینی چاپ، WAV، قسەکەری هارسین و Sorani proofreading ماون؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
