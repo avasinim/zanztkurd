@@ -1430,3 +1430,17 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٠٤ — ناسراویی، نەناسراویی و سنووری کلیتیک لە Course2 Lessons02–39–40
+
+- L02 `-á`ی DEF و `=a`ی CMPD؛ L39 `-a/-ka`ی DEF/VOC و `=a`ی IND/DRCT/COP؛ L40 `-e/-ī/-īk`ی INDF و occurrence ـەکانی `=a`/`=ö`.
+- `-á` ستڕێس وەردەگرێت؛ کلیتیکەکان ستڕێس‌دار نین. `=a`ی CMPD لە L02 لە کلیتیکەکانی IND/DRCT/COP جیا پارێزرا.
+- `-a/-ka`ی VOC لە DEF جیا کرا؛ فۆرمە نادیارەکانی (39)–(40) و (58) بێ بڕیاری کۆتایی ماونەتەوە.
+- `-e/-ī` نزیک لە جێگۆڕکێی ئازادن؛ `-īk` یاسای بێ‌مەرج نییە و `-ī` دەتوانێت لە ژینگەی پێش کلیتیکدا جێگەی بگرێتەوە.
+- Cross-audit `Course2_Lessons02_39_40_Definiteness_Indefiniteness_and_Clitic_Boundaries_Cross_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- SHAی learner: L02 `f48d939d3b42a19eba41aa600232e834fe10042f`; L39 `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280`; L40 `83acee7bd2384a9fe05d86ab17326450b41d4be4`.
+- SHAی audit: L02 `bebecaa842422d5687d0775e0db2ce28ad5733e1`; L39 `2d857fa193d0f94c0f64f307cffcba84b0201350`; L40 `9cda77854481f12b8da249b88c31a96192f83b25`.
+- وێنە/WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
