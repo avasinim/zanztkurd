@@ -95,3 +95,13 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - ئەم نوێکردنەوەیە تۆماری وەشانە؛ پشکنینی نوێی وێنە/WAV یان پەسەندی قسەکەر نییە. کارە ماوەکانی سەرچاوە و Sorani proofreading هەر بەردەوامن؛ publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٩. QAی ساختاری و lineage — 2026-12-24
+
+- Learner draft SHA: `0e9c7a6e09068619939f1b74e7cabc721de190f4`؛ لەم قۆناغەدا هیچ دەستکارییەکی learner draft پێویست نەبوو.
+- Static QA: یەک footer؛ triple-ی = 0؛ U+FFFD = 0؛ bidi controls = 0؛ نیم‌مەودا 12؛ پێنج پرسیاری تاقیکردنەوە و کلیلی وەڵام؛ چوار پرسیاری شیکاری و ڕێنمایی وەڵام؛ بەشی سەرچاوە هەیە؛ 58 نیشانەی bold لە ژمارەیەکی جووتدا؛ خشتەی نموونە چوار ڕیزی هەیە و separatorی دروستە.
+- بنەمای پشکنینی سەرچاوەیی لە بەشی پێشوو پارێزراوە: -ir- بۆ PRS passive و -yā- بۆ PST passiveی کردارە سادەکان؛ *biř-, *biřir-, *niryā- بازسازی/پێشنیارن، لە فۆرمە تۆمارکراوەکانی möwřī, böwřire, manire جیا کراونەتەوە؛ سنووری causatives بە وردی پارێزراوە.
+- پشکنینی وێنەی pp.151–152، WAV/transcript alignment بۆ [1:90], [1:93], [1:102], [4:30]، Harsin speaker validation و Sorani proofreading هێشتا ئەنجام نەدراون. Lesson25 HOLD؛ هیچ publication/activation نییە و هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نەکراوە.
+
+**کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
