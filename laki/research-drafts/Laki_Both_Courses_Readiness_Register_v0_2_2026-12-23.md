@@ -1642,4 +1642,14 @@
 - Added questions test source-grounded distinctions: L01 relational `-ī` and uncertain `-e-` in `düredür`; L02 compound marker `=a` vs definite suffix `-a`; L03 `varin/arin` with bound pronouns; L04 `=a` as IND vs conjunction `yā`.
 - QA confirms footer, triple-ya = 0 and U+FFFD = 0 in all four learner drafts. This is structural/question-answer QA only; no new printed-image, WAV, speaker or Sorani review. Course2 publication HOLD.
 
+## ١٧٦. پشکنینی تاقیکردنەوە و lineageی وانەکانی ٥–٨ — 2026-12-24
+
+- L05 و L06 لە ٤ پرسیارەوە بۆ ٥ پرسیاری تاقیکردنەوە گەیشتن؛ L07 و L08 پێشتر ٥ پرسیاریان هەبوو و ژمارەکەیان پشتڕاست کرایەوە.
+- L05 learner `c92e7aa8e4b67baa286e6171e0f59c244336803f`; audit `05d6610e0d9acb104428ac53f75caf69421b4057`.
+- L06 learner `9ac194ab95c3a1437b6d33205dae95fd0f09bc3b`; audit `a725042ecd84d18e912b90be80b7c04764451348`.
+- L07 learner `23fcea7250bfbbc3858f378b5423ef6539819b1c`; audit `220ec3ccd79d21a915289da53aba185609a9a5bc`.
+- L08 learner `25b67eb801f6fa7bbe8dbe5a09fcc02088c9c080`; audit `621199d29e00a4460def1e8ccfb6384b7d5cdf7b`.
+- پرسیارە نوێیەکان لە بەڵگەی تۆمارکراوی Table 8 و §3.1.6.2 پشتگیری دەکرێن؛ هیچ فۆرم یان یاسای نوێی لەکی دروست نەکرا.
+- Footer و نیشانەی Unicode پشکنراون؛ پشکنینی print-image، WAV، speaker validation و Sorani proofreading ماون. publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
