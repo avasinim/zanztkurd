@@ -1922,3 +1922,9 @@ Re-fetched the Course1 Lesson07 learner draft from the active work branch (SHA `
 Re-fetched Course1 Lesson08 learner draft (SHA `57b112ba3b24bb0ef8e7392c49afbb21d7847db2`). Static QA: one Avasin footer, zero triple-`ی`, zero U+FFFD, zero bidi controls, and 14 half-spaces retained. Numbered sections run continuously 1–15; analytical exercises Q4–Q7 and additional test Q1–Q7 are present. The learner draft retains the searchable Bamberg digital readings `bowá`, `yáʕnī`, `döwím`, `maxār-àl-ī-tír`. Differing print-copy readings `bowú`, `yáʃní`, `dōwīm`, `maxār-àl-ì-tír`, and `žīn-ī` remain unresolved edition/transcription discrepancies; no silent normalization or substitution was made. No learner content edit was necessary. WAV checks `[5:21]`, `[6:147]`, Harsin speaker validation and Sorani proofreading remain pending. Lesson08 remains HOLD. No main, catalog, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 261 — Course1 Lesson09 source-gloss consistency and structural QA (2026-12-24)
+
+A re-fetch of the Course1 Lesson09 learner draft found two residual `BP.1SG` glosses, despite the prior source-image audit for p.169 recording `BP1SG` as the printed gloss. Both were aligned to `BP1SG`; no morphological analysis was altered. New learner blob SHA `4c4331eff20bb5152a57b16edfe2f549bbb09209`, fetch-back verified. Post-fix scan: one Avasin footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; seven half-spaces; `na-kwīš-a=m!` five times; short `na-kwiš-a=m!` zero; `BP1SG` twice; `BP.1SG` zero. Printed pp.67–68 and pp.168–169 had already been inspected. WAV checks `[2:15]`, `[2:16]`, `[laki_conv_1, 31:24–31:25]`, Harsin speaker validation and Sorani proofreading remain pending. Lesson09 remains HOLD. No main, catalog, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
