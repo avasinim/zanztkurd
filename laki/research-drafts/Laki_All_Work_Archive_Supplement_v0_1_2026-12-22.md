@@ -1538,3 +1538,16 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - پشکنینی وێنە، دەنگ، قسەکەر، proofreading و بڕیاری ژمارەدانان ماون؛ publication HOLD؛ main، catalog و live site untouched.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢١٢ — ڕێنووس و دەستنووسی پڕۆژەی ئاڤاسین
+
+- سیستەمی نووسین/ڕێنووس لە ترانسکریپشنی زانستی جیا کرا؛ ڕێنمایی ئاڤاسین بە ڕێککەوتنی ناوخۆیی پڕۆژە پارێزرا، نەک ستانداردی فەرمیی هەموو لەکی.
+- `-` و `=` نیشانەی سنووری مۆرفۆلۆژی/کلیتیک لە سەرچاوەن؛ بۆشایی و نیم‌مەودای U+200C بڕیاری دەستنووسن و پێویستیان بە ڕێنمایی جیاوازە.
+- `-á` و `=a`، هەروەها `-ī`ی نەناسراویی و `-ī`ی دروستکەرەوە، بە پێی کارکرد و شوێن جیاوازن.
+- خاڵبەندی و پێداچوونەوەی دەق پێشنیاری دەستنووسن؛ پێویستیان بە پەسەندی style guide و تاقیکردنەوەی RTL/چاپ هەیە.
+- SHAی نوێی learner لە مۆدیولی Writing Systems و Text Composition لە source audit ـەکانیاندا هێشتا نوێ نەکراوەتەوە؛ ئەم کێشەیە بە ئاشکرا تۆمار کرا.
+- Cross-audit: `Course1_Avasin_Orthography_Boundaries_Punctuation_and_Composition_Integrated_Cross_Audit_v0_1_2026-12-24.md`؛ commit `2236d0bb741a94234a7abd78a122ca5a06f1ace7`.
+- publication HOLD؛ پەسەندکردن، proofreading و rendering QA ماون. main، catalog و live site untouched.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
