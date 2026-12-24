@@ -2485,3 +2485,10 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 وێنەی چاپکراوی pp.67–68 پشکنران. لە p.67، §2.5.2 بە ڕوونی دەڵێت /n/ inserted یان لە حاڵەتی personal pronounsدا retained دەبێت. نموونەی (17) `tö-n=īž=a` ـە؛ p.68 نموونەی (18) `mi va-n=ī movāzibat bi-ka-m` و (19) `har si-n=īš kwiř=in` ـە. هەموو فۆرمەکان لە learner draft و auditدا لەگەڵ چاپ هاوتان؛ هیچ گۆڕانکاریی ناوەڕۆکی learner پێویست نەبوو. footnote 99 جیاوازیی /r/ لە هەندێک شێوەزاری SK باس دەکات، نەک هارسین. Source audit SHAی نوێ `f0ea3038061c6695036b5a476da4e9791f6254ba`. پشکنینی وێنە تەواوە؛ WAV، قسەکەری هارسین و Sorani proofreading ماون. Course1 HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+### §250 — ناکۆکیی گڵۆس/وەرگێڕانی نموونەی (12) لە Course1 L06 — 2026-12-24
+
+لە Belelli (2021)، §2.5.1، p.66، نموونەی (12) `*ma-wīn-in [møɥ'nɘn]` گڵۆسی `IND-see.PRS-1PL` هەیە، بەڵام وەرگێڕانی چاپکراوی ‘They see’ ـە. ئەمە ناکۆکیی کەسی ژمارەیە؛ هیچ کامەیان بەبێ بەڵگە چاک نەکراوە. وەرگێڕانی چاپکراوی نموونەکانی (11) و (13)یش لە learner draftدا زیاد کراون. Learner SHA `a7d765fef0be9d1b99d61e0f1c725134eec5045e`؛ source audit SHA `33a10c01ac022c91520103bb663a62cb671f5182`. پشکنینی دەقی PDF کراوە؛ وێنەی pp.63–66 و WAV و speaker review و Sorani proofreading ماون. Course1 HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
