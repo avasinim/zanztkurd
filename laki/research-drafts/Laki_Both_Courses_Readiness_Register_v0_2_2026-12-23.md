@@ -2311,3 +2311,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - گەیتە ماوەکان: وێنەی pp.111–118، دەنگ و transcriptی کۆرپەس، قسەکەری هارسین، proofreadی سۆرانی و بڕیاری سیلابسی فەرمی. دۆخی بڵاوکردنەوە HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §234 — چاکسازیی lineageی پشکنینی چوار وانەی جێناو (L05/L12/L26/L31) — 2026-12-24
+
+- پشکنینی treeی لقەکە دەرخستی کە خشتەی lineageی cross-auditی `Course2_Lessons05_12_26_31_Personal_Reflexive_Indefinite_and_Negative_Forms_Cross_Audit_v0_1_2026-12-24.md` چوار SHAی کۆنی source-auditی تێدا بوو. خشتەکە بە SHAی ئێستا نوێکرایەوە؛ learner SHA ـەکان هەمان مانەوە.
+- SHAی source auditی ئێستا: L05 `12bc3fe83a6844da57f7ef6a209b65d4ee6f035d`; L12 `af6d5bb0337f778e009f918f76969f141f6e64d0`; L26 `33c8015801038bc3c1b716ef76fe84322d242c96`; L31 `511a77dc38758a86b6daa6e3a4c351f236c2d7c8`.
+- SHAی cross-auditی چاککراو: `2c606c3879062b2c1db700abe549a60f9ec82fab`. تەنیا lineage/provenance چاک کرا؛ هیچ فۆرم، نموونە، segmentation، gloss یان ناوەڕۆکی فێرخواز نەگۆڕدرا.
+- دەرئەنجامی ناوەڕۆکی پێشوو هەر دەمێنێتەوە: L05 جێناوی کەسی/کلیتیک؛ L12 نادیاریی ئەرێنی؛ L26 خۆگەڕ و reciprocal؛ L31 نەناسراوی نەرێنی. `yak-tir-ī` «یەکێکی تر» لە reciprocalی `yak` جیا بپارێزرێت؛ `kas(ī)` لە `hüč_kas` جیا بێت؛ `wiž` بە جێناوی کەسی یەک نەگرێت.
+- هەموو چوار وانە تەنیا هارسینی هەرسینن. وێنەی چاپکراو، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا گەیتە کراوەن؛ دۆخی بڵاوکردنەوە HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
