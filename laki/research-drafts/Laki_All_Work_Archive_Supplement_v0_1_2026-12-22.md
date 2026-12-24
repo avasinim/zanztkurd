@@ -2186,3 +2186,15 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ deployment/activation نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix300 — ئەرشیفی پشکنینی وانەی ٣٦ — 2026-12-24
+
+- وانە: `Course2_Lesson36_Harsini_Disjunctive_and_Negative_Paired_Conjunctions_Learner_Draft_2026-12-22.md`; SHA `c94a80793e118358dbe82eab91d6dc9a34b256bf`؛ ناوەڕۆکی فێرخواز نەگۆڕدرا.
+- Audit: `Course2_Lesson36_Disjunctive_Negative_Paired_Conjunctions_Source_Audit_2026-12-22.md`؛ QAی ستاتیکی زیاد کرا. Auditی پێشوو چاکسازیی فۆرمی (299)، (300)، و locatorی (412) تۆمار دەکات.
+- QA: 7,801 پیت؛ footer 1؛ triple-ya 0؛ replacement 0؛ bidi 0؛ نیم‌مەودا 1؛ 5 quiz/key؛ 4 analytical/key؛ 24 جووت bold.
+- `yā`ی تاک لە (299)، `yā … yā` لە (300)، و `na … na` لە (412) جیا پارێزراون. (412) بە locatorی §3.14.1، p.196 هاتووە، نەک §3.12. `=ö` لە فۆرمی ڕاستەقینەی (300)دا نییە؛ `=a`ی نموونەکان `IND` ـە.
+- پشکنینی وێنەی pp.144 و 196، WAV/transcript [laki_conv_1, 5:15–5:18], [5:29], [1:46]، قسەکەری هارسین و proofreadingی سۆرانی/فێرکاری ماونەتەوە. دۆخ `HOLD`؛ CI success پشتڕاست نەکراوەتەوە.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ deployment/activation نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
