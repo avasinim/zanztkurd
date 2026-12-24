@@ -2573,3 +2573,9 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Both occurrences were corrected to `BP1SG`; no morphological interpretation was changed. New learner blob SHA `4c4331eff20bb5152a57b16edfe2f549bbb09209`; fetch-back verified.
 - Post-fix structural scan: footer once; triple-`ی` zero; U+FFFD zero; bidi controls zero; seven half-spaces retained; `na-kwīš-a=m!` five occurrences; short `na-kwiš-a=m!` zero; `BP1SG` two; `BP.1SG` zero.
 - Printed pp.67–68 and pp.168–169 had previously been inspected. WAV checks `[2:15]`, `[2:16]`, `[laki_conv_1, 31:24–31:25]`, Harsin speaker validation and Sorani proofreading remain pending. Lesson09 remains HOLD. No main/catalog/production/live-site change.
+
+## §262 — Course1 Lesson02 Table 5 /i/ row-position discrepancy — 2026-12-24
+
+- Recompared the learner vowel chart against the two existing Table 5 audits and found an unresolved row-placement inconsistency for /i/.
+- Learner draft labels /i/ as “near-high/mid”; the separate Table 5 audit §7 records it as a continuation of the “high” row. The main Lesson02 audit's 2026-12-24 addendum states that extracted text does not fully establish the table's row/column layout and that the table image was not visually inspected.
+- No learner edit was made because the source image is not confirmed. Treat /i/ placement as unresolved; require direct visual verification of printed Table 5 before learner-chart approval. Lesson02 remains HOLD. Audio, Harsin speaker validation and Sorani proofreading also remain pending. No main/catalog/production/live-site change.
