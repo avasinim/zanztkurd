@@ -2703,3 +2703,15 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - No main/catalog/manifest/production/live-site change; no publication or activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §278 — QAی پێکهاتەی وانەی ١٤ی کۆرسی دووەم — 2026-12-24
+
+- Learner: `laki/learner-drafts/Course2_Lesson14_Harsini_Complex_Verbs_Light_Verbs_and_Particles_Learner_Draft_2026-12-21.md`, SHA `8c44dbf6816306a5113dd0585e71e08d2e4a8864`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ half-space 1؛ five quiz items with key; analytical questions and answer guidance; sources present.
+- Source boundaries retained: two complex-verb patterns distinguished; Fattah-derived example marked as mediated via Belelli; singleton =ow not generalized as productive or fully equivalent to =ā.
+- Pagination note: learner identifies pp.152–157 while earlier audit checklist specified pp.153–157; printed-image inspection must settle the page boundary.
+- Unmatched Markdown closing ** after the learner footer remains a formatting defect; learner file was not changed in this QA step.
+- Printed pp.152–157, WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson14 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
