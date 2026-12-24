@@ -1551,3 +1551,14 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - publication HOLD؛ پەسەندکردن، proofreading و rendering QA ماون. main، catalog و live site untouched.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢١٣ — نوێکردنەوەی ئاماژەی SHA بۆ دوو مۆدیولی Course1
+
+- مۆدیولی Writing Systems: SHAی ڕەشنووسی فێرخواز `fac7972e1a3d4b02492be87f9b7b5593574eea3d` لە source audit دانرا؛ SHAی کۆنی `5fa2a88...` لابرا.
+- مۆدیولی Text Composition: SHAی ڕەشنووسی فێرخواز `7b0f62a44fa822fe5f80945aca0b72f4c72d2c6a` لە source audit دانرا؛ SHAی کۆنی `9f9c6e8...` لابرا.
+- هەردوو learner و source audit دووبارە fetch کرانەوە و هاوتاییی SHA پشتڕاست کرایەوە.
+- تەنیا metadataی lineage گۆڕا؛ ناوەڕۆکی فێرخواز و ئەنجامی پشکنینی سەرچاوە دەستکاری نەکرا.
+- Publication HOLD؛ QAی دەق، RTL، Unicode، چاپ و پەسەندی کۆمەڵگا/خاوەن پڕۆژە ماون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
