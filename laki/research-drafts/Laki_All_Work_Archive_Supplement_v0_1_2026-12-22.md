@@ -1737,3 +1737,10 @@ Compared Library Appendix 382 (Harsin indefinite pronouns/adjectives, Belelli §
 The cross-audit for Course2 L05/L12/L26/L31 was checked against the current branch tree. Its learner SHAs remained current, but all four recorded source-audit SHAs were stale. The lineage table was corrected to the current source-audit blobs: L05 `12bc3fe83a6844da57f7ef6a209b65d4ee6f035d`; L12 `af6d5bb0337f778e009f918f76969f141f6e64d0`; L26 `33c8015801038bc3c1b716ef76fe84322d242c96`; L31 `511a77dc38758a86b6daa6e3a4c351f236c2d7c8`. Updated cross-audit SHA: 2c606c3879062b2c1db700abe549a60f9ec82fab. This was a provenance-only correction; no learner text, linguistic analysis, examples, numbering, catalogue, manifest, main branch, production data or live site changed. All four lessons remain Harsini-specific and HOLD pending printed-page image review, corpus WAV, speaker validation and Sorani proofreading.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 235 — Companion pronoun cross-audit lineage correction (2026-12-24)
+
+The companion cross-audit `Course2_Lessons05_12_26_31_Personal_Indefinite_Reflexive_Reciprocal_Cross_Audit_v0_1_2026-12-24.md` also contained stale source-audit SHAs for L05/L12/L26/L31. Its lineage table was aligned to the same current source-audit blobs documented in Appendix 234. New companion cross-audit SHA: 14ea2fd9be4afd6735a823d9f885a63ec82ef7db. This was a provenance-only correction; learner drafts, language analysis, examples, numbering, catalogue, manifest, main, production data and live site were unchanged. Publication remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
