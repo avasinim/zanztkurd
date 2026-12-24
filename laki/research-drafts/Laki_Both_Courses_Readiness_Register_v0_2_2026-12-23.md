@@ -1955,3 +1955,18 @@
 - وێنە، WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ learner draft، syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §203 — پشکنینی بەراوردی Course2 Lessons03–32–33–34–35 — 2026-12-24
+
+- L03: `va` وەک پێشگر لە `=a`ی DRCT جیا کرا؛ `=a`ی DRCT لە `=IND`ی نموونەی `dīv=a` جیا پارێزرا.
+- L32: `=ar`ی DRCT لە `=ar/=r`ی PART جیا کرا؛ `=ör`, `=(e)r`, `=ā`, `=ow` بە سنووری نموونە و glossی سەرچاوە پارێزراون. `=(i)rā/=(a)rā` لە Fattah ـە، نە بەڵگەی ڕاستەوخۆی کۆرپەسی هارسین.
+- L33: /n/ لە `va-n=ī` و `=a-n=ī` بە `EU?` نادڵنیارە؛ لە example (250)دا `=a`ی یەکەم DRCT و کۆتایی IND ـە.
+- L34: `=POST` لە `=DRCT` و `=PART` جیا کرا؛ نموونەکانی (292)–(293) و `=ava` بە سنووری نادڵنیاری پارێزراون.
+- L35: `arin/varin` وەک هاوەڵپێوەندیی لاوەکی لە `va-n=ī` جیاوازن؛ لە example (284)دا `varin=ī=a`، `=a`ی کۆتایی IND ـە.
+- Cross-audit: `Course2_Lessons03_32_33_34_35_Adpositions_Directional_Particles_Postpositions_and_Bound_Pronouns_Cross_Audit_v0_1_2026-12-24.md`؛ commit `7a6cd7df39eb95b77a5873f86c66c4e303ba64fc`.
+- SHAی learner: L03 `cea2f969c77f8569971bcc8c870bebc8144fe28b`; L32 `77d306c23fff99e6692f3d9939363cbc44ef6071`; L33 `7e19ffb3d9cf1af017c38db7aee7f5787ec75c1b`; L34 `86f5d8f30c20ccf8faaa1a41c5ee126442ddcb28`; L35 `e5bd20aeea9851bfe15cc7f3a03af3d4845d7212`.
+- SHAی audit: L03 `8b06a4fad4860b24f254d6c86277060bf58ea74a`; L32 `0689b415be74a8e5b2ea824dfdb4498b468c1363`; L33 `2dcf40631b4a6949c0c73a228789034779799a0c`; L34 `690a647ba5c00b6650862baf923e247ec2bfd56a`; L35 `96ccdfec21a89bb37c7bf2860b7b4bcc5ec06323`.
+- وێنە، WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ learner draft، syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
