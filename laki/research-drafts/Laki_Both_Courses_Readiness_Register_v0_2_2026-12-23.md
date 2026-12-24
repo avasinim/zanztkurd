@@ -2715,3 +2715,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.152–157, WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson14 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §279 — QAی پێکهاتەی وانەی ١٥ی کۆرسی دووەم — 2026-12-24
+
+- Learner: `laki/learner-drafts/Course2_Lesson15_Harsini_Present_Clitic_Copula_Learner_Draft_2026-12-21.md`, SHA `94ce70adf8be3f685a3d18afc3954ffbe86bbc74`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ half-space 0؛ five quiz items and answer key; analytical questions and sources present.
+- Unmatched Markdown `**` after the footer was removed as a formatting-only correction; linguistic content, paradigm, segmentation and gloss were not changed.
+- Evidence cautions retained: `=sa` after /a/ is attested in (356); `=ya` remains uncertain; `žin.šü=an` is not generalized; initial /a/ forms in 1SG/3PL remain unexplained.
+- Printed pp.179–180, audio comparison, Harsin speaker validation and Sorani proofreading remain pending. Lesson15 HOLD. No main/catalog/manifest/production/live-site change; no publication or activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
