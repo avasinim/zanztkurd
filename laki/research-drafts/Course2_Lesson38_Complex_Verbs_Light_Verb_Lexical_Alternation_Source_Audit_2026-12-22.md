@@ -188,3 +188,6 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - Learner draftی هاوتاکراو: `98b9db8f6dab9a9d76adbf8d62939bc885cfb748`.
 - دوو جوت نیشانەی Markdownی `**`ی بێ‌ناوەڕۆک لە پێش فۆتری کۆتایی لابران؛ هیچ نموونە یان شیکردنەوەی زمانەوانی نەگۆڕدرا.
 - QAی فۆرمات تەنیا؛ پشکنینی سەرچاوە، WAV، قسەکەری هارسین و Sorani proofreading هێشتا پێویستن.
+
+
+- پاشماوەیەکی یەک نیشانەی `**`ی بێ‌جوت لە L38 لابرا؛ SHAی learner draft بۆ `5c3623e22ac91081a76ccc73ae3223511b69512f` نوێ کرایەوە.
