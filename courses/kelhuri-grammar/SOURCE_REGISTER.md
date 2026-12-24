@@ -150,7 +150,7 @@
 
 ### خشتەکانی «دایەن» و «خانەسەن» — خانیان، چاپ ٨٥–٨٨
 - PDF ٩٤ = چاپ ٨٥ و PDF ٩٥ = چاپ ٨٦: خشتەی «دایەن»؛ ئاخباری: **dam، day(d)، daê، daym، dayn، dan**؛ التزامی: **bəyam، bəyay، bəyâê، bəyaym، bəyayn، bəyan**؛ بەردەوام: **Lapasâ dam، Lapasâ day، Lapasâ daê، Lapasâ daym، Lapasâ dayn، Lapasâ dan**. نیشانەی (d) وەک چاپەکە پارێزراوە.
-- PDF ٩٦ = چاپ ٨٧ و PDF ٩٧ = چاپ ٨٨: خشتەی «خانەسەن»؛ ئاخباری: **xanəm، xani، xanê، xanim، xanin، xanən**؛ التزامی: **baxanəm، baxani، baxanê، baxanim، baxanin، bəxanən**؛ بەردەوام: **Lapasâ xanەم، Lapasâ xani، Lapasâ xanê، Lapasâ xanim، Lapasâ xanin، Lapasâ xanən**.
+- PDF ٩٦ = چاپ ٨٧ و PDF ٩٧ = چاپ ٨٨: خشتەی «خانەسەن»؛ ئاخباری: **xanəm، xani، xanê، xanim، xanin، xanən**؛ التزامی: **baxanəm، baxani، baxanê، baxanim، baxanin، bəxanən**؛ بەردەوام: **Lapasâ xanəm، Lapasâ xani، Lapasâ xanê، Lapasâ xanim، Lapasâ xanin، Lapasâ xanən**.
 - هەردوو خشتەکە بە وێنەی ڕەسەنی PDF پشکنراون. فۆرمەکان بە نووسینی چاپکراو پارێزراون؛ نیشانەی (d) شیکراوەتەوە نییە و هیچ یاسایەکی گشتی لە خشتە تاکەکانەوە دەرنەهێنراوە.
 
 
