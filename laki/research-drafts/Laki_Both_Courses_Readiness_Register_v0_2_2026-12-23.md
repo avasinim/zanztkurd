@@ -3075,3 +3075,12 @@ A cross-check of the current Course1 L07 and L09 learner drafts and their source
 Corrected `Course1_Belelli_2021_Chapter2_Phono_Source_Section_Map_v0_1_2026-12-24.md`; fetchback verification pending. No learner draft was changed. Historical numbering unresolved; Course1 HOLD and Course2 HOLD. No main/catalog/manifest/production/live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §313 — Cross-audit of Course1 Lessons 7 and 9 epenthesis examples — 2026-12-24
+
+A direct comparison of both learner drafts and their source audits separated the overlapping §2.5.2 references into distinct phenomena. L07 covers /n/ in examples (17)–(19); example (17) and §3.3.1 example (93) share the same corpus locator [4:151] and are two source analyses of one recording, not independent audio tokens. Examples (18) and (19) relate to a prefix and a numeral respectively. L09 covers /t/ in the special imperative-hiatus example (14), which is sourced to Fattah (2000:460), and clitic-boundary examples (15)–(16), which are not imperative forms; its §3.13.6.3 examples (340) and (341) remain distinguished, with (340) sourced to Fattah (2000:286) and (341) carrying Harsini corpus locator [2:16]. The /a/ in (341) is not /t/.
+
+Created Course1_L07_L09_Epenthesis_Examples_Cross_Audit_v0_1_2026-12-24.md (commit 1c14fda0bf525c88d68645a2c0d34cb0fbbb70e2). No learner draft changed. L07 pp.93–94 print-image check, all listed WAV listening/alignment, Harsin speaker validation and Sorani proofreading remain pending. L09 printed-page checks for pp.67–68 and pp.168–169 are recorded as complete; WAV listening/alignment, speaker validation and Sorani proofreading remain pending. Both lessons remain HOLD. No numbering, catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
