@@ -2865,3 +2865,13 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.181–187، خشتەکان، examples (361)–(377)، WAV/transcript alignment، Harsin speaker validation و Sorani proofreading pending. Lesson28 HOLD؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §293 — QAی وانەی ٢٩ی کۆرسی دووەم — 2026-12-24
+
+- Learner draft SHA: `5163c7f184c599a47c17ba807d9f502aa1de3ec2`؛ دەقی فێرخواز دەستکاری نەکرا.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 3؛ five quiz items؛ four analytical questions/key؛ sources present؛ bold markers balanced؛ positive imperative table structurally valid.
+- پشکنین پشتڕاستی کردەوە کە Imperativeی ئەرێنی لە Prohibitive جیا پیشان دراوە؛ `ni-ma-` و `na-` بە مەودای خۆیان پارێزراون؛ `=IND` لە `=DRCT`ی نموونەی (314) جیا کراوەتەوە؛ `-a`ی `EU?` لە (341) وەک نادیار ماوەتەوە.
+- Printed pp.157–159, 162–169, 170–172, 63–66؛ examples (311)–(318), (341)؛ WAV/transcript alignment؛ Harsin speaker validation و Sorani proofreading pending. Lesson29 HOLD؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
