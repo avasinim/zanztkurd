@@ -837,12 +837,12 @@ ViRAScience thesis record: https://www.virascience.com/thesis/590812/.
 
 
 ### Tahereh Afshar & Soroush Zarei (2017) — compound verbs in Kalhori
-- “Investigating Compound Verbs in Kurdish (Kalhori Dialect) Relying on Contemporary Literary Works.” *مطالعات زبان و گویش‌های غرب ایران* / *Studies in Western Iranian Languages and Dialects*, 3(15), 2017, pp. 41–54. DOI: https://doi.org/10.22126/jlw.2017.1193
-- Record and abstract: https://www.virascience.com/en/paper/بررسی-افعال-مرکّب-در-گویش-کلهری-زبان-کردی-با-تکیه-بر-آثار-ادبی-معاصر/
-- Authors use descriptive/library research; data include Kurdish poetry books and recordings of native-speaker speech, matched and analyzed.
-- Abstract reports both endocentric/compositional and exocentric/idiomatic compound verbs, and both head-final and head-initial structures. It also notes historical expansion of compound verbs.
-- Evidence scope: abstract/metadata checked; exact lexical examples and full article not transcribed. Do not invent examples or generalize the structural patterns beyond the study's corpus. Obtain/inspect full text and native-speaker review before student-facing examples.
-
+- “Investigating Compound Verbs in Kurdish (Kalhori Dialect) Relying on Contemporary Literary Works.” *مطالعات زبان و گویش‌های غرب ایران*, 3(15), 2017, pp. 41–54. DOI: https://doi.org/10.22126/jlw.2017.1193
+- Official journal record and full-text PDF: https://jlw.razi.ac.ir/article_1193.html (PDF linked as «اصل مقاله»); metadata and abstract are also indexed at ViraScience.
+- Full 14-page publisher PDF inspected. The authors describe a descriptive/library study using Kurdish poetry, the «خوهر ههالت» dictionary, and recordings of native-speaker speech. The paper discusses compositional vs idiomatic compounds, head-final/head-initial patterns, and separability.
+- Tables on printed pp. 46–47 were checked against page images. Examples in Lesson 11 include قیژانن/قیژهکردن, نیوزانن/نیوزهکردن, جنگین/جنگکردن, سمانن/کۆناکردن, سڕانن/پاککردن, تاوانن/ئاوکردن, چهکانن/واکردن, and گیرسن/گیرهکردن; printed IPA was preserved. Printed p. 46 also includes توریان/قارکردن, which is retained in the source register but not added to the learner draft.
+- Printed p. 52 includes separated constructions such as خڕی دا, هێز دا, هاته سهر, چووده خهو, and کرده ئاو; these are treated as evidence about separability and sentence behavior, not as simple inseparable compounds.
+- Evidence limit: the publisher PDF and table images were inspected, but this is not native-speaker approval or a standardized spelling decision. OCR-derived forms must remain source-specific and must not be generalized to all Kelhuri varieties.
 
 ### Masoud Dehghan & Kourosh Saberi (2024) — motion events in Kalhori verbs
 - “A typological study of motion event in Kurdish verbs.” *Onomázein*, 65 (September 2024), pp. 152–170. DOI: https://doi.org/10.7764/onomazein.65.08
