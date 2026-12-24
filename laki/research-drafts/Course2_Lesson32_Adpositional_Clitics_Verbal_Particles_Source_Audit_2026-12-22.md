@@ -51,7 +51,8 @@
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. §§3.11.1, 3.13.2.2, pp.133, 155–157, examples (238), (301)–(310). DOI: https://doi.org/10.20378/irb-51703.  
 Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Source for secondary example (307), as cited by Belelli.
 
-**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+**
+**
 
 
 ## ٨. ڕاستکردنەوەی locator و ژمارەی لاپەڕە — 2026-12-22
@@ -71,3 +72,5 @@ Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude ling
 **کۆمیتی ڕەشنووسی فێرخواز:** `82a7152aef7cd7f31a062a711f6c86a349aadf70`.
 
 ئەم زیادکراوە جیاوازیی ئەرکی مۆرفیمە هاوشێوەکان و سنووری بەڵگەی لاوەکی دەپارێزێت. پشکنینی وێنەی pp.133، 155–157، نموونەکانی (238)، (301)–(310)، WAV، قسەکەری هارسین و proofreadی سۆرانی هێشتا کراوەن؛ دۆخ `HOLD`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
