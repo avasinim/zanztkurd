@@ -2234,3 +2234,15 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ activation/deployment نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix304 — ئەرشیفی پشکنینی وانەی ٤٠ — 2026-12-24
+
+- Learner draft: `Course2_Lesson40_Harsini_Indefinite_Suffixes_E_I_IK_Learner_Draft_2026-12-22.md`; SHA `83acee7bd2384a9fe05d86ab17326450b41d4be4`. ناوەڕۆکی فێرخواز نەگۆڕدرا.
+- Audit: `Course2_Lesson40_Indefinite_Suffixes_E_I_IK_Source_Audit_2026-12-22.md`؛ QAی ستاتیکی زیاد کرا. پشکنینی دەقی PDFی pp.77–80 لە auditی پێشوو تۆمار کراوە.
+- QA: 13,455 پیت؛ footer 1؛ triple-ya 0؛ replacement 0؛ bidi 0؛ نیم‌مەودا 6؛ 7 ڕاهێنان؛ 5 quiz/key؛ 4 analytical/key؛ 86 جووت bold؛ هیچ نیشانەی boldی بێ‌ناوەڕۆک نییە.
+- `-e/-ī` بێ جیاوازیی واتاییی دڵنیا؛ `-īk` گرایشە، نەک یاسای ناچاری؛ `dit-ī=a` لە (48) پارێزراوە. `ye` و پاشگر جیاوازن؛ `=a` بە `DRCT` یان `COP.PRS.3SG` و `=ö` بە `CONJ` بە پێی نموونە جیا کراونەتەوە. (58) بە `INDF1?` هێڵراوەتەوە.
+- پشکنینی وێنەی pp.77–80، WAV/alignment، قسەکەری هارسین و Sorani proofreading ماونەتەوە. ژمارەی ٤٠ لە ڕیزبەندی فەرمی کۆرسدا هێشتا پەسەند نەکراوە؛ دۆخ `HOLD`.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ activation/deployment نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
