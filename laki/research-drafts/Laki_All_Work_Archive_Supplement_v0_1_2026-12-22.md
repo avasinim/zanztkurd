@@ -1311,3 +1311,15 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ گۆڕانکارییەک لە main/catalog/production نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ١٩٥ — سنووری کۆپولای بەستراو و بەستراوی گوتاری لە Course2 Lessons15–16
+
+- L15: `=sa` کۆپولای ئێستای 3SG، `=as` کۆپولای پەیوەست بە Perfect و `=e` جێناوی بەستراوی 3SG ـە؛ ناهاوتاییی `žin.šü=an` بەڵگەی کراوە دەمێنێتەوە.
+- L16: `=īš/=īž` بەستراوی زیادکەرەوە/گوتارییە، نە کۆپولا؛ لە `=ī`، `=ö` و `(h)am` جیا کراوەتەوە.
+- Cross-audit `Course2_Lessons15_16_Present_Copula_and_Discourse_Clitic_Boundary_Cross_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- SHAی learner: L15 `9985663cbf2cd81815982e9feeac4028887a29ab`; L16 `a174acd5f239eec36627e457ec42df3457dcfb87`.
+- SHAی source audit: L15 `5d47ad9267271c11e99456ea5e6988688cbbfc41`; L16 `2c12a8499e2db41ff1c1e484c532e67f74016e84`.
+- وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
