@@ -1796,3 +1796,10 @@ Removed an extraneous Markdown heading marker from the bold phonology note label
 Replaced the triple-ya spelling `کۆتاییی` with `کۆتایی` in the Course2 Lesson01 learner draft, in accordance with the Avasin orthographic instruction to use two yeh letters rather than three. The example and linguistic analysis were not changed. Learner blob SHA: `82901fab1e6ab12da2ca63dd1f8ed8b608636221`. Source audit and readiness register were aligned. This is orthographic QA only; Course2 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 243 — Course2 40-draft structural and orthographic QA (2026-12-24)
+
+All 40 Course2 learner drafts were scanned for footer count, malformed `#**` headings, empty/unclosed bold markers, triple-ya sequence, Unicode replacement character, and placeholder tokens. One orthographic issue was found in Lesson01: `کۆتاییی` was changed to `کۆتایی` under the Avasin double-ya instruction. Recheck confirmed the triple-ya sequence was gone and the footer occurred once. Lessons02–40 had no hits for these scanned patterns. This is structural/orthographic QA only, not full linguistic or source approval. Course2 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
