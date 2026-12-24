@@ -1632,4 +1632,14 @@
 - سنووری L38 لە L13/L14/L28/L37 جیا کراوەتەوە؛ `bī-/bu-`ی کردارە سووک لە `bīn`ی سەربەخۆ جیا دەمێنێتەوە.
 - WAVی [2:70]، پەسەندی قسەکەری هارسین و Sorani proofreading ماون؛ publication HOLD.
 
+## ١٧٥. پشکنین و یەکسانکردنی تاقیکردنەوەی وانەکانی ١–٤ — 2026-12-24
+
+- وانەکانی ١–٤ بەراورد کران؛ ژمارەی پرسیاری تاقیکردنەوە لە ٣/٤/٤/٤ بۆ ٥/٥/٥/٥ یەکسان کرا. وانەی ١یش لە ٤ بۆ ٥ ڕاهێنان گەیشت.
+- L01: learner `07e5ae37d301b2ceddfc608abb7a38f5fec34721`; audit `0cde27bdf0991fb14bf365665a0c2e1514539172`.
+- L02: learner `f48d939d3b42a19eba41aa600232e834fe10042f`; audit `55d1ea3eb1fd9c6a00d39ff24952b9d53e7af40b`. Answer-key line break fixed and fetchback checked.
+- L03: learner `866767130d938fa97e9bb6672733e81f5d6400f3`; audit `d34f389372b651d3f27ef1c92ee7895e4dbf3f32`. Answer-key line break fixed and fetchback checked.
+- L04: learner `2a1fdab98c2dac5170fc4ab05aafeae3b7bda4e4`; audit `3059a039ece89a524333669ccfcef60b0bdaddc0`.
+- Added questions test source-grounded distinctions: L01 relational `-ī` and uncertain `-e-` in `düredür`; L02 compound marker `=a` vs definite suffix `-a`; L03 `varin/arin` with bound pronouns; L04 `=a` as IND vs conjunction `yā`.
+- QA confirms footer, triple-ya = 0 and U+FFFD = 0 in all four learner drafts. This is structural/question-answer QA only; no new printed-image, WAV, speaker or Sorani review. Course2 publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
