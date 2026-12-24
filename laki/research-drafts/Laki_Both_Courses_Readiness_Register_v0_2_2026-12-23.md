@@ -2558,3 +2558,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Structural scan: Avasin footer once; triple-`ی` zero; U+FFFD zero; bidi controls zero; three half-spaces retained.
 - Examples (17)–(19), example (93), shared locator `[4:151]`, and uncertainty gloss `EU?` remain present and aligned with the audit. (17) and (93) are two source analyses of the same corpus occurrence, not independent recordings.
 - Printed pp.67–68 were inspected earlier; pp.93–94 image review, WAV checks at `[4:151]`, `[2:58]`, `[laki_conv_1, 3:20]`, Harsin speaker validation and Sorani proofreading remain open. No learner content edit was needed. Lesson07 remains HOLD; no catalog/main/production/deployment change.
+
+## §260 — Course1 Lesson08 structural and source-form alignment QA — 2026-12-24
+
+- Re-fetched learner draft SHA: `57b112ba3b24bb0ef8e7392c49afbb21d7847db2`.
+- Static QA: Avasin footer once; triple-`ی` zero; U+FFFD zero; bidi controls zero; 14 half-spaces retained.
+- Numbered lesson sections run continuously from 1 to 15. Analytical exercises Q4–Q7 and additional test Q1–Q7 are present.
+- The draft retains searchable Bamberg digital forms `bowá`, `yáʕnī`, `döwím`, `maxār-àl-ī-tír`; print-copy readings `bowú`, `yáʃní`, `dōwīm`, `maxār-àl-ì-tír`, `žīn-ī` remain documented as unresolved edition/transcription discrepancies and were not silently substituted.
+- No learner content edit was made. WAV checks `[5:21]`, `[6:147]`, Harsin speaker validation and Sorani proofreading remain pending. Lesson08 stays HOLD; no catalog/main/production/live-site change.
