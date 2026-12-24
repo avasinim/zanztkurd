@@ -1386,3 +1386,12 @@
 - وانەکانی ٢–٩ بابەتەکانی دەنگناسی/فۆنۆلۆجیی هەرسینن؛ نابێت بە یاسای گشتیی ڕێنووسی هەموو لەکی یان ستانداردی ئاڤاسین بناسرێن.
 - پشکنینی گشتی `Course1_Lessons01_09_Curriculum_Scope_and_Numbering_Cross_Audit_v0_1_2026-12-23.md` دروست کرا؛ commit `ec45c874925465bc3ecf7867ec40d6deff55618c`.
 - هیچ ژمارەیەک، ناونیشانێک، یان سیلابسێکی مێژوویی بە خۆکار نەگۆڕدرا. بڕیاری خاوەن پڕۆژە، WAV، print-image، speaker review، proofread و QA ماون. Course1 HOLD.
+
+
+## ١٤٩. گەڕاندنەوەی Checkpointی تەواوی 2026-12-06 و پشکنینی سێ زنجیرەی ٣٥–٤٠ — 2026-12-23
+
+- فایلە ڕەسەنەکە `Avasin_Laki_Continuation_Checkpoint_2026-12-06.docx` لە Library دۆزرایەوە و هەموو ٤ لاپەڕەکەی خوێندرایەوە؛ خشتەی 20–40 لە لاپەڕەی ٢، ناکۆکیی 35–40 لە لاپەڕەی ٣، کارە ماوەکان لە لاپەڕەی ٤.
+- بەراوردی Closeoutی 28-11، Checkpointی 06-12 و ٦ ڕەشنووسی ئێستای 35–40 لە `Course2_Lessons35_40_Three_Sequence_Numbering_and_Topic_Conflict_Audit_v0_1_2026-12-23.md` تۆمار کرا؛ commit `c2e7c915054d62204fa2f75d54ed173531d6e6b0`.
+- پشکنینی سیلابسی ڕەسەن نوێ کرایەوە و دۆزینەوەی Checkpoint وەک کاری تەواو تۆمار کرا؛ commit `a7f68550dbccffa4b4c3bf040c61bbcfb456b03c`.
+- پشکنینی مێژوویی ژمارەدانان نوێ کرایەوە؛ پەیوەندیی Lesson36 بە Coordination لە §3.14.1 p.196 لەگەڵ Checkpoint Lesson40 تۆمار کرا؛ commit `26d85f86e06e0f8098a08ccc70bb29d0ea513f77`.
+- سێ زنجیرەکە هێشتا ناکۆکن؛ هیچ ژمارەیەک نەگۆڕدرا و هیچ وانەیەک نەگوازرایەوە. پەسەندی خاوەن پڕۆژە، پشکنینی چاپ/WAV، speaker review، proofread و QA ماون. Course2 HOLD.
