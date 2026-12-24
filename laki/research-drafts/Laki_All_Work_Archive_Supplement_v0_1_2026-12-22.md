@@ -2414,3 +2414,10 @@ Consolidated index for the work recorded in readiness §§232, 300–321 and the
 Created `Course2_Lessons35_40_Source_Audit_Learner_Draft_Lineage_Refresh_v0_1_2026-12-24.md` (commit a35391a32ba7385471c7c484c90e082558bc49d9). This audit compares current learner-draft SHAs with the primary audited SHAs at the top of the six corresponding source audits. L38 matches; L35, L36, L37, L39 and L40 show stale primary SHA headers, although their current SHA appears elsewhere in several audit bodies. This does not prove a linguistic error or prove complete re-audit of the latest text. Preserve as a lineage/metadata issue; inspect diffs for those five drafts and rerun source review only where examples, glosses, translations, locators or analyses changed. No learner content or numbering changed. Course2 remains HOLD; no catalog, manifest, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix324 — Course2 Lessons35–40 post-lineage diff and content-impact audit — 2026-12-24
+
+Created Course2_Lessons35_40_Post_Lineage_Diff_and_Content_Impact_Audit_v0_1_2026-12-24.md (commit 1920fefe4a1ff9b98507b46dfb9c557998aec618). Diff review found L35 added analytical questions/cross-links and expanded citation range; L36 corrected example (300)'s translation to “butter” («کەرە») and added analytical questions; L37, L39 and L40 mainly added analytical questions, answer keys and cross-links. Current source audits contain updated learner SHA and bounded source checks. L36 example (412) still needs fresh source reread; L35 printed page/dictionary checks and all five lessons' audio/speaker/Sorani review remain open. L38 was not diffed in this pass because its primary SHA matched current. No learner edits or numbering/catalog/main/production/live changes. Course2 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
