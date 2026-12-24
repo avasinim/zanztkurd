@@ -3035,3 +3035,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Course1 `HOLD` دەمێنێتەوە؛ پەسەندی خاوەن پڕۆژە، دیاریکردنی variety/audience، نووسینی لەکی بە نووسەری شارەزا، speaker review و QA ماونەتەوە. Course2یش `HOLD` دەمێنێتەوە. main/catalog/manifest/production/live site دەستکاری نەکراون؛ activation/deployment نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §309 — ماتریسی بەڵگەی سەرچاوە بۆ وانەکانی ١–٢٥ی Course1 — 2026-12-24
+
+- ماتریسی گەڕاندنەوە دروست کرا: Course1_Historical_25_Lesson_Source_Evidence_Recovery_Matrix_v0_1_2026-12-24.md. ئەمە بەڵگەی دۆزراوە لە Research Log v0.3، Closeout Snapshot 2026-11-28 و Phonology Addendum v0.2 جیا دەکاتەوە لەوەی هێشتا نەدۆزراوەتەوە.
+- پلانی Lesson1ی مێژوویی بە ناونیشانی «زمان، شێوەزار و شێوازی توێژینەوە» و بابەتە گشتییەکانی 1–25 تۆمار کران؛ بەڵام Closeout Snapshot تەنیا continuity index ـە و ناونیشان/دەقی تەواوی هەر وانەیەک نادات.
+- جیاوازیی inventoryی بزوێنەکان پارێزرا: 9 بزوێنی Harsini لە Belelli، 8 بزوێن لە سەرچاوەیەکی تر، و 9 بزوێنی سادە + 6 diphthong لە توێژینەوەی Kuhdasht. ئەمانە نابێت ببنە یەک inventoryی گشتیی لەکی.
+- ماتریسەکە داوای گەڕاندنەوەی دەقی ڕەسەنی وانەکانی 2–25، پەڕە/خشتەی سەرچاوە، audio/transcript alignment و بەڵگەی شێوەزارەکانی تر دەکات. هیچ ژمارەدانانەوە یان learner-draft edit نەکرا.
+- Course1 HOLD؛ Course2 HOLD. main/catalog/manifest/production/live site دەستکاری نەکراون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
