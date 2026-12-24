@@ -2352,3 +2352,10 @@ Created Course1_Lesson08_Print_Digital_Text_Discrepancy_Cross_Audit_v0_1_2026-12
 Created Course1_Lesson06_Examples_1_13_Evidence_and_Gloss_Cross_Audit_v0_1_2026-12-24.md (commit bc6f77d290c54cf4cd3850f11a03b9f27d82e7b8). Compared learner draft and source audit; all 13 forms and corpus locators align. Examples (1)–(7) are printed source forms; (8)–(13) are starred reconstructed/internal forms, not direct spoken attestations. Example (12) preserves the mismatch between source gloss IND-see.PRS-1PL and printed translation ‘They see’; neither was silently corrected. The learner-facing title reflects the broader §2.5.1 scope, while the repository filename retains its older Vowel_Coalescence label and was not renamed. Printed-image inspection pp.63–66, WAV listening/alignment, §3.13.1 contextual check, Harsin speaker validation and Sorani proofreading remain pending. Lesson06 remains HOLD. No learner draft edit, renumbering, catalog, manifest, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix316 — Course1 Lesson05 examples (20)–(23) form/gloss/audio-scope cross-audit — 2026-12-24
+
+Created Course1_Lesson05_Examples_20_23_Form_Gloss_and_Audio_Scope_Cross_Audit_v0_1_2026-12-24.md (commit 9f45a7c35eaf67438f11f6cf0f5641c1901b03ed). Compared learner draft and source audit; all four source forms, audio forms, glosses and locators ([1:120], [6:168], [2:24], [2:76]) align. Example (20)'s audio form covers only the clitic sequence, while the full source form also includes m-āy and IND-come.PRS.3SG. Example (21)'s [haˈwɑːsta] is only the clitic portion, not the full sentence. Both limits are accurately recorded. The short /i/ rule remains Harsin-specific and is not generalized to long /ī/ or all Laki varieties. Printed p.68 image, WAV listening/alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson05 remains HOLD. No learner draft edit, renumbering, catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
