@@ -2737,3 +2737,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.129–130 and examples (223)–(228), WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson16 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §281 — QAی پێکهاتەی وانەی ١٧ی کۆرسی دووەم — 2026-12-24
+
+- Learner: `laki/learner-drafts/Course2_Lesson17_Harsini_Personal_Endings_Learner_Draft_2026-12-21.md`, SHA `24ce491173455de0a6e95632227707ba20732db0`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ half-spaces 2؛ five quiz items and answer key; four analytical questions and guidance; sources present.
+- Unmatched Markdown `**` after the footer removed as formatting-only correction; linguistic content unchanged.
+- Paradigm boundaries retained: past 3SG `-ø`; imperative table limited to 2SG/2PL; `řasī-tin` mediated via Fattah distinguished from Harsin corpus examples `čī-min`, `heywāy-min`; uncertainty marker in `bī-t?` retained.
+- Printed Tables 12–14 and pp.159–162, WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson17 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
