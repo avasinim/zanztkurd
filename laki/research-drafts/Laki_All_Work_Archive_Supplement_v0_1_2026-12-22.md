@@ -946,3 +946,13 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - هیچ ناوەڕۆکی وانە، ژمارەدانان یان سیلابس نەگۆڕدرا؛ هیچ گۆڕانکارییەک لە main/production نەکرا. پشکنینی وێنە/WAV، قسەکەر و proofread هێشتا کراوەن؛ Course2 HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## پاشکۆی ١٥٧ — ڕاستکردنەوەی دۆخی وانەکانی ٢٦–٣٤: ڕەشنووسی ئێستا و گەڕاندنەوەی مێژوویی — 2026-12-23
+
+- لە branchدا learner draft و source auditی وانەکانی ٢٦–٣٤ هەن؛ پێشتر بە شێوەی نادروست ئەم دۆخە بە نەبوونی وانەکان تێگەیشتبووین.
+- Closeout Snapshotی 2026-11-28 دەڵێت دەقی مێژوویی ٢٦–٣٤ لە تۆماری مێژوویی دەبێت بگەڕێندرێتەوە؛ ڕەشنووسی ئێستا جێگرەوەی دەقی مێژوویی نییە.
+- گەڕانی Library بۆ دەقی ڕەسەن، Snapshot، checkpoint و auditی پاشکۆکانی 382–387ی گەڕاندەوە، بەڵام دەقی ڕەسەنی وانەکانی ٢٦–٣٤ نەدۆزرایەوە. ئەمە دەرئەنجامی گەڕانی ئێستایە، نە بەڵگەی نەبوونی هەمیشەیی.
+- Cross-audit commit: `6d72c328083a49d932ace07a4ed5125a092d41e9`; readiness commit: `9cd703c0bc0bf4c9afbe2a14c41299bc4e207510`.
+- دۆخ: current drafts EXIST؛ historical recovery OPEN؛ numbering UNRESOLVED؛ Course2 HOLD. هیچ ژمارەدانان، deletion، main یان production گۆڕانکاری نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
