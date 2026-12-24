@@ -2118,3 +2118,10 @@ Learner draft `laki/learner-drafts/Course2_Lesson25_Harsini_Passive_Construction
 Learner draft `laki/learner-drafts/Course2_Lesson26_Harsini_Reflexive_and_Reciprocal_Forms_Learner_Draft_2026-12-21.md`, SHA `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7`; no learner edit required. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; 12 half-spaces; five quiz items/key; four analytical questions/key; sources present; balanced bold markers; Table 9 and example tables checked for Markdown structure. The lesson preserves `wiž` paradigmatic enclitics, the evidence distinction between corpus `yak` and Fattah's `yaktir(ik)ī`, and the `=a` functions CMPD/IND/DRCT. Printed pp.100–103, Table 9, footnotes 114–115, WAV/transcript alignment, `laki_conv_1` audio 14:57–15:01, Harsin speaker validation and Sorani proofreading remain pending. Lesson26 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 291 — Course2 Lesson27 relative and demonstrative particles QA (2026-12-24)
+
+Learner draft `laki/learner-drafts/Course2_Lesson27_Harsini_Relative_and_Demonstrative_Particles_Learner_Draft_2026-12-21.md`, SHA `b4ae77c94260a329d35da550844daf261bab8635`; no learner edit required. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; four half-spaces; five quiz items/key; four analytical questions/guidance; source section present; 68 bold markers balanced; sample table Markdown structure valid. The lesson keeps relative `=ī`, indefinite `-ī`, and bound-pronoun `=ī` distinct; demonstrative `=a` remains distinct from direct `=a` in (426); `gi` is labelled a complementizer rather than a universal particle. Printed pp.86–88, 104–106, 199–201, Tables 10–11, footnotes 105–106, examples (67)–(74), (130)–(145), (423)–(428), WAV/transcript alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson27 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
