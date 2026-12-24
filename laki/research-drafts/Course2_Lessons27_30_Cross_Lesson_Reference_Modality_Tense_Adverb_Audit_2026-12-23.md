@@ -100,3 +100,15 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - پشکنینی Unicode لە learner draftەکان: triple-y=0 و U+FFFD=0؛ footerی ئاڤاسین هەیە.
 - زنجیرە سێ‌-ییەکانی دەقی سۆرانی لە source auditی وانەی ٢٧ چاک کران بۆ دوو «یی»؛ پاش چاکسازی triple-y=0 و U+FFFD=0 لە auditی ٢٧ و ٢٨.
 - پشکنینی چاپ، WAV، قسەکەری هارسین و proofreadی سۆرانی هێشتا کراوەن؛ دۆخ `HOLD`.
+
+## ٧. پشکنینی نوێی وەشان و Unicode بۆ وانەکانی ٢٩–٣٠ — 2026-12-23
+
+| وانە | SHAی ئێستای learner draft | SHAی source auditی ئێستا |
+|---|---|---|
+| ٢٩ | `5f5b90bf9fd3936d1a95813bbf151e3ccd0c6d21` | `d31845bba834577cfc2c71c827df80689641a2a6` |
+| ٣٠ | `8232ee2a5c2a06378cdae45946207b2f6441ba76` | `762e9f1357740e19bbed756794faeb16d2ca27a3` |
+
+- هەر وانەیەک ٤ پرسیاری شیکاری و ٥ پرسیاری تاقیکردنەوەی هەیە؛ کۆی وانەکانی ٢٩–٣٠: ٨ پرسیاری شیکاری و ١٠ تاقیکردنەوە.
+- پشکنینی Unicodeی learner draftەکان: triple-y=0 و U+FFFD=0؛ footerی ئاڤاسین هەیە.
+- Source auditەکانیش triple-y=0 و U+FFFD=0یان هەیە.
+- پشکنینی چاپ، WAV، قسەکەری هارسین و proofreadی سۆرانی هێشتا کراوەن؛ دۆخ `HOLD`.
