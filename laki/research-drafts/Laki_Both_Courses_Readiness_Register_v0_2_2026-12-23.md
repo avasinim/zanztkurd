@@ -1511,3 +1511,14 @@
 - Learner correction commit: `cede487afd260892b7c1ed803f5e86287470da19`; source audit commit: `ce5f3eac700dbca5c34f0c0fcf74f1939ff77288`; progression cross-audit commit: `6439952620483dc3ac7d9c6631321e5add76852c`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ١٦٢. پشکنینی ڕێکخستنی وانەی ٢٩ و پەیوەندیی سەرچاوە — 2026-12-23
+
+- Learner draft و source audit دووبارە بەراورد کران؛ سەرچاوەی بنەڕەت Belelli (2021) §§3.13.3–3.13.4، §§3.13.6.1–3.13.6.3 و §2.5.1 ـە.
+- جیاوازیی `ma-` + بنەی PRS (Present Indicative) و PST (Imperfect)، `bi-` بۆ Subjunctive/Imperative، `ni-ma-` بۆ نەرێنیی Present Indicative/Imperfect و `na-` بۆ کات و مەیلەکانی دیکە لە دەقی وانەدا پارێزراوە.
+- `=a`ی `IND` لە نموونەکانی (311)–(312) لە `=a`ی `DRCT`ی نموونەی (314) جیا کراوەتەوە. خشتەی چاپکراوی Imperativeی ئەرێنی لە Prohibitiveی مشتەقکراو جیا کراوەتەوە؛ نموونەی (341) بە `EU?` پارێزراوە و وەک یەک بەڵگەی Prohibitive سنووردارە.
+- پشکنینی ساختاری: ٥ ڕاهێنان + ٥ پرسیاری تاقیکردنەوە؛ ١٠ ڕیزی خشتە، هەموو ستوونەکان هاوتا؛ triple-ya = 0؛ U+FFFD = 0؛ footerی فێرخواز لە دواهێڵدا دروستە.
+- Footerی source audit گوازرایەوە بۆ دواهێڵی کۆتایی. وێنەی چاپکراو، WAV، قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ Course2 HOLD ـە.
+- Source audit footer commit: `e85197619b5ea2640ed893d2caa52da8e46e96b9`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
