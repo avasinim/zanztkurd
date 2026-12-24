@@ -1851,3 +1851,10 @@ The earlier claim that print images verified `tō(n)` was incorrect; the page im
 Inspected the actual printed images of pp.67–68 in Belelli (2021). Page 67 states that /n/ is inserted, or perhaps retained with personal pronouns. Example (17) is `tö-n=īž=a`. Page 68 shows (18) `mi va-n=ī movāzibat bi-ka-m` and (19) `har si-n=īš kwiř=in`. These forms match the current learner draft and audit; no learner-content change was needed. Footnote 99 concerns /r/ in some Southern Kurdish varieties, not Harsini. The earlier temporary `tō` correction was reverted; source spelling `tö` is confirmed by the print image. Source audit SHA: `f0ea3038061c6695036b5a476da4e9791f6254ba`. Print-image check complete; WAV listening, Harsin speaker review and Sorani proofreading remain open. Course1 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 250 — Course1 Lesson06 source gloss/translation discrepancy (2026-12-24)
+
+Belelli (2021), §2.5.1, p.66, example (12) prints `*ma-wīn-in [møɥ'nɘn]` with gloss `IND-see.PRS-1PL` but English translation ‘They see’. The first-person plural gloss and third-person plural translation do not match. The learner draft now preserves both source fields and explicitly flags the discrepancy without silently correcting either. Printed translations for examples (11) (‘her shape would not be evident’) and (13) (‘Don’t you see?’) were also added. Learner SHA `a7d765fef0be9d1b99d61e0f1c725134eec5045e`; source audit SHA `33a10c01ac022c91520103bb663a62cb671f5182`. Searchable PDF text was reviewed; print images pp.63–66, corpus WAV, Harsin speaker review and Sorani proofreading remain pending. Course1 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
