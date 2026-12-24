@@ -2146,3 +2146,10 @@ Learner draft `laki/learner-drafts/Course2_Lesson29_Harsini_Modal_and_Negative_P
 Learner draft `laki/learner-drafts/Course2_Lesson30_Harsini_Adjectives_Used_Adverbially_Learner_Draft_2026-12-22.md`, SHA `e1a510f45a43ed2b4a050f7199693fa10ab57c31`; no learner edit required. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; one half-space; five quiz items/key; four analytical questions/key; source section present; 48 bold markers balanced; example table has two data rows and a valid separator; fenced-code markers balanced. The lesson distinguishes temporal `zü` ‘early’ from manner `zü` ‘quickly’, and `dīr` ‘late’ /ī/ from `dir` ‘outside’ /i/. No fabricated full sentence for [1:63], nor invented segmentation/gloss for [2:106]. Printed pp.126–127, lexicon p.457, corpus locators [1:63], [2:106], [2:36], WAV/transcript alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson30 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 295 — Course2 Lesson31 negative indefinites QA (2026-12-24)
+
+Learner draft `laki/learner-drafts/Course2_Lesson31_Harsini_Negative_Indefinites_Learner_Draft_2026-12-22.md`, SHA `2ddaa9bc230046fc803bb02b17e4c2e95675c6a9`; no learner edit in this QA step. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; six half-spaces; five exercises; five quiz items/key; four analytical questions/key; source section present; 68 bold markers balanced; comparison table has five data rows and a valid separator. Source forms remain distinct: (198) `hīčka` retained as one form without unsupported `hīč-ka` segmentation; `-y` in (197) belongs to `xwidā-y`; `=a` in (199) is DRCT and distinct from verbal negative `ni-`; independent `ahad(ī)` use is not generalized. Printed pp.116–117 and p.55; audio/transcript locators [4:139], [7:2], [4:129], [1:18], [3:14]; Harsin speaker validation and Sorani/teaching proofreading remain pending. Lesson31 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
