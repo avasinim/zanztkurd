@@ -2011,3 +2011,17 @@
 - وێنە، WAV، speaker validation، Sorani proofreading و syllabus mapping ماون؛ publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §207 — پشکنینی بەراوردی Course2 Lessons13–14–25–38 — 2026-12-24
+
+- L13: جیاوازیی تێپەڕکردنی مۆرفۆلۆژی بە -in-/-ān- لە هۆکارکردنی واتایی پارێزرا؛ بنەڕەتە بازسازی‌کراوەکان و فۆرمە بەڵگەدارەکان جیا ماندنەوە.
+- L25: نەکراوی کردارە سادەکان بە -ir-/-yā- لە گۆڕینی وشەییی کرداری سووک لە causative ـە ئاڵۆزەکان جیا کرا؛ *niryā- وەک پێشنیاری نادڵنیا پارێزرا.
+- L14: پێشەکیی CVC + light verb لە کردار + توخمە کردارەییە پاشکردارییەکان جیا کرا؛ L14 بە پێشەکی و L37/L38 بە وردەکاری پارێزراون، بەبێ بڕیاری ژمارەدانان.
+- L38: هەڵبژاردنی kird-/ka- بەرامبەر bī-/bu- پەیوەندییەکی وشەییە؛ counterpartی ناگواستنەوەیی/passive-like نابێت بە passive morphology یەکسان بکرێت.
+- Cross-audit: Course2_Lessons13_14_25_38_Causative_Complex_Verb_Passive_and_Light_Verb_Cross_Audit_v0_1_2026-12-24.md؛ commit 44e9ca00e1af8d3781863e65a72dbc1d438c1cde.
+- SHAی learner: L13 de9414ad408b977f900054f5c0e1449b43a371a5؛ L14 8c44dbf6816306a5113dd0585e71e08d2e4a8864؛ L25 0e9c7a6e09068619939f1b74e7cabc721de190f4؛ L38 5c3623e22ac91081a76ccc73ae3223511b69512f.
+- SHAی source audit: L13 2eb97e0c48c9e757c9c1d281964a3b4c768f7580؛ L14 d3cd8e3c75d906ac687426c881dbf9bc3d7423e7؛ L25 5ca117b04078316b20017ddcfa4f2e42eb60adeb؛ L38 f159e219c2f46b02474f693b6e44d4a1ec3b8318.
+- وێنە/WAV، speaker validation و Sorani proofreading بۆ چوار وانەکە هێشتا تەواو نین؛ سیلابس/ژمارەدانانیش پێویستی بە بڕیاری خاوەن پڕۆژە هەیە. publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
