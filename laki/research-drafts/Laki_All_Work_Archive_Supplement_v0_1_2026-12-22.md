@@ -1978,3 +1978,9 @@ Re-fetched the Harsini conjunctions learner draft (blob SHA `2a1fdab98c2dac5170f
 Re-fetched the Harsini personal-pronoun learner draft (blob SHA `ff1a69f64d11e3ef001a2cf469b8f0c727bd0f6e`). Static QA: one Avasin footer, zero triple-`ی`, zero replacement characters, zero bidi controls, two half-spaces, and quiz plus answer key present. Table 8 bound-pronoun forms are included. Full independent-pronoun Table 7 remains intentionally absent until printed-page image inspection; no table values were inferred. No learner edit made. Source audit append commit `132970570d7cfc7a1de29a883bdace74211845bf`. Printed Table 7/Table 8 and pp.97–100 image inspection, WAV listening, Harsin speaker approval, Sorani proofreading, and review of `awāna` context and `bad=yān=a` gloss remain pending. Lesson05 remains HOLD; no main/catalog/manifest/production/live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 270 — Course2 Lesson06 demonstratives static QA (2026-12-24)
+
+Re-fetched the Harsini demonstrative adjective/pronoun learner draft (blob SHA `41747a181b6d5ecd80f5e8d282a28ecc0d2fa5fa`). Static QA: one Avasin footer, zero triple-`ی`, zero replacement characters, zero bidi controls, three half-spaces, Tables 10 and 11 present, and quiz plus answer key present. Example references for ranges (130–135) and (136–141) are not individually numbered on every learner table/list row; this remains a source-image cross-check item, not an invitation to invent numbering. The Fattah-derived example `yānala=ö awānala birā=n` is correctly distinguished from direct Harsin corpus examples. No learner edit made. Audit append commit `a3292c5307355ce34943c63026354d47f84c38f0`. Printed image inspection pp.103–107 and pp.87–88, WAV listening, Harsin speaker approval, Sorani proofreading and full context audit of `=a` remain pending. Lesson06 remains HOLD; no main/catalog/manifest/production/live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
