@@ -2,7 +2,7 @@
 
 **لق:** work/laki-course-completion-2026-12-21
 **پەڕگەی وانە:** `laki/learner-drafts/Course2_Lesson38_Harsini_Complex_Verbs_Light_Verb_Lexical_Alternation_Learner_Draft_2026-12-22.md`
-**SHAی وانەی پشکنینکراو لە تۆماری سەرەتایی:** `4d165b8541b74c1d37490bb16242877d4443c6b9`
+**SHAی وانەی پشکنینکراو لە تۆماری سەرەتایی:** `5c3623e22ac91081a76ccc73ae3223511b69512f`
 **سەرچاوە:** Belelli (2021), §3.13.2.1، چاپکراو p.153؛ §3.13.1.4، p.152؛ §3.13.6.2، p.165، example (331).
 
 ## ١. کورتەی ئەنجام
@@ -199,5 +199,13 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - گۆڕانکاریی learner لەم دوایین هەنگاوەدا تەنیا لابردنی پاشماوەی نیشانەی Markdownی `**` بوو؛ هیچ فۆرم، segmentation، gloss، واتا یان نموونەی زمانەوانی نەگۆڕدرا.
 - پشکنینی ناوەڕۆکی سەرچاوە و وێنەی چاپکراو بۆ pp.152–153 و 165–166 پێشتر تۆمار کراوە؛ WAVی [2:70]، speaker validation و Sorani proofreading هێشتا کراوەن.
 - دۆخ: structural/lineage QA تێپەڕیوە؛ publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## هاوتاکردنی lineageی learner — 2026-12-24
+
+- SHAی ڕاستەوخۆی learner draftی وەشانی ئێستا: `5c3623e22ac91081a76ccc73ae3223511b69512f`.
+- ئەم نوێکردنەوەیە تۆماری وەشانە؛ پشکنینی نوێی وێنە/WAV یان پەسەندی قسەکەر نییە. کارە ماوەکانی سەرچاوە و Sorani proofreading هەر بەردەوامن؛ publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
