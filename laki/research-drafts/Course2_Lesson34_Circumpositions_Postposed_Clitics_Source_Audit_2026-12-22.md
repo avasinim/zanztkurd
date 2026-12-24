@@ -55,7 +55,8 @@ Belelli دەڵێت هاوەڵپێوەندیی دوولا لە هاوەڵپێوە
 ## سەرچاوە
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. §3.11.3, pp.141–142; §3.13.2.2, p.155. DOI: https://doi.org/10.20378/irb-51703.
 
-**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+**
+**
 
 ## زیادکراوی پرسیارە شیکارییەکان — 2026-12-23
 
@@ -68,3 +69,5 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 **کۆمیتی ڕەشنووسی فێرخواز:** `3be8a3c7ffbae1549d581fae227d48582b8b1f70`.
 
 پشکنینی وێنەی p.142، WAVی [5:52]، [2:78]، [1:116]، [6:71]، [2:14]، [4:68] و [7:67]، قسەکەری هارسین و proofreadی سۆرانی هێشتا کراوەن؛ دۆخ `HOLD`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
