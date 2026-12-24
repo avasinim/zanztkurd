@@ -88,3 +88,15 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - Course2_Lesson30_Adjectives_Used_Adverbially_Source_Audit_2026-12-22.md
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+## ٦. پشکنینی نوێی وەشان و Unicode بۆ وانەکانی ٢٧–٢٨ — 2026-12-23
+
+| وانە | SHAی ئێستای learner draft | SHAی source auditی ئێستا |
+|---|---|---|
+| ٢٧ | `a605570ddf79d3748181d44d03027f320e947722` | `e7ae2c18241773e601d9017c826adc6f9109fb55` |
+| ٢٨ | `a85c913d8e2c9363990055674dfd0b1940a1d6e5` | `7f151dfcb1ae5e71a6f1a6a429d967a44e25a5b9` |
+
+- هەر وانەیەک ٤ پرسیاری شیکاری و ٥ پرسیاری تاقیکردنەوەی هەیە؛ کۆی وانەکانی ٢٧–٢٨: ٨ پرسیاری شیکاری و ١٠ تاقیکردنەوە.
+- پشکنینی Unicode لە learner draftەکان: triple-y=0 و U+FFFD=0؛ footerی ئاڤاسین هەیە.
+- زنجیرە سێ‌-ییەکانی دەقی سۆرانی لە source auditی وانەی ٢٧ چاک کران بۆ دوو «یی»؛ پاش چاکسازی triple-y=0 و U+FFFD=0 لە auditی ٢٧ و ٢٨.
+- پشکنینی چاپ، WAV، قسەکەری هارسین و proofreadی سۆرانی هێشتا کراوەن؛ دۆخ `HOLD`.
