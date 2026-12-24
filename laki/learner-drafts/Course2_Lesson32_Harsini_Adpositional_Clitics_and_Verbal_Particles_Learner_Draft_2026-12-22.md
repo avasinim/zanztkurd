@@ -150,7 +150,6 @@
 ### سەرچاوەکان
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.11.1، لاپەڕەی چاپکراوی ١٣٣، نموونەی (٢٣٨)؛ §3.13.2.2، لاپەڕەکانی ١٥٥–١٥٧، نموونەکانی (٣٠١)–(٣٠٣)، (٣٠٨)، (٣١٠). DOI: https://doi.org/10.20378/irb-51703.
 
-**
 
 ### پەیوەندی بە وانەکانی ٣، ٥، ٣٣ و ٣٤
 
