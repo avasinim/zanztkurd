@@ -1664,3 +1664,12 @@ Course2 crosswalk: Course2_24_Theme_to_40_Draft_and_Historical_35_77_Crosswalk_2
 کەواتە سێ تۆماری ناکۆک هەن. Course2 crosswalk نوێ کرایەوە بۆ جیاکردنەوەیان؛ SHA `4efcb9e05d1d200f9f914e3e3c2e7c467cfa4027`. هیچ ژمارەدانانەوە، گواستنەوە یان سڕینەوە نەکرا. دەقی سەرەتایی وانەکان و بڕیاری خاوەن پڕۆژە پێویستن. هەردوو کۆرس HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٢٥ — هاوتاکردنی ژمارەی learner draft و source audit — 2026-12-24
+
+پشکنینی recursive treeی لقەی کار: Course2 هەموو ٤٠ learner draftی L01–L40 و ٤٠ source auditی هاوژمارەی هەیە؛ ژمارەی ونبوو یان دووبارە نەدۆزرایەوە. Course1 نۆ learner draftی L01–L09 و ١٠ source auditی هەیە؛ Lesson02 دوو auditی جیاوازی هەیە. ئەم پشکنینە تەنیا بوونی فایل و ژمارە پشتڕاست دەکاتەوە، نەک lineageی SHAی هەموو جفتەکان یان پەسەندی زمانەوانی.
+
+Structural inventory OK؛ publication HOLD. هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
