@@ -68,7 +68,7 @@
 |---|---|---|---|---|---|---|
 | یەکەمی تاک | dim | beyâtâm | dima | düm | — | Lapasâ dim |
 | دووەمی تاک | did | beyâtây | dida | dūd | — | Lapasâ did |
-| سێیەمی تاک | di | beyâtâ | diya | du(d) | — | Lapasâ di |
+| سێیەمی تاک | di | beyâtâ | diya | dū(d) | — | Lapasâ di |
 | یەکەمی کۆ | dim | beyâtâym | dima | Düm / dümən | — | Lapasâ dim |
 | دووەمی کۆ | din | beyâtâyn | dina | dūn | — | Lapasâ din |
 | سێیەمی کۆ | din | beyâtân | dina | dūn | — | Lapasâ din |
