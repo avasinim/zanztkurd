@@ -1941,3 +1941,17 @@
 - وێنە، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §202 — پشکنینی بەراوردی Course2 Lessons27–30 — 2026-12-24
+
+- L27: `=ī`ی پەیوەندی، `=ī`ی جێناوی پەیوەست و `-ī`ی INDF1 جیا کرانەوە؛ `=a`ی DEM لە کۆتایی گروپی ناوی ئاماژەدارە.
+- L29: `=a`ی IND لە پێکهاتەی ma- و `=a`ی DRCT لە example (314) جیا کرانەوە؛ `ni-ma-` بۆ نەرێنیی ئاماژەی ئێستا/Imperfect و `na-` بۆ مەیل و کاتەکانی دیکەیە؛ dāštin استثنای خۆی هەیە.
+- L28: بنەکانی PST `bī-` و PRS `bu-` لە `bīn-`ی «بینین» جیا کرانەوە؛ `*/wu-/` بازسازییە. ناڕوونیی پۆلێنی example (369) نیشان کرا: سەردێڕی وانە Perfect دەڵێت، تێبینی ناوەوەی وانە دەڵێت ڕستەی کۆپولاییە، نە Perfectی نوێ. تا وێنەی p.185 و gloss پشکنین نەکرێت، چاکسازی نەکرا.
+- L30: `zü`ی ‘early’ لە ‘quickly’ جیا کرایەوە؛ `dīr` /ī/ لە `dir` /i/ جیا پارێزرا؛ segmentation/glossی بەردەست‌نەبوو دروست نەکرا.
+- Cross-audit: `Course2_Lessons27_28_29_30_Clitics_Copula_Modal_Negation_and_Adverbial_Function_Cross_Audit_v0_1_2026-12-24.md`؛ commit `eefdb05365a294be4cc93cd6804cce768829ac8e`.
+- SHAی learner: L27 `b4ae77c94260a329d35da550844daf261bab8635`; L28 `e15f6772b5df5dbe15670c9bd1b54d47e44e30c9`; L29 `5163c7f184c599a47c17ba807d9f502aa1de3ec2`; L30 `e1a510f45a43ed2b4a050f7199693fa10ab57c31`.
+- SHAی audit: L27 `f571b5f06cebe76364a4dc84a816a4c80258fede`; L28 `e3c44d2cd57c5274f10a9368f478263c378e1966`; L29 `8a69e343f728f2b4bcdb85e35acbdb3c053f4055`; L30 `e875e66f2574117e4e181da91fe86d41b704b9cb`.
+- وێنە، WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ learner draft، syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
