@@ -2544,3 +2544,10 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Avasin footer count: 1. Triple-`ی` count: 0. U+FFFD replacement-character count: 0.
 - This was structural and SHA-lineage QA only; no new linguistic/source verification and no audio listening.
 - Printed p.68 image inspection, WAV checks at [1:120], [6:168], [2:24], [2:76], Harsin speaker validation and Sorani proofreading remain open. Lesson05 remains HOLD. No main/catalog/production/deployment change.
+
+## §258 — Course1 Lesson06 duplicate-footer correction — 2026-12-24
+
+- Structural scan found two Avasin footer instances in the learner draft; removed the premature middle footer and retained the final footer.
+- New learner blob SHA: `0a87d29c9f22e1b0847ffd662ee0273541e00a9e`; fetch-back verified, footer count now 1.
+- Triple-`ی` and U+FFFD counts remain 0. Starred reconstructed forms and the source gloss/translation mismatch in example (12) were not changed.
+- Print-page image verification, WAV listening, Harsin speaker validation and Sorani proofreading remain open. Lesson06 remains HOLD; no catalog/main/production/deployment change.
