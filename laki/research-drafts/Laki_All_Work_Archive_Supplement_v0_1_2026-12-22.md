@@ -1299,3 +1299,15 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - هیچ گۆڕانکارییەک لە learner draft، main، catalog یان production نەکرا. پشکنینی وێنە، WAV، قسەکەری هارسین و Sorani proofreading هێشتا ماون؛ publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ١٩٤ — بەراوردی کردارە هۆکارەکان و کردارە ئاڵۆزەکان لە Course2 Lessons13–14–38
+
+- L13: -in-/-ān- لە گۆڕینی تێپەڕیی هارسین جیا لە هۆکارکردنی واتایی پارێزرا؛ بنەڕەتە بازسازی‌کراوەکان بە ئەستێرە و فۆرمە بەڵگەدارەکان بە جیاوازی هێڵرانەوە.
+- L14: دوو جۆری کردارە ئاڵۆزەکان جیا کراونەوە: CVC + light verb و simple verb + pre-/postverbal particle. خشتەی CVC وەک لیستی وشەییە، نە ڕستەی نموونەیی یان یاسای بێ‌مەرج.
+- L38: CVC + کرداری سووک و lexical selection لە L13، L14، L28 و L37 جیا کرا؛ `bī-/bu-`ی کرداری سووک بە `bīn`ی سەربەخۆ یەک نەکرا، و پارچەکردارەکانی دوای کردار لە کرداری سووک جیا مانەوە.
+- SHAی learner: L13 `de9414ad408b977f900054f5c0e1449b43a371a5`; L14 `8c44dbf6816306a5113dd0585e71e08d2e4a8864`; L38 `5c3623e22ac91081a76ccc73ae3223511b69512f`.
+- SHAی نوێی L38 source audit: `0834544e47819ae9a069153833ba0deb8bcdafc9`. چاکسازیی دوایین تەنیا lineageی SHA و تۆماری فۆرمات بوو، نە ناوەڕۆکی زمانەوانی.
+- WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ گۆڕانکارییەک لە main/catalog/production نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
