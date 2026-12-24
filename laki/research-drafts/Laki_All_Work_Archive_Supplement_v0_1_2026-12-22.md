@@ -2311,3 +2311,12 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - Corpus record metadata lists seven Harsin texts and PDF/WAV archive; assets have not been successfully downloaded, inspected or listened to in this step.
 - Course1 evidence matrix updated; no learner drafts, numbering, catalog, manifest, main, production or live website changed. Both courses remain HOLD.
 
+
+
+## Appendix311 — Course1 Belelli (2021) Chapter 2 phonology source map — 2026-12-24
+
+A new direct-PDF source map records the exact printed-page and section locators for the Harsini phonology material: §2.1 consonants/Table 4 pp.39–53; §2.2 vowels/Table 5 pp.54–58; §2.3 diphthong-like sequences p.59; §2.4 syllables/clusters/Table 6 pp.60–62; §2.5.1 coarticulation/coalescence pp.63–66; §2.5.2 t-epenthesis p.67; §2.5.3 short /i/ deletion p.68; §2.6 stress pp.69–70. The source distinguishes 24 consonants, two semivowels, three marginal phonemes, and uncertain phonemic status for /ŋ, ɫ, ř/. The six basic syllable patterns are kept distinct from marginal semivowel-containing patterns.
+
+The map was created as `Course1_Belelli_2021_Chapter2_Phono_Source_Section_Map_v0_1_2026-12-24.md`, fetchback-verified (blob SHA `ec05beb671d1a895ffb9ef801f2b168c6cd63522`). It is a locator map, not an approved numbered syllabus or line-by-line validation of all learner examples. The printed Table 5 row-position discrepancy in Lesson02 remains unresolved pending visual inspection; no learner edit was made. Lesson07's “N insertion/retention” topic still needs an independent source locator. Audio/speaker validation remains pending. Both courses remain HOLD; no catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
