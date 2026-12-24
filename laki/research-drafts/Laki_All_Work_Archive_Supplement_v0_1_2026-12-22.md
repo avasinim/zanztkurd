@@ -1569,3 +1569,13 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 تێبینیی پاشکۆی ٢١٢ کە دەڵێت دوو Source Audit هێشتا SHAی کۆنی learner draftیان هەیە، لە کاتی نووسینی ئەو پاشکۆیەدا دروست بوو؛ بەڵام بە §213 چارەسەر کرا. SHAی نوێی Writing Systems و Text Composition لە source audit ـەکان دانرا و fetch-back هاوتایییەکەی پشتڕاست کردەوە. بۆیە کێشەکە ئێستا کراوە نییە؛ تەنیا QA و پەسەندکردنەکانی تر ماون.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢١٥ — دۆخی یەکگرتووی ئامادەیی هەردوو کۆرسی لەکی — 2026-12-24
+
+- Course1: ٩ مۆدیولی ژمارەدار + ٦ مۆدیولی پشتگیریی بێ‌ژمارە لە inventoryی چالاک؛ پێنج topicی پێشنیارکراو ژمارەی فەرمییان نییە؛ Lesson10 لەم لقەدا نەدۆزرایەوە. پەیوەندیی فۆنۆلۆژیی هەرسین بە ڕێنووسی گشتیی لەکی یەکسان نییە.
+- Course2: ٤٠ learner draft و ٤٠ source audit هەن؛ بەڵام ٢٤ theme، ٤٠ draft و historical continuity indexی ٣٥–٧٧ لە سیلابسێکی پەسەندکراودا یەک نەخراونەتەوە. ناهاوتاییی ٣٥–٤٠ و کەلێنە مۆرفۆلۆژی/ڕستەسازییەکان ماون.
+- Publication manifest template هەیە بە `status: draft`؛ `lessonCount: null` و `lessons: []` بۆ هەردوو کۆرس. هیچ وانەیەک لە کاتەلۆگی زیندوو زیاد نەکراوە.
+- هەردوو کۆرس: HOLD. پەسەندی سیلابس، قسەکەر/مامۆستا، سەرچاوە، proofreading، progression tests و UI QA پێویستن. `main`، catalog، production و live site untouched.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
