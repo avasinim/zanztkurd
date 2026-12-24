@@ -1488,3 +1488,17 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation، Sorani proofreading و بڕیاری سیلابس ماونەتەوە؛ publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٠٨ — بوونی شوێنی، خاوەندارێتی، شێوە و سیستەمی بنەڕەتی کردار لە Course2 Lessons21–22–23–24
+
+- L21 hā-ی شوێنی لە ha-ی بوونی گشتی جیا کرا؛ تەواوکەری شوێن دوای hā- دێت؛ hasim تەنیا یەک تۆمارە و پارادایمی بەرهەمهێنەر ناسەلمێنێت.
+- L22 dāšt-/dir- کردارە خاوەندارێتییە؛ dir-ی progressive یاریدەدەرە و لە hā-/ha-ی بوونی شوێنی جیاوازە.
+- L23 ئاماژەیی ma-، لەنگەری/فەرمان bi- و نەفی na- جیاوازن؛ Present Subjunctiveی dāštin لە ڕووی فۆرمەوە هاوشێوەی Pluperfect ـە؛ =aی IND و DRCT یەک ناگرێن.
+- L24 دوو بنەڕەتی PRS/PST و یاساکانی هاوتاییی سنووردار و فۆرمە ناپێشبینی‌کراوەکان بەراورد کران؛ dī-/yī- بێ بڕیاری کۆتایی پارێزرا.
+- Cross-audit: Course2_Lessons21_22_23_24_Existential_Possessive_Mood_and_Verb_Stem_System_Cross_Audit_v0_1_2026-12-24.md؛ commit b1727d2d7d75e4781dc902a8b953e167e7c09072.
+- SHAی learner: L21 b7c71d23cc86751d512b95dd40fb2923778d740b؛ L22 899136b721bb376d07c81d82e286abaa64a3c1e3؛ L23 ac53dfb018b9becbf4d05f7c84b84649d2632da6؛ L24 3ccf2e6a8226f429e3d3b47dbb14e5f14216ab04.
+- SHAی audit: L21 b00e9552d6267c45d081808d80d781deb9a4080b؛ L22 94b3afb0dceb2d20d31f39b1e034e6c65bb48191؛ L23 57b1790c12d0e4a552538b8fce5948b263603ed6؛ L24 ed7fd25be331baa55f059349a5c47242fdb1308f.
+- وێنە/WAV، speaker validation، Sorani proofreading و بڕیاری سیلابس ماونەتەوە؛ publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
