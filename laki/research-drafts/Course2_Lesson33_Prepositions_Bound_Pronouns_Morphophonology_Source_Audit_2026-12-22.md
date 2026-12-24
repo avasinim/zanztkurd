@@ -87,3 +87,14 @@ Belelli, Sara. 2021. The Laki Variety of Harsin: Grammar, Texts, Lexicon. Univer
 - ئەم تۆمارە تەنیا lineage/وەشانە؛ پشکنینی نوێی وێنە، WAV، قسەکەری هارسین یان Sorani proofreading نییە. دۆخی پشکنینی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## QAی ساختاری و lineage — 2026-12-24
+
+- Learner draftی پشکنراو: `laki/learner-drafts/Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.md`؛ SHA `7e19ffb3d9cf1af017c38db7aee7f5787ec75c1b`. دەقی فێرخواز لەم هەنگاوەدا دەستکاری نەکرا.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 0؛ پێنج ڕاهێنان؛ پێنج پرسیاری تاقیکردنەوە و کلیلی وەڵام؛ چوار پرسیاری شیکاری و کلیلی وەڵام؛ بەشی سەرچاوە هەیە؛ 82 نیشانەی bold ژمارەیەکی جووتە؛ خشتەی پوختە 4 ڕیزی داتا و separatorی دروستی هەیە.
+- خاڵە سەرچاوەییەکان پارێزراون: `EU?` بە گومانەوە؛ جیاوازیی دوو `=a` لە نموونەی (250) بە `DRCT` و `IND`؛ `ařā=y` و `ař=e` وەک فۆرمی جیاوازی نموونەکان؛ `ařyān` بەرامبەر `*ařāyān`ی نەتۆمارکراو. هیچ ڕستەی تەواوی ساختە بۆ 3PL زیاد نەکراوە.
+- Lineage: auditی پێشوو SHAی learnerی `fcab632...` و پاشان `6bb116...` هەیە؛ تۆماری دواییدا `7e19ffb...`ی وەک وەشانی ئێستا دەناسێنێت. ئەم تۆمارەی ئێستا وەشانی `7e19ffb3d9cf1af017c38db7aee7f5787ec75c1b` بە بنەما وەردەگرێت؛ پشکنینی ناوەڕۆکی سەرچاوە لە پێشوو هەیە، بەڵام پشکنینی نوێی وێنە و دەنگ نییە.
+- Printed pp.68, 135–136؛ WAV/transcript locators [2:58], [4:62], [3:6], [3:20], [6:11], [1:52], [2:91], [7:17]؛ Harsin speaker validation و Sorani/teaching proofreading هێشتا ماون. Lesson33 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
+
+**کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
