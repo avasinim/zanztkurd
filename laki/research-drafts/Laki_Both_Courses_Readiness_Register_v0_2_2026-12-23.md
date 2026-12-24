@@ -1913,3 +1913,17 @@
 - وێنە، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §200 — پشکنینی بەراوردی Course2 Lessons13–14–25–38 — 2026-12-24
+
+- L13: `-in-`ی PRS و `-ān-`ی PST بۆ زۆر جوتی تێپەڕکەر؛ ئەرکی سەرەکی `-n-` تێپەڕکردنە، نە هەمیشە هۆکارکردنی واتایی.
+- L25: passiveی کردارە سادەکان بە `-ir-`ی PRS و `-yā-`ی PST؛ `*niryā-` نادڵنیارە. تێبینی passiveی کردارە ئاڵۆزەکان تەنیا بۆ causatives ـە و بە lexical light-verb choice دەردەبڕدرێت.
+- L14: پێشەکیی CVC + verb و particleەکانی ئاراستەیی؛ L38: بەراوردی lexicalی `kird-/ka-` و `bī-/bu-`. `bī-/bu-` لە `bīn`ی سەربەخۆ جیا پارێزرا.
+- L38 (331): فۆرمی چاپکراوی `ařā=t` لە transcriptی `ařāt` جیا پارێزرا؛ پشکنینی وێنەی pp.152–153 و 165–166 پێشتر کراوە، WAVی [2:70] هێشتا ماوە.
+- Cross-audit: `Course2_Lessons13_14_25_38_Causative_Passive_and_Light_Verb_Boundaries_Cross_Audit_v0_1_2026-12-24.md`؛ commit `ceec39995a95607d849761ac7f1767cc5c225378`.
+- SHAی learner: L13 `de9414ad408b977f900054f5c0e1449b43a371a5`; L14 `8c44dbf6816306a5113dd0585e71e08d2e4a8864`; L25 `0e9c7a6e09068619939f1b74e7cabc721de190f4`; L38 `5c3623e22ac91081a76ccc73ae3223511b69512f`.
+- SHAی audit: L13 `2eb97e0c48c9e757c9c1d281964a3b4c768f7580`; L14 `d3cd8e3c75d906ac687426c881dbf9bc3d7423e7`; L25 `5ca117b04078316b20017ddcfa4f2e42eb60adeb`; L38 `f159e219c2f46b02474f693b6e44d4a1ec3b8318`.
+- WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
