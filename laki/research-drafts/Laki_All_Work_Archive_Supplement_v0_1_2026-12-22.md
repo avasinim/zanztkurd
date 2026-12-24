@@ -1928,3 +1928,9 @@ Re-fetched Course1 Lesson08 learner draft (SHA `57b112ba3b24bb0ef8e7392c49afbb21
 A re-fetch of the Course1 Lesson09 learner draft found two residual `BP.1SG` glosses, despite the prior source-image audit for p.169 recording `BP1SG` as the printed gloss. Both were aligned to `BP1SG`; no morphological analysis was altered. New learner blob SHA `4c4331eff20bb5152a57b16edfe2f549bbb09209`, fetch-back verified. Post-fix scan: one Avasin footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; seven half-spaces; `na-kwīš-a=m!` five times; short `na-kwiš-a=m!` zero; `BP1SG` twice; `BP.1SG` zero. Printed pp.67–68 and pp.168–169 had already been inspected. WAV checks `[2:15]`, `[2:16]`, `[laki_conv_1, 31:24–31:25]`, Harsin speaker validation and Sorani proofreading remain pending. Lesson09 remains HOLD. No main, catalog, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 262 — Course1 Lesson02 Table 5 /i/ row-position discrepancy (2026-12-24)
+
+A cross-check of the Course1 Lesson02 learner draft and its two Table 5 audits found an unresolved /i/ row-position discrepancy. The learner chart places /i/ in a “near-high/mid” row, while the separate Table 5 audit §7 records /i/ as a continuation of the “high” row. The main Lesson02 audit addendum dated 2026-12-24 says the extracted text does not fully establish the row/column layout and that the table image was not visually inspected. No learner edit was made; the correct placement must be verified directly against the printed Table 5 image before approval. Lesson02 remains HOLD. WAV listening, Harsin speaker validation and Sorani proofreading remain pending. No main, catalog, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
