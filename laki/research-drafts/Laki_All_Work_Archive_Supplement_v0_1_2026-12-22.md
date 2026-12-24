@@ -767,3 +767,7 @@
 ## پاشکۆی ١٣٣ — پشکنینی Lesson01، Lesson06 و Lesson07 — 2026-12-23
 
 Auditی `Course1_Lessons01_06_07_Numbering_Structure_and_Evidence_Gate_Audit_v0_1_2026-12-23.md` زیاد کرا (commit `73fadcbcac5ca6dfa5200e7a1c4ebf95cb03d9ee`). ناسنامەی Lesson01 و ژمارەی پێشنیاری ٥ی ناوەوە هێشتا یەکلاکەرەوە نییە؛ Lesson06 سەردێڕی دووبارەی سەرچاوەی چاککرا؛ Lesson07 بەڵگەی مانەوەی /n/ی پێویستی بە پشکنینی §3.3.1، pp.93–94 هەیە. Fetch-backی Lesson06 blob `5225b76ce366361c4946ca06fd6240d50ffd4cbe`. دۆخی Course1 HOLD و deployment نەکرا.
+
+## پاشکۆی ١٣٤ — چاکسازیی ژمارەکردنی auditی Lesson03 — 2026-12-23
+
+Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12-22.md` دوو سەردێڕی ژمارە ٩ی هەبوو. بەشەکانی دواتر ڕێکخران بۆ زنجیرەی ١–١٥؛ fetch-back blob `23113e4d98a592fede378afc62e1c5e00f2f1146`. Commit `a66bd568d2d905de630cd4ab07fbafbb00165ee1`. ناوەڕۆکی زانستی نەگۆڕدرا؛ گەیتەکانی وێنە، WAV، قسەکەر و proofread ماون. دۆخی HOLD.
