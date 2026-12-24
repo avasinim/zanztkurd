@@ -1824,3 +1824,10 @@ Corrected a stale sentence in the Lesson05 source audit that said the final-/n/ 
 The source locator for optional final /n/ in `mi(n)` and `tö(n)` was corrected. The direct statement is in Belelli (2021), §3.3.1, printed p.94, with examples (92) and (93); Table 7 on p.93 lists the pronoun forms but is not the direct prose evidence for optionality. Both learner draft and source audit were aligned. Learner blob SHA: `ff1a69f64d11e3ef001a2cf469b8f0c727bd0f6e`; source-audit blob SHA: `df5825edb36afb9aa0bc4ef5b48ba107b8e894b9`. Image inspection of Tables 7–8, WAV listening, Harsin speaker review, and Sorani proofreading remain open; Course2 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 247 — Direct PDF source verification for Lessons 12 and 31 (2026-12-24)
+
+Rechecked the searchable PDF text of Belelli (2021), §3.6 (printed pp.111–118) and §3.6.1 (pp.118–120), against the four-lesson cross-audit. Confirmed the source boundaries and the descriptions of kas(ī)/ahad(ī), yak(ī), har, hüč and hīčka. The source itself describes its transcription as provisional and acknowledges possible minor inconsistencies; therefore source forms, segmentation, gloss and analysis must remain separate, with no unsupported normalization. No learner-draft change was warranted. Updated cross-audit blob SHA: `877ab629e58101960553943d1b8f980a0da5a18f`. Print-image inspection, WAV listening, Harsin speaker review and Sorani proofreading remain open; publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
