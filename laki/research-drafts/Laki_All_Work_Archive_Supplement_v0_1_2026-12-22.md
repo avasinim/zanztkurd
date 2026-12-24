@@ -2267,3 +2267,14 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - هیچ دەقی لەکیی نوێ، learner draft، ژمارەدانانەوە، یان گۆڕانکاریی main/catalog/manifest/production/live site ئەنجام نەدرا. Course2 `HOLD` ـە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix307 — پلانی زمانی فێرخواز و گەڕاندنەوەی سیلابسی Course1 — 2026-12-24
+
+- پشکنینی inventoryی ٢١ پەڕگەی Course1: هەموو ڕوونکردنەوە و ڕێنماییەکان بە سۆرانییە؛ ١٥ مۆدیولی چالاک/پشتیوانی، ١ ئەرشیفی ناچالاک و ٥ بابەتی پێشنیارکراو هەن. ئەم inventoryیە کۆرسی تەواوی لەکی نییە.
+- پلانی نوێ: `Course1_Laki_Writing_Course_Learner_Language_and_Syllabus_Recovery_Plan_v0_1_2026-12-24.md`؛ کۆمیتی `23d650dab415b3bb4f8de646147dc038faa5359d`.
+- ناونیشانی مێژوویی Lesson1 و فایلە ژمارەدارەکەی Lesson01 یەک ناگرن؛ سیلابسی ٢٥ وانە تەواو نەگەڕێنراوەتەوە. Lessons02–09 هەرسینی‌محەورن؛ بابەتە پێشنیارکراوەکان فەرمی نین.
+- پلانی کار دیاریکردنی variety/audience، ڕێنووس و transcription، نووسەری شارەزا، پەسەندی قسەکەر و پایلۆتی یەک وانە داوا دەکات. هیچ دەقی فێرخواز بە زمانی لەکی زیاد نەکرا و هیچ ژمارەیەک نەگۆڕدرا.
+- Course1 `HOLD` ـە؛ هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
