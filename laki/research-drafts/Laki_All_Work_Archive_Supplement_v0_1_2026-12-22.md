@@ -1562,3 +1562,10 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - Publication HOLD؛ QAی دەق، RTL، Unicode، چاپ و پەسەندی کۆمەڵگا/خاوەن پڕۆژە ماون.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢١٤ — ڕوونکردنەوەی تێبینیی lineageی پاشکۆی ٢١٢ — 2026-12-24
+
+تێبینیی پاشکۆی ٢١٢ کە دەڵێت دوو Source Audit هێشتا SHAی کۆنی learner draftیان هەیە، لە کاتی نووسینی ئەو پاشکۆیەدا دروست بوو؛ بەڵام بە §213 چارەسەر کرا. SHAی نوێی Writing Systems و Text Composition لە source audit ـەکان دانرا و fetch-back هاوتایییەکەی پشتڕاست کردەوە. بۆیە کێشەکە ئێستا کراوە نییە؛ تەنیا QA و پەسەندکردنەکانی تر ماون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
