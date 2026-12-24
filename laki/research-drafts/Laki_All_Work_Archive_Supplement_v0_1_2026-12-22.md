@@ -2380,3 +2380,10 @@ Created Course1_Lesson03_Inventory_Table4_and_Learner_Presentation_Cross_Audit_v
 Created Course1_Lesson02_Table5_Row_Column_and_Core_Marginal_Vowel_Cross_Audit_v0_1_2026-12-24.md (commit b364a4dd6380b9ac4244e2b3ef1c38258078d1c6). Compared learner draft SHA bb9aab5b245f32704d98ce3fdac3743c223917fb and source audits SHA 10f6ea33189866f15e4974dd9650a5ec2caf0ccf / 8d40a6b260fa1c339e34175118c801bb35edefde. Nine core Harsin vowel phonemes and two marginal lax vowel qualities are consistently distinguished; the printed Table 5 placement of /i/ remains unresolved due to conflicting learner/audit row readings and non-layout-preserving PDF text extraction. §2.2.1 textual description [ɘ] alone does not determine the table cell. No learner edit was made. Printed image pp.54–59, corpus WAV/transcript alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson02 remains HOLD. No renumbering, catalog, manifest, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix320 — Course1 historical Lesson1 vs proposed Lesson5 module cross-audit — 2026-12-24
+
+Created `Course1_Lesson01_Historical_Lesson1_vs_Proposed_Lesson5_Cross_Audit_v0_1_2026-12-24.md` (commit c78c806922cb0c3ea5644355dda6db13e1207857). Compared the current Sound/Letter/Phoneme learner draft (SHA 6b3a184179af8d44e8f493e1b9a8897a82a6e0e3), concept source audit (SHA a752e7f55201a7e99b9d05729022debb1820badb), unnumbered Introduction module (SHA 84f1a67b2a28e8082e1744509413a1223954844b), and 25-lesson/21-file crosswalk (SHA 275fff68528b12a86aa287cac4a0c8fc5093820b). Historical Lesson1 title is «زمان، شێوازار و شێوازی توێژینەوە»; current Sound/Letter/Phoneme file is explicitly a proposed Lesson5, not historic L1. The unnumbered Introduction module is a thematic match but is not yet verified as the complete historical Lesson1 text. No learner edit or renumbering. Owner decision, exact historical text recovery, Laki-specific examples/audio/speaker review, teacher review and syllabus approval remain pending. Course1 remains HOLD; no catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
