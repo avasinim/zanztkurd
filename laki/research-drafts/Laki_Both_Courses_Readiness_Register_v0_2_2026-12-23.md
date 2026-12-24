@@ -1887,3 +1887,16 @@
 - وێنە، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §198 — پشکنینی بەراوردی Course2 Lessons20–21–22 — 2026-12-24
+
+- L21: `hā-` بوونی شوێنیی ئێستا و داواکاریی تەواوکەری شوێن لە دوای کردار؛ `ha-` بوونی گشتی/«لەوێ بوون»؛ `hasim` تەنیا یەک تۆمارە. `bīn` بۆ کات و شێوەکانی دیکەی بوونی شوێنییە.
+- L22: `dir-` بنەڕەتی ئێستا و `dāšt-` بنەڕەتی ڕابردووی dāštin ـە؛ کرداری خاوەندارێتی و یاریدەدەری progressive لە کۆنتێکستدا جیا دەبنەوە. نەفیی `ner-` لە یاسای `ni-ma-` جیا پارێزرا.
+- L20/L22: Pluperfect و Present Subjunctiveی dāštin لە ڕووی فۆرمەوە هاوشێوەن؛ جیاکردنەوەیان بە کۆنتێکست و ئەرکی ڕستەوەیە، نە تەنیا بە ڕووکار.
+- Cross-audit: `Course2_Lessons20_21_22_Pluperfect_Existential_and_Possessive_Constructions_Cross_Audit_v0_1_2026-12-24.md`؛ commit `bd1103f3101cea073fe3c7bba6ce3e6bbf5c0f96`.
+- SHAی learner: L20 `b82a6a4650cdaf8c7d8c614e94bb2ba984ff60f4`; L21 `b7c71d23cc86751d512b95dd40fb2923778d740b`; L22 `899136b721bb376d07c81d82e286abaa64a3c1e3`.
+- SHAی audit: L21 `b00e9552d6267c45d081808d80d781deb9a4080b`; L22 `94b3afb0dceb2d20d31f39b1e034e6c65bb48191`.
+- وێنە، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا کراوەن؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
