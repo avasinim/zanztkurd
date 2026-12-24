@@ -865,3 +865,11 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - لە وانەی ٩ هیچ یاسایەکی جەخت زیاد نەکرا؛ `EU?` و سنووری بەڵگە پارێزراون.
 - cross-audit blob `67e6a25a9fc6630f9fad5e8e1755c22c694e18c6`؛ learner8 blob `7018dfb7fd15c2b97a2ff8b9c083652cab0ef650`؛ learner9 blob `6f60b2b4fa85e1ae3d83c3d95b68793763fe0846`.
 - print-image، WAV، speaker validation، proofread و QA هێشتا pending ـن؛ بڵاوکردنەوە HOLD ـە.
+
+
+## پاشکۆی ١٤٨ — پشکنینی گشتیی وانەکانی ١–٩ — 2026-12-23
+
+- Lesson01 مۆدیولی چەمکیی پێشنیاری وانەی ٥ ـە؛ ناونیشانی مێژوویی وانەی ١ لە Research Log وەک `زمان، شێوەزار و شێوازی توێژینەوە` تۆمار کراوە. مۆدیولی ناساندن و Lesson01 یەکسان نین و ژمارەدانان نەگۆڕدرا.
+- وانەکانی ٢–٩ بەڵگەکانیان بۆ شێوەزاری هەرسین سنووردارە؛ بە یاسای گشتیی لەکی یان ڕێنووسی ئاڤاسین ناژمێردرێن.
+- cross-audit commit `ec45c874925465bc3ecf7867ec40d6deff55618c`؛ هەموو گەیتەکانی print/WAV/speaker/proofread/QA و بڕیاری سیلابس ماون.
+- بڵاوکردنەوە و چالاککردن HOLD ـە؛ هیچ گۆڕانکارییەک لە main/production نەکراوە.
