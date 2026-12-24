@@ -155,7 +155,6 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
 
-**
 
 ### پەیوەندی بە وانەکانی ٣، ٥، ٣٢ و ٣٣
 
