@@ -151,7 +151,8 @@
 ١. ب.
 ٢. أ.
 ٣. ب.
-٤. ب.\n٥. أ.
+٤. ب.
+٥. أ.
 
 ## سەرچاوەکان
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press, Chapter 3, §§3.1–3.1.5, pp. 71–85. DOI: 10.20378/irb-51703.
