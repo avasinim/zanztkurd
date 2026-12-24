@@ -3,7 +3,7 @@
 **بەروار:** 2026-12-22  
 **لق:** `work/laki-course-completion-2026-12-21`  
 **دەقی وانە:** `laki/learner-drafts/Course2_Lesson21_Harsini_Existential_Forms_Learner_Draft_2026-12-21.md`  
-**SHAی دەقی وانە:** `e970891f2784ee8c51e2741336e175c6920dd702`
+**SHAی دەقی وانە:** `b7c71d23cc86751d512b95dd40fb2923778d740b`
 
 ## ١. سەرچاوە و مەودا
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. §3.13.11.3, pp.187–189؛ examples (378)–(382). بۆ جیاکردنەوەی کۆپولا و کرداری bīn، §3.13.11.1–3.13.11.2, pp.179–183.
@@ -91,3 +91,11 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 - Learner draftی هاوتاکراو لە وەشانی ئێستا: `b7c71d23cc86751d512b95dd40fb2923778d740b`.
 - ژمارەی پرسیاری تاقیکردنەوە: ٥؛ فۆتری کۆتایی یەک جار؛ triple-ya = 0؛ U+FFFD = 0.
 - ئەم QAیە تەنیا ساختاری/فۆرماتە؛ پشکنینی نوێی دەقی سەرچاوە، وێنە، WAV، قسەکەری هارسین و Sorani proofreading لەخۆناگرێت. دۆخی بڵاوکردنەوە `HOLD` دەمێنێتەوە.
+
+
+## نوێکردنەوەی lineageی learner — 2026-12-24
+
+- Learner SHAی ئێستا `b7c71d23cc86751d512b95dd40fb2923778d740b` ـە؛ SHAی پێشوو `e970891f2784ee8c51e2741336e175c6920dd702` لە تۆماری مێژووییەوە پارێزراوە. گۆڕانکارییەکانی دواتر لە learnerدا زیادکردنی پەیوەندیی وانەکان و QAی ساختاری بوون؛ فۆرم و نموونەکانی (378)–(382) نەگۆڕدراون.
+- ئەم نوێکردنەوەیە تەنیا SHA و lineage ڕوون دەکاتەوە؛ پشکنینی نوێی وێنە، WAV، قسەکەر یان proofread نییە. publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
