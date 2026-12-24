@@ -1362,3 +1362,16 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ١٩٩ — گەردانی dāštin و سیستەمی بنەڕەتەکان لە Course2 Lessons22–23–24
+
+- L22 وانەی وردی کرداری خاوەندارێتی dāštin/dir- و progressive ـە؛ L23 سیستەمی mood و استثنای dāštin؛ L24 سیستەمی PRS/PST و جوتی بنەڕەتی dāšt-/dir-.
+- دووبارەبوونەوەی Present Subjunctiveی dāštin لە L22/L23 تۆمار کرا؛ cross-reference پێشنیار کرا، بڕیاری گۆڕینی دەق هێشتا لە خاوەن پڕۆژەیە.
+- `dir-`ی Indicative لە `dāšt-`ی Present Subjunctive/Pluperfect جیا کرا؛ `*yāšt-` و `*y(i)r-` وەک بازسازی پارێزراون.
+- Cross-audit `Course2_Lessons22_23_24_Dastin_Conjugation_and_Verb_Stem_System_Cross_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- SHAی learner: L22 `899136b721bb376d07c81d82e286abaa64a3c1e3`; L23 `ac53dfb018b9becbf4d05f7c84b84649d2632da6`; L24 `3ccf2e6a8226f429e3d3b47dbb14e5f14216ab04`.
+- SHAی audit: L23 `57b1790c12d0e4a552538b8fce5948b263603ed6`; L24 `ed7fd25be331baa55f059349a5c47242fdb1308f`.
+- وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
