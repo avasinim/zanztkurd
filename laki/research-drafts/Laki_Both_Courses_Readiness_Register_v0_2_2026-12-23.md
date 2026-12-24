@@ -2793,3 +2793,15 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.187–189, WAV/transcript alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson21 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §286 — QAی وانەی ٢٢ی کۆرسی دووەم — 2026-12-24
+
+- Learner SHA: `899136b721bb376d07c81d82e286abaa64a3c1e3`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ half-spaces 3؛ five quiz items and key; four analytical questions and guidance; source section present; Markdown bold balanced.
+- Five table separators inspected; no malformed table start. No learner edit required.
+- `dir-` present stem and `dāšt-` past stem retained; 2SG/3SG `dirī(t)` homophony preserved; `ner-` and reconstructed `*yir-` distinguished. Possessive use of `dir-` separated from progressive auxiliary use.
+- Harsin corpus examples (383)–(384) remain distinct from Fattah-mediated examples (385)–(386).
+- Printed pp.78–79, 149, 163–164, 169, 179, 189–190; WAV/transcript alignment; Harsin speaker validation and Sorani proofreading remain pending. Lesson22 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
