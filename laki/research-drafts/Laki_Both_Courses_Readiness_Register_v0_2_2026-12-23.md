@@ -2529,3 +2529,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Source audit نوێکرایەوە؛ learner draft بە هەمان SHAی پێشوو `f5ee915a2ee1b8a983998ecae79098c8c50dc2cc` مایەوە. Lesson03 و Course1 هێشتا HOLD؛ هیچ activation/deployment یان گۆڕانکاریی main/catalog/production نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## §256 — Course1 Lesson04 structural learner-draft QA — 2026-12-24
+
+- Learner draft SHA verified: `261a30e4772ab47e2c5a92027b5ed8bdbbc7ad0f`.
+- Footer count 1; triple-`ی` count 0; U+FFFD count 0.
+- Old `kilik` IPA forms `[kʰəˈlək]` and `[klək]` count 0; current source-aligned forms `[kʰɘˈlɘk]` and `[klɘk]` count 2.
+- Both `gwi.rān.xwan` and `qwi.rān.xwan` remain present as unresolved variants; neither was silently selected.
+- Structural QA only; printed-page inspection, corpus WAV listening, Harsin speaker validation and Sorani proofreading remain open. Lesson04 remains HOLD; no catalog/main/production/deployment change.
