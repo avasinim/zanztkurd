@@ -1349,3 +1349,16 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ١٩٨ — پشکنینی سنووری Pluperfect، فۆرمە بوونییەکان و dāštin/dir- لە Course2 Lessons20–21–22
+
+- L21: hā-/ha- لە bīn، کۆپولا و dir- جیا پارێزرا؛ `hasim` بە تەنیا پارادایمی بەرهەمهێنەر ناسەلمێنێت.
+- L22: dir-/dāšt- وەک بنەڕەتی ئێستا/ڕابردوو؛ کرداری خاوەندارێتی لە یاریدەدەری progressive جیا کرا؛ `ner-` لە `ni-ma-` جیا پارێزرا.
+- L20/L22: Pluperfect و Present Subjunctiveی dāštin هاوشێوەییی فۆرمیان هەیە؛ کۆنتێکست بۆ دیاریکردنی ئەرک پێویستە.
+- Cross-audit `Course2_Lessons20_21_22_Pluperfect_Existential_and_Possessive_Constructions_Cross_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- SHAی learner: L20 `b82a6a4650cdaf8c7d8c614e94bb2ba984ff60f4`; L21 `b7c71d23cc86751d512b95dd40fb2923778d740b`; L22 `899136b721bb376d07c81d82e286abaa64a3c1e3`.
+- SHAی audit: L21 `b00e9552d6267c45d081808d80d781deb9a4080b`; L22 `94b3afb0dceb2d20d31f39b1e034e6c65bb48191`.
+- وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
