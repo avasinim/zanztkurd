@@ -1652,4 +1652,12 @@
 - پرسیارە نوێیەکان لە بەڵگەی تۆمارکراوی Table 8 و §3.1.6.2 پشتگیری دەکرێن؛ هیچ فۆرم یان یاسای نوێی لەکی دروست نەکرا.
 - Footer و نیشانەی Unicode پشکنراون؛ پشکنینی print-image، WAV، speaker validation و Sorani proofreading ماون. publication HOLD.
 
+## ١٧٧. چاکسازیی ڕێنووسی Avasin لە وانەکانی ٦–٧ — 2026-12-24
+
+- لە L06 سێ دەرکەوتنی `ڕێنماییی` و لە L07 یەک دەرکەوتن بۆ شێوەی دوو `یی` ڕێکخران؛ هیچ ناوەڕۆکی زمانەوانی نەگۆڕدرا.
+- L06 learner `d0ee21026165ba93a622651a42e45af0e549a52d`; source audit `dd5e7350da8b45b3a78a373ee1ee360d67c775b6`.
+- L07 learner `814c4391c1c3ce81a7324f05380b65d63b651ff1`; source audit `cad610d724c62c95baaafce956ae40407a0f4864`.
+- QAی Unicode دووبارە کرا: triple-ya = 0 و U+FFFD = 0 لە هەردوو learner draft.
+- print-image، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
