@@ -132,6 +132,6 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 
 
 **
-**
+
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
