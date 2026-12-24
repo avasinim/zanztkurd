@@ -3164,3 +3164,10 @@ This entry consolidates the work already recorded in §§232, 300–321 and the 
 Both courses remain **HOLD**. No catalog, manifest, main branch, production data or live website was changed; no publication/activation was performed. Existing lesson-level checks are not equivalent to full course QA. CI results recorded as queued or with no workflow runs are not to be represented as successful. Avasin orthographic preferences and source-form distinctions remain preserved; no silent normalization or speculative Laki forms were introduced.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §323 — Course2 Lessons35–40 source-audit lineage refresh — 2026-12-24
+
+Created `Course2_Lessons35_40_Source_Audit_Learner_Draft_Lineage_Refresh_v0_1_2026-12-24.md` (commit a35391a32ba7385471c7c484c90e082558bc49d9). Fetched the six current learner drafts and six corresponding source audits from the work branch. Current learner SHA vs the SHA at the top of the source audit: L35 `e5bd20aeea9851bfe15cc7f3a03af3d4845d7212` vs `6538db6ec2f70274643de341ff0a844075342ac7`; L36 `c94a80793e118358dbe82eab91d6dc9a34b256bf` vs `0dbff825d401dc0d1372c474a409418e3d2ed11f`; L37 `28ce7de1f0d397e1dc0e1e6f35d12328a97c95b6` vs `a9ee8a7ce90f61513b4f5b6f3126f9fe1defb978`; L38 matches at `5c3623e22ac91081a76ccc73ae3223511b69512f`; L39 `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280` vs `08a5f63ec8071e88aec5eba5c2e8fb02965e80b7`; L40 `83acee7bd2384a9fe05d86ab17326450b41d4be4` vs `25c828b194fc478b2f8cdbd185649228c89ce6a9`. The current SHAs also appear elsewhere in several audit files, but that alone does not establish that every source comparison was rerun after the latest learner edit. This is a lineage/metadata confidence issue, not evidence of a linguistic error. Next step: inspect diffs for L35, L36, L37, L39 and L40; re-audit only if source forms, glosses, translations, locators or analysis changed. No learner content, numbering, catalog, manifest, main, production or live site changed. Course2 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
