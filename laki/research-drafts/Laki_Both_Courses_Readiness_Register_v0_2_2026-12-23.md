@@ -2835,3 +2835,13 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.151–152، WAV/transcript alignment، Harsin speaker validation و Sorani proofreading pending. Lesson25 HOLD؛ CI success لەم قۆناغەدا پشتڕاست نەکراوەتەوە. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §290 — QAی وانەی ٢٦ی کۆرسی دووەم — 2026-12-24
+
+- Learner draft SHA: `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7`؛ لەم قۆناغەدا هیچ دەستکارییەکی فێرخواز نەکرا.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 12؛ five quiz items/key؛ four analytical questions/key؛ sources present؛ bold markers balanced؛ Table 9 و خشتەی نموونەکان لە Markdownدا پشکنران.
+- بەڵگەی `wiž`، خشتەی کۆتاییە پەیوەستەکان، `yak` بە واتای یەکتری، و جیاوازیی corpus بەرامبەر Fattah پارێزراون. `yaktir(ik)ī` وەک بەرهەمی کۆرپەسی هارسین پشتڕاست نەکراوەتەوە؛ فۆرمی `yaktirī` لە تۆمارێکدا واتای «یەکێکی تر»ی هەیە.
+- Printed pp.100–103، Table 9، footnotes 114–115، WAV/transcript alignment، گفتوگۆی laki_conv_1، Harsin speaker validation و Sorani proofreading pending. Lesson26 HOLD؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
