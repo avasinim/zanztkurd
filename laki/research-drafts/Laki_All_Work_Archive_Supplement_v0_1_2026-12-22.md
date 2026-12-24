@@ -2097,3 +2097,10 @@ Learner draft `laki/learner-drafts/Course2_Lesson22_Harsini_Possessive_Verb_Dast
 Learner draft `laki/learner-drafts/Course2_Lesson23_Harsini_Present_Indicative_Subjunctive_Imperative_Learner_Draft_2026-12-21.md`, SHA `1ac380edec6afe9fb2b4e69b3be62cd348f0b264`. Removed a standalone `****` Markdown artefact; no linguistic content changed. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; five quiz items and key; four analytical questions and guidance; source section present; Markdown bold balanced; five tables structurally checked. Prior PDF text audit covered ma-/bi-/na- paradigms, irregular dāštin, maču, imperative/prohibitive, examples (329)–(341). Example (341) is Harsin corpus; (340) is mediated from Fattah (2000:286); EU? uncertainty retained. Printed pp.157–169 and Tables 12–13, WAV/transcript alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson23 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 288 — Course2 Lesson24 verbal system and stem alternations QA (2026-12-24)
+
+Learner draft `laki/learner-drafts/Course2_Lesson24_Harsini_Verbal_System_and_Stem_Alternations_Learner_Draft_2026-12-21.md`, revised SHA `72e80064fb4e1bd6d0f888ca1b5edf0e394fb0eb`. Removed a standalone `****` Markdown artefact; no linguistic forms, glosses, analyses or source claims changed. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; 22 half-spaces; five quiz items and key; four analytical questions and guidance; source section present. Source audit confirms the prior corrections `*tünis(t)- → tün-` and `*řis(t)- → řis-`, and the separately retained `dī-/yī-` note; recorded example `meywāy` [6:87] is included. Printed pp.145–150, WAV/transcript alignment, Harsin speaker validation, resolution of `dī-/yī-`, and Sorani proofreading remain pending. Lesson24 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
