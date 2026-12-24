@@ -2675,3 +2675,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Source-critical caveats retained: corpus tokens distinguished from elicitation/DoBeS list forms; approximate number readings distinguished from exact sums; `duān` partitive interpretation remains uncertain; `-im/-om + -īn` remains a comparative note attributed to Fattah, not the Harsin core paradigm.
 - Audit append commit `a5a2bbb897cef42141a92aa473bc1c9b22c44b07`, audit blob `11fbeb655147b7cfa079edef34c62f481ed64f62`. No learner edit made.
 - Printed pp.121–124, WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson10 remains HOLD. No main/catalog/manifest/production/live-site change.
+
+## §275 — Course2 Lesson11 classifiers and measure words static QA — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson11_Harsini_Classifiers_and_Measure_Words_Learner_Draft_2026-12-21.md`, SHA `2103ac42b79369723917358d49aef5c18cf9eda0`.
+- Static QA: one Avasin footer; zero triple-ی; zero U+FFFD; zero bidi controls; three half-spaces; five multiple-choice test questions and answer key; four exercises and their answer guidance; sources section present.
+- Content boundary retained: `gila` is the only classifier confirmed in the available Harsin corpus; forms attributed to Fattah remain separate from Belelli corpus evidence; `man` and `qāšoq` are grounded measure-word examples; no claim that every noun requires a classifier.
+- Source-audit append commit `7c4afa91ca516a14c9f9da554d91a771d017af10`, blob `14027d5250aff6b8714854841b7a7f398137c4d9`. No learner edit made.
+- Printed pp.124–125 images, independent corpus transcript inspection, WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson11 remains HOLD. No main/catalog/manifest/production/live-site change.
