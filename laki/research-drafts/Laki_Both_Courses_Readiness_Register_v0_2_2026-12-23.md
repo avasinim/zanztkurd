@@ -2485,3 +2485,10 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 وێنەی چاپکراوی pp.67–68 پشکنران. لە p.67، §2.5.2 بە ڕوونی دەڵێت /n/ inserted یان لە حاڵەتی personal pronounsدا retained دەبێت. نموونەی (17) `tö-n=īž=a` ـە؛ p.68 نموونەی (18) `mi va-n=ī movāzibat bi-ka-m` و (19) `har si-n=īš kwiř=in` ـە. هەموو فۆرمەکان لە learner draft و auditدا لەگەڵ چاپ هاوتان؛ هیچ گۆڕانکاریی ناوەڕۆکی learner پێویست نەبوو. footnote 99 جیاوازیی /r/ لە هەندێک شێوەزاری SK باس دەکات، نەک هارسین. Source audit SHAی نوێ `f0ea3038061c6695036b5a476da4e9791f6254ba`. پشکنینی وێنە تەواوە؛ WAV، قسەکەری هارسین و Sorani proofreading ماون. Course1 HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+### §249 — پشکنینی وێنەی pp.67–68 بۆ Course1 L07 — 2026-12-24
+
+وێنەی چاپکراوی pp.67–68 پشکنران. لە p.67، §2.5.2 بە ڕوونی دەڵێت /n/ inserted یان لە حاڵەتی personal pronounsدا retained دەبێت. نموونەی (17) `tö-n=īž=a` ـە؛ p.68 نموونەی (18) `mi va-n=ī movāzibat bi-ka-m` و (19) `har si-n=īš kwiř=in` ـە. هەموو فۆرمەکان لە learner draft و auditدا لەگەڵ چاپ هاوتان؛ هیچ گۆڕانکاریی ناوەڕۆکی learner پێویست نەبوو. footnote 99 جیاوازیی /r/ لە هەندێک شێوەزاری SK باس دەکات، نەک هارسین. Source audit SHAی نوێ `f0ea3038061c6695036b5a476da4e9791f6254ba`. پشکنینی وێنە تەواوە؛ WAV، قسەکەری هارسین و Sorani proofreading ماون. Course1 HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
