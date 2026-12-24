@@ -1972,3 +1972,9 @@ Recovered the source text of Belelli (2021), §3.11.3, printed pp.141–142. The
 Re-fetched the Harsini conjunctions learner draft (blob SHA `2a1fdab98c2dac5170fc4ab05aafeae3b7bda4e4`). Static QA: one Avasin footer, zero triple-`ی`, zero replacement characters, zero bidi controls, one half-space, and quiz plus answer key present. Examples (294)–(300) and (411)–(414) are present using Kurdish numerals. Example (415) is not reproduced as a full learner example; the learner only gives a bounded note about `valī` as adversative coordinator, while the source audit records (415). This is not treated as a blocker for the §3.12-focused lesson, but should be covered in a dedicated clause-coordination lesson if created. No learner edit made. Audit append commit `05dadde5e7197681e34b219aca7c57c85efc47c8`. Printed page image inspection, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson04 remains HOLD; no main/catalog/manifest/production/live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Appendix 269 — Course2 Lesson05 independent and bound personal pronouns static QA (2026-12-24)
+
+Re-fetched the Harsini personal-pronoun learner draft (blob SHA `ff1a69f64d11e3ef001a2cf469b8f0c727bd0f6e`). Static QA: one Avasin footer, zero triple-`ی`, zero replacement characters, zero bidi controls, two half-spaces, and quiz plus answer key present. Table 8 bound-pronoun forms are included. Full independent-pronoun Table 7 remains intentionally absent until printed-page image inspection; no table values were inferred. No learner edit made. Source audit append commit `132970570d7cfc7a1de29a883bdace74211845bf`. Printed Table 7/Table 8 and pp.97–100 image inspection, WAV listening, Harsin speaker approval, Sorani proofreading, and review of `awāna` context and `bad=yān=a` gloss remain pending. Lesson05 remains HOLD; no main/catalog/manifest/production/live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
