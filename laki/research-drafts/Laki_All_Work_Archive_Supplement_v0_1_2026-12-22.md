@@ -1655,3 +1655,12 @@ Course2 crosswalk: Course2_24_Theme_to_40_Draft_and_Historical_35_77_Crosswalk_2
 ناهاوتاییی مێژوویی Lesson1ی Course1 و Lesson01ی ئێستا، overlapی L03/L32–35، L04/L36، L14/L38 و ناهاوتاییی ٣٥–٤٠ی Course2 بەبێ بڕیاری خاوەن پڕۆژە چارەسەر نەکراون. هەردوو کۆرس HOLD؛ هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٢٤ — زیادکردنی تۆماری سێیەمی ناکۆکیی Lessons35–40 — 2026-12-24
+
+پشکنینی وردتری Closeout Snapshotی 2026-11-28 پیشانی دا کە continuity index ـەکە Lessons35–40 بە گروپی complement clauses، adverbial clauses، conditionals، word formation، conversion و compounds تۆمار دەکات؛ ئەم بابەتانە بە شێوەی یەک-بە-یەک بە ژمارەکان نەبەستراون. تۆماری 2026-12-06 شەش بابەتی جیاواز (past subjunctive، present perfect، pluperfect، non-finite forms، verbal-system summary، coordination) تۆمار دەکات؛ لقی ئێستاش بابەتەکانی prepositions، conjunctions، particles و suffixes هەیە.
+
+کەواتە سێ تۆماری ناکۆک هەن. Course2 crosswalk نوێ کرایەوە بۆ جیاکردنەوەیان؛ SHA `4efcb9e05d1d200f9f914e3e3c2e7c467cfa4027`. هیچ ژمارەدانانەوە، گواستنەوە یان سڕینەوە نەکرا. دەقی سەرەتایی وانەکان و بڕیاری خاوەن پڕۆژە پێویستن. هەردوو کۆرس HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
