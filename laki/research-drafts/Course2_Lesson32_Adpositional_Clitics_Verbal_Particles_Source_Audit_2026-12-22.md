@@ -96,3 +96,14 @@ Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude ling
 - ئەم تۆمارە تەنیا lineage/وەشانە؛ پشکنینی نوێی وێنە، WAV، قسەکەری هارسین یان Sorani proofreading نییە. دۆخی پشکنینی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## QAی ساختاری و lineage — 2026-12-24
+
+- Learner draftی پشکنراو: `laki/learner-drafts/Course2_Lesson32_Harsini_Adpositional_Clitics_and_Verbal_Particles_Learner_Draft_2026-12-22.md`؛ SHA `77d306c23fff99e6692f3d9939363cbc44ef6071`. ئەم پشکنینە دەقی فێرخواز ناگۆڕێت.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 0؛ پێنج ڕاهێنان؛ پێنج پرسیاری تاقیکردنەوە و کلیلی وەڵام؛ چوار پرسیاری شیکاری و کلیلی وەڵام؛ بەشی سەرچاوە هەیە؛ 98 نیشانەی bold ژمارەیەکی جووتە؛ خشتەی جیاکردنەوە 6 ڕیزی داتا و separatorی دروستی هەیە.
+- جیاوازیی `=ar`ی `DRCT` لە `=ar`ی `PART` لە ڕووی گڵۆس و ئەرکی ڕێزمانی پارێزراوە؛ `=ī`ی `BP.3SG` لە `=ör` جیا کراوەتەوە؛ `=ow` بەهۆی تەنیا یەک نموونەی هارسینی وەک بەڵگەی سنووردار پیشان دراوە؛ نموونەی (307) بە ڕوونی بەڵگەی لاوەکیی Fattah ـە، نە کۆرپەسی هارسین.
+- Lineage correction: auditی پێشوو SHAی learner `194891...` و `77d306...`ی لە تۆماری دواییدا هەیە؛ SHAی هاوتای ئێستا `77d306c23fff99e6692f3d9939363cbc44ef6071` ـە. تۆماری نوێی ئێستا بە بنەما وەردەگرێت؛ پێویستە پشکنینی فۆرمی چاپکراو هێشتا جیا بپارێزرێت.
+- وێنەی printed pp.133, 155–157، پشکنینی WAV/transcript بۆ [1:73], [5:50], [5:46], [5:28], [6:48], [6:113], [4:134]، پەسەندی قسەکەری هارسین، proofreadی سۆرانی و هەڵسەنگاندنی فێرکاری ماون. Lesson32 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
+
+**کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
