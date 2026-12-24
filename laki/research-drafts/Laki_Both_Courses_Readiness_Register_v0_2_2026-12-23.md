@@ -2499,3 +2499,10 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 وێنەی چاپکراوی لاپەڕەکانی 69–70 لە کۆپییەکی دەستپێگەیشتووی کتێبی Belelli (2021) پشکنران. بەراوردی وێنەکان لەگەڵ دەقی گەڕان‌پذیری PDFی فەرمیی Bamberg جیاوازیی diacritic لە فۆرمەکانی `bowú/bowá`، `yáʃní/yáʕnī`، `dōwīm/döwím`، `maxār-àl-ì-tír/maxār-àl-ī-tír` و `žīn-ī/žín-ī` دەرخست. ئەم جیاوازییانە تا بەراوردی وەشانی فەرمی/چاپی فیزیکی بە هەڵەی OCR یان چاپ ناونانرێن. Learner draft بە ئەنقەست نەگۆڕدرا؛ audit SHA `22d689b84c7230795c1788bccfb3abc1b0827f03`. یاساکانی §2.6 لە دەقی دیجیتاڵی پشکنران، بەڵام diacritics unresolved ـن. WAVی [5:21] و [6:147]، speaker validation و Sorani proofreading ماون. Course1 HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+### §252 — پشکنینی وێنە و چاکسازیی نموونەی (341) لە Course1 L09 — 2026-12-24
+
+وێنەی چاپکراوی pp.168–169 لە Belelli (2021) پشکنرا. فۆرمی نموونەی (341) لە چاپدا `na-kwīš-a=m!` ـە؛ learner draft پێشتر `na-kwiš-a=m!`ی هەبوو. هەموو پێنج دەرکەوتنەکە چاک کرانەوە؛ نووسینی گڵۆسی کلیتیکیش لە `BP.1SG` بۆ `BP1SG` وەک چاپ ڕێکخرایەوە. SHAی learner نوێ `d94498d6bc9ce70c4b30356822ee530d4357d1ee`، fetch-back verified. خشتەی فەرمان و نادیاریی `EU?` لەگەڵ چاپ هاوتان. pp.67–68، WAV، speaker validation و Sorani proofreading ماون. Course1 HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
