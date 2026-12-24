@@ -638,3 +638,11 @@
 - SHAی کۆتایی: L33 learner `08806e84d88c8983466eca96696a37b77129fc5a`, audit `b8f7930f28c1fcb780264aeeee803dbc4d3946a7`; L34 learner `2beab83cb64251872cb29b8120b47a820dfa91bc`, audit `65547abab92d4366aed70182f83d1053e912b137`; L35 learner `f76a8662f95985173764cc6bd60e59a33ade8618`, audit `145c1301229b2a81b7e8ca47ce27be4b64e65668`; L36 learner `975ccd2e9887d43b08aa8ad5df307767c57a9b49`, audit `771b64a53837e9719e4f5583146b0960cd4057a5`.
 - Cross-auditەکانی 31–34 و 35–38 SHAی نوێیان وەرگرت: `de5052660e7089263756e5ab8132d18ca7528831` و `3bd25b2a8a4cd48968d204f29651e4e91f7a1238`.
 - پاش چاکسازی، learner و auditەکانی ٣٣–٣٦ triple-y=0 و U+FFFD=0یان هەیە. پشکنینی چاپ، WAV، قسەکەر و proofread هێشتا ماون؛ دۆخ `HOLD`.
+
+## پاشکۆی ١١٣ — زیادکردنی پرسیاری شیکاری و QA بۆ وانەکانی ٣٧–٤٠ی کۆرسی دووەم — 2026-12-23
+
+- بۆ وانەکانی ٣٧–٤٠ هەر یەک ٤ پرسیاری شیکاری و وەڵامی ڕێنمایی زیاد کرا؛ کۆی ١٦ پرسیار/١٦ وەڵام. ڕاهێنان و تاقیکردنەوەی پێشوو پارێزراون.
+- learner draft commits: L37 `593476c6404ff901466315683c946ba79b6cf8a7`; L38 `870bc44ae1a414d5de2303eeea68101f524014e9`; L39 `cda00e6234fb4f7503864aba5a96c899f4e8278e`; L40 `99392105596b515bd854ce41cb7f3e7c7eb2bb19`.
+- source audit commits: L37 `53e1532218cd40116a50e81fe2facafbe4398e80`; L38 `c8d7d4a7a575c5cc265b5c175a605f66af15084c`; L39 `73108489f8cdcc0d9f09fb52242c096a69ee4821`; L40 `0e41f5754d979ae16a6553a9a063671a2ad4302d`.
+- learner draftەکانی ٣٧–٤٠ و auditەکانی ٣٨ و ٤٠ بە Avasin دوو «یی» چاک کران. Cross-audit commits: 35–38 `7dd223cad4e24e1d84e5470d5c3ecd8a3c39e032`; 39–40 `4a6e6e114555746235c6522165f7d18bc589aa84`.
+- پشکنینی وێنە، WAV، قسەکەر و proofreadی سۆرانی هێشتا ماون؛ دۆخ `HOLD`. activation/deployment نەکرا.
