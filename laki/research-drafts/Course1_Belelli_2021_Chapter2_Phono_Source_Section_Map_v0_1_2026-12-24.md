@@ -25,7 +25,7 @@ The PDF table of contents and Chapter 2 were inspected directly. All locators be
 | 61 | §2.4.1 | Initial clusters | L04 | Locator confirmed. |
 | 62 | §2.4.2 | Medial and final clusters | L04 | Locator confirmed. |
 | 63–66 | §2.5.1 | Vowel coarticulation and coalescence | Course1 L06 | Locator confirmed; conditioned processes and morpheme-boundary context need example-level source checking. |
-| 67 | §2.5.2 | Epenthesis | Course1 L09 candidate | The source describes insertion of /t/ to avoid hiatus when a 2SG imperative ending in /a, ā/ is suffixed with a bound pronoun or clitic. This is a narrowly conditioned process, not a general “t in imperative” rule. |
+| 67–68 | §2.5.2 | Epenthesis | Course1 L07 and L09 candidates | This section covers more than one context: /n/ in the pronoun/prefix/numeral examples (17)–(19), and /t/ in the special 2SG imperative hiatus discussion (example 14, with further examples 15–16). Keep the /n/ and /t/ analyses separate; example (14) is cited from Fattah (2000), not a Harsin corpus recording. |
 | 68 | §2.5.3 | Deletion | Course1 L05 | The source states that short central /i/ is usually deleted in unstressed position between consonants. Check each learner example against the cited source locator. |
 | 69–70 | §2.6 | Stress patterns | Course1 L08 | Locator confirmed; audio/speaker validation remains necessary for pronunciation claims. |
 
@@ -35,7 +35,7 @@ The PDF table of contents and Chapter 2 were inspected directly. All locators be
 2. **Consonants:** the prose states 24 consonants, two semivowels and three marginal phonemes; three consonants in the table are marked uncertain. Keep these categories separate.
 3. **Vowels:** Table 5 and §2.2.1 must be read together. Parenthesized entries and the author's discussion of phonemic status cannot be lost in a simplified learner chart.
 4. **Syllables:** Table 6 gives six basic patterns; the prose then discusses additional marginal patterns involving semivowels. Do not mix basic and marginal patterns.
-5. **Epenthesis vs deletion:** §2.5.2 (p.67) is t-epenthesis in a specific imperative/clitic context; §2.5.3 (p.68) is short /i/ deletion. They are separate processes.
+5. **Epenthesis vs deletion:** §2.5.2 (pp.67–68) discusses multiple epenthesis environments, including /n/ (examples 17–19) and /t/ (example 14, with 15–16 as related clitic-boundary examples). §2.5.3 (p.68) is short /i/ deletion. Keep all three analyses separate.
 6. **Transcription policy:** the book's “Notes on transcription” (printed pp. ix–xii) says the transcription is provisional and may contain minor inconsistencies; quoted forms are normally retained as in the original source, with an explicit exception for examples from Fattah (2000). Avasin teaching notation must remain separate from the author's source forms.
 
 ## Required next checks
@@ -50,3 +50,10 @@ The PDF table of contents and Chapter 2 were inspected directly. All locators be
 Research-only. No learner draft, numbering, syllabus manifest, catalog, `main`, production data, or live site changed. Course1 remains HOLD; Course2 remains independently HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Correction note — 2026-12-24: §2.5.2 covers both /n/ and /t/
+
+The initial locator-map row for §2.5.2 over-narrowly described it as only /t/-epenthesis and linked it only to the current L09 draft. Rechecking the actual L07 and L09 source audits shows that this section also contains the /n/ discussion: example (17) on p.67 and examples (18)–(19) on p.68, with two competing analyses for /n/ in the 2SG pronoun context. The same section separately discusses /t/ in the special imperative hiatus environment (example 14; examples 15–16 are related clitic-boundary data, not imperative examples). Therefore §2.5.2 supports source review of both current L07 and L09 drafts, but it does not prove that the two phenomena are one rule. L09 also relies on §3.13.6.3, pp.167–169. §2.5.3, p.68, remains the separate short /i/ deletion section.
+
+The corrected map row and summary now preserve these distinctions. No learner draft was changed. Historical Course1 lesson numbering remains unresolved; both courses remain HOLD.
