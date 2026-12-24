@@ -3057,3 +3057,12 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Harsin corpus metadata lists seven texts and associated PDF/audio ZIP; actual download, transcript reading and audio verification remain incomplete. No token-level or audio claims made.
 - Updated Course1 evidence matrix with these source findings. No learner lesson edit or renumbering. Course1 HOLD; Course2 HOLD; no publication/activation/deployment.
 
+
+
+## §311 — Course1 Belelli (2021) Chapter 2 source-section map — 2026-12-24
+
+A direct PDF contents/Chapter 2 inspection recovered exact printed-page locators for the Harsini phonology source: consonants §2.1/Table 4 pp.39–53; vowels §2.2/Table 5 pp.54–58; diphthong-like sequences §2.3 p.59; syllables/clusters §2.4/Table 6 pp.60–62; coarticulation/coalescence §2.5.1 pp.63–66; t-epenthesis §2.5.2 p.67; short /i/ deletion §2.5.3 p.68; stress §2.6 pp.69–70. The prose identifies 24 consonants, two semivowels, three marginal phonemes, and three consonants of uncertain phonemic status. Table 5 includes parenthesized entries and must be read with §2.2.1; the unresolved Lesson02 row-position discrepancy remains HOLD. Table 6 separates six basic syllable patterns from marginal semivowel-containing patterns.
+
+Created and fetchback-verified `Course1_Belelli_2021_Chapter2_Phono_Source_Section_Map_v0_1_2026-12-24.md` (fetchback blob SHA `ec05beb671d1a895ffb9ef801f2b168c6cd63522`). This is a source-locator map for current Harsin phonology drafts, not the historical Course1 2–25 syllabus and not proof of every learner example. L05 deletion, L06 coalescence, L08 stress and L09 context-bound t-epenthesis remain distinct; L07 N insertion/retention still requires an independent exact source locator. Audio and speaker validation remain open. No learner draft, numbering, syllabus manifest, catalog, main, production data or live site changed. Course1 HOLD; Course2 HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
