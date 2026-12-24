@@ -75,3 +75,11 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - پشکنینی نوێی وێنە، WAV، قسەکەری هارسین و Sorani proofreading ئەنجام نەدرا؛ publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## هاوتاکردنی lineageی learner — 2026-12-24
+
+- SHAی learner draftی وەشانی ئێستا: `a4db24c5f0e2f855639b31cf2de0ecac8abcfd35`.
+- ئەم زیادکراوە تەنیا lineageی وەشانە؛ پشکنینی نوێی وێنە، WAV، قسەکەری هارسین یان Sorani proofreading نییە. دۆخی بڵاوکردنەوە `HOLD` دەمێنێتەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
