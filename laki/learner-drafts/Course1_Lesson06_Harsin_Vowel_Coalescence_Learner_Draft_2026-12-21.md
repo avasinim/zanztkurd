@@ -194,7 +194,7 @@ Belelli لە کۆتایی §2.5.1دا دەڵێت هەندێک لەم دیارد�
 
 **وەڵام:** چونکە سەرچاوە هەروەها سڕینەوەی /h/ی سەرەتایی و لاوازبوونی /v/، /b/ و /d/ باس دەکات؛ ئەمانە دیاردەی جیاوازن و دەبێت بە ناوی ڕاستی خۆیان شیکار بکرێن.
 
-### ١٧. سەرچاوەکان
+### ١٨. سەرچاوەکان
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press, §2.5.1, pp. 63–66. DOI: 10.20378/irb-51703.
 2. Belelli, Sara. 2021. Harsini corpus and sound files, University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
 
