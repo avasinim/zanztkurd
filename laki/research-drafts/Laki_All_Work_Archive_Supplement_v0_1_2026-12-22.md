@@ -677,3 +677,10 @@
 - Cross-reference لە سێ ڕەشنووسی وانەکاندا زیاد کرا؛ جیاوازیی ئەرکی هاوەڵکاریی کات و شێواز و سنووری بەڵگە پارێزرا.
 - پەڕگەی پشکنینی بەراوردی: `Course2_Lessons08_09_30_Adverbs_Adjectives_Cross_Audit_v0_1_2026-12-23.md`؛ commit `dd05fd9ba42a9841a0ab471d06aad8681a88709a`.
 - گەیتە چاپ/WAV/قسەکەر/proofread/QA ماون؛ دۆخ `HOLD`. هیچ بڵاوکردنەوەیەک نەکرا.
+
+
+## پاشکۆی ١١٨ — پشکنینی بەراوردی وانەکانی ١٣، ١٤، ٢٨، ٣٧ و ٣٨ — 2026-12-23
+
+- Cross-reference لە پێنج ڕەشنووسی وانەکاندا زیاد کرا؛ سنووری نێوان causative/transitivity، complex verbs، light verbs، independent verb bīn و postverbal particles پارێزرا.
+- پەڕگەی پشکنینی بەراوردی: `Course2_Lessons13_14_28_37_38_Complex_Verbs_Cross_Audit_v0_1_2026-12-23.md`؛ commit `873202f7a74bf78c29746a4fa8dacb1a9daafa55`.
+- گەیتە چاپ/WAV/قسەکەر/proofread/QA ماون؛ دۆخ `HOLD`. هیچ بڵاوکردنەوەیەک نەکرا.
