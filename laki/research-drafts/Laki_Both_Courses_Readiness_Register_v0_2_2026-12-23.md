@@ -2193,3 +2193,15 @@
 - بڕیار: Course1 HOLD؛ هەردوو کۆرس HOLD. هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §222 — گەڕاندنەوە و هاوتاکردنی بەڵگەی سیلابسی مێژوویی — 2026-12-24
+
+- دوو تۆماری پێشوو لە Library گەڕێنرانەوە و خوێندرانەوە: Avasin_Laki_Research_Archive_v1.3.docx و Avasin_Laki_Research_Log_v0.3.docx؛ هەروەها Closeout Snapshotی 2026-11-28 بەراورد کرا.
+- Research Log v0.3 وانەی مێژوویی ١ی Course1 بە «زمان، شێوەزار و شێوازی توێژینەوە» دیاری دەکات. فایلە ئێستاییەکەی Course1_Lesson01 خۆی بە مۆدیولی چەمکیی پێشنیاری وانەی ٥ ناساندووە. ناهاوتایییەکە پشتڕاستە؛ هیچ rename/renumber نەکرا.
+- Archive v1.3 تەنیا مەودای گشتیی هەردوو کۆرس دەخاتەڕوو؛ Closeout Snapshot، ٢٤ themeی پێشنیاری Course2 و continuity indexی مێژوویی ٣٥–٧٧ تۆمار دەکات و بە ڕوونی دەڵێت index ـەکە جێگرەوەی دەقی تەواوی وانەکان نییە.
+- ٢٤ theme، ٤٠ draftی ئێستا و indexی ٣٥–٧٧ سێ تۆماری جیاوازن؛ هیچ یەکێک بە تەنیا سیلابسی ژمارەدار و پەسەندکراوی تەواو ناسەلمێنێت. ناهاوتاییی ٣٥–٤٠ هەروا کراوەیە.
+- پەڕگەی reconciliation: Laki_Historical_Syllabus_Source_Reconciliation_Audit_2026-12-24.md؛ SHA `dd92ad77678e6a7c6a6e1764655e54621842a8b0`.
+- هەردوو کۆرس HOLD؛ هیچ learner draft، numbering، catalog، manifest، main، production یان live site نەگۆڕدرا. هەنگاوی داهاتوو خشتەی source-to-draft mapping ـە بە ستوونی source، current candidate، variety، locator، status و conflict؛ نابێت کەلێنەکان بە خەیاڵ پڕ بکرێنەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
