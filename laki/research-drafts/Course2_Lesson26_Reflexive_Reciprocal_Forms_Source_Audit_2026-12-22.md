@@ -3,7 +3,7 @@
 **بەروار:** 2026-12-22  
 **لق:** `work/laki-course-completion-2026-12-21`  
 **وانە:** `laki/learner-drafts/Course2_Lesson26_Harsini_Reflexive_and_Reciprocal_Forms_Learner_Draft_2026-12-21.md`  
-**SHAی پشکنراو:** `a7cc17d9fe8a32b77ec4f91a1880ffee3f237a6c`  
+**SHAی پشکنراو:** `88a6e15a1b32a247d37a4b483744f8a421a23449`  
 **سەرچاوە:** Belelli (2021), §3.3.3, چاپی pp.100–103، Table 9، examples (121)–(129).
 
 ## ١. پشکنینی ناوەڕۆک و سنووری شێوەزار
@@ -80,3 +80,11 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - Learner draftی هاوتاکراو: `88a6e15a1b32a247d37a4b483744f8a421a23449`.
 - چاکسازی تەنیا نیشانەی Markdownی بێ‌جوت/فۆتری دووبارە بوو؛ هیچ نموونە، gloss، segmentation یان یاسای زمانەوانی نەگۆڕدرا.
 - QAی فۆرمات تەنیا؛ دۆخی زمانەوانی و بڵاوکردنەوە `HOLD` دەمێنێتەوە.
+
+
+## هاوتاکردنی lineageی learner — 2026-12-24
+
+- SHAی ڕاستەوخۆی learner draftی وەشانی ئێستا: `88a6e15a1b32a247d37a4b483744f8a421a23449`.
+- ئەم نوێکردنەوەیە تۆماری وەشانە؛ پشکنینی نوێی وێنە/WAV یان پەسەندی قسەکەر نییە. کارە ماوەکانی سەرچاوە و Sorani proofreading هەر بەردەوامن؛ publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
