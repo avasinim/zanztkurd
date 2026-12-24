@@ -107,3 +107,14 @@ Before any of these drafts enters the live catalog:
 - ڕەشنووسی هاوپەیوەندی و جۆرەکانی ڕستەی لکێنراو لە هەرسین دووبارە پشکنرا؛ هەڵەی کەوانە لە دەستەواژەکانی `iska (ki)`, `baʕd (a ya) ki`, `vaxtī (ki)` و `zamānī (ki)` چاک کرا.
 - ڕاپۆرتی QAی سنووردار زیاد کرا: `Course2_Clause_Types_and_Subordination_Draft_QA_Audit_v0_1_2026-12-23.md`؛ نموونەی Fattah لە نموونەی corpus جیا کراوەتەوە و سنووری provisionalی Past Subjunctive پارێزراوە.
 - بابەتی ٢٣ هێشتا partial ـە؛ پشکنینی وێنەی لاپەڕە، WAV/transcript، gloss، قسەکەر و مامۆستا ماون. ئەم پشکنینە مۆڵەتی چالاککردن نییە.
+
+
+## Correction note — historical count and sequence (2026-12-23)
+
+Direct review of `Avasin_Laki_Project_Closeout_Snapshot_2026-11-28.docx`, page 2, confirms that the proposed Course 2 outline contains 24 themes (not 24 approved lessons). The same page records lessons 35–77 as a continuity index and states that lessons 26–34 and earlier missing material must be recovered from the historical record. The snapshot does not establish a 32-lesson Course 2.
+
+Accordingly:
+- This map remains a provisional comparison of 24 proposed themes against 40 current draft-file numbers.
+- The historical continuity index 35–77 is a separate record and must not be treated as the numbering of the current 40 drafts.
+- The earlier 32-lesson claim is unsupported by the inspected Laki archive and must not drive deletion, merging, or renumbering.
+- Any future final syllabus must be based on recovered original lesson texts and an explicit owner-approved decision; this map is not publication authorization.
