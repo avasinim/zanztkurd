@@ -1047,4 +1047,13 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - هەموو ٦ فایلەکە footerی کۆتاییان هەیە؛ triple-ya = 0؛ نیشانەی U+FFFD = 0.
 - QAی ساختاری بەڵگەی دروستی ناوەڕۆکی زمانەوانی نییە. Lineageی source audit، سیلابسی فەرمی، print-image، WAV، speaker validation و proofreadی سۆرانی هێشتا کراوەن؛ publication HOLD.
 
+
+
+## پاشکۆی ١٦٧ — پشکنینی ناوەڕۆکی وانەی ٣٥ — 2026-12-24
+
+- وەشانی learner draft بە SHAی `e5bd20aeea9851bfe15cc7f3a03af3d4845d7212` لەگەڵ PDFی Belelli (2021)، §3.11.2، p.141، دێڕەکانی 8002–8033 بەراورد کرا.
+- فۆرم و glossی نموونەکانی (282)–(284) هاوتا؛ `arin=e` = `to=BP.3SG`، `arin=ī` = `from=BP.3SG`، `varin=ī=a` = `with=BP.3SG=IND`. هیچ گۆڕانکارییەک لە learner draft نەکرا.
+- SHAی کۆنی audit بە SHAی ڕاستی وەشانی ئێستا جێگرەوە کرا و پشکنینی ناوەڕۆکی نوێ تۆمار کرا؛ audit blob: `a85adcd1df2ed99c2ba4a21275a198c52451e33a`.
+- print-imageی p.141، فەرهەنگ p.448، WAV، پەسەندی قسەکەر و proofreadی سۆرانی ماون؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
