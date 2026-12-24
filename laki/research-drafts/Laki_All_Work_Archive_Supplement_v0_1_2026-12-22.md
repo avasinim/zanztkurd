@@ -1851,3 +1851,10 @@ The earlier claim that print images verified `tō(n)` was incorrect; the page im
 Inspected the actual printed images of pp.67–68 in Belelli (2021). Page 67 states that /n/ is inserted, or perhaps retained with personal pronouns. Example (17) is `tö-n=īž=a`. Page 68 shows (18) `mi va-n=ī movāzibat bi-ka-m` and (19) `har si-n=īš kwiř=in`. These forms match the current learner draft and audit; no learner-content change was needed. Footnote 99 concerns /r/ in some Southern Kurdish varieties, not Harsini. The earlier temporary `tō` correction was reverted; source spelling `tö` is confirmed by the print image. Source audit SHA: `f0ea3038061c6695036b5a476da4e9791f6254ba`. Print-image check complete; WAV listening, Harsin speaker review and Sorani proofreading remain open. Course1 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 249 — Lesson 07 print-image inspection (2026-12-24)
+
+Inspected the actual printed images of pp.67–68 in Belelli (2021). Page 67 states that /n/ is inserted, or perhaps retained with personal pronouns. Example (17) is `tö-n=īž=a`. Page 68 shows (18) `mi va-n=ī movāzibat bi-ka-m` and (19) `har si-n=īš kwiř=in`. These forms match the current learner draft and audit; no learner-content change was needed. Footnote 99 concerns /r/ in some Southern Kurdish varieties, not Harsini. The earlier temporary `tō` correction was reverted; source spelling `tö` is confirmed by the print image. Source audit SHA: `f0ea3038061c6695036b5a476da4e9791f6254ba`. Print-image check complete; WAV listening, Harsin speaker review and Sorani proofreading remain open. Course1 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
