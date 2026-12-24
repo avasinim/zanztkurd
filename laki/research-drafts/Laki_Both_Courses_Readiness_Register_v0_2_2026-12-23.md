@@ -2601,3 +2601,12 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Static QA: one Avasin footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; 17 half-spaces; five quiz questions with answer key; cross-references to Lessons39 and 40 each present once.
 - Confirmed the draft distinguishes definite stressed `-á`, open-compound clitic `=a`, ezafe clitic `=i`, and plural `-al/-l`. No new text-level contradiction requiring a learner edit was confirmed, so learner draft unchanged.
 - This is structural QA, not fresh visual inspection of Belelli pp.71–85, audio verification, Harsini speaker approval or Sorani proofreading. HOLD. No main/catalog/manifest/production/live-site change.
+
+
+## §266 — Course2 Lesson03 adpositions structural QA and circumposition evidence gap — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson03_Harsini_Adpositions_Learner_Draft_2026-12-21.md` (SHA `cea2f969c77f8569971bcc8c870bebc8144fe28b`).
+- Static QA: one Avasin footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; five half-spaces; five quiz questions and answer key present.
+- Three complete circumposition examples with locators [5:52], [1:116], [2:14] appear in the five-column analysis table. The audit already identifies that source examples (287)–(291) include two further examples not yet fully recovered into the learner draft; source examples (292)–(293) also require original-context recovery. No guessed forms/glosses added and no learner edit made.
+- Audit appended and verified in commit `c5123423ae10ead0165c6a51fa960909ca632c13` (audit blob `00ec337399ec3fa27de02c79db379d1248c70d9d`).
+- Printed pp.131–142 image inspection, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson03 remains HOLD. No main/catalog/manifest/production/live-site change.
