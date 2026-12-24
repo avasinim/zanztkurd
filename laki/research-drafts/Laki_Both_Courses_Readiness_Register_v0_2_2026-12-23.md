@@ -1927,3 +1927,17 @@
 - WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §201 — پشکنینی بەراوردی Course2 Lessons05–12–26–31 — 2026-12-24
+
+- L05: جێناوی کەسیی سەربەخۆ و کلیتیکەکانی `=im/=m`, `=it/=t`, `=ī/=e`؛ `=m/=t` allomorphی کورتن.
+- L26: `wiž` نیشانەی خۆگەڕ/جەختییە و نابێت بە جێناوی کەسیی L05 یەک بگیرێت؛ `yak`ی reciprocal لە بەڵگەی کۆرپەسە، `yaktir(ik)ī`ی Fattah لە کۆرپەسدا پشتڕاست نەکراوەتەوە.
+- L12: positive indefinites وەک `kas(ī)`, `yak(ī)`, `har`, `ahad(ī)`؛ `ahad(ī)` تەنیا لەگەڵ `hüč/hīč` بەڵگەی هەیە.
+- L31: negative indefinites وەک `hüč`, `hīčka`, `hüč_kas`, `hīč_ahad-ī`؛ نەرێنیی ناوەندی لە نەرێنیی کردار جیا پارێزرا.
+- Cross-audit: `Course2_Lessons05_12_26_31_Personal_Reflexive_Indefinite_and_Negative_Forms_Cross_Audit_v0_1_2026-12-24.md`؛ commit `610feeed2fd3ddc705bb19d618698015699d4d86`.
+- SHAی learner: L05 `f2fd440597c309e4e4e51f2d457599524c08a67e`; L12 `a4db24c5f0e2f855639b31cf2de0ecac8abcfd35`; L26 `88a6e15a1b32a247d37a4b483744f8a421a23449`; L31 `c06dcf4708a8b5f4081032cc97d61ff611f76078`.
+- SHAی audit: L05 `22ca1aff49a982d303147b95cc0b0a92ea14aea3`; L12 `cd7ccf5eff748d0df1026942fb49b3e03efff5e9`; L26 `24d635f6084b92ec17da629da0fb5de6cc2a4428`; L31 `92f8ef087170bad9be513ef7a140e78e6b27bada`.
+- وێنە، WAV، پەسەندی قسەکەری هارسین و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ گۆڕانکارییەک لە syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
