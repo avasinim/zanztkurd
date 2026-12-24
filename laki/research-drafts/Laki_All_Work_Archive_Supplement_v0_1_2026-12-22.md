@@ -1765,3 +1765,5 @@ Located and checked three suitable sources to address the theoretical-source gap
 Belelli (2021), §3.3.3, pp.101–103, explicitly lists direct-object use of Harsini `wiž` (PDF lines 5445–5450), but the lesson's examples (121)–(127) do not directly exemplify that function: (121) is an adposition complement, (122–123) possession, (124) emphatic subject, (125/127) secondary Fattah citations, and (126) topic/possessor-related. The learner objective was revised to align with functions actually illustrated, while direct-object use remains clearly labelled as a source-reported function without an example in this lesson. No example was invented. Learner draft and source audit updated; image/audio/speaker review remains open and publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+- Learner draft fetch-back SHA after objective alignment: `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7`; source audit lineage synchronized in follow-up. Unicode structural check: one Avasin footer, no triple-ya sequence, no replacement character. CI for latest head not yet returned a new run.
