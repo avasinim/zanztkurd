@@ -2759,3 +2759,14 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.176–177 and examples (354)–(355), WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson18 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §283 — QAی پێکهاتەی وانەی ١٩ی کۆرسی دووەم — 2026-12-24
+
+- Learner SHA: `52640914b718e3c671dd69fcdba995e7ed3bb13d`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ half-spaces 3؛ five quiz items and answer key; four analytical questions and guidance; sources present.
+- A Markdown rendering defect in the Preterite paradigm table was repaired: the separator row now immediately follows the header, and the explanatory note is placed after the table. The unmatched bold marker after the footer was removed. No linguistic forms or glosses were altered.
+- `yā-`/`yāšt-` stem alternants, uncertain `-ā-` (346), and distinction between `=a` glossed IND and DEM retained.
+- Printed pp.169–172/Table14, WAV, Harsin speaker validation and Sorani proofreading remain pending. Lesson19 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
