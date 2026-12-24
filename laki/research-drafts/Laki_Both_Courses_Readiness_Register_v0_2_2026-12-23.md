@@ -1667,4 +1667,13 @@
 - پشکنینی دووبارەی Unicode: triple-ya = 0 و U+FFFD = 0. هیچ ناوەڕۆکی زمانەوانی نەگۆڕدرا.
 - پشکنینی چاپ، WAV، قسەکەری هارسین و Sorani proofreading ماون؛ publication HOLD.
 
+## ١٧٩. پشکنینی وانەکانی ٩–١٢ و چاکسازیی فۆرمات — 2026-12-24
+
+- L09: learner `26d54e875afc1d2d825a19fcaf0849084c8234be`; تاقیکردنەوە ٥ پرسیارە، بەڵام SHAی audit نوێ کرایەوە.
+- L10: learner `109a7168104187fd975b503cddad664701181dd6`; یەک triple-ya لە `ڕێنماییی` چاک کرا؛ ٥ پرسیار.
+- L11: learner `2103ac42b79369723917358d49aef5c18cf9eda0`; پرسیاری پێنجەم لەسەر `qāšoq` وەک وشەی پێوانە زیاد کرا؛ footer ڕێکخرایەوە.
+- L12: learner `a4db24c5f0e2f855639b31cf2de0ecac8abcfd35`; نیشانەی Markdownی زیادە لە کۆتایی لابرا و footer ڕێکخرایەوە؛ ٥ پرسیار.
+- Source audit ـەکان بۆ هەموو چوار وەشانی ئێستا نوێ کرانەوە.
+- print-image، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
