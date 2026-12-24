@@ -2619,3 +2619,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Important transcription correction: example (290) follows source `šöso=rā`, not the earlier learner variant `šöšo=rā`. No new morphological rule was inferred.
 - Learner draft blob SHA: `cfc3cae55873563e93ee4c89081ddc4320a88df3`; learner commit: `86cb8d3995587b8ea64bcee0808547f5b1a65305`. Source audit commit: `3ffecb2b334888c5facad12c13d0c2aa37c91097`.
 - Source-text recovery is complete for this example set, but printed-page image inspection, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson03 remains HOLD; no main/catalog/manifest/production/live-site change.
+
+## §268 — Course2 Lesson04 conjunctions static QA — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson04_Harsini_Conjunctions_Learner_Draft_2026-12-21.md`, SHA `2a1fdab98c2dac5170fc4ab05aafeae3b7bda4e4`.
+- Static QA: one Avasin footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; one half-space; quiz and answer key present.
+- Source examples (294)–(300) and (411)–(414) are present (rendered with Kurdish numerals). Example (415) is not reproduced as a full learner example; the learner only gives a bounded note about `valī` as adversative coordinator, while the audit records source (415). This is not treated as a blocker for the §3.12-focused lesson, but should be covered if/when a dedicated clause-coordination lesson is built.
+- No learner edit made. Audit append commit `05dadde5e7197681e34b219aca7c57c85efc47c8`, audit blob `14dbd80c7bd866f21cb7d4087260cea55edc61bb`.
+- Printed page images pp.143–144 and pp.195–196, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson04 remains HOLD. No main/catalog/manifest/production/live-site change.
