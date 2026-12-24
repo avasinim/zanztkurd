@@ -3,7 +3,7 @@
 **بەروار:** 2026-12-22  
 **لق:** `work/laki-course-completion-2026-12-21`  
 **دەقی وانە:** `laki/learner-drafts/Course2_Lesson22_Harsini_Possessive_Verb_Dastin_Dir_Learner_Draft_2026-12-21.md`  
-**SHAی دەقی وانە:** `e93c18282e8ecccc60a32c9b5d677fa0ade7cf05`
+**SHAی دەقی وانە:** `899136b721bb376d07c81d82e286abaa64a3c1e3`
 
 ## ١. سەرچاوە و مەودا
 Sara Belelli (2021), *The Laki Variety of Harsin: Grammar, Texts, Lexicon*:
@@ -114,3 +114,11 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - Learner draftی هاوتاکراو لە وەشانی ئێستا: `899136b721bb376d07c81d82e286abaa64a3c1e3`.
 - ژمارەی پرسیاری تاقیکردنەوە: ٥؛ فۆتری کۆتایی یەک جار؛ triple-ya = 0؛ U+FFFD = 0.
 - ئەم QAیە تەنیا ساختاری/فۆرماتە؛ پشکنینی نوێی دەقی سەرچاوە، وێنە، WAV، قسەکەری هارسین و Sorani proofreading لەخۆناگرێت. دۆخی بڵاوکردنەوە `HOLD` دەمێنێتەوە.
+
+
+## نوێکردنەوەی lineageی learner — 2026-12-24
+
+- Learner SHAی ئێستا `899136b721bb376d07c81d82e286abaa64a3c1e3` ـە؛ SHAی پێشوو `e93c18282e8ecccc60a32c9b5d677fa0ade7cf05` لە تۆماری مێژووییەوە پارێزراوە. گۆڕانکارییەکانی دواتر پەیوەندیی وانەکان و QAی ساختاری بوون؛ خشتەی dir-/dāšt-، نەفی، Present Subjunctive و نموونەکانی (383)–(386) نەگۆڕدراون.
+- ئەم نوێکردنەوەیە تەنیا SHA و lineage ڕوون دەکاتەوە؛ پشکنینی نوێی وێنە، WAV، قسەکەر یان proofread نییە. publication HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
