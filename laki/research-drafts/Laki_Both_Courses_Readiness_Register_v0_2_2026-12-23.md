@@ -2380,3 +2380,15 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - ئەمە lineage/content-status correction ـە، نە پشکنینی وێنەی Table 7. پشکنینی چاپ، WAV، قسەکەر و proofreading هێشتا کراوەن. Course2 `HOLD`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §240 — پشکنینی سەرچاوەی ڕاستەوخۆ بۆ وانەکانی ١٢ و ٣١ — 2026-12-24
+
+- دەقی PDFی Belelli (2021)، §3.6، چاپکراو pp.111–117، و §3.6.1، pp.118–120، دووبارە بە شێوەی text-level پشکنرا. جیاوازیی `kas(ī)` و `ahad(ī)`، ئەرکی دابەشکەری/reciprocalی `yak(ī)`، جیاوازیی `yak-tir-ī`، و سنووری `hīčka`, `hüč_kas`, `hīč_ahad(ī)` لەگەڵ سەرچاوە دەگونجێن.
+- `=ī` لە نموونەی (198) = `BP.3SG`، `=a` لە (199) = `DRCT`، و `nīya` = negative copula؛ ئەم جیاوازییانە لە دەقی Lesson31 پارێزراون.
+- بۆ `har`، suffixی نادیاری لەسەر ناوی پاش خۆ واتای whatever/whichever دەدات؛ بەبێ suffix واتای each/every زۆرترە. ئەم مەرجە دەبێت لە وانەدا بمێنێتەوە.
+- هیچ چاکسازیی learner draft پێویست نەبوو؛ ئەم بەراوردە پشکنینی دەقی PDF ـە، نە پشکنینی وێنەی چاپکراو یان WAV. هەردوو وانە هێشتا پێویستیان بە image/audio/speaker/Sorani review هەیە.
+- ڕاپۆرت: `Course2_Lessons12_31_Indefinites_and_Negative_Indefinites_Source_Cross_Audit_2026-12-24.md`.
+- Course2 `HOLD`؛ هیچ ژمارەدانان، manifest، catalog، main، production یان live site نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
