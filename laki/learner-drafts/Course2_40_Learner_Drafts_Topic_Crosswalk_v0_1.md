@@ -82,3 +82,8 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 **Release status:** all 40 items remain drafts on the working branch. This crosswalk is not authorization to publish.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Historical-count correction — 2026-12-23
+
+The Laki Closeout Snapshot (2026-11-28), page 2, records a proposed outline of 24 themes and a separate historical continuity index covering lessons 35–77; it also flags lessons 26–34 and earlier material for recovery. It does not establish a 32-lesson Course 2. The current 40 numbers remain file/draft identifiers only. Do not interpret them as 40 approved lessons, do not reduce them to 32 by deleting eight drafts, and do not transfer the 35–77 historical sequence onto this draft set. The 24-theme coverage map is provisional, not an authenticated final syllabus.
