@@ -1817,3 +1817,10 @@ Refreshed and verified the current learner-draft and source-audit blob SHAs for 
 Corrected a stale sentence in the Lesson05 source audit that said the final-/n/ note in `mi(n)` and `tö(n)` was absent from the learner draft. The current learner draft already contains the evidence-limited note; the audit now reflects the 2026-12-23 addition and retains print-image inspection of Table 7 as pending. No learner-facing text or linguistic analysis changed. Source-audit blob SHA after fetch-back: `cec628a3992eee25a70f90b403229e7984b9d9c1`. The stale contradictory sentence is no longer present. WAV listening, Harsin speaker review, and Sorani proofreading remain open; Course2 remains HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 246 — Lesson05 /n/ evidence locator corrected to page 94 (2026-12-24)
+
+The source locator for optional final /n/ in `mi(n)` and `tö(n)` was corrected. The direct statement is in Belelli (2021), §3.3.1, printed p.94, with examples (92) and (93); Table 7 on p.93 lists the pronoun forms but is not the direct prose evidence for optionality. Both learner draft and source audit were aligned. Learner blob SHA: `ff1a69f64d11e3ef001a2cf469b8f0c727bd0f6e`; source-audit blob SHA: `df5825edb36afb9aa0bc4ef5b48ba107b8e894b9`. Image inspection of Tables 7–8, WAV listening, Harsin speaker review, and Sorani proofreading remain open; Course2 remains HOLD.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
