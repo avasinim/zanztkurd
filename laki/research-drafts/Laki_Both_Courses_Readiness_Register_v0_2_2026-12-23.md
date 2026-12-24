@@ -2781,3 +2781,15 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.173–176 and examples (349), (351)–(353), WAV, Harsin speaker validation and Sorani proofreading remain pending. Lesson20 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §285 — QAی وانەی ٢١ی کۆرسی دووەم — 2026-12-24
+
+- Learner SHA: `b7c71d23cc86751d512b95dd40fb2923778d740b`.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ half-spaces 0؛ five quiz items and answer key; four analytical questions and guidance; source section present; Markdown bold markers balanced.
+- Three Markdown tables inspected; separators correctly placed. No learner edit was needed.
+- `hā-` (locative existence) distinguished from `ha-` (being there/existing); postverbal location with hā- distinguished from the more flexible placement with `bīn`. `hasim` remains a single recorded form, not a productive paradigm.
+- Examples (378)–(382) and locators were previously checked against searchable source text; this QA is not a new inspection of printed page images or audio.
+- Printed pp.187–189, WAV/transcript alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson21 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
