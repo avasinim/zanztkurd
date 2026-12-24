@@ -70,3 +70,10 @@ Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude ling
 - کۆی وانەکانی ٣٥–٣٦: ٨ پرسیاری شیکاری، ١٠ ڕاهێنان و ١٠ تاقیکردنەوە.
 - پشکنینی Unicode: learner draft و source auditەکانی هەردوو وانە triple-y=0 و U+FFFD=0یان هەیە؛ footerی ئاڤاسین پارێزراوە.
 - گەیتە ماوەکان: وێنەی pp.136–144 و p.196؛ WAVی locatorەکان؛ قسەکەری هارسین و proofreadی سۆرانی. دۆخ `HOLD`.
+
+## ٨. تصحيح SHA بعد QAی دوو-یی — 2026-12-23
+
+بەدوای چاکسازیی ڕێنووسی learner draftی وانەی ٣٥، SHAی پێشوو لە §7 مێژوویی بوو. SHAی ئێستا:
+- L35 learner: `f76a8662f95985173764cc6bd60e59a33ade8618`; audit: `145c1301229b2a81b7e8ca47ce27be4b64e65668`.
+- L36 learner: `975ccd2e9887d43b08aa8ad5df307767c57a9b49`; audit: `771b64a53837e9719e4f5583146b0960cd4057a5`.
+- لە هەردوو learner draft و auditی ٣٥–٣٦: triple-y=0 و U+FFFD=0.
