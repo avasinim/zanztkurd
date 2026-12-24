@@ -2683,3 +2683,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Content boundary retained: `gila` is the only classifier confirmed in the available Harsin corpus; forms attributed to Fattah remain separate from Belelli corpus evidence; `man` and `qāšoq` are grounded measure-word examples; no claim that every noun requires a classifier.
 - Source-audit append commit `7c4afa91ca516a14c9f9da554d91a771d017af10`, blob `14027d5250aff6b8714854841b7a7f398137c4d9`. No learner edit made.
 - Printed pp.124–125 images, independent corpus transcript inspection, WAV listening, Harsin speaker validation and Sorani proofreading remain pending. Lesson11 remains HOLD. No main/catalog/manifest/production/live-site change.
+
+## §276 — Course2 Lesson12 indefinite pronouns/adjectives static QA and lineage — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson12_Harsini_Indefinite_Pronouns_and_Adjectives_Learner_Draft_2026-12-21.md`, SHA `a4db24c5f0e2f855639b31cf2de0ecac8abcfd35`.
+- Static QA: one footer at end; zero triple-ی; zero U+FFFD; zero bidi controls; six half-spaces; five multiple-choice questions with answer key; four analytical questions with answer guidance; sources section; `{xxx}` gap preserved; Harsin scope explicitly marked.
+- Lineage note: Lesson12 overlaps in topic lineage with Appendix382; Appendix406 is a related duplicate/alternate record, while entry349 is broader. Keep these records distinct pending original-text and official-numbering resolution; no merge, deletion, or renumbering.
+- Source-audit append commit `d784647a4d234c4dc0e4cfb98048b0b6e5ac4ccd`, blob `9380a7b72db91aba81a61312a3b9640243e8a039`. No learner edit made.
+- Printed pp.111–120, WAV listening, Harsin speaker validation, Sorani proofreading and primary Fattah source checks remain pending. Lesson12 remains HOLD. No main/catalog/manifest/production/live-site change.
