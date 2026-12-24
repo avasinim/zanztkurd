@@ -2659,3 +2659,11 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - `zü` occurs twice, correctly reflecting its context-dependent manner/time functions. `zim(is)sānal` is identified as Fattah-derived, not direct Harsin corpus evidence. Three functions of `har` remain distinct, with the reduplication analysis explicitly tentative.
 - Audit append commit `2d8e7bc0fe87762b9a9a755f3339855c6357865b`, audit blob `dfce742a9b1a2cc19e5c5b57fea3ab22426422ec`. No learner edit made.
 - Printed pp.126–128, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson08 remains HOLD. No main/catalog/manifest/production/live-site change.
+
+## §273 — Course2 Lesson09 adjectives/comparison static QA — 2026-12-24
+
+- Re-fetched learner draft `laki/learner-drafts/Course2_Lesson09_Harsini_Adjectives_Comparison_Learner_Draft_2026-12-21.md`, SHA `26d54e875afc1d2d825a19fcaf0849084c8234be`.
+- Static QA: one Avasin footer; zero triple-ی; zero U+FFFD; zero bidi controls; seven half-spaces; five true/false quiz items, answer section and sources present; cross-course links to Lessons08 and 30 present.
+- Source-sensitive distinctions retained: `-tirik` is not taught as a free universal alternant of `-tir`; `čü` remains tentative; `be(h)tarīn řī` is the sole direct corpus superlative token in the cited material, while `nizīktirīn` and `dürtirīn` are explanatory forms. Long example (84) remains excluded pending full text/audio verification.
+- Audit append commit `43cc8543e393d528be2672a22cf778d710659872`, audit blob `91c409ee629bd9b860219cc487b2c7d3b6af19e5`. No learner edit made.
+- Printed pp.89–93, WAV listening, Harsin speaker approval and Sorani proofreading remain pending. Lesson09 remains HOLD. No main/catalog/manifest/production/live-site change.
