@@ -1150,3 +1150,12 @@
 - لە L8 و L9دا دوو شوێنی triple-ya چاک کران بۆ شێوەی دوو «ی». QAی پێنجی/جێگرەوە بۆ هەرسێ ڕەشنووس: سفر.
 - Cross-audit: `Course2_Lessons08_09_30_Adverbs_Adjectives_Cross_Audit_v0_1_2026-12-23.md`؛ commit `dd05fd9ba42a9841a0ab471d06aad8681a88709a`.
 - گەیتە ماوەکان: وێنەی چاپ pp.89–93 و pp.126–128/p.457، WAV، قسەکەری هەرسین، proofreadی سۆرانی و QAی فنی. دۆخ `HOLD`؛ activation/deployment نەکرا.
+
+
+## ١١٦. پشکنینی بەراوردی وانەکانی ١٣، ١٤، ٢٨، ٣٧ و ٣٨ — 2026-12-23
+
+- Cross-reference لە هەر پێنج ڕەشنووسی وانەکاندا زیاد کرا و fetch-back کرا؛ SHAی blob: L13 `bfad407505b5d788a7be8360a4bfeb9d3d606060`؛ L14 `ea9393258113e27a04b1596f0bbb06174e12214f`؛ L28 `205600db13384d84d6a9343dc45d888b21a64ac5`؛ L37 `c219ae5e26b830eb1c67c98c515af2a7eb682eb8`؛ L38 `063ba7d1cf863d06e8f85e3bfe6f088e2aca6f2f`.
+- جیاوازیی پاشگری گۆڕینی تێپەڕیی `-in-/-ān-` لە هۆکارکردنی واتایی، CVC+کرداری سووک لە کردار+پارچەکردار، کرداری سەربەخۆی `bīn` لە `bī-/bu-`ی کرداری سووک، و ئەرکی `=ā` پارێزرا.
+- Cross-audit: `Course2_Lessons13_14_28_37_38_Complex_Verbs_Cross_Audit_v0_1_2026-12-23.md`؛ commit `873202f7a74bf78c29746a4fa8dacb1a9daafa55`.
+- QAی سادە لە پێنج ڕەشنووسەکەدا: زنجیرەی سێ «ی» سفر و U+FFFD سفر.
+- گەیتە ماوەکان: وێنەی چاپ pp.153–160، 182–187 و 165؛ WAV؛ پەسەندی قسەکەری هەرسین؛ proofreadی سۆرانی و QAی فنی. دۆخ `HOLD`؛ activation/deployment نەکرا.
