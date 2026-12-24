@@ -139,7 +139,6 @@ Belelli دەڵێت کاتێک `ařā` لەگەڵ جێناوی بەستراوی �
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Table 3, “List of abbreviations and symbols”: `EU` = euphonic; `?` = doubtful. DOI: https://doi.org/10.20378/irb-51703.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.11.1، لاپەڕەکانی ١٣٥–١٣٦، نموونەکانی (٢٤٨)–(٢٥٢). DOI: https://doi.org/10.20378/irb-51703.
 
-**
 
 ### پەیوەندی بە وانەکانی ٣، ٥، ٣٢ و ٣٤
 
