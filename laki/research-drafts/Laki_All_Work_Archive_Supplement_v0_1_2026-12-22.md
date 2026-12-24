@@ -2034,3 +2034,10 @@ Learner draft `laki/learner-drafts/Course2_Lesson13_Harsini_Causative_and_Transi
 Learner draft `laki/learner-drafts/Course2_Lesson14_Harsini_Complex_Verbs_Light_Verbs_and_Particles_Learner_Draft_2026-12-21.md` re-fetched; blob SHA `8c44dbf6816306a5113dd0585e71e08d2e4a8864`. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; one half-space; five quiz items and key; analytical questions and answer guidance; sources present. The two complex-verb structures are distinguished; the Fattah-derived mediated example remains separate from Harsin corpus examples; singleton =ow is not generalized as productive or fully equivalent to =ā. Pagination discrepancy retained for print-image verification: learner cites pp.152–157, older audit checklist pp.153–157. Unmatched Markdown ** after footer is recorded as a formatting defect; learner not edited. Printed pp.152–157, WAV listening, Harsin speaker validation and Sorani proofreading pending. Lesson14 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix 279 — Course2 Lesson15 present clitic copula static QA (2026-12-24)
+
+Learner draft `laki/learner-drafts/Course2_Lesson15_Harsini_Present_Clitic_Copula_Learner_Draft_2026-12-21.md` re-fetched after formatting cleanup; SHA `94ce70adf8be3f685a3d18afc3954ffbe86bbc74`. Static QA: one footer; zero triple-ی; zero U+FFFD; zero bidi controls; zero half-spaces; five quiz items and answer key; analytical questions and sources present. Unmatched Markdown `**` after footer removed; no linguistic content changed. Evidence limits preserved: `=sa` after /a/ attested in (356), `=ya` uncertain, `žin.šü=an` not generalized, initial /a/ forms for 1SG/3PL unexplained. Printed pp.179–180, audio comparison, Harsin speaker validation and Sorani proofreading pending. Lesson15 HOLD. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
