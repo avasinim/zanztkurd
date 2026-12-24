@@ -2320,3 +2320,12 @@ A new direct-PDF source map records the exact printed-page and section locators 
 The map was created as `Course1_Belelli_2021_Chapter2_Phono_Source_Section_Map_v0_1_2026-12-24.md`, fetchback-verified (blob SHA `ec05beb671d1a895ffb9ef801f2b168c6cd63522`). It is a locator map, not an approved numbered syllabus or line-by-line validation of all learner examples. The printed Table 5 row-position discrepancy in Lesson02 remains unresolved pending visual inspection; no learner edit was made. Lesson07's “N insertion/retention” topic still needs an independent source locator. Audio/speaker validation remains pending. Both courses remain HOLD; no catalog, manifest, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix312 — Correction to Chapter 2 §2.5.2 source map — 2026-12-24
+
+The first Chapter 2 source map described §2.5.2 too narrowly as only /t/-epenthesis and linked it only to current L09. Cross-checking the source audits for L07 and L09 shows §2.5.2 contains both a discussion of /n/ in examples (17)–(19), and a distinct /t/ discussion in the special imperative hiatus environment (example 14; examples 15–16 are related clitic-boundary examples, not imperative examples). These must not be collapsed into one rule. L09 also relies on §3.13.6.3, pp.167–169. §2.5.3 p.68 remains the separate short /i/ deletion section.
+
+The Chapter 2 source map was corrected in place; no learner draft changed. Historical Course1 numbering remains unresolved. Both courses remain HOLD; no catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
