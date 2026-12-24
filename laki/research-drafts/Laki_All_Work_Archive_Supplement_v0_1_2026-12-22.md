@@ -2359,3 +2359,10 @@ Created Course1_Lesson06_Examples_1_13_Evidence_and_Gloss_Cross_Audit_v0_1_2026-
 Created Course1_Lesson05_Examples_20_23_Form_Gloss_and_Audio_Scope_Cross_Audit_v0_1_2026-12-24.md (commit 9f45a7c35eaf67438f11f6cf0f5641c1901b03ed). Compared learner draft and source audit; all four source forms, audio forms, glosses and locators ([1:120], [6:168], [2:24], [2:76]) align. Example (20)'s audio form covers only the clitic sequence, while the full source form also includes m-āy and IND-come.PRS.3SG. Example (21)'s [haˈwɑːsta] is only the clitic portion, not the full sentence. Both limits are accurately recorded. The short /i/ rule remains Harsin-specific and is not generalized to long /ī/ or all Laki varieties. Printed p.68 image, WAV listening/alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson05 remains HOLD. No learner draft edit, renumbering, catalog, manifest, main, production or live-site change.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix317 — Course1 Lesson04 Table 6 and syllable-boundary variant cross-audit — 2026-12-24
+
+Created Course1_Lesson04_Table6_and_Syllable_Boundary_Variant_Cross_Audit_v0_1_2026-12-24.md (commit 8f68e3ce97a6f2458956302efb29aa1a35a6f2e8). Compared learner draft and source audit: ten Table 6 forms/glosses align (six basic and four marginal syllable patterns); four syllabification pairs align, with the dot retained as syllable boundary rather than morpheme boundary or orthographic space. The kilik transcription aligns as [kʰɘˈlɘk]/[klɘk]. The OCR variant gwi.rān.xwan/qwi.rān.xwan remains unresolved and no form was selected. Printed-image inspection pp.60–63, WAV listening/alignment, Harsin speaker validation and Sorani proofreading remain pending. Lesson04 remains HOLD. No learner draft edit, renumbering, catalog, manifest, main, production or live-site change.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
