@@ -1,4 +1,4 @@
-name: Validate Kelhuri grammar course
+name: Validate Kelhuri research package (not student release)
 
 # Run the dedicated validator whenever course sources or validation rules change.
 
@@ -17,10 +17,10 @@ on:
       - ".github/workflows/validate-kelhuri-grammar-course.yml"
 
 jobs:
-  validate-kelhuri-grammar-course:
+  validate-kelhuri-research-package:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Validate 20-lesson Kelhuri grammar course
+      - name: Validate 20-lesson research package and learner-draft inventory
         run: python scripts/validate_kelhuri_grammar_course.py
