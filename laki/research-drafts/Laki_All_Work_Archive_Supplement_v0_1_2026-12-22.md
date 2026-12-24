@@ -1336,3 +1336,16 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ١٩٧ — سنووری چوار پێکهاتەی ڕابردوو لە Course2 Lessons19–20
+
+- Preterite: بنەڕەتی ڕابردوو + کۆتایی کەسی؛ Imperfect: `ma-` + بنەڕەتی ڕابردوو + کۆتایی کەسی.
+- Perfect: بنەڕەتی ڕابردوو + کۆتایی کەسی + کۆپولای ئێستای 3SG؛ Pluperfect: بنەڕەتی ڕابردوو + کۆپولای ڕابردووی بەستراو بە پێی کەس.
+- `=a`ی IND لە `=ā`ی نادڵنیا جیا کرا؛ نادڵنیاییی `-ā-` و جیاوازیی بەڵگەی Fattah لە کۆرپەسی هارسین پارێزرا.
+- Cross-audit `Course2_Lessons19_20_Preterite_Imperfect_Perfect_Pluperfect_Boundary_Cross_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- SHAی learner: L19 `673f01b11570c255de64cef95bc8be241ffab4bb`; L20 `b82a6a4650cdaf8c7d8c614e94bb2ba984ff60f4`.
+- SHAی source audit: L19 `4f889250f13fb6e9e67a5753044e9311c77f66c6`; L20 `cd8c3d265f84f67be3bdf60ca07c32491a75467c`.
+- وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
