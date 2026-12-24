@@ -1141,3 +1141,12 @@
 - cross-audit: `Course2_Lessons03_05_32_33_34_Adpositions_Clitics_Cross_Audit_v0_1_2026-12-23.md`؛ commit `b16bf588e1eeb25ee18f3d8ce13c057e8f32baf5`.
 - QAی سادەی Unicode لە پێنج ڕەشنووسەکەدا: زنجیرەی سێ «ی» سفر و U+FFFD سفر.
 - گەیتە ماوەکان: وێنەی چاپ، WAV، قسەکەری هەرسین، proofreadی سۆرانی و QAی فنی. دۆخ `HOLD`؛ activation/deployment نەکرا.
+
+
+## ١١٥. پشکنینی بەراوردی وانەکانی ٨، ٩ و ٣٠ — 2026-12-23
+
+- Cross-reference لە هەر سێ ڕەشنووسی وانەکاندا زیاد کرا و fetch-back کرا؛ SHAی blob: L8 `25b67eb801f6fa7bbe8dbe5a09fcc02088c9c080`؛ L9 `26d54e875afc1d2d825a19fcaf0849084c8234be`؛ L30 `1ba1fcf9b277fc67c6594da5e18b737572fce8a0`.
+- جیاوازیی جۆری وشە و ئەرکی ڕستەیی، ئەرکی کاتی/شێوازی، سێ ئەرکی `har`، سنووری `-tir/-tirik`، بەڵگەی `be(h)tarīn řī` و نادڵنیایی `čü` پارێزرا.
+- لە L8 و L9دا دوو شوێنی triple-ya چاک کران بۆ شێوەی دوو «ی». QAی پێنجی/جێگرەوە بۆ هەرسێ ڕەشنووس: سفر.
+- Cross-audit: `Course2_Lessons08_09_30_Adverbs_Adjectives_Cross_Audit_v0_1_2026-12-23.md`؛ commit `dd05fd9ba42a9841a0ab471d06aad8681a88709a`.
+- گەیتە ماوەکان: وێنەی چاپ pp.89–93 و pp.126–128/p.457، WAV، قسەکەری هەرسین، proofreadی سۆرانی و QAی فنی. دۆخ `HOLD`؛ activation/deployment نەکرا.
