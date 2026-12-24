@@ -164,7 +164,7 @@ A) yak  B) -ir-  C) wiž=im  D) -yā-
 - ٣. `yak` لە بەڵگەی هارسینیدا بە واتای یەکتری تۆمار کراوە؛ `yaktir(ik)ī` لە Fattah (2000:292) هاتووە و لە کۆرپەسی هارسین پشتڕاست نەکراوەتەوە؛ `yaktirī`ی تۆمارکراو [7:54] لەو شوێنەدا واتای «یەکێکی تر»ی هەیە، نە یەکتری.
 - ٤. لە (123)دا `=a` بە `CMPD` گڵۆس کراوە؛ لە (124)دا `=a`ی دوای wiž بە `IND` و `=a`ی دوای کردار بە `DRCT` گڵۆس کراوە. پێکهاتە و شوێنی بەستراو دیاری دەکات کام ئەرک لە کاردایە.
 
-### ١٣. سەرچاوەکان
+### ١٤. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.3.3، لاپەڕە چاپکراوەکانی ١٠٠–١٠٣. DOI: https://doi.org/10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: études linguistiques et dialectologiques*. لاپەڕەکانی ٢٩٢ و ٦١٧ (وەک لەلایەن بێلێلی ئاماژەی پێدراوە).
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
