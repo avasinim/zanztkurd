@@ -2579,3 +2579,10 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Recompared the learner vowel chart against the two existing Table 5 audits and found an unresolved row-placement inconsistency for /i/.
 - Learner draft labels /i/ as “near-high/mid”; the separate Table 5 audit §7 records it as a continuation of the “high” row. The main Lesson02 audit's 2026-12-24 addendum states that extracted text does not fully establish the table's row/column layout and that the table image was not visually inspected.
 - No learner edit was made because the source image is not confirmed. Treat /i/ placement as unresolved; require direct visual verification of printed Table 5 before learner-chart approval. Lesson02 remains HOLD. Audio, Harsin speaker validation and Sorani proofreading also remain pending. No main/catalog/production/live-site change.
+
+## §263 — Course1 Lesson01 identity and syllabus-numbering mismatch — 2026-12-24
+
+- Re-fetched learner draft (blob SHA `6b3a184179af8d44e8f493e1b9a8897a82a6e0e3`) and source audit; no learner content edit made.
+- Draft filename/header suggests Course1 Lesson01, but its actual heading calls it “proposed conceptual module Lesson05” and explicitly says the numbering is not historical. The Course1 historical scope/numbering cross-audit records historical Lesson01 as “Language, dialect and research methodology,” not sound/letter/phoneme concepts.
+- Therefore do not treat this file as the official first learner lesson or replace historical Lesson01 with it. Preserve as a proposed conceptual module until owner confirms curriculum mapping. No renumbering, catalog, manifest, main, production or live-site change.
+- Static scan: one footer; zero triple-`ی`; zero U+FFFD; zero bidi controls; zero half-spaces (no compound requiring one identified). Conceptual-source audit exists, but Laki examples, Harsin audio/speaker validation and independent pedagogical review remain pending. HOLD.
