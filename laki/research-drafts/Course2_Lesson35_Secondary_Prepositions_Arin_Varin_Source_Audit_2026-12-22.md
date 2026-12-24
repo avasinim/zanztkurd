@@ -80,7 +80,7 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 
 چوار پرسیاری شیکاری و وەڵامی ڕێنمایی بۆ وانەی ٣٥ زیاد کران:
 1. جیاکردنەوەی Goal/Recipient لە Source/Origin و Means/Instrument لە نموونەکانی (282)–(284).
-2. ناساندنی `=a`ی کۆتاییی `varin=ī=a` وەک `IND`.
+2. ناساندنی `=a`ی کۆتایی `varin=ī=a` وەک `IND`.
 3. پاراستنی مەرجی سەرچاوە بۆ فۆرمەکانی `arin/varin`ی کۆتایی بە /n/، بەبێ گشتاندنی بێ‌بەڵگە.
 4. جیاکردنەوەی هاوەڵپێوەندیی لاوەکیی `arin/varin` لە پێکهاتەی `va-n=ī`.
 
