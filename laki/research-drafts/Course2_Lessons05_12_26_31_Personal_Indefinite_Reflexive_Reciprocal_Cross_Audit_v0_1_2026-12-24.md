@@ -62,14 +62,14 @@
 4. پشکنینی یەکسانیی glossaryی `BP`, `IND`, `DRCT`, `RFLX`, `INDF`, `NEG`, `COP` بەبێ یەکخستنی پۆلە جیاوازەکان.
 5. پشکنینی progression و ژمارەدان لەگەڵ syllabusی فەرمی؛ ئەم cross-audit ـە بڕیاری curriculum نییە.
 
-## ٨. lineageی learner و source audit
+## ٨. lineageی learner و source audit — SHAی پشکنراوی لقی ئێستا
 
 | وانە | learner SHA | source audit SHA پێش نوێکردنەوەی lineage |
 |---|---|---|
-| L05 | `f2fd440597c309e4e4e51f2d457599524c08a67e` | `12bc3fe83a6844da57f7ef6a209b65d4ee6f035d` |
+| L05 | `f2fd440597c309e4e4e51f2d457599524c08a67e` | `d2f811d2b1867b4e69c06a76713e263f7c520c73` |
 | L12 | `a4db24c5f0e2f855639b31cf2de0ecac8abcfd35` | `af6d5bb0337f778e009f918f76969f141f6e64d0` |
-| L26 | `88a6e15a1b32a247d37a4b483744f8a421a23449` | `33c8015801038bc3c1b716ef76fe84322d242c96` |
-| L31 | `c06dcf4708a8b5f4081032cc97d61ff611f76078` | `511a77dc38758a86b6daa6e3a4c351f236c2d7c8` |
+| L26 | `d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7` | `68f963a99c228624a44a6b2d30254441332afb6c` |
+| L31 | `2ddaa9bc230046fc803bb02d1e4c2e95675c6a9` | `b3cd93f6f4d1fe7b45035667671bbe31b70139b7` |
 
 **بڕیاری بڵاوکردنەوە:** HOLD
 **گردەکۆ و کۆکردنەوە:** سابیر ژاکاو
@@ -78,5 +78,12 @@
 ## تۆماری هاوتاکردنی lineage — 2026-12-24
 
 SHAی چوار source-audit لە خشتەی lineageدا کۆن بوون؛ لەگەڵ treeی ئێستای لقەکە بەراورد کران و بە SHAی ئێستا نوێکرانەوە. SHAی learner draft ـەکان هەمان مانەوە. ئەم چاکسازییە تەنیا provenance ـە؛ هیچ ناوەڕۆکی فێرکاری یان زمانەوانی نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## تۆماری پشکنینی lineageی بەراوردی — 2026-12-24
+
+خشتەی lineage لەگەڵ treeی لقی `work/laki-course-completion-2026-12-21` دووبارە پشکنرا و SHAی چوار learner draft و چوار source audit بە وەشانی ئێستا نوێکرانەوە. بە تایبەتی L26 learner لەگەڵ چاکسازیی پێشووی ناوەڕۆکی ئامانج، و L31 learner لەگەڵ چاکسازیی Markdownی دوایینەوە هاوتا کرا. هیچ وانەیەک لەم هەنگاوەدا ناوەڕۆکی فێرکاریی نەگۆڕا؛ تەنیا تۆماری provenance نوێکرایەوە. سنووری بەڵگە، پشکنینی وێنە/WAV و پەسەندی قسەکەر هەروا ماونەتەوە؛ publication HOLD.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
