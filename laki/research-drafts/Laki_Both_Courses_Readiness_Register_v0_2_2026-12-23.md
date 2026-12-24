@@ -2039,3 +2039,17 @@
 - وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §209 — پشکنینی بەراوردی Course2 Lessons06–07–10–11 — 2026-12-24
+
+- L06: هاوەڵناوی ئاماژەیی `ī/e/a` لە جێناوی ئاماژەیی `ya/yāna/ava/awāna` جیا کرا؛ `=a` لە `ī dit=a` نیشانەی ئاماژەییە، بەڵام لە `ya čī=a?` کۆپولای 3SG ـە.
+- L07: `ča`ی جێناو، `če`ی هاوەڵناو و `čī`ی بەڵگەدار لە پێکهاتەی کۆپولا جیا پارێزران؛ `mar` تەنیا نموونەیەکی کۆرپەسییە و `kām` بەڵگەیەکی نادڵنیای هەیە.
+- L10/L11: `ye`ی پێش ژمارە وەک quasi-article لە `yak`ی «یەک» و `gila`ی پۆلێنکەر جیا کرا؛ `gila` تەنیا پۆلێنکەری پشتڕاستکراوی کۆرپەسی هارسینە، لە کاتێکدا `man/kīlu/mitr/qāšoq` وشەی پێوانەن.
+- واتای نزیکەیی `dö si` و `si čwār` لە ژمارەی ورد جیا پارێزرا؛ بەڵگەی Fattah/DoBeS/ڕاپرسی لە نموونەی ڕاستەوخۆی کۆرپەس جیا مایەوە.
+- Cross-audit: `Course2_Lessons06_07_10_11_Demonstratives_Interrogatives_Numerals_and_Classifiers_Cross_Audit_v0_1_2026-12-24.md`؛ commit `2f9dead0b8c2b40e33ddc8ff4de9382c8480ba4d`.
+- SHAی learner: L06 `41747a181b6d5ecd80f5e8d282a28ecc0d2fa5fa`; L07 `814c4391c1c3ce81a7324f05380b65d63b651ff1`; L10 `109a7168104187fd975b503cddad664701181dd6`; L11 `2103ac42b79369723917358d49aef5c18cf9eda0`.
+- SHAی source audit: L06 `19a856699782764db2af0059f19bcdd38869b445`; L07 `cad610d724c62c95baaafce956ae40407a0f4864`; L10 `05b7dee16a46758a400907c60427f092a77e878d`; L11 `6a84dea24cfc1ffe5e6e054c1a20ef4ba34774f9`.
+- وێنەی چاپکراو، WAV، speaker validation، Sorani proofreading و بڕیاری سیلابس/ژمارەدانان ماون؛ publication HOLD. هیچ learner draft، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
