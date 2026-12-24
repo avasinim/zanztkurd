@@ -34,7 +34,7 @@
 | سێیەمی تاک | kaê | bəkâê | Lapasâ kaê |
 | یەکەمی کۆ | kaym | bəkaym | Lapasâ kaym |
 | دووەمی کۆ | kayn | bəkayn | Lapasâ kayn |
-| سێیەمی کۆ | kan | bakan | Lapasâ kan |
+| سێیەمی کۆ | kan | bəkan | Lapasâ kan |
 
 #### کرداری «دایەن»
 
@@ -45,7 +45,7 @@
 | سێیەمی تاک | daê | bəyâê | Lapasâ daê |
 | یەکەمی کۆ | daym | bəyaym | Lapasâ daym |
 | دووەمی کۆ | dayn | bəyayn | Lapasâ dayn |
-| سێیەمی کۆ | dan | bayan | Lapasâ dan |
+| سێیەمی کۆ | dan | bəyan | Lapasâ dan |
 
 #### کرداری «خانەسەن»
 
