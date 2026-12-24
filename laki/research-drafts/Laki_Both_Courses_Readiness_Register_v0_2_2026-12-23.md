@@ -2855,3 +2855,13 @@ A fresh check of Belelli (2021), §3.13.1.1, PDF text lines 8316–8393 found an
 - Printed pp.86–88, 104–106, 199–201، Tables 10–11، footnotes 105–106، examples (67)–(74), (130)–(145), (423)–(428)، WAV/transcript، Harsin speaker validation و Sorani proofreading pending. Lesson27 HOLD؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §292 — QAی وانەی ٢٨ی کۆرسی دووەم — 2026-12-24
+
+- Learner draft SHA: `e15f6772b5df5dbe15670c9bd1b54d47e44e30c9`؛ دەقی فێرخواز دەستکاری نەکرا.
+- Static QA: footer 1؛ triple-ی 0؛ U+FFFD 0؛ bidi controls 0؛ نیم‌مەودا 15؛ five quiz items/key؛ four analytical questions/key؛ sources present؛ bold markers balanced؛ Markdown tables structurally counted.
+- PST `bī-` و PRS `bu-` لە `bīn-`ی «بینین» جیا کراونەتەوە؛ `*/wu-/`، Imperfect و Past Subjunctive وەک بازسازی/نەسەلمێنراو پارێزراون. نموونەی (368) لە (375) جیا کراوەتەوە؛ `=ā` وەک پارتیکڵی هەڵبژاردەیی جەخت/گۆڕانی دۆخ لە مۆرفیمی گەردان جیا کراوەتەوە.
+- Printed pp.181–187، خشتەکان، examples (361)–(377)، WAV/transcript alignment، Harsin speaker validation و Sorani proofreading pending. Lesson28 HOLD؛ CI success پشتڕاست نەکراوە. No main/catalog/manifest/production/live-site change; no publication/activation.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
