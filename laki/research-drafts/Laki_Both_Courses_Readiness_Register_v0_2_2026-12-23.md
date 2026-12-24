@@ -1983,3 +1983,17 @@
 - وێنە، WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. هیچ learner draft، syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## §205 — پشکنینی بەراوردی Course2 Lessons01–02–04–36–39–40 — 2026-12-24
+
+- `-ī`ی derivationalی L01 لە `-ī`ی INDFی L02/L40 جیا کرا؛ `-ī(n)`ی هاوەڵناوسازیش لە هەردووکیان جیا پارێزرا.
+- `-a`ی derivational لە L01 (`xan-a`) لە `-a/-á/-ka`ی DEF و `=a`ی کلیتیک جیا کرا.
+- `=a`ی L01 لە open/free compound و reduplication، لە `=a`ی IND/DRCT/COP لە L36/L39/L40 جیا کرا؛ فۆرمی سەرچاوەی `māɫa māɫ` و `viɫāta viɫāt` لە segmentationی مۆرفۆلۆژیدا جیا پارێزرا.
+- `=ö`ی وشەسازی/دووبارەکردنەوەی L01 لە `=ö`ی conjunctionی L04/L36 جیا کرا؛ نموونەی (300) بێ `=ö` پارێزرا و locatorی (412) بۆ §3.14.1 p.196 هێڵدرایەوە.
+- Cross-audit: `Course2_Lessons01_02_04_36_39_40_Morphology_Clitic_and_Conjunction_Homograph_Cross_Audit_v0_1_2026-12-24.md`؛ commit `8104d91f40fd904fd26ab6ae19241332710233ab`.
+- SHAی learner: L01 `fbd4fb0ed0787d54dc409a156222fc7133f34ec3`; L02 `f48d939d3b42a19eba41aa600232e834fe10042f`; L04 `2a1fdab98c2dac5170fc4ab05aafeae3b7bda4e4`; L36 `c94a80793e118358dbe82eab91d6dc9a34b256bf`; L39 `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280`; L40 `83acee7bd2384a9fe05d86ab17326450b41d4be4`.
+- SHAی source audit: L01 `593ac0596230e9dd16b28165eabf77f2d1b18f64`; L02 `bebecaa842422d5687d0775e0db2ce28ad5733e1`; L04 `fe2725cd70cba78ecfeae16bc7a619660450b3a7`; L36 `0e4de3275fa62364d052b92951e09948fb8ff248`; L39 `2d857fa193d0f94c0f64f307cffcba84b0201350`; L40 `9cda77854481f12b8da249b88c31a96192f83b25`.
+- وێنە، WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. هیچ learner draft، syllabus، catalog، main، production یان ماڵپەڕی زیندوو نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
