@@ -2246,3 +2246,14 @@ Learner draft `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Post
 - هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نییە؛ activation/deployment نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Appendix305 — پاشکۆی یەکگرتووی وانەکانی ٣٥–٤٠ — 2026-12-24
+
+- هەموو learner draftەکانی ٣٥–٤٠ و auditە تایبەتەکانیان لە branchی کار بە SHA پشتڕاست کرانەوە؛ هیچ learner draftێک لەم پشکنینەدا نەگۆڕدرا.
+- QAی ساختاری و تۆمارەکان لە readiness §§299–304 هەن؛ integrated auditی ٠١–٤٠ پاشکۆی §7ی بۆ زیاد کرا کە شەش وانەکە، خاڵە هاوبەشەکان و ناکۆکیی sequence دەخاتەڕوو.
+- سێ تۆماری ٣٥–٤٠ هێشتا جیاوازن: learner draftsی ئێستا؛ تێبینیی sequenceی پێشووی کاتی/کردار و coordination؛ Closeout Snapshotی 2026-11-28 کە گرووپی clause/conditionals/word formation/conversion/compounds تۆمار دەکات. هیچ هاوتاکردنی یەک-بە-یەک پشتڕاست نییە.
+- بڕیاری sequenceی خاوەن پڕۆژە، دەقی ڕەسەنی وانەکان، WAV/alignment، پشکنینی پیکسێلی وێنەی چاپکراو، پەسەندی قسەکەری هارسین و proofreadingی سۆرانی ماونەتەوە. شەش وانەکە `HOLD` ـن.
+- هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نەکراوە؛ بڵاوکردنەوە/چالاککردن نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
