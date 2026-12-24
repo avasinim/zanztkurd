@@ -978,3 +978,14 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - دۆخی بڵاوکردنەوە هێشتا Course2 HOLD ـە؛ QAی چاپ، WAV، قسەکەر، Sorani و technical ماوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## پاشکۆی ١٦٠ — پشکنینی ساختاریی Markdown و workflow بۆ وانەکانی ٢٦–٣٤ — 2026-12-23
+
+- ٩ ڕەشنووس، ١٦ بلۆکی خشتە؛ هیچ نایەکسانییەک لە ژمارەی ستوونی ڕیزەکانی خشتەکان نەدۆزرایەوە.
+- fenceی کراوە و backtickی نەهاوتا نەدۆزرایەوە؛ پەیوەندیی دەرەکی لەم ٩ فایلەدا نییە.
+- GitHub Actions run #1275 بۆ کۆمیتی `25e3a3e666d1d900bcdb7f6ebbc158b4ab37f7e0` بە سەرکەوتوویی تەواو بوو.
+- renderingی ڕاستەقینەی RTL، مۆبایل، browser، PDF و چاپ هێشتا پشکنین نەکراوە؛ ئەم audit ـە تەنیا پشکنینی ساختاریی Markdown ـە.
+- readiness update commit: `3c72c5daee446cb577217a9e9cc7a33b295c45ea`.
+- Course2 هێشتا HOLD ـە؛ deployment و main دەستکاری نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
