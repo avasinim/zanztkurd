@@ -857,3 +857,11 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - لە learner draft و source auditدا ئەم جیاوازییە زیاد کرا؛ (17) و (93) هەمان تۆماری `[4:151]` ـن و دوو بەڵگەی دەنگیی سەربەخۆ نین.
 - learner blob `0fa1716f0d8955908a84f60284b5a57b5a4681f2`; audit blob `c97a069f3e17342ef3670c416f9087deed17f36f`.
 - WAV، print-image، speaker review و Sorani/technical QA هێشتا ماون؛ دۆخی بڵاوکردنەوە HOLD ـە.
+
+
+## پاشکۆی ١٤٧ — پشکنینی بەراوردی وانەکانی ٨ و ٩ — 2026-12-23
+
+- جیاوازیی مۆرفیمی -tir/-tirīnی جەخت‌هێنەر لە وانەی ٨ و /t/ی نادڵنیای نێوان ستێمی فەرمان و کلیتیک لە وانەی ٩ ڕوون کراوەتەوە.
+- لە وانەی ٩ هیچ یاسایەکی جەخت زیاد نەکرا؛ `EU?` و سنووری بەڵگە پارێزراون.
+- cross-audit blob `67e6a25a9fc6630f9fad5e8e1755c22c694e18c6`؛ learner8 blob `7018dfb7fd15c2b97a2ff8b9c083652cab0ef650`؛ learner9 blob `6f60b2b4fa85e1ae3d83c3d95b68793763fe0846`.
+- print-image، WAV، speaker validation، proofread و QA هێشتا pending ـن؛ بڵاوکردنەوە HOLD ـە.
