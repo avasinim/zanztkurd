@@ -109,11 +109,6 @@ Belelli (2021، §2.1.2، لاپەڕە 50) ئەم نموونانە بۆ جیاو
 - ج) تەنیا کردار
 - **وەڵامی ڕاست: أ)**
 
-### ١٠. سەرچاوەکان
-1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press, Chapter 2, §§2.1–2.1.4, pp. 39–53. DOI: 10.20378/irb-51703.
-2. Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
-
-**تێبینیی کۆتایی:** پێش بڵاوکردنەوەی فەرمی، خشتەی ٤ و نموونەکانی لاپەڕەکانی 40–53 دەبێت لە دەقی چاپکراو و وێنەی لاپەڕەکانەوە بگوازرێنەوە؛ پاشان لەگەڵ دەنگی کۆرپەس و شارەزای شێوەزاری هارسین پشکنین بکرێن. ئەم وانەیە بەڵگەی گشتی بۆ هەموو شێوەزارەکانی لەکی نییە.
 ### ١١. جیاوازیی نێوان فۆنیمە سەرەکی، نادڵنیا و سنوورییەکان
 
 لە خشتەی ٤ی Belelli (2021، لاپەڕە 39)، ئەم نیشانانە بە سێ شێوە جیا دەکرێنەوە:
@@ -176,9 +171,11 @@ Belelli لە «Notes on transcription»دا دەڵێت ڕێنووسی بەکار
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
 
-### ١٦. سەرچاوەکان
+### ١٥. سەرچاوەکان
 
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. §2.1 و خشتەی 4؛ DOI: 10.20378/irb-51703.
+2. Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
 
 **سنووری سەرچاوە:** خشتەی 4 و تێبینییەکانی سەرچاوە بۆ هارسینن؛ ئەم بەڵگەیە لیستی پیتەکانی ئاڤاسین یان inventoryی هەموو شێوەزارەکانی لەکی نییە.
 
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
