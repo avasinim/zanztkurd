@@ -999,3 +999,13 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - Learner commit: `cede487afd260892b7c1ed803f5e86287470da19`; source audit commit: `ce5f3eac700dbca5c34f0c0fcf74f1939ff77288`; cross-audit commit: `6439952620483dc3ac7d9c6631321e5add76852c`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## پاشکۆی ١٦٢ — پشکنینی وانەی ٢٩ — 2026-12-23
+
+- پشکنینی دووبارەی Course2 Lesson29: `ma-` + PRS = Present Indicative، `ma-` + PST = Imperfect؛ `bi-` = Subjunctive/Imperative؛ `ni-ma-` = نەرێنیی Present Indicative/Imperfect؛ `na-` = نەرێنیی مەیل و کاتەکانی دیکە.
+- `=IND` و `=DRCT` جیاوازن؛ خشتەی Imperativeی ئەرێنی لە Prohibitiveی مشتەقکراو جیا کراوەتەوە؛ `na-kwiš-a=m!` نموونەیەکی تاکە و `EU?` نادیارە.
+- ٥ ڕاهێنان و ٥ پرسیاری تاقیکردنەوە؛ ١٠ ڕیزی خشتە بەراورد کران و هەڵەی ستوون نەدۆزرایەوە. Triple-ya و U+FFFD صفر.
+- وێنەی چاپ، WAV، قسەکەری هارسین و پێداچوونەوەی سۆرانی ماون؛ دۆخ HOLD.
+- Source audit footer commit: `e85197619b5ea2640ed893d2caa52da8e46e96b9`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
