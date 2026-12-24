@@ -1375,3 +1375,16 @@ Auditی `Course1_Lesson03_Harsin_Consonant_Inventory_Table4_Source_Audit_2026-12
 - وێنە/WAV، speaker validation و Sorani proofreading هێشتا ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پاشکۆی ٢٠٠ — هۆکارکردن، نەکراو و کردارە سووکەکان لە Course2 Lessons13–14–25–38
+
+- L13 تێپەڕکردنی `-in-/-ān-` لە هۆکارکردنی واتایی جیا کرا؛ L25 passiveی کردارە سادەکان و `*niryā-`ی نادڵنیار.
+- Passiveی کردارە ئاڵۆزەکان لە p.152 تەنیا بۆ causatives بە شێوەی lexical/light-verb choice باس کراوە؛ نابێت بۆ هەموو کردارە ئاڵۆزەکان گشتێندرێت.
+- L14 پێشەکیی کردارە ئاڵۆزەکان و particleەکانە؛ L38 هەڵبژاردنی CVC + light verb لە `kird-/ka-` و `bī-/bu-` ورد دەکاتەوە. `bī-/bu-` لە `bīn`ی سەربەخۆ جیا پارێزرا.
+- Cross-audit `Course2_Lessons13_14_25_38_Causative_Passive_and_Light_Verb_Boundaries_Cross_Audit_v0_1_2026-12-24.md` زیاد کرا.
+- SHAی learner: L13 `de9414ad408b977f900054f5c0e1449b43a371a5`; L14 `8c44dbf6816306a5113dd0585e71e08d2e4a8864`; L25 `0e9c7a6e09068619939f1b74e7cabc721de190f4`; L38 `5c3623e22ac91081a76ccc73ae3223511b69512f`.
+- SHAی audit: L13 `2eb97e0c48c9e757c9c1d281964a3b4c768f7580`; L14 `d3cd8e3c75d906ac687426c881dbf9bc3d7423e7`; L25 `5ca117b04078316b20017ddcfa4f2e42eb60adeb`; L38 `f159e219c2f46b02474f693b6e44d4a1ec3b8318`.
+- WAV، speaker validation و Sorani proofreading ماون؛ publication HOLD. main/catalog/production نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
