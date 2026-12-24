@@ -684,3 +684,11 @@
 - Cross-reference لە پێنج ڕەشنووسی وانەکاندا زیاد کرا؛ سنووری نێوان causative/transitivity، complex verbs، light verbs، independent verb bīn و postverbal particles پارێزرا.
 - پەڕگەی پشکنینی بەراوردی: `Course2_Lessons13_14_28_37_38_Complex_Verbs_Cross_Audit_v0_1_2026-12-23.md`؛ commit `873202f7a74bf78c29746a4fa8dacb1a9daafa55`.
 - گەیتە چاپ/WAV/قسەکەر/proofread/QA ماون؛ دۆخ `HOLD`. هیچ بڵاوکردنەوەیەک نەکرا.
+
+
+## پاشکۆی ١١٩ — پشکنینی بەراوردی وانەکانی ١٧–٢٥ و ٢٩ — 2026-12-23
+
+- Cross-reference لە دە وانەی سیستەمی کرداردا زیاد کرا؛ سنووری نێوان کۆتاییە کەسییەکان، کاتە سادە/لێکدراوەکان، existential forms، dāštin/dir-، پێشگرەکان، بنەڕەتەکان و passive پارێزرا.
+- پەڕگەی پشکنینی بەراوردی: `Course2_Lessons17_25_29_Verbal_System_Cross_Audit_v0_1_2026-12-23.md`؛ commit `10776f8fde9e4a93f44449f06f14515d8c224382`.
+- بەڵگەی Fattah و بازسازی لە داتای ڕاستەوخۆی کۆرپەسی هەرسین جیا کراوەتەوە؛ فۆرمە نادڵنیایەکان بە نادڵنیایی ماونەتەوە.
+- گەیتە چاپ/WAV/قسەکەر/proofread/QA ماون؛ دۆخ `HOLD`. هیچ بڵاوکردنەوەیەک نەکرا.
