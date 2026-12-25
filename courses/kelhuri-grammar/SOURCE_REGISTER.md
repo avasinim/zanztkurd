@@ -6503,3 +6503,12 @@ Gowhari و هاوکارانی (2020)، لە توێژینەوەی «Clitic in Kal
 - PDF پەڕەی ٩٠ بە وێنەی ڕاستکراوە و گەورەکراو پشکنرا. ڕیزی ماضی استمراری بۆ `kərdən`: bekərdâm، bekərdây(d)، bekərdâ، bekərdâym، bekərdâyn، bekərdân.
 - ڕیزی ماضی مستمر: Lapasâ kərdâm، Lapasâ kərdi، Lapasâ kərd، Lapasâ kərdim، Lapasâ kərdin، Lapasâ kərdən.
 - نیشانەی `(d)` و شێوەی `Lapasâ` وەک چاپی کتێب پارێزراون. ئەم تۆمارە بە پشتبەستن بە وێنەی ڕوونە؛ پێویستە لە هەر گواستنەوەیەکی دواتردا هەمان نووسین بپارێزرێت.
+
+
+### پشکنینی پەڕەکانی ٨٣، ٨٥، ٨٧ و ٨٩ — ڕیزەکانی تر
+- وێنەی PDF پەڕەکانی ٩٢، ٩٤، ٩٦ و ٩٨ لە 300 dpi ڕاست و گەورەکراون؛ ڕیزەکانی ماضی استمراری، ماضی نقلی و ماضی مستمر لە خشتەکاندا خوێندرایەوە و لە پاشکۆی گواستنەوە تۆمار کران.
+- چاپکراوی ٨٣ (bûwen): progressive buwâtâm/buwâtây/buwâtâ/buwâtâym/buwâtâyn/buwâtân؛ perfect bûma/bûda/bûya/bûma/bûna/bûna؛ continuous Lapesâ büm/büd/bü/büm/bün/bün.
+- چاپکراوی ٨٥ (dâyan): progressive beyâm/beyây/beyâ/beyâm/beyân/beyân؛ perfect dâma/dâya/dâğa/dâymâ/dâyna/dâna؛ continuous Lapesâ dâm/dây/dâ/dâym/dâyn/dân.
+- چاپکراوی ٨٧ (xanəsən): progressive bexanəsâm/bexanəsay/bexanəsâ/bexanəsaym/bexanəsayn/bexanəsan؛ perfect xanəsama/xanəsiya/xanəsəga/xanəsima/xanəsina/xanəsəna؛ continuous Lapesâ xanəsəm/xanəsi/xanəs/xanəsim/xanəsin/xanəsən.
+- چاپکراوی ٨٩ (dâyan): progressive beyâtâm/beyâtây/beyâtâ/beyâtâym/beyâtâyn/beyâtân؛ perfect dima/dida/diya/dima/dina/dina؛ continuous Lapesâ dim/did/di/dim/din/din.
+- ئەم تۆمارانە وەک خوێندنەوەی وێنەی سەرچاوەن؛ پێش ئەوەی فۆرمەکان ببنە ناوەڕۆکی فێرکاریی دڵنیا، شوێنە هەستیارەکانی دیاریکراو دەبێت بە چاپێکی باشتر/شارەزای زمان پشتڕاست بکرێنەوە. فۆرمە دووبارەبووەکان وەک خۆیان پارێزراون.
