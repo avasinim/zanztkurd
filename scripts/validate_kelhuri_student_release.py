@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check student release artifacts; never infer language approval from file presence."""
 from pathlib import Path
+from html.parser import HTMLParser
 import re
 import sys
 
@@ -10,14 +11,60 @@ PAGES = ["kelhuri-grammar.html"] + [
     f"kelhuri-grammar-lesson-{number:02d}.html" for number in range(1, 20)
 ]
 
+class StudentHTML(HTMLParser):
+    def __init__(self):
+        super().__init__()
+        self.lang = ""
+        self.title = False
+        self.main = False
+        self.noindex = False
+        self.lesson_links = set()
+        self._in_title = False
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "html":
+            self.lang = attrs.get("lang", "")
+        if tag == "title":
+            self._in_title = True
+        if tag == "main":
+            self.main = True
+        if tag == "meta" and attrs.get("name", "").lower() == "robots":
+            self.noindex |= "noindex" in attrs.get("content", "").lower()
+        if tag == "a":
+            self.lesson_links.add(attrs.get("href", "").split("#")[0].removeprefix("./"))
+
+    def handle_data(self, data):
+        if self._in_title and data.strip():
+            self.title = True
+
+    def handle_endtag(self, tag):
+        if tag == "title":
+            self._in_title = False
+
 def main():
     errors = []
     for name in PAGES:
         path = ROOT / name
         if not path.is_file():
             errors.append(f"Missing student page: {name}")
-        elif not path.read_text(encoding="utf-8").strip():
-            errors.append(f"Empty student page: {name}")
+        else:
+            content = path.read_text(encoding="utf-8")
+            if not content.strip():
+                errors.append(f"Empty student page: {name}")
+                continue
+            page = StudentHTML()
+            page.feed(content)
+            if not page.lang.startswith("ku"):
+                errors.append(f"Missing Kurdish language metadata: {name}")
+            if not page.title or not page.main:
+                errors.append(f"Missing nonempty title or main landmark: {name}")
+            if page.noindex:
+                errors.append(f"Student release page is marked noindex: {name}")
+            if name == PAGES[0]:
+                for lesson in PAGES[1:]:
+                    if lesson not in page.lesson_links:
+                        errors.append(f"Missing course navigation link: {lesson}")
     if not GATE.is_file():
         errors.append("Missing student release gate")
     else:
