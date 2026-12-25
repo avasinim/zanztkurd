@@ -7,8 +7,9 @@ import sys
 
 ROOT = Path(__file__).resolve().parents[1]
 GATE = ROOT / "courses/kelhuri-grammar/STUDENT_RELEASE_GATE.md"
-PAGES = ["kelhuri-grammar.html"] + [
-    f"kelhuri-grammar-lesson-{number:02d}.html" for number in range(1, 20)
+COURSE = ROOT / "courses" / "kelhuri-grammar"
+PAGES = [COURSE / "draft-index.html"] + [
+    COURSE / f"lesson-{number:02d}.html" for number in range(1, 20)
 ]
 
 VOID_ELEMENTS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
@@ -62,28 +63,29 @@ class StudentHTML(HTMLParser):
 def main():
     errors = []
     for name in PAGES:
-        path = ROOT / name
+        path = name
         if not path.is_file():
-            errors.append(f"Missing student page: {name}")
+            errors.append(f"Missing student page: {path.relative_to(ROOT)}")
         else:
             content = path.read_text(encoding="utf-8")
             if not content.strip():
-                errors.append(f"Empty student page: {name}")
+                errors.append(f"Empty student page: {path.relative_to(ROOT)}")
                 continue
             page = StudentHTML()
             page.feed(content)
             if not re.fullmatch(r"ku(?:-[A-Za-z0-9]{2,8})*", page.lang, re.IGNORECASE):
-                errors.append(f"Missing Kurdish language metadata: {name}")
+                errors.append(f"Missing generic Kurdish language metadata (ku): {path.relative_to(ROOT)}")
             if not page.title or not page.main:
-                errors.append(f"Missing nonempty title or main landmark: {name}")
+                errors.append(f"Missing nonempty title or main landmark: {path.relative_to(ROOT)}")
             if page.main_count != 1 or not page.main_text:
-                errors.append(f"Expected one nonempty main landmark: {name}")
+                errors.append(f"Expected one nonempty main landmark: {path.relative_to(ROOT)}")
             if page.noindex:
-                errors.append(f"Student release page is marked noindex: {name}")
-            if name == PAGES[0]:
+                errors.append(f"Student release page is marked noindex: {path.relative_to(ROOT)}")
+            if path == PAGES[0]:
                 for lesson in PAGES[1:]:
-                    if lesson not in page.lesson_links:
-                        errors.append(f"Missing course navigation link: {lesson}")
+                    relative_lesson = lesson.relative_to(COURSE).as_posix()
+                    if relative_lesson not in page.lesson_links:
+                        errors.append(f"Missing course navigation link: {relative_lesson}")
     if not GATE.is_file():
         errors.append("Missing student release gate")
     else:
