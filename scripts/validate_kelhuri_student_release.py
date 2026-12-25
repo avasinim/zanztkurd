@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Check student release artifacts; never infer language approval from file presence."""
 from pathlib import Path
+import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -23,6 +24,8 @@ def main():
         gate = GATE.read_text(encoding="utf-8")
         if "BLOCKED" in gate or "پەسەند نەکراوە" in gate:
             errors.append("Language or release approval remains blocked in STUDENT_RELEASE_GATE.md")
+        if re.search(r"^- \\[ \\]", gate, re.MULTILINE):
+            errors.append("Unchecked student release requirements remain")
     if errors:
         print("\n".join(f"ERROR: {item}" for item in errors))
         return 1
