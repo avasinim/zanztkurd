@@ -84,8 +84,8 @@
 | مصدر | یەکەمی تاک | دووەمی تاک | سێیەمی تاک | یەکەمی کۆ | دووەمی کۆ | سێیەمی کۆ |
 |---|---|---|---|---|---|---|
 | کردن (kərdən) | kərdəm | kərdi | kərd | kərdim | kərdin | kərdən |
-| بوون (būwən) | būm | būd | bū | būm | būn | būn |
-| دایەن (dāyən) | dam | day(d) | da | daym | dayn | dan |
+| بوون (bûwen) | büm | büd | bü | büm | bün | bün |
+| دایەن (dâyan) | dâm | dây | dâ | dâym | dâyn | dân |
 | خانەسەن (xanesən) | xanəsəm | xanəsi | xanəs | xanəsim | xanəsin | xanəsən |
 | دەیەن (dəyən) | dim | did | di | dim | din | din |
 
@@ -99,12 +99,12 @@
 |---|---|---|---|---|---|---|
 | کردن — بەردەوامی | bəkərdâm | bəkərdây(d) | bəkərdâ | bəkərdâym | bəkərdâyn | bəkərdân |
 | کردن — نقلی | kərdəmâ | kərdiya | kərdəğa | kərdimâ | kərdinâ | kərdənâ |
-| بوون — بەردەوامی | būwâtâm | būwâtây | būwâtâ | būwâtâym | būwâtâyn | būwâtân |
-| بوون — نقلی | būma | būda | būya | būma | būna | būna |
+| بوون — بەردەوامی | buwâtâm | buwâtây | buwâtâ | buwâtâym | buwâtâyn | buwâtân |
+| بوون — نقلی | bûma | bûda | bûya | bûma | bûna | bûna |
 | دایەن — بەردەوامی | beyâm | beyây | beyâ | beyâym | beyâyn | beyân |
-| دایەن — نقلی | dâma | dâya | dâğa | dâyma | dâyna | dâna |
+| دایەن — نقلی | dâma | dâya | dâğa | dâymâ | dâyna | dâna |
 | خانەسەن — بەردەوامی | bexanəsâm | bexanəsay | bexanəsâ | bexanəsaym | bexanəsayn | bexanəsan |
-| خانەسەن — نقلی | xanəsama | xanəsiya | xanəsəga | xanəsima | xanəsina | xanəsana |
+| خانەسەن — نقلی | xanəsama | xanəsiya | xanəsəga | xanəsima | xanəsina | xanəsəna |
 | دەیەن — بەردەوامی | beyâtâm | beyâtây | beyâtâ | beyâtâym | beyâtâyn | beyâtân |
 | دەیەن — نقلی | dima | dida | diya | dima | dina | dina |
 
@@ -129,10 +129,10 @@
 | کردار | یەکەمی تاک | دووەمی تاک | سێیەمی تاک | یەکەمی کۆ | دووەمی کۆ | سێیەمی کۆ |
 |---|---|---|---|---|---|---|
 | کردن | Lapasâ kərdam | Lapasâ kərdi | Lapasâ kərd | Lapasâ kərdim | Lapasâ kərdin | Lapasâ kərdən |
-| بوون | Lapasâ būm | Lapasâ būd | Lapasâ bū | Lapasâ būm | Lapasâ būn | Lapasâ būn |
-| دایەن | Lapasâ dam | Lapasâ day | Lapasâ da | Lapasâ daym | Lapasâ dayn | Lapasâ dan |
-| خانەسەن | Lapasâ xanasəm | Lapasâ xanəsi | Lapasâ xanes | Lapasâ xanasim | Lapasâ xanasin | Lapasâ xanasan |
-| دەیەن | Lapasâ dim | Lapasâ did | Lapasâ di | Lapasâ dim | Lapasâ din | Lapasâ din |
+| بوون | Lapesâ büm | Lapesâ büd | Lapesâ bü | Lapesâ büm | Lapesâ bün | Lapesâ bün |
+| دایەن | Lapesâ dâm | Lapesâ dây | Lapesâ dâ | Lapesâ dâym | Lapesâ dâyn | Lapesâ dân |
+| خانەسەن | Lapesâ xanəsəm | Lapesâ xanəsi | Lapesâ xanəs | Lapesâ xanəsim | Lapesâ xanəsin | Lapesâ xanəsən |
+| دەیەن | Lapesâ dim | Lapesâ did | Lapesâ di | Lapesâ dim | Lapesâ din | Lapesâ din |
 
 **جیاوازیی زاراوە و فۆرم:** ناونیشانی چاپکراوی «مستمر» و ڕیزی «بەردەوامی» وەک دوو ڕیزی جیاواز پارێزراون. لەبەر ئەوە نابێت ڕیزی Lapasâ بە ڕیزی bəkərdâm / beyâm و هاوشێوەکانی تێکەڵ بکرێت؛ ئەم جیاوازییە تەنها دۆخی خشتەی سەرچاوە دەگوازێتەوە و لێرەدا هیچ هاوتایییەکی تیۆریی نوێ بۆیان دانانرێت.
 
