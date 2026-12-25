@@ -6512,3 +6512,11 @@ Gowhari و هاوکارانی (2020)، لە توێژینەوەی «Clitic in Kal
 - چاپکراوی ٨٧ (xanəsən): progressive bexanəsâm/bexanəsay/bexanəsâ/bexanəsaym/bexanəsayn/bexanəsan؛ perfect xanəsama/xanəsiya/xanəsəga/xanəsima/xanəsina/xanəsəna؛ continuous Lapesâ xanəsəm/xanəsi/xanəs/xanəsim/xanəsin/xanəsən.
 - چاپکراوی ٨٩ (dâyan): progressive beyâtâm/beyâtây/beyâtâ/beyâtâym/beyâtâyn/beyâtân؛ perfect dima/dida/diya/dima/dina/dina؛ continuous Lapesâ dim/did/di/dim/din/din.
 - ئەم تۆمارانە وەک خوێندنەوەی وێنەی سەرچاوەن؛ پێش ئەوەی فۆرمەکان ببنە ناوەڕۆکی فێرکاریی دڵنیا، شوێنە هەستیارەکانی دیاریکراو دەبێت بە چاپێکی باشتر/شارەزای زمان پشتڕاست بکرێنەوە. فۆرمە دووبارەبووەکان وەک خۆیان پارێزراون.
+
+
+### پشکنینی خانەبەخانەی خشتەکانی خانیان — وانەی ٨، چاپ ٨٢–٨٦ (٢٥ی کانوونی یەکەمی ٢٠٢٦)
+- وێنەی PDF ٩١، ٩٣ و ٩٥ بە ٣٠٠ DPI پشکنران؛ ئەوانە بە ڕیز پەڕە چاپکراوەکانی ٨٢، ٨٤ و ٨٦ن.
+- چاپ ٨٢، «کردن»: ئاخباری **kam, kay, kaê, kaym, kayn, kan**؛ التزامی **bəkam, bəkay, bəkâê, bəkaym, bəkayn, bəkan**؛ مستمر **Lapasâ kam, Lapasâ kay, Lapasâ kaê, Lapasâ kaym, Lapasâ kayn, Lapasâ kan**. ئەم ڕیزە لە وانەی ٨دا بەراورد کرا و وەک چاپ پارێزراوە.
+- چاپ ٨٤، «بوون»: ئاخباری **ham, hay(d), has, haym, hayn, han**؛ التزامی **büm, būd, bu(d), büm, bün, bun**؛ مستمر **Lapesâ bum, Lapesâ büd, Lapesâ bu(d), Lapesâ büm, Lapesâ bün, Lapesâ bun**. جیاوازیی نیشانەکانی **ü / ū** و **Lapesâ** بە **Lapasâ** بە یەکسانی نەکراوە؛ فۆرمەکان وەک چاپ پارێزراون. وانەی ٨ بۆ ڕیزی التزامیی «بوون» ڕاست کراوەتەوە.
+- چاپ ٨٦، «دایەن»: ئاخباری **dam, day(d), daê, daym, dayn, dan**؛ التزامی **bəyam, bəyay, bəyâê, bəyaym, bəyayn, bəyan**؛ مستمر **Lapesâ dam, Lapesâ day, Lapesâ daê, Lapesâ daym, Lapesâ dayn, Lapesâ dan**.
+- ئەم پشکنینە تەنها گواستنەوەی فۆرمی چاپکراوە؛ پەسەندی قسەکەری شارەزا یان ستانداردکردنی ڕێنووسی نییە. فۆرمە نیشانەدارەکان بەبێ هاوتاکردن پارێزراون.
