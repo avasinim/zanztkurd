@@ -24,7 +24,7 @@ def main():
         gate = GATE.read_text(encoding="utf-8")
         if "BLOCKED" in gate or "پەسەند نەکراوە" in gate:
             errors.append("Language or release approval remains blocked in STUDENT_RELEASE_GATE.md")
-        if re.search(r"^\\s*[-*] \\[ \\]", gate, re.MULTILINE):
+        if re.search(r"^\s*[-*] \[ \]", gate, re.MULTILINE):
             errors.append("Unchecked student release requirements remain")
     if errors:
         print("\n".join(f"ERROR: {item}" for item in errors))
