@@ -17,6 +17,9 @@ class StudentHTML(HTMLParser):
         self.lang = ""
         self.title = False
         self.main = False
+        self.main_count = 0
+        self._main_depth = 0
+        self.main_text = False
         self.noindex = False
         self.lesson_links = set()
         self._in_title = False
@@ -29,6 +32,9 @@ class StudentHTML(HTMLParser):
             self._in_title = True
         if tag == "main":
             self.main = True
+            self.main_count += 1
+        if self._main_depth or tag == "main":
+            self._main_depth += 1
         if tag == "meta" and attrs.get("name", "").lower() == "robots":
             self.noindex |= "noindex" in attrs.get("content", "").lower()
         if tag == "a":
@@ -37,10 +43,14 @@ class StudentHTML(HTMLParser):
     def handle_data(self, data):
         if self._in_title and data.strip():
             self.title = True
+        if self._main_depth and data.strip():
+            self.main_text = True
 
     def handle_endtag(self, tag):
         if tag == "title":
             self._in_title = False
+        if self._main_depth:
+            self._main_depth -= 1
 
 def main():
     errors = []
@@ -55,10 +65,12 @@ def main():
                 continue
             page = StudentHTML()
             page.feed(content)
-            if not page.lang.startswith("ku"):
+            if not re.fullmatch(r"ku(?:-[A-Za-z0-9]{2,8})*", page.lang, re.IGNORECASE):
                 errors.append(f"Missing Kurdish language metadata: {name}")
             if not page.title or not page.main:
                 errors.append(f"Missing nonempty title or main landmark: {name}")
+            if page.main_count != 1 or not page.main_text:
+                errors.append(f"Expected one nonempty main landmark: {name}")
             if page.noindex:
                 errors.append(f"Student release page is marked noindex: {name}")
             if name == PAGES[0]:
