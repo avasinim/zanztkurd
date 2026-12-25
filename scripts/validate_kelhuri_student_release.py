@@ -11,6 +11,8 @@ PAGES = ["kelhuri-grammar.html"] + [
     f"kelhuri-grammar-lesson-{number:02d}.html" for number in range(1, 20)
 ]
 
+VOID_ELEMENTS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
+
 class StudentHTML(HTMLParser):
     def __init__(self):
         super().__init__()
@@ -33,12 +35,17 @@ class StudentHTML(HTMLParser):
         if tag == "main":
             self.main = True
             self.main_count += 1
-        if self._main_depth or tag == "main":
+        if (self._main_depth or tag == "main") and tag not in VOID_ELEMENTS:
             self._main_depth += 1
         if tag == "meta" and attrs.get("name", "").lower() == "robots":
             self.noindex |= "noindex" in attrs.get("content", "").lower()
         if tag == "a":
             self.lesson_links.add(attrs.get("href", "").split("#")[0].removeprefix("./"))
+
+    def handle_startendtag(self, tag, attrs):
+        self.handle_starttag(tag, attrs)
+        if tag not in VOID_ELEMENTS:
+            self.handle_endtag(tag)
 
     def handle_data(self, data):
         if self._in_title and data.strip():
