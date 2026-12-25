@@ -37,11 +37,11 @@
 وێنەی پەڕە چاپکراوەکانی ٦٧–٦٩ی خانیان بەراورد کران. سەرچاوەکە ناونیشانەکانی ڕابردووی سادە، استمراری، نقلی، بعید، التزامی و مستمر (ملموس) بە جیا بەکار دەهێنێت. فۆرمە لاتینییەکان لە خشتەی چاپکراوەکە وەک خۆیان پارێزراون؛ لە دەقی خوێندکاریی کوردی-عەرەبیدا هیچ هاوتایەکی خەمڵێنراو بۆیان دانانرێت.
 
 **فۆرمە ڕوونەکانی خشتەی چاپکراو:**
-- ڕابردووی سادە: `Xwanasəm`، `Xwanasî`، `Xwanas`، `Xwan sim`، `Xwan sin`، `Xwan s n`.
-- ڕابردووی استمراری: `baxwanasâm`، `baxwanasây`، `Baxwanasâ(d)`، `baxwanasâyəm`، `baxwanasâyən`، `baxwanasân`.
+- ڕابردووی سادە: `Xwanəsəm`، `Xwanəsi`، `Xwanəs`، `Xwan sim`، `Xwan sin`، `Xwan s n`.
+- ڕابردووی استمراری: `bəxwanəsâm`، `bəxwanəsây`، `Bəxwanəsâ(d)`، `bəxwanəsâyəm`، `bəxwanəsâyən`، `bəxwanəsân`.
 - ڕابردووی نقلی: `Xwan s ma`، `Xwan siya`، `Xwan s g`، `Xwan sima`، `Xwan sin`، `Xwan s na`.
 - ڕابردووی بعید: `Xwan sūm`، `Xwan sūd`، `Xwan sū`، `Xwan sūmən`، `Xwan sūn`، `Xwan sūn`.
 - ڕابردووی التزامی: لە پەڕەی ٦٩دا بەشەکە دەست پێدەکات؛ فۆرمەکانی بەهۆی پێویستی بە پشکنینی زیاترەوە لێرەدا بە شێوەی خشتەی تەواو دووبارە نەنووسراون.
-- ڕابردووی مستمر (ملموس): `Lapasâ Xwan s m`، `Lapasâ Xwan si`، `Lapasâ Xwanas`، `Lapasâ Xwanas im`، `Lapasâ Xwanas in`، `Lapasâ Xwanas ən`.
+- ڕابردووی مستمر (ملموس): `Lapəsâ Xwan s m`، `Lapəsâ Xwan si`، `Lapəsâ Xwanəs`، `Lapəsâ Xwanəsim`، `Lapəsâ Xwanəsin`، `Lapəsâ Xwanəsən`.
 
 ئەم گواستنەوەیە تەنها تۆماری شێوەی چاپکراوە؛ جیاوازیی نووسین و بۆشاییەکان پارێزراون و فۆرمەکان بە یاسای گشتیی هەموو کەڵهوڕ نەناسێنراون.
