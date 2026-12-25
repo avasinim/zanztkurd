@@ -1,0 +1,16 @@
+name: Check Kelhuri student release (manual only)
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout selected branch
+        uses: actions/checkout@v4
+      - name: Check student release artifacts and approval gate
+        run: python scripts/validate_kelhuri_student_release.py
