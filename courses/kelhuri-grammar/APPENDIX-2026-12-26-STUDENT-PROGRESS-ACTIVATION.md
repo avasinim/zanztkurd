@@ -107,3 +107,13 @@ The user identified that the 20 active lesson pages did not yet match the Avasin
 - Release workflow run `51954459456`: 4 HTML parser regression tests passed; the strengthened active-mode release validator passed; workflow conclusion success.
 - Pages build for validator commit: run `51954457675`; build succeeded, deployment was still in progress at the time of this note.
 - This remains a source/CI verification only. No signed-in learner session was used; no enrollment, lesson-progress, Supabase production, or student records were modified.
+
+## Pages artifact and served-content discrepancy — follow-up (2026-12-26)
+
+- Rechecked the latest Pages run available for the current work: run `51954517264`.
+- Its build, report-build-status, and deploy jobs all completed with `success`.
+- The build job log confirms that it checked out branch `main` at commit `34ed406b2caa6163e1365617514f3e156c6ebeeb` and uploaded the repository root as the Pages artifact.
+- The Pages artifact is `github-pages`, artifact ID `17914886169`, size 9,519,252 bytes; it was created at 2026-12-26 13:29:32 UTC.
+- A fresh public crawler read of `learning.html` still returned the old inactive-status sentence, while the repository's `learning.html` source and the Pages build checkout contain the newer status wording and canonical Kelhuri course link.
+- The public crawler also cannot retrieve the Kelhuri catalog URL. Thus the build artifact and deployment job are verified, but the externally served HTML response still disagrees with the source. This remains an unresolved delivery/cache/CDN or serving-path discrepancy; no cause is asserted without response headers or browser/network evidence.
+- No changes were made to production Supabase, learner accounts, or learner records during this follow-up.
