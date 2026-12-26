@@ -151,3 +151,19 @@ Integrated review: [Course2_Lessons05_08_Integrated_Content_Readiness_Cross_Audi
 **Disposition:** Lessons 05–08 remain Sorani teaching drafts based on Harsin-specific evidence, not final Laki-language lessons. All remain `HOLD`; no course numbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-25 — Course 2 Lessons 09–12 integrated content readiness review
+
+Read-back completed for the four learner drafts and their matching source audits. Exact learner SHA lineage was confirmed in each audit. All four contain exercises, tests, sources, one Avasin footer at end, and passed static Unicode checks (no triple-yeh, U+FFFD or bidi controls). No learner draft was changed because no new linguistic edit was sufficiently supported by the available text evidence.
+
+- **Lesson 09 — adjectives and comparison:** Belelli (2021) §3.2 and §3.2.1, pp.89–93. Distinctions among `-tir`, attested `-tirik` and `-tirīn` are preserved; `čü` remains explicitly unconfirmed; reduplication is not conflated with superlative suffixation. Printed-page review, WAV (especially example 84), Harsin speaker and Sorani review remain open.
+- **Lesson 10 — numerals:** Belelli (2021) §3.7.1–§3.7.2, pp.121–124. `yak` numeral and `ye` quasi-article are distinguished; compound numeral order and `=ö` are described cautiously; corpus vs questionnaire/DoBeS forms remain distinct. Printed images, WAV, `duān`, ordinal suffix alternation and speaker/Sorani review remain open.
+- **Lesson 11 — classifiers/measure words:** source is correctly §3.8, pp.124–125. `čan` quantifier context and singular counted noun are included; Fattah-mediated forms are not misrepresented as Harsin corpus; `lam` remains limited to its reported Laki-Kermanshahi/childbirth context. Printed images, independent corpus transcript, WAV, original Fattah source, speaker and Sorani review remain open.
+- **Lesson 12 — indefinite pronouns/adjectives:** category and animacy distinctions, context-sensitive `har`, `hüč`, and the expanded inventory `(h)ame`, `tamām`, `kwil`, `kwil čī`, `čan(ī)` are recorded. `=e` in example (172) remains BP.3SG; `{xxx}` in [4:177] remains unfilled. Printed images pp.111–120, WAV, transcript, Fattah-source, speaker and Sorani review remain open. Potential duplication/overlap with Appendix382/Appendix406 requires an explicit owner decision; no merge/delete/renumber was made.
+
+Integrated review: [Course2_Lessons09_12_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md](Course2_Lessons09_12_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md).
+
+**Disposition:** Lessons 09–12 remain Sorani teaching drafts based on Harsin-specific evidence, not final Laki-language lessons. All remain `HOLD`; no course numbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
