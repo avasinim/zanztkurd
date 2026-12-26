@@ -51,3 +51,17 @@ This checkpoint is an archive of completed work and current release status. It i
 A fresh GitHub metadata read confirmed PR #148 is open and non-draft but currently reports `mergeable=false` and `mergeable_state=dirty`; it is 8 commits ahead and 1,206 behind `main`. It must not be merged in this state. PR #144 is still a draft and its branch is also substantially diverged (1,853 ahead / 1,209 behind). No existing PR currently provides a clean, verified path to activate the full Sorani learner drafts.
 
 Therefore the requested append/archive work is saved on the working branch, while live activation remains pending a clean release branch from current `main`, selective reapplication of reviewed files, refreshed publication wording, successful automated checks, and verification of the deployed Pages URLs.
+
+
+## Final publication result (2026-12-26)
+
+The Sorani learner-content release was merged through PR #162, merge commit `7e31efa7f7f9acc7efe47649862dc4f8331a8681`. The post-merge Laki pathway validator passed (run 51960759136), GitHub Pages build/deploy passed (run 51960757547), and lesson navigation plus public SEO checks passed (runs 51960759203 and 51960759305).
+
+The 66 learner documents and updated course pages are on `main`. Public routes:
+- `https://avasinim.github.io/zanztkurd/laki.html`
+- `https://avasinim.github.io/zanztkurd/laki-course-1.html`
+- `https://avasinim.github.io/zanztkurd/laki-course-2.html`
+
+Direct rendered-page fetch was not available through this assistant; deployment success and main-branch source were verified.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
