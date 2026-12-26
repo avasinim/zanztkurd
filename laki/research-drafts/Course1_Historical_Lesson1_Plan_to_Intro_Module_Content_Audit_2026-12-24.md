@@ -65,3 +65,13 @@ The theoretical-source gap was investigated after this audit was drafted. Two su
 **Updated finding:** the project no longer lacks an identifiable general-linguistics source. The remaining gap is editorial integration and page-specific citation into the Sorani module, followed by accurate Laki-language adaptation. The module itself was not edited in this follow-up; no theoretical wording is represented as already source-checked inside the learner draft. Do not define “language” and “dialect” as a rigid universal binary; explicitly note that mutual intelligibility alone is insufficient and that social, historical, political and cultural factors can also shape labels.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 9. Follow-up: integrate the checked theory references (2026-12-26)
+
+The general-linguistics source gap identified in §5 was addressed in the current introduction learner draft:
+- The opening explanation of “variety” now cites Chambers & Trudgill (1998, pp. 3–5) and Anderson et al., *Essentials of Linguistics*, 2nd ed., Chapter 10, §10.2.
+- The source list now includes both references with scope notes. These references support the general terminology and caution against treating mutual intelligibility as the sole language/dialect boundary; they do not supply Laki-specific lexical or phonological evidence.
+- Updated learner draft SHA: `0a1ffe6c751859c54b269fbfd562e7248a42b9a8`.
+
+This closes the previously identified *reference-identification/integration* gap for the introductory conceptual paragraph. It does not complete Sorani proofreading, convert the scaffold into Laki learner prose, approve Lesson 1 numbering, or validate every Harsin/Kuhdasht statement against source pages. The module remains **HOLD**.
