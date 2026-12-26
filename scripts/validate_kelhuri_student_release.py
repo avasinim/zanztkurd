@@ -95,7 +95,8 @@ def main():
                         errors.append(f"Missing course navigation link: {relative_lesson}")
     landing = ROOT / "kelhuri-grammar.html"
     learning = ROOT / "learning.html"
-    dashboard = ROOT / "dashboard.html"
+    dashboard = ROOT / "student-dashboard.html"
+    legacy_dashboard = ROOT / "dashboard.html"
     if not landing.is_file() or not learning.is_file():
         errors.append("Missing Avasin course landing page or learning catalog")
     else:
@@ -117,6 +118,8 @@ def main():
             dashboard_content = dashboard.read_text(encoding="utf-8")
             dashboard_page = StudentHTML()
             dashboard_page.feed(dashboard_content)
+            if not dashboard_page.noindex:
+                errors.append("Authenticated student dashboard must be marked noindex,nofollow")
             if "kelhuriGrammarCourseCard" not in dashboard_content or "courses/kelhuri-grammar/index.html" not in dashboard_page.lesson_links:
                 errors.append("Avasin student dashboard is missing the released 20-lesson Kelhuri course card")
             if args.mode == "pre-release":
@@ -124,6 +127,12 @@ def main():
                     errors.append("Student dashboard must disclose inactive tracking")
             elif not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "lessonKeyPrefix", "enroll_in_course", "lesson_progress", "kelhuri-grammar-20")):
                 errors.append("Student dashboard is missing the Kelhuri enrollment/progress integration")
+        if not legacy_dashboard.is_file():
+            errors.append("Missing legacy dashboard compatibility route")
+        else:
+            legacy_content = legacy_dashboard.read_text(encoding="utf-8")
+            if 'location.replace("student-dashboard.html"+location.search+location.hash)' not in legacy_content:
+                errors.append("Legacy dashboard route must preserve query/hash and redirect to the Avasin student dashboard")
         progress_script = COURSE / "kelhuri-progress.js"
         if not progress_script.is_file():
             errors.append("Missing authenticated Kelhuri lesson-progress client")
