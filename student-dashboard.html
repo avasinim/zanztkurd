@@ -1,0 +1,336 @@
+<!doctype html>
+<html lang="ckb" dir="rtl">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>پەنێڵی خوێندکار | ئەکادێمیای ئاڤاشین</title><link rel="stylesheet" href="style.css?v=20261014-compact-academic-v2">
+<style>
+.student-shell{min-height:100vh;background:radial-gradient(900px 500px at 7% 8%,rgba(179,138,88,.10),transparent 65%),radial-gradient(800px 520px at 92% 20%,rgba(49,83,68,.08),transparent 66%),linear-gradient(180deg,#eeece4 0%,#f6f5f0 38%,#ecebe4 100%);color:#26342d}.student-shell .v2-header{background:rgba(19,31,26,.97);border-bottom:1px solid rgba(179,138,88,.2);box-shadow:0 8px 28px rgba(10,20,16,.18)}.student-shell .v2-brand,.student-shell .v2-nav-links a{font-family:"Noto Kufi Arabic","Noto Naskh Arabic",sans-serif}.student-shell .v2-nav{min-height:78px;height:auto}.student-header-actions{display:flex;align-items:center;flex:0 0 auto}.student-header-actions .logout{font-family:"Noto Kufi Arabic","Noto Naskh Arabic",sans-serif;font-weight:800}.student-main{max-width:1180px;padding:42px 0 70px}.student-main .welcome h1{color:#26342d}.student-main .welcome .eyebrow{color:#8a6b43}.student-top{background:#202824;color:#fff;padding:22px 0}.student-top .container{display:flex;align-items:center;justify-content:space-between;gap:18px}.student-brand{font-weight:800}.logout{border:1px solid rgba(255,255,255,.25);background:transparent;color:#fff;border-radius:9px;padding:9px 15px;cursor:pointer}.student-main{padding:42px 0}.welcome{margin-bottom:28px}.welcome .eyebrow{color:#2e8d81}.welcome h1{margin-top:7px;font-size:clamp(26px,4vw,40px);color:#26372f}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.card{background:#fff;border:1px solid #dce4e1;border-radius:15px;padding:24px;box-shadow:0 10px 28px rgba(27,42,35,.05)}.card h2{font-size:17px;color:#26372f;margin-bottom:9px}.card p{color:#68756f;font-size:13px;line-height:1.9}.course-card{grid-column:span 2}.course-title{font-size:20px!important}.progress{height:9px;background:#e7ecea;border-radius:20px;overflow:hidden;margin:16px 0 9px}.progress span{display:block;height:100%;width:0;background:#63b8aa;transition:width .25s ease}.course-actions{display:flex;gap:10px;margin-top:17px;flex-wrap:wrap}.course-actions a,.course-actions button{padding:10px 15px;border-radius:9px;border:1px solid #ccd8d3;background:#fff;font-weight:800;color:#29473d;cursor:pointer;text-decoration:none}.course-actions .primary{background:#29473d;color:#fff}.course-actions .disabled{opacity:.55;pointer-events:none}.course-status{display:inline-flex;padding:5px 10px;border-radius:999px;background:#edf2ef;color:#496357;font-size:12px;font-weight:800}.notice{grid-column:1/-1;background:#f8f5ed;border-right:4px solid #b38a58}.enroll-panel{grid-column:1/-1}.course-meta{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}.date-line{font-size:12px!important}.course-status.active{background:#e8f3ef;color:#245b4f}.course-status.completed{background:#eeeae1;color:#765d2f}.muted{color:#758079!important}@media(max-width:800px){.grid{grid-template-columns:1fr}.course-card{grid-column:span 1}}
+
+/* Avasin Standard — simplified enrollment journey */
+.enrollment-guide{display:grid;grid-template-columns:minmax(210px,.72fr) minmax(0,1.8fr);gap:26px;align-items:center;margin:0 0 24px;padding:26px 28px;border:1px solid #d9dfd7;border-radius:18px;background:linear-gradient(125deg,#fffefa,#f4f3eb);box-shadow:0 14px 38px rgba(30,44,36,.055)}
+.enrollment-guide-heading{padding-left:20px;border-left:1px solid #d9dfd7}
+.guide-kicker{display:inline-block;color:#947348;font:800 10px/1.8 "Noto Sans Arabic",sans-serif;letter-spacing:.06em}
+.enrollment-guide h2{margin:7px 0 6px;color:#26382f;font-size:clamp(19px,2.4vw,25px);line-height:1.55}
+.enrollment-guide-heading>p{margin:0;color:#6e7971;font-size:12px;line-height:1.9}
+.enrollment-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;list-style:none;padding:0;margin:0}
+.enrollment-steps li{display:flex;align-items:flex-start;gap:10px;min-width:0;padding:13px 12px;border:1px solid #e3e5dc;border-radius:12px;background:rgba(255,255,255,.78)}
+.step-number{flex:0 0 30px;height:30px;display:grid;place-items:center;border-radius:9px;background:#29473d;color:#ead9bd;font-weight:800;font-size:13px}
+.enrollment-steps strong{display:block;color:#2c3c33;font-size:12px;line-height:1.8}
+.enrollment-steps p{margin:4px 0 0;color:#6c7770;font-size:11px;line-height:1.85}
+.enroll-panel{position:relative;display:flex;align-items:center;gap:15px;background:linear-gradient(110deg,#f8f6ef,#fff)!important;border:1px solid #ded8c9!important;border-right:4px solid #b38a58!important}
+.enroll-panel h2{margin:0;min-width:max-content}
+.enroll-panel #enrollSummary{margin:0;line-height:1.9}
+.enroll-summary-mark{display:grid;place-items:center;min-width:46px;height:46px;border-radius:12px;background:#29473d;color:#e8d8b9;font-size:12px;font-weight:800}
+.student-main .grid>.card h2{line-height:1.7}
+.course-actions a,.course-actions button{transition:background .18s ease,border-color .18s ease,transform .18s ease}
+.course-actions a:hover,.course-actions button:hover{transform:translateY(-1px)}
+.course-actions .primary{background:#29473d}
+@media(max-width:900px){.enrollment-guide{grid-template-columns:1fr;gap:18px}.enrollment-guide-heading{padding:0 0 14px;border-left:0;border-bottom:1px solid #d9dfd7}.enrollment-steps{grid-template-columns:1fr}.enrollment-steps li{align-items:center}.enrollment-steps p{margin-top:2px}}
+@media(max-width:560px){.enrollment-guide{padding:20px 16px}.enroll-panel{align-items:flex-start;flex-wrap:wrap}.enroll-panel h2{min-width:0}.enroll-summary-mark{min-width:38px;height:38px}}
+
+
+/* Avasin Standard — primary student navigation */
+.student-shortcuts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px;margin:0 0 28px}
+.student-shortcut{display:flex;align-items:center;justify-content:center;min-height:64px;padding:16px 14px;border:1px solid #d7ded7;border-radius:13px;background:linear-gradient(135deg,#fffefa,#f1f2eb);color:#29473d;text-align:center;text-decoration:none;font-weight:850;font-size:15px;line-height:1.7;box-shadow:0 7px 20px rgba(27,42,35,.045);transition:transform .18s ease,box-shadow .18s ease,border-color .18s ease}
+.student-shortcut:hover,.student-shortcut:focus-visible{transform:translateY(-2px);border-color:#b38a58;box-shadow:0 12px 26px rgba(27,42,35,.09);outline:none}
+.student-shortcut:nth-child(2),.student-shortcut:nth-child(5){background:linear-gradient(135deg,#f8f6ef,#ecefe8)}
+@media(max-width:800px){.student-shortcuts{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.student-shortcut{min-height:58px;padding:13px 10px;font-size:14px}}
+@media(max-width:420px){.student-shortcuts{grid-template-columns:1fr}.student-shortcut{min-height:52px}}
+
+
+
+
+</style><meta name="robots" content="noindex,nofollow">
+</head>
+<body class="content-page student-shell">
+<header class="v2-header site-unified-header">
+  <div class="v2-shell v2-nav">
+    <a class="v2-brand" href="index.html" aria-label="ئەکادێمیای ئاڤاشین"><span class="v2-brand-mark"></span><span>ئەکادێمیای ئاڤاشین</span></a>
+    <nav class="v2-nav-links" aria-label="ناڤیگیشن">
+      <a href="learning.html">فێربون</a><a href="linguistics.html">زمان‌ناسی</a><a href="lessons/catalog.html">وانەکان</a><a href="library.html">کتێب‌خانە</a><a href="sabir-zhakaw.html">دەستەی ئەکادێمی</a>
+    </nav>
+    <div class="student-header-actions"><button id="logout" class="logout" type="button">چوونەدەرەوە</button></div>
+    <button class="v2-menu" id="menuBtn" type="button" aria-label="مینیۆ" aria-controls="mobileMenu" aria-expanded="false">☰</button>
+  </div>
+  <nav class="v2-mobile-menu" id="mobileMenu" aria-label="ناڤیگەیشنی مۆبایل">
+    <a href="learning.html">فێربون</a><a href="linguistics.html">زمان‌ناسی</a><a href="lessons/catalog.html">وانەکان</a><a href="library.html">کتێب‌خانە</a><a href="sabir-zhakaw.html">دەستەی ئەکادێمی</a>
+  </nav>
+</header>
+<main class="student-main container">
+
+
+<div class="welcome"><div class="eyebrow"><span></span> ئاڤاشین · بەشی خوێندکار</div><h1 id="welcome">پەنێڵی خوێندکار</h1></div>
+<section class="enrollment-guide" aria-labelledby="enrollment-guide-title">
+  <div class="enrollment-guide-heading">
+    <span class="guide-kicker">ڕێنمایی بەشداربون · ٠١—٠٣</span>
+    <h2 id="enrollment-guide-title">چۆن دەست بە خوێندن بکەیت؟</h2>
+    <p>بۆ دەستگەیشتن بە وانەکان، ئەم سێ هەنگاوە بە ڕیز جێبەجێ بکە.</p>
+  </div>
+  <ol class="enrollment-steps">
+    <li><span class="step-number">١</span><div><strong>هەژمارەکەت چالاک بکە</strong><p>ئەگەر داوات لێ کرا، ئیمەیڵ یا ژمارەی مۆبایلەکەت پشت‌ڕاست بکەوە.</p></div></li>
+    <li><span class="step-number">٢</span><div><strong>کۆرسێک هەڵ‌بژێرە</strong><p>لە خوارەوە کۆرسی دڵ‌خوازت بدۆزەوە و «خۆتۆمارکردن لە کۆرس» هەڵ‌بژێرە.</p></div></li>
+    <li><span class="step-number">٣</span><div><strong>بچۆ ناو ڕێڕەوی فێربون</strong><p>کاتێک تۆماربون چالاک بو، لە «ڕێڕەوی فێربون» وانەکان بە ڕیز بخوێنەوە.</p></div></li>
+  </ol>
+</section><div id="ownerPanel" style="display:none;margin:0 0 24px;padding:18px 20px;border:1px solid rgba(179,138,88,.28);border-right:4px solid #b38a58;border-radius:16px;background:#fbf8f1;box-shadow:0 10px 28px rgba(32,37,34,.05)"><div style="display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap"><div><strong style="color:#3b473f">👑 خاوەن ماڵپەڕ · 🛡️ بەڕێوبەر · ✍️ سەرنوسەر</strong><p style="margin:5px 0 0;color:#707971;font-size:13px">تۆ وەک خاوەن ماڵپەڕ، بەڕێوبەر و سەرنوسەری ماڵپەڕ ناسراویت و دەتوانیت سیستەمی فێربون بەڕێوەببەیت.</p></div><a href="admin.html" style="display:inline-flex;align-items:center;justify-content:center;padding:10px 15px;border-radius:10px;background:#29473d;color:#fff;text-decoration:none;font-weight:800">چوونە پەنێڵی بەڕێوبەرایەتی ←</a></div></div>
+<section class="grid">
+<article class="card"><h2>پڕۆفایل</h2><p id="email">...</p><form id="profileForm" style="margin-top:12px"><div style="margin-bottom:10px"><label style="display:block;font-size:12px;font-weight:800;margin-bottom:5px">ناوی تەواو</label><input id="profileName" required style="width:100%;box-sizing:border-box;padding:10px;border:1px solid #cfdad5;border-radius:9px"></div><div style="margin-bottom:10px"><label style="display:block;font-size:12px;font-weight:800;margin-bottom:5px">ژمارەی خوێندکار</label><input id="studentNumber" readonly style="width:100%;box-sizing:border-box;padding:10px;border:1px solid #cfdad5;border-radius:9px;background:#f4f7f5;color:#52645c" placeholder="لە سیستەمەوە دیاری دەکرێت"><small style="display:block;margin-top:5px;color:#7a8781;font-size:11px">ژمارەی خوێندکار زانیاری ناسنامەیە و لەلایەن سیستەمەوە پارێزراوە.</small></div><button type="submit" style="padding:9px 13px;border:1px solid #ccd8d3;border-radius:9px;background:#29473d;color:#fff;font-weight:800;cursor:pointer">پاشەکەوتکردنی پڕۆفایل</button><span id="profileMessage" style="display:block;margin-top:8px;font-size:12px;color:#68756f"></span></form></article>
+<article class="card"><h2>دۆخی هەژمار</h2><p id="status">پشکنین...</p></article>
+<article class="card"><h2>کۆرسەکانم</h2><p id="courseCount">0</p></article>
+<article class="card course-card">
+<h2 class="course-title">کۆرسی زانستی و ئەکادێمیکی ڕێنوسی زوانی کوردیک</h2>
+<p id="course1Status">پشکنین...</p><div class="progress"><span id="course1Bar"></span></div><p id="course1Text">٠٪ ـی ڕێڕەو تەواو کراوە</p><div class="course-actions"><a id="course1View" class="primary" href="course-1.html">بینینی کۆرس</a><a id="course1Learn" href="learning.html">ڕێڕەوی فێربون</a><button id="course1Enroll" hidden>خۆتۆمارکردن لە کۆرس</button></div>
+</article>
+<article class="card course-card">
+<h2 class="course-title">کۆرسی ئەکادێمیک و زانستی فۆنێتیک و فۆنۆلۆجی زوانی کوردیک</h2>
+<p id="course2Status">پشکنین...</p>
+<div class="progress"><span id="progressBar"></span></div>
+<p id="progressText">0% ـی ڕێڕەو تەواو کراوە</p>
+<div class="course-actions"><a id="course2View" class="primary" href="course-2.html">بینینی کۆرس</a><a id="course2Learn" href="learning.html">ڕێڕەوی فێربون</a><button id="course2Enroll" hidden>خۆتۆمارکردن لە کۆرس</button></div>
+</article>
+<article class="card course-card">
+<h2 class="course-title">کۆرسی ١ — ڕێنووسی سەرەتاییی کورمانجی</h2>
+<p id="kurmanji1Status">پشکنین...</p><div class="progress"><span id="kurmanji1Bar"></span></div><p id="kurmanji1Text">٠٪ ـی ڕێڕەو تەواو کراوە</p>
+<div class="course-actions"><a id="kurmanji1View" class="primary" href="kurmanji-course-1.html">بینینی کۆرس</a><a id="kurmanji1Learn" href="kurmanji-course-1.html">پلانی ٢٦ وانە</a><button id="kurmanji1Enroll" hidden>خۆتۆمارکردن لە کۆرس</button></div>
+</article>
+<article class="card course-card">
+<h2 class="course-title">کۆرسی ٢ — مۆرفۆلۆجی و ڕێزمانی کورمانجی</h2>
+<p id="kurmanji2Status">پشکنین...</p><div class="progress"><span id="kurmanji2Bar"></span></div><p id="kurmanji2Text">٠٪ ـی ڕێڕەو تەواو کراوە</p>
+<div class="course-actions"><a id="kurmanji2View" class="primary" href="kurmanji-course-2.html">بینینی کۆرس</a><a id="kurmanji2Learn" href="kurmanji-course-2.html">پلانی ١٢ وانە</a><button id="kurmanji2Enroll" hidden>خۆتۆمارکردن لە کۆرس</button></div>
+</article>
+<article class="card course-card" id="dengnasiCourseCard">
+<h2 class="course-title">کۆرسی ٣ — Dengnasîya Zimanê Kurdî</h2>
+<p id="dengnasiStatus">پشکنین...</p><div class="progress"><span id="dengnasiBar"></span></div><p id="dengnasiText">٠٪ ـی ڕێڕەو تەواو کراوە</p>
+<div class="course-actions"><a id="dengnasiView" class="primary" href="kurmanji-dengnasi-course.html">بینینی کۆرس</a><a id="dengnasiLearn" href="kurmanji-dengnasi-course.html">پلانی ٢٧ وانە</a><button id="dengnasiEnroll" hidden>خۆتۆمارکردن لە کۆرس</button></div>
+</article>
+<article class="card course-card" id="kelhuriOrthographyCard">
+<h2 class="course-title">کۆرسی ڕێنووسی باوی کەڵهوڕی</h2>
+<p>١٢ وانە · نووسینی عەرەبی/کوردی · بازنەی باشور. ئەم کۆرسە بە شێوەی پێشبینین و خوێندنەوەی سەربەخۆ بەردەستە.</p>
+<div class="course-actions"><a class="primary" href="kelhuri-orthography.html">بینینی کۆرس</a><a href="kelhuri-orthography-appendices.html">پاشکۆ و تۆماری سەرچاوەکان</a></div>
+</article>
+<article class="card course-card" id="kelhuriGrammarCourseCard">
+<h2 class="course-title">کۆرسی ڕێزمان و مۆرفۆلۆژیی کەڵهوڕی</h2>
+<p>٢٠ وانە · دەقی ڕوونکردنەوە بە کوردیی ناوەندی (سۆرانی) · نموونە چاپکراوەکانی کەڵهوڕی بە شێوەی سەرچاوە پارێزراون.</p>
+<div id="kelhuriGrammarStatus" aria-live="polite"><span class="course-status">پشکنین...</span></div>
+<div class="progress" role="progressbar" aria-label="پێشکەوتنی کۆرسی کەڵهوڕی" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="kelhuriGrammarBar"></span></div>
+<p id="kelhuriGrammarText">٠٪ · ٠ لە ٢٠ وانە</p>
+<div class="course-actions">
+<button id="kelhuriGrammarEnroll" type="button" hidden>خۆتۆمارکردن لە کۆرس</button>
+<a class="primary" id="kelhuriGrammarLearn" href="courses/kelhuri-grammar/index.html">دەستپێکردنی ٢٠ وانە</a>
+<a href="kelhuri-grammar-research.html">تۆماری بەڵگە و پاشکۆکان</a>
+</div>
+</article>
+<article class="card notice" id="verifyNotice" hidden><h2>چالاک‌کردنی هەژمار پێویستە</h2><p>بۆ تۆماربون لە کۆرسەکان، سەرەتا هەژمارەکەت بە ڕێگەی پشت‌ڕاستکردنەوەی نێردراو چالاک بکە.</p><button id="resendVerify" style="padding:9px 13px;border:1px solid #ccd8d3;border-radius:9px;background:#fff;color:#29473d;font-weight:800;cursor:pointer">ناردنەوەی ئیمەیڵی پشت‌ڕاست‌کردنەوە</button><span id="verifyMessage" class="muted"></span></article><article class="card enroll-panel" id="enrollInfo"><div class="enroll-summary-mark">ڕەوش</div><h2>پوختەی بەشداربون</h2><p id="enrollSummary" class="muted">پشکنین...</p></article>
+</section></main>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<script src="supabase-config.js?v=20261007-auth"></script>
+<script>
+const avasinMenuButton=document.getElementById('menuBtn');
+const avasinMobileMenu=document.getElementById('mobileMenu');
+avasinMenuButton?.addEventListener('click',()=>{
+  const isOpen=avasinMobileMenu?.classList.toggle('open')||false;
+  avasinMenuButton.setAttribute('aria-expanded',String(isOpen));
+});
+avasinMobileMenu?.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
+  avasinMobileMenu.classList.remove('open');
+  avasinMenuButton?.setAttribute('aria-expanded','false');
+}));
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&avasinMobileMenu?.classList.contains('open')){
+    avasinMobileMenu.classList.remove('open');
+    avasinMenuButton?.setAttribute('aria-expanded','false');
+    avasinMenuButton?.focus();
+  }
+});
+if(!window.ZANSTI_SUPABASE?.ready){document.getElementById('status').textContent='backend هێشتا چالاک نەکراوە.';}
+else{
+ const sb=supabase.createClient(ZANSTI_SUPABASE.url,ZANSTI_SUPABASE.publishableKey);
+ const siteBase=new URL('./',location.href);
+ const authCallback=new URL('auth.html?mode=verified',siteBase).href;
+ const COURSES={
+  c1:{id:'orthography-kurdik',total:26,status:'course1Status',bar:'course1Bar',text:'course1Text',enroll:'course1Enroll',learn:'course1Learn'},
+  c2:{id:'phonetics-phonology-kurdik',total:32,status:'course2Status',bar:'progressBar',text:'progressText',enroll:'course2Enroll',learn:'course2Learn'},
+  kurmanji1:{id:'kurmanji-course-1',total:26,status:'kurmanji1Status',bar:'kurmanji1Bar',text:'kurmanji1Text',enroll:'kurmanji1Enroll',learn:'kurmanji1Learn',learnHref:'kurmanji-course-1.html',lessonKeyPrefix:'kurmanji-course-1-lesson-'},
+  kurmanji2:{id:'kurmanji-course-2',total:12,status:'kurmanji2Status',bar:'kurmanji2Bar',text:'kurmanji2Text',enroll:'kurmanji2Enroll',learn:'kurmanji2Learn',learnHref:'kurmanji-course-2.html',lessonKeyPrefix:'kurmanji-course-2-lesson-'},
+  dengnasi27:{id:'kurmanji-dengnasi-27',total:27,status:'dengnasiStatus',bar:'dengnasiBar',text:'dengnasiText',enroll:'dengnasiEnroll',learn:'dengnasiLearn',learnHref:'kurmanji-dengnasi-course.html',lessonKeyPrefix:'kurmanji-dengnasi-lesson-'},
+  kelhuriGrammar20:{id:'kelhuri-grammar-20',total:20,status:'kelhuriGrammarStatus',bar:'kelhuriGrammarBar',text:'kelhuriGrammarText',enroll:'kelhuriGrammarEnroll',learn:'kelhuriGrammarLearn',learnHref:'courses/kelhuri-grammar/index.html',lessonKeyPrefix:'lesson-'}
+ };
+ const $=id=>document.getElementById(id);
+ async function load(){
+  const {data:{session}}=await sb.auth.getSession();
+  if(!session){location.replace('auth.html?next=student-dashboard.html');return;}
+  const user=session.user; currentUser=user; const verified=!!(user.email_confirmed_at||user.phone_confirmed_at);
+  const ownerPanel=$('ownerPanel');
+  const params=new URLSearchParams(location.search); const verifyRequired=params.get('verify')==='required'; const enrollRequired=params.get('enroll')==='required';
+  if(verifyRequired){$('verifyNotice').hidden=false; $('verifyNotice').querySelector('h2').textContent='پشت‌ڕاست‌کردنەوەی ئیمەیڵ پێویستە';}
+  if(enrollRequired){$('enrollSummary').textContent='بۆ دەستپێکردنی وانە، کۆرسێک لە خوارەوە هەڵ‌بژێرە و خۆت تۆمار بکە.';}
+  $('email').textContent=user.email||'—';
+  const {data:profile}=await sb.from('profiles').select('full_name,student_number').eq('id',user.id).maybeSingle();
+  $('profileName').value=profile?.full_name||user.user_metadata?.full_name||'';
+  $('studentNumber').value=profile?.student_number||'';
+  $('welcome').textContent='بەخێر بەیت، '+(profile?.full_name||user.user_metadata?.full_name||'خوێندکار');
+  let isOwner=false;
+  try{const {data:ownerResult}=await sb.rpc('is_site_owner'); isOwner=ownerResult===true; if(isOwner) ownerPanel.style.display='block';}catch(e){}
+  $('status').textContent=verified?'هەژمارەکە چالاکە':'چاوەڕوانی پشت‌ڕاست‌کردنەوەی ئیمەیڵە';
+  $('verifyNotice').hidden=verified;
+  async function loadCourse(course, knownEnrollment=null, owner=false){
+    const cfg=course, elEnroll=$(cfg.enroll), elLearn=$(cfg.learn);
+    let enrollment=knownEnrollment;
+    let enrollmentReadFailed=false;
+    /* Keep the enrollment action available even if direct SELECT is denied;
+       the protected enrollment RPC is the authoritative write path. */
+    elEnroll.hidden=!verified;
+    if(!enrollment&&!owner){
+      const {data,error}=await sb.from('enrollments').select('status,enrolled_at').eq('user_id',user.id).eq('course_id',cfg.id).maybeSingle();
+      if(error){
+        enrollmentReadFailed=cfg.id==='kelhuri-grammar-20';
+        $(cfg.status).textContent='دۆخی تۆماربون نەخوێندرایەوە؛ دەتوانیت لێرە خۆتۆمار بکەیت.';
+        console.error('enrollment read failed',{course:cfg.id,code:error.code,message:error.message});
+      }else{
+        enrollment=data;
+      }
+    }
+    const active=owner||enrollment?.status==='active'||enrollment?.status==='completed';
+    const statusLabel=owner?'دەسەڵاتی خاوەنماڵپەڕ':enrollment?.status==='completed'?'تەواوکراو':active?'تۆمارکراو':'خۆتۆمار نەکراوە';
+    if(!enrollmentReadFailed){
+    $(cfg.status).innerHTML='<span class="course-status '+(enrollment?.status||'')+'">'+statusLabel+'</span>'+(enrollment?.enrolled_at?'<p class="date-line">بە ڕێکەوتی تۆماربون: '+new Date(enrollment.enrolled_at).toLocaleDateString('ku')+'</p>':'');
+    }
+    elEnroll.hidden=owner||active||!verified;
+    elLearn.classList.toggle('disabled',!active);
+    if(active){
+      elLearn.setAttribute('href',cfg.learnHref||(cfg.id==='orthography-kurdik'?'learning.html?course=1':'learning.html?course=2'));
+    }else{
+      elLearn.removeAttribute('href');
+    }
+    elLearn.setAttribute('aria-disabled',String(!active));
+    elEnroll.onclick=async()=>{
+      if(elEnroll.disabled)return;
+      elEnroll.disabled=true;
+      $(cfg.status).textContent='لە سیستەمدا تۆمار دەکرێت...';
+      try{
+        const {data:created,error}=await sb.rpc('enroll_in_course',{p_course_id:cfg.id});
+        if(error){
+          const msg=String(error.message||'');
+          if(msg==='EMAIL_NOT_VERIFIED') $(cfg.status).textContent='سەرەتا ئیمەیڵەکەت پشت‌ڕاست بکە.';
+          else if(msg==='AUTH_REQUIRED') $(cfg.status).textContent='هەژمارەکەت دووبارە چوونەژورەوەی پێویستە.';
+          else if(msg==='COURSE_NOT_FOUND') $(cfg.status).textContent='ئەم کۆرسە لە سیستەمدا نەدۆزرایەوە.';
+          else $(cfg.status).textContent='خۆتۆمارکردن سەرکەوتوو نەبو. تکایە دووبارە هەوڵ بدە.';
+          console.error('enroll_in_course failed', {course:cfg.id, code:error.code, message:error.message});
+          return;
+        }
+        if(!created?.status){
+          $(cfg.status).textContent='تۆمارکردن پشت‌ڕاست نەکرایەوە؛ تکایە دووبارە هەوڵ بدە.';
+          console.error('enroll_in_course returned no enrollment row', created);
+          return;
+        }
+        await loadCourse(cfg,created);
+        const {data:updatedEnrollments,error:countError}=await sb.from('enrollments').select('course_id,status').eq('user_id',user.id);
+        const visibleActive=(updatedEnrollments||[]).filter(e=>e.status==='active'||e.status==='completed');
+        const alreadyCounted=visibleActive.some(e=>e.course_id===cfg.id);
+        const activeCount=visibleActive.length+(alreadyCounted?0:1);
+        $('courseCount').textContent=String(activeCount);
+        $('enrollSummary').textContent=activeCount===1?'١ کۆرس بە ناوی تۆ تۆمار کراوە.':activeCount+' کۆرس بە ناوی تۆ تۆمار کراون.';
+        if(countError) $('enrollSummary').textContent+='';
+      }finally{
+        elEnroll.disabled=false;
+      }
+    };
+    if(!active){$(cfg.bar).style.width='0%';const progressTrack=$(cfg.bar).closest('[role="progressbar"]');if(progressTrack)progressTrack.setAttribute('aria-valuenow','0');$(cfg.text).textContent='٠٪ ـی ڕێڕەو تەواو کراوە';return true;}
+    const {data:rows,error:progressError}=await sb.from('lesson_progress').select('lesson_key').eq('user_id',user.id).eq('course_id',cfg.id);
+    if(progressError){
+      $(cfg.text).textContent='نەتوانرا پێشکەوتنی وانەکان بخوێندرێتەوە.';
+      return false;
+    }
+    const keys=new Set((rows||[]).map(r=>r.lesson_key));
+    let count=0;
+    if(cfg.id==='orthography-kurdik'){
+      const groups=[
+        ['017.html'],['018.html'],['019.html'],['020.html'],['021.html'],['022.html'],['023.html'],['024.html'],
+        ['025.html'],['026.html'],['027.html'],['028.html'],['029.html'],['030.html'],['031.html'],['032.html'],['033.html'],['034.html'],
+        ['035.html'],['036.html'],['037.html'],['038.html','039.html','040.html','041.html','042.html','043.html','044.html'],
+        ['046.html','047.html','048.html','049.html','050.html','051.html'],['045.html'],
+        ['052.html','053.html','054.html','055.html','056.html','057.html'],['058.html']
+      ];
+      count=groups.filter(g=>g.every(k=>keys.has(k))).length;
+    }else{
+      /* Kurmanji progress uses the protected lesson-content keys, not legacy phonetics filenames. */
+      const keyPrefix=cfg.lessonKeyPrefix;
+      const validKeys=Array.from({length:cfg.total},(_,i)=>keyPrefix ? keyPrefix+String(i+1).padStart(2,'0')+'.html' : 'course-2-'+String(i+1).padStart(2,'0')+'.html');
+      count=validKeys.filter(k=>keys.has(k)).length;
+    }
+    const pct=Math.round(count/cfg.total*100);
+    $(cfg.bar).style.width=pct+'%';const progressTrack=$(cfg.bar).closest('[role="progressbar"]');if(progressTrack)progressTrack.setAttribute('aria-valuenow',String(pct));$(cfg.text).textContent=pct+'% ـی ڕێڕەو تەواو کراوە · '+count+' لە '+cfg.total+' وانە';
+    return true;
+  }
+  await loadCourse(COURSES.c1,null,isOwner);
+  await loadCourse(COURSES.c2,null,isOwner);
+  await loadCourse(COURSES.kurmanji1,null,isOwner);
+  await loadCourse(COURSES.kurmanji2,null,isOwner);
+  await loadCourse(COURSES.dengnasi27,null,isOwner);
+  await loadCourse(COURSES.kelhuriGrammar20,null,isOwner);
+  const requestedCourse=new URLSearchParams(location.search).get('course');
+  const requestedCard=requestedCourse==='kurmanji-course-1'?'kurmanji1Enroll':requestedCourse==='kurmanji-course-2'?'kurmanji2Enroll':requestedCourse==='kurmanji-dengnasi-27'?'dengnasiEnroll':requestedCourse==='kelhuri-grammar-20'?'kelhuriGrammarEnroll':null;
+  if(requestedCard){
+    const card=$(requestedCard)?.closest('.course-card');
+    if(card){
+      card.style.outline='3px solid #b99a69';
+      card.style.outlineOffset='3px';
+      card.scrollIntoView({behavior:'smooth',block:'center'});
+    }
+  }
+  const {data:enrollments}=await sb.from('enrollments').select('course_id,status,enrolled_at').eq('user_id',user.id);
+  const activeEnrollments=(enrollments||[]).filter(e=>e.status==='active'||e.status==='completed');
+  $('courseCount').textContent=isOwner?String(Object.keys(COURSES).length):String(activeEnrollments.length);
+  $('enrollSummary').textContent=isOwner?'دەسەڵاتی خاوەنماڵپەڕ چالاکە؛ دەستگەیشتن بە هەموو کۆرسەکان بەردەستە.':activeEnrollments.length===0?'هێشتا هیچ کۆرسێکت تۆمار نەکردووە.':activeEnrollments.length===1?'١ کۆرس بە ناوی تۆ تۆمار کراوە.':activeEnrollments.length+' کۆرس بە ناوی تۆ تۆمار کراون.';
+ }
+ $('logout').onclick=async()=>{await sb.auth.signOut();location.href='auth.html';};
+ $('resendVerify').onclick=async()=>{
+  const m=$('verifyMessage');
+  m.textContent=' ناردن...';
+  const {error}=await sb.auth.resend({
+    type:'signup',
+    email:currentUser.email,
+    options:{emailRedirectTo:authCallback}
+  });
+  m.textContent=error?(error.message||' ناردنەوە سەرکەوتوو نەبو.'):' ئیمەیڵی پشت‌ڕاست‌کردنەوە نێردرا.';
+};
+ $('profileForm').onsubmit=async e=>{
+  e.preventDefault();
+  const m=$('profileMessage');
+  m.textContent='پاشەکەوت‌کردن...';
+  const full_name=$('profileName').value.trim();
+  if(!full_name){m.textContent='تکایە ناوی تەواو بنووسە.';return;}
+  try{
+    const {data:updatedProfile,error}=await sb.from('profiles')
+      .update({full_name,updated_at:new Date().toISOString()})
+      .eq('id',userId()).select('id').maybeSingle();
+    if(error){
+      console.error('[Avasin] profile save failed', {code:error.code,message:error.message,details:error.details,hint:error.hint});
+      m.textContent='پاشەکەوتکردن سەرکەوتوو نەبو ('+(error.code||'DB')+'): '+(error.message||'هەڵەی نادیار');
+      return;
+    }
+    if(!updatedProfile){
+      console.error('[Avasin] profile save updated zero rows', {userId:userId()});
+      m.textContent='پڕۆفایلی ئەم هەژمارە لە بنکەدراوەدا نەدۆزرایەوە، یان ڕێگەپێدانی نوێکردنەوە نییە.';
+      return;
+    }
+    const {error:authError}=await sb.auth.updateUser({data:{full_name}});
+    if(authError){
+      console.error('[Avasin] profile saved but auth metadata update failed',authError);
+      m.textContent='ناوەکە لە پڕۆفایل پاشەکەوت کرا، بەڵام نوێکردنەوەی زانیاری هەژمار سەرکەوتوو نەبو: '+(authError.message||authError.code||'هەڵەی نادیار');
+      return;
+    }
+    m.textContent='پڕۆفایل بە سەرکەوتوویی نوێکرایەوە.';
+  }catch(error){
+    console.error('[Avasin] unexpected profile save failure',error);
+    m.textContent='هەڵەی چاوەڕوان‌نەکراو: '+(error?.message||String(error));
+  }
+ };
+ function userId(){return currentUser.id;} 
+ let currentUser=null;
+ load();
+}
+</script><footer class="v2-footer" role="contentinfo"><div class="v2-shell v2-footer-grid">
+<div class="v2-footer-identity"><a class="v2-brand academy-brand" href="index.html" aria-label="ئەکادێمیای ئاڤاشین"><span class="academy-mark" aria-hidden="true">A</span><span class="academy-copy"><span class="academy-name">ئەکادێمیای ئاڤاشین</span><span class="academy-sub">ACADEMIC LANGUAGE PLATFORM</span></span></a><p>زانستی کورد · چوارچێوەیەکی فێرکاری و ئەکادیمی بۆ زوانی کوردیک و زمان‌ناسی.</p></div>
+<div><h4>ناڤیگەیشنی گرنگ</h4><a href="index.html">پەڕەی سەرەکی</a><a href="learning.html">ڕێڕەوی فێربون</a><a href="lessons/catalog.html">کاتەلۆگی وانەکان</a></div>
+<div><h4>بەشی خوێندکار</h4><a href="auth.html">چوونەژورەوە و هەژمار</a><a href="student-dashboard.html">پەنێڵی خوێندکار</a></div>
+<div><h4>زانیاری و سیاسەتەکان</h4><a href="privacy.html">سیاسەتی پاراستنی نهێنی</a><a href="terms.html">مەرج و یاساکانی بەکارهێنان</a><a href="accessibility.html">دەستگەیشتنی دیجیتاڵ</a></div>
+</div><div class="v2-footer-bottom"><div>© ٢٠٢٦ ئەکادێمیای ئاڤاشین</div><div class="v2-footer-meta"><a href="privacy.html">پاراستنی نهێنی</a><a href="terms.html">مەرج و یاساکان</a><a href="accessibility.html">دەستگەیشتنی دیجیتاڵ</a></div></div></footer><script src="script.js?v=20261017-translation-fix2"></script></body></html>
