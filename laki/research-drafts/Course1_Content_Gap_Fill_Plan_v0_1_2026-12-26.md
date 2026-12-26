@@ -125,3 +125,12 @@ To prevent source forms, editorial spellings and linguistic interpretations from
 If any of tests 1–4 fails, the example may appear only in an explicitly labelled research note, not as a settled learner model. If tests 5–6 fail, the claim or exercise must be narrowed; missing audio alone does not prevent text-only editing.
 
 **Scope:** this is an editorial control for future and existing examples in both courses. It does not create new Laki forms, approve a syllabus, or change any lesson's release status. Existing lessons remain subject to their own source audits and review gates.
+
+## 9. نەخشەی یەکگرتووی بۆشایی و ئامادەیی — 2026-12-26
+
+نەخشەی یەکگرتووی نوێ بۆ جیاکردنەوەی بەڵگەی مێژوویی، inventoryی پەڕگە ئێستا، Topicە پێشنیارکراوەکان، و گەیتەکانی دەرچوون لە HOLD زیاد کرا:
+
+`laki/research-drafts/Course1_Integrated_Gap_Fill_and_Readiness_Map_v0_1_2026-12-26.md`
+
+ئەم نەخشەیە ناونیشان یان ژمارەی وانەکانی ٢–٢٥ دروست ناکات؛ Lesson1ی مێژوویی لە فایلە ئێستای Lesson01 جیا دەهێڵێتەوە؛ هەموو ٢١ پەڕگەی پشکنینکراو بە سۆرانی وەک scaffold تۆمار دەکات؛ و نووسینی Laki learner prose بە گەیتێکی سەربەخۆ دادەنێت. ئەم پاشکۆیە پلانی کاری سەرەکی ڕوونتر دەکاتەوە، بەڵام سیلابس پەسەند ناکات و دۆخی HOLD ناگۆڕێت.
+
