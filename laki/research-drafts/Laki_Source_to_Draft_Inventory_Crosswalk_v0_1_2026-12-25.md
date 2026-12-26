@@ -360,3 +360,14 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 - ڕێسای فێرکاری زیاد کرا: تەنیا ئەو تایبەتمەندییانە بەراورد بکرێن کە لە هەردوو سەرچاوەدا بە پێناسە و ڕێگای پشکنینی هاوشێوە تۆمار کراون؛ ترانسکریپشن و کۆنتێکست پێش دەرئەنجام پشکنین بکرێن.
 - فایل: `Course1_Intro_Language_Variety_and_Research_Method_Learner_Draft_2026-12-22.md`; commit: `caecd6943bf1b8e22a50f3dfb81e0d7f91ab0af2`; read-back blob: `3aa1a259093eef5716dc33841837e42f6bb2b0e4`.
 - Read-back پشتڕاستی کردەوە کە ناونیشانی نوێ و ئاگاداریی سنووری بەڵگە لە دەقی learner draftدا هەن. هێشتا ڕەشنووسی سۆرانییە؛ نە پەسەندی مامۆستا/قسەکەری ئامانج، نە گۆڕینی ژمارەدانان، نە بڵاوکردنەوە.
+
+
+## 2026-12-26 — Course1 Lessons02–04 source-readiness review
+
+- Added `Course1_Lessons02_04_Source_Readiness_and_Release_Gates_2026-12-26.md`.
+- Lesson02 (Harsin vowel system): retains the nine-core-phoneme distinction and two marginal loan-vowel qualities; printed Table 5 review remains open, especially the vertical placement of /i/.
+- Lesson03 (Harsin consonant system): preserves the 24-entry source list while marking /ŋ/, /ɫ/ and /ř/ uncertain; semivowels and marginal phonemes remain distinct. Printed Table 4 and example/audio checks remain open.
+- Lesson04 (Harsin syllable structure): preserves the source's syllable-pattern distinctions and the correction `gwi.rān.xwan`; printed Table 6, example locators and audio alignment remain open.
+- The review explicitly prohibits converting Harsin observations into Laki-wide claims or turning source IPA/transcription directly into Avasin grapheme decisions.
+- Review file commit: `32989a06b3274d3a5849cc04863aaf91c19c6df1`.
+- No lesson numbering, catalogue, `main`, production data or live website changed. Course1 remains HOLD.
