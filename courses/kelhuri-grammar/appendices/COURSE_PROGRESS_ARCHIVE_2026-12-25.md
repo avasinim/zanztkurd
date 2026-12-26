@@ -253,3 +253,10 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - پشکنینی read-onlyی `public.courses` نیشانی دا کە کۆرسی کەڵهوڕی لە productionدا نییە؛ سێ کۆرسی بەراوردکراوی کورمانجی/دەنگناسی هەن.
 - RLS لەسەر `courses`, `enrollments`, `lesson_progress` لە production چالاکە. ژمارەی enrollment و progress بۆ `kelhuri-grammar-20` صفرە، چونکە rowی کورس هێشتا نییە.
 - ئەم پشکنینە SQLی خوێندنەوە بوو؛ هیچ نووسین/گۆڕانکارییەک نەکرا.
+
+
+### چارەسەری مۆڵەتی helperی پشکنینی پێشەکی — 2026-12-26
+- لە test projectدا دۆزرایەوە کە `can_read_lesson_content` بە `SECURITY INVOKER` بانگی `has_completed_lesson_prefix` دەکات، بەڵام authenticated مۆڵەتی EXECUTEی نەبوو؛ ئەمە دەتوانی پشکنینی وانەکان بۆ قوتابی بشکێنێت.
+- migrationی جیاواز `grant_lesson_prefix_helper_to_authenticated` لە test project جێبەجێ کرا: EXECUTE بۆ authenticated دانرا و بۆ anon و PUBLIC ڕەتکرایەوە.
+- پشتڕاستکردنەوەی دوای migration: authenticated=true، anon=false، PUBLIC=false.
+- ئەم چاکسازییە تەنها لە test projectە؛ هیچ گۆڕانکارییەک لە production نەکرا. تاقیکردنەوەی end-to-end بە هەژماری قوتابی هێشتا ماوە.
