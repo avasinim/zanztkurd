@@ -10,7 +10,7 @@
 | 37 | `fe1ebe645ee7d55197ea7b1730468131cb9ecd7f` | 168 | 0 | 1 | no triple-yeh, U+FFFD or bidi controls |
 | 38 | `5c3623e22ac91081a76ccc73ae3223511b69512f` | 135 | 10 | 1 | no triple-yeh, U+FFFD or bidi controls |
 | 39 | `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280` | 194 | 9 | 1 | no triple-yeh, U+FFFD or bidi controls |
-| 40 | `76cc4c4c08905c2ebc13564adc34834b2af9322a` | 229 | 6 | 1 | no triple-yeh, U+FFFD or bidi controls |
+| 40 | `2bd9712a7d9c640b74fcf62746e8ac0baa78dfb6` | 261 | 6 | 1 | no triple-yeh, U+FFFD or bidi controls |
 
 All four drafts contain learning objectives, exercises, a short test, answers, analytical questions and sources. The single Avasin footer is present in each. Static QA is not a linguistic or publication sign-off.
 
@@ -64,9 +64,9 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 
 ## Lesson 40 — current-version content comparison refresh (2026-12-26)
 
-The current learner draft SHA `76cc4c4c08905c2ebc13564adc34834b2af9322a` was re-read against the existing source audit record for Belelli (2021), §3.1.3.2, pp.77–80, lines 4101–4279. Fifteen complete learner example blocks (43)–(57) were checked directly for source form, morphological segmentation, word-by-word gloss and source translation. All 15 match the existing source-audit comparison record; no new discrepancy was found. Token-specific clitic glosses remain distinct: `=a` is `DRCT` in (43), (46), (48), but `COP.PRS.3SG` in (47), (51); `=ö` is `CONJ` in (44), (52).
+The current learner draft SHA `2bd9712a7d9c640b74fcf62746e8ac0baa78dfb6` was re-read against the refreshed source audit record for Belelli (2021), §3.1.3.2, pp.77–80. Fifteen complete learner example blocks (43)–(57) are present; the token-specific source forms, morphological segmentation, word-by-word glosses and translations remain consistent with the earlier source comparison. No new Laki form or paradigm was introduced. Token-specific clitic glosses remain distinct: `=a` is `DRCT` in (43), (46), (48), but `COP.PRS.3SG` in (47), (51); `=ö` is `CONJ` in (44), (52).
 
-Example (58) is not presented as a complete learner example block: only `maxār-al-ī-tir` and the source's tentative `INDF1?` analysis are mentioned in an evidence note. This remains uncertain and is not promoted to a settled paradigm example. The refresh resolves the earlier stale-lineage/content-comparison warning for the current learner version. It does not replace printed-page image review, WAV alignment/listening, Harsin-speaker validation or Sorani pedagogical proofreading. Lesson 40 remains HOLD; no publication or activation is authorized.
+Example (58) is not presented as a complete learner example block: only `maxār-al-ī-tir` and the source's tentative `INDF1?` analysis are mentioned in an evidence note. This remains uncertain and is not promoted to a settled paradigm example. The refreshed source audit records the current learner SHA and preserves the uncertain status of example (58) (`INDF1?`). This content/lineage check does not claim a new printed-page image review or WAV alignment/listening. Targeted evidence checks remain appropriate for specific disputed claims; they are not a blanket prerequisite for completing the Sorani learner text. Sorani pedagogical proofreading and RTL/mobile/print QA remain separate work. This update does not authorize publication or activation.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
 
@@ -75,5 +75,13 @@ Example (58) is not presented as a complete learner example block: only `maxār-
 - SHAی learner draftی وانەی ٣٧: `fe1ebe645ee7d55197ea7b1730468131cb9ecd7f`؛ پەڕگەی سەرچاوەی وانەکە نوێ کراوەتەوە و SHAی نوێی وانەی ئێستا لە بەشی ١٥دا تۆمار کرا.
 - پێکهاتە و نموونە سەرەکییەکانی `=ōr`، `=(e)r`، `=ā` و `=ow` بە سنووری بەڵگەیان پارێزراون؛ Fattah (307/309) لە کۆرپەسی هارسین جیا دەمێننەوە.
 - دەقی وانە بە سۆرانییە؛ WAV و پەسەندی قسەکەر بەربەستی گشتی نین. هیچ بڕیارێکی ژمارەدانان یان بڵاوکردنەوە لەم پشکنینەدا نەدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Lesson 40 — current-version lineage and Sorani readiness (2026-12-26)
+
+The current learner SHA `2bd9712a7d9c640b74fcf62746e8ac0baa78dfb6` is now recorded in the source audit addendum. The lesson contains 15 complete example blocks (43)–(57); example (58) remains an evidence note with tentative `INDF1?`, not a settled paradigm. The distinctions among `-e/-ī/-īk`, definite `-á`, and homographic clitic `=a` are retained by source segmentation and gloss, not spelling similarity.
+
+The current draft was checked for one Avasin footer, zero triple-yeh, zero replacement characters and zero bidi controls. No print-image review or WAV listening is claimed in this refresh. Audio/speaker approval is not a general completion gate for Sorani prose. Final pedagogical proofreading, RTL/mobile/print QA, curriculum numbering and publication approval remain distinct.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
