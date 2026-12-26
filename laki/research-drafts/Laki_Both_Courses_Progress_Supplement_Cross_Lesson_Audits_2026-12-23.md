@@ -436,3 +436,10 @@ SHAی نوێی ڕاپۆرت: `914bcba3b1d6290c392445f6b2988303d9e7dbc0`
 Updated `laki/learner-drafts/Course1_Proposed_Topic20_Compounds_and_Nominal_Structure_Evidence_Learner_Draft_2026-12-23.md` with a four-question applied activity and answer key using only the two already documented Harsin-Harsini examples `māŋašöw` and `pīražin` from Belelli (2021), §4.3.2, pp.222–225. The activity tests preservation of source forms, separation of source form from morphological segmentation, the distinction between internal linker `-a-` and clitic notation `=a`, and the limit of generalization to Harsini Harsin. A four-point rubric is included. No new Laki form, morpheme, translation, dialect claim, or Avasin spelling rule was introduced. The lesson remains proposed and HOLD pending teacher/speaker review, Sorani proofreading, and syllabus decision.
 
 Learner draft blob SHA after write: `dc718d8eb94f5539cbe24736ce35083b69383af8`; commit: `55ac838d2b7c9aff49ac65ab3b294f3b45014083`.
+
+
+## Course 1 Proposed Topic24 — source-grounded corpus/audio-scope exercise — 2026-12-26
+
+Updated `laki/learner-drafts/Course1_Proposed_Topic24_Evidence_Based_Reading_and_Writing_Laki_Examples_Learner_Draft_2026-12-23.md` with an applied exercise using existing evidence-ledger records (20) and (21) from Belelli (2021), §2.5.3, p.68. It preserves the exact source forms, source segmentations, corpus locators `[1:120]` and `[6:168]`, and the documented limitation that the available sound transcriptions cover only the clitic portions, not the complete utterances. Four questions, answer key, and a four-point rubric were added. No new Laki forms, glosses, translations, or audio validation claims were introduced. WAV listening/alignment, speaker/teacher review, Sorani proofreading, and syllabus approval remain outstanding; Topic24 remains proposed and HOLD.
+
+Learner draft blob SHA after write: `55e9c57a966a5a80b05852e445dc1b52bce2072d`; commit: `973fdda6a6b7f0da4ae27895b38a4baace65b93b`.
