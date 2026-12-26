@@ -246,3 +246,10 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - لە productionدا `public.complete_lesson` و `public.can_read_lesson_content` هێشتا `SECURITY DEFINER`ن؛ `anon EXECUTE=false` و `authenticated EXECUTE=true` بۆ هەردووکیان پشتڕاست کرایەوە.
 - پێکهاتەی bodyی فەنکشنە هاوبەشەکان لە production کۆرسی کەڵهوڕی لە لیستی کورسە پشتیوانیکراوەکاندا نییە؛ زیادکردنی کەڵهوڕی و hardeningی فەنکشنەکان کاریگەریی هاوبەشی هەیە و پێویستی بە migrationی تایبەتی، پشکنینی regression و پەسەندی جێبەجێکردنی production هەیە.
 - ئەم پشکنینە تەنها SELECT و خوێندنەوەی migration history بوو؛ هیچ DDL، DML، migration، merge یان deploymentێک لە production ئەنجام نەدرا.
+
+
+### پشکنینی فەنکشنی خۆتۆمارکردنەوە و دۆخی کورس لە production — 2026-12-26
+- `public.enroll_in_course(text)` لە production هەیە؛ هەژماری authenticated و پشتڕاستکراو پێویست دەکات، ناسنامەی کۆرس لە `public.courses` دەدۆزێتەوە و enrollmentی active دروست/نوێ دەکات. بۆیە پێویستی بە زیادکردنی فەنکشنی نوێ نییە؛ تەنها rowی کۆرسی کەڵهوڕی و پشتیوانی RPCی وانەکان ماوە.
+- پشکنینی read-onlyی `public.courses` نیشانی دا کە کۆرسی کەڵهوڕی لە productionدا نییە؛ سێ کۆرسی بەراوردکراوی کورمانجی/دەنگناسی هەن.
+- RLS لەسەر `courses`, `enrollments`, `lesson_progress` لە production چالاکە. ژمارەی enrollment و progress بۆ `kelhuri-grammar-20` صفرە، چونکە rowی کورس هێشتا نییە.
+- ئەم پشکنینە SQLی خوێندنەوە بوو؛ هیچ نووسین/گۆڕانکارییەک نەکرا.
