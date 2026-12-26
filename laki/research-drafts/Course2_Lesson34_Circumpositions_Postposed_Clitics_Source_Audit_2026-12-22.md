@@ -103,3 +103,15 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - سنووری گرنگ: ئەم هەنگاوە QAی ساختاری و lineage ـە؛ وێنەی printed p.142 و WAVی [5:52], [2:78], [1:116], [6:71], [2:14], [4:68], [7:67] نوێ پشکنین نەکراون و گوێیان لێنەگیراوە. Harsin speaker validation و Sorani/teaching proofreading ماون. Lesson34 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
 
 **کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
+
+## QAی ستاتیکی و هاوتاکردنی SHA — 2026-12-25
+
+- Learner draftی پشکنراو: `laki/learner-drafts/Course2_Lesson34_Harsini_Circumpositions_Postposed_Clitics_Learner_Draft_2026-12-22.md`؛ SHA `86f5d8f30c20ccf8faaa1a41c5ee126442ddcb28`؛ 164 هێڵ. SHAی ناو تۆمارە کۆنەکان بۆ وەشانە کۆنەکانن؛ ئەم تۆمارە SHAی ئێستا بە بنەما وەردەگرێت.
+- 5 ڕاهێنان، 5 پرسیاری تاقیکردنەوە بە 15 هەڵبژاردەی أ/ب/ج، 4 پرسیاری شیکاری و 4 خاڵی وەڵامی شیکاری هەن.
+- کلیلی تاقیکردنەوە بەراورد کرا: ١-أ، ٢-ب، ٣-ب، ٤-ب، ٥-ب؛ وەڵامەکان لەگەڵ هەڵبژاردەکان و دەقی وانە هاوتانن.
+- حەوت نموونەی (287)–(293) لە auditی سەرچاوەدا بە فۆرم و glossی Belelli پارێزراون. `=POST` لە `=DRCT` و `=IND` جیا کراوەتەوە؛ پەیوەندیی ئەگەری `POST/PART` و فەرمانی نادیاری (292)–(293) و گۆڕاوی `=ava` بە سنووری سەرچاوەوە هێڵدراونەتەوە.
+- فۆتری کۆتایی یەک جارە و لە دواهێڵدایە؛ نیم‌مەودا 0؛ triple-ی=0؛ U+FFFD=0؛ bidi controls=0؛ 9 هێڵی خشتەی Markdown هەیە.
+
+پشکنینی ئەم هەنگاوە تەنیا static/lineage ـە و learner draft دەستکاری نەکرا. پشکنینی وێنەی چاپکراوی p.142 و WAV بۆ locator ـەکانی [1:61]، [1:112]، [5:52]، [2:78]، [1:116]، [6:71]، [2:14]، [4:68]، [7:67]، پەسەندی قسەکەری هارسین و proofreadingی سۆرانی هێشتا ماون. دۆخی بڵاوکردنەوە `HOLD` ـە؛ `main`/catalog/manifest و ماڵپەڕی زیندوو نەگۆڕدراون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
