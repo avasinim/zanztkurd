@@ -86,6 +86,25 @@ def main():
                     relative_lesson = lesson.relative_to(COURSE).as_posix()
                     if relative_lesson not in page.lesson_links:
                         errors.append(f"Missing course navigation link: {relative_lesson}")
+    landing = ROOT / "kelhuri-grammar.html"
+    learning = ROOT / "learning.html"
+    if not landing.is_file() or not learning.is_file():
+        errors.append("Missing Avasin course landing page or learning catalog")
+    else:
+        landing_content = landing.read_text(encoding="utf-8")
+        learning_content = learning.read_text(encoding="utf-8")
+        landing_page = StudentHTML()
+        landing_page.feed(landing_content)
+        learning_page = StudentHTML()
+        learning_page.feed(learning_content)
+        if landing_page.lang.lower() != "ckb" or not landing_page.title or not landing_page.main:
+            errors.append("Avasin Kelhuri landing page must have ckb metadata, title, and main landmark")
+        if "courses/kelhuri-grammar/draft-index.html" not in landing_page.lesson_links:
+            errors.append("Avasin Kelhuri landing page is missing its 20-lesson catalog link")
+        if "kelhuri-grammar.html" not in learning_page.lesson_links:
+            errors.append("Avasin learning catalog is not linked to the Kelhuri landing page")
+        if "Supabase" not in landing_content or "چالاک نەکراون" not in landing_content:
+            errors.append("Landing page must disclose that student progress and Supabase sync are not active")
     if not GATE.is_file():
         errors.append("Missing student release gate")
     else:
