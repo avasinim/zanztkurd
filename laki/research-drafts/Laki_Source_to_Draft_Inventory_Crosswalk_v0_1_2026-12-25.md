@@ -231,3 +231,19 @@ Integrated review: [Course2_Lessons25_28_Integrated_Content_Readiness_Cross_Audi
 **Disposition:** Lessons 25–28 remain Sorani teaching drafts, not final Laki-language lessons. All remain `HOLD`; no course renumbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-25 — Course 2 Lessons 29–32 integrated content readiness review
+
+Four learner drafts and matching source audits fetched; exact learner SHA lineage verified. Each draft contains exercises, tests, sources and exactly one Avasin footer at end. Static Unicode QA found no triple-yeh, U+FFFD or bidi controls.
+
+- **Lesson 29 — modal and negative prefixes:** Belelli §3.13.3 pp.157–159, §3.13.4 p.159, §§3.13.6.1–3.13.6.3 pp.162–169 and §2.5.1 pp.63–66. The positive imperative table on p.168 was corrected in the learner draft; a derived negative table is no longer misrepresented as a source-attested Prohibitive paradigm. Corpus example (341) [2:16] retains uncertain `-a/EU?`. Printed images, WAV, speaker and Sorani review remain open.
+- **Lesson 30 — adjectives used adverbially (time):** Belelli §§3.9–3.9.2 pp.126–128, lexicon `zü` p.457 and `dīr` p.463. Temporal `zü` ‘early’ and `dīr` ‘late’ are distinguished from manner `zü` ‘quickly’; no unsupported segmentation/gloss was invented for the lexicon-only sentence. Print, full transcript recovery, WAV, speaker and Sorani review remain open.
+- **Lesson 31 — negative indefinites:** Belelli §3.6 pp.116–117, examples (196)–(200), §2.2.1 p.55. `hüč` and `hīčka` are related in the source's vowel-variation discussion, but `hīčka` is not segmented as `hīč-ka` without evidence; `-y` on `xwidā-y` is retained. Print, WAV, speaker and Sorani review remain open.
+- **Lesson 32 — adpositional clitics and verbal particles:** Belelli §3.11.1 p.133 and §3.13.2.2 pp.155–157, examples (238), (301)–(310); Fattah-mediated examples stay distinct. Example (238) page is corrected to p.133; `=ow` remains bounded to one Harsin example. Print, WAV, speaker, Sorani review and decision on lesson scope/splitting remain open.
+
+Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md](Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md).
+
+**Disposition:** Lessons 29–32 remain Sorani teaching drafts, not final Laki-language lessons. All remain `HOLD`; no course renumbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
