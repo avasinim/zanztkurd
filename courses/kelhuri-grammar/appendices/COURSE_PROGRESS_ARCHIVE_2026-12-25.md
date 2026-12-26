@@ -238,3 +238,11 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - فایلەکانی پەنێڵ، ٢٠ وانە، JavaScriptی پێشکەوتن و دوو migration لە جیاوازیی لقەکاندا هەبوون.
 - ناوەڕۆکی supabase-config.js لە main و لقەی تاقیکردنەوە جیاوازە؛ گواستنەوەی ئەو فایلە بۆ main دەکرێت بنکەدراوەی تاقیکردنەوە بە ماڵپەڕی زیندوو ببەستێتەوە.
 - هیچ merge، deployment یان گۆڕانکاریی بنکەدراوەی بەرهەمهێنان لەم پشکنینەدا نەکرا.
+
+
+### پشکنینی ڕاستەوخۆی Supabaseی بەرهەمهێنان — 2026-12-26
+- پڕۆژەی `zanztkurd` بە ref `hjpmorabqdhuchpnowiw` لە دۆخی `ACTIVE_HEALTHY` ـە؛ پڕۆژەی تاقیکردنەوە `zanztkurd-kurmanji-test` بە ref `juwsjljbdwyncicybwoq` جیاوازە.
+- migrationی بەرهەمهێنان تا `20261124112806` بوو؛ دوو migrationی کەڵهوڕی (`20261226070526`, `20261226071515`) تەنها لە test project تۆمارکراون.
+- لە productionدا `public.complete_lesson` و `public.can_read_lesson_content` هێشتا `SECURITY DEFINER`ن؛ `anon EXECUTE=false` و `authenticated EXECUTE=true` بۆ هەردووکیان پشتڕاست کرایەوە.
+- پێکهاتەی bodyی فەنکشنە هاوبەشەکان لە production کۆرسی کەڵهوڕی لە لیستی کورسە پشتیوانیکراوەکاندا نییە؛ زیادکردنی کەڵهوڕی و hardeningی فەنکشنەکان کاریگەریی هاوبەشی هەیە و پێویستی بە migrationی تایبەتی، پشکنینی regression و پەسەندی جێبەجێکردنی production هەیە.
+- ئەم پشکنینە تەنها SELECT و خوێندنەوەی migration history بوو؛ هیچ DDL، DML، migration، merge یان deploymentێک لە production ئەنجام نەدرا.
