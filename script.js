@@ -300,7 +300,7 @@ window.ZANSTI_GET_SUPABASE_CLIENT = window.ZANSTI_GET_SUPABASE_CLIENT || functio
       const target=targetOf(rawHref);
         const courseId=courseIdForTarget(target);
         if(!owner && !await hasEnrollment(got.sb,got.session.user.id,courseId)){
-          const dashboardPath=(location.pathname.includes("/lessons/")?"../dashboard.html":"dashboard.html");
+          const dashboardPath=(location.pathname.includes("/lessons/")?"../student-dashboard.html":"student-dashboard.html");
           const courseParam=encodeURIComponent(courseId);
           location.href=dashboardPath+"?enroll=required&course="+courseParam;
           return;
@@ -333,13 +333,13 @@ window.ZANSTI_GET_SUPABASE_CLIENT = window.ZANSTI_GET_SUPABASE_CLIENT || functio
         const target=path;
         const courseId=courseIdForTarget(target);
         if(!owner && !await hasEnrollment(got.sb,got.session.user.id,courseId)){
-          const dashboardPath=(location.pathname.includes("/lessons/")?"../dashboard.html":"dashboard.html");
+          const dashboardPath=(location.pathname.includes("/lessons/")?"../student-dashboard.html":"student-dashboard.html");
           const courseParam=encodeURIComponent(courseId);
           location.replace(dashboardPath+"?enroll=required&course="+courseParam);
           return;
         }
         if(!owner && !await hasPreviousLessonCompleted(got.sb,got.session.user.id,courseId,target)){
-          location.replace((location.pathname.includes("/lessons/")?"../dashboard.html":"dashboard.html")+"?lesson=locked");
+          location.replace((location.pathname.includes("/lessons/")?"../student-dashboard.html":"student-dashboard.html")+"?lesson=locked");
           return;
         }
         await loadProtectedLessonContent(got.sb,target);
@@ -2215,4 +2215,21 @@ async function markLessonComplete(courseId, lessonKey){
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",localizeKurmanjiNavigation,{once:true});
   else localizeKurmanjiNavigation();
+})();
+
+/* Route legacy student-dashboard links through the fresh Pages URL. */
+(function(){
+  function rewriteStudentDashboardLinks(){
+    document.querySelectorAll("a[href]").forEach(function(link){
+      const href=link.getAttribute("href")||"";
+      if(!href || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href))return;
+      const updated=href.replace(/(^|\/)dashboard\.html(?=[?#]|$)/,"$1student-dashboard.html");
+      if(updated!==href)link.setAttribute("href",updated);
+    });
+  }
+  if(document.readyState==="loading"){
+    document.addEventListener("DOMContentLoaded",rewriteStudentDashboardLinks,{once:true});
+  }else{
+    rewriteStudentDashboardLinks();
+  }
 })();
