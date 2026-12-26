@@ -52,7 +52,7 @@ This order is a support-module proposal, not an approved numbered syllabus. All 
 - Word Boundaries, Spacing and Half-Space: `71c6dc841b2ba4aacf1ce9be61d693f2bb1c730d`
 - Morphological Boundaries, Hyphen and Clitic Equals: `60537bb613395fb0d230aa78fb8186ae41329304`
 - Punctuation and Editorial Conventions: `6b900df14a86d416f5a9dba94a1860a33c6075a9`
-- Text Composition, Revision and Editorial Checklist: `7b0f62a44fa822fe5f80945aca0b72f4c72d2c6a`
+- Text Composition, Revision and Editorial Checklist: `e30f03c1e2dd5b3ee9b717a599715bbaa97c6684`
 
 **Footer:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
 
@@ -62,5 +62,14 @@ This order is a support-module proposal, not an approved numbered syllabus. All 
 - ئەرکەکە سۆرانییە و تەنیا پێشنیاری دەستنووسی ئاڤاسین تاقی دەکاتەوە؛ فۆرمی لەکی یان یاسای شێوەزار زیاد ناکات.
 - سیاسەتی خاڵبەندی هێشتا پێشنیارە؛ پەسەندی خاوەن پڕۆژە، proofread، و QAی RTL/مۆبایل/چاپ/accessibility پێویستن.
 - دۆخی بڵاوکردنەوەی هەموو مۆدیولە پشتیوانییەکان هەروا **HOLD** ـە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ٨. نوێکردنەوەی مۆدیولی نووسینی دەق — 2026-12-25
+
+- learner draftی نوێ: `e30f03c1e2dd5b3ee9b717a599715bbaa97c6684`؛ نموونەی پێش/دوای پێداچوونەوەی سۆرانی، تۆماری گۆڕانکاریی 4 خاڵی، ئەرکی کرداری و rubric ـی 10 خاڵی زیاد کران.
+- نموونەکە زمانەوانیی لەکی ناگرێتەوە و هیچ ستانداردێکی نوێی لەکی دانانێت.
+- lineageی cross-audit بۆ SHAی نوێ نوێ کرایەوە؛ پەسەندی مامۆستا، proofread و QAی فنی هێشتا ماون.
+- دۆخی بڵاوکردنەوەی مۆدیولە پشتیوانییەکان **HOLD** ـە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
