@@ -559,3 +559,15 @@ laki/research-drafts/Course2_Morphology_Foundations_Integration_and_Lesson40_Str
 **دۆخ:** Course2 هێشتا HOLD ـە. پشکنینی چاپ، WAV/alignment، پەسەندی قسەکەری هارسین، proofreadی سۆرانی و بڕیاری خاوەن پڕۆژە ماون. هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## پشکنینی یەکگرتووی پارادایمی کردار و سیستەمی بنەڕەت — 2026-12-26
+
+پشکنینی cross-lesson بۆ وانەکانی ١٣، ١٧، ١٩، ٢٠، ٢٣ و ٢٤ ئەنجام درا. جیاوازیی نێوان مۆرفۆلۆژیی گۆڕینی تێپەڕی (-in-/-ān-)، کۆتاییە کەسییەکان، پێکهاتەکانی ڕابردووی سادە/بەردەوام، Perfect/Pluperfect، indicative/subjunctive/imperative و گۆڕانی PST/PRS stem ڕوون کرایەوە. هەروەها خاڵی پشکنینی وانەی ٢٠ تۆمار کرا: خشتەی Perfect بە -a کۆتایی دێت، بەڵام نموونەی شیکاری dī-m=as=e بە =as=e دابەش دەکرێت؛ تا پشکنینی چاپ، ئەم جیاوازییە بەبێ normalization پارێزراوە.
+
+پەڕگەی پشکنین:
+laki/research-drafts/Course2_Verbal_Paradigms_and_Stem_System_Integrated_Cross_Audit_2026-12-26.md
+
+**دۆخ:** Course2 هێشتا HOLD ـە. پشکنینی چاپ، WAV/alignment، پەسەندی قسەکەری هارسین، proofreadی سۆرانی و بڕیاری سیلابس ماون. هیچ گۆڕانکارییەک لە main/catalog/manifest/production/live site نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
