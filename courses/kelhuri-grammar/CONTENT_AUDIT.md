@@ -1820,3 +1820,7 @@ PDF pp.104–105 بە وێنە پشکنران. لە چاپ ٩٥ پۆلێنی س�
 ## ٢٦-١٢-٢٠٢٦ — وانەی ١٦
 
 - HTML و Markdownی فەرمان و نەرێکردنەوە بەراورد کران؛ ناوی سەرچاوەی HTML بۆ «ڕێزمانی زاری کەڵهوڕی» ڕاست کرا. پاشکۆی گشتی نوێ کرایەوە. پشکنینی تەواوی فۆرمەکان لە PDF لەم قۆناغەدا نەکرا.
+
+### 2026-12-26 — Lesson 17
+
+Deduplicated Markdown and HTML adverb classification; synchronized headings and source title. Commits `1f18cc8`, `278e988`. Existing evidence retained; no new complete source review or release approval.
