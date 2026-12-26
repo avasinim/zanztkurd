@@ -1,0 +1,80 @@
+# Course 1 Content Gap-Fill Plan v0.1
+
+**Date:** 2026-12-26  
+**Branch:** `work/laki-course-completion-2026-12-21`  
+**Status:** evidence-led planning document; not an approved syllabus or publication manifest.
+
+## 1. Purpose
+
+This plan turns the current 21-file Course 1 inventory and the recovered historical scope into a practical sequence for completing missing learner material. It does not invent the historical titles or numbering of Lessons 10–25. The archived records establish a broad topic scope, but do not recover a complete numbered 25-lesson syllabus.
+
+## 2. Evidence currently available
+
+The recovered archive supports these broad Course 1 topic families:
+- language/variety and research method;
+- vowel and consonant inventories;
+- syllable structure and consonant clusters;
+- phonological sound changes and morphophonology;
+- stress;
+- sound–phoneme–grapheme relationships;
+- dialect comparison;
+- writing systems and orthographic choices;
+- word boundaries and compounds;
+- punctuation, editing and text composition.
+
+The source recovery audit explicitly warns that these are topic families, not a verified list of 25 lesson titles. Therefore, a missing topic number cannot be filled by guessing from this list.
+
+## 3. Current coverage and safe disposition
+
+| Existing material | Evidence-backed role | Action |
+|---|---|---|
+| Intro: language, variety and research method | Strong candidate reconstruction of the historical Lesson 1 plan; now includes checked general-linguistics references | Keep unnumbered until owner approval; proceed to Sorani proofread and Laki adaptation planning |
+| Current Lesson01: sound, letter, phoneme, grapheme | Explicitly labelled proposed Lesson 5 in its own heading | Keep distinct from historical Lesson 1; review overlap with Topics06 and15 |
+| Current Lessons02–04 | Harsin vowel inventory, consonant inventory and syllable structure | Retain Harsin attribution; do not generalize to all Laki |
+| Current Lessons05–09 | Harsin short /i/ deletion, vowel coalescence, /n/ insertion/retention, stress, and /t/ in imperative | Retain as source-specific Harsin modules; resolve print/audio/speaker gates separately |
+| Topic06 | Grapheme evidence and inventory method | Proposed only; avoid duplication with Lesson01 and Topic15 |
+| Topic15 | Sound–writing correspondence | Proposed only; depends on evidence-record protocol from Topic06 |
+| Topic20 | Compounds and nominal structure | Proposed only; keep linguistic classification separate from Avasin spacing/half-space decisions |
+| Topic24 | Evidence-based reading/writing and annotation | Proposed only; practice with a source-backed example after locator and image/audio checks |
+| Topic25 | Capstone assessment | Proposed only; assess evidence handling, not an invented Laki standard |
+| Avasin support modules | Writing systems, boundaries/spacing, punctuation, composition | Keep as project/editorial support; do not present as universal Laki rules |
+
+## 4. Missing-material register
+
+The following work is still needed, but each item must be populated from the original archive/source records before it receives a lesson number:
+
+1. **Unrecovered historical titles and order:** retrieve the original notes/exports for the missing 25-lesson sequence. The archive snapshot is insufficient to identify exact titles for the absent numbers.
+2. **Comparative variety evidence:** determine which claims have independent evidence for Kuhdasht, Delfan, Holeylan and other Laki varieties. Harsin material cannot fill these gaps by analogy.
+3. **Source-backed learner examples:** for every future lesson, record source form, locator, variety, segmentation, word-by-word gloss, translation and linguistic analysis as separate fields.
+4. **Writing-system decisions:** identify which topics are descriptive (what a source writes) and which are Avasin project proposals (how the project may write). Do not merge the two.
+5. **Learner-language conversion:** the current files are mainly Sorani teaching scaffolds. The project closeout requires final learner lessons in Laki; conversion needs validated Laki content and speaker/teacher review, not literal machine translation.
+6. **Assessment and lesson architecture:** each completed lesson should have measurable objectives, taught-content exercises, answer key, references and a clear statement of variety/evidence limits.
+
+## 5. Proposed work order (not lesson numbering)
+
+1. Complete editorial and source review of the existing Intro + Lessons01–09, keeping their current identifiers unchanged.
+2. Resolve Topic06/Topic15 overlap and approve whether Topic06 is a method prerequisite or is absorbed into a single sound-writing unit.
+3. Build the next learner unit only after the missing historical note or a project-owner-approved new topic brief is available. The next unit must not be assigned a historical number by inference.
+4. Develop Topic20 from source-located morphology/nominal evidence; do not add unattested Laki compounds.
+5. Complete Topic24 with one genuinely source-checked example (print image and audio where claimed); until then retain the clearly labelled synthetic method example only.
+6. Retain Topic25 as a capstone assessment pack, subject to rubric trial and owner/teacher approval.
+7. Convert approved learner material into Laki, then run speaker, teacher, Sorani editorial, Unicode/RTL, mobile, print and accessibility checks.
+
+## 6. Release gates
+
+No Course 1 material should enter the live learner catalogue until:
+- the owner approves the syllabus and numbering manifest;
+- each lesson has verified sources and reproducible locators;
+- source forms and candidate Avasin forms remain separate;
+- all Laki forms and analyses receive target-variety speaker/teacher validation;
+- Sorani scaffolding is proofread and final Laki learner prose is prepared;
+- audio claims are only made after actual listening and locator alignment;
+- RTL/Unicode/mobile/print/accessibility QA passes.
+
+Audio remains a supplementary evidence gate for audio-dependent claims; its absence must not block source-text editing, lesson architecture or editorial work.
+
+## 7. Disposition
+
+**HOLD — no publication or activation.** This plan identifies safe work that can proceed now and explicitly protects against invented titles, examples, paradigms and generalizations. It does not renumber files, modify the catalogue, change `main`, or deploy the site.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
