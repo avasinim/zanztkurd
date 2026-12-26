@@ -61,3 +61,12 @@ The user identified that the 20 active lesson pages did not yet match the Avasin
 - For the latest header commit, all these push checks completed successfully: public lesson SEO (run `51953715828`), Kelhuri research package (run `51953715917`), lesson navigation (run `51953715956`), Avasin Laki pathway (run `51953715882`), and student release check (run `51953715907`).
 - GitHub Pages run `51953714778` completed with build, status report, and deploy jobs all successful. The public website URL is `https://avasinim.github.io/zanztkurd/`.
 - An independent fetch of the live lesson HTML and CSS through the available web reader was attempted but the host returned “URL not accessible via this tool”. Thus Pages deployment is confirmed; direct visual rendering in a browser is still not independently confirmed by this tool. No student records were modified.
+
+
+## Course catalog alignment and final navigation audit (2026-12-26)
+
+- The canonical course catalog `courses/kelhuri-grammar/index.html` was also brought into the same shared Avasin header, identity, responsive menu, and `kelhuri-lesson.css` stylesheet. It contains exactly 20 unique lesson links, from `lesson-01.html` through `lesson-20.html`.
+- Final source audit of the 20 lesson pages confirms: 20/20 shared stylesheet references; 20/20 Avasin identity headers; 20/20 responsive menu controls and handlers; exactly one lesson-navigation block per page; no legacy duplicate navigation; correct previous, catalog, and next hrefs for all lessons, including first/last lesson boundaries.
+- Catalog update commit: `2ca27f61290bf882e2365c89ee66fa6305e5f350`.
+- GitHub Pages deployment run for that catalog update: `51953905142`; build, report-build-status, and deploy jobs all completed successfully.
+- The source and deployment checks do not substitute for visual inspection in a real browser. The available web reader still cannot retrieve the public lesson HTML, so the final visual appearance remains subject to a browser-side check.
