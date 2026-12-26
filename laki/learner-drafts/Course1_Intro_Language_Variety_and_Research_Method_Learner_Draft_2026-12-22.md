@@ -15,7 +15,7 @@
 
 ## 1. زمان و جۆری زمان
 
-زمان لە کۆمەڵگادا لە ڕێگەی قسەکردن، گوێگرتن، خوێندنەوە و نووسین بەکاردێت. لە توێژینەوەی زماندا، توێژەر هەندێک جار لەبری ئەوەی باس لە «هەموو زمان» بکات، جۆرێکی دیاریکراوی قسەکردن دەخاتە ژێر پشکنین. بۆ ئەم مەبەستە وشەی «جۆری زمان» دەتوانێت بێلایەنتر بێت، چونکە سنووری نێوان زمان و شێوەزار هەمیشە بە هێڵێکی تیژ دیاری ناکرێت.
+زمان لە کۆمەڵگادا لە ڕێگەی قسەکردن، گوێگرتن، خوێندنەوە و نووسین بەکاردێت. لە توێژینەوەی زماندا، توێژەر هەندێک جار لەبری ئەوەی باس لە «هەموو زمان» بکات، جۆرێکی دیاریکراوی قسەکردن دەخاتە ژێر پشکنین. بۆ ئەم مەبەستە وشەی «جۆری زمان» دەتوانێت بێلایەنتر بێت، چونکە سنووری نێوان زمان و شێوەزار هەمیشە بە هێڵێکی تیژ دیاری ناکرێت. لە زمانناسیی کۆمەڵایەتیدا، «جۆر/ڤاریەتی» دەتوانێت وەک ناوێکی وەسفیی بێلایەن بەکاربهێنرێت؛ پۆلێنکردنی زمان و شێوەزار تەنیا بە تێگەیشتنی یەکتر یان یەک پێوەری تاک دیاری ناکرێت، بەڵکو مێژوو و بارودۆخی کۆمەڵایەتییش گرنگن (Chambers & Trudgill, 1998, pp. 3–5؛ Anderson et al., *Essentials of Linguistics*, 2nd ed., ch. 10, §10.2).
 
 جۆری زمان دەتوانێت لەگەڵ ئەمانەدا پەیوەندی هەبێت:
 - شوێن و ناوچەی جوگرافی؛
@@ -123,6 +123,8 @@
 2. Ahmadi, Sina; Azin, Zahra; Belelli, Sara; Anastasopoulos, Antonios. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the Second Workshop on NLP Applications to Field Linguistics*, pp. 52–63. بەشی 4.3، Fieldwork. https://aclanthology.org/2023.fieldmatters-1.7/.
 3. Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69. سەرچاوەی metadata بۆ داتاسێتی حەوت دەق و فایلە دەنگییەکان؛ ئەم citation ـە بانگەشەی گوێگرتن یان پشتڕاستکردنەوەی token ناکات.
 4. Avasin Laki Research Log v0.3. پەڕگەی ناوخۆیی ئەرشیفی پڕۆژە، پلانی “Plan of Lesson One: Language, dialect and research method”. سەرچاوەی گەڕاندنەوەی پلانی مێژوویی؛ نەک دەقی فێرخواز یان سیلابسی پەسەندکراوی کۆتایی.
+5. Chambers, J. K., and Peter Trudgill. 1998. *Dialectology*. 2nd ed. Cambridge University Press, Chapter 1, pp. 3–5. سەرچاوەی چەمکی بۆ بەکارهێنانی «variety» و سنووری جیاکردنەوەی زمان/شێوەزار؛ mutual intelligibility بە تەنیا پێوەری بڕیاردەر نییە.
+6. Anderson, Catherine; Bronwyn Bjorkman; Derek Denis; Julianne Doner; Margaret Grant; Nathan Sanders; and Ai Taniguchi. *Essentials of Linguistics*. 2nd ed. eCampusOntario, CC BY-NC-SA 4.0, Chapter 10, §10.2. سەرچاوەی خوێندنەوەی کراوە بۆ گۆڕانی زمان لە نێوان و ناو جۆرەکانی زمان.
 
 **تێبینیی سەرچاوە:** ئەم مۆدیولە هیچ نموونەی وشەیی لەکیی نوێ زیاد ناکات؛ نموونەکان دەبێت لە وانەکانی دواتردا بە لاپەڕە و ژمارەی نموونەی ڕاستەوخۆی سەرچاوە پڕ بکرێنەوە.
 
