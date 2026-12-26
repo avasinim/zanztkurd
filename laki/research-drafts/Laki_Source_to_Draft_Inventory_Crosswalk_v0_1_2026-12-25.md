@@ -215,3 +215,19 @@ Integrated review: [Course2_Lessons21_24_Integrated_Content_Readiness_Cross_Audi
 **Disposition:** Lessons 21–24 remain Sorani teaching drafts, not final Laki-language lessons. All remain `HOLD`; no course renumbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-25 — Course 2 Lessons 25–28 integrated content readiness review
+
+Four learner drafts and matching source audits fetched; exact learner SHA lineage verified. Each draft contains exercises, tests, sources and exactly one Avasin footer at end. Static Unicode QA found no triple-yeh, U+FFFD or bidi controls. No learner draft was modified in this review because existing source audits already contain supported corrections and no further edit was sufficiently justified.
+
+- **Lesson 25 — passive constructions:** Belelli §3.13.1.4, pp.151–152; §3.13.2.1. Simple-verb passive morphology is distinct from lexicalized passive expression in complex causatives. Reconstructed `*biř-`, `*biřir-`, `*niryā-` remain distinct from recorded forms `möwřī` [1:102], `böwřire` [1:90], `manire` [4:30]. Fattah `-iryā-` is not a verified general Harsin rule. Print, WAV, speaker and Sorani review remain open.
+- **Lesson 26 — reflexive/reciprocal:** Belelli §3.3.3, pp.100–103, Table 9, examples (121)–(129). `yaktirī` [7:54] is ‘another one’, not reciprocal ‘each other’; Fattah `yaktir(ik)ī` remains secondary evidence. Printed pages/footnotes, WAV including `laki_conv_1` 14:57–15:01, speaker and Sorani review remain open.
+- **Lesson 27 — relative/demonstrative particles:** Belelli §§3.1.6.1–3.1.6.2, pp.86–88; §3.4, pp.103–106, Tables 10–11; §3.14.2.2, pp.199–201. `=ī` relative and `=a` demonstrative are functionally distinct; `gi` evidence does not justify generalizing `ki`; example (426) remains unusual and bounded. Printed pages/tables/footnotes, examples (67)–(74), (130)–(145), (423)–(428), WAV, speaker and Sorani review remain open. Further demonstrative examples may improve practice coverage.
+- **Lesson 28 — verb bī-/bu-:** Belelli §3.13.11.2, pp.181–187; compare §3.13.1.2, pp.149–150. Independent ‘be/become’ is PST `bī-`, PRS `bu-`, not unrelated reconstructed ‘see’ `bīn-`. Imperfect and Past Subjunctive are unattested in Harsin corpus and remain reconstructed. Duplicate frog/weather sentence references (368) p.184 and (375) p.187 are distinguished; Perfect/Pluperfect examples (369)–(373) and corrected locator [laki_conv_1, 31:19–31:21] are present. Print, WAV, speaker and Sorani review remain open.
+
+Integrated review: [Course2_Lessons25_28_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md](Course2_Lessons25_28_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md).
+
+**Disposition:** Lessons 25–28 remain Sorani teaching drafts, not final Laki-language lessons. All remain `HOLD`; no course renumbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
