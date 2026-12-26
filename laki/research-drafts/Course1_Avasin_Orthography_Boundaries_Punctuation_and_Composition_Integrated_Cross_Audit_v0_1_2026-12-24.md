@@ -51,7 +51,16 @@ This order is a support-module proposal, not an approved numbered syllabus. All 
 - Writing Systems and Avasin Orthography: `fac7972e1a3d4b02492be87f9b7b5593574eea3d`
 - Word Boundaries, Spacing and Half-Space: `71c6dc841b2ba4aacf1ce9be61d693f2bb1c730d`
 - Morphological Boundaries, Hyphen and Clitic Equals: `60537bb613395fb0d230aa78fb8186ae41329304`
-- Punctuation and Editorial Conventions: `c04cf474e32a844dc00562aedf843ea48ec8d4e9`
+- Punctuation and Editorial Conventions: `6b900df14a86d416f5a9dba94a1860a33c6075a9`
 - Text Composition, Revision and Editorial Checklist: `7b0f62a44fa822fe5f80945aca0b72f4c72d2c6a`
 
 **Footer:** گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ٧. نوێکردنەوەی پشکنینی مۆدیولی خاڵبەندی — 2026-12-25
+
+- ئەرکی کرداریی دەستکاریی نیشان‌دار و rubric ـی 10 خاڵی زیاد کران؛ learner SHAی نوێ `6b900df14a86d416f5a9dba94a1860a33c6075a9` ـە.
+- ئەرکەکە سۆرانییە و تەنیا پێشنیاری دەستنووسی ئاڤاسین تاقی دەکاتەوە؛ فۆرمی لەکی یان یاسای شێوەزار زیاد ناکات.
+- سیاسەتی خاڵبەندی هێشتا پێشنیارە؛ پەسەندی خاوەن پڕۆژە، proofread، و QAی RTL/مۆبایل/چاپ/accessibility پێویستن.
+- دۆخی بڵاوکردنەوەی هەموو مۆدیولە پشتیوانییەکان هەروا **HOLD** ـە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
