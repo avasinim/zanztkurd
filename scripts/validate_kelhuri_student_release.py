@@ -4,6 +4,7 @@ from pathlib import Path
 from html.parser import HTMLParser
 import re
 import sys
+import argparse
 
 ROOT = Path(__file__).resolve().parents[1]
 GATE = ROOT / "courses/kelhuri-grammar/STUDENT_RELEASE_GATE.md"
@@ -61,6 +62,9 @@ class StudentHTML(HTMLParser):
             self._main_depth -= 1
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--mode', choices=['active','pre-release'], default='active')
+    args = parser.parse_args()
     errors = []
     for name in PAGES:
         path = name
@@ -115,7 +119,7 @@ def main():
             if args.mode == "pre-release":
                 if "تۆمارکردن و شوێنکەوتنی پێشکەوتنی ئەم کۆرسە" not in dashboard_content:
                     errors.append("Student dashboard must disclose inactive tracking")
-            elif not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "complete")):
+            elif not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "lessonKeyPrefix")):
                 errors.append("Student dashboard is missing active enrollment or progress controls")
         if "Supabase" not in landing_content or "چالاک نەکراون" not in landing_content:
             errors.append("Landing page must disclose that student progress and Supabase sync are not active")
