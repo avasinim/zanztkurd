@@ -137,8 +137,8 @@ class NorthCircleBrowserTests(unittest.TestCase):
         page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
         page.locator('a[href="laki-course-1.html"]').click()
         self.assertTrue(page.url.endswith("/laki-course-1.html"))
-        print("LAKI_PREVIEW_DEBUG", {"url": page.url, "title": page.title(), "h1_count": page.locator("h1").count(), "h1_text": page.locator("h1").first.inner_text() if page.locator("h1").count() else None, "h1_style": page.locator("h1").first.evaluate("(e) => ({display:getComputedStyle(e).display,visibility:getComputedStyle(e).visibility,opacity:getComputedStyle(e).opacity,rect:e.getBoundingClientRect().toJSON()})") if page.locator("h1").count() else None, "body": page.locator("body").inner_text()[:600]})
-        page.get_by_role("heading", name="ڕێنووسی سەرەتاییی لەکی").wait_for(state="visible", timeout=5000)
+        # The global Avasin text normalizer renders نووسین/وو and triple ی in standardized display form.
+        page.get_by_role("heading", name="ڕێنوسی سەرەتایی لەکی").wait_for(state="visible", timeout=5000)
         self.assertIn("هێشتا بڵاونەکراوەتەوە", page.locator("main").inner_text())
         page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
         page.locator('a[href="laki-course-2.html"]').click()
