@@ -49,3 +49,21 @@ Next safe task: run a consistency pass over the four support modules for repeate
 No Laki-wide linguistic rule, new lexical form, historical lesson number, catalogue change, `main` change or live deployment was made.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 6. Cross-module consistency pass and applied corrections
+
+A second pass checked the four source modules' current headings, numbered-section sequences, footer placement, Unicode replacement characters, triple-yeh scan, declared module scope and syllabus-position metadata.
+
+**Structural findings before correction**
+- All four modules had sequential numbered headings.
+- All four had one occurrence of the requested Sabir Zhakaw footer phrase.
+- No triple-yeh sequence or U+FFFD replacement character was detected in the four checked files.
+- The punctuation module had its closing footer before its final applied exercise (section 10); it has now been moved to the actual end.
+- The punctuation and composition modules stated specific letter-coded syllabus placements (K/L and B/F/G/J/K). The historical course sequence and those letter mappings have not been independently established in the current evidence set. Those placement lines have therefore been removed rather than presented as confirmed curriculum structure.
+
+**Corrected files**
+- Punctuation module: `laki/learner-drafts/Course1_Punctuation_and_Editorial_Conventions_Avasin_Learner_Draft_2026-12-22.md`; new blob SHA `fd5a2efd4cd279fda54964d618f51b48331a602b`; commit `2c8f3d22475ced663bb62c877d49aa08140e225a`.
+- Composition module: `laki/learner-drafts/Course1_Text_Composition_Revision_and_Editorial_Checklist_Avasin_Learner_Draft_2026-12-22.md`; new blob SHA `77b6a8dd661a8ccd0bf2fa539fb30370f2c6bb91`; commit `ed25a32d0a5aba863f847d168299afd49d639dcb`.
+
+**Interpretation:** Removing the unverified syllabus labels does not remove lesson content. It prevents proposed support modules from appearing to have a confirmed historical place in the official course sequence. The four modules remain unnumbered support drafts. No Laki form, linguistic rule, or official lesson number was added.
+
