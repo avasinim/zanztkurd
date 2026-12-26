@@ -61,3 +61,22 @@ No learner draft was edited in this integrated review: the existing source audit
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-26 — addendum: current learner-draft lineage and Sorani readiness
+
+The four learner drafts 33–35 were read back again, alongside Lesson 03 and Lesson 32, to distinguish the instructional scopes. Their current blob SHAs are:
+
+| Lesson | Current learner-draft SHA |
+|---|---|
+| 03 | `743fdf4a944c809e11a96a1761e14aae57e63c9d` |
+| 32 | `0b46e131e641be6eff62e41a8161adf7075e8e41` |
+| 33 | `c0c6879e5de7df6529319daecf3e3b5713b98132` |
+| 34 | `a91b1947f3d42f18d92b7b79133cd5502e2e9ac2` |
+| 35 | `24a4dc01bfcef87c2c16be5d3ef17f9404878ff5` |
+
+Disposition: keep the lessons separate and cross-reference them. Lesson 32 distinguishes `DRCT` from verbal `PART`; Lesson 33 teaches bound-pronoun combinations and the attested `/n/` pattern; Lesson 34 treats circumpositions and `POST`; Lesson 35 treats the secondary prepositions `arin/varin` and preserves the three attested relations. The final `=a` in example (284) remains `IND`. The shared `/n/` does not justify segmenting `varin` as `va-n`.
+
+The Sorani learner drafts can proceed without a general Harsin-speaker approval or audio gate. Printed-page/audio checks remain claim-specific evidence tasks; this addendum does not claim that those checks were performed. Publication readiness, RTL/mobile/print QA and owner authorization remain separate.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
