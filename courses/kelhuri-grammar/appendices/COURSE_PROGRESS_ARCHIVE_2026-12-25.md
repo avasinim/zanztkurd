@@ -275,3 +275,11 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - rowی کۆرسی test پشتڕاست کرایەوە: `kelhuri-grammar-20`، ناونیشانی ڕێزمان و مۆرفۆلۆژیی کەڵهوڕی، `total_lessons=20`.
 - پشکنینی فایلەکانی وانەی ١ و ٢٠ لە branch: هەردووکیان `supabase-config.js` و `kelhuri-progress.js` بار دەکەن؛ JS کلیلی وانەکان لە ناوی پەڕەی `lesson-01.html` تا `lesson-20.html` دەخوێنێتەوە.
 - ئەمانە تاقیکردنەوەی منطق و پشکنینی کۆدن، نە تاقیکردنەوەی sessionی قوتابی. خۆتۆمارکردن، auth redirect و پاشەکەوتکردنی ڕاستەقینەی progress هێشتا E2Eیان نەکراوە.
+
+
+### پشکنینی ڕێڕەوی خۆتۆمارکردن و جیاوازیی migration ـی production — 2026-12-26
+- کۆدی `dashboard.html` لە test branchدا کۆرسی `kelhuri-grammar-20` بە `enroll_in_course({p_course_id})` تۆمار دەکات؛ دوای وەرگرتنی enrollment row، لینکی وانەکان چالاک دەکات و progress لە `lesson_progress` دەخوێنێتەوە.
+- `auth.html` پارامەتەری `next` دەپارێزێت و callbackی پشتڕاستکردنەوە بۆ پەڕەکانی کەڵهوڕی دەگەڕێنێتەوە. بەڵام ئەمە تەنها پشکنینی کۆدە، نە تاقیکردنەوەی ئیمەیڵ/SMSی ڕاستەقینە.
+- migration historyی test project تا `20261226112821 grant_lesson_prefix_helper_to_authenticated` هەیە. لە productionدا migrationی کەڵهوڕی نییە؛ دوا migrationی دیار `20261124112806 activate_kurmanji_dengnasi_course_production`ە.
+- بەپێی پشکنینی پێشووی production، rowی `kelhuri-grammar-20` لە productionدا نییە. بۆیە پەنێڵی production ناتوانێت خۆتۆمارکردنی ئەم کۆرسە بە سەرکەوتوویی تەواو بکات تا row و migrationە پێویستەکان بە ڕێگەی پەسەندکراو زیاد نەکرێن.
+- هیچ migration، DDL، DML یان گۆڕانکاریی production لەم پشکنینەدا نەکراوە. branchی test هێشتا نابێت بە تەواوی بخرێتە main؛ `supabase-config.js`ی branch بۆ test projectە.
