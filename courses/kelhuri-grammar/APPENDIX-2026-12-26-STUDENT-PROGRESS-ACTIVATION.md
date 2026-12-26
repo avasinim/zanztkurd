@@ -45,3 +45,19 @@ A later lookup of the commit's `dynamic` event found the GitHub-managed `pages b
 - The build log explicitly lists `courses/kelhuri-grammar/index.html`, `dashboard.html`, and this appendix in the uploaded site artifact.
 
 The independent web crawler continued to return an older dashboard rendering with the old `draft-index.html` link after the deployment reported success. Therefore the GitHub Pages deployment itself is confirmed, but the crawler's fetched HTML has not yet reflected the new page. This is recorded as a remaining cache/served-content verification discrepancy, not as a failed deployment.
+
+
+## Avasin lesson-design alignment (2026-12-26)
+
+The user identified that the 20 active lesson pages did not yet match the Avasin Academy lesson design. The lesson presentation was then unified across all 20 pages.
+
+- Shared stylesheet: `courses/kelhuri-grammar/kelhuri-lesson.css`.
+- Shared visual tokens now follow the current homepage's academic palette: charcoal `#202824`, forest green `#29473d`, copper `#b38a58` / `#d3ab75`, and warm off-white `#f4f2ec`.
+- Each lesson now uses the academy's current header identity: circular A mark, “ئەکادێمیای ئاڤاشین”, and the “ACADEMIC · LANGUAGE PLATFORM” subtitle.
+- Desktop navigation and a working mobile menu use the same site destinations and responsive menu behavior.
+- All 20 pages retain one shared previous / lesson-list / next navigation. The first lesson disables previous navigation; the twentieth identifies the end of the course.
+- Repository source audit after the updates: 20/20 pages load the shared stylesheet, contain the academy brand header, contain the responsive menu button and toggle handler, have exactly one lesson navigation block, and retain the lesson title frame. Neighbor links and edge conditions were checked.
+- The latest relevant lesson-header commit is `57e83a1f687aadfb4fb3597c63268d89965eb760`; shared design stylesheet commit is `182443fa2d2438114c60c68c805314c3b5f16cc2`.
+- For the latest header commit, all these push checks completed successfully: public lesson SEO (run `51953715828`), Kelhuri research package (run `51953715917`), lesson navigation (run `51953715956`), Avasin Laki pathway (run `51953715882`), and student release check (run `51953715907`).
+- GitHub Pages run `51953714778` completed with build, status report, and deploy jobs all successful. The public website URL is `https://avasinim.github.io/zanztkurd/`.
+- An independent fetch of the live lesson HTML and CSS through the available web reader was attempted but the host returned “URL not accessible via this tool”. Thus Pages deployment is confirmed; direct visual rendering in a browser is still not independently confirmed by this tool. No student records were modified.
