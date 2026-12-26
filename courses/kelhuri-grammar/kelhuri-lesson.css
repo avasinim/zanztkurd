@@ -112,3 +112,67 @@
 .kelhuri-course .lesson-nav a:last-child{background:#f5f2e9;border-color:#d9c9ad}
 .kelhuri-course .av-foot{margin-top:36px}
 @media(max-width:760px){.kelhuri-course .course-hero{grid-template-columns:1fr;padding:26px 22px}.kelhuri-course .course-hero-mark{display:none}.kelhuri-course .course-intro{grid-template-columns:1fr}.kelhuri-course .course-lessons-head{align-items:flex-start;flex-direction:column}.kelhuri-course .lesson-grid{grid-template-columns:1fr}.kelhuri-course .av-wrap main>header{padding:23px 19px}.kelhuri-course .av-wrap main section{padding:18px 17px}}
+
+
+/* Avasin brand-color harmonization — color-only override */
+.kelhuri-course{
+  --av-ink:#202824;
+  --av-charcoal:#202824;
+  --av-forest:#29473d;
+  --av-forest-soft:#315344;
+  --av-copper:#b38a58;
+  --av-copper-light:#d3ab75;
+  --av-paper:#f4f2ec;
+  --av-card:#fffefa;
+  --av-muted:#727a70;
+  --av-line:#e2ded4;
+  background-color:var(--av-paper);
+  color:var(--av-ink);
+}
+.kelhuri-course .site-unified-header{background:rgba(32,40,36,.98)!important;border-bottom-color:rgba(211,171,117,.3)!important}
+.kelhuri-course .academy-brand .academy-mark{border-color:rgba(211,171,117,.7);color:var(--av-copper-light)}
+.kelhuri-course .academy-brand .academy-name{color:#ead9bd}
+.kelhuri-course .v2-nav-links a:hover,.kelhuri-course .v2-nav-links a:focus-visible{color:var(--av-copper-light)}
+.kelhuri-course .v2-menu{border-color:rgba(211,171,117,.4);color:#ead9bd}
+.kelhuri-course .v2-mobile-menu{background:var(--av-charcoal);border-top-color:rgba(211,171,117,.2)}
+.kelhuri-course .v2-mobile-menu a{color:var(--av-paper)}
+.kelhuri-course .av-wrap>p:first-child{color:var(--av-muted)}
+.kelhuri-course .av-wrap>p:first-child:before{background:var(--av-copper)}
+.kelhuri-course .av-wrap>p:first-child a{color:var(--av-forest)}
+.kelhuri-course .course-hero{background:radial-gradient(circle at 8% 12%,rgba(211,171,117,.17),transparent 30%),linear-gradient(125deg,var(--av-charcoal) 0%,var(--av-forest) 72%,#20372f 100%);border-color:rgba(211,171,117,.34);color:var(--av-paper)}
+.kelhuri-course .course-hero h1{color:#fffaf0}
+.kelhuri-course .course-eyebrow{color:var(--av-copper-light)}
+.kelhuri-course .course-meta span{color:#f0e5d2;border-color:rgba(244,242,236,.18)}
+.kelhuri-course .course-intro-copy,.kelhuri-course .course-facts,.kelhuri-course .course-lessons-panel{background:var(--av-card);border-color:var(--av-line)}
+.kelhuri-course .course-section-kicker{color:#8a6b43}
+.kelhuri-course .course-section-kicker:before{background:var(--av-copper)}
+.kelhuri-course .course-intro h2,.kelhuri-course .course-lessons-head h2{color:var(--av-forest)}
+.kelhuri-course .course-intro-copy>p:last-child,.kelhuri-course .course-lessons-head p{color:#687168}
+.kelhuri-course .course-fact{border-right-color:var(--av-copper)}
+.kelhuri-course .course-fact strong{color:var(--av-forest)}
+.kelhuri-course .course-fact span{color:var(--av-muted)}
+.kelhuri-course .course-lessons-head{border-bottom-color:#e9e5db}
+.kelhuri-course .lesson-card-link{background:var(--av-card);border-color:#e2ded4;color:var(--av-ink)}
+.kelhuri-course .lesson-card-link:hover{background:#f9faf5;border-color:#b9c5b7}
+.kelhuri-course .lesson-card-number{background:#edf0e8;color:var(--av-forest)}
+.kelhuri-course .lesson-card-arrow{color:var(--av-copper)}
+.kelhuri-course .course-note{background:#f7f3e9;border-color:rgba(179,138,88,.3);color:#6d6659}
+.kelhuri-course .course-note strong{color:#725a37}
+.kelhuri-course .course-note-mark{background:#e8ddc8;color:#795f38}
+.kelhuri-course .av-wrap main>header{background:linear-gradient(125deg,var(--av-charcoal),var(--av-forest));border-color:rgba(211,171,117,.3)}
+.kelhuri-course .av-wrap main>header>p:first-child,.kelhuri-course .av-wrap main>header>p:first-child a{color:var(--av-copper-light)}
+.kelhuri-course .lesson-no{background:var(--av-copper-light);color:var(--av-charcoal)}
+.kelhuri-course .lesson-name,.kelhuri-course .av-wrap main>header h1{color:#fffaf0;border-inline-start-color:var(--av-copper-light)}
+.kelhuri-course .av-wrap main>header>p:last-child{color:rgba(244,242,236,.78)}
+.kelhuri-course .av-wrap main section{background:var(--av-card);border-color:var(--av-line)}
+.kelhuri-course .av-wrap main h2,.kelhuri-course .av-wrap main strong{color:var(--av-forest)}
+.kelhuri-course .av-wrap main section p,.kelhuri-course .av-wrap main section li{color:#4d5950}
+.kelhuri-course .av-wrap main footer{background:#eeeee6;border-color:var(--av-line);color:#606b63}
+.kelhuri-course .lesson-nav a{background:var(--av-card);border-color:#d8ded4;color:var(--av-forest)}
+.kelhuri-course .lesson-nav a:hover{background:#eef2eb;border-color:#aab9aa}
+.kelhuri-course .lesson-nav a:nth-child(2){background:var(--av-forest);border-color:var(--av-forest);color:#fff}
+.kelhuri-course .lesson-nav a:nth-child(2) .lesson-nav-label{color:rgba(255,255,255,.72)}
+.kelhuri-course .lesson-nav a:last-child{background:#f5f2e9;border-color:#d9c9ad;color:var(--av-forest)}
+.kelhuri-course .av-foot{background:var(--av-charcoal);border-top-color:rgba(179,138,88,.6);color:#d9ded8}
+.kelhuri-course .av-foot a{color:var(--av-copper-light)}
+@media(prefers-reduced-motion:no-preference){.kelhuri-course .lesson-card-link,.kelhuri-course .lesson-nav a{transition:background .18s,border-color .18s,color .18s}}
