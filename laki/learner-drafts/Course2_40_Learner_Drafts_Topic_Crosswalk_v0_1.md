@@ -21,8 +21,8 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 | 7 | Interrogatives | Pronouns and determiners | Core interrogative forms; cross-reference indefinite forms in 12 and 31. |
 | 8 | Adverbs | Modifiers | General adverb categories; compare with adverbial use of adjectives in 30. |
 | 9 | Adjectives and comparison | Modifiers | Core adjective lesson; compare with adverbial conversion in 30. |
-| 10 | Cardinal and ordinal numerals | Quantification | Core numeral lesson; check boundaries with classifiers/measure words in 11. |
-| 11 | Classifiers and measure words | Quantification | Keep separate only if examples and teaching outcomes justify it; cross-reference 10. |
+| 10 | Cardinal and ordinal numerals | Quantification | Keep separate: numerical range and ordinal/cardinal systems; cross-reference classifier function in 11. Shared `si čwār gila āyl` [5:45] serves a distinct numerical-range objective here. |
+| 11 | Classifiers and measure words | Quantification | Keep separate: `gila` classifier and `man/qāšoq` measure words; shared [5:45] serves constructional analysis, not a duplicate lesson objective. |
 | 12 | Indefinite pronouns and adjectives | Pronouns and determiners | Distinguish nominal indefinites from negative indefinites in 31 and suffix morphology in 40. |
 | 13 | Causative and transitivizing verbs | Verb morphology and valency | Core valency lesson; compare with light-verb alternations in 38. |
 | 14 | Complex verbs, light verbs and particles | Verb constructions | Broad introductory topic; refine boundaries with 32, 37 and 38 to avoid duplication. |
