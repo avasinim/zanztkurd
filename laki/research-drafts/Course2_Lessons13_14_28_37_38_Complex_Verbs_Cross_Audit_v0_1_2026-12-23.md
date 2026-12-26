@@ -70,3 +70,30 @@ Cross-reference زیاد کرا و سنووری پێنج بابەتی مۆرفۆ
 
 **دۆخی بڵاوکردنەوە:** HOLD  
 **گردەکۆ و کۆکردنەوە:** سابیر ژاکاو
+
+
+## Addendum — refreshed learner lineage and Sorani completion decision (2026-12-26)
+
+The earlier audit's editorial distinctions remain valid; its learner-draft SHA table is historical and has been superseded by the following current working-branch versions:
+
+- Lesson 13: `190bc4c3423ab5422771a23dc47b05d8104c6bf6`
+- Lesson 14: `b7137c1dd8f9b0fbc4e1d9c2bb4a3a20c7c4d07b`
+- Lesson 28: `073856fb812e01cdef9fc2afbaee5705e14126ff`
+- Lesson 37: `fe1ebe645ee7d55197ea7b1730468131cb9ecd7f`
+- Lesson 38: `634d36485581807c39ad941982383c02d2b8dc44`
+
+### Reconfirmed teaching boundaries
+
+- Lesson 13: derivational/transitivity morphology (`-in-/-ān-`, with the limited `-an-` exception kept uncertain); distinguish transitivity change from semantic causation.
+- Lesson 14: broad map of complex-verb patterns, CVC + light verb, and simple verb + postverbal particle. It is the introductory organizer, not a replacement for focused lessons.
+- Lesson 28: independent lexical verb `bī-/bu-` “be/become” with its own paradigm; keep distinct from the light-verb use of `bī-/bu-` in complex predicates. Also distinguish `bīn-` “see” and the unrelated `bin=(y)ān` sequence.
+- Lesson 37: focused postverbal particles `=ōr`, `=(e)r`, `=ā`, and `=ow`, including the one-off/source-attributed evidence; keep clitics, copula and pronoun endings separate.
+- Lesson 38: focused lexical alternation between light verbs `kird-/ka-` and `bī-/bu-` with CVCs, and the reported transitivity/passive-like contrast. It does not license a productive rule for every CVC.
+
+**Decision: KEEP all five distinct + cross-reference.** Lesson 14 remains the overview; 37 details the postverbal-particle subset; 38 details the light-verb lexical alternation; 13 teaches a different valency-changing morphology; 28 is the independent lexical verb case study. The same written `=ā` in Lessons 28 and 37 is not enough to assume identical function. Likewise, `bī-/bu-` as an independent verb in 28 must not be conflated with its light-verb function in 14/38.
+
+### Readiness and release boundary
+
+The Sorani learner drafts may continue without blanket speaker approval, WAV listening, or print-image checks. Those checks remain specific to claims that require them. This is not a new audio/print verification. Final syllabus numbering, proofreading, RTL/mobile/print/accessibility QA, rights and owner release approval remain separate. Earlier `HOLD` wording in this audit refers to publication/release, not a prohibition on finishing Sorani learner content.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
