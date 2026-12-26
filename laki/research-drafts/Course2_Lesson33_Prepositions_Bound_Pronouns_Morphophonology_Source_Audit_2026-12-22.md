@@ -98,3 +98,15 @@ Belelli, Sara. 2021. The Laki Variety of Harsin: Grammar, Texts, Lexicon. Univer
 - Printed pp.68, 135–136؛ WAV/transcript locators [2:58], [4:62], [3:6], [3:20], [6:11], [1:52], [2:91], [7:17]؛ Harsin speaker validation و Sorani/teaching proofreading هێشتا ماون. Lesson33 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
 
 **کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
+
+## QAی ستاتیکی و هاوتاکردنی SHA — 2026-12-25
+
+- Learner draftی پشکنراو: `laki/learner-drafts/Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.md`؛ SHA `7e19ffb3d9cf1af017c38db7aee7f5787ec75c1b`؛ 148 هێڵ. SHAی ناو تۆمارە کۆنەکانی audit لە هەندێک شوێندا کۆنە؛ ئەم تۆمارە SHAی ئێستا بە بنەما وەردەگرێت.
+- 5 ڕاهێنان، 5 پرسیاری تاقیکردنەوە بە 15 هەڵبژاردەی أ/ب/ج، 4 پرسیاری شیکاری و 4 خاڵی وەڵامی شیکاری هەن.
+- کلیلی تاقیکردنەوە بەراورد کرا: ١-أ، ٢-أ، ٣-ب، ٤-أ، ٥-ب؛ وەڵامەکان لەگەڵ ناوەڕۆکی وانە و هەڵبژاردەکان هاوتان.
+- نموونەکانی (248)–(252) لە auditی سەرچاوەدا بە فۆرم و glossی سەرچاوە پارێزراون. `EU?` هێشتا نیشانەی گومانە؛ `=a`ی `DRCT` لە `=a`ی `IND` جیا کراوەتەوە؛ `ařā=y` و `ař=e` و `ařyān` بەبێ یەکخستنەوەی ساختە هێڵدراونەتەوە.
+- فۆتری کۆتایی یەک جارە و لە دواهێڵدایە؛ نیم‌مەودا 0؛ triple-ی=0؛ U+FFFD=0؛ bidi controls=0؛ 6 هێڵی خشتەی Markdown هەیە.
+
+پشکنینی ئەم هەنگاوە تەنیا static/lineage ـە و learner draft دەستکاری نەکرا. پشکنینی وێنەی چاپکراوی pp.68، 135–136، گوێگرتن و هاوتەریبکردنی WAV بۆ locator ـەکانی [2:58]، [4:62]، [3:6]، [3:20]، [6:11]، [1:52]، [2:91] و [7:17]، پەسەندی قسەکەری هارسین و proofreadingی سۆرانی هێشتا ماون. دۆخی بڵاوکردنەوە `HOLD` ـە؛ `main`/catalog/manifest و ماڵپەڕی زیندوو نەگۆڕدراون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
