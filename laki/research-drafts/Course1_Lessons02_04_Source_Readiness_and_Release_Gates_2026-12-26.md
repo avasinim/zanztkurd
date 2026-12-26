@@ -140,12 +140,16 @@ The 24-entry source list and the distinction between /ŋ, ɫ, ř/ (uncertain pho
 The selected consonant-contrast examples in subsection 6-b were checked against the accessible source text for printed pp.48–49 (§2.1.2). The learner draft now cites pp.48–49 rather than p.50 and preserves the source forms `mān/māŋ`, `bār/bāɫ`, `pař/pal`, and `parī/pařī`, with their source glosses. The three uncertain phonemic-status markers remain explicitly qualified. This is a text-layer verification; no corpus audio was listened to.
 
 ### Lesson 04
-A direct check of Table 6 (printed p.60) found two transcription errors in the learner chart: `māl` and `silm` used plain `/l/`, while the source forms are `māɫ` and `siɫm` with dark lateral `/ɫ/`. The learner chart has been corrected accordingly.
+The authoritative text-layer audit for Table 6 (printed p.60), recorded in `Course1_Lesson04_Harsin_Syllable_Structure_Source_Audit_2026-12-22.md` §§11 and 13, confirms the source spellings `māl` and `silm`. A later attempted change to `māɫ` and `siɫm` was incorrect and has been reverted. The learner table now matches the audited source spellings.
 
-A separate source-text discrepancy remains open for the derived form meaning ‘Kurdish’: one accessible PDF text layer renders the syllabification as `kwir.dī`, while another searchable rendering gives `kuwir.dī`. The learner draft's existing `kuwir.dī` should not be treated as finally settled until the exact printed page image (p.63) is checked. Keep this item on HOLD; do not normalize the two renderings or present them as dialect variants.
+For the derived form meaning ‘Kurdish’, the same source audit records the corrected reading `kord` → `kuwir.dī` in §2.4.2 (p.63). The learner table's inconsistent source-form entry `kwirdī` has been corrected to `kuwir.dī`. The earlier note claiming an unresolved `kwir.dī`/`kuwir.dī` source conflict is withdrawn: the text-layer audit already resolved that earlier OCR/rendering variant in favour of `kuwir.dī`. Printed-page image review is still desirable, but this is no longer recorded as an unresolved text-layer discrepancy.
 
 ### Remaining release gates
 - Printed-page image review for Table 4, Table 5, Table 6 and example rows remains outstanding.
 - Corpus audio listening and stable locator alignment remain outstanding where pronunciation/connected-speech claims depend on audio.
 - Sorani proofreading and Harsin speaker/teacher review remain outstanding.
 - No Avasin grapheme rule is inferred from these IPA/transcription examples.
+
+## Correction notice — 2026-12-26 (supersedes the mistaken 2026-12-26 Lesson 04 note)
+
+A re-read of the earlier Lesson 04 source audit showed that Table 6 had already been verified as `māl` and `silm` from Belelli (2021), §2.4, p.60. The temporary substitution `māɫ`/`siɫm` was not supported by the source and has been reverted in the learner draft. The same earlier audit records `kord` → `kuwir.dī` on p.63; therefore the learner row's `kwirdī` source-form typo was corrected to `kuwir.dī`, and the alleged `kwir.dī` versus `kuwir.dī` conflict is closed at the text-layer level. These corrections are documented transparently; the page-image/audio/speaker gates remain open.
