@@ -24,8 +24,8 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 | 10 | Cardinal and ordinal numerals | Quantification | Keep separate: numerical range and ordinal/cardinal systems; cross-reference classifier function in 11. Shared `si čwār gila āyl` [5:45] serves a distinct numerical-range objective here. |
 | 11 | Classifiers and measure words | Quantification | Keep separate: `gila` classifier and `man/qāšoq` measure words; shared [5:45] serves constructional analysis, not a duplicate lesson objective. |
 | 12 | Indefinite pronouns and adjectives | Pronouns and determiners | Lexical indefinite forms/functions (`kas(ī)`, `yak(ī)`, `har`, `hüč`, etc.); 31 treats polarity-sensitive constructions, 40 bound nominal suffixes. |
-| 13 | Causative and transitivizing verbs | Verb morphology and valency | Core valency lesson; compare with light-verb alternations in 38. |
-| 14 | Complex verbs, light verbs and particles | Verb constructions | Broad introductory topic; refine boundaries with 32, 37 and 38 to avoid duplication. |
+| 13 | Causative and transitivizing verbs | Verb morphology and valency | Keep distinct: `-in-/-ān-` transitivity morphology; distinguish transitivity change from semantic causation. Cross-reference lexical light-verb alternation in 38. |
+| 14 | Complex verbs, light verbs and particles | Verb constructions | Keep as the overview: CVC + light verb and simple verb + postverbal particle; 37 and 38 are focused extensions, not duplicates. |
 | 15 | Present clitic copula | Verbal inflection | Keep distinct from homographic/related clitic uses; source analysis must distinguish functions. |
 | 16 | Discourse particles and additive clitic | Discourse and clitics | Keep discourse function separate from postverbal verbal particles in 37. |
 | 17 | Personal endings | Verbal inflection | Core agreement lesson; align forms with tense/mood lessons 19, 23 and 24. |
@@ -39,7 +39,7 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 | 25 | Passive constructions | Voice and valency | Keep distinct from causative/transitivizing patterns in 13; contrast only where sourced. |
 | 26 | Reflexive and reciprocal forms | Voice and argument structure | Cross-reference bound pronouns in 5 and verb morphology in 24. |
 | 27 | Relative and demonstrative particles | Clause structure | Distinguish particles from demonstrative pronouns/adjectives in 6. |
-| 28 | Verb bīn ‘be/become’ | Lexical verb classes | Lexical/grammatical case study; compare with light-verb patterns in 14 and 38. |
+| 28 | Verb bīn ‘be/become’ | Lexical verb classes | Keep distinct: independent lexical `bī-/bu-` paradigm, unlike light-verb `bī-/bu-` in 14/38; distinguish `bīn-` “see” and `bin=(y)ān`. |
 | 29 | Modal and negative prefixes | Verb morphology | Coordinate with mood lesson 23; do not duplicate negative indefinite forms in 31. |
 | 30 | Adjectives used adverbially | Modifiers | Likely a subsection or advanced extension of 8–9; decide whether independent lesson is pedagogically justified. |
 | 31 | Negative indefinites | Polarity and indefinites | Keep separate from lexical indefinites in 12: teach `hīčka`, `hüč_kas`, `hīč_ahad-ī` and clause/verbal negation; do not decompose uncertain forms or infer a full negative-concord rule. |
@@ -48,8 +48,8 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 | 34 | Circumpositions and postposed clitics | Adpositions and clitics | Specialized continuation of 3 and 32; preserve unclear source analyses as unresolved. |
 | 35 | Secondary prepositions arin/varin | Adpositions | Subtopic of 3/33; decide whether standalone lesson or section based on scope and assessment. |
 | 36 | Disjunctive and negative paired conjunctions | Clause linking | Specialized continuation of 4; avoid inventing unattested sentence examples. |
-| 37 | Postverbal particle functions | Clitics and particles | Advanced extension of 14/16/32; keep lexical particles separate from discourse particles. |
-| 38 | Complex verbs and light-verb lexical alternation | Verb constructions | Refines broad topic 14 and valency topic 13; decide whether to merge or retain as advanced lesson. |
+| 37 | Postverbal particle functions | Clitics and particles | Focused extension of 14: `=ōr`, `=(e)r`, `=ā`, `=ow`; distinguish particles from copula/pronoun clitics and retain one-off/source-attributed evidence. |
+| 38 | Complex verbs and light-verb lexical alternation | Verb constructions | Keep distinct as focused extension of 14: lexical choice `kird-/ka-` vs `bī-/bu-` with CVCs; do not infer a productive rule for every CVC. |
 | 39 | Definite suffix versus clitic =a | Nominal morphology | Focused `-a/-ka` versus token-specific `=a` (`IND`/`DRCT`/`COP.PRS.3SG`); preserve stress and distinguish vocative evidence. |
 | 40 | Indefinite suffixes -e, -ī, -īk | Nominal morphology | Focused bound suffix morphology; keep lexical indefinites in 12 separate, retain `-ī` variant before a clitic, and gloss each following clitic independently. |
 
