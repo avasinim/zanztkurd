@@ -162,3 +162,7 @@ Markdown `ff7aef3` and HTML `acac124`: clarified that nominal/adjectival predica
 ### 2026-12-26 — Lesson 19 evidence-status alignment
 
 HTML commit `5210d65`: removed contradictory statements about Khanian examples. Two conditional examples previously directly verified in the Latin source remain internal evidence only; no speculative Arabic-script conversion. Clarified that Sayeh pp. 122–126 were previously visually checked but table transcription is incomplete. Normalized cover title. No fresh PDF review or native-speaker approval.
+
+### 2026-12-26 — Lesson 20 final consolidation
+
+HTML commit `9374593`: aligned Sayeh and Khanian source titles with verified covers. Lesson 20 remains the twentieth course lesson, not an appendix. Its Sorani consolidation is still draft, not native Kelhuri learner prose. No fresh PDF review or release approval.
