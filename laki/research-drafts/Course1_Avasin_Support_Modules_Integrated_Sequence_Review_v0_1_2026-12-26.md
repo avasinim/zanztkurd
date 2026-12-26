@@ -42,7 +42,7 @@ New blob SHA: `614bb9ea59e6bc1d5a48cadd007f652f6f47dc45`; commit: `f750eefd7f9cd
 
 ## 5. Release and next work
 
-**HOLD.** These modules remain unnumbered support drafts. They require owner approval of scope, Sorani proofreading, review of Avasin project policy, Unicode/RTL and print/mobile checks, and teacher/speaker review where Laki forms or claims are involved. They must not be used to imply that a complete Laki orthographic standard has been approved.
+**Current status (2026-12-26):** These modules remain unnumbered support drafts, not an approved numbered syllabus. Their learner-facing explanations are in Sorani; speaker approval and audio checks are not general prerequisites for completing that prose. Before formal publication, the project owner still needs to approve their scope and the proposed Avasin editorial policy, and the files need RTL/Unicode, mobile, print and accessibility QA. Teacher/speaker review applies only to specific Laki forms or linguistic claims that actually require it. These modules do not establish a Laki-wide orthographic standard.
 
 Next safe task: run a consistency pass over the four support modules for repeated rules, cross-reference targets, section order and footer placement, then record the owner-approved relationship of these support modules to the two courses.
 
@@ -65,3 +65,12 @@ A second pass checked the four source modules' current headings, numbered-sectio
 **Interpretation:** Removing the unverified syllabus labels does not remove lesson content. It prevents proposed support modules from appearing to have a confirmed historical place in the official course sequence. The four modules remain unnumbered support drafts. No Laki form, linguistic rule, or official lesson number was added.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٨. نوێکردنەوەی دۆخ — 2026-12-26
+
+- کاری کۆتایی و کلیلی وەڵام بۆ مۆدیولی سیستەمی نووسین و مۆدیولی سنووری وشە/نیم‌مەودا زیاد کرا.
+- مۆدیولی خاڵبەندی پێشتر ئەرکی کرداری و rubric ـی هەبوو؛ مۆدیولی نووسینی دەقیش ئەرکی کۆتایی و چالاکیی یەکخراوی هەبوو.
+- هەموو چوار مۆدیول ڕاهێنان و تاقیکردنەوە و کاری کۆتایییان هەیە؛ کاری کۆتایییان بە دەقی سۆرانییە و هیچ فۆرمی نوێی لەکی دروست ناکەن.
+- پەسەندی قسەکەری هەرسین و گوێگرتن لە WAV مەرجی گشتیی تەواوکردنی دەقی سۆرانی نین. پشکنینیان تەنیا بۆ بانگەشە و فۆرمی لەکیی دیاریکراوی پێویست بە بەڵگە ماوەتەوە.
+- ئەم چوار مۆدیولە هێشتا بێ‌ژمارەن؛ ژمارەدانان و پەیوەندییان بە سیلابسی فەرمی بێ بڕیاری خاوەن پڕۆژە ناگۆڕدرێت.
