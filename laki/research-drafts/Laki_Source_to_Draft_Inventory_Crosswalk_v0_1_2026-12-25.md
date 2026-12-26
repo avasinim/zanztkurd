@@ -247,3 +247,15 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 **Disposition:** Lessons 29–32 remain Sorani teaching drafts, not final Laki-language lessons. All remain `HOLD`; no course renumbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-25 — Course 2 Lessons 33–36 integrated readiness review
+
+- Integrated audit: `laki/research-drafts/Course2_Lessons33_36_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md` (commit `531e39672203d04554081ce62d3a79494ee01431`).
+- Current learner draft SHAs verified: L33 `7e19ffb3d9cf1af017c38db7aee7f5787ec75c1b`; L34 `86f5d8f30c20ccf8faaa1a41c5ee126442ddcb28`; L35 `e5bd20aeea9851bfe15cc7f3a03af3d4845d7212`; L36 `c94a80793e118358dbe82eab91d6dc9a34b256bf`.
+- Static checks: all four contain exercises, tests, sources and one footer; no triple-yeh, U+FFFD or bidi controls. L35 has 4 U+200C and L36 has 1; L33/L34 have none.
+- L33: preserve `EU?`, the distinction between `DRCT` and `IND` `=a`, and `ařyān` vs unrecorded `*ařāyān`; printed pages, WAV, speaker and Sorani review remain open.
+- L34: preserve `=POST` vs `=PART`, uncertain relation, possible southern Kurdish `=ava`, and unclear function of (292)–(293); p.142 image, WAV, speaker and Sorani review remain open.
+- L35: `arin=e` Goal/Recipient, `arin=ī` Source/Origin, `varin=ī=a` Means/Instrument; final `=a` is `IND`. Printed p.141 image, lexicon p.448, WAV, speaker and Sorani review remain open.
+- L36: retain corrected `baʕdan=a`, `ařā`, `řün=a` (‘butter’); distinguish single/paired `yā`; example (412) is direct corpus evidence at §3.14.1 p.196, not §3.12. Printed pages, fresh check of (412), WAV, speaker and Sorani review remain open.
+- **Disposition:** all four remain HOLD; no audio listening, speaker approval, syllabus renumbering, main/production/live-site change is claimed.
