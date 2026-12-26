@@ -93,3 +93,35 @@ Audio remains a supplementary evidence gate for audio-dependent claims; its abse
 **HOLD — no publication or activation.** This plan identifies safe work that can proceed now and explicitly protects against invented titles, examples, paradigms and generalizations. It does not renumber files, modify the catalogue, change `main`, or deploy the site.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 8. Required evidence-ledger record for every learner example — 2026-12-26
+
+To prevent source forms, editorial spellings and linguistic interpretations from being silently merged, every example used in a learner-facing unit must have one traceable record. The following fields are mandatory; a field may be marked **not reported**, **not recoverable**, or **not yet checked**, but must not be filled by inference.
+
+| Field | Required entry | Editorial rule |
+|---|---|---|
+| Example ID | Stable lesson-local ID and source example number, if present | Never renumber the source example to match lesson order |
+| Variety and speaker scope | Named variety; speaker/corpus scope if known | Do not label a Harsin form simply “Laki” without qualification |
+| Source locator | Work, edition/version, printed page, section/table, corpus/audio locator | Keep print-page and PDF-page references distinct where they differ |
+| Source form | Exact diplomatic form, including diacritics and punctuation | Preserve variants; do not normalize silently |
+| Segmentation | Source segmentation, if supplied; otherwise “not supplied” | Do not infer morpheme boundaries from translation alone |
+| Word-by-word gloss | Exact source gloss | Preserve person/number and uncertainty markers exactly |
+| Translation | Exact source translation, separately from gloss | Record contradictions rather than choosing a preferred reading |
+| Linguistic analysis | What the source explicitly states, separated from editor interpretation | Label any interpretation as provisional and cite its evidence |
+| Media status | Print image checked? Audio listened to? Locator aligned? | “File exists” is not equivalent to “listened to” or “verified” |
+| Review status | Speaker/teacher review, editorial proofread, date and reviewer role | Do not imply approval where no review has occurred |
+| Avasin presentation | Proposed learner-facing rendering, if any | Keep this separate from the source form; do not present a proposal as an established Laki standard |
+
+### Minimum acceptance test before an example is taught
+
+1. A reader can return from the learner page to the exact source location.
+2. The source form, gloss and translation are independently visible and have not been harmonized by guesswork.
+3. Variety attribution is explicit and no broader than the evidence.
+4. Uncertain segmentation, glosses and competing readings remain visibly uncertain.
+5. Any claimed audio or image verification records the action actually performed.
+6. The learner exercise tests only distinctions that the lesson has taught and the source record supports.
+
+If any of tests 1–4 fails, the example may appear only in an explicitly labelled research note, not as a settled learner model. If tests 5–6 fail, the claim or exercise must be narrowed; missing audio alone does not prevent text-only editing.
+
+**Scope:** this is an editorial control for future and existing examples in both courses. It does not create new Laki forms, approve a syllabus, or change any lesson's release status. Existing lessons remain subject to their own source audits and review gates.
