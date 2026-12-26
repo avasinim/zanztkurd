@@ -88,6 +88,7 @@ def main():
                         errors.append(f"Missing course navigation link: {relative_lesson}")
     landing = ROOT / "kelhuri-grammar.html"
     learning = ROOT / "learning.html"
+    dashboard = ROOT / "dashboard.html"
     if not landing.is_file() or not learning.is_file():
         errors.append("Missing Avasin course landing page or learning catalog")
     else:
@@ -103,6 +104,16 @@ def main():
             errors.append("Avasin Kelhuri landing page is missing its 20-lesson catalog link")
         if "courses/kelhuri-grammar/draft-index.html" not in learning_page.lesson_links:
             errors.append("Avasin learning catalog is not linked directly to the verified 20-lesson catalog")
+        if not dashboard.is_file():
+            errors.append("Missing Avasin student dashboard")
+        else:
+            dashboard_content = dashboard.read_text(encoding="utf-8")
+            dashboard_page = StudentHTML()
+            dashboard_page.feed(dashboard_content)
+            if "kelhuriGrammarCourseCard" not in dashboard_content or "courses/kelhuri-grammar/draft-index.html" not in dashboard_page.lesson_links:
+                errors.append("Avasin student dashboard is missing the released 20-lesson Kelhuri course card")
+            if "تۆمارکردن و شوێنکەوتنی پێشکەوتنی ئەم کۆرسە" not in dashboard_content:
+                errors.append("Student dashboard must disclose that Kelhuri enrollment and progress tracking are not active")
         if "Supabase" not in landing_content or "چالاک نەکراون" not in landing_content:
             errors.append("Landing page must disclose that student progress and Supabase sync are not active")
     if not GATE.is_file():
