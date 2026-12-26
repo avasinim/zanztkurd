@@ -170,3 +170,7 @@ HTML commit `9374593`: aligned Sayeh and Khanian source titles with verified cov
 ### 2026-12-26 — Draft navigation count
 
 Checked `draft-index.html`: exactly 20 lesson links, all unique, lesson-01.html through lesson-20.html, none missing. Index retains noindex. This checks link inventory only, not destination rendering or deployment.
+
+### 2026-12-26 — Full HTML destination and navigation audit
+
+Fetched draft-index.html and every lesson-01.html through lesson-20.html directly from the feature branch. All 20 destination files exist; each has the expected previous/next lesson links (where applicable), a draft-index.html return link, lang="ckb", and noindex. No missing or broken internal lesson targets were found. This is static source validation only, not browser rendering, CI, deployment, or release approval. Learner prose remains Sorani draft pending authentic Kelhuri review.
