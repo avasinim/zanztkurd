@@ -119,3 +119,15 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - پشکنینی ئێستا static/lineage ـە؛ وێنەی printed pp.116–117 و p.55، WAV/transcript locators [4:139], [7:2], [4:129], [1:18], [3:14]، Harsin speaker validation و Sorani/teaching proofreading هێشتا ماون. Lesson31 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
 
 **کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
+
+## QAی ستاتیکی و هاوتاکردنی SHA — 2026-12-25
+
+- Learner draftی پشکنراو: `laki/learner-drafts/Course2_Lesson31_Harsini_Negative_Indefinites_Learner_Draft_2026-12-22.md`؛ SHA `2ddaa9bc230046fc803bb02b17e4c2e95675c6a9`؛ 144 هێڵ.
+- ٥ ڕاهێنان، ٥ پرسیاری تاقیکردنەوە (١٣ هەڵبژاردە بە پیتی أ/ب/ج)، ٤ پرسیاری شیکاری و ٤ خاڵی وەڵامی ڕێنمایی هەن.
+- کلیلی تاقیکردنەوە لە دەقی ئێستادا: ١-أ، ٢-ب، ٣-ب، ٤-ب، ٥-ب. ئەمە تەنیا هاوتاییی دەقی کلیلی وەڵامە؛ پشکنینی فێرکاریی سەربەخۆ نییە.
+- خشتەی بەراوردی ٥ ڕیزی نموونەیی هەیە؛ نموونەکانی (196)–(200) و فۆرمی چاککراوی `hīčka` لە audit ـەکەدا بەراورد کراون. `hīčka` بەبێ بەڵگە بە `hīč-ka` دابەش نەکراوە؛ `-y` لە `xwidā-y` ـە؛ `=a`ی `DRCT` لە `ni-`ی نەرێنی جیا کراوەتەوە.
+- فۆتری کۆتایی یەک جارە و لە دواهێڵدایە؛ نیم‌مەودا 6؛ triple-ی=0؛ U+FFFD=0؛ bidi controls=0؛ 7 هێڵی خشتەی Markdown هەیە.
+
+پشکنینی ئەم هەنگاوە تەنیا static/lineage ـە. پشکنینی وێنەی چاپکراوی pp.116–117 و p.55، گوێگرتن و هاوتەریبکردنی WAV بۆ locator ـەکانی [4:139]، [7:2]، [4:129]، [1:18] و [3:14]، پەسەندی قسەکەری هارسین و proofreadingی سۆرانی هێشتا ماون. دۆخی بڵاوکردنەوە `HOLD` ـە؛ learner draft دەستکاری نەکرا، `main`/catalog/manifest و ماڵپەڕی زیندوو نەگۆڕدراون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
