@@ -170,7 +170,7 @@
 
 
 
-## ١٣. ڕاهێنانی بەڵگەدار لەسەر نموونەکانی وانەی ٥
+## ١٤. ڕاهێنانی بەڵگەدار لەسەر نموونەکانی وانەی ٥
 
 ئەم ڕاهێنانە لەسەر تۆمارەکانی (20) و (21)ی سەرچاوەی Belelli (2021)، §2.5.3، p.68 دامەزراوە. فۆرمی سەرچاوە و locatorی corpus وەک خۆیان پارێزراون؛ دەنگدراوەکان تەنیا ئەو بەشانەن کە لە تۆماری بەڵگەدا دیاری کراون.
 
@@ -201,7 +201,7 @@
 
 **سنووری پشکنین:** WAVەکان لەم هەنگاوەدا گوێیان لێ نەگیراوە و alignmentی دەنگی نوێ نەکراوە. ئەم ڕاهێنانە تەنیا زانیاریی تۆماری بەڵگە بەکاردەهێنێت؛ نابێت وەک پشتڕاستکردنەوەی دەنگی نوێ بخوێندرێتەوە.
 
-## ١٤. سەرچاوەکان و سنووری بەڵگە
+## ١٥. سەرچاوەکان و سنووری بەڵگە
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. DOI: 10.20378/irb-51703. بۆ نموونە و locatorی شێوەزاری هەرسین؛ نابێت بێ بەڵگە بۆ هەموو لەکی گشتێندرێت.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. DOI: 10.48564/unibafd-53x0k-zxv69.
 - Ahmadi, Sina; Azin, Zahra; Belelli, Sara; Anastasopoulos, Antonios. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the Second Workshop on NLP Applications to Field Linguistics*, pp. 52–63. https://aclanthology.org/2023.fieldmatters-1.7/.
