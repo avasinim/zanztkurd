@@ -148,3 +148,9 @@ PDFی سایە و خانیان لە کتێبخانەی فایلەکان بەرد
 
 - HTML و Markdownی وانەی فەرمان و نەرێکردنەوە بەراورد کران؛ چوار بەشی HTML پوختەی هەمان بابەتەکانی Markdown دەگرنەوە. ناوی سەرچاوەی HTML بۆ «ڕێزمانی زاری کەڵهوڕی» ڕاست کرایەوە.
 - پشکنینی سەردێڕ و ناسنامەی سەرچاوە بە مانای پشکنینی نوێی هەموو فۆرمەکان لە PDF نییە. HTML هێشتا `lang="ckb"` و `noindex, nofollow` ـە؛ بڵاوکردنەوە نەکرا.
+
+## 2026-12-26 — Lesson 17 consolidation
+
+- Markdown and HTML: removed duplicate adverb classification section, retained detailed functional/semantic versus structural distinction, normalized heading sequence and printed source title.
+- Commits: `1f18cc8` (Markdown), `278e988` (HTML).
+- Existing source examples preserved. No new complete PDF review or native-speaker approval; learner release gate remains blocked pending authentic Kelhuri prose.
