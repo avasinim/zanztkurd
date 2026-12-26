@@ -178,3 +178,11 @@ Fetched draft-index.html and every lesson-01.html through lesson-20.html directl
 ### 2026-12-26 — Sorani static release preparation
 
 Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani) explanations, superseding the earlier requirement for native Kelhuri learner prose. Printed Kelhuri forms remain unchanged. The index and Learning page now identify 20 lessons and the explanation language; all 20 lesson pages and the index have had noindex removed. The student-release validator now includes lesson 20 and accepts ckb metadata, with the current authorization recorded in STUDENT_RELEASE_GATE.md. Research validator lesson-10 filename mismatch corrected. Static HTML release only; no student progress, database, migration, or Supabase changes. Deployment and live availability still require verification.
+
+
+## ٢٦-١٢-٢٠٢٦ — ڕاستکردنەوەی واتای «هاتێ» لە وانەی ٩
+
+- بەراوردی دەقی خوێندکاری `lesson-09.html` لەگەڵ پاشکۆی پشکنینی سایە (چاپ ٥١) نیشانی دا کە سەردێڕ و ڕوونکردنەوەی پێشوو «توانایی یان ڕێگەپێدان» لە هاوتای چاپکراوی **may** فراوانتر بوو.
+- سەردێڕ و دەق ڕاست کرانەوە بۆ «دەربڕینی ڕەنگە (may)» و بە ڕوونی سنووری گشتی‌کردنەوەی واتا دانرا؛ هیچ فۆرم یان نموونەی نوێ زیاد نەکرا.
+- پاشکۆی بەڵگەیی پێشوو: `SOURCE_REVIEW_LESSON_09_SAYEH_2026-12-25.md`؛ وەشانی HTMLی نوێ لە کۆمیتی ئەم نوێکردنەوەیەدا.
+- ئەم ڕاستکردنەوەیە تەنها وردکردنەوەی هاوتای واتاییە؛ پەسەندی قسەکەری شارەزا یان چالاککردنی کۆرس نییە.
