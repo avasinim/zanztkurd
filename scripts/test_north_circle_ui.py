@@ -137,12 +137,12 @@ class NorthCircleBrowserTests(unittest.TestCase):
         page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
         page.locator('a[href="laki-course-1.html"]').click()
         self.assertTrue(page.url.endswith("/laki-course-1.html"))
-        self.assertTrue(page.get_by_role("heading", name="ڕێنووسی سەرەتاییی لەکی").is_visible())
+        page.get_by_role("heading", name="ڕێنووسی سەرەتاییی لەکی").wait_for(state="visible", timeout=5000)
         self.assertIn("هێشتا بڵاونەکراوەتەوە", page.locator("main").inner_text())
         page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
         page.locator('a[href="laki-course-2.html"]').click()
         self.assertTrue(page.url.endswith("/laki-course-2.html"))
-        self.assertTrue(page.get_by_role("heading", name="ڕێزمان و مۆرفۆلۆژیی لەکی").is_visible())
+        page.get_by_role("heading", name="ڕێزمان و مۆرفۆلۆژیی لەکی").wait_for(state="visible", timeout=5000)
         self.assertIn("٢٤ بابەتی پێشنیارکراو", page.locator("main").inner_text())
 
     def test_laki_course_preview_pages_mobile_layout(self):
