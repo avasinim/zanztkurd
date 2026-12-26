@@ -429,3 +429,10 @@ SHAی نوێی ڕاپۆرت: `914bcba3b1d6290c392445f6b2988303d9e7dbc0`
 ئەمە چاکسازیی بەدواداچوونی وەشانە؛ دۆخی پڕۆژە `HOLD` دەمێنێتەوە. هیچ گۆڕانکارییەک لە `main`، catalog یان ماڵپەڕی زیندوو نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Course 1 Proposed Topic20 — applied evidence exercise — 2026-12-26
+
+Updated `laki/learner-drafts/Course1_Proposed_Topic20_Compounds_and_Nominal_Structure_Evidence_Learner_Draft_2026-12-23.md` with a four-question applied activity and answer key using only the two already documented Harsin-Harsini examples `māŋašöw` and `pīražin` from Belelli (2021), §4.3.2, pp.222–225. The activity tests preservation of source forms, separation of source form from morphological segmentation, the distinction between internal linker `-a-` and clitic notation `=a`, and the limit of generalization to Harsini Harsin. A four-point rubric is included. No new Laki form, morpheme, translation, dialect claim, or Avasin spelling rule was introduced. The lesson remains proposed and HOLD pending teacher/speaker review, Sorani proofreading, and syllabus decision.
+
+Learner draft blob SHA after write: `dc718d8eb94f5539cbe24736ce35083b69383af8`; commit: `55ac838d2b7c9aff49ac65ab3b294f3b45014083`.
