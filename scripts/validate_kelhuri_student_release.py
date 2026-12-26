@@ -61,6 +61,10 @@ class StudentHTML(HTMLParser):
             self._main_depth -= 1
 
 def main():
+    mode = sys.argv[1] if len(sys.argv) > 1 else 'pre-release'
+    if mode not in ('pre-release', 'active'):
+        print('Usage: validate_kelhuri_student_release.py [pre-release|active]')
+        return 2
     errors = []
     for name in PAGES:
         path = name
@@ -127,8 +131,12 @@ def main():
             for token in ['kelhuri-grammar-20', 'lesson_progress', 'complete_lesson', 'TOTAL=20']:
                 if token not in progress_content:
                     errors.append(f"Kelhuri progress script missing required integration: {token}")
-        if "Supabase" not in landing_content or "چالاک نەکراون" not in landing_content:
-            errors.append("Landing page must disclose that student progress and Supabase sync are not active")
+        if "Supabase" not in landing_content:
+            errors.append("Landing page must describe Supabase integration")
+        if mode == "pre-release" and "چالاک نەکراون" not in landing_content:
+            errors.append("Pre-release landing page must disclose inactive student progress")
+        if mode == "active" and "چالاک نەکراون" in landing_content:
+            errors.append("Active landing page still discloses inactive student progress")
     if not GATE.is_file():
         errors.append("Missing student release gate")
     else:
