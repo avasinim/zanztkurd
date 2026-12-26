@@ -98,3 +98,10 @@ Learner draft بە SHAی `109a7168104187fd975b503cddad664701181dd6` دووبار
 ئەمە QAی دەق و پێکهاتەیە؛ پشکنینی وێنەی چاپکراوی pp.121–124، گوێگرتن لە WAV، پشتڕاستکردنەوەی فۆرمەکانی ڕاپرسی/DoBeS، پەسەندی قسەکەری هارسین و proofreadingی سۆرانی لەم هەنگاوەدا ئەنجام نەدراون. هیچ گۆڕانکارییەک لە learner draft، `main`، catalog، manifest یان ماڵپەڕی زیندوو نەکرا. دۆخی بڵاوکردنەوە هەر `HOLD` ـە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-26 addendum — cross-lesson scope
+
+Lesson 10 uses `si čwār gila āyl` [5:45] for approximate numerical range; the same attested example appears in Lesson 11 to teach the internal structure numeral + classifier + counted noun. Retain the example in both lessons because the learning objectives differ. `dö si gila dit` [5:19–5:20] and `si gila dit` [7:1–7:2] are separate cited tokens/examples and must not be collapsed. Lesson 11 remains the detailed home for classifier `gila` and measure words `man/qāšoq`.
+
+Sorani learner content is ready to proceed; source-image/audio checks remain claim-specific and were not performed in this addendum. Publication readiness and technical QA remain separate.
