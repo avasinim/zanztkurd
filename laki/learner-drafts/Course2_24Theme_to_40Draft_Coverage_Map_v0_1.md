@@ -170,7 +170,7 @@ Status: SORANI METHODOLOGY DRAFT CREATED; HARSINI-SPECIFIC MATCHED DATA AND FULL
 
 ## Addendum — direct Harsin relative-clause order evidence for Theme 22 (2026-12-26)
 
-The Theme 22 Sorani methodology candidate now includes a bounded case study from Course2 Lesson27, example (67), Belelli (2021:86), corpus locator [4:126]: `nām qār-al=ī gi dir-in`. The lesson's segmentation/gloss identifies `qār-al=ī` as the head noun phrase with the relative marker, `gi` as the relative-clause introducer, and `dir-in` as the clause verb. This supports a local observation about the order within this attested relative-clause construction. It does not establish a general Harsin main-clause SOV rule or a universal Laki word-order rule.
+The Theme 22 Sorani methodology candidate now includes a bounded case study from Course2 Lesson27, example (67), Belelli (2021:86), corpus locator [4:126]: `nám qār-al=ī gi dir-in`. The lesson's segmentation/gloss identifies `qār-al=ī` as the head noun phrase with the relative marker, `gi` as the relative-clause introducer, and `dir-in` as the clause verb. This supports a local observation about the order within this attested relative-clause construction. It does not establish a general Harsin main-clause SOV rule or a universal Laki word-order rule.
 
 The candidate, coverage map and progress supplement now distinguish this direct Harsin example from comparative typological pointers. Further matched examples from main, interrogative, negative and other subordinate clauses are still required before broad claims can be made.
 
