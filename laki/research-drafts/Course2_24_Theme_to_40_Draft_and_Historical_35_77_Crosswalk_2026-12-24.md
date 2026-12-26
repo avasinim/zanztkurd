@@ -85,4 +85,20 @@ Create the corresponding Course1 source-to-draft map, then conduct owner-level c
 ## Safety and change record
 This is a research-only crosswalk. No learner draft, numbering, syllabus manifest, catalog, `main`, production data, or live site was changed. Course2 remains **HOLD**.
 
-گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+## 2026-12-25 — Lesson 35–36 audit status reconciliation
+
+### Lesson 35 — `arin/varin`
+- Learner draft SHA verified in the current branch: `e5bd20aeea9851bfe15cc7f3a03af3d4845d7212`.
+- Source audit confirms the three examples (282)–(284) in Belelli (2021), §3.11.2, p.141, and the distinctions `arin=e` (goal/recipient), `arin=ī` (source/origin), and `varin=ī=a` (means/instrument); final `=a` is glossed `IND`.
+- The audit records a corrected internal reference to Lesson 33. It does not treat the shared /n/ in `varin` and `va-n` as proof of the same morphological segmentation.
+- Print-image review of pp.136–141 and p.448, listening/alignment of [1:101], [4:62], [5:43], Harsin-speaker validation, and Sorani/teaching proofread remain outstanding. Status: **HOLD**.
+
+### Lesson 36 — paired disjunctive and negative conjunctions
+- The current audit reports corrections to (299) and (300), and preserves (412) as a direct corpus example of `na … na` from §3.14.1, p.196—not §3.12.
+- The latest recorded learner SHA in the audit is `c94a80793e118358dbe82eab91d6dc9a34b256bf`; the audit file itself was subsequently updated for lineage reconciliation. The lesson's current content was not re-certified by that metadata-only change.
+- Static QA recorded five test questions, four analytical questions, one half-space, no replacement characters, and balanced Markdown markers. This is text QA, not linguistic release approval.
+- Print-image review of pp.144 and 196, re-reading (412), listening/alignment of [laki_conv_1, 5:15–5:18], [5:29], [1:46], Harsin-speaker validation, and Sorani/teaching proofread remain outstanding. Status: **HOLD**.
+
+These two audit results improve source traceability but do not resolve the separate Course2 curriculum conflict for Lessons 35–40. They do not authorize renumbering, merging, publication, or generalization beyond Harsin. The proposed 24-theme outline, historical 35–77 index, and current 40-draft sequence remain separate records pending an owner decision.
+
+**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
