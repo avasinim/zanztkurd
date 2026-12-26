@@ -48,7 +48,7 @@ This order is a support-module proposal, not an approved numbered syllabus. All 
 
 ## 6. Exact learner versions reviewed
 
-- Writing Systems and Avasin Orthography: `fac7972e1a3d4b02492be87f9b7b5593574eea3d`
+- Writing Systems and Avasin Orthography: `3101a3713300638a480258b08a84f78d0c20e4ec`
 - Word Boundaries, Spacing and Half-Space: `71c6dc841b2ba4aacf1ce9be61d693f2bb1c730d`
 - Morphological Boundaries, Hyphen and Clitic Equals: `60537bb613395fb0d230aa78fb8186ae41329304`
 - Punctuation and Editorial Conventions: `6b900df14a86d416f5a9dba94a1860a33c6075a9`
@@ -71,5 +71,17 @@ This order is a support-module proposal, not an approved numbered syllabus. All 
 - نموونەکە زمانەوانیی لەکی ناگرێتەوە و هیچ ستانداردێکی نوێی لەکی دانانێت.
 - lineageی cross-audit بۆ SHAی نوێ نوێ کرایەوە؛ پەسەندی مامۆستا، proofread و QAی فنی هێشتا ماون.
 - دۆخی بڵاوکردنەوەی مۆدیولە پشتیوانییەکان **HOLD** ـە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ٩. پشکنینی lineageی مۆدیولە پشتیوانییەکان — 2026-12-25
+
+- SHAی مۆدیولی سیستەمی نووسین بە وەشانی fetch-back کراو نوێ کرایەوە: `3101a3713300638a480258b08a84f78d0c20e4ec`.
+- SHAی مۆدیولی سنووری وشە/نیم‌مەودا: `71c6dc841b2ba4aacf1ce9be61d693f2bb1c730d`.
+- SHAی مۆدیولی خاڵبەندی: `6b900df14a86d416f5a9dba94a1860a33c6075a9`.
+- SHAی مۆدیولی پێکهێنانی دەق: `e30f03c1e2dd5b3ee9b717a599715bbaa97c6684`.
+- SHAی مۆدیولی نیشانەکانی مۆرفۆلۆژی: `60537bb613395fb0d230aa78fb8186ae41329304`.
+- بە پشکنینی fetch-back، lineageی پێنج learner draft لەگەڵ تۆماری ئەم cross-audit ـە هاوتا کرا. نموونەی پێش/دوای پێداچوونەوە و task/rubricی composition ئێستا زیاد کراون؛ ئەو خاڵەی کۆنی «نموونەی پێش/دوای نییە» چیتر بەسەر مۆدیولی compositionدا جێبەجێ نابێت.
+- ئەم نوێکردنەوەیە تەنیا lineage و دۆخی کارە کردارییەکان دەنوێنێتەوە؛ پەسەندی زمانەوانی، خاوەن پڕۆژە، QAی RTL/مۆبایل/چاپ و بڕیاری ژمارەدانان جێگای خۆیانن. دۆخی بڵاوکردنەوە **HOLD** ـە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
