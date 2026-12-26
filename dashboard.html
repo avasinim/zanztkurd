@@ -129,7 +129,8 @@ else{
   c2:{id:'phonetics-phonology-kurdik',total:32,status:'course2Status',bar:'progressBar',text:'progressText',enroll:'course2Enroll',learn:'course2Learn'},
   kurmanji1:{id:'kurmanji-course-1',total:26,status:'kurmanji1Status',bar:'kurmanji1Bar',text:'kurmanji1Text',enroll:'kurmanji1Enroll',learn:'kurmanji1Learn',learnHref:'kurmanji-course-1.html',lessonKeyPrefix:'kurmanji-course-1-lesson-'},
   kurmanji2:{id:'kurmanji-course-2',total:12,status:'kurmanji2Status',bar:'kurmanji2Bar',text:'kurmanji2Text',enroll:'kurmanji2Enroll',learn:'kurmanji2Learn',learnHref:'kurmanji-course-2.html',lessonKeyPrefix:'kurmanji-course-2-lesson-'},
-  dengnasi27:{id:'kurmanji-dengnasi-27',total:27,status:'dengnasiStatus',bar:'dengnasiBar',text:'dengnasiText',enroll:'dengnasiEnroll',learn:'dengnasiLearn',learnHref:'kurmanji-dengnasi-course.html',lessonKeyPrefix:'kurmanji-dengnasi-lesson-'}
+  dengnasi27:{id:'kurmanji-dengnasi-27',total:27,status:'dengnasiStatus',bar:'dengnasiBar',text:'dengnasiText',enroll:'dengnasiEnroll',learn:'dengnasiLearn',learnHref:'kurmanji-dengnasi-course.html',lessonKeyPrefix:'kurmanji-dengnasi-lesson-'},
+  kelhuriGrammar20:{id:'kelhuri-grammar-20',total:20,status:'kelhuriGrammarStatus',bar:'kelhuriGrammarBar',text:'kelhuriGrammarText',enroll:'kelhuriGrammarEnroll',learn:'kelhuriGrammarLearn',learnHref:'courses/kelhuri-grammar/draft-index.html',lessonKeyPrefix:'lesson-'}
  };
  const $=id=>document.getElementById(id);
  async function load(){
@@ -235,8 +236,9 @@ else{
   await loadCourse(COURSES.kurmanji1,null,isOwner);
   await loadCourse(COURSES.kurmanji2,null,isOwner);
   await loadCourse(COURSES.dengnasi27,null,isOwner);
+  await loadCourse(COURSES.kelhuriGrammar20,null,isOwner);
   const requestedCourse=new URLSearchParams(location.search).get('course');
-  const requestedCard=requestedCourse==='kurmanji-course-1'?'kurmanji1Enroll':requestedCourse==='kurmanji-course-2'?'kurmanji2Enroll':requestedCourse==='kurmanji-dengnasi-27'?'dengnasiEnroll':null;
+  const requestedCard=requestedCourse==='kurmanji-course-1'?'kurmanji1Enroll':requestedCourse==='kurmanji-course-2'?'kurmanji2Enroll':requestedCourse==='kurmanji-dengnasi-27'?'dengnasiEnroll':requestedCourse==='kelhuri-grammar-20'?'kelhuriGrammarEnroll':null;
   if(requestedCard){
     const card=$(requestedCard)?.closest('.course-card');
     if(card){
