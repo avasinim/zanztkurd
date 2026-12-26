@@ -292,3 +292,12 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - Security advisor ئاگادارییەکی جیاوازی هەیە: Leaked Password Protection ناچالاکە. ئەمە ڕێکخستنی گشتیی Authە، نە تایبەت بە کۆرسی کەڵهوڕی؛ لەم پشکنینەدا نەگۆڕدرا.
 - Performance advisor سێ indexی بەکارهێنراونەبووی ئاماژە پێکردووە: `enrollments_course_id_idx`, `lesson_content_course_id_idx`, `lesson_progress_course_id_idx`. لە ژینگەی test و پێش بەکارهێنانی قوتابییەکاندا ئەمە بە تەنها هۆکاری لابردنیان نییە؛ هیچ indexێک نەسڕایەوە.
 - ئەم پشکنینە تەنها لە test project بوو. هیچ گۆڕانکارییەکی security setting، فانکشن، index یان production نەکرا.
+
+
+### پشکنینی دووبارەی جیاوازیی لقە و rowی کۆرس — 2026-12-26، کاتژمێر 15:12
+- بەراوردی نوێی GitHub: `feat/kelhuri-student-progress-test` بە ٧٦ کۆمیت لە `main` پێشەوەیە و ٠ کۆمیت دواوەیە؛ baseی بەراورد `49c0f8272f15606dc6d81100ddfeac372f1d62de`ە. ئەمە پشتڕاست دەکاتەوە کە mergeکردنی هەموو لقەکە بێ هەڵبژاردنی فایل مەترسیدارە.
+- لە test projectدا rowی `kelhuri-grammar-20` هەیە؛ ناونیشان «ڕێزمان و مۆرفۆلۆژیی کەڵهوڕی» و `total_lessons=20`ە.
+- لە production projectدا هەمان ID هیچ rowێکی نییە؛ queryی خوێندنەوە `[]` گەڕاندەوە. migration historyی productionیش هیچ migrationی کەڵهوڕی تێدا نییە.
+- `dashboard.html`ی `main` لە configی `COURSES`دا تەنها کورسەکانی orthography، phonetics، کورمانجی ١ و ٢ و دەنگناسی هەیە؛ `kelhuri-grammar-20` لەو configەدا نییە. هەرچەند ناوی کەڵهوڕی لە پەڕە/دەقی دیکەدا دەردەکەوێت، داشبۆردی `main` هێشتا خۆتۆمارکردن و پێشکەوتنی ئەم کۆرسە بەڕێوە نابەرێت.
+- کۆرسی test rowی هەیە بەڵام ژمارەی enrollment و progress پێشتر صفر بوو؛ هیچ هەژماری قوتابی یان داتای نوێ دروست نەکرا.
+- هیچ گۆڕانکاریی production، migration، deployment یان merge لەم پشکنینەدا نەکرا. هەنگاوی داهاتوو دەبێت تاقیکردنەوەی E2E بە هەژماری test و پاشان پەسەندی ڕوونی گۆڕانکاریی production بێت.
