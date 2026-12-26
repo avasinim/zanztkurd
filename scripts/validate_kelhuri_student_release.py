@@ -25,6 +25,7 @@ class StudentHTML(HTMLParser):
         self.main_text = False
         self.noindex = False
         self.lesson_links = set()
+        self.script_sources = set()
         self._in_title = False
 
     def handle_starttag(self, tag, attrs):
@@ -40,6 +41,8 @@ class StudentHTML(HTMLParser):
             self._main_depth += 1
         if tag == "meta" and attrs.get("name", "").lower() == "robots":
             self.noindex |= "noindex" in attrs.get("content", "").lower()
+        if tag == "script":
+            self.script_sources.add(attrs.get("src", "").split("?")[0].removeprefix("./"))
         if tag == "a":
             self.lesson_links.add(attrs.get("href", "").split("#")[0].removeprefix("./"))
 
@@ -85,7 +88,7 @@ def main():
                 errors.append(f"Expected one nonempty main landmark: {path.relative_to(ROOT)}")
             if page.noindex:
                 errors.append(f"Student release page is marked noindex: {path.relative_to(ROOT)}")
-            if path != PAGES[0] and "kelhuri-progress.js" not in content:
+            if path != PAGES[0] and "kelhuri-progress.js" not in page.script_sources:
                 errors.append(f"Missing authenticated progress control: {path.relative_to(ROOT)}")
             if path == PAGES[0]:
                 for lesson in PAGES[1:]:
@@ -147,7 +150,7 @@ def main():
     if errors:
         print("\n".join(f"ERROR: {item}" for item in errors))
         return 1
-    print("OK: student pages exist and the release gate has no explicit blocker.")
+    print(f"OK: student artifacts pass the {mode} validation checks.")
     print("This check does not independently verify language authenticity or deployment.")
     return 0
 
