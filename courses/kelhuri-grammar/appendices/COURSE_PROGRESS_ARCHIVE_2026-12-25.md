@@ -174,3 +174,7 @@ Checked `draft-index.html`: exactly 20 lesson links, all unique, lesson-01.html 
 ### 2026-12-26 — Full HTML destination and navigation audit
 
 Fetched draft-index.html and every lesson-01.html through lesson-20.html directly from the feature branch. All 20 destination files exist; each has the expected previous/next lesson links (where applicable), a draft-index.html return link, lang="ckb", and noindex. No missing or broken internal lesson targets were found. This is static source validation only, not browser rendering, CI, deployment, or release approval. Learner prose remains Sorani draft pending authentic Kelhuri review.
+
+### 2026-12-26 — Sorani static release preparation
+
+Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani) explanations, superseding the earlier requirement for native Kelhuri learner prose. Printed Kelhuri forms remain unchanged. The index and Learning page now identify 20 lessons and the explanation language; all 20 lesson pages and the index have had noindex removed. The student-release validator now includes lesson 20 and accepts ckb metadata, with the current authorization recorded in STUDENT_RELEASE_GATE.md. Research validator lesson-10 filename mismatch corrected. Static HTML release only; no student progress, database, migration, or Supabase changes. Deployment and live availability still require verification.
