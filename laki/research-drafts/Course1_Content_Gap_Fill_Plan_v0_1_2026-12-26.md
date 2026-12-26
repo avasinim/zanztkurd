@@ -50,6 +50,21 @@ The following work is still needed, but each item must be populated from the ori
 5. **Learner-language conversion:** the current files are mainly Sorani teaching scaffolds. The project closeout requires final learner lessons in Laki; conversion needs validated Laki content and speaker/teacher review, not literal machine translation.
 6. **Assessment and lesson architecture:** each completed lesson should have measurable objectives, taught-content exercises, answer key, references and a clear statement of variety/evidence limits.
 
+## 4A. Cross-unit boundary decision: Intro, proposed Lesson 5, Topic06 and Topic15
+
+A content-level comparison of the current learner drafts establishes four distinct instructional jobs. Their overlap is real at the vocabulary level, but it can be controlled without deleting evidence or assigning historical lesson numbers:
+
+| Unit | Unique instructional job | Keep here | Exclude / refer onward |
+|---|---|---|---|
+| Intro: language, variety and research method | Teach scope, variety attribution, source literacy and limits of generalization | Harsin/Kuhdasht distinction; corpus provenance; source and locator awareness | Do not teach the full sound/letter/phoneme/grapheme taxonomy; refer to proposed Lesson 5 |
+| Proposed Lesson 5: sound, letter, phoneme and grapheme | Establish the conceptual vocabulary | Definitions and distinctions; / / vs [ ]; phonemic vs phonetic evidence; why spelling is not a direct sound transcript | Do not repeat the full field-record protocol; refer to Topic06 |
+| Proposed Topic06: grapheme evidence and inventory method | Teach how to collect and register evidence reproducibly | Source-form preservation; data type; locator; context; consent; evidence record; candidate-grapheme evaluation criteria | Do not re-teach the definitions from Lesson 5; do not conclude a specific sound–writing mapping |
+| Proposed Topic15: sound–writing correspondence | Apply the concepts and records to evaluate a correspondence claim | Contrast, distribution, variety, repetition, source type; separate transcription from project spelling; evidence-limited case study | Do not repeat the full consent/data-intake protocol from Topic06; do not approve an alphabet or standard |
+
+**Editorial decision:** retain all four drafts as distinct candidate units, but remove duplicate definition blocks during final editing. Use explicit cross-references instead of copying the same definitions and tables into each unit. Topic06 is the method prerequisite; Topic15 is the analytical application. Lesson 5 supplies the terminology; the Intro supplies the scope discipline.
+
+**What this decision does not establish:** it does not recover the historical 25-lesson sequence, approve the proposed numbering, establish an Avasin orthographic standard, or validate any new Laki sound–grapheme pair. The Intro and proposed Lesson 5/Topic06/Topic15 remain candidate materials pending owner syllabus approval and the release gates in section 6.
+
 ## 5. Proposed work order (not lesson numbering)
 
 1. Complete editorial and source review of the existing Intro + Lessons01–09, keeping their current identifiers unchanged.
