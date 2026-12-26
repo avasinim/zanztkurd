@@ -297,3 +297,13 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 - Capstone rubric weights were checked and total 100 points. Mandatory source/locator, source-form preservation and consent gates remain non-compensable; high numerical score cannot override them. Project may report evidence gaps rather than invent Laki data.
 - Editorial QA note: `laki/research-drafts/Course1_Proposed_Topic25_Capstone_Editorial_QA_v0_1_2026-12-26.md` (commit `6558531f997c15bdaf252760ad169852e6694f63`).
 - Topic25 remains a proposed capstone/assessment pack, not approved historical lesson 25. Teacher/owner decision, Sorani proofreading, speaker review, consent verification, rubric trial and RTL/mobile/print QA remain open. **HOLD**.
+
+
+## 2026-12-26 — Course 1 21-file editorial heading/yeh scan
+
+- Scanned all 21 current Course1 learner-draft files for duplicate numbered `##` headings and consecutive triple-`ی` sequences.
+- Found and corrected one triple-yeh sequence in the Avasin punctuation/editorial support module: `ڕێنماییی بۆشایی` → `ڕێنمایی بۆشایی`. Updated file SHA: `ae3cdaa705e8e7238e5c54130393543d7ade5cd8`. No punctuation rule or linguistic source form was changed.
+- Found duplicate section numbering in proposed Topic24 and Topic25 in earlier passes; both are now corrected. Current Topic24 SHA: `150337a0c3c43902f094cd3722e3679652a04ed1`; Topic25 SHA: `9ae4435f881828782406d5b8065b23de7f366435`.
+- After these corrections, the scan of the 21 files found no remaining triple-yeh sequences and no remaining duplicate numbered section headings. This is a narrow static editorial scan, not full proofreading, source validation, speaker approval or release QA.
+- Topic25 capstone editorial QA: `laki/research-drafts/Course1_Proposed_Topic25_Capstone_Editorial_QA_v0_1_2026-12-26.md` (commit `6558531f997c15bdaf252760ad169852e6694f63`).
+- Punctuation module correction commit: `5701b750c8f858715911a6a8100844fbc87cca88`. Course1 remains **HOLD** pending syllabus/numbering decision, Sorani proofreading, teacher and speaker validation, source/audio review where needed, and RTL/mobile/print QA.
