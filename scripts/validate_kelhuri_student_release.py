@@ -9,7 +9,7 @@ import argparse
 ROOT = Path(__file__).resolve().parents[1]
 GATE = ROOT / "courses/kelhuri-grammar/STUDENT_RELEASE_GATE.md"
 COURSE = ROOT / "courses" / "kelhuri-grammar"
-PAGES = [COURSE / "draft-index.html"] + [
+PAGES = [COURSE / "index.html"] + [
     COURSE / f"lesson-{number:02d}.html" for number in range(1, 21)
 ]
 
@@ -104,9 +104,9 @@ def main():
         learning_page.feed(learning_content)
         if landing_page.lang.lower() != "ckb" or not landing_page.title or not landing_page.main:
             errors.append("Avasin Kelhuri landing page must have ckb metadata, title, and main landmark")
-        if "courses/kelhuri-grammar/draft-index.html" not in landing_page.lesson_links:
+        if "courses/kelhuri-grammar/index.html" not in landing_page.lesson_links:
             errors.append("Avasin Kelhuri landing page is missing its 20-lesson catalog link")
-        if "courses/kelhuri-grammar/draft-index.html" not in learning_page.lesson_links:
+        if "courses/kelhuri-grammar/index.html" not in learning_page.lesson_links:
             errors.append("Avasin learning catalog is not linked directly to the verified 20-lesson catalog")
         if not dashboard.is_file():
             errors.append("Missing Avasin student dashboard")
@@ -114,15 +114,15 @@ def main():
             dashboard_content = dashboard.read_text(encoding="utf-8")
             dashboard_page = StudentHTML()
             dashboard_page.feed(dashboard_content)
-            if "kelhuriGrammarCourseCard" not in dashboard_content or "courses/kelhuri-grammar/draft-index.html" not in dashboard_page.lesson_links:
+            if "kelhuriGrammarCourseCard" not in dashboard_content or "courses/kelhuri-grammar/index.html" not in dashboard_page.lesson_links:
                 errors.append("Avasin student dashboard is missing the released 20-lesson Kelhuri course card")
             if args.mode == "pre-release":
                 if "تۆمارکردن و شوێنکەوتنی پێشکەوتنی ئەم کۆرسە" not in dashboard_content:
                     errors.append("Student dashboard must disclose inactive tracking")
             elif not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "lessonKeyPrefix")):
                 errors.append("Student dashboard is missing active enrollment or progress controls")
-        if "Supabase" not in landing_content or "چالاک نەکراون" not in landing_content:
-            errors.append("Landing page must disclose that student progress and Supabase sync are not active")
+        if "id=\"kelhuriStudentProgressActive\"" not in landing_content or "پاشەکەوتکردنی پێشکەوتنی وانەکان" not in landing_content:
+            errors.append("Landing page must disclose the active authenticated enrollment and lesson-progress workflow")
     if not GATE.is_file():
         errors.append("Missing student release gate")
     else:
