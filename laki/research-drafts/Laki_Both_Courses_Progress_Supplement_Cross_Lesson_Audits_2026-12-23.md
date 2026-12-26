@@ -136,8 +136,8 @@ Topic25 بە سۆرانی ڕوون کراوەتەوە؛ وەرگێڕانی Laki 
 
 لە candidateی جۆرەکانی ڕستە و لکاندن، بەشی ١١ زیاد کرا بۆ ڕێکاری شیکردنەوەی نموونە: دیاریکردنی سنووری ڕستە، ئەرکی clause، نیشانە و segmentation، ڕێکەوتی کردار، locator و جۆری بەڵگە. ئامانج جیاکردنەوەی complement، relative، adverbial و conditional لەسەر بنەمای کارکرد و بەڵگەی سەرچاوەیە؛ هیچ فۆرم یان یاسای نوێی لەکی دروست نەکرا.
 
-- SHAی learner draft: 353b928e0818cbf50020b5f79274975a06578b3c.
-- SHAی QA audit: 199e9b8fb6d33d04e6c9f39406e6834aab5967f7.
+- SHAی learner draft: b5cab4e75d9fe246dbb38317ed55a23c6f5d5709.
+- SHAی QA audit: 333f02918be786cee273791ad954d0f8c7580ddd.
 - دەقی فێرخواز بە سۆرانییە؛ پشکنینی چاپ/WAV و speaker approval مەرجی گشتی نین.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
