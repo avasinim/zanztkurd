@@ -1807,3 +1807,8 @@ PDF pp.104–105 بە وێنە پشکنران. لە چاپ ٩٥ پۆلێنی س�
 - Direct images: Khanian printed p.89 and Sayeh printed p.48.
 - Preserved blank الالتزامی row in دایەن paradigm; distinguished Sayeh's کات، هێز، چەشن under کار ـ ڕووالەت.
 - Learner draft, source appendix and consolidated archive updated. This does not constitute final linguistic approval or student release.
+
+## ٢٦-١٢-٢٠٢٦ — هاوتاکردنی HTMLی وانەی ١٤
+
+- HTMLی وانەی ١٤ لەگەڵ پێش‌نووسی بەڵگەدار هاوتا کرا؛ بۆشاییی ڕیزی «التزامی» و ناوی چاپکراوی سەرچاوەکان ڕاست کران. تۆمار: `appendices/COURSE_PROGRESS_ARCHIVE_2026-12-25.md`.
+- سنوور: ئەمە پەسەندی زمانیی کۆتایی یان مۆڵەتی بڵاوکردنەوە نییە؛ HTML هێشتا noindex ـە.
