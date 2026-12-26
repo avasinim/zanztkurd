@@ -443,3 +443,10 @@ Learner draft blob SHA after write: `dc718d8eb94f5539cbe24736ce35083b69383af8`; 
 Updated `laki/learner-drafts/Course1_Proposed_Topic24_Evidence_Based_Reading_and_Writing_Laki_Examples_Learner_Draft_2026-12-23.md` with an applied exercise using existing evidence-ledger records (20) and (21) from Belelli (2021), §2.5.3, p.68. It preserves the exact source forms, source segmentations, corpus locators `[1:120]` and `[6:168]`, and the documented limitation that the available sound transcriptions cover only the clitic portions, not the complete utterances. Four questions, answer key, and a four-point rubric were added. No new Laki forms, glosses, translations, or audio validation claims were introduced. WAV listening/alignment, speaker/teacher review, Sorani proofreading, and syllabus approval remain outstanding; Topic24 remains proposed and HOLD.
 
 Learner draft blob SHA after write: `55e9c57a966a5a80b05852e445dc1b52bce2072d`; commit: `973fdda6a6b7f0da4ae27895b38a4baace65b93b`.
+
+
+## Course 1 Proposed Topic25 — submission and assessor record form — 2026-12-26
+
+Updated `laki/learner-drafts/Course1_Proposed_Topic25_Final_Capstone_Evidence_Based_Laki_Writing_Learner_Draft_2026-12-23.md` with a practical submission/assessor form. It records project code (not speaker identity), source locator, dialect scope, whether page image/audio were actually checked, consent status, separation of source form from proposed writing, teacher/speaker approval, the mandatory release gate, criterion-by-criterion marks, and final disposition. The 100-point rubric is retained; the form explicitly prevents a numerical score from overriding failed source, source-form preservation, or consent gates. No linguistic forms, rules, or syllabus numbering were added. Topic25 remains a proposed capstone and HOLD pending teacher/owner decision, speaker validation, and proofreading.
+
+Learner draft blob SHA after write: `e263567ea67cead9f1451de0752ce0bac525a4f2`; commit: `9930675b5ad4a07c49d93b4f0dcfd4c06f4c331f`.
