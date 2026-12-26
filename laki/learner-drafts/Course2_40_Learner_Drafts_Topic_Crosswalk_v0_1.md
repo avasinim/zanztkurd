@@ -15,7 +15,7 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 | 1 | Word formation introduction | Word formation | Keep as the entry point; compare with dedicated derivation/compound research material before deciding scope. |
 | 2 | Harsini nouns, noun phrase, ezafe | Nominal phrase | Foundation: noun phrase, ezafe, broad definiteness/indefiniteness and initial suffix/clitic contrast. 39/40 supply the focused morphology; 12 covers lexical indefinites. |
 | 3 | Adpositions | Adpositions | General introduction; distinguish from specialized clitic/circumposition lessons 32–35. |
-| 4 | Conjunctions | Clause linking | General conjunction inventory; compare with paired conjunction details in 36. |
+| 4 | Conjunctions | Clause linking | General inventory (`=ö`, `=īš`, paired forms, `yā`, `valī`) and coordination levels; 36 specializes `yā`/`na … na`, while clause candidate focuses on subordination. |
 | 5 | Independent and bound personal pronouns | Pronouns and clitics | Core pronoun lesson; bound-pronoun morphophonology is extended in 33. |
 | 6 | Demonstrative adjectives and pronouns | Pronouns and determiners | Keep distinct from relative/demonstrative particles in 27 unless source review supports consolidation. |
 | 7 | Interrogatives | Pronouns and determiners | Core interrogative forms; cross-reference indefinite forms in 12 and 31. |
@@ -47,7 +47,7 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 | 33 | Prepositions, bound pronouns and morphophonology | Adpositions and clitics | Advanced detail for 3 and 5; retain source variants and morphophonological conditions. |
 | 34 | Circumpositions and postposed clitics | Adpositions and clitics | Specialized continuation of 3 and 32; preserve unclear source analyses as unresolved. |
 | 35 | Secondary prepositions arin/varin | Adpositions | Subtopic of 3/33; decide whether standalone lesson or section based on scope and assessment. |
-| 36 | Disjunctive and negative paired conjunctions | Clause linking | Specialized continuation of 4; avoid inventing unattested sentence examples. |
+| 36 | Disjunctive and negative paired conjunctions | Clause linking | Focused `yā` (299), `yā … yā` (300; no `=ö` in the attested form), and `na … (=ö) na` (412, §3.14.1 p.196); 4 is the overview. |
 | 37 | Postverbal particle functions | Clitics and particles | Focused extension of 14: `=ōr`, `=(e)r`, `=ā`, `=ow`; distinguish particles from copula/pronoun clitics and retain one-off/source-attributed evidence. |
 | 38 | Complex verbs and light-verb lexical alternation | Verb constructions | Keep distinct as focused extension of 14: lexical choice `kird-/ka-` vs `bī-/bu-` with CVCs; do not infer a productive rule for every CVC. |
 | 39 | Definite suffix versus clitic =a | Nominal morphology | Focused `-a/-ka` versus token-specific `=a` (`IND`/`DRCT`/`COP.PRS.3SG`); preserve stress and distinguish vocative evidence. |
