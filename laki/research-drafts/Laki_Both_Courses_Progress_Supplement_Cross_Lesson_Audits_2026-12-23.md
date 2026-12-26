@@ -450,3 +450,22 @@ Learner draft blob SHA after write: `55e9c57a966a5a80b05852e445dc1b52bce2072d`; 
 Updated `laki/learner-drafts/Course1_Proposed_Topic25_Final_Capstone_Evidence_Based_Laki_Writing_Learner_Draft_2026-12-23.md` with a practical submission/assessor form. It records project code (not speaker identity), source locator, dialect scope, whether page image/audio were actually checked, consent status, separation of source form from proposed writing, teacher/speaker approval, the mandatory release gate, criterion-by-criterion marks, and final disposition. The 100-point rubric is retained; the form explicitly prevents a numerical score from overriding failed source, source-form preservation, or consent gates. No linguistic forms, rules, or syllabus numbering were added. Topic25 remains a proposed capstone and HOLD pending teacher/owner decision, speaker validation, and proofreading.
 
 Learner draft blob SHA after write: `e263567ea67cead9f1451de0752ce0bac525a4f2`; commit: `9930675b5ad4a07c49d93b4f0dcfd4c06f4c331f`.
+
+
+## یەکخستنی هەڵسەنگاندنی Topic20/24/25 و چاکسازیی ژمارەدان — 2026-12-26
+
+پشکنینی بەراوردی مۆدیولە پێشنیارکراوەکانی Topic20، Topic24 و Topic25 ئەنجام درا. ڕۆڵەکانیان جیا کرانەوە: Topic20 پۆلێنکردنی compound/phrase/clitic؛ Topic24 تۆماری چەندچینیی نموونە؛ Topic25 پڕۆژەی سەربەخۆ و پشکنینی کۆتایی. نمرەی ٤، ١٠ و ١٠٠ خاڵی ئەم مۆدیولانە نابێت کۆبکرێنەوە، چونکە ئامانجی هەڵسەنگاندنیان جیاوازە. پێوەرە هاوبەشەکان بریتین لە locatorی دووبارەدۆزرێنەوە، پاراستنی فۆرمی سەرچاوە، جیاکردنەوەی segmentation/gloss/واتا/وەرگێڕان، سنووری شێوەزار، ڕەزامەندی و نیشاندانی ڕاستیی پشکنینی وێنە/دەنگ.
+
+دوو کێشەی ساختاریش چاک کران:
+- Topic24: دووبارەبوونی ژمارەی بەشی ١٣ چارەسەر کرا؛ ڕاهێنانی نموونەکانی وانەی ٥ بەشی ١٤ و سەرچاوەکان بەشی ١٥ بوون.
+- Topic25: بەشی ١٤ی ونبوو پڕ کرایەوە بە پێداچوونەوەی کۆتایی و گەیتەکانی پشکنین؛ سەرچاوەکان بەشی ١٥ بوون.
+
+**پەڕگەی پێداچوونەوەی یەکخراو:** `laki/research-drafts/Course1_Proposed_Topics06_15_20_24_25_Editorial_Sequence_Review_v0_3_2026-12-26.md`  
+SHA: `222f73fee8e9a2fe71b815f3c9db52c0a3c13fdf`; commit: `f53413f4b9300b9bba86d8b4a6f3ec9abc7c4d7a`.
+
+**Topic24:** SHA `df8eba80d03adbededa5af0781589eb93bcbfc81`.  
+**Topic25:** SHA `a098cf3966b35ac00d14c376bfcf7b0d4f6f771a`.
+
+ئەمە پشکنین و چاکسازیی ناوخۆییە؛ سیلابس پەسەند نەکراوە، هیچ فۆرمی نوێی لەکی دروست نەکراوە، و پەسەندی قسەکەر/مامۆستا و proofreadingی سۆرانی هێشتا پێویستن. هەردوو کۆرس هێشتا HOLD ـن؛ main و ماڵپەڕی زیندوو نەگۆڕدراون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
