@@ -80,3 +80,11 @@ The user identified that the 20 active lesson pages did not yet match the Avasin
 - Cleanup commit: `9c3e1e44a67735725f16e6929da641c44db249fb`.
 - GitHub Pages workflow run `51954088438`: build, report-build-status, and deploy jobs all completed successfully. The deployment job explicitly succeeded.
 - This confirms the Pages deployment workflow, but does not replace visual inspection in a real browser. No learner/student records were changed.
+
+
+## Learning-page activation status wording (2026-12-26)
+
+- The Learning page contained an outdated statement that enrollment and progress tracking were not active. Source inspection of `dashboard.html` confirms a dedicated Kelhuri card, course ID `kelhuri-grammar-20`, a 20-lesson progress display, an enrollment control, and calls to `enroll_in_course` / `lesson_progress`.
+- The wording was corrected to state that the enrollment/progress interface is implemented in the student dashboard, while a complete live authenticated learner test remains outstanding. This avoids claiming end-to-end activation without evidence.
+- Learning page wording commit: `88b707e4eaca3c3af7d83cb1c54a61fc7fd2a730`.
+- No account was used, no student data was changed, and no production database mutation was performed.
