@@ -107,3 +107,15 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 - Printed pp.126–127، lexicon p.457، transcript locators [1:63], [2:106], [2:36]، WAV/transcript alignment، Harsin speaker validation و Sorani proofreading هێشتا ماون. ئەم QAیە تەنیا ساختارییە؛ پشکنینی نوێی وێنە و دەنگ نییە. Lesson30 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
 
 **کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
+
+## QAی ستاتیکیی دەقی فێرخواز — 2026-12-25
+
+- SHAی learner draftی پشکنراو: `e1a510f45a43ed2b4a050f7199693fa10ab57c31`؛ 128 هێڵ.
+- ٥ ڕاهێنان، ٥ پرسیاری تاقیکردنەوە؛ چوار پرسیار هەڵبژاردەی A–Dیان هەیە (١٦ هەڵبژاردە) و پرسیاری چوارەم ڕاست/هەڵەیە.
+- ٤ پرسیاری شیکاری و ٤ خاڵی کلیلی وەڵامی شیکاری هەن؛ کلیلی تاقیکردنەوە: ١-B، ٢-C، ٣-C، ٤-هەڵە، ٥-A.
+- جیاوازیی `zü` بە واتای کاتی ‘early’ و چۆنیەتی ‘quickly’ پارێزراوە؛ `dīr` ‘late’ لە `dir` ‘outside’ بە نیشانەی درێژیی دەنگ جیا کراوەتەوە. بۆ [1:63] ڕستەی ناتۆمارکراو دروست نەکراوە؛ بۆ [2:106] فۆرمی فەرهەنگی و وەرگێڕان هاتووە بەبێ segmentation/glossی داهێنراو.
+- فۆتری کۆتایی یەک جارە و لە کۆتایی فایلە؛ نیم‌مەودا 1؛ triple-ی=0؛ U+FFFD=0؛ bidi controls=0؛ 4 هێڵی خشتەی Markdown هەیە.
+
+ئەم QAیە تەنیا ستاتیکییە. گەڕاندنەوەی دەقی تەواوی locator ـەکانی [1:63]، [2:106] و [2:36]، پشکنینی وێنەی چاپکراوی pp.126–127 و lexicon p.457، WAV، پەسەندی قسەکەری هارسین و proofreadingی سۆرانی هێشتا ماون. دۆخی بڵاوکردنەوە `HOLD` ـە؛ learner draft دەستکاری نەکرا، `main`/catalog/manifest و ماڵپەڕی زیندوو نەگۆڕدراون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
