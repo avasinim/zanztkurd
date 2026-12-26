@@ -88,3 +88,10 @@ The user identified that the 20 active lesson pages did not yet match the Avasin
 - The wording was corrected to state that the enrollment/progress interface is implemented in the student dashboard, while a complete live authenticated learner test remains outstanding. This avoids claiming end-to-end activation without evidence.
 - Learning page wording commit: `88b707e4eaca3c3af7d83cb1c54a61fc7fd2a730`.
 - No account was used, no student data was changed, and no production database mutation was performed.
+
+
+## Post-deployment public crawler check (2026-12-26)
+
+- Pages run `51954204910` for the archived Learning-page wording update completed successfully: build, report-build-status, and deploy all succeeded.
+- A subsequent public crawler fetch of `https://avasinim.github.io/zanztkurd/learning.html` still returned the previous wording that enrollment/progress tracking was not active, despite the repository source containing the corrected wording and the Pages deployment reporting success.
+- This is a served-content/cache discrepancy. The current evidence confirms the source update and successful deployment workflow, but the crawler response has not yet converged. The Kelhuri catalog URL also remains inaccessible to this web reader, so independent browser rendering is not confirmed.
