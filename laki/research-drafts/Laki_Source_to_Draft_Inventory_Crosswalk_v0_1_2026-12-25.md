@@ -315,3 +315,12 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 - Updated historical Lesson1 alignment audit to record the integration: `Course1_Historical_Lesson1_Plan_to_Intro_Module_Content_Audit_2026-12-24.md`, blob SHA `aa64130d2646603bc5c8050bb16787fd9d0f197a`.
 - Added evidence-led gap-fill plan: `laki/research-drafts/Course1_Content_Gap_Fill_Plan_v0_1_2026-12-26.md` (commit `0759268eea24c20a5f49f2e55045e1f00a6841e3`). It distinguishes existing modules from missing/recovered lesson identities, sets a safe work order, and forbids guessing the historical titles/order of Lessons10–25.
 - No lesson numbering, syllabus manifest, learner catalogue, `main`, production data or live site was changed. Course1 remains **HOLD** pending owner syllabus approval, Laki learner prose, source and speaker validation, proofreading and rendering QA.
+
+
+## 2026-12-26 — Course 1 Topic20 evidence-backed examples
+
+- Updated `laki/learner-drafts/Course1_Proposed_Topic20_Compounds_and_Nominal_Structure_Evidence_Learner_Draft_2026-12-23.md` with two source-located Harsin examples: `māŋašöw` and `pīražin`.
+- The new table keeps source forms, morphological segmentation, word-by-word gloss, source translation, and linguistic analysis in separate fields; it identifies `-a-` as an internal linker and explicitly distinguishes it from clitic `=a` and Avasin half-space.
+- Source locator: Belelli (2021), §4.3.2, pp.222–225. These examples are scoped to Harsin and are not generalized to all Laki varieties.
+- Topic20 remains a proposed, unnumbered learner draft. Printed-page image review, audio alignment where relevant, and Harsin speaker/teacher validation remain open. No syllabus numbering, catalogue, `main`, production data, or live site was changed.
+- Topic20 learner-file commit: `627a9fa2963da92ca30e3491dba8f1a21a1ff483`; read-back confirmed both examples and the new section numbering.
