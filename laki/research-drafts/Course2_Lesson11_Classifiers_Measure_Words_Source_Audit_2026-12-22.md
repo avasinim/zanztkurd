@@ -113,3 +113,10 @@ Learner draft بە SHAی `2103ac42b79369723917358d49aef5c18cf9eda0` دووبار
 ئەمە QAی دەق و پێکهاتەیە؛ پشکنینی وێنەی چاپکراوی pp.124–125، پشکنینی transcriptی سەربەخۆی corpus، گوێگرتن لە WAVی locatorەکان، پەسەندی قسەکەری هارسین و proofreadingی سۆرانی لەم هەنگاوەدا ئەنجام نەدراون. هیچ گۆڕانکارییەک لە learner draft، `main`، catalog، manifest یان ماڵپەڕی زیندوو نەکرا. دۆخی بڵاوکردنەوە هەر `HOLD` ـە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-26 addendum — cross-lesson scope
+
+Lesson 11 remains distinct from Lesson 10: its teaching target is the classifier/measure-word construction, not the numerical system. `gila` is the Harsin corpus-attested classifier in the reviewed material; `man` and `qāšoq` are measure words. The shared `si čwār gila āyl` [5:45] is intentionally reused: Lesson 10 focuses on approximate numerical range, Lesson 11 on constructional order and classifier function. Fattah-reported forms remain attributed and are not represented as Belelli Harsin-corpus attestations.
+
+Sorani learner content is ready to proceed; print/audio checks are evidence-specific and were not performed in this addendum. Publication and technical QA are separate.
