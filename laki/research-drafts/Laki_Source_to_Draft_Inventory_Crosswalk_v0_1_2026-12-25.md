@@ -259,3 +259,15 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 - L35: `arin=e` Goal/Recipient, `arin=ī` Source/Origin, `varin=ī=a` Means/Instrument; final `=a` is `IND`. Printed p.141 image, lexicon p.448, WAV, speaker and Sorani review remain open.
 - L36: retain corrected `baʕdan=a`, `ařā`, `řün=a` (‘butter’); distinguish single/paired `yā`; example (412) is direct corpus evidence at §3.14.1 p.196, not §3.12. Printed pages, fresh check of (412), WAV, speaker and Sorani review remain open.
 - **Disposition:** all four remain HOLD; no audio listening, speaker approval, syllabus renumbering, main/production/live-site change is claimed.
+
+
+## 2026-12-26 — Course 2 Lessons 37–40 integrated readiness review
+
+- Integrated audit: `laki/research-drafts/Course2_Lessons37_40_Integrated_Content_Readiness_Cross_Audit_2026-12-26.md` (commit `f6f6bd6bed69c4e9d19cd7c172a6e08c80494c33`).
+- Current learner SHAs read from branch: L37 `28ce7de1f0d397e1dc0e1e6f35d12328a97c95b6`; L38 `5c3623e22ac91081a76ccc73ae3223511b69512f`; L39 `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280`; L40 `76cc4c4c08905c2ebc13564adc34834b2af9322a`.
+- Static QA: L37–L40 each contain exercises, tests, answers, analytical questions, sources and one footer; no triple-yeh, U+FFFD or bidi controls. U+200C counts: L37 0, L38 10, L39 9, L40 6.
+- L37: `=ōr`, `=(e)r`, `=ā`, `=ow` bounded; (307)/(309) are Fattah-mediated, not Harsin corpus. Visual pp.155–157 check is documented; WAV, speaker, Sorani and integrated lineage refresh remain.
+- L38: preserve lexical pairs `tamām kird-/ka-` vs `tamām bī-/bu-`, recorded `gwim`/`řad`, `wī-/wu-`, and construction-specific (331); no productive CVC rule inferred. Print pp.152–153,165–166 checked; WAV [2:70], speaker, Sorani remain.
+- L39: distinguish DEF `-a/-ka` from clitic `=a` (IND/DRCT/COP.PRS.3SG) and VOC; (39)–(40) unresolved. Current draft source-form comparison is documented; print image, WAV, speaker, Sorani remain.
+- L40: distinguish `-e/-ī/-īk`, proximal article `ye`, clitic `=a`, conjunction `=ö`; keep (48) counterexample and (58) `INDF1?`. Current SHA has structural QA but source-form comparison refresh after latest edit remains; print image, WAV, speaker, Sorani remain.
+- **Disposition:** all four HOLD. No audio listening, speaker approval, course renumbering, main/production/live-site change is claimed.
