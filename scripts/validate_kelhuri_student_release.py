@@ -112,8 +112,11 @@ def main():
             dashboard_page.feed(dashboard_content)
             if "kelhuriGrammarCourseCard" not in dashboard_content or "courses/kelhuri-grammar/draft-index.html" not in dashboard_page.lesson_links:
                 errors.append("Avasin student dashboard is missing the released 20-lesson Kelhuri course card")
-            if "تۆمارکردن و شوێنکەوتنی پێشکەوتنی ئەم کۆرسە" not in dashboard_content:
-                errors.append("Student dashboard must disclose that Kelhuri enrollment and progress tracking are not active")
+            if args.mode == "pre-release":
+                if "تۆمارکردن و شوێنکەوتنی پێشکەوتنی ئەم کۆرسە" not in dashboard_content:
+                    errors.append("Student dashboard must disclose inactive tracking")
+            elif not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "complete")):
+                errors.append("Student dashboard is missing active enrollment or progress controls")
         if "Supabase" not in landing_content or "چالاک نەکراون" not in landing_content:
             errors.append("Landing page must disclose that student progress and Supabase sync are not active")
     if not GATE.is_file():
