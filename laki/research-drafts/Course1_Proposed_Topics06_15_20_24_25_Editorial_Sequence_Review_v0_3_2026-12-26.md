@@ -95,3 +95,12 @@ SHAی نوێ:
 **Disposition:** هەڵسەنگاندنی ناوخۆیی و چاکسازیی ژمارەدان تەواو بوو؛ بەڵام Topic20/24/25 هێشتا پێشنیارن. ئەم یەکخستنە پەسەندی سیلابس، زمانی لەکیی فێرخواز، پەسەندی قسەکەر یان بڵاوکردنەوە نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٨. Topic25 sequential-heading read-back correction — 2026-12-26
+
+A post-write heading-order check found that the newly inserted section 14 had been placed after the submission-form section 15. The headings have now been reordered and renumbered sequentially: section 14 submission/assessor form, section 15 final review gates, section 16 references. The full learner draft was fetched again; the final seven headings are sequential and the closing credit appears once.
+
+Current Topic25 blob SHA: `e8f94e54eb12d53f5d2cceb4e4e3687320a5c80e`. This supersedes the earlier interim SHA `a098cf3966b35ac00d14c376bfcf7b0d4f6f771a` recorded in section 7. No linguistic content changed in this correction.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
