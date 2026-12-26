@@ -183,3 +183,19 @@ Integrated review: [Course2_Lessons13_16_Integrated_Content_Readiness_Cross_Audi
 **Disposition:** Lessons 13–16 remain Sorani teaching drafts based on Harsin-specific evidence, not final Laki-language lessons. All remain `HOLD`; no course numbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-25 — Course 2 Lessons 17–20 integrated content readiness review
+
+Four learner drafts and their matching source audits were fetched; exact current learner SHA lineage was confirmed. Each draft contains exercises, tests, sources and exactly one Avasin footer at end. Static Unicode QA found no triple-yeh, U+FFFD or bidi controls. No learner draft was modified because no new linguistic edit was sufficiently supported by the available text evidence.
+
+- **Lesson 17 — personal endings:** Belelli (2021) §3.13.5, pp.159–162, Tables 12–14, examples (319)–(328). /t/ retention is context-bounded; `bī-t?` remains uncertain; `řasī-tin` is Fattah-mediated, not direct Harsin corpus evidence. Printed tables, WAV, speaker and Sorani review remain open.
+- **Lesson 18 — infinitive and past participle:** §§3.13.9.1–3.13.9.2, pp.176–177, examples (354)–(355). `-(i)n` infinitive is distinguished from past participle and finite compounds. Example (354) is Fattah-mediated; (355) remains limited evidence. §3.14.2.3 is only a cross-reference pending separate review. Printed pages, WAV, speaker and Sorani review remain open.
+- **Lesson 19 — preterite and imperfect:** §§3.13.7.1–3.13.7.2, pp.169–172, Table 14. Preterite = past stem + personal endings; `ma-` imperfect is scoped to the Laki-Kermanshah group, not all Laki. Example (318) negative imperfect is text-verified at §3.13.4 p.159; `-ā-` in (346) remains `IMPF?`. Printed images, WAV, speaker and Sorani review remain open.
+- **Lesson 20 — perfect and pluperfect:** §§3.13.8.1–3.13.8.2, pp.173–176. Perfect = past stem + personal endings + 3SG present clitic copula; Pluperfect = past stem + conjugated past clitic copula. Correct table reference: Table 14 is past personal endings; Table 15 is a synopsis of Harsini texts. Fattah example (351) remains mediated; no new forms inferred. Printed images, WAV, speaker and Sorani review remain open.
+
+Integrated review: [Course2_Lessons17_20_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md](Course2_Lessons17_20_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md).
+
+**Disposition:** Lessons 17–20 remain Sorani teaching drafts, not final Laki-language lessons. All remain `HOLD`; no course renumbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
