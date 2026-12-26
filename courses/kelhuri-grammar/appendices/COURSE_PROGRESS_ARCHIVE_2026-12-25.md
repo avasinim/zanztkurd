@@ -220,3 +220,14 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - زیادەی پشکنینی فەنکشنی ڕێڕەو: وانەی ١ بەبێ پێشینە کراوە؛ وانەی ٢ بەبێ تەواوکردنی وانەی ١ داخراوە؛ دوای تۆمارکردنی وانەی ١، وانەی ٢ کراوەتەوە؛ وانەی ٢٠ تا تەواوکردنی وانەکانی ١–١٩ داخراوە. هەموو ئەم تاقیکردنەوانە لە helperی SQLدا سەرکەوتوون.
 - GitHub Actions run `51913642727` بۆ HEADی ئەرشیفی تاقیکردنەوە success بوو؛ HTML regression، validator، و `node --check`ی `kelhuri-progress.js` هەموویان success بوون.
 - هێشتا تاقیکردنەوەی end-to-end بە هەژماری قوتابیی تاقیکردنەوە ئەنجام نەدراوە؛ لەبەر ئەوەی هیچ هەژمار یان داتای قوتابی دروست نەکراوە.
+
+
+### بەردەوامی پشکنین — 2026-12-26: ئاسایش و جیاکردنەوەی تاقیکردنەوە
+- لە پڕۆژەی تاقیکردنەوەدا Supabase Advisor پێشتر ٩ ئاگادارکردنەوەی `authenticated_security_definer_function_executable` پیشان دا؛ دوو فەنکشنی کەڵهوڕی (`complete_lesson` و `can_read_lesson_content`) لەو لیستەدا بوون.
+- `complete_lesson`ی پارێزراو لە schemaی `private` دانرا و ناوی ناوخۆیی `complete_lesson_impl`ی پێدرا؛ wrapperی `public.complete_lesson` بە `SECURITY INVOKER` دروست کرا. `can_read_lesson_content`یش گۆڕدرا بۆ `SECURITY INVOKER`.
+- پشتڕاستکردنەوە: هەردوو فەنکشنی APIی گشتی `SECURITY DEFINER=false`، `anon EXECUTE=false` و `authenticated EXECUTE=true`یان هەیە. فەنکشنی ناوخۆیی لە schemaی `private`دایە و schemaەکە بۆ `anon` بەکارهێنانی نییە.
+- Advisor ئاگادارکردنەوەی فەنکشنەکانی کەڵهوڕی لە لیستی گشتییەکەی لابرد؛ ٧ ئاگادارکردنەوەی پێشووی فەنکشنەکانی دیکەی پڕۆژە هەر ماون، هەروەها ئاگادارکردنەوەی leaked-password protection.
+- لقەی تاقیکردنەوەی GitHub بە شێوەی جیاواز بۆ Supabase ـی تاقیکردنەوە ڕێکخرا؛ `supabase-config.js` لەم لقەدا تەنها URL و publishable keyی test project بەکاردەهێنێت. ئەم فایلە نابێت بە خۆی بگوازرێتەوە بۆ `main` چونکە ئەوە ڕێکخستنی بەرهەمهێنان دەگۆڕێت.
+- ناوی فایلی migrationی hardening ڕێکخرایەوە بۆ هاوتایی لەگەڵ versionی تۆمارکراوی Supabase: `20261226071515_harden_kelhuri_progress_rpc.sql`.
+- پڕۆژەی test لە دۆخی `ACTIVE_HEALTHY`دایە؛ کۆرسی ٢٠ وانەیی هەیە؛ ژمارەی enrollment و progress هەردووکیان ٠ن. هیچ هەژمار یان داتای قوتابی دروست/دەستکاری نەکرا.
+- تاقیکردنەوەی end-to-end بە هەژماری قوتابی هێشتا ئەنجام نەدراوە؛ پێویستی بە هەژمارێکی پشتڕاستکراوی test و چوونەژوورەوەی ڕاستەقینە هەیە. هەموو ئەم گۆڕانکارییانە لە لقەی تاقیکردنەوەدان؛ نە merge، نە deployment بۆ Pages و نە دەستکاری Supabaseی بەرهەمهێنان کراوە.
