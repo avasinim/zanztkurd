@@ -81,6 +81,8 @@ def main():
                 errors.append(f"Expected one nonempty main landmark: {path.relative_to(ROOT)}")
             if page.noindex:
                 errors.append(f"Student release page is marked noindex: {path.relative_to(ROOT)}")
+            if path != PAGES[0] and "kelhuri-progress.js" not in content:
+                errors.append(f"Missing authenticated progress control: {path.relative_to(ROOT)}")
             if path == PAGES[0]:
                 for lesson in PAGES[1:]:
                     relative_lesson = lesson.relative_to(COURSE).as_posix()
@@ -110,10 +112,21 @@ def main():
             dashboard_content = dashboard.read_text(encoding="utf-8")
             dashboard_page = StudentHTML()
             dashboard_page.feed(dashboard_content)
-            if "kelhuriGrammarCourseCard" not in dashboard_content or "courses/kelhuri-grammar/draft-index.html" not in dashboard_page.lesson_links:
-                errors.append("Avasin student dashboard is missing the released 20-lesson Kelhuri course card")
-            if "تۆمارکردن و شوێنکەوتنی پێشکەوتنی ئەم کۆرسە" not in dashboard_content:
-                errors.append("Student dashboard must disclose that Kelhuri enrollment and progress tracking are not active")
+            required_dashboard_hooks = [
+                "kelhuriGrammarCourseCard", "kelhuriGrammarStatus", "kelhuriGrammarBar",
+                "kelhuriGrammarText", "kelhuriGrammarEnroll", "kelhuriGrammarLearn",
+                "kelhuri-grammar-20", "lessonKeyPrefix:'lesson-'"
+            ]
+            if "courses/kelhuri-grammar/draft-index.html" not in dashboard_page.lesson_links or any(token not in dashboard_content for token in required_dashboard_hooks):
+                errors.append("Avasin student dashboard is missing the Kelhuri enrollment/progress controls")
+        progress_script = COURSE / "kelhuri-progress.js"
+        if not progress_script.is_file():
+            errors.append("Missing authenticated Kelhuri lesson progress script")
+        else:
+            progress_content = progress_script.read_text(encoding="utf-8")
+            for token in ['kelhuri-grammar-20', 'lesson_progress', 'complete_lesson', 'TOTAL=20']:
+                if token not in progress_content:
+                    errors.append(f"Kelhuri progress script missing required integration: {token}")
         if "Supabase" not in landing_content or "چالاک نەکراون" not in landing_content:
             errors.append("Landing page must disclose that student progress and Supabase sync are not active")
     if not GATE.is_file():
