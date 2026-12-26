@@ -153,3 +153,12 @@ For the derived form meaning ‘Kurdish’, the same source audit records the co
 ## Correction notice — 2026-12-26 (supersedes the mistaken 2026-12-26 Lesson 04 note)
 
 A re-read of the earlier Lesson 04 source audit showed that Table 6 had already been verified as `māl` and `silm` from Belelli (2021), §2.4, p.60. The temporary substitution `māɫ`/`siɫm` was not supported by the source and has been reverted in the learner draft. The same earlier audit records `kord` → `kuwir.dī` on p.63; therefore the learner row's `kwirdī` source-form typo was corrected to `kuwir.dī`, and the alleged `kwir.dī` versus `kuwir.dī` conflict is closed at the text-layer level. These corrections are documented transparently; the page-image/audio/speaker gates remain open.
+
+
+## بڕیاری خاوەن پڕۆژەی 2026-12-26 — جێگرەوەی گەیتەکانی زمانی فێرخواز
+
+ئەم بەشە هەموو ئاماژە پێشوەکانی «پێویستی بە پەسەندی قسەکەر»، «پێویستی بە WAV» یان «وەرگێڕانی دەقی فێرخواز بۆ لەکی» وەک گەیتی گشتیی تەواوکردن هەڵدەوەشێنێتەوە. دەقی فێرخواز بە سۆرانی پەسەندکراوە؛ پشکنینی قسەکەر و دەنگ تەنیا بۆ بانگەشەی دیاریکراوی فۆنێتیکی/فۆنۆلۆجی و locatorی پێویستە. ئەگەر بەڵگەی زیاتر نەبوو، نادڵنیایی بە ڕوونی تۆمار دەکرێت و نووسین و پێداچوونەوەی وانە بەردەوام دەبێت.
+
+ئەم بڕیارە بەڵگەی تەواوبوونی proofreadingی سۆرانی یان QAی تەکنیکی نییە؛ ئەو کارانە هێشتا بە پێی پێوەری بڵاوکردنەوە ئەنجام دەدرێن. هەروەها ژمارەدانان، سیلابسی فەرمی و چالاککردنی ماڵپەڕ بە بڕیاری جیاوازی خاوەن پڕۆژەوە دەبەسترێن. بۆیە وشەی HOLDی پێشووی ئەم پەڕگەیە نابێت بە مانای وەستاندنی دەقی سۆرانی یان چاوەڕوانیی قسەکەر/WAV بخوێندرێتەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
