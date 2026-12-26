@@ -271,3 +271,11 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 - L39: distinguish DEF `-a/-ka` from clitic `=a` (IND/DRCT/COP.PRS.3SG) and VOC; (39)–(40) unresolved. Current draft source-form comparison is documented; print image, WAV, speaker, Sorani remain.
 - L40: distinguish `-e/-ī/-īk`, proximal article `ye`, clitic `=a`, conjunction `=ö`; keep (48) counterexample and (58) `INDF1?`. Current SHA has structural QA but source-form comparison refresh after latest edit remains; print image, WAV, speaker, Sorani remain.
 - **Disposition:** all four HOLD. No audio listening, speaker approval, course renumbering, main/production/live-site change is claimed.
+
+
+## 2026-12-26 — Course 1 Unicode QA and correction
+
+- A fresh static scan of the nine numbered Course 1 learner drafts (01–09) found one triple-yeh sequence in Lesson 04, in the Sorani word `دڵنیاییی` (line 208 before correction). It was corrected to `دڵنیایی`, following the Avasin project rule to avoid three consecutive `ی` characters.
+- Updated Lesson 04 learner SHA after write and fetch-back: `8ebfec7be19ad13f2047ca2c2bb8c0ff271357016`. Re-scan: zero `ییی` sequences; one footer remains. No linguistic source form, gloss, example or analysis was changed.
+- Static scan of all nine Course 1 drafts: zero U+FFFD replacement characters and zero bidi controls; each has one footer. Lesson 01–09 SHA and half-space counts were captured in the current review; Lesson 04 was the only triple-yeh hit.
+- This is a narrow editorial Unicode correction, not a lesson approval. Course 1 numbered content still stops at current drafts 01–09; the historical 25-lesson outline and supplementary modules remain unmapped/unapproved as already recorded above. HOLD remains.
