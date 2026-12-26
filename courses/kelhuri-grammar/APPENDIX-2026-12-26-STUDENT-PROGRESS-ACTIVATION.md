@@ -70,3 +70,13 @@ The user identified that the 20 active lesson pages did not yet match the Avasin
 - Catalog update commit: `2ca27f61290bf882e2365c89ee66fa6305e5f350`.
 - GitHub Pages deployment run for that catalog update: `51953905142`; build, report-build-status, and deploy jobs all completed successfully.
 - The source and deployment checks do not substitute for visual inspection in a real browser. The available web reader still cannot retrieve the public lesson HTML, so the final visual appearance remains subject to a browser-side check.
+
+
+## Course catalog stylesheet cleanup (2026-12-26)
+
+- A follow-up source inspection found that the catalog page still contained a legacy inline style block alongside the shared Avasin lesson stylesheet, plus literal escaped newline text in the stylesheet markup.
+- Removed the obsolete inline style block and normalized the stylesheet links to separate HTML lines. The catalog now relies on the shared `kelhuri-lesson.css` design rules, matching the 20 lesson pages.
+- Post-change source checks: shared stylesheet reference present; no legacy inline `<style>` block; no literal `\\n` text; Avasin header and mobile menu retained; exactly 20 lesson links retained.
+- Cleanup commit: `9c3e1e44a67735725f16e6929da641c44db249fb`.
+- GitHub Pages workflow run `51954088438`: build, report-build-status, and deploy jobs all completed successfully. The deployment job explicitly succeeded.
+- This confirms the Pages deployment workflow, but does not replace visual inspection in a real browser. No learner/student records were changed.
