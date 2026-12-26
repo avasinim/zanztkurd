@@ -199,3 +199,19 @@ Integrated review: [Course2_Lessons17_20_Integrated_Content_Readiness_Cross_Audi
 **Disposition:** Lessons 17–20 remain Sorani teaching drafts, not final Laki-language lessons. All remain `HOLD`; no course renumbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-25 — Course 2 Lessons 21–24 integrated content readiness review
+
+Four learner drafts and their matching source audits were fetched; exact learner SHA lineage was confirmed. Each draft contains exercises, tests, sources and exactly one Avasin footer at end. Static Unicode QA found no triple-yeh, U+FFFD or bidi controls. No learner draft was modified because no further linguistic edit was sufficiently supported by the current text evidence.
+
+- **Lesson 21 — existential forms hā-/ha-:** Belelli §3.13.11.3, pp.187–189, examples (378)–(382). Distinguishes existential forms from clitic copula and `bīn`; isolated `hasim` remains a single bounded attestation, not a productive paradigm. Printed images, WAV locators [6:28], [2:42], [2:75], [6:170], [4:156], speaker and Sorani review remain open.
+- **Lesson 22 — possessive dāštin/dir-:** source sections §§3.1.3.2, 3.13.1.2, 3.13.6.1, 3.13.7.1, 3.13.11.1 and 3.13.12. Present `dir-` is distinct from past `dāšt-`; reconstructed `*yir-` is marked as reconstructed, distinct from attested `ner-`; lexical possessive and auxiliary uses are distinguished. Fattah examples (385)–(386) remain mediated. Printed pages, WAV, speaker and Sorani review remain open.
+- **Lesson 23 — present indicative/subjunctive/imperative:** Belelli §§3.13.3–3.13.6.3, pp.157–169, Tables 12–13, examples (329)–(341). Indicative, subjunctive and 2SG/2PL imperative patterns are kept distinct; irregular `dāštin` forms and the different `=a` functions in (329)/(330) are bounded. Corpus `na-kwiš-a=m!` is distinguished from Fattah `bi-ka-t=e!`. Printed pages, WAV, speaker and Sorani review remain open.
+- **Lesson 24 — verbal system/stem alternations:** Belelli §§3.13–3.13.1.2, pp.145–150. Predictable alternations are distinguished from reconstructed forms; recorded `meywāy` [6:87] was added in an earlier supported edit. The source exception for `bāftin` is correctly stated (it does not undergo the same post-prefix changes); source-internal `dī-/yī-` discrepancy remains visible. Printed pages, WAV, speaker and Sorani review remain open.
+
+Integrated review: [Course2_Lessons21_24_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md](Course2_Lessons21_24_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md).
+
+**Disposition:** Lessons 21–24 remain Sorani teaching drafts, not final Laki-language lessons. All remain `HOLD`; no course renumbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
