@@ -82,3 +82,43 @@ These three lessons describe Harsin evidence only. None is a general inventory o
 **HOLD — not ready for activation.** The current drafts contain substantive, source-attributed teaching material, but the visual-source and audio/speaker gates above remain open. This review does not change lesson numbering, course catalogue, `main`, production data or the live website.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## 2026-12-26 — Online source-text verification (Belelli 2021)
+
+The University of Bamberg open-access PDF was located and its extracted text was checked directly:
+- Book: *The Laki Variety of Harsin: Grammar, Texts, Lexicon* (2021), DOI 10.20378/irb-51703.
+- PDF: https://fis.uni-bamberg.de/server/api/core/bitstreams/78dfee78-f166-440d-86ca-efb2d0001faa/content
+- The PDF table of contents locates §2.1 / Table 4 at printed p.39, §2.2 / Table 5 at p.54, and §2.4 / Table 6 at p.60.
+- The PDF text extraction is usable for prose and table contents, but the screenshot request for the relevant PDF page was rejected by the document viewer. This is a text-layer check, **not** a successful visual inspection of the printed table images.
+
+### Confirmed text-layer details
+
+**Lesson 02 / Table 5**
+- Belelli explicitly gives nine core Harsini vowel phonemes: /ī, ü, u, i, e, ö, o, a, ā/.
+- Two additional vowel sounds, qualitatively close to /e/ and /o/, are described as marginal and associated with less integrated Persian loans.
+- The extracted table places /i/ in the high-central cell; /ī/ and /ü/ in the high-front area; /u/ in high-back; /e/ and /ö/ in the mid-front/central area; /o/ in mid-back; /a/ low-central; and /ā/ low-back. Parentheses mark the two marginal qualities. The learner chart may be corrected to this text-layer reading, but final layout confirmation still requires the page image because the extraction loses exact spacing.
+- The author notes that /ī/ can be difficult to distinguish from allophones of /e/ in some occurrences; the lesson must not imply that every transcription distinction is acoustically certain.
+
+**Lesson 03 / Table 4**
+- The prose immediately introducing Table 4 lists 24 consonant entries: /p, b, t, d, k, g, q, č, j, f, v, s, z, š, ž, x, h, m, n, ŋ, l, ɫ, r, ř/.
+- The same sentence explicitly says /ŋ, ɫ, ř/ have uncertain phonemic status.
+- /w, y/ are described separately as two semivowels; /ʔ, ġ, ʕ/ as three marginal phonemes.
+- Table 4's extracted text shows the articulatory column headings and individual symbols but loses some spatial alignment. Do not reconstruct a full place-by-manner grid from the text dump alone; printed-page visual review remains open.
+
+**Lesson 04 / Table 6**
+- The six basic patterns and examples are explicitly recoverable from the text layer:
+  - V — 'a' (‘that’)
+  - VC — 'āš' (‘soup’)
+  - VCC — 'asr' (‘teardrop’)
+  - CV — 'lā' (‘beside’)
+  - CVC — 'māɫ' (‘house’)
+  - CVCC — 'siɫm' (‘fear, dread’)
+- The source says CV and CVC are the most frequently attested types.
+- Additional marginal patterns are CVCCC ('deyšt' ‘outside’), CCV ('pyā' ‘man’), CCVC ('xwor' ‘down’) and CCVCC ('gwirg' ‘wolf’); the author notes that these involve semivowels.
+- The next section explains that word-initial consonant clusters are generally disallowed except under deletion of an unstressed vowel (usually /i/) in rapid delivery. This is a conditioned process, not permission to teach arbitrary initial clusters.
+
+### Updated disposition
+
+The source-text check narrows several uncertainties and supplies exact text-layer data for all three tables. It does **not** close the image-review gate: the PDF viewer did not provide the requested page screenshots, and the extracted table spacing is incomplete. Lesson 02's central placement of /i/ is textually supported but should still be checked visually. Lesson 03's full matrix layout remains unresolved. Lesson 04's pattern list and examples are textually confirmed, while page-image confirmation and example-by-example source alignment remain open.
+
+No audio was listened to, no speaker validation was performed, and no release or publication approval is implied.
