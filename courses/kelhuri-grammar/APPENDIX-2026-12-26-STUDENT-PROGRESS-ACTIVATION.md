@@ -126,3 +126,10 @@ The user identified that the 20 active lesson pages did not yet match the Avasin
 - A fresh public crawler read of `learning.html` still displays the older sentence claiming enrollment/progress tracking is inactive. The dashboard crawler read, however, shows the Kelhuri grammar course card, its 20-lesson progress display, and an enrollment button. The crawler cannot retrieve the course catalog URL.
 - This strengthens the diagnosis that the public crawler's Learning-page representation is stale or inconsistent with the current source; it does not establish whether an ordinary user's browser receives the same response. Browser-side network/response inspection remains necessary to determine the actual served bytes and cache headers.
 - No live learner login or database mutation was performed; full end-to-end enrollment and lesson-completion behavior remains unverified.
+
+
+## تۆماری پاشکۆی یەکگرتووی دیزاین و پەنێڵ — ٢٦-١٢-٢٠٢٦
+
+وردەکاریی هاوڕەنگکردنی ٢٠ وانە، گۆڕانکارییەکانی PR #155 تا #160، ڕێڕەوی نوێی پەنێڵ، ڕیدایرێکتی `dashboard.html`، پشکنینەکانی CI و سنووری پشتڕاستکردنەوەی دیپلۆی لە پاشکۆی جیاوازدا تۆمار کراون: [APPENDIX-2026-12-26-REPOSITORY-WORK-CLOSEOUT.md](./APPENDIX-2026-12-26-REPOSITORY-WORK-CLOSEOUT.md).
+
+کۆمیتی کۆتایی `main`: `248fb7eee666b970ed1ac4b8990dea62965397dd`. Pages run `51960164146` سەرکەوتووە (build، report-build-status و deploy). تاقیکردنەوەی هەژماری قوتابی و پشتڕاستکردنەوەی responseی ناونیشانی کۆن لە browser/networkدا هێشتا کراوە دەمێننەوە؛ هیچ داتای قوتابی یان Supabaseی بەرهەمهێنان دەستکاری نەکراوە.
