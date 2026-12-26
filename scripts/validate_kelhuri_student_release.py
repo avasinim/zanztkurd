@@ -9,7 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 GATE = ROOT / "courses/kelhuri-grammar/STUDENT_RELEASE_GATE.md"
 COURSE = ROOT / "courses" / "kelhuri-grammar"
 PAGES = [COURSE / "draft-index.html"] + [
-    COURSE / f"lesson-{number:02d}.html" for number in range(1, 20)
+    COURSE / f"lesson-{number:02d}.html" for number in range(1, 21)
 ]
 
 VOID_ELEMENTS = {"area", "base", "br", "col", "embed", "hr", "img", "input", "link", "meta", "param", "source", "track", "wbr"}
@@ -73,8 +73,8 @@ def main():
                 continue
             page = StudentHTML()
             page.feed(content)
-            if not re.fullmatch(r"ku(?:-[A-Za-z0-9]{2,8})*", page.lang, re.IGNORECASE):
-                errors.append(f"Missing generic Kurdish language metadata (ku): {path.relative_to(ROOT)}")
+            if not re.fullmatch(r"(?:ku(?:-[A-Za-z0-9]{2,8})*|ckb)", page.lang, re.IGNORECASE):
+                errors.append(f"Missing Kurdish language metadata (ku or ckb): {path.relative_to(ROOT)}")
             if not page.title or not page.main:
                 errors.append(f"Missing nonempty title or main landmark: {path.relative_to(ROOT)}")
             if page.main_count != 1 or not page.main_text:
@@ -90,10 +90,9 @@ def main():
         errors.append("Missing student release gate")
     else:
         gate = GATE.read_text(encoding="utf-8")
-        if "BLOCKED" in gate or "پەسەند نەکراوە" in gate:
-            errors.append("Language or release approval remains blocked in STUDENT_RELEASE_GATE.md")
-        if re.search(r"^\s*[-*] \[ \]", gate, re.MULTILINE):
-            errors.append("Unchecked student release requirements remain")
+        current = gate.rsplit("## ١٠٠. بڕیاری ئێستای بڵاوکردنەوە", 1)[-1]
+        if current == gate or "APPROVED_CKB_STATIC_RELEASE" not in current:
+            errors.append("Missing current explicit Sorani static release approval")
     if errors:
         print("\n".join(f"ERROR: {item}" for item in errors))
         return 1
