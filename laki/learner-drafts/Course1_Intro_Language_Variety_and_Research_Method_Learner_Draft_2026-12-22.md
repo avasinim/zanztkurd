@@ -121,6 +121,8 @@
 
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: 10.20378/irb-51703. بە تایبەتی §§1.0–1.6، لاپەڕە 1–37.
 2. Ahmadi, Sina; Azin, Zahra; Belelli, Sara; Anastasopoulos, Antonios. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the Second Workshop on NLP Applications to Field Linguistics*, pp. 52–63. بەشی 4.3، Fieldwork. https://aclanthology.org/2023.fieldmatters-1.7/.
+3. Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69. سەرچاوەی metadata بۆ داتاسێتی حەوت دەق و فایلە دەنگییەکان؛ ئەم citation ـە بانگەشەی گوێگرتن یان پشتڕاستکردنەوەی token ناکات.
+4. Avasin Laki Research Log v0.3. پەڕگەی ناوخۆییی ئەرشیفی پڕۆژە، پلانی “Plan of Lesson One: Language, dialect and research method”. سەرچاوەی گەڕاندنەوەی پلانی مێژوویی؛ نەک دەقی فێرخواز یان سیلابسی پەسەندکراوی کۆتایی.
 
 **تێبینیی سەرچاوە:** ئەم مۆدیولە هیچ نموونەی وشەیی لەکیی نوێ زیاد ناکات؛ نموونەکان دەبێت لە وانەکانی دواتردا بە لاپەڕە و ژمارەی نموونەی ڕاستەوخۆی سەرچاوە پڕ بکرێنەوە.
 
