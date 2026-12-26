@@ -60,3 +60,12 @@ No learner draft, numbering, syllabus manifest, catalogue, `main`, production da
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Lesson 40 — current-version content comparison refresh (2026-12-26)
+
+The current learner draft SHA `76cc4c4c08905c2ebc13564adc34834b2af9322a` was re-read against the existing source audit record for Belelli (2021), §3.1.3.2, pp.77–80, lines 4101–4279. Fifteen complete learner example blocks (43)–(57) were checked directly for source form, morphological segmentation, word-by-word gloss and source translation. All 15 match the existing source-audit comparison record; no new discrepancy was found. Token-specific clitic glosses remain distinct: `=a` is `DRCT` in (43), (46), (48), but `COP.PRS.3SG` in (47), (51); `=ö` is `CONJ` in (44), (52).
+
+Example (58) is not presented as a complete learner example block: only `maxār-al-ī-tir` and the source's tentative `INDF1?` analysis are mentioned in an evidence note. This remains uncertain and is not promoted to a settled paradigm example. The refresh resolves the earlier stale-lineage/content-comparison warning for the current learner version. It does not replace printed-page image review, WAV alignment/listening, Harsin-speaker validation or Sorani pedagogical proofreading. Lesson 40 remains HOLD; no publication or activation is authorized.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
