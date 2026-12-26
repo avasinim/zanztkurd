@@ -1,8 +1,8 @@
-/* Supabase public configuration.
-   The publishable key is safe for browser use with RLS enabled.
-   NEVER put a service_role/secret key in this file. */
+/* Isolated test-branch Supabase configuration.
+   Do not merge this file into main; production uses its own project config.
+   Never place a service_role/secret key in browser code. */
 window.ZANSTI_SUPABASE={
-  url:"https://hjpmorabqdhuchpnowiw.supabase.co",
-  publishableKey:"sb_publishable_xRJXqW98ecQhbr-5mxDCcw_DuIbP8Ya",
+  url:"https://juwsjljbdwyncicybwoq.supabase.co",
+  publishableKey:"sb_publishable_691Ha4X4nVKURKA7HSCJcQ_3wKNCXDe",
   ready:true
 };
