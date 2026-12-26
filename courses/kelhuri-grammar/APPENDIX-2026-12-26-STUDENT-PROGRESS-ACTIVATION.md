@@ -34,3 +34,14 @@ For commit `bb2b54c2e915108da4a3f47c16d14078c2246e85`, these push workflows comp
 - Therefore: the repository and production database contain the activation implementation, and CI passes; full live deployment and end-to-end learner operation are **not yet independently confirmed**.
 
 No production data for students was modified during this work.
+
+## Pages deployment confirmation (2026-12-26)
+
+A later lookup of the commit's `dynamic` event found the GitHub-managed `pages build and deployment` run:
+- Run: `51952266325`
+- Deployed commit / Pages build version: `68c0930e909f513205f893325ba5ea515ba72f0e`
+- Build job: success; uploaded `github-pages` artifact `17914190046`.
+- Deploy job: success; GitHub reported Pages deployment success and environment URL `https://avasinim.github.io/zanztkurd/`.
+- The build log explicitly lists `courses/kelhuri-grammar/index.html`, `dashboard.html`, and this appendix in the uploaded site artifact.
+
+The independent web crawler continued to return an older dashboard rendering with the old `draft-index.html` link after the deployment reported success. Therefore the GitHub Pages deployment itself is confirmed, but the crawler's fetched HTML has not yet reflected the new page. This is recorded as a remaining cache/served-content verification discrepancy, not as a failed deployment.
