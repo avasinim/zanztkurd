@@ -167,3 +167,19 @@ Integrated review: [Course2_Lessons09_12_Integrated_Content_Readiness_Cross_Audi
 **Disposition:** Lessons 09–12 remain Sorani teaching drafts based on Harsin-specific evidence, not final Laki-language lessons. All remain `HOLD`; no course numbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-25 — Course 2 Lessons 13–16 integrated content readiness review
+
+Read-back completed for four learner drafts and their matching source audits. Exact learner SHA lineage was confirmed in each audit. All four contain exercises, tests, sources, one footer at end, and passed static Unicode checks (no triple-yeh, U+FFFD or bidi controls). No learner draft was changed because no new linguistic edit was sufficiently supported by the available text evidence.
+
+- **Lesson 13 — causative/transitivizing verbs:** present-stem `-in-` is distinguished from past-stem `-ān-`; grammatical transitivity change is distinguished from semantic causation. The single `-an-` form in the ‘break’ example remains unexplained and is not generalized. Printed pages 150–151, WAV, Harsin speaker and Sorani review remain open.
+- **Lesson 14 — complex verbs/light verbs/particles:** complex-verb patterns and nominal/light-verb roles are distinguished; source-mediated `=(i)rā/=(a)rā` and the single `=ow` attestation remain bounded. Learner cites §3.13.2 pp.152–157 while the earlier audit checklist cites pp.153–157; printed-page review must resolve the page boundary. WAV, speaker and Sorani review remain open.
+- **Lesson 15 — present clitic copula:** attested `=sa` after /a/ in (356) is distinguished from unconfirmed `=ya`; perfect `=as` and bound pronoun `=e` in (357) remain separate. The mismatch in `žin.šü=an` in (358) and unexplained initial-/a/ forms remain unresolved. Printed pages 179–180, WAV, speaker and Sorani review remain open.
+- **Lesson 16 — discourse particles/additive clitic:** additive `=īš` and allomorphs are separated from Persian `(h)am`, conjunction `=ö`, connective `=ī`, and `xu dī`; example (225) remains a source-text fragment and (227) tentative. Printed pages 129–130, WAV, speaker and Sorani review remain open.
+
+Integrated review: [Course2_Lessons13_16_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md](Course2_Lessons13_16_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md).
+
+**Disposition:** Lessons 13–16 remain Sorani teaching drafts based on Harsin-specific evidence, not final Laki-language lessons. All remain `HOLD`; no course numbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
