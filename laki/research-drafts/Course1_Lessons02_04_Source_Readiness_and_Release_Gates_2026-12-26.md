@@ -133,3 +133,19 @@ A closer extraction of the published Table 5 and §2.2.1 corrects the earlier pr
 A read-back of the Lesson 03 learner draft found that subsection 6-a reproduced a full place-by-manner consonant matrix even though the accessible PDF text extraction does not preserve the exact cell alignment. That matrix has now been withdrawn from the learner draft and replaced with a cautious prose summary of the source's broad manner classes and the three evidence groups (main list, semivowels, marginal phonemes). This prevents an unverified place-of-articulation assignment from being taught as established fact.
 
 The 24-entry source list and the distinction between /ŋ, ɫ, ř/ (uncertain phonemic status), /w, y/ (semivowels), and /ʔ, ġ, ʕ/ (marginal) remain. The exact Table 4 place × manner matrix is still a release gate and must be transcribed from the printed page image before restoration. The teaching examples in subsection 6-b still require printed-page and corpus-locator verification; no audio validation is claimed.
+
+## 2026-12-26 — Example-level source corrections and unresolved transcription variant
+
+### Lesson 03
+The selected consonant-contrast examples in subsection 6-b were checked against the accessible source text for printed pp.48–49 (§2.1.2). The learner draft now cites pp.48–49 rather than p.50 and preserves the source forms `mān/māŋ`, `bār/bāɫ`, `pař/pal`, and `parī/pařī`, with their source glosses. The three uncertain phonemic-status markers remain explicitly qualified. This is a text-layer verification; no corpus audio was listened to.
+
+### Lesson 04
+A direct check of Table 6 (printed p.60) found two transcription errors in the learner chart: `māl` and `silm` used plain `/l/`, while the source forms are `māɫ` and `siɫm` with dark lateral `/ɫ/`. The learner chart has been corrected accordingly.
+
+A separate source-text discrepancy remains open for the derived form meaning ‘Kurdish’: one accessible PDF text layer renders the syllabification as `kwir.dī`, while another searchable rendering gives `kuwir.dī`. The learner draft's existing `kuwir.dī` should not be treated as finally settled until the exact printed page image (p.63) is checked. Keep this item on HOLD; do not normalize the two renderings or present them as dialect variants.
+
+### Remaining release gates
+- Printed-page image review for Table 4, Table 5, Table 6 and example rows remains outstanding.
+- Corpus audio listening and stable locator alignment remain outstanding where pronunciation/connected-speech claims depend on audio.
+- Sorani proofreading and Harsin speaker/teacher review remain outstanding.
+- No Avasin grapheme rule is inferred from these IPA/transcription examples.
