@@ -19,7 +19,7 @@ The v0.2 proposed order `06 → 15 → 20 → 24 → 25` remains pedagogically c
 ## 2. Current draft read-back and findings
 
 - Topic06 SHA: `5588d1574a9f462a9af98822bb5c61afcc8d9de5`. It explicitly distinguishes source form, audio, transcription, phonological analysis and candidate grapheme; its worked example is labelled synthetic, not Laki.
-- Topic15 SHA: `155a34d8e782cca90fc91fcd713902674b21e5af`. It has a dedicated correspondence-analysis workflow, synthetic examples, learner activities and a 10-point rubric. It appropriately depends on Topic06's evidence protocol.
+- Topic15 SHA at the initial review: `155a34d8e782cca90fc91fcd713902674b21e5af`; current read-back SHA on 2026-12-26: `3315fc7abaf6e619170f380cefd8bbf4476196b2`. The current file retains the correspondence-analysis workflow, synthetic examples, learner activities and 10-point rubric. It appropriately depends on Topic06's evidence protocol.
 - Topic20 SHA: `1d18af19f7f0f823bc0acf0009925178e69abfe9`. It distinguishes compound/phrase/clitic and explicitly separates classification, morphological segmentation and orthographic choice. Section 8 is a six-step learner activity using a real, locator-backed source example; it is not labelled as a separate exercise, but it is a usable practical task. No Laki compound is invented.
 - Topic24 SHA before this review: `9a9390b7b441844ee5ef0f19400db331b6820727`. It includes a practical annotation task, answer key and 10-point rubric. A duplicate section number was found: both the practical-answer key and rubric were numbered 13, with section 12 absent. The answer-key heading has been renumbered to section 12; the rubric remains section 13. No instructional content or linguistic claim changed.
 - Topic24 updated SHA after write/read-back: `150337a0c3c43902f094cd3722e3679652a04ed1`.
@@ -44,5 +44,16 @@ The v0.2 proposed order `06 → 15 → 20 → 24 → 25` remains pedagogically c
 ## 5. Disposition
 
 **HOLD.** The sequence is a workable proposal, not an approved syllabus. The only edit in this review is the Topic24 section-number correction. No learner linguistic forms, source examples, glosses, curriculum numbering, catalog, `main`, production data or live site were changed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 6. Topic15 current-version SHA reconciliation — 2026-12-26
+
+A fresh branch read-back of laki/learner-drafts/Course1_Proposed_Topic15_Sound_Writing_Correspondence_Evidence_Learner_Draft_2026-12-23.md returned blob SHA 3315fc7abaf6e619170f380cefd8bbf4476196b2. The prior SHA 155a34d8e782cca90fc91fcd713902674b21e5af in section 2 was stale and has been explicitly labelled as the initial-review SHA; the current SHA is now recorded alongside it.
+
+The current Topic15 draft still has 15 numbered sections, a synthetic-only methodology demonstration, a Harsin-specific corpus case study attributed to Ahmadi et al. (2023), five knowledge-check questions, answer key, practical activities, and a 10-point rubric. It does not assert a Laki-wide grapheme inventory or approve an Avasin orthography. Topic06 remains the method prerequisite; Topic15 remains the analytical application. No source-backed Laki example was invented to fill the method gap.
+
+**Disposition remains HOLD.** This SHA reconciliation does not approve proposed numbering, syllabus, Laki learner-language conversion, or publication.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
