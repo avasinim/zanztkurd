@@ -128,3 +128,18 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Univ
 - Printed pp.100–103، Table 9 و footnotes 114–115، WAV/transcript alignment بۆ نموونەکان، پشکنینی گفتوگۆی `laki_conv_1` 14:57–15:01، Harsin speaker validation و Sorani proofreading هێشتا ماون. Lesson26 `HOLD`؛ publication/activation نییە. No main/catalog/manifest/production/live-site change.
 
 **کۆتایی:** `گردەکۆ و کۆکردنەوە: سابیر ژاکاو`
+
+## QAی ستاتیکیی دەقی فێرخواز — 2026-12-25
+
+SHAی learner draftی پشکنراو: d959debc6c626bd6dfeb4fcb98bdbaaf6f2703d7
+
+- قەبارە: 181 هێڵ و 12677 پیت.
+- ٥ پرسیاری ڕاهێنان، ٥ پرسیاری تاقیکردنەوە و ٤ پرسیاری شیکاری هەن.
+- چوار پرسیاری تاقیکردنەوە هەر یەکەیان هەڵبژاردەی A–D هەیە (کۆی ١٦ هەڵبژاردە)؛ پرسیاری چوارەم ڕاست/هەڵەیە. کلیلی وەڵام ١-A، ٢-B، ٣-B، ٤-هەڵە، ٥-A ـە.
+- خشتەی ٩ی کۆتاییە پەیوەستەکان، فۆرمی wiž، جیاوازیی خۆگەڕ/یەکتری، و جیاوازیی بەڵگەی کۆرپەس لە Fattah لە دەقی وانەدا پارێزراون.
+- فۆرمەکانی yak، yaktir(ik)ī و yaktirī بە یەک فۆرم دانەنراون؛ بەڵگەی نادۆزرایەوە بە شێوەی یاسای گشتی پیشان نەدراوە.
+- فۆتری کۆتایی یەک جارە و لە کۆتاییی فایلە؛ نیم‌مەودا 1؛ triple-ی=0؛ U+FFFD=0؛ bidi controls=0؛ 5 هێڵی خشتەی Markdown هەیە.
+
+ئەم QAیە تەنیا ستاتیکییە. پشکنینی وێنەی چاپکراوی pp.100–103 و footnotes 114–115، گوێگرتن لە WAV و گفتوگۆی laki_conv_1 [14:57–15:01]، پەسەندی قسەکەری هارسین و proofreadingی کۆتاییی سۆرانی هێشتا ماون. دۆخی بڵاوکردنەوە HOLD ـە؛ learner draft دەستکاری نەکرا، main/catalog/manifest و ماڵپەڕی زیندوو نەگۆڕدراون.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
