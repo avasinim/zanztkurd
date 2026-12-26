@@ -45,3 +45,9 @@ The current working branch `work/laki-course-completion-2026-12-21` is not safe 
 ## Release boundary
 
 This checkpoint is an archive of completed work and current release status. It is not itself a deployment, a merge, or a claim that the two courses are already live.
+
+## Final activation check (2026-12-26)
+
+A fresh GitHub metadata read confirmed PR #148 is open and non-draft but currently reports `mergeable=false` and `mergeable_state=dirty`; it is 8 commits ahead and 1,206 behind `main`. It must not be merged in this state. PR #144 is still a draft and its branch is also substantially diverged (1,853 ahead / 1,209 behind). No existing PR currently provides a clean, verified path to activate the full Sorani learner drafts.
+
+Therefore the requested append/archive work is saved on the working branch, while live activation remains pending a clean release branch from current `main`, selective reapplication of reviewed files, refreshed publication wording, successful automated checks, and verification of the deployed Pages URLs.
