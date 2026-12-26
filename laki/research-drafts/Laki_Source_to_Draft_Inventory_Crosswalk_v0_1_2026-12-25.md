@@ -21,9 +21,9 @@
 | 04 | [Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md](../../laki/learner-drafts/Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md) | [Course1_Lesson04_Harsin_Syllable_Structure_Source_Audit_2026-12-22.md](../../laki/research-drafts/Course1_Lesson04_Harsin_Syllable_Structure_Source_Audit_2026-12-22.md) | Syllable structure: boundary/variant checks recorded. |
 | 05 | [Course1_Lesson05_Harsin_Short_I_Deletion_Learner_Draft_2026-12-21.md](../../laki/learner-drafts/Course1_Lesson05_Harsin_Short_I_Deletion_Learner_Draft_2026-12-21.md) | [Course1_Lesson05_Harsin_Short_I_Deletion_Source_Audit_2026-12-22.md](../../laki/research-drafts/Course1_Lesson05_Harsin_Short_I_Deletion_Source_Audit_2026-12-22.md) | Example-form, gloss and audio-scope cross-audit exists; do not treat as full audio validation. |
 | 06 | [Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md](../../laki/learner-drafts/Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md) | [Course1_Lesson06_Harsin_Vowel_Coalescence_Source_Audit_2026-12-22.md](../../laki/research-drafts/Course1_Lesson06_Harsin_Vowel_Coalescence_Source_Audit_2026-12-22.md) | Example-form, gloss and audio-scope cross-audit exists; do not treat as full audio validation. |
-| 07 | [Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md](../../laki/learner-drafts/Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md) | [Course1_Lesson07_Harsin_N_Insertion_Retention_Source_Audit_2026-12-22.md](../../laki/research-drafts/Course1_Lesson07_Harsin_N_Insertion_Retention_Source_Audit_2026-12-22.md) | Draft; Harsini scope only; Laki learner prose and speaker review pending. |
-| 08 | [Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md](../../laki/learner-drafts/Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md) | [Course1_Lesson08_Harsin_Stress_Source_Audit_2026-12-22.md](../../laki/research-drafts/Course1_Lesson08_Harsin_Stress_Source_Audit_2026-12-22.md) | Print/digital text discrepancy remains a documented review item. |
-| 09 | [Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md](../../laki/learner-drafts/Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md) | [Course1_Lesson09_Harsin_T_in_Imperative_Source_Audit_2026-12-22.md](../../laki/research-drafts/Course1_Lesson09_Harsin_T_in_Imperative_Source_Audit_2026-12-22.md) | Draft; Harsini scope only; Laki learner prose and speaker review pending. |
+| 07 | [Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md](../../laki/learner-drafts/Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md) | [Course1_Lesson07_Harsin_N_Insertion_Retention_Source_Audit_2026-12-22.md](../../laki/research-drafts/Course1_Lesson07_Harsin_N_Insertion_Retention_Source_Audit_2026-12-22.md) | Print pp.67–68 checked; pp.93–94 image, WAV locators, speaker validation and Sorani review pending. `[4:151]` is one recording with two source analyses, not two independent tokens. HOLD. |
+| 08 | [Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md](../../laki/learner-drafts/Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md) | [Course1_Lesson08_Harsin_Stress_Source_Audit_2026-12-22.md](../../laki/research-drafts/Course1_Lesson08_Harsin_Stress_Source_Audit_2026-12-22.md) | Print pp.69–70 checked; print/digital discrepancy still unresolved; WAV, speaker validation and Sorani review pending. HOLD. |
+| 09 | [Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md](../../laki/learner-drafts/Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md) | [Course1_Lesson09_Harsin_T_in_Imperative_Source_Audit_2026-12-22.md](../../laki/research-drafts/Course1_Lesson09_Harsin_T_in_Imperative_Source_Audit_2026-12-22.md) | Print pp.67–68 and pp.168–169 checked; WAV locators, speaker validation and Sorani review pending. HOLD. |
 
 ### Course 1 supplementary modules
 
@@ -83,5 +83,13 @@
 ## Preservation / safety
 - This inventory is committed only to the work branch. `main`, `lessons/index.json`, production data, Supabase, migrations and deployment are untouched.
 - No learner content has been translated, invented, renumbered, or declared complete by this crosswalk.
+
+## 2026-12-25 — Status reconciliation after latest audits
+
+- Course 1 current numbered learner drafts stop at 09; no `Course1_Lesson10` learner draft or matching source-audit file exists in this branch inventory. Do not invent a Lesson 10 or infer its topic. The historical Course 1 lesson sequence and supplementary modules remain separate records pending syllabus reconciliation.
+- Lesson 07: print pp.67–68 checked; print pp.93–94, audio and speaker/editor review remain open. The repeated locator `[4:151]` represents the same corpus utterance under two source analyses.
+- Lesson 08: print pp.69–70 checked; print/digital discrepancies remain unresolved pending source-owner/editor decision; audio and speaker/editor review remain open.
+- Lesson 09: print pp.67–68 and pp.168–169 checked; audio and speaker/editor review remain open.
+- These are status updates only. No lesson is promoted to release-ready; all three remain `HOLD`.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
