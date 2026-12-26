@@ -31,7 +31,7 @@ The source recovery audit explicitly warns that these are topic families, not a 
 | Intro: language, variety and research method | Strong candidate reconstruction of the historical Lesson 1 plan; now includes checked general-linguistics references | Keep unnumbered until owner approval; proceed to Sorani proofread and Laki adaptation planning |
 | Current Lesson01: sound, letter, phoneme, grapheme | Explicitly labelled proposed Lesson 5 in its own heading | Keep distinct from historical Lesson 1; review overlap with Topics06 and15 |
 | Current Lessons02–04 | Harsin vowel inventory, consonant inventory and syllable structure | Retain Harsin attribution; do not generalize to all Laki |
-| Current Lessons05–09 | Harsin short /i/ deletion, vowel coalescence, /n/ insertion/retention, stress, and /t/ in imperative | Retain as source-specific Harsin modules; resolve print/audio/speaker gates separately |
+| Current Lessons05–09 | Harsin short /i/ deletion, vowel coalescence, /n/ insertion/retention, stress, and /t/ in imperative | Retain as source-specific Harsin modules; complete Sorani teaching content and mark print/audio uncertainty locally where relevant |
 | Topic06 | Grapheme evidence and inventory method | Proposed only; avoid duplication with Lesson01 and Topic15 |
 | Topic15 | Sound–writing correspondence | Proposed only; depends on evidence-record protocol from Topic06 |
 | Topic20 | Compounds and nominal structure | Proposed only; keep linguistic classification separate from Avasin spacing/half-space decisions |
@@ -47,7 +47,7 @@ The following work is still needed, but each item must be populated from the ori
 2. **Comparative variety evidence:** determine which claims have independent evidence for Kuhdasht, Delfan, Holeylan and other Laki varieties. Harsin material cannot fill these gaps by analogy.
 3. **Source-backed learner examples:** for every future lesson, record source form, locator, variety, segmentation, word-by-word gloss, translation and linguistic analysis as separate fields.
 4. **Writing-system decisions:** identify which topics are descriptive (what a source writes) and which are Avasin project proposals (how the project may write). Do not merge the two.
-5. **Learner-language conversion:** the current files are mainly Sorani teaching scaffolds. The project closeout requires final learner lessons in Laki; conversion needs validated Laki content and speaker/teacher review, not literal machine translation.
+5. **Sorani learner text:** Sorani is the approved learner language for both courses. Do not translate lessons into Laki or wait for Harsin speaker approval as a general completion gate. Continue Sorani content, proofread, exercises, answer keys and references; preserve Harsin attribution and uncertainty in source-specific claims.
 6. **Assessment and lesson architecture:** each completed lesson should have measurable objectives, taught-content exercises, answer key, references and a clear statement of variety/evidence limits.
 
 ## 4A. Cross-unit boundary decision: Intro, proposed Lesson 5, Topic06 and Topic15
@@ -73,7 +73,7 @@ A content-level comparison of the current learner drafts establishes four distin
 4. Develop Topic20 from source-located morphology/nominal evidence; do not add unattested Laki compounds.
 5. Complete Topic24 with one genuinely source-checked example (print image and audio where claimed); until then retain the clearly labelled synthetic method example only.
 6. Retain Topic25 as a capstone assessment pack, subject to rubric trial and owner/teacher approval.
-7. Convert approved learner material into Laki, then run speaker, teacher, Sorani editorial, Unicode/RTL, mobile, print and accessibility checks.
+7. Complete and proofread the Sorani learner material, then run terminology, Unicode/RTL, mobile, print and accessibility checks. Speaker consultation may inform a particular disputed linguistic claim but is not a general prerequisite for finishing the Sorani course text.
 
 ## 6. Release gates
 
@@ -81,8 +81,8 @@ No Course 1 material should enter the live learner catalogue until:
 - the owner approves the syllabus and numbering manifest;
 - each lesson has verified sources and reproducible locators;
 - source forms and candidate Avasin forms remain separate;
-- all Laki forms and analyses receive target-variety speaker/teacher validation;
-- Sorani scaffolding is proofread and final Laki learner prose is prepared;
+- all source forms and analyses retain their documented variety, locator, segmentation and uncertainty;
+- Sorani learner prose is proofread and completed;
 - audio claims are only made after actual listening and locator alignment;
 - RTL/Unicode/mobile/print/accessibility QA passes.
 
@@ -90,7 +90,7 @@ Audio remains a supplementary evidence gate for audio-dependent claims; its abse
 
 ## 7. Disposition
 
-**HOLD — no publication or activation.** This plan identifies safe work that can proceed now and explicitly protects against invented titles, examples, paradigms and generalizations. It does not renumber files, modify the catalogue, change `main`, or deploy the site.
+**دۆخی کاری پەڕگە:** نەخشەی تەواوکردنی ناوەڕۆک؛ بڵاوکردنەوە و چالاککردن لە پەسەندی جیاوازدا دەمێننەوە. ئەم پلانە ژمارە و ناونیشانی مێژوویی داهێنان ناکات، فایلەکان ناژمێرێتەوە، کاتەلۆگ و `main` ناگۆڕێت و سایت deploy ناکات.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
 
@@ -133,5 +133,12 @@ If any of tests 1–4 fails, the example may appear only in an explicitly labell
 `laki/research-drafts/Course1_Integrated_Gap_Fill_and_Readiness_Map_v0_1_2026-12-26.md`
 
 ئەم نەخشەیە ناونیشان یان ژمارەی وانەکانی ٢–٢٥ دروست ناکات؛ Lesson1ی مێژوویی لە فایلە ئێستای Lesson01 جیا دەهێڵێتەوە؛ هەموو ٢١ پەڕگەی پشکنینکراو بە سۆرانی وەک scaffold تۆمار دەکات؛ و نووسینی Laki learner prose بە گەیتێکی سەربەخۆ دادەنێت. ئەم پاشکۆیە پلانی کاری سەرەکی ڕوونتر دەکاتەوە، بەڵام سیلابس پەسەند ناکات و دۆخی HOLD ناگۆڕێت.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٢. بڕیاری نوێی زمانی فێرخواز — 2026-12-26
+
+خاوەن پڕۆژە پەسەندی کردووە کە دەقی فێرخواز بۆ هەردوو کۆرسی لەکی بە سۆرانی بێت. ئەم بڕیارە جێگرەوەی هەر ڕێنمایییەکی پێشووی ئەم پلانەیە کە داوای وەرگێڕانی وانەکان بۆ لەکی یان پەسەندی قسەکەری هەرسین وەک مەرجی گشتی دەکات. پشکنینی قسەکەر/دەنگ تەنیا بۆ بانگەشەی دیاریکراوی زمانەوانی بەکاردێت؛ ئەگەر بەڵگەکە بەردەست نەبوو، سنووری دڵنیایی لە نزیک بانگەشەکەدا دەنووسرێت و نووسینی دەقی سۆرانی بەردەوام دەبێت.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
