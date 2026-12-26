@@ -118,3 +118,12 @@ Accordingly:
 - The historical continuity index 35–77 is a separate record and must not be treated as the numbering of the current 40 drafts.
 - The earlier 32-lesson claim is unsupported by the inspected Laki archive and must not drive deletion, merging, or renumbering.
 - Any future final syllabus must be based on recovered original lesson texts and an explicit owner-approved decision; this map is not publication authorization.
+
+
+## Addendum — Sorani foundations of morphology (2026-12-26)
+
+The non-numbered morphology foundations module is a cross-cutting introductory resource for drafts 02, 05, 15, 17, 33, 39 and 40. It teaches source-aware distinctions among morpheme, stem, affix, clitic, personal ending and copula, with an 8-point self-check and a separate 10-point summative dossier. It does not create an additional approved lesson, renumber any draft, or settle the 24-theme / 40-draft / historical 35–77 sequence.
+
+Learner text is Sorani and is content-ready. Specific audio/print/speaker verification remains attached only to claims that require that evidence; it does not block the Sorani module. The owner-approved syllabus placement and final numbering remain pending.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
