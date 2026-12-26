@@ -1801,3 +1801,9 @@ PDF pp.104–105 بە وێنە پشکنران. لە چاپ ٩٥ پۆلێنی س�
 ### وانەی ١٣ — پاککردنەوە و پشکنینی دووبارە، 2026-12-26
 
 دووبارەبوونەوەی بەشەکانی فەرمان، سنووری خشتەکان و پوختە لە Markdown لابرا. تێبینیی چاپ ١١١ بۆ فەرمانی کەسی دوومی تاک و کۆ لە پاشکۆ تۆمار کرا؛ سنووری خشتەکانی چاپ ١١٠–١١٢ پشتڕاست کرایەوە. پاشکۆی سەرچاوە: [SOURCE_REVIEW_LESSON_13_SAYEH_2026-12-25.md](./appendices/SOURCE_REVIEW_LESSON_13_SAYEH_2026-12-25.md).
+
+
+### 2026-12-26 — Lesson 14 source recheck
+- Direct images: Khanian printed p.89 and Sayeh printed p.48.
+- Preserved blank الالتزامی row in دایەن paradigm; distinguished Sayeh's کات، هێز، چەشن under کار ـ ڕووالەت.
+- Learner draft, source appendix and consolidated archive updated. This does not constitute final linguistic approval or student release.
