@@ -53,3 +53,22 @@ The GitHub Actions workflow `Validate Avasin Laki pathway integration` runs the 
 This checkpoint records the content and static integration in the release branch. The live GitHub Pages site changes only after the release pull request is merged and Pages deployment completes. Do not describe the live site as updated until the deployed URLs are fetched and verified.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Final activation result — 2026-12-26
+
+- Pull request [#162](https://github.com/avasinim/zanztkurd/pull/162) was merged successfully by squash.
+- Merge commit: `7e31efa7f7f9acc7efe47649862dc4f8331a8681`.
+- Post-merge `Validate Avasin Laki pathway integration` completed successfully (run 51960759136).
+- Post-merge GitHub Pages build and deployment completed successfully (run 51960757547).
+- Post-merge lesson-navigation and public-lesson-SEO checks also completed successfully (runs 51960759203 and 51960759305).
+- The public source tree on `main` contains the 66 learner documents and the updated landing/course pages. The Laki pathway validator confirmed the public links and confirmed that no Laki course was added to the live lesson index.
+
+Published routes:
+- `https://avasinim.github.io/zanztkurd/laki.html`
+- `https://avasinim.github.io/zanztkurd/laki-course-1.html`
+- `https://avasinim.github.io/zanztkurd/laki-course-2.html`
+
+The Pages deployment job reports success. A direct HTTP page read was not available through this assistant's web fetch, so this checkpoint records the successful deployment job and verified main-branch source, not a separate browser-level inspection of the rendered page.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
