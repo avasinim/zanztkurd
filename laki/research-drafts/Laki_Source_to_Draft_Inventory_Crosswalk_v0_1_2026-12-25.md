@@ -307,3 +307,11 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 - After these corrections, the scan of the 21 files found no remaining triple-yeh sequences and no remaining duplicate numbered section headings. This is a narrow static editorial scan, not full proofreading, source validation, speaker approval or release QA.
 - Topic25 capstone editorial QA: `laki/research-drafts/Course1_Proposed_Topic25_Capstone_Editorial_QA_v0_1_2026-12-26.md` (commit `6558531f997c15bdaf252760ad169852e6694f63`).
 - Punctuation module correction commit: `5701b750c8f858715911a6a8100844fbc87cca88`. Course1 remains **HOLD** pending syllabus/numbering decision, Sorani proofreading, teacher and speaker validation, source/audio review where needed, and RTL/mobile/print QA.
+
+
+## 2026-12-26 — Course 1 introductory theory references and gap-fill plan
+
+- Integrated the previously checked general-linguistics references into the Intro learner module: Chambers & Trudgill (1998, pp.3–5) and Anderson et al., *Essentials of Linguistics*, 2nd ed., ch.10 §10.2. The references support the general use of “variety” and caution against using mutual intelligibility as the sole language/dialect boundary; they do not establish Laki-specific forms. Updated Intro learner SHA: `0a1ffe6c751859c54b269fbfd562e7248a42b9a8`.
+- Updated historical Lesson1 alignment audit to record the integration: `Course1_Historical_Lesson1_Plan_to_Intro_Module_Content_Audit_2026-12-24.md`, blob SHA `aa64130d2646603bc5c8050bb16787fd9d0f197a`.
+- Added evidence-led gap-fill plan: `laki/research-drafts/Course1_Content_Gap_Fill_Plan_v0_1_2026-12-26.md` (commit `0759268eea24c20a5f49f2e55045e1f00a6841e3`). It distinguishes existing modules from missing/recovered lesson identities, sets a safe work order, and forbids guessing the historical titles/order of Lessons10–25.
+- No lesson numbering, syllabus manifest, learner catalogue, `main`, production data or live site was changed. Course1 remains **HOLD** pending owner syllabus approval, Laki learner prose, source and speaker validation, proofreading and rendering QA.
