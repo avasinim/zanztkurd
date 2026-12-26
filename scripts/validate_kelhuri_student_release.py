@@ -85,6 +85,9 @@ def main():
                 errors.append(f"Expected one nonempty main landmark: {path.relative_to(ROOT)}")
             if page.noindex:
                 errors.append(f"Student release page is marked noindex: {path.relative_to(ROOT)}")
+            if path != PAGES[0]:
+                if "supabase-config.js" not in content or "kelhuri-progress.js" not in content:
+                    errors.append(f"Missing authenticated progress client scripts: {path.relative_to(ROOT)}")
             if path == PAGES[0]:
                 for lesson in PAGES[1:]:
                     relative_lesson = lesson.relative_to(COURSE).as_posix()
@@ -119,10 +122,17 @@ def main():
             if args.mode == "pre-release":
                 if "تۆمارکردن و شوێنکەوتنی پێشکەوتنی ئەم کۆرسە" not in dashboard_content:
                     errors.append("Student dashboard must disclose inactive tracking")
-            elif not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "lessonKeyPrefix")):
-                errors.append("Student dashboard is missing active enrollment or progress controls")
-        if "id=\"kelhuriStudentProgressActive\"" not in landing_content or "پاشەکەوتکردنی پێشکەوتنی وانەکان" not in landing_content:
-            errors.append("Landing page must disclose the active authenticated enrollment and lesson-progress workflow")
+            elif not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "lessonKeyPrefix", "enroll_in_course", "lesson_progress", "kelhuri-grammar-20")):
+                errors.append("Student dashboard is missing the Kelhuri enrollment/progress integration")
+        progress_script = COURSE / "kelhuri-progress.js"
+        if not progress_script.is_file():
+            errors.append("Missing authenticated Kelhuri lesson-progress client")
+        else:
+            progress_content = progress_script.read_text(encoding="utf-8")
+            if not all(marker in progress_content for marker in ('const COURSE_ID="kelhuri-grammar-20"', 'sb.rpc("complete_lesson"', 'lesson_progress')):
+                errors.append("Kelhuri progress client is missing its course ID, completion RPC, or progress query")
+        if 'id="kelhuriStudentProgressActive"' not in landing_content or "لە کۆددا جێبەجێ کراوە" not in landing_content or "هێشتا پشتڕاست نەکراوەتەوە" not in landing_content:
+            errors.append("Landing page must accurately disclose implemented progress controls and pending live learner verification")
     if not GATE.is_file():
         errors.append("Missing student release gate")
     else:
