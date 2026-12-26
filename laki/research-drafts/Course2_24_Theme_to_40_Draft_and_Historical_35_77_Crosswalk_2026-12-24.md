@@ -120,3 +120,14 @@ These two audit results improve source traceability but do not resolve the separ
 - The audit's earlier line-by-line PDF text review for pp.77–80 remains the source-text basis. Pixel-level page review, WAV listening/alignment, Harsin-speaker validation, and Sorani/teaching proofreading remain outstanding. Status: **HOLD**.
 
 These QA and formatting updates do not resolve the Course2 numbering conflict between the 24-theme outline, current 40-draft sequence, and historical 35–77 index. No renumbering, merging, publication, or activation is authorized by these updates.
+
+
+## 2026-12-26 — Superseding owner decision on learner language and HOLD statuses
+
+The project owner has explicitly approved Sorani as the learner-facing language for both Laki courses. Translation into Laki, Harsin-speaker approval, and WAV listening are not general prerequisites for completing the Sorani lesson text. Accordingly, every earlier HOLD label in this crosswalk that is based on those blanket requirements is superseded for the purpose of learner-text completion.
+
+Print-image review and audio alignment remain evidence-specific tasks for particular disputed forms, examples, or phonetic claims. If further evidence is unavailable, the draft must retain the source form, uncertainty marker, and confidence boundary; it must not invent a normalized form or stop unrelated lesson writing. Sorani proofreading, cross-lesson terminology review, technical RTL/Unicode QA, and final syllabus/numbering decisions remain distinct tasks.
+
+This decision does not approve the 24-theme outline, the current 40-draft sequence, or the historical 35–77 index as the official syllabus. The conflict among these records remains unresolved pending source recovery and owner decision. It also does not authorize publication, catalog/manifest changes, or deployment to main/the live site.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
