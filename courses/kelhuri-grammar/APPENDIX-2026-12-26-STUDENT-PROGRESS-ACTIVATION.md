@@ -95,3 +95,15 @@ The user identified that the 20 active lesson pages did not yet match the Avasin
 - Pages run `51954204910` for the archived Learning-page wording update completed successfully: build, report-build-status, and deploy all succeeded.
 - A subsequent public crawler fetch of `https://avasinim.github.io/zanztkurd/learning.html` still returned the previous wording that enrollment/progress tracking was not active, despite the repository source containing the corrected wording and the Pages deployment reporting success.
 - This is a served-content/cache discrepancy. The current evidence confirms the source update and successful deployment workflow, but the crawler response has not yet converged. The Kelhuri catalog URL also remains inaccessible to this web reader, so independent browser rendering is not confirmed.
+
+
+## Authenticated learner-progress release accuracy and integration audit (2026-12-26)
+
+- A wording audit found that the public Kelhuri landing page described enrollment/progress tracking as fully active, while the actual authenticated end-to-end learner flow had not yet been tested. Corrected the statement: the controls and code path are implemented, but live learner verification remains outstanding.
+- Audited all 20 lesson pages: 20/20 load both `supabase-config.js` and `kelhuri-progress.js`, and 20/20 contain a `main` landmark.
+- Confirmed the lesson progress client uses course ID `kelhuri-grammar-20`, queries `lesson_progress`, and records completion through `complete_lesson`. The dashboard maps the same course ID to 20 lessons and invokes the enrollment/progress paths.
+- Strengthened `scripts/validate_kelhuri_student_release.py` so CI now checks the authenticated progress client scripts on every lesson page, the dashboard's enrollment/progress integration, the course ID and completion RPC in the progress client, and honest disclosure that live learner verification is pending.
+- Relevant commits: landing wording `5aed79f4fd3cdb2c3faa0dafa1ff2a8d2d5db1c5`; stronger release validator `0cdbda7cdb0588aad033e14229060345e5cb47ef`.
+- Release workflow run `51954459456`: 4 HTML parser regression tests passed; the strengthened active-mode release validator passed; workflow conclusion success.
+- Pages build for validator commit: run `51954457675`; build succeeded, deployment was still in progress at the time of this note.
+- This remains a source/CI verification only. No signed-in learner session was used; no enrollment, lesson-progress, Supabase production, or student records were modified.
