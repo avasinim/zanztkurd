@@ -127,3 +127,9 @@ No audio was listened to, no speaker validation was performed, and no release or
 ## Correction note — 2026-12-26
 
 A closer extraction of the published Table 5 and §2.2.1 corrects the earlier preliminary statement that /i/ sits in the high-central cell. The source lists /ī, ü, u/ on the high row and separately describes /i/ as [ɘ], a central unrounded close-mid/near-close vowel; its table extraction places it between the high and mid rows. The Lesson 02 chart and this review note have been aligned to that more cautious description. The exact visual spacing of the printed table remains to be checked from the page image.
+
+## 2026-12-26 — Lesson 03 matrix withdrawn pending visual verification
+
+A read-back of the Lesson 03 learner draft found that subsection 6-a reproduced a full place-by-manner consonant matrix even though the accessible PDF text extraction does not preserve the exact cell alignment. That matrix has now been withdrawn from the learner draft and replaced with a cautious prose summary of the source's broad manner classes and the three evidence groups (main list, semivowels, marginal phonemes). This prevents an unverified place-of-articulation assignment from being taught as established fact.
+
+The 24-entry source list and the distinction between /ŋ, ɫ, ř/ (uncertain phonemic status), /w, y/ (semivowels), and /ʔ, ġ, ʕ/ (marginal) remain. The exact Table 4 place × manner matrix is still a release gate and must be transcribed from the printed page image before restoration. The teaching examples in subsection 6-b still require printed-page and corpus-locator verification; no audio validation is claimed.
