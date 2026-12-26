@@ -154,3 +154,7 @@ PDFی سایە و خانیان لە کتێبخانەی فایلەکان بەرد
 - Markdown and HTML: removed duplicate adverb classification section, retained detailed functional/semantic versus structural distinction, normalized heading sequence and printed source title.
 - Commits: `1f18cc8` (Markdown), `278e988` (HTML).
 - Existing source examples preserved. No new complete PDF review or native-speaker approval; learner release gate remains blocked pending authentic Kelhuri prose.
+
+### 2026-12-26 — Lesson 18 predicate clarification
+
+Markdown `ff7aef3` and HTML `acac124`: clarified that nominal/adjectival predicates can contain a copular verb; presence of a noun or adjective does not imply absence of a verb. Normalized source cover title. This is a general grammatical clarification in the existing Sorani draft, not a newly verified Kelhuri source example. Native-speaker review and full source verification remain outstanding.
