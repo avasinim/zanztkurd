@@ -13,7 +13,7 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 | Draft no. | Draft topic | Provisional strand | Editorial relationship / decision needed |
 |---:|---|---|---|
 | 1 | Word formation introduction | Word formation | Keep as the entry point; compare with dedicated derivation/compound research material before deciding scope. |
-| 2 | Harsini nouns, noun phrase, ezafe | Nominal phrase | Core noun-phrase lesson; avoid duplicating suffix details covered in 39–40. |
+| 2 | Harsini nouns, noun phrase, ezafe | Nominal phrase | Foundation: noun phrase, ezafe, broad definiteness/indefiniteness and initial suffix/clitic contrast. 39/40 supply the focused morphology; 12 covers lexical indefinites. |
 | 3 | Adpositions | Adpositions | General introduction; distinguish from specialized clitic/circumposition lessons 32–35. |
 | 4 | Conjunctions | Clause linking | General conjunction inventory; compare with paired conjunction details in 36. |
 | 5 | Independent and bound personal pronouns | Pronouns and clitics | Core pronoun lesson; bound-pronoun morphophonology is extended in 33. |
@@ -23,7 +23,7 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 | 9 | Adjectives and comparison | Modifiers | Core adjective lesson; compare with adverbial conversion in 30. |
 | 10 | Cardinal and ordinal numerals | Quantification | Keep separate: numerical range and ordinal/cardinal systems; cross-reference classifier function in 11. Shared `si čwār gila āyl` [5:45] serves a distinct numerical-range objective here. |
 | 11 | Classifiers and measure words | Quantification | Keep separate: `gila` classifier and `man/qāšoq` measure words; shared [5:45] serves constructional analysis, not a duplicate lesson objective. |
-| 12 | Indefinite pronouns and adjectives | Pronouns and determiners | Distinguish nominal indefinites from negative indefinites in 31 and suffix morphology in 40. |
+| 12 | Indefinite pronouns and adjectives | Pronouns and determiners | Lexical indefinite forms/functions (`kas(ī)`, `yak(ī)`, `har`, `hüč`, etc.); 31 treats polarity-sensitive constructions, 40 bound nominal suffixes. |
 | 13 | Causative and transitivizing verbs | Verb morphology and valency | Core valency lesson; compare with light-verb alternations in 38. |
 | 14 | Complex verbs, light verbs and particles | Verb constructions | Broad introductory topic; refine boundaries with 32, 37 and 38 to avoid duplication. |
 | 15 | Present clitic copula | Verbal inflection | Keep distinct from homographic/related clitic uses; source analysis must distinguish functions. |
@@ -42,7 +42,7 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 | 28 | Verb bīn ‘be/become’ | Lexical verb classes | Lexical/grammatical case study; compare with light-verb patterns in 14 and 38. |
 | 29 | Modal and negative prefixes | Verb morphology | Coordinate with mood lesson 23; do not duplicate negative indefinite forms in 31. |
 | 30 | Adjectives used adverbially | Modifiers | Likely a subsection or advanced extension of 8–9; decide whether independent lesson is pedagogically justified. |
-| 31 | Negative indefinites | Polarity and indefinites | Keep separate from general indefinites in 12; mark negative concord/polarity only where evidenced. |
+| 31 | Negative indefinites | Polarity and indefinites | Keep separate from lexical indefinites in 12: teach `hīčka`, `hüč_kas`, `hīč_ahad-ī` and clause/verbal negation; do not decompose uncertain forms or infer a full negative-concord rule. |
 | 32 | Adpositional clitics and verbal particles | Clitics and particles | Specialized follow-up to 3 and 14; distinguish attachment domain and grammatical function. |
 | 33 | Prepositions, bound pronouns and morphophonology | Adpositions and clitics | Advanced detail for 3 and 5; retain source variants and morphophonological conditions. |
 | 34 | Circumpositions and postposed clitics | Adpositions and clitics | Specialized continuation of 3 and 32; preserve unclear source analyses as unresolved. |
@@ -50,8 +50,8 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 | 36 | Disjunctive and negative paired conjunctions | Clause linking | Specialized continuation of 4; avoid inventing unattested sentence examples. |
 | 37 | Postverbal particle functions | Clitics and particles | Advanced extension of 14/16/32; keep lexical particles separate from discourse particles. |
 | 38 | Complex verbs and light-verb lexical alternation | Verb constructions | Refines broad topic 14 and valency topic 13; decide whether to merge or retain as advanced lesson. |
-| 39 | Definite suffix versus clitic =a | Nominal morphology | Specialized nominal morphology; essential distinction from clitic homographs in verbal/discourse lessons. |
-| 40 | Indefinite suffixes -e, -ī, -īk | Nominal morphology | Specialized nominal morphology; cross-reference indefinites in 12 and the nominal phrase in 2. |
+| 39 | Definite suffix versus clitic =a | Nominal morphology | Focused `-a/-ka` versus token-specific `=a` (`IND`/`DRCT`/`COP.PRS.3SG`); preserve stress and distinguish vocative evidence. |
+| 40 | Indefinite suffixes -e, -ī, -īk | Nominal morphology | Focused bound suffix morphology; keep lexical indefinites in 12 separate, retain `-ī` variant before a clitic, and gloss each following clitic independently. |
 
 ## Main overlap decisions
 
