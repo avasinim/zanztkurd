@@ -301,3 +301,11 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - `dashboard.html`ی `main` لە configی `COURSES`دا تەنها کورسەکانی orthography، phonetics، کورمانجی ١ و ٢ و دەنگناسی هەیە؛ `kelhuri-grammar-20` لەو configەدا نییە. هەرچەند ناوی کەڵهوڕی لە پەڕە/دەقی دیکەدا دەردەکەوێت، داشبۆردی `main` هێشتا خۆتۆمارکردن و پێشکەوتنی ئەم کۆرسە بەڕێوە نابەرێت.
 - کۆرسی test rowی هەیە بەڵام ژمارەی enrollment و progress پێشتر صفر بوو؛ هیچ هەژماری قوتابی یان داتای نوێ دروست نەکرا.
 - هیچ گۆڕانکاریی production، migration، deployment یان merge لەم پشکنینەدا نەکرا. هەنگاوی داهاتوو دەبێت تاقیکردنەوەی E2E بە هەژماری test و پاشان پەسەندی ڕوونی گۆڕانکاریی production بێت.
+
+
+### پشکنینی خێرای CI و سنووری ئامادەیی — 2026-12-26
+- کۆمیتی ئەرشیفی پێشوو 760970caca270e9982ef77a9e4ac8c72c180edec لە GitHub Actionsدا پشکنینی pushی نوێی 51942771267ی هەبوو؛ دۆخ completed/success بوو.
+- هەموو هەنگاوەکانی workflowی check-release سەرکەوتوون: HTML parser regression، syntaxی kelhuri-progress.js، و approval gateی release.
+- بەراوردی نوێ: لقەی test ئێستا ٧٧ کۆمیت لە main پێشەوەیە و ٠ دواوەیە. فایلە گۆڕدراوەکان هێشتا dashboard.html، ٢٠ وانە، JSی progress، migrationەکان و supabase-config.jsی جیاوازن؛ لەبەر جیاوازیی configەکە mergeی تەواوی لقەکە مەترسیدارە.
+- CIی سەرکەوتوو تەنها پشکنینی parser، syntax و gateە؛ بەڵگەی E2Eی هەژماری قوتابی، پشتڕاستکردنەوەی ئیمەیڵ، enrollment و نووسینی progress نییە.
+- هیچ merge، deployment، migration یان گۆڕانکاریی production نەکرا.
