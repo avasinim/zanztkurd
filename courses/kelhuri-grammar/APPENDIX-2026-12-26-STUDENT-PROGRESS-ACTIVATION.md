@@ -117,3 +117,12 @@ The user identified that the 20 active lesson pages did not yet match the Avasin
 - A fresh public crawler read of `learning.html` still returned the old inactive-status sentence, while the repository's `learning.html` source and the Pages build checkout contain the newer status wording and canonical Kelhuri course link.
 - The public crawler also cannot retrieve the Kelhuri catalog URL. Thus the build artifact and deployment job are verified, but the externally served HTML response still disagrees with the source. This remains an unresolved delivery/cache/CDN or serving-path discrepancy; no cause is asserted without response headers or browser/network evidence.
 - No changes were made to production Supabase, learner accounts, or learner records during this follow-up.
+
+## Latest Pages run and public-page recheck (2026-12-26)
+
+- The documentation commit `acf5b826e6e59cc6d1888e9b876823ba9ddf9a29` triggered Pages run `51954737398`; a fresh Actions API read reports the run completed successfully.
+- The same commit's Kelhuri student-release check `51954739552` and Kelhuri research-package validation `51954739576` both completed successfully.
+- Current `main` source for `learning.html` contains the corrected, cautious wording: enrollment/progress controls for the 20 lessons are in the student dashboard, while full live authenticated verification remains pending. It links to the canonical `courses/kelhuri-grammar/index.html`.
+- A fresh public crawler read of `learning.html` still displays the older sentence claiming enrollment/progress tracking is inactive. The dashboard crawler read, however, shows the Kelhuri grammar course card, its 20-lesson progress display, and an enrollment button. The crawler cannot retrieve the course catalog URL.
+- This strengthens the diagnosis that the public crawler's Learning-page representation is stale or inconsistent with the current source; it does not establish whether an ordinary user's browser receives the same response. Browser-side network/response inspection remains necessary to determine the actual served bytes and cache headers.
+- No live learner login or database mutation was performed; full end-to-end enrollment and lesson-completion behavior remains unverified.
