@@ -135,11 +135,11 @@
 
 ## ١٠. پێداچوونەوەی یەکگرتووی overlap ـی ٤٠ ڕەشنووس — 2026-12-26
 
-ئەم بەشە پێداچوونەوەیەکی دەستەواژەیی و پێکهاتەییە لەسەر crosswalkی ٤٠ ڕەشنووس؛ بڕیاری سیلابسی نییە و ژمارەی فایلەکان ناگۆڕێت. بنەمای کار، جیاکردنەوەی **هاوشێوەییی ناونیشان** لە **یەکسانیی ئامانجی فێرکاری**یە.
+ئەم بەشە پێداچوونەوەیەکی دەستەواژەیی و پێکهاتەییە لەسەر crosswalkی ٤٠ ڕەشنووس؛ بڕیاری سیلابسی نییە و ژمارەی فایلەکان ناگۆڕێت. بنەمای کار، جیاکردنەوەی **هاوشێوەیی ناونیشان** لە **یەکسانیی ئامانجی فێرکاری**یە.
 
 | گرووپ | پێشنیاری دەستکاریی فێرکاری | بڕیاری ئێستا | مەرجی یەکخستن یان جیاکردنەوە |
 |---|---|---|---|
-| ٠٢، ١٢، ٣١، ٣٩، ٤٠ | زنجیرەی ناو و دیارخەر: noun phrase → indefinite forms → negative indefinites → definite/indefinite suffixes | **KEEP جیا، بە cross-reference** | suffix و clitic و lexical indefinite نابێت بە تەنیا لەسەر هاوشێوەییی gloss یەک بکرێنەوە؛ نموونە و segmentationی هەر وانە بپارێزرێت. |
+| ٠٢، ١٢، ٣١، ٣٩، ٤٠ | زنجیرەی ناو و دیارخەر: noun phrase → indefinite forms → negative indefinites → definite/indefinite suffixes | **KEEP جیا، بە cross-reference** | suffix و clitic و lexical indefinite نابێت بە تەنیا لەسەر هاوشێوەیی gloss یەک بکرێنەوە؛ نموونە و segmentationی هەر وانە بپارێزرێت. |
 | ٠٣، ٣٢، ٣٣، ٣٤، ٣٥ | بنەمای adposition لە پاشکۆی clitic، bound pronoun، circumposition و secondary preposition جیا بکرێتەوە | **KEEP بنەما + MOVE/SECTION بۆ وردەکاری** | ٣٢–٣٥ دەتوانن بەش یان وانەی پێشکەوتوو بن؛ بڕیار بە ژمارەی نموونە و ئامانجی فێرکاری بکرێت، نە تەنیا ناونیشان. |
 | ٠٤، ٣٦، candidateی clause | conjunctionی ئاسایی، paired conjunction و clause subordination جیا بکرێنەوە | **KEEP جیا بە cross-reference** | ٣٦ و candidateی clause نابێت هەمان نموونە/یاسای ٠٤ دووبارە بکەنەوە؛ clause function بە locator و gloss دیاری بکرێت. |
 | ٠٥، ٣٣ | جێناوی سەربەخۆ/بەستراو لە morphophonologyی preposition + bound pronoun جیا بێت | **KEEP جیا** | ٠٥ پۆلی وشە و ئەرکی جێناو؛ ٣٣ attachment و گۆڕانی دەنگیی لە پێشەند + جێناوی بەستراو. |
