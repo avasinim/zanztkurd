@@ -1,7 +1,16 @@
-name: Check Kelhuri student release (manual only)
+name: Check Kelhuri student release
 
 on:
   workflow_dispatch:
+  push:
+    branches: ["main"]
+    paths:
+      - "kelhuri-grammar.html"
+      - "learning.html"
+      - "courses/kelhuri-grammar/**"
+      - "scripts/validate_kelhuri_student_release.py"
+      - "scripts/test_kelhuri_student_html.py"
+      - ".github/workflows/check-kelhuri-student-release.yml"
 
 permissions:
   contents: read
