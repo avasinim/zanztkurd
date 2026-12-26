@@ -96,7 +96,7 @@ The University of Bamberg open-access PDF was located and its extracted text was
 **Lesson 02 / Table 5**
 - Belelli explicitly gives nine core Harsini vowel phonemes: /ī, ü, u, i, e, ö, o, a, ā/.
 - Two additional vowel sounds, qualitatively close to /e/ and /o/, are described as marginal and associated with less integrated Persian loans.
-- The extracted table places /i/ in the high-central cell; /ī/ and /ü/ in the high-front area; /u/ in high-back; /e/ and /ö/ in the mid-front/central area; /o/ in mid-back; /a/ low-central; and /ā/ low-back. Parentheses mark the two marginal qualities. The learner chart may be corrected to this text-layer reading, but final layout confirmation still requires the page image because the extraction loses exact spacing.
+- Table 5 is reproduced in the accessible text layer with three columns (front, central, back) and the row labels high, mid and low. The high row contains /ī, ü, u/; the central /i/ appears between the high and mid rows in the extracted layout. Section 2.2.1 identifies /i/ as [ɘ], a central unrounded close-mid/near-close vowel. Therefore the learner chart should describe /i/ as near-high/close-mid central rather than assert that it occupies the same high row as /ī, ü, u/. Exact visual spacing still needs page-image confirmation.
 - The author notes that /ī/ can be difficult to distinguish from allophones of /e/ in some occurrences; the lesson must not imply that every transcription distinction is acoustically certain.
 
 **Lesson 03 / Table 4**
@@ -122,3 +122,8 @@ The University of Bamberg open-access PDF was located and its extracted text was
 The source-text check narrows several uncertainties and supplies exact text-layer data for all three tables. It does **not** close the image-review gate: the PDF viewer did not provide the requested page screenshots, and the extracted table spacing is incomplete. Lesson 02's central placement of /i/ is textually supported but should still be checked visually. Lesson 03's full matrix layout remains unresolved. Lesson 04's pattern list and examples are textually confirmed, while page-image confirmation and example-by-example source alignment remain open.
 
 No audio was listened to, no speaker validation was performed, and no release or publication approval is implied.
+
+
+## Correction note — 2026-12-26
+
+A closer extraction of the published Table 5 and §2.2.1 corrects the earlier preliminary statement that /i/ sits in the high-central cell. The source lists /ī, ü, u/ on the high row and separately describes /i/ as [ɘ], a central unrounded close-mid/near-close vowel; its table extraction places it between the high and mid rows. The Lesson 02 chart and this review note have been aligned to that more cautious description. The exact visual spacing of the printed table remains to be checked from the page image.
