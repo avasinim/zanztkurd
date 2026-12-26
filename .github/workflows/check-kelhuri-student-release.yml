@@ -3,7 +3,7 @@ name: Check Kelhuri student release
 on:
   workflow_dispatch:
   push:
-    branches: ["main"]
+    branches: ["main", "feat/kelhuri-student-progress-test"]
     paths:
       - "kelhuri-grammar.html"
       - "learning.html"
