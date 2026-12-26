@@ -135,3 +135,19 @@ Integrated review: [Course2_Lessons01_04_Integrated_Content_Readiness_Cross_Audi
 **Disposition:** Lessons 01–04 remain Sorani teaching drafts based on Harsin-specific evidence, not final Laki-language lessons. All remain `HOLD`; no syllabus numbering, catalog, `main`, production data or live site was changed. Text work continues independently of WAV, but no audio listening or speaker approval is claimed.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-25 — Course 2 Lessons 05–08 integrated content readiness review
+
+Read-back completed for the four learner drafts and their matching source audits. Exact learner SHA lineage was confirmed in each audit. All four have practice/test material, sources, one footer at end, and passed static Unicode checks (no triple-yeh, U+FFFD or bidi controls). No learner draft was changed because no new linguistic edit was sufficiently supported by the available text evidence.
+
+- **Lesson 05 — independent/bound personal pronouns:** Table 8 clitic forms are present; the full independent-pronoun Table 7 is intentionally withheld pending printed-image verification. The optional final /n/ in `mi(n)` and `tö(n)` is explained with examples (92)–(93). Visual review of Tables 7–8 and pp.97–100, WAV, speaker validation and Sorani review remain open; `awāna` and `bad=yān=a` require contextual review.
+- **Lesson 06 — demonstratives:** demonstrative-related `=a` in `ī dit=a` is distinguished from copular `=a` in `ya čī=a?`; the Fattah example `yānala=ö awānala birā=n` is not mislabelled as Harsin corpus. Visual review of pp.103–107 and 87–88, contextual `=a` analysis, WAV, speaker and Sorani review remain open.
+- **Lesson 07 — interrogatives:** `ča`, `če`, `čī` and `čan(ī)` remain distinguished. Transferred Fattah examples are labelled separately. The `kām` provenance mismatch in (161) remains explicitly unresolved. Visual review pp.107–111, WAV, speaker and Sorani review remain open.
+- **Lesson 08 — adverbs:** manner/time/place/quantity-degree sections and evidence boundaries are retained; `zim(is)sānal` remains a bounded transferred form, and `-al` in `wirala` is not generalized. Visual review pp.126–128, full WAV locator alignment/listening, source check p.654, speaker and Sorani review remain open.
+
+Integrated review: [Course2_Lessons05_08_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md](Course2_Lessons05_08_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md).
+
+**Disposition:** Lessons 05–08 remain Sorani teaching drafts based on Harsin-specific evidence, not final Laki-language lessons. All remain `HOLD`; no course numbering, syllabus manifest, catalogue, `main`, production data or live site was changed. Text work continues independently of WAV; no audio listening or speaker approval is claimed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
