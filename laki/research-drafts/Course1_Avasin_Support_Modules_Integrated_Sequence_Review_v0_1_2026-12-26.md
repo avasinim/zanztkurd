@@ -47,9 +47,6 @@ New blob SHA: `614bb9ea59e6bc1d5a48cadd007f652f6f47dc45`; commit: `f750eefd7f9cd
 Next safe task: run a consistency pass over the four support modules for repeated rules, cross-reference targets, section order and footer placement, then record the owner-approved relationship of these support modules to the two courses.
 
 No Laki-wide linguistic rule, new lexical form, historical lesson number, catalogue change, `main` change or live deployment was made.
-
-گردەکۆ و کۆکردنەوە: سابیر ژاکاو
-
 ## 6. Cross-module consistency pass and applied corrections
 
 A second pass checked the four source modules' current headings, numbered-section sequences, footer placement, Unicode replacement characters, triple-yeh scan, declared module scope and syllabus-position metadata.
@@ -67,3 +64,4 @@ A second pass checked the four source modules' current headings, numbered-sectio
 
 **Interpretation:** Removing the unverified syllabus labels does not remove lesson content. It prevents proposed support modules from appearing to have a confirmed historical place in the official course sequence. The four modules remain unnumbered support drafts. No Laki form, linguistic rule, or official lesson number was added.
 
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
