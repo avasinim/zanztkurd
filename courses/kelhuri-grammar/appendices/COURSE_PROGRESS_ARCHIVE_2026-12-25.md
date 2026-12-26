@@ -166,3 +166,7 @@ HTML commit `5210d65`: removed contradictory statements about Khanian examples. 
 ### 2026-12-26 — Lesson 20 final consolidation
 
 HTML commit `9374593`: aligned Sayeh and Khanian source titles with verified covers. Lesson 20 remains the twentieth course lesson, not an appendix. Its Sorani consolidation is still draft, not native Kelhuri learner prose. No fresh PDF review or release approval.
+
+### 2026-12-26 — Draft navigation count
+
+Checked `draft-index.html`: exactly 20 lesson links, all unique, lesson-01.html through lesson-20.html, none missing. Index retains noindex. This checks link inventory only, not destination rendering or deployment.
