@@ -102,3 +102,21 @@ This is a research-only crosswalk. No learner draft, numbering, syllabus manifes
 These two audit results improve source traceability but do not resolve the separate Course2 curriculum conflict for Lessons 35–40. They do not authorize renumbering, merging, publication, or generalization beyond Harsin. The proposed 24-theme outline, historical 35–77 index, and current 40-draft sequence remain separate records pending an owner decision.
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+
+## 2026-12-25 — Lesson 39–40 status reconciliation
+
+### Lesson 39 — definite suffix `-a/-ka` vs clitic `=a`
+- Learner draft SHA verified after read-back: `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280`.
+- Static QA recheck was appended to the source audit; five exercises, five test questions, four analytical questions, one footer, balanced bold markers, no triple-ya, replacement characters, or bidi controls.
+- The draft preserves the distinction between DEF `-a/-ka`, clitic `=a` with token-specific `IND`, `DRCT`, and `COP.PRS.3SG` glosses, unresolved analyses in (39)–(40), and VOC examples (41)–(42).
+- The audit's earlier line-by-line PDF text review for pp.74–77 remains the source-text basis. Pixel-level page review, WAV listening/alignment, Harsin-speaker validation, and Sorani/teaching proofreading remain outstanding. Status: **HOLD**.
+
+### Lesson 40 — indefinite suffixes `-e/-ī/-īk`
+- Learner draft SHA verified after the heading repair: `76cc4c4c08905c2ebc13564adc34834b2af9322a`.
+- A malformed cross-reference heading was split from the paragraph about Lesson 31; this was a formatting/structure-only repair, with no change to linguistic forms, glosses, segmentation, or analysis.
+- Static QA recheck: seven exercises, five test questions, four analytical questions, one footer, 86 balanced bold pairs, no triple-ya, replacement characters, or bidi controls.
+- The draft retains the documented alternation `-e/-ī`, the non-obligatory tendency `-īk` before a following clitic (including the `-ī` alternative in (48)), `ye` as a separate pre-nominal indefinite article, group-final suffix placement, quantifier environments, and the unresolved `INDF1?` in (58).
+- The audit's earlier line-by-line PDF text review for pp.77–80 remains the source-text basis. Pixel-level page review, WAV listening/alignment, Harsin-speaker validation, and Sorani/teaching proofreading remain outstanding. Status: **HOLD**.
+
+These QA and formatting updates do not resolve the Course2 numbering conflict between the 24-theme outline, current 40-draft sequence, and historical 35–77 index. No renumbering, merging, publication, or activation is authorized by these updates.
