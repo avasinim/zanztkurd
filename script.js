@@ -300,7 +300,7 @@ window.ZANSTI_GET_SUPABASE_CLIENT = window.ZANSTI_GET_SUPABASE_CLIENT || functio
       const target=targetOf(rawHref);
         const courseId=courseIdForTarget(target);
         if(!owner && !await hasEnrollment(got.sb,got.session.user.id,courseId)){
-          const dashboardPath=(location.pathname.includes("/lessons/")?"../dashboard.html":"dashboard.html");
+          const dashboardPath=(location.pathname.includes("/lessons/")?"../student-dashboard.html":"student-dashboard.html");
           const courseParam=encodeURIComponent(courseId);
           location.href=dashboardPath+"?enroll=required&course="+courseParam;
           return;
@@ -333,13 +333,13 @@ window.ZANSTI_GET_SUPABASE_CLIENT = window.ZANSTI_GET_SUPABASE_CLIENT || functio
         const target=path;
         const courseId=courseIdForTarget(target);
         if(!owner && !await hasEnrollment(got.sb,got.session.user.id,courseId)){
-          const dashboardPath=(location.pathname.includes("/lessons/")?"../dashboard.html":"dashboard.html");
+          const dashboardPath=(location.pathname.includes("/lessons/")?"../student-dashboard.html":"student-dashboard.html");
           const courseParam=encodeURIComponent(courseId);
           location.replace(dashboardPath+"?enroll=required&course="+courseParam);
           return;
         }
         if(!owner && !await hasPreviousLessonCompleted(got.sb,got.session.user.id,courseId,target)){
-          location.replace((location.pathname.includes("/lessons/")?"../dashboard.html":"dashboard.html")+"?lesson=locked");
+          location.replace((location.pathname.includes("/lessons/")?"../student-dashboard.html":"student-dashboard.html")+"?lesson=locked");
           return;
         }
         await loadProtectedLessonContent(got.sb,target);
