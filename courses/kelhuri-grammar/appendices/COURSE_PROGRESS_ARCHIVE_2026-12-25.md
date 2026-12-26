@@ -268,3 +268,10 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - table grants: `anon` تەنها SELECTی coursesی هەیە؛ `authenticated` مۆڵەتی پێویستی tableەکان هەیە، بەڵام RLS سنووری ڕیزەکان دیاری دەکات.
 - helperی `has_completed_lesson_prefix` دوای migrationی نوێ بۆ authenticated EXECUTEی هەیە و anon/PUBLIC ناتوانن بانگی بکەن.
 - ئەم پشکنینە read-only بوو. هێشتا هەژماری تاقیکردنەوەی قوتابی بەردەست نییە، بۆیە E2Eی چوونەژوورەوە، خۆتۆمارکردن و تەواوکردنی وانەکان نەکراوە.
+
+
+### تاقیکردنەوەی بنەڕەتیی ڕیزبەندی وانەکان — 2026-12-26
+- لە test projectدا helperی `has_completed_lesson_prefix` بە SQLی خوێندنەوە تاقی کرایەوە: وانەی یەکەم بەبێ پێشینە کراوە؛ وانەی دووەم دوای یەکەم کراوە؛ وانەی سێیەم بەبێ تەواوکردنی یەکەم داخراوە؛ وانەی سێیەم دوای یەکەم و دووەم کراوە؛ indexی دەرەوەی سنوور ڕەتکراوەتەوە.
+- rowی کۆرسی test پشتڕاست کرایەوە: `kelhuri-grammar-20`، ناونیشانی ڕێزمان و مۆرفۆلۆژیی کەڵهوڕی، `total_lessons=20`.
+- پشکنینی فایلەکانی وانەی ١ و ٢٠ لە branch: هەردووکیان `supabase-config.js` و `kelhuri-progress.js` بار دەکەن؛ JS کلیلی وانەکان لە ناوی پەڕەی `lesson-01.html` تا `lesson-20.html` دەخوێنێتەوە.
+- ئەمانە تاقیکردنەوەی منطق و پشکنینی کۆدن، نە تاقیکردنەوەی sessionی قوتابی. خۆتۆمارکردن، auth redirect و پاشەکەوتکردنی ڕاستەقینەی progress هێشتا E2Eیان نەکراوە.
