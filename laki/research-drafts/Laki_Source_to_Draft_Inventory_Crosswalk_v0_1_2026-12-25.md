@@ -279,3 +279,12 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 - Updated Lesson 04 learner SHA after write and fetch-back: `8ebfec7be19ad13f2047ca2c2bb8c0ff271357016`. Re-scan: zero `ییی` sequences; one footer remains. No linguistic source form, gloss, example or analysis was changed.
 - Static scan of all nine Course 1 drafts: zero U+FFFD replacement characters and zero bidi controls; each has one footer. Lesson 01–09 SHA and half-space counts were captured in the current review; Lesson 04 was the only triple-yeh hit.
 - This is a narrow editorial Unicode correction, not a lesson approval. Course 1 numbered content still stops at current drafts 01–09; the historical 25-lesson outline and supplementary modules remain unmapped/unapproved as already recorded above. HOLD remains.
+
+
+## 2026-12-26 — Course 1 proposed topics 06/15/20/24/25 sequence review
+
+- Editorial sequence review: `laki/research-drafts/Course1_Proposed_Topics06_15_20_24_25_Editorial_Sequence_Review_v0_3_2026-12-26.md` (commit `2e64cb25a3effd47321a08c23fb27a1aa374afca`).
+- Re-read five proposed drafts and v0.2 sequence audit. Proposed sequence `06 → 15 → 20 → 24 → 25` remains coherent as a proposal only; it is not approved numbering.
+- Topic20 section 8 already contains a six-step practical learner activity; it should not be padded with fabricated Laki examples. Topic15 analyses sound-writing correspondence; Topic24 creates full annotated source records; Topic25 remains capstone assessment.
+- Topic24 duplicate section numbering was corrected: the practical answer key heading is now section 12 and the 10-point rubric section 13. Updated learner SHA: `150337a0c3c43902f094cd3722e3679652a04ed1`. No linguistic content changed.
+- Historical Course1 Lesson 1 vs current numbered Lesson01/proposed Lesson05 conflict remains open. Missing historical lesson titles are not inferred. Actual Laki learner prose, teacher/speaker validation, proofreading and rendering QA remain release gates. **HOLD**.
