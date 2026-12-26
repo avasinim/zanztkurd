@@ -324,3 +324,12 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 - Source locator: Belelli (2021), §4.3.2, pp.222–225. These examples are scoped to Harsin and are not generalized to all Laki varieties.
 - Topic20 remains a proposed, unnumbered learner draft. Printed-page image review, audio alignment where relevant, and Harsin speaker/teacher validation remain open. No syllabus numbering, catalogue, `main`, production data, or live site was changed.
 - Topic20 learner-file commit: `627a9fa2963da92ca30e3491dba8f1a21a1ff483`; read-back confirmed both examples and the new section numbering.
+
+
+## 2026-12-26 — Course 1 Topic15 corpus-grounded case study
+
+- Expanded `laki/learner-drafts/Course1_Proposed_Topic15_Sound_Writing_Correspondence_Evidence_Learner_Draft_2026-12-23.md` with a bounded case study from Ahmadi et al. (2023), §4.3, pp.56–57.
+- The module now accurately describes the Harsin Laki-Kermanshahi corpus: seven traditional narratives (five folktales, two anecdotes), four native speakers from Harsin/nearby Parive, manually transcribed numbered annotation units with English translations, and one interlinearized text with morpheme-by-morpheme glosses.
+- It explicitly distinguishes corpus documentation facts from a phoneme–grapheme correspondence claim. It does not invent a Laki word, phoneme, grapheme, or spelling rule; source examples with audio/text locators are still required before such claims can be taught.
+- Corrected the section sequence after insertion; read-back check required. Topic15 remains proposed and unnumbered; no publication or main-branch change.
+- Topic15 content commit: `8a5b06769f4576e928e38d088a5e130ebf35feb1`; heading-number correction commit: `4c27ad137ccf8af0eb7951e6b79c1b73e74bd8b8`.
