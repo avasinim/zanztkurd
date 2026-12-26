@@ -16,7 +16,7 @@ EXPECTED = [
     "lesson-07-morpheme-structure.md",
     "lesson-08-verb-inflection.md",
     "lesson-09-auxiliaries-modality.md",
-    "lesson-10-verb-derivation.md",
+    "lesson-10-noun-adjective-derivation.md",
     "lesson-11-compounds.md",
     "lesson-12-verbal-noun-infinitive.md",
     "lesson-13-verb-stem.md",
