@@ -170,7 +170,11 @@ else{
     $(cfg.status).innerHTML='<span class="course-status '+(enrollment?.status||'')+'">'+statusLabel+'</span>'+(enrollment?.enrolled_at?'<p class="date-line">بە ڕێکەوتی تۆماربون: '+new Date(enrollment.enrolled_at).toLocaleDateString('ku')+'</p>':'');
     elEnroll.hidden=owner||active||!verified;
     elLearn.classList.toggle('disabled',!active);
-    elLearn.setAttribute('href',cfg.learnHref||(cfg.id==='orthography-kurdik'?'learning.html?course=1':'learning.html?course=2'));
+    if(active){
+      elLearn.setAttribute('href',cfg.learnHref||(cfg.id==='orthography-kurdik'?'learning.html?course=1':'learning.html?course=2'));
+    }else{
+      elLearn.removeAttribute('href');
+    }
     elLearn.setAttribute('aria-disabled',String(!active));
     elEnroll.onclick=async()=>{
       if(elEnroll.disabled)return;
