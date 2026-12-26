@@ -2,6 +2,13 @@ name: Check Kelhuri student release
 
 on:
   workflow_dispatch:
+    inputs:
+      validation_mode:
+        description: Kelhuri release validation mode
+        type: choice
+        options: [pre-release, active]
+        default: pre-release
+        required: true
   push:
     branches: ["main", "feat/kelhuri-student-progress-test"]
     paths:
@@ -29,4 +36,6 @@ jobs:
       - name: Validate Kelhuri progress script syntax
         run: node --check courses/kelhuri-grammar/kelhuri-progress.js
       - name: Check student release artifacts and approval gate
-        run: python scripts/validate_kelhuri_student_release.py
+        env:
+          VALIDATION_MODE: ${{ github.event.inputs.validation_mode || 'pre-release' }}
+        run: python scripts/validate_kelhuri_student_release.py "$VALIDATION_MODE"
