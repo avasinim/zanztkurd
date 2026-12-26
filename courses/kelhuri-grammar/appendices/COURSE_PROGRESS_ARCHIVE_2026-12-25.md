@@ -260,3 +260,11 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - migrationی جیاواز `grant_lesson_prefix_helper_to_authenticated` لە test project جێبەجێ کرا: EXECUTE بۆ authenticated دانرا و بۆ anon و PUBLIC ڕەتکرایەوە.
 - پشتڕاستکردنەوەی دوای migration: authenticated=true، anon=false، PUBLIC=false.
 - ئەم چاکسازییە تەنها لە test projectە؛ هیچ گۆڕانکارییەک لە production نەکرا. تاقیکردنەوەی end-to-end بە هەژماری قوتابی هێشتا ماوە.
+
+
+### پشکنینی RLS و مۆڵەتەکانی test project — 2026-12-26
+- policyی `courses`: خوێندنەوە بۆ هەمووانە؛ نووسین/گۆڕین/سڕینەوە تەنها بۆ site ownerە.
+- policyی `enrollments` و `lesson_progress`: خوێندنەوە بۆ خاوەنی ڕیزەکە یان site ownerە؛ نووسین و گۆڕینی ڕاستەوخۆ تەنها بۆ site ownerە، و تۆماری پێشکەوتن لە ڕێگەی RPCی پارێزراوەوە دەکرێت.
+- table grants: `anon` تەنها SELECTی coursesی هەیە؛ `authenticated` مۆڵەتی پێویستی tableەکان هەیە، بەڵام RLS سنووری ڕیزەکان دیاری دەکات.
+- helperی `has_completed_lesson_prefix` دوای migrationی نوێ بۆ authenticated EXECUTEی هەیە و anon/PUBLIC ناتوانن بانگی بکەن.
+- ئەم پشکنینە read-only بوو. هێشتا هەژماری تاقیکردنەوەی قوتابی بەردەست نییە، بۆیە E2Eی چوونەژوورەوە، خۆتۆمارکردن و تەواوکردنی وانەکان نەکراوە.
