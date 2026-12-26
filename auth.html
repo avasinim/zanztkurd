@@ -93,7 +93,17 @@ let recovery=recoveryMode;
 
 sb.auth.getSession().then(({data})=>{
   if(data.session&&!recoveryMode&&!verifiedMode)location.replace(nextUrl);
-  if(verifiedMode)msg(data.session?'ئیمەیڵەکەت بە سەرکەوتوویی پشتڕاست کراوە.':'ئیمەیڵەکەت پشتڕاست کراوە؛ ئێستا دەتوانیت بچیتە ژوورەوە.');
+  if(verifiedMode){
+    msg(data.session?'ئیمەیڵەکەت بە سەرکەوتوویی پشتڕاست کراوە.':'ئیمەیڵەکەت پشتڕاست کراوە؛ ئێستا دەتوانیت بچیتە ژوورەوە.');
+    const destination=new URL(nextUrl);
+    if(destination.pathname.startsWith(new URL('courses/kelhuri-grammar/',siteBase).pathname)){
+      const link=document.createElement('a');
+      link.href=data.session?nextUrl:new URL('auth.html?next='+encodeURIComponent(nextUrl),siteBase).href;
+      link.textContent=data.session?'گەڕانەوە بۆ وانە':'چوونەژوورەوە و گەڕانەوە بۆ وانە';
+      $('authMessage').appendChild(document.createTextNode(' '));
+      $('authMessage').appendChild(link);
+    }
+  }
   if(recoveryMode&&!data.session){msg('بەستەری گۆڕینی وشەی نهێنی نادروستە یان بەسەرچووە. تکایە داواکارییەکی نوێ بنێرە.');$('recoveryForm').querySelectorAll('input,button').forEach(x=>x.disabled=true);}
 });
 sb.auth.onAuthStateChange((event,session)=>{
