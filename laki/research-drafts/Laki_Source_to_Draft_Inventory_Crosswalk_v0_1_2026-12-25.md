@@ -288,3 +288,12 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 - Topic20 section 8 already contains a six-step practical learner activity; it should not be padded with fabricated Laki examples. Topic15 analyses sound-writing correspondence; Topic24 creates full annotated source records; Topic25 remains capstone assessment.
 - Topic24 duplicate section numbering was corrected: the practical answer key heading is now section 12 and the 10-point rubric section 13. Updated learner SHA: `150337a0c3c43902f094cd3722e3679652a04ed1`. No linguistic content changed.
 - Historical Course1 Lesson 1 vs current numbered Lesson01/proposed Lesson05 conflict remains open. Missing historical lesson titles are not inferred. Actual Laki learner prose, teacher/speaker validation, proofreading and rendering QA remain release gates. **HOLD**.
+
+
+## 2026-12-26 — Course 1 Topic25 capstone editorial correction
+
+- Fresh heading scan of proposed Topics06,15,20,25 found a duplicate section number in Topic25: two sections were numbered 12, while section 11 was absent.
+- Corrected the checklist heading to section 11. The following analytical exercise, mandatory-gate grading guidance and sources remain sections 12,13,14. Updated Topic25 learner SHA: `9ae4435f881828782406d5b8065b23de7f366435`.
+- Capstone rubric weights were checked and total 100 points. Mandatory source/locator, source-form preservation and consent gates remain non-compensable; high numerical score cannot override them. Project may report evidence gaps rather than invent Laki data.
+- Editorial QA note: `laki/research-drafts/Course1_Proposed_Topic25_Capstone_Editorial_QA_v0_1_2026-12-26.md` (commit `6558531f997c15bdaf252760ad169852e6694f63`).
+- Topic25 remains a proposed capstone/assessment pack, not approved historical lesson 25. Teacher/owner decision, Sorani proofreading, speaker review, consent verification, rubric trial and RTL/mobile/print QA remain open. **HOLD**.
