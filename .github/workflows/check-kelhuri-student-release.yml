@@ -9,6 +9,8 @@ on:
       - "learning.html"
       - "dashboard.html"
       - "courses/kelhuri-grammar/**"
+      - "supabase/migrations/*kelhuri*"
+      - "supabase-config.js"
       - "scripts/validate_kelhuri_student_release.py"
       - "scripts/test_kelhuri_student_html.py"
       - ".github/workflows/check-kelhuri-student-release.yml"
