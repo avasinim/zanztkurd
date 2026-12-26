@@ -86,6 +86,9 @@ const authParams=new URLSearchParams(location.search);
 const recoveryMode=authParams.get('mode')==='recovery';
 const verifiedMode=authParams.get('mode')==='verified';
 const authCallback=new URL('auth.html',siteBase).href;
+const verifiedCallback=new URL(authCallback);
+verifiedCallback.searchParams.set('mode','verified');
+if(new URL(nextUrl).pathname.startsWith(new URL('courses/kelhuri-grammar/',siteBase).pathname))verifiedCallback.searchParams.set('next',nextUrl);
 let recovery=recoveryMode;
 
 sb.auth.getSession().then(({data})=>{
@@ -142,7 +145,7 @@ $('registerForm').onsubmit=async e=>{
    otpPhone=phone;otpMode='register';$('registerForm').classList.add('hidden');$('loginMethods').classList.add('hidden');$('otpForm').classList.remove('hidden');msg('کۆدی پشتڕاستکردنەوە نێردرا.');$('otpCode').focus();return;
  }
  if($('registerPassword').value!==$('registerPassword2').value)return msg('وشەکانی نهێنی یەکسان نین.');
- const {data,error}=await sb.auth.signUp({email:$('registerEmail').value.trim(),password:$('registerPassword').value,options:{data:{full_name:$('fullName').value.trim()},emailRedirectTo:new URL('auth.html?mode=verified',siteBase).href}});
+ const {data,error}=await sb.auth.signUp({email:$('registerEmail').value.trim(),password:$('registerPassword').value,options:{data:{full_name:$('fullName').value.trim()},emailRedirectTo:verifiedCallback.href}});
  if(error)return msg(error.message);msg(data.session?'هەژمارەکەت دروست کرا.':'هەژمارەکەت دروست کرا؛ ئیمەیڵەکەت پشتڕاست بکە.');
 };
 
