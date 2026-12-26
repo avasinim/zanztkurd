@@ -15,8 +15,8 @@ Draft numbers below refer only to the current 40-file learner-draft set. They ar
 | Proposed theme | Closest learner drafts | Coverage judgment | Main gap / decision |
 |---|---|---|---|
 | 1. Morphemes and word structure | 1, 2, 13, 14, 24, 38–40 | Partial | Draft 1 introduces word formation; morphology appears in later units, but no unified learner introduction to morpheme, stem, affix and clitic is demonstrated. |
-| 2. Nouns, number and definiteness | 2, 39, 40 | Partial | Definite/indefinite suffixes have focused drafts; plural allomorphs and unmarked nouns are not clearly covered as a complete system. |
-| 3. Nominal affixes and relations | 2, 5, 39, 40 | Partial | Ezafe, possessive relations and nominal suffixes need a consolidated sequence; suffixes must remain distinct from clitics. |
+| 2. Nouns, number and definiteness | 2, 39, 40 | Substantial topic coverage; integrated system refinement remains | Lesson 02 covers unmarked nouns, `-al/-l` and restricted `-el`, definite `-a/-ka`, and mass/count distinctions; 39 details DEF vs clitic `=a`; 40 details `-e/-ī/-īk`. A compact plural distribution table and bounded allomorph account remain; do not infer a complete rule for `-el`. |
+| 3. Nominal affixes and relations | 2, 5, 39, 40 | Substantial topic coverage; cross-draft boundary QA remains | Lesson 02 covers ezafe `=i`, juxtaposition and open/free compound marker `=a`; 39/40 detail definite and indefinite suffixes. Keep `=i`, nominal `=a`, DEF `-a/-ka`, INDF `-e/-ī/-īk`, and homographic clitics distinct by function and host. |
 | 4. Adjectives and comparison | 9, 30 | Partial | Comparison is covered in 9; adverbial use in 30. Need source-checked adjective formation, degree and category boundaries. |
 | 5. Pronouns and clitics | 5, 26, 33 | Partial | Independent/bound pronouns, reflexive/reciprocal forms and preposition-bound pronouns occur in separate drafts; need integrated paradigms and clear constructional distinctions. |
 | 6. Demonstratives, interrogatives and indefinites | 6, 7, 12, 31 | Strong topic match, not complete | The drafts divide form classes appropriately; source/corpus review and a clear sequence across demonstratives, question words and indefinites remain. |
@@ -125,5 +125,18 @@ Accordingly:
 The non-numbered morphology foundations module is a cross-cutting introductory resource for drafts 02, 05, 15, 17, 33, 39 and 40. It teaches source-aware distinctions among morpheme, stem, affix, clitic, personal ending and copula, with an 8-point self-check and a separate 10-point summative dossier. It does not create an additional approved lesson, renumber any draft, or settle the 24-theme / 40-draft / historical 35–77 sequence.
 
 Learner text is Sorani and is content-ready. Specific audio/print/speaker verification remains attached only to claims that require that evidence; it does not block the Sorani module. The owner-approved syllabus placement and final numbering remain pending.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Addendum — evidence correction for proposed Themes 2–3 (2026-12-26)
+
+The Lesson 02 draft and source audit already cover unmarked nouns, count/mass distinctions, plural `-al/-l` and restricted `-el`, ezafe `=i`, and open/free compound marker `=a` (Belelli 2021, §§3.1.2–3.1.5.2, pp.73–85). Lessons 39 and 40 provide focused treatments of definite `-a/-ka` versus clitic `=a`, and indefinite `-e/-ī/-īk`. Therefore the previous blanket “Partial” label is refined: Themes 2 and 3 have substantial topical coverage; what remains is an integrated evidence table, distributional limits, and cross-draft terminology review—not absence of the topics.
+
+- `-el` remains restricted; do not make it a productive general plural rule.
+- `-l` is recorded after /ā/ and /a/, but no complete distribution rule is inferred.
+- Unmarked noun interpretation remains context-sensitive.
+- `=i`, nominal compound `=a`, DEF `-a/-ka`, INDF `-e/-ī/-īk`, and homographic clitics remain distinct.
+- Detailed audit: `undefined`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
