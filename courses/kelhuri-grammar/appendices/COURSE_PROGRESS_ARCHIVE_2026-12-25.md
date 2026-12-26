@@ -283,3 +283,12 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - migration historyی test project تا `20261226112821 grant_lesson_prefix_helper_to_authenticated` هەیە. لە productionدا migrationی کەڵهوڕی نییە؛ دوا migrationی دیار `20261124112806 activate_kurmanji_dengnasi_course_production`ە.
 - بەپێی پشکنینی پێشووی production، rowی `kelhuri-grammar-20` لە productionدا نییە. بۆیە پەنێڵی production ناتوانێت خۆتۆمارکردنی ئەم کۆرسە بە سەرکەوتوویی تەواو بکات تا row و migrationە پێویستەکان بە ڕێگەی پەسەندکراو زیاد نەکرێن.
 - هیچ migration، DDL، DML یان گۆڕانکاریی production لەم پشکنینەدا نەکراوە. branchی test هێشتا نابێت بە تەواوی بخرێتە main؛ `supabase-config.js`ی branch بۆ test projectە.
+
+
+### پشکنینی Security/Performance advisors لە test project — 2026-12-26
+- Security advisor: ٧ ئاگادارکردنەوەی SECURITY DEFINER بۆ فانکشنەکانی public هەیە؛ ناویان `admin_list_enrollments`, `admin_list_progress`, `admin_list_users`, `admin_set_enrollment_status`, `enroll_in_course`, `is_site_owner`, `student_has_enrollment`ە. ئەمانە هەموویان بە تایبەتی کەڵهوڕی نین؛ فانکشنەکانی admin وەک پێشتر لە سیستەمدا هەن.
+- دەقی `enroll_in_course` خوێندرایەوە: `auth.uid()` داوا دەکات، بۆ هەژماری ئاسایی پشتڕاستکردنەوەی ئیمەیڵ یان مۆبایل داوا دەکات، و تەنها کۆرسی بوونی لە `courses` قبوڵ دەکات. `search_path` بەتاڵە. لەبەر ئەو مەرجانە، ئاگادارکردنەوەکە تەنها بە مانای پێویستی بە چاودێریی فانکشنی SECURITY DEFINERە، نە بەڵگەی هەڵەی ڕاستەوخۆ.
+- `is_site_owner` و `student_has_enrollment`یش پشکنینی `auth.uid()`یان لە ناوەوە هەیە و `search_path`یان بەتاڵە. فانکشنی تەواوکردنی وانەی کەڵهوڕی لە schemaی `private` هەڵگیراوە، بۆیە لەو لیستی public advisorەدا نییە.
+- Security advisor ئاگادارییەکی جیاوازی هەیە: Leaked Password Protection ناچالاکە. ئەمە ڕێکخستنی گشتیی Authە، نە تایبەت بە کۆرسی کەڵهوڕی؛ لەم پشکنینەدا نەگۆڕدرا.
+- Performance advisor سێ indexی بەکارهێنراونەبووی ئاماژە پێکردووە: `enrollments_course_id_idx`, `lesson_content_course_id_idx`, `lesson_progress_course_id_idx`. لە ژینگەی test و پێش بەکارهێنانی قوتابییەکاندا ئەمە بە تەنها هۆکاری لابردنیان نییە؛ هیچ indexێک نەسڕایەوە.
+- ئەم پشکنینە تەنها لە test project بوو. هیچ گۆڕانکارییەکی security setting، فانکشن، index یان production نەکرا.
