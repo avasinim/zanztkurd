@@ -108,7 +108,15 @@
     button.addEventListener("click",async()=>{
       if(button.disabled)return;
       button.disabled=true;button.textContent="پاشەکەوتکردن...";
-      const {data,error}=await sb.rpc("complete_lesson",{p_course_id:COURSE_ID,p_lesson_key:lessonKey});
+      let data,error;
+      try{
+        ({data,error}=await sb.rpc("complete_lesson",{p_course_id:COURSE_ID,p_lesson_key:lessonKey}));
+      }catch(requestError){
+        button.disabled=false;button.textContent="دووبارە هەوڵدانەوە";
+        status.textContent="پەیوەندی بۆ پاشەکەوتکردن سەرکەوتوو نەبوو؛ تکایە دووبارە هەوڵ بدە.";
+        console.error("[Avasin] Kelhuri completion request failed",requestError);
+        return;
+      }
       if(error){
         button.disabled=false;button.textContent="دووبارە هەوڵدانەوە";
         const message=String(error.message||"");
