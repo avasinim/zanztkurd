@@ -49,11 +49,11 @@
       <a href="learning.html">فێربون</a><a href="linguistics.html">زمان‌ناسی</a><a href="lessons/catalog.html">وانەکان</a><a href="library.html">کتێب‌خانە</a><a href="sabir-zhakaw.html">دەستەی ئەکادێمی</a>
     </nav>
     <div class="student-header-actions"><button id="logout" class="logout" type="button">چوونەدەرەوە</button></div>
-    <button class="v2-menu" id="menuBtn" type="button" aria-label="مینیۆ">☰</button>
+    <button class="v2-menu" id="menuBtn" type="button" aria-label="مینیۆ" aria-controls="mobileMenu" aria-expanded="false">☰</button>
   </div>
-  <div class="v2-mobile-menu" id="mobileMenu">
+  <nav class="v2-mobile-menu" id="mobileMenu" aria-label="ناڤیگەیشنی مۆبایل">
     <a href="learning.html">فێربون</a><a href="linguistics.html">زمان‌ناسی</a><a href="lessons/catalog.html">وانەکان</a><a href="library.html">کتێب‌خانە</a><a href="sabir-zhakaw.html">دەستەی ئەکادێمی</a>
-  </div>
+  </nav>
 </header>
 <main class="student-main container">
 
@@ -133,6 +133,13 @@ avasinMobileMenu?.querySelectorAll('a').forEach(link=>link.addEventListener('cli
   avasinMobileMenu.classList.remove('open');
   avasinMenuButton?.setAttribute('aria-expanded','false');
 }));
+document.addEventListener('keydown',event=>{
+  if(event.key==='Escape'&&avasinMobileMenu?.classList.contains('open')){
+    avasinMobileMenu.classList.remove('open');
+    avasinMenuButton?.setAttribute('aria-expanded','false');
+    avasinMenuButton?.focus();
+  }
+});
 if(!window.ZANSTI_SUPABASE?.ready){document.getElementById('status').textContent='backend هێشتا چالاک نەکراوە.';}
 else{
  const sb=supabase.createClient(ZANSTI_SUPABASE.url,ZANSTI_SUPABASE.publishableKey);
