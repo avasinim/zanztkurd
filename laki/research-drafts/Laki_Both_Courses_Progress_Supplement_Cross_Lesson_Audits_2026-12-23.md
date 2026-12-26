@@ -1021,3 +1021,15 @@ SHAی نوێی وانەی ٧: 2f15d71c7bcf8a2a0a4e0885178fff6068e992b0
 **QA:** Topic06، Topic15، Topic20، Topic24 و Topic25 fetch-back کران. فۆتری کۆتایی، نەبوونی triple-yeh، replacement character و bidi controls پشتڕاست کرانەوە. Topic06/15/20/24 ژمارەی پێشنیارین، Topic25 پڕۆژەی پێشنیاری کۆتاییە؛ هیچ ژمارەیەکی مێژوویی ناگۆڕدرێت. main، catalog، manifest و live site نەگۆڕدراون.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٤٥. نوێکردنەوەی cross-audit ـی Topicها و مۆدیولە پشتیوانییەکان — 2026-12-26
+
+- Topic20: نمرەی چالاکیی ٤ خاڵی و rubric ـی گشتیی ١٠ خاڵی بە دوو ئاستی جیا ڕوون کرانەوە، بۆ ئەوەی نمرەکان بە خۆکار کۆ نەکرێنەوە. SHA: `45bdde6326a6e043424206814cdeaf37345d37fb`; commit: `67ba575c574492c8292cf59584d2bdc9be7e3d4d`.
+- Editorial Sequence Review بۆ Topic06/15/20/24/25 نوێ کرایەوە؛ پەیوەندیی ڕێکاریی Topic06→Topic15، جیاوازیی Topic20 و Topic24، و ڕۆڵی Topic25 وەک capstone پارێزرا. SHA: `88b478ecb99f3d762c63c2674b9d3f10d7c53f0e`; commit: `b88d6889fc8b11e643c92cb0f00c061fc61bd599`.
+- Cross-auditی سیستەمی نووسین/سنووری وشە/خاڵبەندی/نووسینی دەق نوێ کرایەوە: `Course1_Avasin_Orthography_Boundaries_Punctuation_and_Composition_Integrated_Cross_Audit_v0_1_2026-12-24.md`; SHA `9e23512df6d43f2b5482207b659a731c1a302fd1`; commit `0a19667785c42fb04b99538d8d64a001258c3d88`.
+- Cross-module consistency audit نوێ کرایەوە: `Course1_Support_Modules_Cross_Module_Consistency_Audit_v0_2_2026-12-23.md`; SHA `2b35848abc7fc3db861362c3a3cb2f4bacf45511`; commit `8a134ec3ccf6637eeed3e87685dfeec4798b4e2d`.
+
+**ڕوونکردنەوەی دۆخ:** هەموو مۆدیولەکان بە سۆرانی کار دەکرێن؛ پەسەندی قسەکەر/WAV مەرجی گشتیی تەواوکردنی دەق نین. دۆخی پێشنیاربوونی Topicها و بێ‌ژمارەبوونی مۆدیولەکان بەردەوامە، چونکە ئەوە پەیوەندی بە سیلابس و ژمارەدانانی فەرمییەوە هەیە. بڵاوکردنەوە بێ پەسەندی خاوەن پڕۆژە ناکرێت. هیچ گۆڕانکارییەک بۆ main، catalog، manifest یان live site نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
