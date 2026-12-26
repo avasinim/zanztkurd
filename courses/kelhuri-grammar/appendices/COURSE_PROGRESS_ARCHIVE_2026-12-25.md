@@ -309,3 +309,11 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - بەراوردی نوێ: لقەی test ئێستا ٧٧ کۆمیت لە main پێشەوەیە و ٠ دواوەیە. فایلە گۆڕدراوەکان هێشتا dashboard.html، ٢٠ وانە، JSی progress، migrationەکان و supabase-config.jsی جیاوازن؛ لەبەر جیاوازیی configەکە mergeی تەواوی لقەکە مەترسیدارە.
 - CIی سەرکەوتوو تەنها پشکنینی parser، syntax و gateە؛ بەڵگەی E2Eی هەژماری قوتابی، پشتڕاستکردنەوەی ئیمەیڵ، enrollment و نووسینی progress نییە.
 - هیچ merge، deployment، migration یان گۆڕانکاریی production نەکرا.
+
+
+### پشکنینی هاوتاییی کلیلەکانی ٢٠ وانە — 2026-12-26
+- کۆدی `kelhuri-progress.js` بۆ وانەی ئێستا کلیل بە شێوەی `lesson-01.html` تا `lesson-20.html` بەکاردەهێنێت.
+- هەردوو functionی `can_read_lesson_content` و `complete_lesson` لە migrationی test هەمان ڕیزبەندی و هەمان شێوازی کلیل (`lesson-` + دوو ژمارە + `.html`) دروست دەکەن؛ بۆیە ناهاوتاییی ناوی وانە لە نێوان وێب و DB لەم پشکنینەدا نەدۆزرایەوە.
+- `dashboard.html`ی test کۆرسی `kelhuri-grammar-20`، ٢٠ وانە، و پێشکەوتن بە کلیلەکانی `lesson-01.html` تا `lesson-20.html` پەیوەست دەکات.
+- ئەم پشکنینە تەنها static code reviewە؛ هیچ sessionی قوتابی، هەژمار، enrollment یان نووسینی progress تاقی نەکراوەتەوە.
+- هیچ گۆڕانکاریی production، migration، merge یان deployment نەکرا.
