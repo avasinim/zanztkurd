@@ -204,7 +204,7 @@ else{
         elEnroll.disabled=false;
       }
     };
-    if(!active){$(cfg.bar).style.width='0%';$(cfg.text).textContent='٠٪ ـی ڕێڕەو تەواو کراوە';return true;}
+    if(!active){$(cfg.bar).style.width='0%';const progressTrack=$(cfg.bar).closest('[role="progressbar"]');if(progressTrack)progressTrack.setAttribute('aria-valuenow','0');$(cfg.text).textContent='٠٪ ـی ڕێڕەو تەواو کراوە';return true;}
     const {data:rows,error:progressError}=await sb.from('lesson_progress').select('lesson_key').eq('user_id',user.id).eq('course_id',cfg.id);
     if(progressError){
       $(cfg.text).textContent='نەتوانرا پێشکەوتنی وانەکان بخوێندرێتەوە.';
@@ -228,7 +228,7 @@ else{
       count=validKeys.filter(k=>keys.has(k)).length;
     }
     const pct=Math.round(count/cfg.total*100);
-    $(cfg.bar).style.width=pct+'%';$(cfg.text).textContent=pct+'% ـی ڕێڕەو تەواو کراوە · '+count+' لە '+cfg.total+' وانە';
+    $(cfg.bar).style.width=pct+'%';const progressTrack=$(cfg.bar).closest('[role="progressbar"]');if(progressTrack)progressTrack.setAttribute('aria-valuenow',String(pct));$(cfg.text).textContent=pct+'% ـی ڕێڕەو تەواو کراوە · '+count+' لە '+cfg.total+' وانە';
     return true;
   }
   await loadCourse(COURSES.c1,null,isOwner);
