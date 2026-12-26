@@ -333,3 +333,12 @@ Integrated review: [Course2_Lessons29_32_Integrated_Content_Readiness_Cross_Audi
 - It explicitly distinguishes corpus documentation facts from a phoneme–grapheme correspondence claim. It does not invent a Laki word, phoneme, grapheme, or spelling rule; source examples with audio/text locators are still required before such claims can be taught.
 - Corrected the section sequence after insertion; read-back check required. Topic15 remains proposed and unnumbered; no publication or main-branch change.
 - Topic15 content commit: `8a5b06769f4576e928e38d088a5e130ebf35feb1`; heading-number correction commit: `4c27ad137ccf8af0eb7951e6b79c1b73e74bd8b8`.
+
+
+## 2026-12-26 — گەڕاندنەوەی تۆماری ڕەسەنی Research Log v0.3
+
+- پەڕگەی سێ‌لاپەڕەیی `Avasin_Laki_Research_Log_v0.3.docx` لە Library دۆزرایەوە و بە تەواوی خوێندرایەوە.
+- پلانی ڕەسەنی وانەی یەکەم بە ناونیشانی «زمان، شێوەزار و شێوازی توێژینەوە» و هەفت خاڵی ناوەڕۆکیی پشتڕاست کراوەتەوە؛ مۆدیولی ناساندنی ئێستا هاوتای بابەتییەکی بەهێزە، بەڵام دەقی ڕەسەنی وانە نییە.
+- ناونیشان و ڕیزبەندیی وانەکانی ٢–٢٥ لەو تۆمارەدا نییە؛ سیلابسی v0.2 هەر پێشنیاری نوێی کارییە، نەک سیلابسی مێژوویی.
+- تۆماری وردی گەڕاندنەوە: [Course1_Research_Log_v03_Recovery_and_Lesson1_Source_Anchor_2026-12-26.md](Course1_Research_Log_v03_Recovery_and_Lesson1_Source_Anchor_2026-12-26.md).
+- ئەم گەڕاندنەوەیە ژمارەدانان، catalog، `main` یان ماڵپەڕی زیندوو ناگۆڕێت؛ دۆخی Course1 هێشتا HOLD ـە.
