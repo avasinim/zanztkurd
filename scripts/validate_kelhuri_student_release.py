@@ -101,8 +101,8 @@ def main():
             errors.append("Avasin Kelhuri landing page must have ckb metadata, title, and main landmark")
         if "courses/kelhuri-grammar/draft-index.html" not in landing_page.lesson_links:
             errors.append("Avasin Kelhuri landing page is missing its 20-lesson catalog link")
-        if "kelhuri-grammar.html" not in learning_page.lesson_links:
-            errors.append("Avasin learning catalog is not linked to the Kelhuri landing page")
+        if "courses/kelhuri-grammar/draft-index.html" not in learning_page.lesson_links:
+            errors.append("Avasin learning catalog is not linked directly to the verified 20-lesson catalog")
         if "Supabase" not in landing_content or "چالاک نەکراون" not in landing_content:
             errors.append("Landing page must disclose that student progress and Supabase sync are not active")
     if not GATE.is_file():
