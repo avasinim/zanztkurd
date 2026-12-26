@@ -14,7 +14,7 @@ Draft numbers below refer only to the current 40-file learner-draft set. They ar
 
 | Proposed theme | Closest learner drafts | Coverage judgment | Main gap / decision |
 |---|---|---|---|
-| 1. Morphemes and word structure | 1, 2, 13, 14, 24, 38–40 | Partial | Draft 1 introduces word formation; morphology appears in later units, but no unified learner introduction to morpheme, stem, affix and clitic is demonstrated. |
+| 1. Morphemes and word structure | 1, 2, 13, 14, 24, 38–40; supplementary foundations module | Substantial Sorani learner-content draft; official placement pending | A dedicated module now defines morpheme, allomorph, root, stem, prefix, suffix and clitic; it includes source-based Harsin examples, analysis method, exercises, quiz, answer key and final task. It is CONTENT READY — NUMBERING PENDING; terminology and cross-reference proofreading remain. |
 | 2. Nouns, number and definiteness | 2, 39, 40 | Substantial topic coverage; integrated system refinement remains | Lesson 02 covers unmarked nouns, `-al/-l` and restricted `-el`, definite `-a/-ka`, and mass/count distinctions; 39 details DEF vs clitic `=a`; 40 details `-e/-ī/-īk`. A compact plural distribution table and bounded allomorph account remain; do not infer a complete rule for `-el`. |
 | 3. Nominal affixes and relations | 2, 5, 39, 40 | Substantial topic coverage; cross-draft boundary QA remains | Lesson 02 covers ezafe `=i`, juxtaposition and open/free compound marker `=a`; 39/40 detail definite and indefinite suffixes. Keep `=i`, nominal `=a`, DEF `-a/-ka`, INDF `-e/-ī/-īk`, and homographic clitics distinct by function and host. |
 | 4. Adjectives and comparison | 9, 30 | Partial | Comparison is covered in 9; adverbial use in 30. Need source-checked adjective formation, degree and category boundaries. |
@@ -34,10 +34,10 @@ Draft numbers below refer only to the current 40-file learner-draft set. They ar
 | 18. Non-finite forms and periphrasis | 18, 20 | Partial | Infinitive and past participle are covered; progressive/periphrastic constructions need an explicit coverage decision. |
 | 19. Complex predicates and verbal particles | 14, 28, 32, 37, 38 | Strong topic match, not complete | Multiple drafts overlap. Define separate units for light verbs, lexical alternations, preverbs and postverbal particles. |
 | 20. Word formation | 1, 38, 39, 40 | Partial | Draft 1 is general; specialized suffixes and complex verbs appear elsewhere. Derivation, conversion and productivity need separate evidence-based boundaries. |
-| 21. Reduplication and compounding | 1, 14, 38; supplementary unnumbered candidate | Partial (candidate added) | A separate Harsini candidate now covers reduplication and copulative/determinative compounds from Belelli §§4.2–4.3. It is not numbered or approved; visual-page, audio/speaker and editorial checks remain. |
-| 22. Sentence structure and word order | 2, 14, 25–27, 34; supplementary clause candidate; comparative source audit | Partial (independent typological sources identified; Harsini-specific learner unit pending) | Rasekh-Mahand (2024: 236) describes Laki as OV but tendentially head-initial; Kazemi (2020: 1062–1064) reports variable verb/PP order and special behavior of ha. These are not a single universal rule and their variety/sample scope must be preserved. Harsini corpus coding, source-variety identification and a systematic constituent-order account remain necessary; do not infer one rigid SOV rule. |
-| 23. Subordination and clause types | 4, 27, 36; supplementary Harsini clause candidate plus QA audit | Partial (candidate and bounded text QA done; full source/audio validation pending) | Coordination, complement, relative, adverbial and conditional clauses are represented from Belelli §3.14. A malformed optional-conjunction parenthesis was corrected. Secondary Fattah examples are identified separately; corpus locators and glosses still need page-image, transcript/audio and speaker review. |
-| 24. Dialect comparison and integrated review | Proposed unnumbered comparative-methodology learner draft | Partial (method unit drafted; variety-specific datasets and integrated review pending) | New draft teaches endonym/exonym, recording location vs speaker origin, matched samples, source metadata, confidence and limits on generalization. It contains no invented Laki forms and does not provide a complete sourced description of every variety. Community/speaker review and independently documented data from additional varieties remain necessary. |
+| 21. Reduplication and compounding | 1, 14, 38; supplementary unnumbered candidate | Sorani candidate drafted with exercises, quiz and answer key; numbering pending | A separate Harsini candidate covers reduplication and copulative/determinative compounds from Belelli §§4.2–4.3, preserving uncertain forms and source-specific contrasts. It is not a numbered syllabus lesson. Any print/audio/speaker check is limited to a specific disputed form; it is not a general blocker to Sorani content completion. |
+| 22. Sentence structure and word order | 2, 14, 25–27, 34; comparative source audit | Gap remains for a dedicated Harsini learner unit | Comparative sources report non-identical patterns: Rasekh-Mahand (2024: 236) describes Laki as OV but tendentially head-initial; Kazemi (2020: 1062–1064) reports variable verb/PP order and special behavior of ha. These findings must retain their variety/sample scope. The clause candidate is not a word-order module. A systematic Harsini constituent-order account and matched examples remain to be developed; do not infer one rigid SOV rule. |
+| 23. Subordination and clause types | 4, 27, 36; supplementary Harsini clause candidate plus QA audit | Sorani candidate drafted with exercise, quiz and answer key; numbering pending | Candidate covers coordination, complement, relative, adverbial and conditional clauses using Belelli §3.14, with Fattah material identified separately. It includes a stepwise analysis method and bounded QA. Remaining work is Sorani proofreading, source-locator consistency and explicit limits on individual uncertain examples; print/audio/speaker checks apply only to specific claims and do not block the Sorani draft. |
+| 24. Dialect comparison and integrated review | Proposed unnumbered comparative-methodology learner draft | Sorani methodology unit drafted; comparative datasets remain a research gap | Draft teaches endonym/exonym, recording location vs speaker origin, matched samples, source metadata, confidence and limits on generalization. It includes a learning activity, test and answer key, but does not provide parallel, fully sourced datasets for every variety or a dialect atlas. Additional variety-specific data are needed before making comparative claims; general speaker approval is not a prerequisite for the Sorani methodology text. |
 
 ## Consolidation candidates
 
@@ -56,7 +56,7 @@ These are editorial candidates, not automatic merges:
 - A syllabus-approved learner unit on constituent order and information structure (comparative sources now identified; Harsini corpus coding, variety identification and pedagogical validation remain).
 - A systematic, syllabus-approved learner unit on subordinate clause types (an unnumbered Harsini candidate now exists, pending validation and sequence approval).
 - A balanced comparative Laki-variety unit: a methodological learner draft now exists, but it does not yet supply validated parallel datasets or a full dialect atlas.
-- A unified introductory morphology lesson defining morphemes, stems, affixes and clitics.
+- A unified introductory morphology module defining morphemes, stems, affixes and clitics now exists as a Sorani learner draft (CONTENT READY — NUMBERING PENDING); official syllabus placement and final QA remain.
 - A coherent full nominal plural/definiteness system, including source-checked plural allomorphs.
 
 ## Historical numbering safeguard
@@ -137,6 +137,21 @@ The Lesson 02 draft and source audit already cover unmarked nouns, count/mass di
 - `-l` is recorded after /ā/ and /a/, but no complete distribution rule is inferred.
 - Unmarked noun interpretation remains context-sensitive.
 - `=i`, nominal compound `=a`, DEF `-a/-ka`, INDF `-e/-ī/-īk`, and homographic clitics remain distinct.
-- Detailed audit: `undefined`.
+- Detailed audit: `Course2_Lessons02_39_40_Nominal_Number_Definiteness_Ezafe_Evidence_Coverage_Audit_2026-12-26.md`.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Addendum — Sorani candidate readiness refresh (2026-12-26)
+
+This refresh supersedes stale gap labels where supplementary Sorani modules now exist. It does not assign official lesson numbers or certify publication.
+
+- **Theme 1:** the foundations-of-morphology module is a complete Sorani learner-content draft with definitions, source-based Harsin examples, analysis method, exercises, quiz, answer key and a 10-point final task. Status: CONTENT READY — NUMBERING PENDING.
+- **Theme 21:** the reduplication/compounding candidate has structured learner prose, exercises, quiz and answer key. It remains unnumbered; disputed source forms retain their uncertainty.
+- **Theme 22:** word order remains a separate gap. The clause-types candidate does not substitute for a constituent-order module.
+- **Theme 23:** the clause-types candidate covers coordination, complement, relative, adverbial and conditional clauses, with exercise, quiz, answer key and a stepwise analysis method. It remains unnumbered; claim-specific evidence limits are preserved.
+- **Theme 24:** the dialect-comparison methodology draft has a learning activity, test and key, but no complete parallel datasets or dialect atlas. The methodological Sorani text can be completed without treating general speaker approval as a gate.
+
+All learner-facing prose remains Sorani as approved by the project owner. Print/WAV/speaker checks are specific-evidence tasks, not blanket blockers. The 24-theme outline remains proposed; 40 draft filenames remain archive identifiers; historical 35–77 continuity and the three conflicting 35–40 sequences remain unresolved for official numbering.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
