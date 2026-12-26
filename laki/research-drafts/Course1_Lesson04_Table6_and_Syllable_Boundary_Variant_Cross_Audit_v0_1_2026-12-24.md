@@ -29,7 +29,7 @@
 
 هەردوو فایل ئەم هاوتاییانە تۆمار دەکەن:
 - čirk / čir.kin
-- kord / kwir.dī
+- kord / kuwir.dī
 - češm / češ.ma
 - haš(t) / haš.tā(d)
 
