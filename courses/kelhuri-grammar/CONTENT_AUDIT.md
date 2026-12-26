@@ -1824,3 +1824,7 @@ PDF pp.104–105 بە وێنە پشکنران. لە چاپ ٩٥ پۆلێنی س�
 ### 2026-12-26 — Lesson 17
 
 Deduplicated Markdown and HTML adverb classification; synchronized headings and source title. Commits `1f18cc8`, `278e988`. Existing evidence retained; no new complete source review or release approval.
+
+### 2026-12-26 — Lesson 18 predicate clarification
+
+Markdown `ff7aef3` and HTML `acac124`: clarified that nominal/adjectival predicates can contain a copular verb; presence of a noun or adjective does not imply absence of a verb. Normalized source cover title. This is a general grammatical clarification in the existing Sorani draft, not a newly verified Kelhuri source example. Native-speaker review and full source verification remain outstanding.
