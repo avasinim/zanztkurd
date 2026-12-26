@@ -90,12 +90,33 @@ def main() -> int:
             fail(errors, f"{path.name} is missing its canonical URL")
         if title not in html:
             fail(errors, f"{path.name} is missing its canonical course title")
-        if "وانەی فێرخواز" not in html or "هێشتا بڵاونەکراوەتەوە" not in html:
-            fail(errors, f"{path.name} must disclose that full learner lessons are not yet published")
+        if "دەقی وانەی فێرخواز بە سۆرانی بڵاوکراوەتەوە" not in html:
+            fail(errors, f"{path.name} must disclose that Sorani learner lesson drafts are published")
         if 'lang="ckb"' not in html or 'dir="rtl"' not in html:
             fail(errors, f"{path.name} must declare the Kurdish RTL interface metadata")
     if not re.search(r'٢٤ بابەتی پێشنیارکراو', landing) or not re.search(r'ژمارەی کۆرسی فەرمی نین', landing):
         fail(errors, "The Course 2 outline and supplementary 671–695 strand must be distinguished from canonical lesson numbering")
+
+    # Published learner drafts are public GitHub-rendered Markdown resources.
+    learner_dir = ROOT / "laki" / "learner-drafts"
+    course1_drafts = sorted(learner_dir.glob("Course1_*.md"))
+    course2_drafts = sorted(learner_dir.glob("Course2_Lesson[0-9][0-9]_*.md"))
+    course1_core = [p for p in course1_drafts if re.match(r"Course1_Lesson[0-9][0-9]_", p.name)]
+    if len(course1_core) != 9:
+        fail(errors, f"Expected 9 published Course 1 learner lessons, found {len(course1_core)}")
+    if len(course2_drafts) != 40:
+        fail(errors, f"Expected 40 published Course 2 learner drafts, found {len(course2_drafts)}")
+    for page_name, html, drafts in (
+        ("laki-course-1.html", course1, course1_drafts),
+        ("laki-course-2.html", course2, course2_drafts),
+    ):
+        for draft in drafts:
+            if not draft.is_file():
+                fail(errors, f"Published learner draft is missing: {draft.relative_to(ROOT)}")
+                continue
+            url = "https://github.com/avasinim/zanztkurd/blob/main/" + draft.relative_to(ROOT).as_posix()
+            if url not in html:
+                fail(errors, f"{page_name} is missing a public link to {draft.name}")
 
     try:
         live_index = json.loads(index_path.read_text(encoding="utf-8"))
