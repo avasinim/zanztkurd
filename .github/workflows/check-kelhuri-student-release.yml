@@ -24,5 +24,7 @@ jobs:
         uses: actions/checkout@v4
       - name: Run student HTML parser regression tests
         run: python -m unittest discover -s scripts -p 'test_kelhuri_student_html.py'
+      - name: Validate Kelhuri progress script syntax
+        run: node --check courses/kelhuri-grammar/kelhuri-progress.js
       - name: Check student release artifacts and approval gate
         run: python scripts/validate_kelhuri_student_release.py
