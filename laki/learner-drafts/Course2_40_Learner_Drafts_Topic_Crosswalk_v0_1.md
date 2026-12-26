@@ -87,3 +87,14 @@ This crosswalk groups the existing 40 drafts into coherent grammatical strands a
 ## Historical-count correction — 2026-12-23
 
 The Laki Closeout Snapshot (2026-11-28), page 2, records a proposed outline of 24 themes and a separate historical continuity index covering lessons 35–77; it also flags lessons 26–34 and earlier material for recovery. It does not establish a 32-lesson Course 2. The current 40 numbers remain file/draft identifiers only. Do not interpret them as 40 approved lessons, do not reduce them to 32 by deleting eight drafts, and do not transfer the 35–77 historical sequence onto this draft set. The 24-theme coverage map is provisional, not an authenticated final syllabus.
+
+
+## Addendum — Sorani morphology foundations module (2026-12-26)
+
+A non-numbered Sorani foundations module now provides terminology, source-bounded analysis method, exercises, quiz, answer key, a crosswalk to drafts 02/05/15/17/33/39/40, and a 10-point summative morphology dossier. It is an introductory bridge, not an extra approved lesson and not a replacement for the specialized drafts. Its 10-point capstone is separate from the 8-point self-check.
+
+Learner draft SHA: `0d900802a5256b082776e4399cd10b8270f01081`; commit: `42164f03bc63a1c44aee4aaf4b1fa83f1716a49b`.
+
+The Sorani learner prose is ready; final placement and numbering remain pending owner-approved syllabus alignment. Harsin examples remain source-bounded; `EU?` and other uncertainty markers are preserved. Speaker/audio checks are evidence-specific, not a general prerequisite for Sorani text completion. This addendum does not authenticate the 24-theme outline or resolve the historical 35–40 numbering conflict.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
