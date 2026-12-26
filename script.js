@@ -2216,3 +2216,20 @@ async function markLessonComplete(courseId, lessonKey){
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",localizeKurmanjiNavigation,{once:true});
   else localizeKurmanjiNavigation();
 })();
+
+/* Route legacy student-dashboard links through the fresh Pages URL. */
+(function(){
+  function rewriteStudentDashboardLinks(){
+    document.querySelectorAll("a[href]").forEach(function(link){
+      const href=link.getAttribute("href")||"";
+      if(!href || /^(?:[a-z][a-z0-9+.-]*:|\/\/)/i.test(href))return;
+      const updated=href.replace(/(^|\/)dashboard\.html(?=[?#]|$)/,"$1student-dashboard.html");
+      if(updated!==href)link.setAttribute("href",updated);
+    });
+  }
+  if(document.readyState==="loading"){
+    document.addEventListener("DOMContentLoaded",rewriteStudentDashboardLinks,{once:true});
+  }else{
+    rewriteStudentDashboardLinks();
+  }
+})();
