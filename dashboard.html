@@ -153,12 +153,14 @@ else{
   async function loadCourse(course, knownEnrollment=null, owner=false){
     const cfg=course, elEnroll=$(cfg.enroll), elLearn=$(cfg.learn);
     let enrollment=knownEnrollment;
+    let enrollmentReadFailed=false;
     /* Keep the enrollment action available even if direct SELECT is denied;
        the protected enrollment RPC is the authoritative write path. */
     elEnroll.hidden=!verified;
     if(!enrollment&&!owner){
       const {data,error}=await sb.from('enrollments').select('status,enrolled_at').eq('user_id',user.id).eq('course_id',cfg.id).maybeSingle();
       if(error){
+        enrollmentReadFailed=cfg.id==='kelhuri-grammar-20';
         $(cfg.status).textContent='دۆخی تۆماربون نەخوێندرایەوە؛ دەتوانیت لێرە خۆتۆمار بکەیت.';
         console.error('enrollment read failed',{course:cfg.id,code:error.code,message:error.message});
       }else{
@@ -167,7 +169,9 @@ else{
     }
     const active=owner||enrollment?.status==='active'||enrollment?.status==='completed';
     const statusLabel=owner?'دەسەڵاتی خاوەنماڵپەڕ':enrollment?.status==='completed'?'تەواوکراو':active?'تۆمارکراو':'خۆتۆمار نەکراوە';
+    if(!enrollmentReadFailed){
     $(cfg.status).innerHTML='<span class="course-status '+(enrollment?.status||'')+'">'+statusLabel+'</span>'+(enrollment?.enrolled_at?'<p class="date-line">بە ڕێکەوتی تۆماربون: '+new Date(enrollment.enrolled_at).toLocaleDateString('ku')+'</p>':'');
+    }
     elEnroll.hidden=owner||active||!verified;
     elLearn.classList.toggle('disabled',!active);
     if(active){
