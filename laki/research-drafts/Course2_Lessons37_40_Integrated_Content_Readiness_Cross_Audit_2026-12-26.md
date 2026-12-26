@@ -7,7 +7,7 @@
 
 | Lesson | Learner SHA read from branch | Lines | U+200C | Footer | Static checks |
 |---|---|---:|---:|---:|---|
-| 37 | `28ce7de1f0d397e1dc0e1e6f35d12328a97c95b6` | 137 | 0 | 1 | no triple-yeh, U+FFFD or bidi controls |
+| 37 | `fe1ebe645ee7d55197ea7b1730468131cb9ecd7f` | 168 | 0 | 1 | no triple-yeh, U+FFFD or bidi controls |
 | 38 | `5c3623e22ac91081a76ccc73ae3223511b69512f` | 135 | 10 | 1 | no triple-yeh, U+FFFD or bidi controls |
 | 39 | `ba63db0ff84bc59e69efdb5c2dcdacabc7a81280` | 194 | 9 | 1 | no triple-yeh, U+FFFD or bidi controls |
 | 40 | `76cc4c4c08905c2ebc13564adc34834b2af9322a` | 229 | 6 | 1 | no triple-yeh, U+FFFD or bidi controls |
@@ -21,8 +21,8 @@ All four drafts contain learning objectives, exercises, a short test, answers, a
 - Preserve the source-supported functions separately: `=ōr` (upward), `=(e)r` (outward; possible variant cautiously marked), `=ā` (return/repetition/change of state), and `=ow` (opening, one Harsin example only).
 - Examples (307) and (309) are mediated through Fattah (2000), not direct Harsin corpus evidence. Do not promote them to Harsin attestations. `=ow` must not be generalized as a productive Harsin rule.
 - The source audit records visual checking of pp.155–157 and transcript corrections, including `ī=ā`, `=ōr`, `māl-a gira-im=ɛ=rā`, and the boundary correction in example (309): `-t` and `=ā` are separated by a clitic boundary, not a suffix hyphen.
-- The current learner SHA `28ce7de…` differs from the original SHA at the top of the source audit; later audit sections and the 2026-12-24 lineage refresh record the current SHA, but a fresh integrated lineage read-back is still recommended.
-- Remaining: listen to and align the relevant WAV passages, Harsin-speaker validation and Sorani proofreading.
+- The current learner SHA `fe1ebe645ee7d55197ea7b1730468131cb9ecd7f` is now recorded in the source audit addendum (2026-12-26); the source-form boundaries and examples were rechecked against the current learner draft. The earlier SHA references are retained as historical lineage.
+- Remaining: Sorani pedagogical proofreading and any targeted WAV alignment needed before making a specific audio claim. Neither WAV listening nor Harsin-speaker approval is a general prerequisite for completing the Sorani learner text.
 
 ### Lesson 38 — light verbs and complex-verb lexical alternation
 - Main sources: Belelli (2021) §3.13.1.4 p.152, §3.13.2.1 p.153, and §3.13.6.2 p.165, including example (331).
@@ -52,7 +52,7 @@ All four drafts contain learning objectives, exercises, a short test, answers, a
 - The 40-draft sequence is not yet a formally approved course numbering. Historical 35–77 and the 24-theme outline remain separate records pending the project owner's curriculum decision. No renumbering is made here.
 
 ## 4. Disposition and release gates
-All four lessons remain **HOLD**. Text/source evidence can continue without waiting for audio, but release still requires the outstanding WAV alignment/listening, Harsin-speaker validation, Sorani pedagogical proofreading, and relevant print/RTL/mobile QA. L37 and L40 also need a clean lineage/content refresh as described above. No audio listening or speaker approval is claimed in this audit.
+**دۆخی دەقی فێرخواز:** وانەکانی ٣٧–٤٠ بە سۆرانی بەردەوام تەواو دەکرێن؛ نەبوونی WAV یان پەسەندی قسەکەری هەرسین گەیتی گشتیی تەواوکردن نییە. بۆ وانەی ٣٧ lineage لەگەڵ وەشانی ئێستا هاوتا کراوە و auditی سەرچاوە نوێ کراوەتەوە. بۆ وانەی ٤٠ بەراوردی ناوەڕۆکی نموونەکانی (٤٣)–(٥٧) لە نوێکردنەوەی پێشوو تۆمار کراوە، بەڵام SHAی ئێستا لەو تۆمارە نوێترە و پێویستی بە fetch-back و هاوتاکردنی lineageی نوێ هەیە. کارە ماوەکان: proofreadingی سۆرانی، پشکنینی تایبەتی بەڵگە بۆ بانگەشە ناپشتڕاستکراوەکان، QAی RTL/مۆبایل/چاپ، و ڕێکخستنی سیلابس/ژمارەدانان. هیچ گوێگرتن یان پەسەندی قسەکەر لەم auditەدا بانگەشە ناکرێت.
 
 No learner draft, numbering, syllabus manifest, catalogue, `main`, production data or live site was changed by this review.
 
@@ -67,5 +67,13 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 The current learner draft SHA `76cc4c4c08905c2ebc13564adc34834b2af9322a` was re-read against the existing source audit record for Belelli (2021), §3.1.3.2, pp.77–80, lines 4101–4279. Fifteen complete learner example blocks (43)–(57) were checked directly for source form, morphological segmentation, word-by-word gloss and source translation. All 15 match the existing source-audit comparison record; no new discrepancy was found. Token-specific clitic glosses remain distinct: `=a` is `DRCT` in (43), (46), (48), but `COP.PRS.3SG` in (47), (51); `=ö` is `CONJ` in (44), (52).
 
 Example (58) is not presented as a complete learner example block: only `maxār-al-ī-tir` and the source's tentative `INDF1?` analysis are mentioned in an evidence note. This remains uncertain and is not promoted to a settled paradigm example. The refresh resolves the earlier stale-lineage/content-comparison warning for the current learner version. It does not replace printed-page image review, WAV alignment/listening, Harsin-speaker validation or Sorani pedagogical proofreading. Lesson 40 remains HOLD; no publication or activation is authorized.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## نوێکردنەوەی lineageی وانەی ٣٧ و سنووری ئامادەیی — 2026-12-26
+
+- SHAی learner draftی وانەی ٣٧: `fe1ebe645ee7d55197ea7b1730468131cb9ecd7f`؛ پەڕگەی سەرچاوەی وانەکە نوێ کراوەتەوە و SHAی نوێی وانەی ئێستا لە بەشی ١٥دا تۆمار کرا.
+- پێکهاتە و نموونە سەرەکییەکانی `=ōr`، `=(e)r`، `=ā` و `=ow` بە سنووری بەڵگەیان پارێزراون؛ Fattah (307/309) لە کۆرپەسی هارسین جیا دەمێننەوە.
+- دەقی وانە بە سۆرانییە؛ WAV و پەسەندی قسەکەر بەربەستی گشتی نین. هیچ بڕیارێکی ژمارەدانان یان بڵاوکردنەوە لەم پشکنینەدا نەدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
