@@ -128,9 +128,14 @@
         console.error("[Avasin] Kelhuri lesson completion failed",{code:error.code,message:error.message});
         return;
       }
-      const refreshed=await sb.from("lesson_progress").select("lesson_key")
-        .eq("user_id",session.user.id).eq("course_id",COURSE_ID);
-      const keys=refreshed.error?[...completed,lessonKey]:(refreshed.data||[]).map(r=>r.lesson_key);
+      let keys=[...completed,lessonKey];
+      try{
+        const refreshed=await sb.from("lesson_progress").select("lesson_key")
+          .eq("user_id",session.user.id).eq("course_id",COURSE_ID);
+        if(!refreshed.error&&refreshed.data)keys=refreshed.data.map(r=>r.lesson_key);
+      }catch(refreshError){
+        console.warn("[Avasin] Progress saved; refresh unavailable",refreshError);
+      }
       updateProgress(keys);
       status.textContent=data?.course_completed?"پیرۆزە! هەموو ٢٠ وانەی کۆرسەکەت تەواو کرد.":"وانەکە بە سەرکەوتوویی پاشەکەوت کرا.";
       button.textContent="✓ تەواوکراوە";button.disabled=true;
