@@ -119,3 +119,19 @@ These are supporting or proposed learner modules, not automatically numbered les
 **بڕیاری دۆخ:** وانەکانی ٦–٩ لە قۆناغی پێشبردنی دەقی و QA ـدان؛ هیچ کامیان بەهۆی نەبوونی WAV لە کاردا ناوەستێت. هەموویان تا پێداچوونەوەی سۆرانی، بڕیاری سیلابس و گەیتەکانی سەرچاوەی تایبەت، بۆ بڵاوکردنەوەی گشتی پەسەند نەکراون.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## 2026-12-25 — Course 2 Lessons 01–04 integrated content readiness review
+
+A read-back review was completed for the four current learner drafts and their matching source audits. Exact learner/audit SHA lineage was confirmed for all four. Static checks confirmed that each file has exercise and test sections, a source section, one Avasin footer at end, and no triple-yeh, U+FFFD or bidi controls. The review did not make unsupported linguistic edits to the learner drafts.
+
+- **Lesson 01 — word formation:** corrections to `šübirā`, `fitöfāmīl` and `qāčöqwil` are present in the current draft; the uncertainty around `düredür` remains. Printed-page image review pp.213–226, WAV, Harsin-speaker validation and Sorani proofreading remain open.
+- **Lesson 02 — nouns/NP/Ezafe:** no new text discrepancy was found that justified editing the learner draft. Keep `-á` distinct from `=a`, `-al/-l`, `-e/-ī/-īk`, and `ye`; retain Harsin/Kuhdasht boundaries. Printed-page review pp.71–85, WAV, speaker and Sorani review remain open.
+- **Lesson 03 — adpositions:** the current learner draft includes examples (287)–(293); the earlier example-transfer gap is repaired. Keep standalone `=POST` uncertain and preserve the tentative status of `=(i)rā`, `=(a)rā`, `=ā`. Printed-page image review, WAV, speaker and Sorani review remain open.
+- **Lesson 04 — conjunctions:** distinctions among `=ö`, `=īš`, `yā`, `na … na`, and `=a` (`IND`) are preserved; example (412) is correctly sourced to §3.14.1, not §3.12. Printed-page image review pp.143–144 and pp.195–196, WAV, speaker and Sorani review remain open.
+
+Integrated review: [Course2_Lessons01_04_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md](Course2_Lessons01_04_Integrated_Content_Readiness_Cross_Audit_2026-12-25.md).
+
+**Disposition:** Lessons 01–04 remain Sorani teaching drafts based on Harsin-specific evidence, not final Laki-language lessons. All remain `HOLD`; no syllabus numbering, catalog, `main`, production data or live site was changed. Text work continues independently of WAV, but no audio listening or speaker approval is claimed.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
