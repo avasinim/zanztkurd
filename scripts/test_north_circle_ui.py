@@ -109,8 +109,10 @@ class NorthCircleBrowserTests(unittest.TestCase):
         page.goto(f"{BASE_URL}/learning.html", wait_until="domcontentloaded")
         page.locator('[data-learning-region="central"]').click()
         page.evaluate("""() => {
-            const target = document.getElementById('course2Sequence');
-            target.scrollIntoView = () => { window.__avasinScrolledTarget = target.id; };
+            for (const id of ['course1Sequence', 'course2Sequence']) {
+                const target = document.getElementById(id);
+                target.scrollIntoView = () => { window.__avasinScrolledTarget = target.id; };
+            }
         }""")
         page.locator('[data-learning-choice="central-course-2"]').click()
         self.assertEqual(page.evaluate("window.__avasinScrolledTarget"), "course2Sequence")
