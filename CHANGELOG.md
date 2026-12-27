@@ -421,3 +421,10 @@ Commit:
 - هیچ گۆڕانکارییەک لە production Supabase، migration، داتای قوتابی، هەژمار یان نهێنییەکان نەکرا.
 - سنووری پشکنین: build و smoke و پشکنینی داتای sitemap پشتڕاست کراون؛ پشکنینی بینراوی هەموو RTL/مۆبایل/accessibility و هەڵسەنگاندنی زانستیی هەموو وانەکان بەراورد بە کتێبە سەرچاوەکان تەواو نەکراون.
 
+## 2026-12-27 — پشکنینی سەرچاوەی ئاسایشی Supabase و چاکسازیی search_path
+- لە `supabase/schema.sql` هەموو ٦ فەنکشنی `SECURITY DEFINER` بۆ baseline بە `SET search_path = ''` ڕێکخران؛ لە `supabase/admin-dashboard.sql` هەموو ٤ RPC ـی admin بە هەمان شێوە پارێزران.
+- پشکنینی static دووبارە پشتڕاستی کردەوە: ٦/٦ و ٤/٤ فەنکشن search_path ـی بەتاڵیان هەیە؛ migration ـە مێژووییەکان دەست‌کاری نەکران.
+- پشکنینی نهێنییەکان: لە `supabase-config.js` تەنها publishable key هەیە؛ هیچ service_role key ـێک لەو فایلەدا نیە.
+- خاڵە پێویستەکان: DDL/RLS/ACL ـی `lesson_content` لە repo تەواو دیار نیە؛ `translate-page` rate limit ـی ناوخۆیی نیە؛ `translate-text` ئەگەر deploy و secret ـەکەی چالاک بێت، بەبێ authorization ـی ناوخۆیی مەترسیی خەرجی هەیە؛ `verify_jwt` لە repo pin نەکراوە.
+- هیچ production DB، migration، policy، grant، داتای قوتابی یان secret دەست‌کاری نەکرا. وردەکاری لە `docs/SECURITY-SOURCE-AUDIT-2026-12-27.md` تۆمار کراوە.
+
