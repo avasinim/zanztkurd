@@ -97,3 +97,12 @@ The earlier audit's editorial distinctions remain valid; its learner-draft SHA t
 The Sorani learner drafts may continue without blanket speaker approval, WAV listening, or print-image checks. Those checks remain specific to claims that require them. This is not a new audio/print verification. Final syllabus numbering, proofreading, RTL/mobile/print/accessibility QA, rights and owner release approval remain separate. Earlier `HOLD` wording in this audit refers to publication/release, not a prohibition on finishing Sorani learner content.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## زیادکراوی نوێ — بڕیاری سۆرانی و سنووری گەیتەکان (2026-12-26)
+
+- دەقی فێرخواز لە وانەکانی ١٣ و ١٤ بە سۆرانی تەواو دەکرێت؛ پەسەندی قسەکەری هەرسین، وێنەی چاپکراو و گوێگرتنی WAV مەرجی گشتیی نووسین یان تەواوکردنی دەقی سۆرانی نین.
+- تۆماری کۆنی `HOLD` و داواکاریی proofreadingی سۆرانی لە بەشی پێشوو مێژووییە و بە بڕیاری نوێی پڕۆژە جێگرەوەی بۆ دانراوە. خاڵە تایبەتەکانی بەڵگە دەتوانن وەک نادڵنیاییی دیاریکراو بمێنن، نەک وەک گەیتی گشتی.
+- وانەی ١٣: `-in-/-ān-`ی گۆڕینی تێپەڕیی لە هۆکارکردنی واتایی جیا بمێنێتەوە؛ `-an-` تاکە بەڵگەی سنووردارە؛ بنەڕەتە ئەستێرەدارەکان بازسازی‌کراون.
+- وانەی ١٤: دوو جۆری کردارە ئاڵۆزەکان (CVC + کردارە سووک، و کردار + توخمە کردارەیی) جیا بمێنن؛ نموونەی Fattah لە نموونەی کۆرپەسی هارسین جیا بکرێتەوە؛ بەڵگەی تاکەی `=ow` گشت نەکرێت.
+- ئەم addendum ـە دۆخی پشکنینی ناوەڕۆک ڕوون دەکاتەوە؛ خۆی بڵاوکردنەوە یان چالاککردنی `main` نییە.
