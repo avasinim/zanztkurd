@@ -104,6 +104,19 @@ class NorthCircleBrowserTests(unittest.TestCase):
         self.assertFalse(page.locator(".learning-lessons").is_hidden())
         self.assertTrue(page.locator("#learningKurmanjiCourses").is_hidden())
 
+    def test_learning_central_region_routes_both_kurdish_courses(self):
+        page = self.page
+        page.goto(f"{BASE_URL}/learning.html", wait_until="domcontentloaded")
+        page.locator('[data-learning-region="central"]').click()
+        page.evaluate("""() => {
+            const target = document.getElementById('course2Sequence');
+            target.scrollIntoView = () => { window.__avasinScrolledTarget = target.id; };
+        }""")
+        page.locator('[data-learning-choice="central-course-2"]').click()
+        self.assertEqual(page.evaluate("window.__avasinScrolledTarget"), "course2Sequence")
+        page.locator('[data-learning-choice="central-course"]').click()
+        self.assertEqual(page.evaluate("window.__avasinScrolledTarget"), "course1Sequence")
+
     def test_mobile_catalog_has_no_horizontal_overflow(self):
         page = self.page
         page.goto(f"{BASE_URL}/lessons/catalog.html", wait_until="domcontentloaded")
@@ -138,7 +151,7 @@ class NorthCircleBrowserTests(unittest.TestCase):
         page.locator('a[href="laki-course-1.html"]').click()
         self.assertTrue(page.url.endswith("/laki-course-1.html"))
         # The global Avasin text normalizer renders نووسین/وو and triple ی in standardized display form.
-        page.get_by_role("heading", name="ڕێنوسی سەرەتایی لەکی").wait_for(state="visible", timeout=5000)
+        page.get_by_role("heading", name="ڕێنووسی سەرەتایی لەکی").wait_for(state="visible", timeout=5000)
         self.assertIn("٩ وانەی فێرخواز بە سۆرانی ئامادە و بڵاو کراوەتەوە", page.locator("main").inner_text())
         page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
         page.locator('a[href="laki-course-2.html"]').click()
