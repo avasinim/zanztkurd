@@ -31,22 +31,22 @@ jobs:
           for n in $(seq -w 1 12); do orthography+=("kelhuri-orthography-lesson-${n}.html"); done
           grammar=()
           for n in $(seq -w 1 20); do grammar+=("courses/kelhuri-grammar/lesson-${n}.html"); done
-          for attempt in 1 2 3 4 5; do
+          for attempt in 1 2 3; do
             echo "Live probe attempt $attempt/5"
             ok=1
             for path in dashboard.html student-dashboard.html 'dashboard.html?smoke=1' lessons/catalog.html courses/kelhuri-grammar/index.html "${orthography[@]}" "${grammar[@]}" "style.css?v=20261227-kelhuri-font-loading" "courses/kelhuri-grammar/kelhuri-lesson.css?v=20261227-5" "script.js" "laki/reader.html"; do
               path_ok=1
               file="$(mktemp)"
-              status="$(curl -sS -L --max-time 20 -D "${file}.headers" -o "$file" -w '%{http_code}' "$base/$path")" || status=000
+              status="$(curl -sS -L --max-time 12 -D "${file}.headers" -o "$file" -w '%{http_code}' "$base/$path")" || status=000
               echo "$path HTTP $status"
               grep -iE '^(location|cache-control|age|etag|x-cache|via):' "${file}.headers" || true
               if [ "$status" != 200 ]; then echo "Unexpected HTTP status for $path: $status"; path_ok=0; ok=0; fi
               if [[ "$path" == kelhuri-orthography* ]]; then
-                grep -q "کەڵهوڕی" "$file" || path_ok=0; ok=0
-                grep -q "ئاڤاشین" "$file" || path_ok=0; ok=0
-                grep -q "style.css?v=20261227-kelhuri-font-loading" "$file" || path_ok=0; ok=0
+                grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
+                grep -q "ئاڤاشین" "$file" || { path_ok=0; ok=0; }
+                grep -q "style.css?v=20261227-kelhuri-font-loading" "$file" || { path_ok=0; ok=0; }
                 if [[ "$path" == kelhuri-orthography-lesson-*.html ]]; then
-                  grep -Fq 'گردەکۆ و داڕژتن: سابیر ژاکاو' "$file" || path_ok=0; ok=0
+                  grep -Fq 'گردەکۆ و داڕژتن: سابیر ژاکاو' "$file" || { path_ok=0; ok=0; }
                   if python3 - "$file" <<'PY'
           import sys
           text = open(sys.argv[1], encoding="utf-8").read()
@@ -66,50 +66,50 @@ jobs:
                   path_ok=0; ok=0
                 fi
               elif [[ "$path" == laki/reader.html* ]]; then
-                grep -q 'marked@15.0.7' "$file" || path_ok=0; ok=0
-                grep -q 'dompurify@3.2.4' "$file" || path_ok=0; ok=0
-                grep -q 'DOMPurify.sanitize' "$file" || path_ok=0; ok=0
-                grep -q 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$file" || path_ok=0; ok=0
+                grep -q 'marked@15.0.7' "$file" || { path_ok=0; ok=0; }
+                grep -q 'dompurify@3.2.4' "$file" || { path_ok=0; ok=0; }
+                grep -q 'DOMPurify.sanitize' "$file" || { path_ok=0; ok=0; }
+                grep -q 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$file" || { path_ok=0; ok=0; }
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
-                grep -q "کەڵهوڕی" "$file" || path_ok=0; ok=0
-                grep -q "<main>" "$file" || path_ok=0; ok=0
-                grep -q "lesson-name" "$file" || path_ok=0; ok=0
-                grep -Fq "kelhuri-lesson.css?v=20261227-5" "$file" || path_ok=0; ok=0
-                grep -Fq "style.css?v=20261227-kelhuri-font-loading" "$file" || path_ok=0; ok=0
+                grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
+                grep -q "<main>" "$file" || { path_ok=0; ok=0; }
+                grep -q "lesson-name" "$file" || { path_ok=0; ok=0; }
+                grep -Fq "kelhuri-lesson.css?v=20261227-5" "$file" || { path_ok=0; ok=0; }
+                grep -Fq "style.css?v=20261227-kelhuri-font-loading" "$file" || { path_ok=0; ok=0; }
               elif [[ "$path" == courses/kelhuri-grammar/kelhuri-lesson.css* ]]; then
-                grep -Fq -- "--av-muted:#626b63;" "$file" || path_ok=0; ok=0
+                grep -Fq -- "--av-muted:#626b63;" "$file" || { path_ok=0; ok=0; }
               elif [[ "$path" == style.css* ]]; then
-                head -n 1 "$file" | grep -q "^@import .*Noto+Sans+Arabic" || path_ok=0; ok=0
-                grep -q "lesson-content code,.lesson-sources code,.app-body code,.app-source code{font-family:inherit" "$file" || path_ok=0; ok=0
+                head -n 1 "$file" | grep -q "^@import .*Noto+Sans+Arabic" || { path_ok=0; ok=0; }
+                grep -q "lesson-content code,.lesson-sources code,.app-body code,.app-source code{font-family:inherit" "$file" || { path_ok=0; ok=0; }
               elif [ "$path" = script.js ]; then
-                grep -Fq '/نووسین/g,"نوسین"/' "$file" || path_ok=0; ok=0
-                grep -Fq '/نووسراو/g,"نوسراو"/' "$file" || path_ok=0; ok=0
-                grep -Fq '/نووسەر/g,"نوسەر"/' "$file" || path_ok=0; ok=0
-                grep -Fq '/نووسراوە/g,"نوسراوە"/' "$file" || path_ok=0; ok=0
-                grep -Fq '/نووسینەوە/g,"نوسینەوە"/' "$file" || path_ok=0; ok=0
-                grep -Fq '/سنوور/g,"سنور"/' "$file" || path_ok=0; ok=0
-                grep -Fq '/سونووری/g,"سنوری"/' "$file" || path_ok=0; ok=0
-                grep -Fq '/مێژوو/g,"مێژو"/' "$file" || path_ok=0; ok=0
+                grep -Fq '/نووسین/g,"نوسین"/' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '/نووسراو/g,"نوسراو"/' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '/نووسەر/g,"نوسەر"/' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '/نووسراوە/g,"نوسراوە"/' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '/نووسینەوە/g,"نوسینەوە"/' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '/سنوور/g,"سنور"/' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '/سونووری/g,"سنوری"/' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '/مێژوو/g,"مێژو"/' "$file" || { path_ok=0; ok=0; }
               elif [ "$path" = lessons/catalog.html ]; then
-                grep -q 'language==="kalhuri"' "$file" || path_ok=0; ok=0
-                grep -q '../courses/kelhuri-grammar/index.html' "$file" || path_ok=0; ok=0
+                grep -q 'language==="kalhuri"' "$file" || { path_ok=0; ok=0; }
+                grep -q '../courses/kelhuri-grammar/index.html' "$file" || { path_ok=0; ok=0; }
               elif [ "$path" = courses/kelhuri-grammar/index.html ]; then
-                grep -q 'lesson-20.html' "$file" || path_ok=0; ok=0
-                grep -q 'style.css' "$file" || path_ok=0; ok=0
+                grep -q 'lesson-20.html' "$file" || { path_ok=0; ok=0; }
+                grep -q 'style.css' "$file" || { path_ok=0; ok=0; }
               elif [ "$path" = student-dashboard.html ]; then
-                grep -q 'noindex' "$file" || path_ok=0; ok=0
+                grep -q 'noindex' "$file" || { path_ok=0; ok=0; }
                 if grep -q 'پاشکۆ و تۆماری سەرچاوەکان\|kelhuri-orthography-appendices.html' "$file"; then
                   echo "Unexpected Kelhuri appendix panel/link remains on student dashboard"
                   path_ok=0; ok=0
                 fi
               else
-                grep -q 'student-dashboard.html' "$file" || path_ok=0; ok=0
-                grep -q 'location.replace' "$file" || path_ok=0; ok=0
+                grep -q 'student-dashboard.html' "$file" || { path_ok=0; ok=0; }
+                grep -q 'location.replace' "$file" || { path_ok=0; ok=0; }
               fi
               if [ "$path_ok" = 0 ]; then echo "CONTENT ASSERTION FAILED: $path"; fi
               rm -f "$file" "${file}.headers"
             done
             if [ "$ok" = 1 ]; then echo "All live probes passed"; exit 0; fi
-            if [ "$attempt" -lt 5 ]; then sleep 30; fi
+            if [ "$attempt" -lt 3 ]; then sleep 15; fi
           done
           exit 1
