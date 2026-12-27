@@ -14,7 +14,7 @@ returns table(
 language plpgsql
 stable
 security definer
-set search_path=public,auth
+set search_path=''
 as $$
 begin
   if not public.is_site_owner() then
@@ -48,7 +48,7 @@ returns table(
 language plpgsql
 stable
 security definer
-set search_path=public,auth
+set search_path=''
 as $$
 begin
   if not public.is_site_owner() then
@@ -85,7 +85,7 @@ returns table(
 language plpgsql
 stable
 security definer
-set search_path=public,auth
+set search_path=''
 as $$
 begin
   if not public.is_site_owner() then
@@ -120,7 +120,7 @@ create or replace function public.admin_set_enrollment_status(
 returns boolean
 language plpgsql
 security definer
-set search_path=public,auth
+set search_path=''
 as $$
 begin
   if not public.is_site_owner() then

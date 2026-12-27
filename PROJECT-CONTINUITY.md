@@ -320,3 +320,12 @@
 - ئەم پاشکۆیە تەنها دۆخی پشتڕاستکراوی ئێستا تۆمار دەکات و نابێت بە پەسەندکردنی زانکۆیی، audit ـی تەواوی زانستی یان تاقیکردنەوەی تەواوی هەموو ئامێرەکان لێکبدرێتەوە.
 
 بۆ تۆماری وردی هەموو گۆڕانکارییەکان: `CHANGELOG.md`. بۆ دۆخی ئەرشیفی لەکی: `laki/archive/Laki_Both_Courses_Integrated_Publication_Readiness_2026-12-27.md`.
+
+# پاشکۆی پشکنینی ئاسایش — 2026-12-27
+
+- پشکنینی static ـی Supabase/Edge Functions ئەنجام درا؛ `supabase/schema.sql` (٦/٦) و `supabase/admin-dashboard.sql` (٤/٤) فەنکشنی `SECURITY DEFINER` ئێستا `SET search_path = ''` بەکاردەهێنن.
+- `supabase-config.js` تەنها publishable key ـی گشتییە؛ هیچ service_role key لەو فایلەدا نیە.
+- DDL/RLS/ACL ـی `lesson_content` لە repo تەواو دیار نیە و هێشتا پێویستی بە پشکنینی metadata-only لە production هەیە.
+- Edge Function ـی `translate-page` rate limit ـی ناوخۆیی نیە؛ `translate-text` ئەگەر deploy و Google secret ـەکەی چالاک بێت، بەبێ authorization ـی ناوخۆیی دەتوانێت مەترسیی خەرجی دروست بکات. `supabase/config.toml` لە repo نیە، بۆیە دۆخی deployment ـی `verify_jwt` لە source بە تەواوی پشتڕاست ناکرێتەوە.
+- helper ـی `has_completed_lesson_prefix` pure/immutable ـە و داتای DB ناخوێنێتەوە، بەڵام grant ـی default ـی PUBLIC لە migration ـەکەدا revoke نەکراوە؛ تەنها لە پشکنینی least-privilege ـی داهاتوودا بپشکنرێت.
+- هیچ production DB، migration، policy، grant، داتای قوتابی، secret یان setting دەست‌کاری نەکرا. وردەکاری لە `docs/SECURITY-SOURCE-AUDIT-2026-12-27.md` ـدایە.
