@@ -261,12 +261,17 @@ else{
     $(cfg.bar).style.width=pct+'%';const progressTrack=$(cfg.bar).closest('[role="progressbar"]');if(progressTrack)progressTrack.setAttribute('aria-valuenow',String(pct));$(cfg.text).textContent=pct+'% ـی ڕێڕەو تەواو کراوە · '+count+' لە '+cfg.total+' وانە';
     return true;
   }
-  await loadCourse(COURSES.c1,null,isOwner);
-  await loadCourse(COURSES.c2,null,isOwner);
-  await loadCourse(COURSES.kurmanji1,null,isOwner);
-  await loadCourse(COURSES.kurmanji2,null,isOwner);
-  await loadCourse(COURSES.dengnasi27,null,isOwner);
-  await loadCourse(COURSES.kelhuriGrammar20,null,isOwner);
+  // A failure in one course must not prevent later cards from loading.
+  await Promise.all(Object.values(COURSES).map(async cfg=>{
+    try{await loadCourse(cfg,null,isOwner);}
+    catch(error){
+      console.error('course load failed',{course:cfg.id,error});
+      const status=$(cfg.status), text=$(cfg.text), enroll=$(cfg.enroll);
+      if(status) status.textContent='دۆخی کۆرس نەخوێندرایەوە؛ پەڕەکە نوێ بکەرەوە.';
+      if(text) text.textContent='پێشکەوتنی کۆرس نەخوێندرایەوە.';
+      if(enroll) enroll.hidden=true;
+    }
+  }));
   const requestedCourse=new URLSearchParams(location.search).get('course');
   const requestedCard=requestedCourse==='kurmanji-course-1'?'kurmanji1Enroll':requestedCourse==='kurmanji-course-2'?'kurmanji2Enroll':requestedCourse==='kurmanji-dengnasi-27'?'dengnasiEnroll':requestedCourse==='kelhuri-grammar-20'?'kelhuriGrammarEnroll':null;
   if(requestedCard){
