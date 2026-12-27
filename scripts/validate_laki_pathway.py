@@ -117,6 +117,7 @@ def main() -> int:
         "Course1_Lesson03_Harsin_Consonant_System_Learner_Draft_2026-12-21.json": "Course1_Lesson03_Harsin_Consonant_System_Learner_Draft_2026-12-21.md",
         "Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.json": "Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md",
         "Course1_Lesson05_Harsin_Short_I_Deletion_Learner_Draft_2026-12-21.json": "Course1_Lesson05_Harsin_Short_I_Deletion_Learner_Draft_2026-12-21.md",
+        "Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.json": "Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md",
         "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.json": "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md",
         "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.json": "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md",
         "Course2_Lesson02_Harsini_Nouns_Noun_Phrase_Ezafe_Learner_Draft_2026-12-21.json": "Course2_Lesson02_Harsini_Nouns_Noun_Phrase_Ezafe_Learner_Draft_2026-12-21.md",
