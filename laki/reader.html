@@ -81,8 +81,7 @@ async function load(){
   if(!page.ok)throw new Error("course page");
   const html=await page.text();
   const doc=new DOMParser().parseFromString(html,"text/html");
-  const prefix="https://github.com/avasinim/zanztkurd/blob/main/laki/learner-drafts/";
-  const files=[...doc.querySelectorAll('a[href]')].map(a=>{try{const u=new URL(a.href);return u.href.startsWith(prefix)?decodeURIComponent(u.pathname.split("/").pop()):null;}catch(_){return null;}}).filter(Boolean);
+  const files=[...doc.querySelectorAll('a[href]')].map(a=>{try{const u=new URL(a.href);return u.pathname.endsWith("/laki/reader.html")&&u.searchParams.get("course")===course?u.searchParams.get("file"):null;}catch(_){return null;}}).filter(Boolean);
   const index=files.indexOf(file);
   if(index<0)throw new Error("file not listed for course");
   const prev=files[index-1],next=files[index+1];
