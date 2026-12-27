@@ -175,3 +175,16 @@ The Theme 22 Sorani methodology candidate now includes a bounded case study from
 The candidate, coverage map and progress supplement now distinguish this direct Harsin example from comparative typological pointers. Further matched examples from main, interrogative, negative and other subordinate clauses are still required before broad claims can be made.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Addendum — owner-approved Sorani learner-language decision and draft status (2026-12-26)
+
+The project owner has explicitly confirmed that both Laki courses are to be completed in Sorani. Laki-language learner prose, Harsin speaker approval, and blanket audio/print sign-off are not general prerequisites for completing the Sorani learner drafts. Any earlier HOLD wording that made those blanket requirements is historical and is superseded by this decision.
+
+- The 40 `Course2_LessonNN` filenames are current draft identifiers, not 40 formally approved syllabus lessons.
+- The 24-theme outline remains proposed; historical continuity index 35–77 is a separate archival record. The conflicting historical records for 35–40 must not be conflated with current draft IDs 35–40.
+- Current learner drafts preserve Harsin-specific scope, source form, segmentation, gloss, meaning, analysis, locators, and uncertainty. Specific WAV/print checks remain only for claims that need that exact evidence.
+- Sorani content completion can continue independently of audio retrieval or speaker review. Editorial review, syllabus approval/numbering, and technical QA remain separate workstreams.
+
+**Disposition:** Sorani learner content is the working language for both courses. This addendum does not approve the 24-theme outline, renumber drafts, or authorize live catalog/manifest changes.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
