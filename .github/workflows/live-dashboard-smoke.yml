@@ -82,6 +82,13 @@ jobs:
                 then :; else path_ok=0; ok=0; fi
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
+                if [[ "$path" == courses/kelhuri-grammar/lesson-01.html ]]; then
+                  grep -Fq "نوسین و پیت" "$file" || { path_ok=0; ok=0; }
+                  if grep -Fq "نووسین و پیت" "$file"; then
+                    echo "Avasin spelling regression in lesson 01"
+                    path_ok=0; ok=0
+                  fi
+                fi
                 grep -q "<main>" "$file" || { path_ok=0; ok=0; }
                 grep -q "lesson-name" "$file" || { path_ok=0; ok=0; }
                 grep -Fq "kelhuri-lesson.css?v=20261227-5" "$file" || { path_ok=0; ok=0; }
@@ -106,6 +113,11 @@ jobs:
               elif [ "$path" = courses/kelhuri-grammar/index.html ]; then
                 grep -q 'lesson-20.html' "$file" || { path_ok=0; ok=0; }
                 grep -q 'style.css' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'نوسینی سەرچاوە' "$file" || { path_ok=0; ok=0; }
+                if grep -Fq 'نووسینی سەرچاوە' "$file"; then
+                  echo "Avasin spelling regression in Kelhuri grammar index"
+                  path_ok=0; ok=0
+                fi
               elif [ "$path" = learning.html ]; then
                 grep -Fq "پێنج کۆرسی ڕێک‌خراوەوە" "$file" || { path_ok=0; ok=0; }
                 grep -Fq "courses/kelhuri-grammar/index.html" "$file" || { path_ok=0; ok=0; }
