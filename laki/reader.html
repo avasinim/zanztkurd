@@ -68,7 +68,7 @@ const params=new URLSearchParams(location.search);
 const course=params.get("course");
 const file=params.get("file")||"";
 const reader=document.getElementById("reader");
-const allowed=course==="1"?/^Course1_[A-Za-z0-9_-]+\.md$/:course==="2"?/^Course2_(?:Lesson[0-9]{2}_[A-Za-z0-9_-]+|Proposed_[A-Za-z0-9_-]+|Supplementary_[A-Za-z0-9_-]+)\.md$/:null;
+const allowed=course==="1"?/^Course1_(?!Letter_Grapheme_Sound_and_Phoneme_)[A-Za-z0-9_-]+\.md$/:course==="2"?/^Course2_(?:Lesson[0-9]{2}_[A-Za-z0-9_-]+|Proposed_[A-Za-z0-9_-]+|Supplementary_[A-Za-z0-9_-]+)\.md$/:null;
 if(!allowed||!allowed.test(file)){reader.className="lr-error";reader.textContent="لینکی وانەکە نادروستە. تکایە لە پەڕەی کۆرسەوە وانەکە هەڵ‌بژێرە.";return;}
 const coursePage="../laki-course-"+course+".html";
 document.getElementById("courseBack").href=coursePage;
