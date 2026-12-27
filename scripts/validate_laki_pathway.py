@@ -78,7 +78,7 @@ def main() -> int:
         fail(errors, "laki.html is missing its canonical URL")
     if "دەقی فێرخواز بە سۆرانی بڵاوکراونەتەوە" not in landing:
         fail(errors, "The Laki landing page must disclose that Sorani learner drafts are published")
-    for title in ("ڕێنووسی سەرەتایی لەکی", "ڕێزمان و مۆرفۆلۆژیی لەکی"):
+    for title in ("ڕێنووسی سەرەتایی لەکی", "ڕێزمان و مۆرفۆلۆجی لەکی"):
         if title not in landing:
             fail(errors, f"Canonical Laki course title is missing: {title}")
     for href in ("laki-course-1.html", "laki-course-2.html"):
@@ -86,7 +86,7 @@ def main() -> int:
             fail(errors, f"The Laki landing page is missing its public course preview link: {href}")
     for path, html, canonical, title in (
         (course1_path, course1, "https://avasinim.github.io/zanztkurd/laki-course-1.html", "ڕێنووسی سەرەتایی لەکی"),
-        (course2_path, course2, "https://avasinim.github.io/zanztkurd/laki-course-2.html", "ڕێزمان و مۆرفۆلۆژیی لەکی"),
+        (course2_path, course2, "https://avasinim.github.io/zanztkurd/laki-course-2.html", "ڕێزمان و مۆرفۆلۆجی لەکی"),
     ):
         if canonical not in html:
             fail(errors, f"{path.name} is missing its canonical URL")
