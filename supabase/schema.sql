@@ -66,7 +66,7 @@ create or replace function public.enroll_in_course(p_course_id text)
 returns public.enrollments
 language plpgsql
 security definer
-set search_path=public,pg_temp
+set search_path=''
 as $$
 declare result_row public.enrollments;
 begin
@@ -97,7 +97,7 @@ returns boolean
 language sql
 stable
 security definer
-set search_path=public
+set search_path=''
 as $
   select exists(
     select 1 from public.enrollments e
@@ -112,7 +112,7 @@ grant execute on function public.student_has_enrollment(text) to authenticated;
 create or replace function public.handle_new_user() returns trigger
 language plpgsql
 security definer
-set search_path=public
+set search_path=''
 as $$
 declare
   generated_student_number text;
@@ -134,7 +134,7 @@ for each row execute procedure public.handle_new_user();
 create or replace function public.protect_student_number() returns trigger
 language plpgsql
 security definer
-set search_path=public,pg_temp
+set search_path=''
 as $$
 begin
   new.student_number := old.student_number;
@@ -159,7 +159,7 @@ create or replace function public.complete_lesson(p_course_id text,p_lesson_key 
 returns jsonb
 language plpgsql
 security definer
-set search_path=public,auth
+set search_path=''
 as $$
 declare
   uid uuid := auth.uid();
@@ -266,7 +266,7 @@ returns boolean
 language sql
 stable
 security definer
-set search_path=public,auth
+set search_path=''
 as $$
   select exists(
     select 1 from public.site_owners o
