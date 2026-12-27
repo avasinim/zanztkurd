@@ -99,7 +99,7 @@ B) ناوی شتی ژمێردراو
 
 ### سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg: University of Bamberg Press. §3.8، لاپەڕە چاپکراوەکانی 124–125. DOI: 10.20378/irb-51703.
-- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: études linguistiques et dialectologiques*. فۆرمەکانی پۆلێنکەر بە ناوبژیوانی بێلەلی (2021: 321–324) گێڕدراونەتەوە؛ پێویستیان بە پشکنینی سەرچاوەی سەرەکی هەیە.
+- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە. فۆرمەکانی پۆلێنکەر بە ناوبژیوانی بێلەلی (2021: 321–324) گێڕدراونەتەوە؛ پێویستیان بە پشکنینی سەرچاوەی سەرەکی هەیە.
 
 **دۆخی بەڵگە:** لاپەڕە چاپکراوەکانی 124–125 و گوێگرتن/پشکنینی نموونەکانی کۆرپەس بۆ وردەکاریی فۆرم و پێوانەکان وەک پشکنینی بەڵگەیی تایبەت دەمێننەوە. فۆرمەکانی Fattah وەک بەڵگەی ناڕاستەوخۆ پارێزراون. دەقی فێرخواز بە سۆرانی ئامادەیە؛ پەسەندی قسەکەر و دەنگ مەرجی گشتیی تەواوکردنی وانە نین.
 
