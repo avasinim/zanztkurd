@@ -1,5 +1,5 @@
 /* Avasin Academy — shared lesson design tokens and components */
-.kelhuri-course{--av-ink:#26342d;--av-charcoal:#202824;--av-forest:#29473d;--av-forest-soft:#315344;--av-copper:#b38a58;--av-copper-light:#d3ab75;--av-paper:#f4f2ec;--av-card:#fffefa;--av-muted:#778078;--av-line:#e2ded4;background:var(--av-paper);color:var(--av-ink);font-family:"Noto Sans Arabic","Noto Kufi Arabic","Noto Naskh Arabic",sans-serif;line-height:2}
+.kelhuri-course{--av-ink:#26342d;--av-charcoal:#202824;--av-forest:#29473d;--av-forest-soft:#315344;--av-copper:#b38a58;--av-copper-light:#d3ab75;--av-paper:#f4f2ec;--av-card:#fffefa;--av-muted:#626b63;--av-line:#e2ded4;background:var(--av-paper);color:var(--av-ink);font-family:"Noto Sans Arabic","Noto Kufi Arabic","Noto Naskh Arabic",sans-serif;line-height:2}
 .kelhuri-course .site-unified-header{position:sticky!important;top:0;z-index:50;background:rgba(32,40,36,.97)!important;color:#f4f2ec;border-bottom:1px solid rgba(211,171,117,.24);backdrop-filter:blur(16px);box-shadow:0 8px 26px rgba(20,30,24,.12)}
 .kelhuri-course .v2-shell{width:min(1180px,calc(100% - 44px));max-width:1180px;margin:auto}
 .kelhuri-course .v2-nav{height:78px;display:flex;align-items:center;gap:24px}
