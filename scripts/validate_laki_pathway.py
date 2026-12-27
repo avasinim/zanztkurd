@@ -114,6 +114,7 @@ def main() -> int:
     assessment_dir = ROOT / "laki" / "assessments"
     expected_assessments = {
         "Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.json": "Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.md",
+        "Course1_Lesson03_Harsin_Consonant_System_Learner_Draft_2026-12-21.json": "Course1_Lesson03_Harsin_Consonant_System_Learner_Draft_2026-12-21.md",
         "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.json": "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md",
         "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.json": "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md",
         "Course2_Lesson02_Harsini_Nouns_Noun_Phrase_Ezafe_Learner_Draft_2026-12-21.json": "Course2_Lesson02_Harsini_Nouns_Noun_Phrase_Ezafe_Learner_Draft_2026-12-21.md",
