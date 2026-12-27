@@ -135,6 +135,7 @@ def main() -> int:
         "Course2_Lesson19_Harsini_Preterite_and_Imperfect_Learner_Draft_2026-12-21.json": "Course2_Lesson19_Harsini_Preterite_and_Imperfect_Learner_Draft_2026-12-21.md",
         "Course2_Lesson20_Harsini_Perfect_and_Pluperfect_Learner_Draft_2026-12-21.json": "Course2_Lesson20_Harsini_Perfect_and_Pluperfect_Learner_Draft_2026-12-21.md",
         "Course2_Lesson21_Harsini_Existential_Forms_Learner_Draft_2026-12-21.json": "Course2_Lesson21_Harsini_Existential_Forms_Learner_Draft_2026-12-21.md",
+        "Course2_Lesson22_Harsini_Possessive_Verb_Dastin_Dir_Learner_Draft_2026-12-21.json": "Course2_Lesson22_Harsini_Possessive_Verb_Dastin_Dir_Learner_Draft_2026-12-21.md",
     }
     for assessment_name, expected_lesson in expected_assessments.items():
         assessment_path = assessment_dir / assessment_name
