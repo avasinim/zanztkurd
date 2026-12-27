@@ -1,0 +1,27 @@
+name: Validate Supabase bootstrap schema
+
+on:
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "supabase/schema.sql"
+      - "scripts/validate_supabase_schema.py"
+      - ".github/workflows/validate-supabase-schema.yml"
+  push:
+    branches: ["main"]
+    paths:
+      - "supabase/schema.sql"
+      - "scripts/validate_supabase_schema.py"
+      - ".github/workflows/validate-supabase-schema.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Validate SQL baseline guardrails
+        run: python3 scripts/validate_supabase_schema.py

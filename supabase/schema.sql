@@ -31,7 +31,7 @@ create table if not exists public.lesson_progress (
 
 insert into public.courses(id,title,description,total_lessons) values
 ('orthography-kurdik','کۆرسی زانستی و ئەکادێمیکی ڕێنوسی زوانی کوردیک','دەورەی ١؛ ئەلفبێ، پیت، نوسین و سیستەمی ڕێنوسی زوانی کوردیک.',26),
-('phonetics-phonology-kurdik','کۆرسی ئەکادێمیک و زانستی فۆنێتیک و فۆنۆلۆجی زوانی کوردیک','دەورەی ٢؛ فۆنێتیک، فۆنۆلۆجی، ئەکوستیک، درک و توێژینەوە.',25),
+('phonetics-phonology-kurdik','کۆرسی ئەکادێمیک و زانستی فۆنێتیک و فۆنۆلۆجی زوانی کوردیک','دەورەی ٢؛ فۆنێتیک، فۆنۆلۆجی، ئەکوستیک، درک و توێژینەوە.',32),
 ('kelhuri-grammar-20','ڕێزمان و مۆرفۆلۆژیی کەڵهوڕی','کۆرسی ڕێزمان و مۆرفۆلۆژیی کەڵهوڕی؛ ٢٠ وانە.',20)
 on conflict(id) do update set title=excluded.title,description=excluded.description,total_lessons=excluded.total_lessons;
 
@@ -98,14 +98,14 @@ language sql
 stable
 security definer
 set search_path=''
-as $
+as $$
   select exists(
     select 1 from public.enrollments e
     where e.user_id=auth.uid()
       and e.course_id=p_course_id
       and e.status in ('active','completed')
   );
-$;
+$$;
 revoke all on function public.student_has_enrollment(text) from public;
 grant execute on function public.student_has_enrollment(text) to authenticated;
 
@@ -181,7 +181,9 @@ begin
       'course-2-06.html','course-2-07.html','course-2-08.html','course-2-09.html','course-2-10.html',
       'course-2-11.html','course-2-12.html','course-2-13.html','course-2-14.html','course-2-15.html',
       'course-2-16.html','course-2-17.html','course-2-18.html','course-2-19.html','course-2-20.html',
-      'course-2-21.html','course-2-22.html','course-2-23.html','course-2-24.html','course-2-25.html'
+      'course-2-21.html','course-2-22.html','course-2-23.html','course-2-24.html','course-2-25.html',
+      'course-2-26.html','course-2-27.html','course-2-28.html','course-2-29.html','course-2-30.html',
+      'course-2-31.html','course-2-32.html'
     ];
   elsif p_course_id='kelhuri-grammar-20' then
     select array_agg('lesson-' || lpad(n::text,2,'0') || '.html' order by n)

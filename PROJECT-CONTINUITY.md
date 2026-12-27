@@ -329,3 +329,9 @@
 - Edge Function ـی `translate-page` rate limit ـی ناوخۆیی نیە؛ `translate-text` ئەگەر deploy و Google secret ـەکەی چالاک بێت، بەبێ authorization ـی ناوخۆیی دەتوانێت مەترسیی خەرجی دروست بکات. `supabase/config.toml` لە repo نیە، بۆیە دۆخی deployment ـی `verify_jwt` لە source بە تەواوی پشتڕاست ناکرێتەوە.
 - helper ـی `has_completed_lesson_prefix` pure/immutable ـە و داتای DB ناخوێنێتەوە، بەڵام grant ـی default ـی PUBLIC لە migration ـەکەدا revoke نەکراوە؛ تەنها لە پشکنینی least-privilege ـی داهاتوودا بپشکنرێت.
 - هیچ production DB، migration، policy، grant، داتای قوتابی، secret یان setting دەست‌کاری نەکرا. وردەکاری لە `docs/SECURITY-SOURCE-AUDIT-2026-12-27.md` ـدایە.
+
+## پاشکۆی نوێ — چاکسازیی baseline ـی Supabase (2026-12-27)
+- supabase/schema.sql: delimiter ـی فەنکشنی student_has_enrollment چاک کرا؛ seed و completion sequence ـی کۆرسی فۆنێتیک لە 25 بۆ 32 وانە یەکسان کران.
+- 6/6 فەنکشنی SECURITY DEFINER ـی baseline search_path ـی بەتاڵیان هەیە.
+- validator و workflow ـی تایبەت زیاد کران: scripts/validate_supabase_schema.py و .github/workflows/validate-supabase-schema.yml.
+- ئەمە چاکسازیی فایلە بنەڕەتییەکانە؛ هیچ migration، production Supabase، هەژمار یان داتای قوتابی دەست‌کاری نەکرا.

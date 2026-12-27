@@ -428,3 +428,9 @@ Commit:
 - خاڵە پێویستەکان: DDL/RLS/ACL ـی `lesson_content` لە repo تەواو دیار نیە؛ `translate-page` rate limit ـی ناوخۆیی نیە؛ `translate-text` ئەگەر deploy و secret ـەکەی چالاک بێت، بەبێ authorization ـی ناوخۆیی مەترسیی خەرجی هەیە؛ `verify_jwt` لە repo pin نەکراوە.
 - هیچ production DB، migration، policy، grant، داتای قوتابی یان secret دەست‌کاری نەکرا. وردەکاری لە `docs/SECURITY-SOURCE-AUDIT-2026-12-27.md` تۆمار کراوە.
 
+
+## 2026-12-27 — چاکسازیی Supabase bootstrap schema
+- فەنکشنی student_has_enrollment لە supabase/schema.sql لە dollar-quote ـی نادروست بۆ $$ ... $$; ڕاستکرایەوە.
+- ژمارەی seed و lesson order ـی phonetics-phonology-kurdik لە 25 بۆ 32 یەکسان کران؛ وانەکانی 26–32 زیاد کران بۆ complete_lesson.
+- validator و GitHub Actions workflow زیاد کران بۆ پشکنینی syntax delimiter، search_path و ژمارەی 32 وانە.
+- هیچ migration یان production DB جێبەجێ/دەست‌کاری نەکرا.

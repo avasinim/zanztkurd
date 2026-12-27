@@ -1,0 +1,65 @@
+#!/usr/bin/env python3
+"""Static guardrails for the tracked Supabase bootstrap schema."""
+from pathlib import Path
+import re
+import sys
+
+SCHEMA = Path("supabase/schema.sql").read_text(encoding="utf-8")
+errors = []
+
+functions = list(re.finditer(
+    r"create\s+or\s+replace\s+function\b([\s\S]*?)\bas\s+(\$\$|\$[A-Za-z_][A-Za-z0-9_]*\$)",
+    SCHEMA,
+    re.IGNORECASE,
+))
+if not functions:
+    errors.append("No function definitions with valid dollar-quote delimiters were found.")
+
+helper = re.search(
+    r"create\s+or\s+replace\s+function\s+public\.student_has_enrollment\b([\s\S]*?)"
+    r"revoke\s+all\s+on\s+function\s+public\.student_has_enrollment",
+    SCHEMA,
+    re.IGNORECASE,
+)
+if not helper or not re.search(r"\bas\s+\$\$[\s\S]*?\$\$;", helper.group(0), re.IGNORECASE):
+    errors.append("student_has_enrollment must use a valid $$ ... $$; function body.")
+
+definers = []
+for match in functions:
+    header = match.group(1)
+    if re.search(r"security\s+definer", header, re.IGNORECASE):
+        definers.append(header)
+        if not re.search(r"set\s+search_path\s*(?:to\s*)?=\s*''", header, re.IGNORECASE):
+            errors.append("A SECURITY DEFINER function does not pin search_path to empty.")
+if len(definers) != 6:
+    errors.append(f"Expected 6 SECURITY DEFINER functions in schema.sql; found {len(definers)}.")
+
+course_row = re.search(
+    r"\('phonetics-phonology-kurdik'[^\n]*?,\s*(\d+)\)",
+    SCHEMA,
+    re.IGNORECASE,
+)
+if not course_row or int(course_row.group(1)) != 32:
+    errors.append("phonetics-phonology-kurdik total_lessons must be 32 in the bootstrap seed.")
+
+complete_fn = re.search(
+    r"create\s+or\s+replace\s+function\s+public\.complete_lesson\b([\s\S]*?)"
+    r"revoke\s+all\s+on\s+function\s+public\.complete_lesson",
+    SCHEMA,
+    re.IGNORECASE,
+)
+keys = re.findall(r"'course-2-(\d{2})\.html'", complete_fn.group(1) if complete_fn else "", re.IGNORECASE)
+if keys != [f"{n:02d}" for n in range(1, 33)]:
+    errors.append("complete_lesson must contain the ordered course-2-01.html through course-2-32.html sequence.")
+
+if errors:
+    print("Supabase bootstrap schema validation failed:")
+    for error in errors:
+        print(f"- {error}")
+    sys.exit(1)
+
+print("Supabase bootstrap schema validation passed:")
+print(f"- {len(functions)} function definitions use valid dollar-quote delimiters.")
+print(f"- {len(definers)} SECURITY DEFINER functions pin an empty search_path.")
+print("- student_has_enrollment uses valid $$ ... $$; quoting.")
+print("- phonetics-phonology-kurdik seed and completion sequence both contain 32 lessons.")
