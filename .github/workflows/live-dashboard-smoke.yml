@@ -124,6 +124,12 @@ jobs:
                 grep -Fq "پێنج کۆرسی ڕێک‌خراوەوە" "$file" || { path_ok=0; ok=0; }
                 grep -Fq "courses/kelhuri-grammar/index.html" "$file" || { path_ok=0; ok=0; }
                 grep -Fq "kelhuri-orthography.html" "$file" || { path_ok=0; ok=0; }
+                grep -Fq "ڕێک‌خستنی" "$file" || { path_ok=0; ok=0; }
+                grep -Fq "شی‌کردنەوە" "$file" || { path_ok=0; ok=0; }
+                if grep -Fq "ڕێکخستن" "$file" || grep -Fq "شیکردنەوە" "$file"; then
+                  echo "Avasin ZWNJ spelling regression in learning.html"
+                  path_ok=0; ok=0
+                fi
               elif [ "$path" = student-dashboard.html ]; then
                 grep -q 'noindex' "$file" || { path_ok=0; ok=0; }
                 if grep -q 'پاشکۆ و تۆماری سەرچاوەکان\|kelhuri-orthography-appendices.html' "$file"; then
