@@ -167,7 +167,7 @@
 - validator و live smoke workflow بۆ پەڕگەی شەشەم و routeی JSONی نوێ نوێکرانەوە.
 - PR checksی validate-laki-pathway و validate lesson navigation سەرکەوتوون.
 - Pages deployment بۆ mainی دوای PR #289 لە run `52110767989` سەرکەوتووە و assessmentی وانەی ٥ی لەخۆگرتووە.
-- Live dashboard smoke run `52110769451` لە کاتی ئەم تۆمارەدا هێشتا لە پشکنینی گشتیی routeەکاندا بوو؛ سەرکەوتنی live smoke بۆ وانەی ٥ تا تەواوبوونی run ـەکە پشتڕاستکراو ناژمێردرێت.
+- Live dashboard smoke run `52110769451` بە سەرکەوتوویی تەواو بوو؛ routeی JSONی وانەی ٥ و هەموو routeەکانی تاقیکردنەوەی پێشوو HTTP 200یان وەرگرت و پشکنینی JSONیان تێپەڕاند؛ کۆتایی log ـەکە `All live probes passed` بوو.
 
 **سنوور:** کۆی تاقیکردنەوە کارلێککەرەکان شەش وانەیە: Course1 Lesson02 و Course2 Lessons01–05. نمرەکان لە وێبگەڕدا هەژمار دەکرێن و هەڵناگیرێن. هیچ دەقی فێرخواز، فۆرمی زمانەوانی، ژمارەدانانی فەرمی، سیلابس یان live lesson index نەگۆڕدراوە.
 
