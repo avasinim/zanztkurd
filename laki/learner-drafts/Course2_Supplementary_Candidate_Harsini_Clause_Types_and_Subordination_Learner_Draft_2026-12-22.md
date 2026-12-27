@@ -150,7 +150,7 @@
 
 ### سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.14 «Notes on Syntax»، لاپەڕەکانی چاپکراوی 195–212؛ بە تایبەتی §3.14.1 Coordination، §3.14.2.1 Complement clauses، §3.14.2.2 Relative clauses، §3.14.2.3 Adverbial clauses، §3.14.2.4 Conditional clauses. DOI: https://doi.org/10.20378/irb-51703.
-- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Paris: Peeters. نموونە لاوەکییەکانی Fattah بە ئاماژەی سەرچاوەی سەرەکی پارێزراون.
+- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters. xxii + 919 p. نموونە لاوەکییەکانی Fattah لەم مۆدیولەدا لە ڕێگەی Belelli (2021) وەرگیراون؛ ئەم ئاماژانە بە مانای پشکنینی سەربەخۆی چاپی Fattah یان بەڵگەی ڕاستەوخۆی کۆرپەسی هەرسین نین.
 
 
 
