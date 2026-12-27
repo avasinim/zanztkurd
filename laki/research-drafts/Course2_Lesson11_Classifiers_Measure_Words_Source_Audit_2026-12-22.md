@@ -120,3 +120,13 @@ Learner draft بە SHAی `2103ac42b79369723917358d49aef5c18cf9eda0` دووبار
 Lesson 11 remains distinct from Lesson 10: its teaching target is the classifier/measure-word construction, not the numerical system. `gila` is the Harsin corpus-attested classifier in the reviewed material; `man` and `qāšoq` are measure words. The shared `si čwār gila āyl` [5:45] is intentionally reused: Lesson 10 focuses on approximate numerical range, Lesson 11 on constructional order and classifier function. Fattah-reported forms remain attributed and are not represented as Belelli Harsin-corpus attestations.
 
 Sorani learner content is ready to proceed; print/audio checks are evidence-specific and were not performed in this addendum. Publication and technical QA are separate.
+
+## نوێکردنەوەی بڕیاری خاوەن پڕۆژە و گەیتی سۆرانی — 2026-12-27
+
+بەپێی بڕیاری ڕوونی خاوەن پڕۆژە، دەقی فێرخواز بۆ هەردوو کۆرسی لەکی بە سۆرانی تەواو دەکرێت. وەرگێڕانی دەقی فێرخواز بۆ لەکی، پەسەندی قسەکەری هەرسین و پشکنینی گشتیی WAV/چاپ مەرجی گشتیی نووسین و تەواوکردنی دەقی سۆرانی نین. هەر `HOLD` ـێکی کۆن لەم ڕاپۆرتەدا کە تەنیا پشت بە یەکێک لەم مەرجانە دەبەستێت، تەنیا تۆماری مێژووییی قۆناغی پێش بڕیاری خاوەن پڕۆژەیە و نابێت وەک گەیتی چالاک بخوێندرێتەوە.
+
+- پشکنینی وێنەی چاپکراو، transcript و WAV تەنیا بۆ فۆرم، gloss، locator یان بانگەشەی دیاریکراوی نادڵنیا بە شێوەی ئامانجدار بەردەوام دەبێت؛ ئەگەر بەڵگەی زیادە بەردەست نەبوو، فۆرمی سەرچاوە و سنووری دڵنیایی دەپارێزرێت.
+- پێداچوونەوەی سۆرانی و فێرکاری، ڕاهێنان و کلیلی وەڵام، QAی RTL/Unicode، مۆبایل/چاپ/accessibility و بڕیاری سیلابس/ژمارەدانان کارە جیاوازن؛ نابێت لەگەڵ پەسەندی قسەکەر یان گوێگرتنی دەنگ تێکەڵ بکرێن.
+- ئەم نوێکردنەوەیە ناوەڕۆکی زمانەوانی، فۆرم، gloss یان locatorی وانە ناگۆڕێت و هیچ گوێگرتن یان پشکنینی وێنەی نوێ بانگەشە ناکات. بڕیاری ژمارەدانان و بڵاوکردنەوەی `main`/catalog/manifest هەر پێویستی بە هەنگاوی جیاواز هەیە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
