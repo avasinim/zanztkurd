@@ -53,8 +53,8 @@ if not shared_script.exists():
     ERRORS.append("Missing shared access-control script: script.js")
 else:
     script_text = shared_script.read_text(encoding="utf-8")
-    # Avasin normalization is intentionally applied to source-loaded lesson text
-    # as well as static UI text; keep the canonical replacements in this shared script.
+    # Keep only spelling mappings that are safe for shared UI text. Source lesson
+    # examples must retain their language-specific orthography.
     for required in (
         '[/نووسراوە/g,"نوسراوە"]',
         '[/نووسراو/g,"نوسراو"]',
@@ -62,7 +62,6 @@ else:
         '[/نووسینی/g,"نوسینی"]',
         '[/نووسین/g,"نوسین"]',
         '[/فێربوون/g,"فێربون"]',
-        '[/هەموو/g,"هەمو"]',
         '[/نموونە/g,"نمونە"]',
         '[/کردووە/g,"کردوە"]',
         '[/پێویست/g,"پەیویست"]',
@@ -71,7 +70,6 @@ else:
         '[/چییە/g,"چیە"]',
         '[/نییە/g,"نیە"]',
         '[/ییی/g,"یی"]',
-        '[/وو/g,"و"]',
         '[/پێکرد/g,"پێ‌کرد"]',
     ):
         if required not in script_text:
