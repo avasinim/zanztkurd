@@ -179,7 +179,7 @@ A) پێشگر  B) یاریدەدەر  C) نیشانەی نەفی  D) ناوی ک
 
 ### ١٢. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. DOI: https://doi.org/10.20378/irb-51703. بە تایبەتی §3.1.3.2 (ل. ٧٨–٧٩)، §3.13.6.1–§3.13.6.2 (ل. ١٦٣–١٦٧)، §3.13.8.2 (ل. ١٧٥–١٧٦)، §3.13.11.1 (ل. ١٧٩) و §3.13.12 (ل. ١٨٩–١٩٠).
-- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. نموونەکانی بەردەوامیی (385)–(386) لەلایەن Belelli ـەوە لە Fattah (2000:505) وەرگیراون.
+- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە. نموونەکانی بەردەوامیی (385)–(386) لەلایەن Belelli ـەوە لە Fattah (2000:505) وەرگیراون.
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
 
 
