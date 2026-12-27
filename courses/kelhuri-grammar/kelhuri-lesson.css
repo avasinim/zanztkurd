@@ -176,3 +176,19 @@
 .kelhuri-course .av-foot{background:var(--av-charcoal);border-top-color:rgba(179,138,88,.6);color:#d9ded8}
 .kelhuri-course .av-foot a{color:var(--av-copper-light)}
 @media(prefers-reduced-motion:no-preference){.kelhuri-course .lesson-card-link,.kelhuri-course .lesson-nav a{transition:background .18s,border-color .18s,color .18s}}
+
+
+/* 2026-12-27: enforce the Avasin palette and remove the legacy lavender page wash. */
+.kelhuri-course{background-color:#f4f2ec!important;background-image:none!important;color:#202824!important}
+.kelhuri-course .course-hero{background:radial-gradient(circle at 8% 12%,rgba(211,171,117,.18),transparent 30%),linear-gradient(125deg,#202824 0%,#29473d 72%,#20372f 100%)!important;border:1px solid rgba(211,171,117,.42)!important;color:#f4f2ec!important}
+.kelhuri-course .course-hero h1{color:#fffaf0!important}
+.kelhuri-course .course-eyebrow{color:#e0c49a!important}
+.kelhuri-course .course-meta span{color:#f4ead8!important;border-color:rgba(244,242,236,.28)!important}
+.kelhuri-course .course-intro-copy,.kelhuri-course .course-facts,.kelhuri-course .course-lessons-panel{background:#fffefa!important;border-color:#e2ded4!important}
+.kelhuri-course .course-intro h2,.kelhuri-course .course-lessons-head h2{color:#29473d!important}
+.kelhuri-course .course-section-kicker{color:#8a6b43!important}
+.kelhuri-course .course-fact strong{color:#29473d!important}
+.kelhuri-course .lesson-card-link{background:#fffefa!important;color:#202824!important;border-color:#e2ded4!important}
+.kelhuri-course .lesson-card-number{background:#edf0e8!important;color:#29473d!important}
+.kelhuri-course .course-note{background:#f7f3e9!important;border-color:rgba(179,138,88,.38)!important;color:#5f594d!important}
+.kelhuri-course .av-foot{background:#202824!important;color:#f4f2ec!important}
