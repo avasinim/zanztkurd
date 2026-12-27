@@ -113,16 +113,26 @@ def main() -> int:
     learner_dir = ROOT / "laki" / "learner-drafts"
     course1_drafts = sorted(learner_dir.glob("Course1_*.md"))
     course2_drafts = sorted(learner_dir.glob("Course2_*.md"))
-    course1_core = [p for p in course1_drafts if re.match(r"Course1_Lesson[0-9][0-9]_", p.name)]
+    course1_archived_duplicate = "Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md"
+    course1_public_drafts = [p for p in course1_drafts if p.name != course1_archived_duplicate]
+    course1_core = [p for p in course1_public_drafts if re.match(r"Course1_Lesson[0-9][0-9]_", p.name)]
     course2_core = [p for p in course2_drafts if re.match(r"Course2_Lesson[0-9][0-9]_", p.name)]
+    if len(course1_drafts) != 21:
+        fail(errors, f"Expected 21 Course 1 learner-draft files in the repository, found {len(course1_drafts)}")
+    if len(course1_public_drafts) != 20:
+        fail(errors, f"Expected 20 public Course 1 learner resources after excluding the archived duplicate, found {len(course1_public_drafts)}")
     if len(course1_core) != 9:
         fail(errors, f"Expected 9 published Course 1 learner lessons, found {len(course1_core)}")
+    if course1_archived_duplicate in course1:
+        fail(errors, "The inactive Course 1 Letter/Grapheme duplicate must not be linked from the public course page")
+    if "Course1_Letter_Grapheme_Sound_and_Phoneme" not in reader:
+        fail(errors, "The public reader should document the inactive Course 1 duplicate exclusion")
     if len(course2_core) != 40:
         fail(errors, f"Expected 40 numbered Course 2 learner drafts, found {len(course2_core)}")
     if len(course2_drafts) != 45:
         fail(errors, f"Expected 45 published Course 2 learner and supplementary drafts, found {len(course2_drafts)}")
     for page_name, html, drafts in (
-        ("laki-course-1.html", course1, course1_drafts),
+        ("laki-course-1.html", course1, course1_public_drafts),
         ("laki-course-2.html", course2, course2_drafts),
     ):
         for draft in drafts:
