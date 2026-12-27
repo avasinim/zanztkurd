@@ -173,7 +173,7 @@ A) خشتەی تەواوی قەدەغە  B) یەک بەڵگەی فەرمانی �
 
 ### ١٢. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.13.3، لاپەڕەکانی ١٥٧–١٥٩؛ §3.13.4، لاپەڕەی ١٥٩؛ §3.13.6.1، لاپەڕەکانی ١٦٣–١٦٤؛ §3.13.6.3، لاپەڕەکانی ١٦٨–١٦٩؛ §3.13.7.2، لاپەڕەکانی ١٧٠–١٧١؛ §2.5.1، لاپەڕەکانی ٦٣–٦٦. DOI: https://doi.org/10.20378/irb-51703.
-- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. تەنیا بۆ بەراوردی شێوەزارەکان، بە پێی ئاماژەکانی Belelli.
+- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە. تەنیا بۆ بەراوردی شێوەزارەکان، بە پێی ئاماژەکانی Belelli.
 
 **سنووری پشکنینی بەڵگە:** دەقی فێرخواز بە سۆرانی ئامادەیە و پێویستی بە پەسەندی گشتیی قسەکەری هەرسین یان پشکنینی گشتیی WAV و چاپ نییە. پشکنینی زیادە تەنیا بۆ خاڵە دیاریکراوەکانە: دابەشکردنی نموونەی (311)، هاوتایی glossی `=IND` و `=DRCT` لە نموونەکاندا، و سنووری بەڵگەی فۆرمی `na-kwiš-a=m!` لە (341). ئەم خاڵانە وەک نادڵنیایی بەڵگەیی پارێزراون و ڕێگر نین لە خوێندنەوەی وانەکە بە سۆرانی.
 
