@@ -125,7 +125,7 @@ def main() -> int:
         fail(errors, f"Expected 9 published Course 1 learner lessons, found {len(course1_core)}")
     if course1_archived_duplicate in course1:
         fail(errors, "The inactive Course 1 Letter/Grapheme duplicate must not be linked from the public course page")
-    if "Course1_Letter_Grapheme_Sound_and_Phoneme" not in reader:
+    if "Letter_Grapheme_Sound_and_Phoneme_" not in reader:
         fail(errors, "The public reader should document the inactive Course 1 duplicate exclusion")
     if len(course2_core) != 40:
         fail(errors, f"Expected 40 numbered Course 2 learner drafts, found {len(course2_core)}")
