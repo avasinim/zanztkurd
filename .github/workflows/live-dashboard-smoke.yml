@@ -39,6 +39,22 @@ jobs:
                 grep -q "کەڵهوڕی" "$file" || ok=0
                 grep -q "ئاڤاشین" "$file" || ok=0
                 grep -q "style.css?v=20261227-kelhuri-font-loading" "$file" || ok=0
+                if [[ "$path" == kelhuri-orthography-lesson-*.html ]]; then
+                  grep -Fq 'گردەکۆ و داڕتن: سابیر ژاکاو' "$file" || ok=0
+                  if python3 - "$file" <<'PY'
+          import sys
+          text = open(sys.argv[1], encoding="utf-8").read()
+          invalid = [c for c in text if 0xE000 <= ord(c) <= 0xF8FF or 0xFB50 <= ord(c) <= 0xFDFF or 0xFE70 <= ord(c) <= 0xFEFF or c == "\uFFFD"]
+          if invalid:
+              print("Invalid Unicode glyphs:", sorted({f"U+{ord(c):04X}" for c in invalid}))
+              sys.exit(1)
+          PY
+                  then :; else ok=0; fi
+                fi
+                if [[ "$path" == kelhuri-orthography-lesson-{09,10,12}.html ]] && grep -q 'ئارامی' "$file"; then
+                  echo "Unexpected script terminology in $path"
+                  ok=0
+                fi
                 if [[ "$path" == kelhuri-orthography-lesson-*.html ]] && grep -q 'پاشکۆ و تۆماری سەرچاوەکان\|kelhuri-orthography-appendices.html' "$file"; then
                   echo "Unexpected Kelhuri appendix link remains in $path"
                   ok=0
