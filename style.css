@@ -3579,3 +3579,6 @@ footer .v2-footer-social .v2-social-link-copy,footer .v2-footer-social .v2-socia
   box-shadow:0 6px 16px rgba(20,37,27,.18);
 }
 .v2-header .kurmanji-nav-panels a:nth-child(n+4){display:none!important}
+
+/* Keep Kurdish examples in the page typeface rather than the browser monospace font. */
+.lesson-content code,.lesson-sources code,.app-body code,.app-source code{font-family:inherit;font-size:1em;font-weight:inherit;line-height:inherit;letter-spacing:normal;unicode-bidi:isolate}
