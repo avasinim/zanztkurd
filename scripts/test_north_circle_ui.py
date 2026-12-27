@@ -121,7 +121,7 @@ class NorthCircleBrowserTests(unittest.TestCase):
         page.locator('[data-language="laki"]').click()
         self.assertTrue(page.url.endswith("/laki.html"))
         self.assertTrue(page.get_by_role("heading", name="ڕێڕەوی ئەکادێمیکی زمانی لەکی").is_visible())
-        self.assertIn("هێشتا وانەکان", page.locator(".laki-note").inner_text())
+        self.assertIn("دەقی فێرخواز بە سۆرانی بڵاوکراوەتەوە", page.locator(".laki-note").inner_text())
 
     def test_south_circle_laki_route_from_learning(self):
         page = self.page
@@ -139,7 +139,7 @@ class NorthCircleBrowserTests(unittest.TestCase):
         self.assertTrue(page.url.endswith("/laki-course-1.html"))
         # The global Avasin text normalizer renders نووسین/وو and triple ی in standardized display form.
         page.get_by_role("heading", name="ڕێنوسی سەرەتایی لەکی").wait_for(state="visible", timeout=5000)
-        self.assertIn("هێشتا بڵاونەکراوەتەوە", page.locator("main").inner_text())
+        self.assertIn("٩ وانەی فێرخواز بە سۆرانی ئامادە و بڵاو کراوەتەوە", page.locator("main").inner_text())
         page.goto(f"{BASE_URL}/laki.html", wait_until="domcontentloaded")
         page.locator('a[href="laki-course-2.html"]').click()
         self.assertTrue(page.url.endswith("/laki-course-2.html"))
