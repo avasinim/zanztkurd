@@ -98,14 +98,14 @@ language sql
 stable
 security definer
 set search_path=''
-as $
+as $$
   select exists(
     select 1 from public.enrollments e
     where e.user_id=auth.uid()
       and e.course_id=p_course_id
       and e.status in ('active','completed')
   );
-$;
+$$;
 revoke all on function public.student_has_enrollment(text) from public;
 grant execute on function public.student_has_enrollment(text) to authenticated;
 
