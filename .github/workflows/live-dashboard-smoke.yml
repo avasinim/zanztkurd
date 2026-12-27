@@ -1,0 +1,43 @@
+name: Live dashboard smoke check
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/live-dashboard-smoke.yml"
+      - "dashboard.html"
+      - "student-dashboard.html"
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Probe public dashboard routes
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://avasinim.github.io/zanztkurd"
+          for attempt in 1 2 3 4 5; do
+            ok=1
+            for path in dashboard.html student-dashboard.html 'dashboard.html?smoke=1'; do
+              file="$(mktemp)"
+              status="$(curl -sS -L --max-time 20 -D "${file}.headers" -o "$file" -w '%{http_code}' "$base/$path")" || status=000
+              echo "$path HTTP $status"
+              grep -iE '^(location|cache-control|age|etag|x-cache|via):' "${file}.headers" || true
+              if [ "$status" != 200 ]; then ok=0; fi
+              if [ "$path" = student-dashboard.html ]; then
+                grep -q 'noindex' "$file" || ok=0
+              else
+                grep -q 'student-dashboard.html' "$file" || ok=0
+                grep -q 'location.replace' "$file" || ok=0
+              fi
+              rm -f "$file" "${file}.headers"
+            done
+            if [ "$ok" = 1 ]; then exit 0; fi
+            sleep 30
+          done
+          exit 1
