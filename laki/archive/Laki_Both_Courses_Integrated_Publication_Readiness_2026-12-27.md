@@ -97,6 +97,6 @@ https://github.com/avasinim/zanztkurd/pull/248
 - PR CI: Validate Avasin Laki pathway integration = success؛ Validate lesson navigation = success.
 - لە push ـی main، Enforce public lesson SEO = success؛ Validate lesson navigation = success؛ Validate Avasin Laki pathway integration = success.
 - Pages build and deployment بۆ کۆمیتی `45e644f6accaf1a53f18f8990d96d1699e5d24fc` = success.
-- Live dashboard smoke check بۆ هەمان کۆمیت لە کاتی نووسینی ئەم پاشکۆیە هێشتا `in_progress` بوو؛ ئەنجامی کۆتاییی ئەو تاقیکردنەوەیە لەم تۆمارەدا بانگەشە ناکرێت.
+- Live dashboard smoke check بۆ هەمان کۆمیت لە کاتی نووسینی ئەم پاشکۆیە هێشتا `in_progress` بوو؛ ئەنجامی کۆتایی ئەو تاقیکردنەوەیە لەم تۆمارەدا بانگەشە ناکرێت.
 
-گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
