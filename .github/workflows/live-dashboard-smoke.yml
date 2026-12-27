@@ -50,6 +50,10 @@ jobs:
                 grep -q 'style.css' "$file" || ok=0
               elif [ "$path" = student-dashboard.html ]; then
                 grep -q 'noindex' "$file" || ok=0
+                if grep -q 'پاشکۆ و تۆماری سەرچاوەکان\|kelhuri-orthography-appendices.html' "$file"; then
+                  echo "Unexpected Kelhuri appendix panel/link remains on student dashboard"
+                  ok=0
+                fi
               else
                 grep -q 'student-dashboard.html' "$file" || ok=0
                 grep -q 'location.replace' "$file" || ok=0
