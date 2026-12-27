@@ -63,7 +63,7 @@
 - Course2_Historical_Numbering_35_77_24_Themes_and_40_Drafts_Clarification_2026-12-26.md
 - Both_Laki_Courses_Cross_Course_Terminology_and_Catalog_Audit_2026-12-27.md
 
-گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
 
 
 ## ٦. تۆماری بڵاوکردنەوە
