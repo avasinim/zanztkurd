@@ -135,7 +135,7 @@
 
 ## سەرچاوەکان
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.4، لاپەڕە چاپکراوەکانی ١٠٤–١٠٧؛ §3.1.6.2، لاپەڕەکانی ٨٧–٨٨؛ بۆ جیاوازیی جێناوی ئاماژە و جێناوی کەسی، هەروەها §3.3.1. بۆ فۆرمی پارتیکڵی و ڕیزبەندیی =a، بە تایبەتی نموونەکانی (69)–(74) و تێبینییەکانی لاپەڕەکانی 87–88. DOI: 10.20378/irb-51703.
-2. Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: études linguistiques et dialectologiques*. Paris: Association pour l'avancement des études iraniennes, p. 250 (as cited by Belelli).
+2. Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters, xxii + 919 pp., p. 250 (as cited by Belelli).
 
 **دۆخی بەڵگە:** فۆرم و نموونەکانی (١٣٠–١٤٥)، بە تایبەتی نەهێنانی `=a`، ڕیزبەندیی کلیتیکەکان و جیاوازیی جێناوەکان، لە دەقی سەرچاوەدا تۆمار کراون. پشکنینی وێنەی لاپەڕەکانی ١٠٣–١٠٦ و ٨٧–٨٨ و دەنگی کۆرپەس بۆ وردەکارییە دیاریکراوەکان دەتوانێت بەردەوام بێت؛ هیچ فۆرمێکی پشتڕاست‌نەکراو زیاد ناکرێت.
 
