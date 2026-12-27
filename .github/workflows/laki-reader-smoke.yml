@@ -1,0 +1,54 @@
+name: Laki reader live smoke
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/laki-reader-smoke.yml"
+      - "laki/reader.html"
+      - "laki/learner-drafts/**"
+      - "laki-course-1.html"
+      - "laki-course-2.html"
+
+permissions:
+  contents: read
+
+jobs:
+  reader:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Verify published Laki reader and learner documents
+        shell: bash
+        run: |
+          set -euo pipefail
+          base="https://avasinim.github.io/zanztkurd"
+          reader="$(curl -fsSL --retry 3 --max-time 30 "$base/laki/reader.html")"
+          printf '%s' "$reader" | grep -q 'marked@15.0.7'
+          printf '%s' "$reader" | grep -q 'dompurify@3.2.4'
+          printf '%s' "$reader" | grep -q 'DOMPurify.sanitize'
+          printf '%s' "$reader" | grep -q 'Course2_Proposed_'
+          printf '%s' "$reader" | grep -q 'Course2_Supplementary_'
+          echo "Reader shell and sanitizer loaded."
+
+          c1="$(curl -fsSL --retry 3 --max-time 30 "$base/laki-course-1.html")"
+          c2="$(curl -fsSL --retry 3 --max-time 30 "$base/laki-course-2.html")"
+          c1_count="$(printf '%s' "$c1" | grep -o 'laki/reader.html?course=1&file=' | wc -l)"
+          c2_count="$(printf '%s' "$c2" | grep -o 'laki/reader.html?course=2&file=' | wc -l)"
+          test "$c1_count" -eq 21
+          test "$c2_count" -eq 45
+          echo "Course pages expose all 21 + 45 reader links."
+
+          check_raw() {
+            local file="$1"
+            local expected="$2"
+            local body
+            body="$(curl -fsSL --retry 3 --max-time 30 "https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/$file")"
+            printf '%s' "$body" | grep -Fq "$expected"
+            echo "Source document OK: $file"
+          }
+          check_raw "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" "کۆرسی یەکەم"
+          check_raw "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md" "کۆرسی دووەم"
+          check_raw "Course2_Proposed_Foundations_of_Morphology_Morphemes_Stems_Affixes_Clitics_Learner_Draft_2026-12-23.md" "بنەما"
+          check_raw "Course2_Supplementary_Candidate_Harsini_Clause_Types_and_Subordination_Learner_Draft_2026-12-22.md" "ڕستە"
+          echo "All Laki reader live smoke checks passed."
