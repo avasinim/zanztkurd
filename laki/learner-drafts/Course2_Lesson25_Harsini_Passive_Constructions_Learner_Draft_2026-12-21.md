@@ -123,7 +123,7 @@ A) زۆر و تەواو  B) کەم و سنووردار  C) هیچ بەڵگەیە
 
 ### ١١. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §3.13.1.4، لاپەڕەی چاپکراوی ١٥١–١٥٢ (لە PDFدا ١٧٢–١٧٣). DOI: https://doi.org/10.20378/irb-51703.
-- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. (وەک لەلایەن بێلێلی 2021، لاپەڕە ١٥١–١٥٢ ئاماژەی پێدراوە.)
+- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە (وەک لەلایەن بێلێلی 2021، لاپەڕە ١٥١–١٥٢ ئاماژەی پێدراوە).
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
 
 
