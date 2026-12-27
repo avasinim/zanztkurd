@@ -24,11 +24,11 @@ jobs:
           set -euo pipefail
           base="https://avasinim.github.io/zanztkurd"
           reader="$(curl -fsSL --retry 3 --max-time 30 "$base/laki/reader.html")"
-          printf '%s' "$reader" | grep -q 'marked@15.0.7'
-          printf '%s' "$reader" | grep -q 'dompurify@3.2.4'
-          printf '%s' "$reader" | grep -q 'DOMPurify.sanitize'
-          printf '%s' "$reader" | grep -Eq 'Proposed_[A-Za-z0-9_-]+'
-          printf '%s' "$reader" | grep -Eq 'Supplementary_[A-Za-z0-9_-]+'
+          grep -Fq 'marked@15.0.7' <<< "$reader"
+          grep -Fq 'dompurify@3.2.4' <<< "$reader"
+          grep -Fq 'DOMPurify.sanitize' <<< "$reader"
+          grep -Eq 'Proposed_[A-Za-z0-9_-]+' <<< "$reader"
+          grep -Eq 'Supplementary_[A-Za-z0-9_-]+' <<< "$reader"
           echo "Reader shell and sanitizer loaded."
 
           c1="$(curl -fsSL --retry 3 --max-time 30 "$base/laki-course-1.html")"
@@ -44,7 +44,7 @@ jobs:
             local expected="$2"
             local body
             body="$(curl -fsSL --retry 3 --max-time 30 "https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/$file")"
-            printf '%s' "$body" | grep -Fq "$expected"
+            grep -Fq "$expected" <<< "$body"
             echo "Source document OK: $file"
           }
           check_raw "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" "کۆرسی یەکەم"
