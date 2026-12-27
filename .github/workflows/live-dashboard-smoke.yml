@@ -39,6 +39,10 @@ jobs:
                 grep -q "کەڵهوڕی" "$file" || ok=0
                 grep -q "ئاڤاشین" "$file" || ok=0
                 grep -q "style.css?v=20261227-kelhuri-font-loading" "$file" || ok=0
+                if [[ "$path" == kelhuri-orthography-lesson-*.html ]] && grep -q 'پاشکۆ و تۆماری سەرچاوەکان\|kelhuri-orthography-appendices.html' "$file"; then
+                  echo "Unexpected Kelhuri appendix link remains in $path"
+                  ok=0
+                fi
               elif [[ "$path" == style.css* ]]; then
                 head -n 1 "$file" | grep -q "^@import .*Noto+Sans+Arabic" || ok=0
                 grep -q "lesson-content code,.lesson-sources code,.app-body code,.app-source code{font-family:inherit" "$file" || ok=0
