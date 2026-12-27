@@ -665,7 +665,7 @@
 - PR #345 بە head SHAی `cd9fab45e18b0b79b97d62cbe7de6dd0106c7060` تاقیکردنەوەکانی `validate-laki-pathway` و `validate` بە `success` تەواو کرد؛ پاشان بە merge commitی `df772bdb7af25128871382d988f565277a6eeaa9` یەکخرایەوە.
 - لەسەر هەمان merge commit، `Validate Avasin Laki pathway integration`، `Validate lesson navigation` و `Enforce protected lesson noindex` هەموویان بە `success` تەواو بوون.
 - `pages build and deployment`، run `52120140831`، بە `success` تەواو بوو بۆ کۆمیتی `df772bdb7af25128871382d988f565277a6eeaa9`.
-- `Live dashboard smoke check`، run `52120141914`، لە دوا پشکنینی ئەم پاشکۆیەدا هێشتا `in_progress` بوو؛ بۆیە ئەنجامی smoke بە سەرکەوتوو ناژمێردرێت تا workflow تەواو بێت.
+- `Live dashboard smoke check`، run `52120141914`، بە `success` تەواو بوو؛ ئەنجامی کۆتاییی workflow لە ٢٧ی کانوونی یەکەمی ٢٠٢٦ پشتڕاست کرا.
 
 ### ٥٨.٥. سنووری چالاکسازی و کارە ماوەکان
 
