@@ -100,6 +100,8 @@ jobs:
                 grep -q "lesson-content code,.lesson-sources code,.app-body code,.app-source code{font-family:inherit" "$file" || { path_ok=0; ok=0; }
               elif [[ "$path" == script.js* ]]; then
                 grep -Fq '/نووسین/g,"نوسین"' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '/ڕێکخستنی/g,"ڕێک‌خستنی"' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '/ڕێکخستن/g,"ڕێک‌خستن"' "$file" || { path_ok=0; ok=0; }
                 grep -Fq '/نووسراو/g,"نوسراو"' "$file" || { path_ok=0; ok=0; }
                 grep -Fq '/نووسەر/g,"نوسەر"' "$file" || { path_ok=0; ok=0; }
                 grep -Fq '/نووسراوە/g,"نوسراوە"' "$file" || { path_ok=0; ok=0; }
