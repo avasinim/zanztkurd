@@ -3583,3 +3583,16 @@ footer .v2-footer-social .v2-social-link-copy,footer .v2-footer-social .v2-socia
 
 /* Keep Kurdish examples in the page typeface rather than the browser monospace font. */
 .lesson-content code,.lesson-sources code,.app-body code,.app-source code{font-family:inherit;font-size:1em;font-weight:inherit;line-height:inherit;letter-spacing:normal;unicode-bidi:isolate}
+
+
+/* Academic source register and restrained editorial credit for Kelhuri orthography lessons */
+.lesson-compiler-credit{margin:1.6rem 0 0;padding:.85rem 0 0;border-top:1px solid rgba(42,72,57,.22);color:#354b3d;font-size:.92rem;font-weight:650;text-align:right;line-height:1.8}
+.academic-sources{margin-top:2rem;padding-top:1.25rem;border-top:1px solid #aeb9af;color:#26352c}
+.academic-sources h2{margin:0 0 .75rem;padding:0;color:#263f31;font-size:1.25rem;font-weight:750;border:0}
+.academic-sources>p{max-width:78ch;line-height:1.95}
+.academic-source-list{margin:1rem 0;padding-inline-start:2rem;list-style-type:decimal}
+.academic-source-list li{margin:0 0 .85rem;padding:0 .25rem;line-height:1.9;break-inside:avoid}
+.academic-source-list li::marker{color:#526b59;font-weight:700}
+.academic-source-list a{color:#315b43;text-decoration:underline;text-underline-offset:2px}
+.academic-source-list code{font-family:inherit;font-size:.95em}
+.academic-source-note{margin-top:1.2rem;padding-top:.8rem;border-top:1px solid #d5dbd5;font-size:.92rem;color:#4b594f}
