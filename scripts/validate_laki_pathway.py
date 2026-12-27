@@ -112,39 +112,45 @@ def main() -> int:
     if "function renderAssessment(data)" not in reader or "loadAssessment()" not in reader:
         fail(errors, "The Laki reader is missing its optional structured assessment renderer")
     assessment_dir = ROOT / "laki" / "assessments"
-    assessment_path = assessment_dir / "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.json"
-    if not assessment_path.is_file():
-        fail(errors, "The Course 2 Lesson 01 structured assessment pilot is missing")
-    else:
+    expected_assessments = {
+        "Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.json": "Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.md",
+        "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.json": "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md",
+    }
+    for assessment_name, expected_lesson in expected_assessments.items():
+        assessment_path = assessment_dir / assessment_name
+        if not assessment_path.is_file():
+            fail(errors, f"Structured Laki assessment is missing: {assessment_name}")
+            continue
         try:
             assessment = json.loads(assessment_path.read_text(encoding="utf-8"))
             if assessment.get("schemaVersion") != 1:
-                fail(errors, "The Course 2 Lesson 01 assessment schemaVersion must be 1")
-            if assessment.get("lessonFile") != "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md":
-                fail(errors, "The Course 2 Lesson 01 assessment must bind to its exact learner draft filename")
+                fail(errors, f"{assessment_name}: schemaVersion must be 1")
+            if assessment.get("lessonFile") != expected_lesson:
+                fail(errors, f"{assessment_name}: assessment must bind to its exact learner draft filename")
             questions = assessment.get("questions")
             if not isinstance(questions, list) or len(questions) != 5:
-                fail(errors, "The Course 2 Lesson 01 assessment must contain exactly five source-aligned quiz questions")
+                fail(errors, f"{assessment_name}: expected exactly five source-aligned quiz questions")
             else:
                 seen_ids: set[str] = set()
                 for number, question in enumerate(questions, start=1):
                     if not isinstance(question, dict):
-                        fail(errors, f"Assessment question {number} must be an object")
+                        fail(errors, f"{assessment_name}: question {number} must be an object")
                         continue
                     question_id = question.get("id")
                     options = question.get("options")
                     option_ids = [option.get("id") for option in options if isinstance(option, dict)] if isinstance(options, list) else []
                     if not question_id or question_id in seen_ids:
-                        fail(errors, f"Assessment question {number} has a missing or duplicate id")
-                    seen_ids.add(question_id)
+                        fail(errors, f"{assessment_name}: question {number} has a missing or duplicate id")
+                    if question_id:
+                        seen_ids.add(question_id)
                     if len(option_ids) < 2 or len(option_ids) != len(set(option_ids)):
-                        fail(errors, f"Assessment question {number} must have at least two uniquely identified options")
+                        fail(errors, f"{assessment_name}: question {number} needs at least two uniquely identified options")
                     if question.get("correctOption") not in option_ids:
-                        fail(errors, f"Assessment question {number} has no matching correctOption")
+                        fail(errors, f"{assessment_name}: question {number} has no matching correctOption")
                     if not question.get("prompt") or not question.get("explanation"):
-                        fail(errors, f"Assessment question {number} needs a prompt and evidence-based explanation")
+                        fail(errors, f"{assessment_name}: question {number} needs a prompt and evidence-based explanation")
         except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-            fail(errors, f"The Course 2 Lesson 01 assessment JSON is invalid: {exc}")
+            fail(errors, f"{assessment_name}: invalid JSON: {exc}")
 
     # Published learner drafts are served through the dedicated public Sorani reader.
     learner_dir = ROOT / "laki" / "learner-drafts"
