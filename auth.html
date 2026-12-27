@@ -123,7 +123,7 @@ $('loginForm').onsubmit=async e=>{
  }catch(error){
    console.error('[Avasin Auth] login failed',error);
    const raw=String(error?.message||'');
-   const friendly=/invalid login credentials/i.test(raw)?'ئیمەیڵ یان وشەی نهێنی هەڵەیە.':/email not confirmed/i.test(raw)?'سەرەتا ئیمەیڵەکەت پشتڕاست بکەرەوە.':/fetch|network|failed to fetch/i.test(raw)?'پەیوەندی بە سیستەمی هەژمار نەکرا. ئینتەرنێت و ڕێکخستنی Supabase بپشکنە.':(raw||'هەڵەیەکی نەزانراو لە چوونەژورەوە ڕوویدا.');
+   const friendly=/invalid login credentials/i.test(raw)?'ئیمەیڵ یان وشەی نهێنی هەڵەیە.':/email not confirmed/i.test(raw)?'سەرەتا ئیمەیڵەکەت پشتڕاست بکەرەوە.':/fetch|network|failed to fetch/i.test(raw)?'پەیوەندی بە سیستەمی هەژمار نەکرا. ئینتەرنێت و ڕێک‌خستنی Supabase بپشکنە.':(raw||'هەڵەیەکی نەزانراو لە چوونەژورەوە ڕوویدا.');
    msg(friendly);
  }finally{
    button.disabled=false;
