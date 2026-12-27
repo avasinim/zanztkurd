@@ -35,3 +35,10 @@
 - `schema.sql`: ٦/٦ فەنکشنی `SECURITY DEFINER` بە search_path ـی بەتاڵ.
 - `admin-dashboard.sql`: ٤/٤ فەنکشنی `SECURITY DEFINER` بە search_path ـی بەتاڵ.
 - سنووری پشکنین: static source review؛ نەک runtime test، live advisor، browser acceptance یان production security attestation.
+
+## پاشکۆی دووەم — پشکنینی baseline و سازگاریی ژمارەی وانەکان (2026-12-27)
+- لە supabase/schema.sql فەنکشنی student_has_enrollment بە delimiter ـی نادروستی as $ ... $; نووسرابوو. بە as $$ ... $$; چاک کرا؛ ئەمە هەڵەی syntax لە baseline ـدا بوو.
+- seed ـی phonetics-phonology-kurdik لە baseline ـدا 25 وانەی تۆمار کردبوو، لە کاتێکدا dashboard و migration ـی ئێستا 32 وانەیان هەیە. seed بۆ 32 نوێ کرایەوە و complete_lesson ـی baseline بە وانەکانی 26–32 تەواو کرا.
+- 6 فەنکشنی SECURITY DEFINER لە schema baseline هەموویان SET search_path = '' ـیان هەیە.
+- script و workflow ـی CI زیاد کران بۆ پاراستنی ئەم invariant ـانە لە گۆڕانکاریی داهاتوودا: scripts/validate_supabase_schema.py و .github/workflows/validate-supabase-schema.yml.
+- ئەم چاکسازییانە تەنها baseline و static validation دەگرنەوە؛ هیچ migration ـی مێژوویی دەست‌کاری نەکرا و هیچ SQL ـێک لە production جێبەجێ نەکرا.
