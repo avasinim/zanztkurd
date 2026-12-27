@@ -79,6 +79,13 @@ else:
     if 'Avasin access gate' not in script_text:
         ERRORS.append("Shared access-control gate marker is missing from script.js")
 
+    # Do not globally collapse doubled vowels: they are meaningful in Kurdish
+    # lesson examples and orthography content. The valid form هەموو must not be
+    # rewritten as هەمو.
+    for forbidden in ('[/وو/g,"و"]', '[/هەموو/g,"هەمو"]'):
+        if forbidden in script_text:
+            ERRORS.append(f"Unsafe global spelling rewrite remains in shared script: {forbidden}")
+
     # Keep the Kurmanji browser gate and server-authoritative completion path
     # covered by CI, not just the static HTML files.
     for required in (
