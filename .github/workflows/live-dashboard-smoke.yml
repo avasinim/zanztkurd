@@ -30,7 +30,7 @@ jobs:
           for n in $(seq -w 1 12); do orthography+=("kelhuri-orthography-lesson-${n}.html"); done
           for attempt in 1 2 3 4 5; do
             ok=1
-            for path in dashboard.html student-dashboard.html 'dashboard.html?smoke=1' lessons/catalog.html courses/kelhuri-grammar/index.html "${orthography[@]}"; do
+            for path in dashboard.html student-dashboard.html 'dashboard.html?smoke=1' lessons/catalog.html courses/kelhuri-grammar/index.html "${orthography[@]}" "style.css?v=20261227-kelhuri-font-loading"; do
               file="$(mktemp)"
               status="$(curl -sS -L --max-time 20 -D "${file}.headers" -o "$file" -w '%{http_code}' "$base/$path")" || status=000
               echo "$path HTTP $status"
@@ -39,6 +39,10 @@ jobs:
               if [[ "$path" == kelhuri-orthography* ]]; then
                 grep -q "کەڵهوڕی" "$file" || ok=0
                 grep -q "ئاڤاشین" "$file" || ok=0
+                grep -q "style.css?v=20261227-kelhuri-font-loading" "$file" || ok=0
+              elif [[ "$path" == style.css* ]]; then
+                head -n 1 "$file" | grep -q "^@import .*Noto+Sans+Arabic" || ok=0
+                grep -q "lesson-content code,.lesson-sources code,.app-body code,.app-source code{font-family:inherit" "$file" || ok=0
               elif [ "$path" = lessons/catalog.html ]; then
                 grep -q 'language==="kalhuri"' "$file" || ok=0
                 grep -q '../courses/kelhuri-grammar/index.html' "$file" || ok=0
