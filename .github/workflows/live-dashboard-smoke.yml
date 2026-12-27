@@ -40,7 +40,7 @@ jobs:
                 grep -q "ئاڤاشین" "$file" || ok=0
                 grep -q "style.css?v=20261227-kelhuri-font-loading" "$file" || ok=0
                 if [[ "$path" == kelhuri-orthography-lesson-*.html ]]; then
-                  grep -Fq 'گردەکۆ و داڕتن: سابیر ژاکاو' "$file" || ok=0
+                  grep -Fq 'گردەکۆ و داڕژتن: سابیر ژاکاو' "$file" || ok=0
                   if python3 - "$file" <<'PY'
           import sys
           text = open(sys.argv[1], encoding="utf-8").read()
