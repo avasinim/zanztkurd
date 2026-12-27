@@ -123,6 +123,7 @@ def main() -> int:
         "Course2_Lesson07_Harsini_Interrogatives_Learner_Draft_2026-12-21.json": "Course2_Lesson07_Harsini_Interrogatives_Learner_Draft_2026-12-21.md",
         "Course2_Lesson08_Harsini_Adverbs_Learner_Draft_2026-12-21.json": "Course2_Lesson08_Harsini_Adverbs_Learner_Draft_2026-12-21.md",
         "Course2_Lesson09_Harsini_Adjectives_Comparison_Learner_Draft_2026-12-21.json": "Course2_Lesson09_Harsini_Adjectives_Comparison_Learner_Draft_2026-12-21.md",
+        "Course2_Lesson10_Harsini_Cardinal_Ordinal_Numerals_Learner_Draft_2026-12-21.json": "Course2_Lesson10_Harsini_Cardinal_Ordinal_Numerals_Learner_Draft_2026-12-21.md",
     }
     for assessment_name, expected_lesson in expected_assessments.items():
         assessment_path = assessment_dir / assessment_name
