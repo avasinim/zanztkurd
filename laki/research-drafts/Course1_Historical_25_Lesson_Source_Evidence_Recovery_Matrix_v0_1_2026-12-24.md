@@ -56,3 +56,16 @@ Course1: HOLD. This matrix is an archival research aid, not publication approval
 - Next source recovery should retrieve the actual archived appendices/source pages and the full Belelli PDF; for the Harsin corpus, obtain and inspect the transcript PDF and WAV files before using examples or IPA claims.
 - No learner draft, numbering, course architecture, catalog, manifest, main branch, production data or live website was changed. Course1 remains HOLD.
 
+
+## بڕیاری خاوەن پڕۆژە و نوێکردنەوەی readiness — 2026-12-26
+
+بڕیاری نوێی خاوەن پڕۆژە ئەوەیە کە دەقی فێرخواز بۆ هەردوو کۆرسی لەکی بە سۆرانی تەواو دەکرێت؛ وەرگێڕانی Laki و پەسەندی قسەکەری هەرسین مەرجی گشتیی تەواوکردن نین. بۆیە دەرئەنجامی کۆنی `Course1: HOLD` و ئەرکی «one-lesson Laki-language pilot» لەم ماتریکسەدا تەنیا تۆماری مێژووییی قۆناغی پێشوون و چیتر گەیتی تەواوکردنی دەقی فێرخواز نین.
+
+- پلانی مێژوویی Lesson 1 («زمان، شێوەزار و شێوازی توێژینەوە») هەروا پلانی گەڕێنراوەوەیە؛ دەقی تەواوی وانەکە وەک دەقی سەرچاوەی مێژوویی نەدۆزراوەتەوە. مۆدیولی ناساندنی ئێستا بە سۆرانی پەرەپێدراوە، بەڵام نابێت بەبێ بڕیاری خاوەن پڕۆژە بە ژمارەی فەرمی Lesson 1 دابنرێت.
+- inventoryی بزوێن و کۆنسۆنانت و سنووری هەجا لە وانەکانی ٢–٤دا بە بەڵگەی هەرسینی هەرسین دەخرێنەڕوو؛ ئەو داتایە نابێت بە inventoryی گشتیی هەموو لەکی بگشتێندرێت. جیاوازیی سەرچاوەکانی هەرسین، کوهدەشت و Oxford هەروا پارێزراوە.
+- دەنگ و چاپ تەنیا بۆ ئەو بانگەشە و locatorانە پێویستن کە پشت بەو جۆرە بەڵگەیە دەبەستن؛ نەبوونی WAV نابێت دەقی سۆرانی، ڕاهێنان یان کلیلی وەڵام بوەستێنێت.
+- کارە جیاوازە ماوەکان بریتین لە: بڕیاری خاوەن پڕۆژە لەسەر سیلابس و ژمارەدانانی فەرمی؛ پێداچوونەوەی فێرکاری/سۆرانی؛ QAی RTL/Unicode/U+200C، مۆبایل، چاپ و accessibility؛ و بڕیاری بڵاوکردنەوە.
+
+**Dispositionی نوێ:** ماتریکسەکە بەڵگەی گەڕاندنەوەی سەرچاوە و سنووری دڵنیاییە؛ تۆماری HOLDی پێشوو نابێت وەک بڕیاری ئێستا بخوێندرێتەوە. هیچ ژمارە، فۆرمی لەکی، سیلابس یان ستانداردێکی نوێ لێرەدا دروست نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
