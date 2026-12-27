@@ -149,7 +149,7 @@ D) =ow بەردەوام لە هارسین بەکاردێت.
 
 ### سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg: University of Bamberg Press. §3.13.2، بەشەکانی 3.13.2.1–3.13.2.2، لاپەڕەکانی 152–157. DOI: 10.20378/irb-51703.
-- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. نموونە دیاریکراوەکان بە ناوبژیوانی بێلەلی (2021) گێڕدراونەتەوە.
+- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە. نموونە دیاریکراوەکان بە ناوبژیوانی بێلەلی (2021) گێڕدراونەتەوە.
 - Lazard, Gilbert. 1992b. بەراوردەکانی توخمە کردارەییەکان بە ناوبژیوانی بێلەلی (2021) باس کراون.
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. DOI: 10.48564/unibafd-53x0k-zxv69.
 
