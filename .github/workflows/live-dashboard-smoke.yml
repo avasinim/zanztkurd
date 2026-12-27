@@ -11,7 +11,6 @@ on:
       - "lessons/catalog.html"
       - "courses/kelhuri-grammar/**"
       - "kelhuri-orthography.html"
-      - "kelhuri-orthography-appendices.html"
       - "kelhuri-orthography-lesson-*.html"
 
 permissions:
@@ -26,7 +25,7 @@ jobs:
         run: |
           set -euo pipefail
           base="https://avasinim.github.io/zanztkurd"
-          orthography=(kelhuri-orthography.html kelhuri-orthography-appendices.html)
+          orthography=(kelhuri-orthography.html)
           for n in $(seq -w 1 12); do orthography+=("kelhuri-orthography-lesson-${n}.html"); done
           for attempt in 1 2 3 4 5; do
             ok=1
