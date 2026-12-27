@@ -124,4 +124,17 @@
 **سەرچاوەی پشتڕاستکردنەوە:** DOI و PDFی De Gruyter بۆ Rasekh-Mahand؛ PDFی ژورنالی *Theory and Practice in Language Studies* بۆ Kazemi. ئەم پشکنینە کتێبناسی و سنووری شێوەزار پشتڕاست دەکاتەوە، نەک پەسەندی تەواوی ناوەڕۆکی زمانەوانی.
 
 
+## ١٠. پشکنینی کتێبناسیی مۆدیولی جۆرەکانی ڕستە و لکاندن — ٢٧ی کانوونی یەکەمی ٢٠٢٦
+
+سەرچاوەی سەرەکیی مۆدیولی پێشنیارکراو لە کتێبی Sara Belelli (2021) پشتڕاست کراوەتەوە. ناونیشانی §3.14 لە *The Laki variety of Harsin: Grammar, texts, lexicon* لە لاپەڕەی چاپکراوی ١٩٥ دەست پێدەکات؛ Coordination لە ١٩٥، Subordination لە ١٩٧، Complement clauses لە ١٩٧، Relative clauses لە ١٩٩، Adverbial clauses لە ٢٠٢ و Conditional clauses لە ٢٠٨ هاتوون. کتێبەکە لە University of Bamberg Press، ٢٠٢١، Bamberg Studies in Kurdish Linguistics 2، DOI: 10.20378/irb-51703 بڵاوکراوەتەوە.
+
+سەرچاوەی لاوەکیی Fattah بە شێوەی ئەم کتێبناسییە ڕێکخرایەوە:
+
+Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters. xxii + 919 p.
+
+**چاکسازیی دەقی فێرخواز:** شوێنی چاپ لە «Paris» بۆ «Leuven» گۆڕدرا و زانیاریی زنجیرە و ژمارەی پەڕەکان زیاد کران. هەروەها ڕوون کراوەتەوە کە نموونە لاوەکییەکانی Fattah لەم مۆدیولەدا لە ڕێگەی Belelli وەرگیراون؛ ئەمە پشکنینی سەربەخۆی چاپی Fattah یان بەڵگەی ڕاستەوخۆی کۆرپەسی هەرسین نییە.
+
+**پشکنینی نووسین:** فۆتری ئاڤاسین ١؛ سێ «ی» ٠؛ U+FFFD ٠؛ نیشانەکانی bidi ٠. هیچ فۆرم یان یاسای زمانەوانی نەگۆڕدراوە.
+
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
