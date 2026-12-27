@@ -1,4 +1,5 @@
 \set ON_ERROR_STOP on
+CREATE ROLE anon NOLOGIN;
 CREATE ROLE authenticated NOLOGIN;
 CREATE SCHEMA auth;
 CREATE TABLE auth.users (
