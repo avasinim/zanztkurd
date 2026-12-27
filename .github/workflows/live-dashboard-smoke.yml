@@ -11,7 +11,7 @@ on:
       - "laki/**"
       - "courses/kelhuri-grammar/**"
       - "kelhuri-orthography.html"
-      - "orthography/**"
+      - "kelhuri-orthography-lesson-*.html"
       - ".github/workflows/live-dashboard-smoke.yml"
 permissions:
   contents: read
