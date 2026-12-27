@@ -120,6 +120,7 @@ def main() -> int:
         "Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.json": "Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md",
         "Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.json": "Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md",
         "Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.json": "Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md",
+        "Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.json": "Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md",
         "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.json": "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md",
         "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.json": "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md",
         "Course2_Lesson02_Harsini_Nouns_Noun_Phrase_Ezafe_Learner_Draft_2026-12-21.json": "Course2_Lesson02_Harsini_Nouns_Noun_Phrase_Ezafe_Learner_Draft_2026-12-21.md",
