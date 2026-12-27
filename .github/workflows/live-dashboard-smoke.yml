@@ -8,6 +8,8 @@ on:
       - ".github/workflows/live-dashboard-smoke.yml"
       - "dashboard.html"
       - "student-dashboard.html"
+      - "lessons/catalog.html"
+      - "courses/kelhuri-grammar/**"
 
 permissions:
   contents: read
@@ -23,13 +25,19 @@ jobs:
           base="https://avasinim.github.io/zanztkurd"
           for attempt in 1 2 3 4 5; do
             ok=1
-            for path in dashboard.html student-dashboard.html 'dashboard.html?smoke=1'; do
+            for path in dashboard.html student-dashboard.html 'dashboard.html?smoke=1' lessons/catalog.html courses/kelhuri-grammar/index.html; do
               file="$(mktemp)"
               status="$(curl -sS -L --max-time 20 -D "${file}.headers" -o "$file" -w '%{http_code}' "$base/$path")" || status=000
               echo "$path HTTP $status"
               grep -iE '^(location|cache-control|age|etag|x-cache|via):' "${file}.headers" || true
               if [ "$status" != 200 ]; then ok=0; fi
-              if [ "$path" = student-dashboard.html ]; then
+              if [ "$path" = lessons/catalog.html ]; then
+                grep -q 'language==="kalhuri"' "$file" || ok=0
+                grep -q '../courses/kelhuri-grammar/index.html' "$file" || ok=0
+              elif [ "$path" = courses/kelhuri-grammar/index.html ]; then
+                grep -q 'lesson-20.html' "$file" || ok=0
+                grep -q 'style.css' "$file" || ok=0
+              elif [ "$path" = student-dashboard.html ]; then
                 grep -q 'noindex' "$file" || ok=0
               else
                 grep -q 'student-dashboard.html' "$file" || ok=0
