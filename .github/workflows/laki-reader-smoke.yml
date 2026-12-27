@@ -27,8 +27,8 @@ jobs:
           grep -Fq 'marked@15.0.7' <<< "$reader"
           grep -Fq 'dompurify@3.2.4' <<< "$reader"
           grep -Fq 'DOMPurify.sanitize' <<< "$reader"
-          grep -Eq 'Proposed_[A-Za-z0-9_-]+' <<< "$reader"
-          grep -Eq 'Supplementary_[A-Za-z0-9_-]+' <<< "$reader"
+          grep -Fq 'Proposed_[A-Za-z0-9_-]+' <<< "$reader"
+          grep -Fq 'Supplementary_[A-Za-z0-9_-]+' <<< "$reader"
           echo "Reader shell and sanitizer loaded."
 
           c1="$(curl -fsSL --retry 3 --max-time 30 "$base/laki-course-1.html")"
