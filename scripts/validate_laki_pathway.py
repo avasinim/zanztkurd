@@ -131,6 +131,7 @@ def main() -> int:
         "Course2_Lesson15_Harsini_Present_Clitic_Copula_Learner_Draft_2026-12-21.json": "Course2_Lesson15_Harsini_Present_Clitic_Copula_Learner_Draft_2026-12-21.md",
         "Course2_Lesson16_Harsini_Discourse_Particles_and_Additive_Clitic_Learner_Draft_2026-12-21.json": "Course2_Lesson16_Harsini_Discourse_Particles_and_Additive_Clitic_Learner_Draft_2026-12-21.md",
         "Course2_Lesson17_Harsini_Personal_Endings_Learner_Draft_2026-12-21.json": "Course2_Lesson17_Harsini_Personal_Endings_Learner_Draft_2026-12-21.md",
+        "Course2_Lesson18_Harsini_Infinitive_and_Past_Participle_Learner_Draft_2026-12-21.json": "Course2_Lesson18_Harsini_Infinitive_and_Past_Participle_Learner_Draft_2026-12-21.md",
     }
     for assessment_name, expected_lesson in expected_assessments.items():
         assessment_path = assessment_dir / assessment_name
