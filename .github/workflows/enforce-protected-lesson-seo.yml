@@ -1,4 +1,4 @@
-name: Enforce public lesson SEO
+name: Enforce protected lesson noindex
 
 on:
   push:
@@ -8,13 +8,13 @@ permissions:
   contents: write
 
 jobs:
-  enforce-index:
+  enforce-noindex:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout
         uses: actions/checkout@v4
 
-      - name: Set indexable robots metadata on public lessons
+      - name: Set noindex metadata on authentication-protected lessons
         shell: python
         run: |
           from pathlib import Path
@@ -22,12 +22,14 @@ jobs:
 
           paths = list(Path("lessons").glob("[0-9][0-9][0-9].html"))
           paths += list(Path("lessons").glob("course-2-*.html"))
+          paths += list(Path(".").glob("kurmanji-course-*-lesson-*.html"))
+          paths += list(Path(".").glob("kurmanji-dengnasi-lesson-*.html"))
 
           for path in paths:
               text = path.read_text(encoding="utf-8")
               updated, count = re.subn(
                   r'<meta\s+name=["\']robots["\'][^>]*>',
-                  '<meta name="robots" content="index,follow">',
+                  '<meta name="robots" content="noindex,follow">',
                   text,
                   count=1,
                   flags=re.I,
@@ -35,7 +37,7 @@ jobs:
               if count == 0:
                   updated = re.sub(
                       r'(<head[^>]*>)',
-                      r'\1\n  <meta name="robots" content="index,follow">',
+                      r'\1\n  <meta name="robots" content="noindex,follow">',
                       text,
                       count=1,
                       flags=re.I,
@@ -47,10 +49,10 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add lessons/*.html
+          git add lessons/*.html kurmanji-course-*-lesson-*.html kurmanji-dengnasi-lesson-*.html
           if git diff --cached --quiet; then
             echo "No lesson SEO changes needed."
             exit 0
           fi
-          git commit -m "seo: allow public lesson indexing"
+          git commit -m "seo: keep protected lessons out of search indexes"
           git push
