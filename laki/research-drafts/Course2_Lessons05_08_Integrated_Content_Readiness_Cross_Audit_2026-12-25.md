@@ -120,3 +120,13 @@ Lessons 05–08 are structured Sorani teaching drafts about Harsin-specific ling
 No renumbering, syllabus-manifest update, catalogue edit, `main` change, production-data change, merge or deployment was performed. All four lessons remain **HOLD** pending the gates above.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## نوێکردنەوەی خاڵی glossی `bad=yān=a` لە وانەی ٥ — 2026-12-27
+
+ڕوونکردنەوەی learner draftی وانەی ٥ زیاد کرا: دابەشکردنی سەرچاوە `bad=BP.3PL=IND` ـە؛ `=yān` و `=a` دوو نیشانەی جیاوازن لە glossدا و نابێت وەک یەک کلیتیکی جێناوی تێکەڵ بکرێن. ئەم ڕوونکردنەوەیە تەنیا glossی سەرچاوە پارێزراو دەکات و کارکردنی فراوانتر بۆ `=a` لە ئەنجامی نموونەی تاکەوە گشتی ناکات.
+
+SHAی learner draftی نوێ: `7881743f06ec0944a5fa4b1ae1e619bf0aef6d10`.
+
+ئەم نوێکردنەوەیە تێبینیی کۆنی «glossی `bad=yān=a` پێویستی بە ڕوونکردنەوە هەیە» بە ڕوونکردنەوەی سنووردار وەڵام دەدات؛ پشکنینی نوێی چاپ/WAV یان پەسەندی قسەکەر بانگەشە ناکرێت.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
