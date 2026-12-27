@@ -63,7 +63,8 @@ jobs:
                 fi
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
                 grep -q "کەڵهوڕی" "$file" || ok=0
-                grep -q "lesson-content" "$file" || ok=0
+                grep -q "<main>" "$file" || ok=0
+                grep -q "lesson-name" "$file" || ok=0
               elif [[ "$path" == style.css* ]]; then
                 head -n 1 "$file" | grep -q "^@import .*Noto+Sans+Arabic" || ok=0
                 grep -q "lesson-content code,.lesson-sources code,.app-body code,.app-source code{font-family:inherit" "$file" || ok=0
