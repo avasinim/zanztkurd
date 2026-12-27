@@ -173,7 +173,7 @@
 
 ## سەرچاوەکان
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.9–§3.9.4، لاپەڕە چاپکراوەکانی ١٢٦–١٢٨؛ بە تایبەتی §3.9.1 پ.126، §3.9.2 پ.127، §3.9.3–§3.9.4 پ.128. DOI: 10.20378/irb-51703.
-2. Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: études linguistiques et dialectologiques*. لاپەڕە ٦٥٤ (فۆرمی zim(is)sānal وەک لە Belelli گوازراوەتەوە؛ پێویستی بە پشکنینی سەرچاوەی ڕەسەن هەیە).
+2. Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە، لاپەڕە ٦٥٤ (فۆرمی zim(is)sānal وەک لە Belelli گوازراوەتەوە؛ پێویستی بە پشکنینی سەرچاوەی ڕەسەن هەیە).
 
 **دۆخی بەڵگە:** لاپەڕە چاپکراوەکانی ١٢٦–١٢٨ و نیشانە دەنگییەکان بپشکنرێن؛ نموونەکانی کۆرپەس لە فۆرمە گوازراوەکان جیا بکرێنەوە؛ دەنگ و کۆنتێکستی نموونەکان بپشکنرێن؛ زمانەوانێکی شارەزا بە هارسینی دەقی فێرکاری پەسەند بکات. فۆرمەکان بەبێ بەڵگە بۆ هەموو لەکی گشتی مەگوازرێنەوە. ئەم پشکنینە بۆ بەڵگەی تایبەتە و دەقی سۆرانی ناوەستێنێت؛ پەسەندی قسەکەر مەرجی گشتی نییە.
 
