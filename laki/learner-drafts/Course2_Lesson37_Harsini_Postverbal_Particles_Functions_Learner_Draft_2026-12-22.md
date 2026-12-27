@@ -125,7 +125,7 @@
 ### ١٢. سەرچاوەکان
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.13.2.2، لاپەڕەکانی ١٥٥–١٥٧، نموونەکانی (٣٠١)–(٣٠٣)، (٣٠٨) و نموونەی `=ow`. DOI: https://doi.org/10.20378/irb-51703.
 
-Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. نموونە لاوەکییەکان وەک لەلایەن Belelli (2021:156–157) ئاماژەیان پێدراوە.
+Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە. نموونە لاوەکییەکان وەک لەلایەن Belelli (2021:156–157) ئاماژەیان پێدراوە.
 
 
 ### ١٣. پەیوەندی بە وانەکانی ١٤ و ٢٨
