@@ -125,7 +125,7 @@ D) بکەری ناوی و بەشداربووی ڕابردوو یەک فۆرمن.
 
 ### سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg: University of Bamberg Press. §3.13.1، p.145؛ §3.13.9.1، p.176؛ §3.13.9.2، p.177؛ §3.14.2.3. DOI: 10.20378/irb-51703.
-- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. پێناسەی بەشداربووی ڕابردوو و نموونەی (354) لە ڕێگەی Belelli (2021) ـەوە هاتوون.
+- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە. پێناسەی بەشداربووی ڕابردوو و نموونەی (354) لە ڕێگەی Belelli (2021) ـەوە هاتوون.
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. DOI: 10.48564/unibafd-53x0k-zxv69.
 
 **دۆخی بەڵگە:** لاپەڕەکانی 176–177 و نموونەکانی (354)–(355) لە چاپی سەرچاوەدا بپشکنرێن؛ دەنگی کۆرپەس بپشکنرێت و قسەکەری هارسین پەسەندی بکات. شێوە و واتای سەرچاوە بەبێ بەڵگە مەگۆڕە. ئەم پشکنینە تەنیا بۆ فۆرم و بانگەشە تایبەتە ناپشتڕاستکراوەکانە؛ دەقی سۆرانی ئامادەیە و پەسەندی قسەکەر یان گوێگرتنی WAV مەرجی گشتیی تەواوکردن نین.
