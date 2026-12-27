@@ -98,3 +98,16 @@ Learner draft SHA: `0d900802a5256b082776e4399cd10b8270f01081`; commit: `42164f03
 The Sorani learner prose is ready; final placement and numbering remain pending owner-approved syllabus alignment. Harsin examples remain source-bounded; `EU?` and other uncertainty markers are preserved. Speaker/audio checks are evidence-specific, not a general prerequisite for Sorani text completion. This addendum does not authenticate the 24-theme outline or resolve the historical 35–40 numbering conflict.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Addendum — owner-approved Sorani learner-language decision and draft status (2026-12-26)
+
+The project owner has explicitly confirmed that both Laki courses are to be completed in Sorani. Laki-language learner prose, Harsin speaker approval, and blanket audio/print sign-off are not general prerequisites for completing the Sorani learner drafts. Any earlier HOLD wording that made those blanket requirements is historical and is superseded by this decision.
+
+- The 40 `Course2_LessonNN` filenames are current draft identifiers, not 40 formally approved syllabus lessons.
+- The 24-theme outline remains proposed; historical continuity index 35–77 is a separate archival record. The conflicting historical records for 35–40 must not be conflated with current draft IDs 35–40.
+- Current learner drafts preserve Harsin-specific scope, source form, segmentation, gloss, meaning, analysis, locators, and uncertainty. Specific WAV/print checks remain only for claims that need that exact evidence.
+- Sorani content completion can continue independently of audio retrieval or speaker review. Editorial review, syllabus approval/numbering, and technical QA remain separate workstreams.
+
+**Disposition:** Sorani learner content is the working language for both courses. This addendum does not approve the 24-theme outline, renumber drafts, or authorize live catalog/manifest changes.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
