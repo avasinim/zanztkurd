@@ -704,3 +704,27 @@
 - enrollment و هەڵگرتنی پێشکەوتنی قوتابی بە هەژماری ڕاستەقینە تاقی نەکراوەتەوە؛ production Supabase، migration و داتای قوتابی دەست‌کاری نەکراون.
 
 **بڕیاری ئەرشیف:** کارەکانی PR #336، #342 و #344، ژمارەکانی کاتەلۆگ، دۆخی sitemap، SHAی deployment و ئەنجامی CI تۆمار کران. ئەنجامی live smoke لە `in_progress` بۆ `success` نوێ کرایەوە. سنوورە ماوەکان بە ئاشکرا پارێزراون.
+
+
+## ٦٠. پشتڕاستکردنەوەی کۆتاییی تاقیکردنەوەکانی لەکی — ٢٧ی کانوونی یەکەمی ٢٠٢٦
+
+ئەم بەشە تەنیا ئەنجامی نوێی کۆمیتی `908963deb83ee645031313eaa4d8015338c560a4` زیاد دەکات؛ بەشەکانی پێشوو و تۆمارەکانی پشکنینی گشتیی ماڵپەڕ بەجێ دەهێڵێت.
+
+### ٦٠.١. ئەنجامی Live smoke و Pages
+- Live dashboard smoke run `52120411390` بە `success` تەواو بوو؛ jobی `probe` و هەنگاوی `Probe public dashboard routes` هەردووکیان سەرکەوتوون.
+- Pages build and deployment run `52120409593` بە `success` تەواو بوو.
+- `build`، `validate`، `validate-laki-pathway`، `deploy` و `enforce-noindex` هەموویان بە `success` تەواو بوون.
+- `Supabase Preview` بەهۆی `Remote migration versions not found in local migrations directory` شکستی هێنا. ئەم کارەی لەکی migrationی نوێی Supabaseی پێویست نەکردووە؛ هیچ migration یان داتای production دەستکاری نەکراوە.
+
+### ٦٠.٢. پشکنینی ژمارە و لینکەکانی دوو کۆرس
+- پشکنینی Git tree لە کۆمیتی سەرەوە ٤٩ فایل JSONی assessment پشتڕاست کردەوە: Course1 = ٩ و Course2 = ٤٠.
+- پشکنینی HTMLی `laki-course-1.html`: ٢٠ لینکی readerی جیاواز و بێ دووبارەبوونەوە.
+- پشکنینی HTMLی `laki-course-2.html`: ٤٥ لینکی readerی جیاواز و بێ دووبارەبوونەوە.
+- خوێنەری گشتی `laki/reader.html` لە `main` هەیە؛ live smoke بۆ خوێنەر و ٤٩ JSONی assessment ڕێڕەوی گشتی پشکنین دەکات، لەگەڵ schemaVersion=1، پێنج پرسیار و correctOptionی دروست.
+
+### ٦٠.٣. سنووری ئەنجام
+- ئەم پشکنینە ژمارەی فایلەکان، لینکەکانی HTML و سەرکەوتنی live smoke دەسەلمێنێت؛ پشکنینی بینراوی دەستیی هەموو ڕەفتاری RTL، مۆبایل، چاپ و accessibility لە هەموو ئامێرەکاندا نییە.
+- ٤٩ assessmentی کارلێککەر بە مانای تۆمارکردنی وانەکان لە student dashboard یان runtimeێکی جیاوازی فەرمی نییە؛ هەڵگرتنی پێشکەوتنی فێرخواز زیاد نەکراوە.
+- یەکلاکردنەوەی سیلابسی مێژوویی و ژمارەدانانی فەرمی هێشتا بەڵگەی سەرچاوەیی دەوێت؛ ژمارەی فایل بە ژمارەی فەرمیی وانە ناگۆڕدرێت.
+
+**بڕیاری پاشکۆ:** پشکنینی Live smokeی کۆمیتی `908963deb83ee645031313eaa4d8015338c560a4` سەرکەوتووە و ژمارەی ٤٩ assessment و ٦٥ لینکی گشتیی دەقی فێرخواز (٢٠ + ٤٥) پشتڕاست کراونەتەوە. `Supabase Preview` بە جیاوازی وەک شکستی migrationی پێشوو تۆمار کرا؛ هیچ کاری production data نەکرا.
