@@ -167,7 +167,7 @@ A) yak  B) -ir-  C) wiž=im  D) -yā-
 
 ### ١٤. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.3.3، لاپەڕە چاپکراوەکانی ١٠٠–١٠٣. DOI: https://doi.org/10.20378/irb-51703.
-- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: études linguistiques et dialectologiques*. لاپەڕەکانی ٢٩٢ و ٦١٧ (وەک لەلایەن بێلێلی ئاماژەی پێدراوە).
+- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە؛ لاپەڕەکانی ٢٩٢ و ٦١٧ (وەک لەلایەن بێلێلی ئاماژەی پێدراوە).
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
 
 **سنووری پشکنینی بەڵگە:** دەقی فێرخواز بە سۆرانی ئامادەیە؛ پەسەندی گشتیی قسەکەری هەرسین و پشکنینی گشتیی چاپ/دەنگ مەرجی تەواوکردنی ئەم دەقە نین. پشکنینی ئامانجدار تەنیا بۆ خشتەی ٩ و لاپەڕەکانی ١٠٠–١٠٣، locatorی گفتوگۆی `laki_conv_1` لە 14:57–15:01، و هاوتایی `=a`ی `IND/DRCT` لە نموونەکانی (123) و (124) دەمێنێتەوە. نموونەکانی Fattah هەروا وەک بەڵگەی دووەم جیا دەکرێنەوە؛ ئەم نادڵنیاییانە ڕێگر نین لە خوێندنەوەی وانەکە بە سۆرانی.
