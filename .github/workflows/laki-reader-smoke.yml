@@ -35,9 +35,9 @@ jobs:
           c2="$(curl -fsSL --retry 3 --max-time 30 "$base/laki-course-2.html")"
           c1_count="$(printf '%s' "$c1" | grep -o 'laki/reader.html?course=1&file=' | wc -l)"
           c2_count="$(printf '%s' "$c2" | grep -o 'laki/reader.html?course=2&file=' | wc -l)"
-          test "$c1_count" -eq 21
+          test "$c1_count" -eq 20
           test "$c2_count" -eq 45
-          echo "Course pages expose all 21 + 45 reader links."
+          echo "Course pages expose all 20 active Course 1 + 45 Course 2 reader links."
 
           check_raw() {
             local file="$1"
