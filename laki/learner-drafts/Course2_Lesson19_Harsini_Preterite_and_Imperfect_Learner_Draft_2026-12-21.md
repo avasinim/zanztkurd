@@ -158,7 +158,7 @@ D) هەمان کۆتایی کەسییە.
 
 ### سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §§3.13.7.1–3.13.7.2، لاپەڕەکانی 169–172؛ خشتەی 14؛ نموونەکانی (342)–(347). DOI: 10.20378/irb-51703.
-- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. لاپەڕەکانی 376 و 378، وەک لەلایەن Belelli ـەوە ئاماژەیان پێدراوە.
+- Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە؛ لاپەڕەکانی 376 و 378، وەک لەلایەن Belelli ـەوە ئاماژەیان پێدراوە.
 
 **دۆخی بەڵگە:** دەقی فێرخواز بە سۆرانی ئامادەیە. پشکنینی خشتەی 14 و نموونەکانی (342)–(347) تەنیا بۆ شوێنی `=a` لە ڕستەی ئەرێنی/نەفی و شیکردنەوەی نادڵنیای `-ā-` لە نموونەی (346) دەمێنێتەوە؛ ئەم خاڵانە بە نیشانەی نادڵنیایی پارێزراون و پەسەندی قسەکەر یان WAV مەرجی گشتیی تەواوکردنی وانە نین.
 
