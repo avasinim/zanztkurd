@@ -1,22 +1,31 @@
 name: Live dashboard smoke check
 
 on:
-  workflow_run:
-    workflows: ["pages build and deployment"]
-    types: [completed]
+  push:
     branches: [main]
+    paths:
+      - "dashboard.html"
+      - "student-dashboard.html"
+      - "script.js"
+      - "lessons/catalog.html"
+      - "laki/**"
+      - "courses/kelhuri-grammar/**"
+      - "kelhuri-orthography.html"
+      - "kelhuri-orthography-lesson-*.html"
+      - ".github/workflows/live-dashboard-smoke.yml"
 permissions:
   contents: read
 
 jobs:
   probe:
-    if: ${{ github.event.workflow_run.conclusion == 'success' }}
     runs-on: ubuntu-latest
     steps:
       - name: Probe public dashboard routes
         shell: bash
         run: |
           set -euo pipefail
+          echo 'Waiting 90 seconds for GitHub Pages deployment to finish.'
+          sleep 90
           base="https://avasinim.github.io/zanztkurd"
           orthography=(kelhuri-orthography.html)
           for n in $(seq -w 1 12); do orthography+=("kelhuri-orthography-lesson-${n}.html"); done
