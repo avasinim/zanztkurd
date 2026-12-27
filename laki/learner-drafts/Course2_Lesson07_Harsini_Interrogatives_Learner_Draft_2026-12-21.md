@@ -177,7 +177,7 @@ kī بە واتای «کێ؟» دێت و بۆ پرسیارکردن لەسەر ک
 **تێبینیی سەرچاوە:** نموونەکانی (١٦٠)، (١٦١)، (١٦٨) و (١٦٥) لە Fattah (2000) گوازراونەتەوە؛ ئەوانە بە نموونەی ڕاستەوخۆی کۆرپەسی هارسینی تێکەڵ مەکە. لە (١٦١)دا هەرچەند نووسەر دەڵێت kām تەنیا لە یەک نموونەی هارسینی هەیە، بەڵام سەرچاوەی هەمان ڕستە Fattah (2000:682) ـە؛ ئەم ناهاوتاییە تا ڕوونکردنەوەی زیاتر بە کراوەیی پارێزراوە.
 
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.5، لاپەڕە چاپکراوەکانی ١٠٧–١١١. DOI: 10.20378/irb-51703.
-2. Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: études linguistiques et dialectologiques*. Paris: Association pour l'avancement des études iraniennes، لاپەڕەکانی ٦٨٢، ٦٨٦–٦٨٧، ٦٩٠ (وەک لە Belelli گوازراوەتەوە).
+2. Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە، لاپەڕەکانی ٦٨٢، ٦٨٦–٦٨٧، ٦٩٠ (وەک لە Belelli گوازراوەتەوە).
 
 **دۆخی بەڵگە:** لاپەڕەکانی ١٠٧–١١١ و فۆرمەکانی `ča/če/čī` و `kām/mar` بۆ پشکنینی وردی چاپ/کۆرپەس ماونەتەوە. نموونە گوازراوەکانی Fattah لە نموونەکانی ڕاستەوخۆی کۆرپەسی هارسین جیا پارێزراون؛ هیچ گشتاندنێک لەسەر بنەمایان دروست ناکرێت.
 
