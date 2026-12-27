@@ -71,7 +71,7 @@ jobs:
                 grep -q 'DOMPurify.sanitize' "$file" || { path_ok=0; ok=0; }
                 grep -q 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$file" || { path_ok=0; ok=0; }
               elif [[ "$path" == laki/assessments/*.json ]]; then
-                python3 - "$file" <<'PY'
+                if python3 - "$file" <<'PY'
           import json, sys
           data = json.load(open(sys.argv[1], encoding="utf-8"))
           assert data.get("schemaVersion") == 1
