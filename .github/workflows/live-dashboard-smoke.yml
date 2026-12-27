@@ -10,6 +10,10 @@ on:
       - "student-dashboard.html"
       - "script.js"
       - "lessons/catalog.html"
+      - "laki/**"
+      - "laki-course-1.html"
+      - "laki-course-2.html"
+      - "scripts/validate_laki_pathway.py"
       - "courses/kelhuri-grammar/**"
       - "kelhuri-orthography.html"
       - "kelhuri-orthography-lesson-*.html"
@@ -63,6 +67,11 @@ jobs:
                   echo "Unexpected Kelhuri appendix link remains in $path"
                   ok=0
                 fi
+              elif [[ "$path" == laki/reader.html* ]]; then
+                grep -q 'marked@15.0.7' "$file" || ok=0
+                grep -q 'dompurify@3.2.4' "$file" || ok=0
+                grep -q 'DOMPurify.sanitize' "$file" || ok=0
+                grep -q 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$file" || ok=0
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
                 grep -q "کەڵهوڕی" "$file" || ok=0
                 grep -q "<main>" "$file" || ok=0

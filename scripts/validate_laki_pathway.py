@@ -35,10 +35,11 @@ def main() -> int:
     landing_path = ROOT / "laki.html"
     course1_path = ROOT / "laki-course-1.html"
     course2_path = ROOT / "laki-course-2.html"
+    reader_path = ROOT / "laki" / "reader.html"
     index_path = ROOT / "lessons" / "index.json"
     sitemap_path = ROOT / "sitemap.xml"
 
-    required = [learning_path, catalog_path, landing_path, course1_path, course2_path, index_path, sitemap_path]
+    required = [learning_path, catalog_path, landing_path, course1_path, course2_path, reader_path, index_path, sitemap_path]
     for path in required:
         if not path.is_file():
             fail(errors, f"Required integration file is missing: {path.relative_to(ROOT)}")
@@ -51,6 +52,7 @@ def main() -> int:
     landing = landing_path.read_text(encoding="utf-8")
     course1 = course1_path.read_text(encoding="utf-8")
     course2 = course2_path.read_text(encoding="utf-8")
+    reader = reader_path.read_text(encoding="utf-8")
 
     if not re.search(r'data-learning-choice=["\']laki["\']', learning):
         fail(errors, "learning.html is missing the South Ring Laki choice")
@@ -97,15 +99,28 @@ def main() -> int:
     if not re.search(r'٢٤ بابەتی پێشنیارکراو', landing) or not re.search(r'ژمارەی کۆرسی فەرمی نین', landing):
         fail(errors, "The Course 2 outline and supplementary 671–695 strand must be distinguished from canonical lesson numbering")
 
-    # Published learner drafts are public GitHub-rendered Markdown resources.
+    for required_reader_feature in (
+        "lang=\"ckb\"", "dir=\"rtl\"", "marked@15.0.7", "dompurify@3.2.4",
+        "DOMPurify.sanitize",
+        "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/",
+        "reader.html?course=",
+        "Proposed_[A-Za-z0-9_-]+",
+    ):
+        if required_reader_feature not in reader:
+            fail(errors, f"The Laki public reader is missing required feature: {required_reader_feature}")
+
+    # Published learner drafts are served through the dedicated public Sorani reader.
     learner_dir = ROOT / "laki" / "learner-drafts"
     course1_drafts = sorted(learner_dir.glob("Course1_*.md"))
-    course2_drafts = sorted(learner_dir.glob("Course2_Lesson[0-9][0-9]_*.md"))
+    course2_drafts = sorted(learner_dir.glob("Course2_*.md"))
     course1_core = [p for p in course1_drafts if re.match(r"Course1_Lesson[0-9][0-9]_", p.name)]
+    course2_core = [p for p in course2_drafts if re.match(r"Course2_Lesson[0-9][0-9]_", p.name)]
     if len(course1_core) != 9:
         fail(errors, f"Expected 9 published Course 1 learner lessons, found {len(course1_core)}")
-    if len(course2_drafts) != 40:
-        fail(errors, f"Expected 40 published Course 2 learner drafts, found {len(course2_drafts)}")
+    if len(course2_core) != 40:
+        fail(errors, f"Expected 40 numbered Course 2 learner drafts, found {len(course2_core)}")
+    if len(course2_drafts) != 45:
+        fail(errors, f"Expected 45 published Course 2 learner and supplementary drafts, found {len(course2_drafts)}")
     for page_name, html, drafts in (
         ("laki-course-1.html", course1, course1_drafts),
         ("laki-course-2.html", course2, course2_drafts),
@@ -114,9 +129,10 @@ def main() -> int:
             if not draft.is_file():
                 fail(errors, f"Published learner draft is missing: {draft.relative_to(ROOT)}")
                 continue
-            url = "https://github.com/avasinim/zanztkurd/blob/main/" + draft.relative_to(ROOT).as_posix()
-            if url not in html:
-                fail(errors, f"{page_name} is missing a public link to {draft.name}")
+            course_number = "1" if page_name == "laki-course-1.html" else "2"
+            reader_url = f"laki/reader.html?course={course_number}&file={draft.name}"
+            if reader_url not in html:
+                fail(errors, f"{page_name} is missing a public reader link to {draft.name}")
 
     try:
         live_index = json.loads(index_path.read_text(encoding="utf-8"))
@@ -168,7 +184,7 @@ def main() -> int:
 
     print(
         "OK: both Laki entry routes, both course preview pages, evidence/status disclosures, "
-        "sitemap, local assets, and live lesson-index separation passed."
+        "sitemap, local assets, dedicated Laki reader links, and live lesson-index separation passed."
     )
     return 0
 
