@@ -146,6 +146,7 @@ def main() -> int:
         "Course2_Lesson30_Harsini_Adjectives_Used_Adverbially_Learner_Draft_2026-12-22.json": "Course2_Lesson30_Harsini_Adjectives_Used_Adverbially_Learner_Draft_2026-12-22.md",
         "Course2_Lesson31_Harsini_Negative_Indefinites_Learner_Draft_2026-12-22.json": "Course2_Lesson31_Harsini_Negative_Indefinites_Learner_Draft_2026-12-22.md",
         "Course2_Lesson32_Harsini_Adpositional_Clitics_and_Verbal_Particles_Learner_Draft_2026-12-22.json": "Course2_Lesson32_Harsini_Adpositional_Clitics_and_Verbal_Particles_Learner_Draft_2026-12-22.md",
+        "Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.json": "Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.md",
     }
     for assessment_name, expected_lesson in expected_assessments.items():
         assessment_path = assessment_dir / assessment_name
