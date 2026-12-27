@@ -31,7 +31,8 @@ create table if not exists public.lesson_progress (
 
 insert into public.courses(id,title,description,total_lessons) values
 ('orthography-kurdik','کۆرسی زانستی و ئەکادێمیکی ڕێنوسی زوانی کوردیک','دەورەی ١؛ ئەلفبێ، پیت، نوسین و سیستەمی ڕێنوسی زوانی کوردیک.',26),
-('phonetics-phonology-kurdik','کۆرسی ئەکادێمیک و زانستی فۆنێتیک و فۆنۆلۆجی زوانی کوردیک','دەورەی ٢؛ فۆنێتیک، فۆنۆلۆجی، ئەکوستیک، درک و توێژینەوە.',25)
+('phonetics-phonology-kurdik','کۆرسی ئەکادێمیک و زانستی فۆنێتیک و فۆنۆلۆجی زوانی کوردیک','دەورەی ٢؛ فۆنێتیک، فۆنۆلۆجی، ئەکوستیک، درک و توێژینەوە.',25),
+('kelhuri-grammar-20','ڕێزمان و مۆرفۆلۆژیی کەڵهوڕی','کۆرسی ڕێزمان و مۆرفۆلۆژیی کەڵهوڕی؛ ٢٠ وانە.',20)
 on conflict(id) do update set title=excluded.title,description=excluded.description,total_lessons=excluded.total_lessons;
 
 alter table public.profiles enable row level security;
