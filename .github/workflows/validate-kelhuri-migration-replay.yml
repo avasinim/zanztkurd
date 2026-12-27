@@ -1,0 +1,51 @@
+name: Validate Kelhuri migration replay (ephemeral PostgreSQL)
+
+on:
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "supabase/migrations/20261226124934_enable_kelhuri_grammar_progress.sql"
+      - "scripts/kelhuri-migration-replay-setup.sql"
+      - "scripts/kelhuri-migration-replay-assertions.sql"
+      - ".github/workflows/validate-kelhuri-migration-replay.yml"
+  push:
+    branches: ["main"]
+    paths:
+      - "supabase/migrations/20261226124934_enable_kelhuri_grammar_progress.sql"
+      - "scripts/kelhuri-migration-replay-setup.sql"
+      - "scripts/kelhuri-migration-replay-assertions.sql"
+      - ".github/workflows/validate-kelhuri-migration-replay.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:17
+        env:
+          POSTGRES_USER: postgres
+          POSTGRES_PASSWORD: postgres
+          POSTGRES_DB: kelhuri_replay
+        ports:
+          - 5432:5432
+        options: >-
+          --health-cmd "pg_isready -U postgres -d kelhuri_replay"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 20
+    env:
+      DATABASE_URL: postgresql://postgres:postgres@localhost:5432/kelhuri_replay
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PostgreSQL client
+        run: sudo apt-get update && sudo apt-get install -y postgresql-client
+      - name: Create isolated Supabase-compatible test scaffolding
+        run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/kelhuri-migration-replay-setup.sql
+      - name: Replay reconstructed migration in disposable PostgreSQL
+        run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f supabase/migrations/20261226124934_enable_kelhuri_grammar_progress.sql
+      - name: Verify access controls, lesson sequence, and 20-lesson completion
+        run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/kelhuri-migration-replay-assertions.sql
