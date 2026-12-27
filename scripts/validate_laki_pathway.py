@@ -104,6 +104,7 @@ def main() -> int:
         "DOMPurify.sanitize",
         "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/",
         "reader.html?course=",
+        "Proposed_[A-Za-z0-9_-]+",
     ):
         if required_reader_feature not in reader:
             fail(errors, f"The Laki public reader is missing required feature: {required_reader_feature}")
@@ -111,12 +112,15 @@ def main() -> int:
     # Published learner drafts are served through the dedicated public Sorani reader.
     learner_dir = ROOT / "laki" / "learner-drafts"
     course1_drafts = sorted(learner_dir.glob("Course1_*.md"))
-    course2_drafts = sorted(learner_dir.glob("Course2_Lesson[0-9][0-9]_*.md"))
+    course2_drafts = sorted(learner_dir.glob("Course2_*.md"))
     course1_core = [p for p in course1_drafts if re.match(r"Course1_Lesson[0-9][0-9]_", p.name)]
+    course2_core = [p for p in course2_drafts if re.match(r"Course2_Lesson[0-9][0-9]_", p.name)]
     if len(course1_core) != 9:
         fail(errors, f"Expected 9 published Course 1 learner lessons, found {len(course1_core)}")
-    if len(course2_drafts) != 40:
-        fail(errors, f"Expected 40 published Course 2 learner drafts, found {len(course2_drafts)}")
+    if len(course2_core) != 40:
+        fail(errors, f"Expected 40 numbered Course 2 learner drafts, found {len(course2_core)}")
+    if len(course2_drafts) != 45:
+        fail(errors, f"Expected 45 published Course 2 learner and supplementary drafts, found {len(course2_drafts)}")
     for page_name, html, drafts in (
         ("laki-course-1.html", course1, course1_drafts),
         ("laki-course-2.html", course2, course2_drafts),
