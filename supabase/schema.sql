@@ -183,6 +183,9 @@ begin
       'course-2-16.html','course-2-17.html','course-2-18.html','course-2-19.html','course-2-20.html',
       'course-2-21.html','course-2-22.html','course-2-23.html','course-2-24.html','course-2-25.html'
     ];
+  elsif p_course_id='kelhuri-grammar-20' then
+    select array_agg('lesson-' || lpad(n::text,2,'0') || '.html' order by n)
+      into lesson_order from generate_series(1,20) as g(n);
   elsif p_course_id='orthography-kurdik' then
     lesson_order := array[
       '017.html','018.html','019.html','020.html','021.html','022.html','023.html','024.html',
@@ -218,8 +221,13 @@ begin
   on conflict(user_id,course_id,lesson_key) do update set completed_at=excluded.completed_at;
 
   select c.total_lessons into total_count from public.courses c where c.id=p_course_id;
-  select count(*) into completed_count from public.lesson_progress lp
-    where lp.user_id=uid and lp.course_id=p_course_id;
+  if p_course_id='kelhuri-grammar-20' then
+    select count(*) into completed_count from public.lesson_progress lp
+      where lp.user_id=uid and lp.course_id=p_course_id and lp.lesson_key=any(lesson_order);
+  else
+    select count(*) into completed_count from public.lesson_progress lp
+      where lp.user_id=uid and lp.course_id=p_course_id;
+  end if;
 
   if completed_count >= array_length(lesson_order,1) then
     new_status := 'completed';
