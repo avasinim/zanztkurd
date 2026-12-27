@@ -216,12 +216,12 @@
 
 **پێوەری هەڵسەنگاندن:** ٦ خاڵ؛ هەر وەڵامێکی دروست ١ خاڵ. لە وەڵامی ١ و ٥دا پاراستنی نادڵنیایی و جیاوازیی گڵۆس مەرجی وەرگرتنی خاڵە.
 
-### سەرچاوەکان
+### ١٢. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.1.3.1، لاپەڕەکانی چاپکراوی ٧٤–٧٧، نموونەکانی (٣٠)–(٤٢). DOI: https://doi.org/10.20378/irb-51703.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. University of Bamberg. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
 
 
-### پەیوەندی بە وانەکانی ٢ و ٤٠
+### ١٣. پەیوەندی بە وانەکانی ٢ و ٤٠
 
 هاوشێوەیی =a لە وانەی ٢٧دا پارتیکڵی ئاماژە و لە وانەی ٢٦دا IND/DRCT/CMPDی جیاواز دەردەخات؛ بۆیە کلیتیکی =a لە هەموو ئەو ئەرکانەدا بە یەک ئەرک دابنەنرێت.
 
