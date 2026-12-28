@@ -751,3 +751,22 @@
 - هیچ migration، داتای production، یان پێکهاتەی runtimeی Supabase لەم پشکنینەدا دەستکاری نەکرا.
 
 **بڕیاری پاشکۆ:** ئەنجامی Live smokeی کۆمیتی 1b83f313 و دۆخی Pages لە کۆمیتی نوێتری 8fd6063 تۆمار کران. پشکنینی پێکهاتەی سەرچاوەی هەردوو پەڕەی کۆرس و خوێنەر زیاد کرا، بەڵام هیچ بانگەشەیەک بۆ پشکنینی بینراوی live نەکرا.
+
+
+## ٦٢. ئەنجامی کۆتاییی deployment و Live smoke بۆ کۆمیتی پاشکۆی ٦١ — ٢٧ی کانوونی یەکەمی ٢٠٢٦
+
+ئەم بەشە تەنیا ئەنجامی کۆتاییی workflowەکانی دوای mergeی PR #349 تۆمار دەکات. کۆمیتی بنەڕەتی: `e285a782dcc5f90bf59d6d8e7a49be6d8a1a25c8`.
+
+### ٦٢.١. ئەنجامی GitHub Pages
+- Pages build and deployment run `52121494311` بە `success` تەواو بوو.
+- هەنگاوی `build`، `deploy` و `report-build-status` هەموویان بە `success` تەواو بوون؛ هەنگاوی `Deploy to GitHub Pages` بە سەرکەوتوویی جێبەجێ کرا.
+
+### ٦٢.٢. ئەنجامی Live smoke و validation
+- Live dashboard smoke run `52121495914` بە `success` تەواو بوو؛ jobی `probe` و هەنگاوی `Probe public dashboard routes` سەرکەوتوون.
+- `Validate lesson navigation` run `52121495882`، `Validate Avasin Laki pathway integration` run `52121495893`، و `Enforce protected lesson noindex` run `52121495905` هەموویان بە `success` تەواو بوون.
+
+### ٦٢.٣. سنوور
+- ئەم ئەنجامانە سەرکەوتنی CI، deployment و پشکنینی ڕێڕەوە گشتییەکان پشتڕاست دەکەنەوە؛ بەڵام جێگرەوەی تاقیکردنەوەی بینراوی دەستیی RTL، مۆبایل، چاپ و accessibility لە ئامێرە جیاوازەکاندا نین.
+- ئەم پاشکۆیە دۆخی بڵاوکردنەوە و تاقیکردنەوەکان تۆمار دەکات؛ بەڵگەی تەواوبوونی پشکنینی زانستیی هەموو وانەکان یان یەکلاکردنەوەی سیلابسی مێژوویی نییە.
+
+**بڕیاری پاشکۆ:** deploymentی GitHub Pages و Live smoke بۆ کۆمیتی `e285a782` سەرکەوتوون. پشکنینەکانی ناوبەری وانە، pathway و noindexیش سەرکەوتوون. ئەمە نوێترین دۆخی پشتڕاستکراوی بڵاوکردنەوەیە.
