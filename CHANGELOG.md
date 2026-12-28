@@ -553,3 +553,9 @@ Commit:
 - پوختەی نوێی وانەی ٩ی PR #590 لە کاتی پشکنینی live ـدا هێشتا لە پەڕەی گشتی نەردەکەوت؛ deployment ـی کۆتایی پشتڕاست نەکراوەتەوە.
 - وردەکاری و سنووری بەڵگە: `courses/kelhuri-grammar/APPENDIX-770-2026-12-28-LIVE-COURSE-VERIFICATION.md`.
 
+## 2026-12-28 — بەڵگەی deployment ـی GitHub Pages بۆ کۆرسی کەڵهوڕ
+- Pages build and deployment بۆ کۆمیتی کۆدی `b354d87f129bd33ab9467ab7eaf14b4751794880`، run `52316169336` — success؛ build و Deploy to GitHub Pages هەردووکیان success.
+- پەڕەی learning کۆرسی ڕێنووسی کەڵهوڕی ١٢ وانە و کۆرسی ڕێزمان ٢٠ وانە پیشان دەدات؛ پەڕەی کۆرسی ڕێزمان و هەندێک وانە ڕاستەوخۆ کرانەوە.
+- پەڕەی وانەی ٩ لە وەرگرتنی وێبدا هێشتا پوختەی پێشوو پیشان دەدا، هەرچەند Pages deployment سەرکەوتوو بوو؛ ناوەڕۆکی پوختەی نوێ تا پشکنینی browserی دووبارە بە live text پشتڕاستکراو ناژمێردرێت.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-771-2026-12-28-PAGES-DEPLOYMENT-PROOF.md`.
+
