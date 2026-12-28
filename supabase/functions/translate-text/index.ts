@@ -1,8 +1,10 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
+import { BodyTooLargeError, readBoundedJson } from "../_shared/http.ts";
 
 const ALLOWED_ORIGIN = "https://avasinim.github.io";
 const ALLOWED_LANGUAGES = new Set(["en", "ar", "tr", "fa", "az", "ru", "de", "fr", "es", "ckb"]);
 const MAX_TEXT_LENGTH = 5000;
+const MAX_BODY_BYTES = 32 * 1024;
 
 function json(data: unknown, status = 200, origin = ALLOWED_ORIGIN) {
   return new Response(JSON.stringify(data), {
@@ -38,8 +40,9 @@ Deno.serve(async (req: Request) => {
 
   let body: { text?: unknown; target?: unknown };
   try {
-    body = await req.json();
-  } catch {
+    body = await readBoundedJson<{ text?: unknown; target?: unknown }>(req, MAX_BODY_BYTES);
+  } catch (error) {
+    if (error instanceof BodyTooLargeError) return json({ error: "Request body too large" }, 413);
     return json({ error: "Invalid JSON body" }, 400);
   }
 
