@@ -335,3 +335,10 @@
 - 6/6 فەنکشنی SECURITY DEFINER ـی baseline search_path ـی بەتاڵیان هەیە.
 - validator و workflow ـی تایبەت زیاد کران: scripts/validate_supabase_schema.py و .github/workflows/validate-supabase-schema.yml.
 - ئەمە چاکسازیی فایلە بنەڕەتییەکانە؛ هیچ migration، production Supabase، هەژمار یان داتای قوتابی دەست‌کاری نەکرا.
+
+## پاشکۆی 2026-12-28 — بڵاوکردنەوە و تاقیکردنەوەی پێشکەوتنی کەڵهوڕ
+- PR #351 یەکخرایەوە؛ release validator و workflow ـی کەڵهوڕ لە Pull Request ـەکاندا چالاکن.
+- Pages deployment run `52229088164` بۆ کۆمیتی `bf82716d9c974df14d4be5c35aeeef7aa13e16c5` سەرکەوتوو بوو.
+- Artifact ـی deployment لەگەڵ main بە blob SHA یەکسانە؛ ٢٠/٢٠ پەڕەی وانە script ـی پێشکەوتن و Supabaseیان هەیە و کاتەلۆگ ٢٠ لینکەکەی دروستە.
+- Snapshot ـی crawler بۆ وانەی ١ کۆن دەرکەوت؛ بەڵام artifact نوێی Pages ناوەڕۆکی main ـی نوێی تێدایە. تاقیکردنەوەی browser ـی بەکارهێنەر و force refresh هێشتا جیاوازە.
+- هیچ production DB، migration، هەژمار، secret یان داتای قوتابی دەست‌کاری نەکرا. پاشکۆی ورد: `courses/kelhuri-grammar/APPENDIX-2026-12-28-PROGRESS-RELEASE-VERIFICATION.md`.
