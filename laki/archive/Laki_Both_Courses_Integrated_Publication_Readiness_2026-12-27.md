@@ -2116,3 +2116,36 @@ artifact ـەکە candidate preview ـی test-only ـە؛ warning ـی ناو JS
 هەنگاوی داهاتوو پشکنینی ڕیزبەندی و ژمارەی خشتە/لیست، و بەراوردی هەڵبژێردراوی source-to-rendered text ـە؛ پاشان ئەگەر هەڵەیەک دەرکەوت، چاکسازیی renderer و regression test. چالاکسازیی فەرمیی دوو کۆرسەکە هێشتا ئەنجام نەدراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٣٢. پشکنینی ساختاریی سەرچاوە بەرامبەر HTML بۆ هەموو ٤٩ وانە — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### PR و ئەنجامی CI
+- PR #479، `test(laki): audit Markdown-to-HTML structural fidelity`، بە کۆمیتی `f8094dd07f9fa8e35ab657e427e12586a30c49e1` تێکەڵ کرا.
+- هەرسێ پشکنینی PR سەرکەوتوون: Laki pathway integration، lesson navigation، و test-only runtime preview.
+- تاقیکردنەوەی نوێ بۆ ژمارەی عەرەبی/فارسی، pipe لە ناو inline-code، ونبوونی list item و HTML nesting ـی نادروست زیاد کرا.
+- workflow ئێستا پشکنینی fidelity دەکات و report ـی JSON لەگەڵ preview ـەکە بۆ ٧ ڕۆژ هەڵدەگرێت.
+
+### ئەنجامی report ـی ٤٩ وانە
+<badge>49/49 PASS</badge>
+- ٤٩ لە ٤٩ وانە: هیچ جیاوازییەکی ساختاری لە metric ـە پشکنراوەکاندا نییە.
+- سەردێڕەکان: ٩٣٦ (h1=49، h2=196، h3=580، h4=111)؛ سەرچاوە و HTML یەکسانن.
+- خشتەکان: ١١٥؛ ٣٧٢ خانەی سەردێڕ (th) و ١٨٠٨ خانەی ناوەڕۆک (td)؛ ژمارەکان یەکسانن.
+- لیستەکان: ٣٥٧ لیستی ژمارەدار، ٤٩٥ لیستی خاڵ‌دار، ٢٩٩٧ دانەی list item؛ سەرچاوە و HTML یەکسانن. ژمارەی Unicode ـی وەک ١ و ۲ لە پشکنینەکەدا بە دروستی هەژمار دەکرێن.
+- blockquote=1 و horizontal rule=4؛ سەرچاوە و HTML یەکسانن.
+- هیچ هەڵەی nesting یان tag ـی داخراوی ماوە لە ٤٩ HTML ـەکەدا تۆمار نەکراوە.
+
+### بەڵگەی artifact
+- Workflow run: `52262416289`، run number 30.
+- Artifact ID: `18037430199`، ناو: `laki-test-only-preview-52262416289`.
+- SHA-256 digest ـی ZIP: `90001345570165d25e1d26afd8b4ec9baace8d26c9911f6b14e03bca5e75b865`.
+- پێکهاتە: preview JSON، summary JSON و `preview-fidelity-audit.json`.
+- report ـی audit: `status=pass`، `lessonCount=49`، `passedLessons=49`، `failedLessons=0`.
+
+### سنووری ئەم سەلماندنە
+ئەم پشکنینە یەکسانیی پێکهاتەی Markdown/HTML دەسەلمێنێت: سەردێڕ، خشتە و خانەکان، لیست و دانەکانیان، blockquote و tag nesting. بەڵام بەراوردی واتای وشەبەوشە، gloss، دروستیی نموونەی زمانەوانی، ڕێنووسی لەکی، سەرچاوە و بڕیاری زانستی ناکات. بۆیە PASS ـی ئەم audit ـە بە مانای پەسەندکردنی زانستیی هەموو وانەکان نییە.
+
+### بڕیاری پاراستن
+ئەم گۆڕانکارییە تەنیا script، regression tests و CI ـی preview ـی test-only زیاد دەکات. هیچ runtime route، registry، migration، Supabase row، enrollment، progress، profile یان quiz result ناگۆڕێت. چالاکسازیی فەرمیی دوو کۆرسەکە هێشتا پێویستی بە تۆمارکردنی course/lesson لە runtime، route mapping، completion contract و تاقیکردنەوەی test/staging هەیە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
