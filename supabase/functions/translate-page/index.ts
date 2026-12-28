@@ -201,7 +201,7 @@ Deno.serve(async (req: Request) => {
     const total = texts.reduce((sum: number, t: string) => sum + t.length, 0);
     if (total > 5000) return json({ error: "Batch too large" }, 413, headers);
 
-    const translations: string[] = [];
+    const translations: (string | null)[] = [];
     for (const text of texts as string[]) {
       translations.push(await translateOne(text, target));
     }
