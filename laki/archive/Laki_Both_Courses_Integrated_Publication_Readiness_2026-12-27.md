@@ -2596,3 +2596,26 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 ٤. هیچکامیان بە تەنیا بەڵگەی مافی چالاککردنی کۆرسەکانی لەکی یان زیادکردنی course row و lesson_content نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٤٧. پشکنینی نموونەیی policy، quiz، library و data effects لە recovery migration ـەکان — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+ئەم پشکنینە بەشێکی دیکەی دەقەکانی recovery ـی production دەخوێنێتەوە. تا ئێستا ٢٨ لە ٣٤ فایل بە شێوەی دەقی پشکنراون؛ ئەمە پشکنینی تەواوی SQL semantics یان جێبەجێکردن نییە.
+
+### دەرئەنجامە گرنگەکان
+- **Quiz results:** `20261009171955_create_student_scoped_quiz_results` خشتەی `lesson_quiz_results`، RLS و مۆڵەتی insert/update/delete بۆ authenticated دروست دەکات. لەگەڵ ئەوەی RLS بە user_id سنووردارە، دەقی migration ـەکە بە تەنیا سەلمێنەری ئەوە نییە کە نمرە و `passed` لەلایەن سێرڤەرەوە هەڵسەنگێندرێن؛ نابێت وەک سیستەمی تاقیکردنەوەی دژە‌دەستکاری وەسف بکرێت.
+- **Feedback و reaction:** migration ـەکانی `20261010085738` تا `20261010090229` policy، column grants، view و trigger دەگۆڕن. هەندێک گۆڕانکاری داتا و کۆکردنەوەی ژمارەی reaction لەخۆدەگرن؛ `SECURITY DEFINER` ـی trigger function و مۆڵەتەکانی پێویستیان بە بەراوردی وردی schema ـی ئێستا هەیە.
+- **Site feedback:** `20261010090624` خشتەی feedback، policy ـی تەنیا approved بۆ خوێندنەوە و trigger ـی ناچارکردنی pending دروست دەکات. `20261010090909` دوو RPC ـی moderation بە `SECURITY DEFINER` زیاد دەکات. `20261010091214` grant ـی public زیاد دەکات؛ ئەم grant ـە دەبێت لەگەڵ RLS و trigger ـی live بەیەکەوە هەڵبسەنگێندرێت.
+- **Library و Storage:** `20261010105417` bucket ـی `avasin-library` و policy ـی خوێندنەوەی فایل بە بنەمای bucket_id دروست دەکات. دۆخی ئێستای production پێویستی بە پەیوەندی بە `library_books` و `is_published` هەیە؛ policy ـی recovery ـی سەرەتایی بە تەنیا هەمان پاراستن نادات.
+- **Owner policy و student data:** `20261012113925` policy ـە فراوانەکانی owner دەشکێنێتەوە بۆ action ـە جیاوازەکان و هەندێک policy ـی خوێندنەوەی student دەگۆڕێت. ئەمە گۆڕانکاریی authorization ـە، نەک تەنیا performance optimization.
+- **Progression bypass:** `20261012113025` بۆ site owner bypass ـی enrollment/verification و ڕیزبەندی وانەکان ڕێکدەخات و ڕیزبەندی Course 2 ـی کوردی بۆ ٣٢ وانە دەناسێنێت؛ Laki لە لیستی course ID ـەکاندا نییە.
+- **Function search_path:** `20261012113654` search_path ـی `student_has_enrollment` بەتاڵ دەکات؛ پێویستە body ـی فەنکشنەکە fully-qualified بێت و لەگەڵ دۆخی live بگونجێت.
+
+### دەرئەنجامی بۆ Laki
+١. هیچ یەک لەم recovery record ـانە Laki course ID، Laki lesson key یان mapping ـی وانەکانی لەکی زیاد ناکات.
+٢. quiz JSON ـی فێرکاریی لەکی نابێت بەبێ server-side scoring و persistence ـی پشتڕاستکراو وەک assessment ـی فەرمی بەکاربهێنرێت.
+٣. هەر policy ـی library/lesson_content کە تەنیا bucket یان enrollment بپشکنێت، دەبێت لەگەڵ دۆخی ئێستای published-file و `can_read_lesson_content` بەراورد بکرێت.
+٤. ٦ فایل هێشتا لەو ٣٤ recovery record ـەدا بە وردی نەخوێندراون؛ بۆیە پشکنینەکە هێشتا نموونەییە.
+٥. هیچ SQL جێبەجێ نەکرا و هیچ داتای production نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
