@@ -1,0 +1,40 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261010090909
+-- Remote name: add_owner_site_feedback_moderation_rpcs
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+create or replace function public.admin_list_site_feedback(p_status text default 'pending')
+returns table(id uuid, display_name text, rating smallint, body text, moderation_status text, created_at timestamptz)
+language plpgsql stable security definer
+set search_path = ''
+as $$
+begin
+ if not public.is_site_owner() then raise exception 'NOT_SITE_OWNER'; end if;
+ if p_status not in ('pending','approved','rejected','all') then raise exception 'INVALID_STATUS'; end if;
+ return query
+ select f.id, f.display_name, f.rating, f.body, f.moderation_status, f.created_at
+ from public.site_feedback_submissions f
+ where p_status = 'all' or f.moderation_status = p_status
+ order by f.created_at desc limit 200;
+end;
+$$;
+create or replace function public.admin_moderate_site_feedback(p_feedback_id uuid, p_status text)
+returns boolean
+language plpgsql security definer
+set search_path = ''
+as $$
+begin
+ if not public.is_site_owner() then raise exception 'NOT_SITE_OWNER'; end if;
+ if p_status not in ('approved','rejected','pending') then raise exception 'INVALID_STATUS'; end if;
+ update public.site_feedback_submissions set moderation_status = p_status where id = p_feedback_id;
+ if not found then raise exception 'FEEDBACK_NOT_FOUND'; end if;
+ return true;
+end;
+$$;
+revoke all on function public.admin_list_site_feedback(text) from public, anon;
+revoke all on function public.admin_moderate_site_feedback(uuid,text) from public, anon;
+grant execute on function public.admin_list_site_feedback(text) to authenticated;
+grant execute on function public.admin_moderate_site_feedback(uuid,text) to authenticated;

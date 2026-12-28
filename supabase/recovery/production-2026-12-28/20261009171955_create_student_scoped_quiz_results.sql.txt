@@ -1,0 +1,37 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261009171955
+-- Remote name: create_student_scoped_quiz_results
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+create table if not exists public.lesson_quiz_results (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  lesson_id text not null,
+  passed boolean not null default false,
+  score integer not null default 0 check (score >= 0),
+  total_questions integer not null default 0 check (total_questions >= 0),
+  passed_at timestamptz,
+  updated_at timestamptz not null default now(),
+  primary key (user_id, lesson_id)
+);
+alter table public.lesson_quiz_results enable row level security;
+drop policy if exists "students read own quiz results" on public.lesson_quiz_results;
+create policy "students read own quiz results"
+  on public.lesson_quiz_results for select to authenticated
+  using ((select auth.uid()) = user_id);
+drop policy if exists "students insert own quiz results" on public.lesson_quiz_results;
+create policy "students insert own quiz results"
+  on public.lesson_quiz_results for insert to authenticated
+  with check ((select auth.uid()) = user_id);
+drop policy if exists "students update own quiz results" on public.lesson_quiz_results;
+create policy "students update own quiz results"
+  on public.lesson_quiz_results for update to authenticated
+  using ((select auth.uid()) = user_id)
+  with check ((select auth.uid()) = user_id);
+drop policy if exists "students delete own quiz results" on public.lesson_quiz_results;
+create policy "students delete own quiz results"
+  on public.lesson_quiz_results for delete to authenticated
+  using ((select auth.uid()) = user_id);
+grant select, insert, update, delete on public.lesson_quiz_results to authenticated;

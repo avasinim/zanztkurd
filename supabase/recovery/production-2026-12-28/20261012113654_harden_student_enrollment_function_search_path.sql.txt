@@ -1,0 +1,9 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261012113654
+-- Remote name: harden_student_enrollment_function_search_path
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+ALTER FUNCTION public.student_has_enrollment(text) SET search_path = '';

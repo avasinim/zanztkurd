@@ -1,0 +1,21 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261008060447
+-- Remote name: restore_owner_admin_editor_roles
+-- Statement array order preserved; not original migration file bytes.
+-- SANITIZATION: 2 email literal(s) replaced with [REDACTED_EMAIL].
+-- DO NOT copy into supabase/migrations/ or execute.
+
+update auth.users
+set raw_app_meta_data = coalesce(raw_app_meta_data, '{}'::jsonb)
+  || jsonb_build_object(
+       'roles',
+       jsonb_build_array('owner','admin','editor')
+     )
+where lower(email) = lower('[REDACTED_EMAIL]');
+
+insert into public.site_owners (user_id)
+select id
+from auth.users
+where lower(email) = lower('[REDACTED_EMAIL]')
+on conflict (user_id) do nothing;

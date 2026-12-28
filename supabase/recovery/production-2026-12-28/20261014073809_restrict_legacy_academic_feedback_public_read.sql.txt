@@ -1,0 +1,9 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261014073809
+-- Remote name: restrict_legacy_academic_feedback_public_read
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+DROP POLICY IF EXISTS "Academic feedback content is publicly readable" ON public.academic_feedback;

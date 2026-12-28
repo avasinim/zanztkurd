@@ -1,0 +1,48 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261010090624
+-- Remote name: add_public_homepage_site_feedback
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+create table if not exists public.site_feedback_submissions (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid references auth.users(id) on delete set null,
+  display_name text,
+  rating smallint not null check (rating between 1 and 5),
+  body text,
+  moderation_status text not null default 'pending' check (moderation_status in ('pending','approved','rejected')),
+  created_at timestamptz not null default now(),
+  constraint site_feedback_body_length check (body is null or (char_length(trim(body)) between 1 and 1000)),
+  constraint site_feedback_has_content check (body is not null or rating is not null),
+  constraint site_feedback_name_length check (display_name is null or char_length(trim(display_name)) <= 80)
+);
+alter table public.site_feedback_submissions enable row level security;
+revoke all on public.site_feedback_submissions from anon, authenticated;
+grant select (id, display_name, rating, body, created_at, moderation_status) on public.site_feedback_submissions to anon, authenticated;
+grant insert (display_name, rating, body, user_id) on public.site_feedback_submissions to anon, authenticated;
+drop policy if exists site_feedback_read_approved on public.site_feedback_submissions;
+create policy site_feedback_read_approved on public.site_feedback_submissions for select to anon, authenticated using (moderation_status = 'approved');
+drop policy if exists site_feedback_public_submit on public.site_feedback_submissions;
+create policy site_feedback_public_submit on public.site_feedback_submissions for insert to anon, authenticated with check (
+ moderation_status = 'pending' and
+ (user_id is null or user_id = (select auth.uid())) and
+ (body is null or char_length(trim(body)) between 1 and 1000) and
+ (display_name is null or char_length(trim(display_name)) <= 80)
+);
+create index if not exists site_feedback_status_created_idx on public.site_feedback_submissions(moderation_status, created_at desc);
+create or replace function public.guard_site_feedback_submission() returns trigger language plpgsql security invoker set search_path = '' as $$
+begin
+  new.moderation_status := 'pending';
+  new.created_at := now();
+  if new.user_id is not null and new.user_id is distinct from (select auth.uid()) then
+    raise exception 'Invalid submitter';
+  end if;
+  if new.body is not null then new.body := nullif(trim(new.body), ''); end if;
+  if new.display_name is not null then new.display_name := nullif(trim(new.display_name), ''); end if;
+  return new;
+end;
+$$;
+drop trigger if exists guard_site_feedback_submission on public.site_feedback_submissions;
+create trigger guard_site_feedback_submission before insert on public.site_feedback_submissions for each row execute function public.guard_site_feedback_submission();

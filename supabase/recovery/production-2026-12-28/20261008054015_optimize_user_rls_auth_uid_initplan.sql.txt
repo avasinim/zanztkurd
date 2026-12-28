@@ -1,0 +1,9 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261008054015
+-- Remote name: optimize_user_rls_auth_uid_initplan
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+drop policy if exists "enrollments own read" on public.enrollments; create policy "enrollments own read" on public.enrollments for select to public using ((select auth.uid()) = user_id); drop policy if exists "progress own read" on public.lesson_progress; create policy "progress own read" on public.lesson_progress for select to public using ((select auth.uid()) = user_id); drop policy if exists "profiles own insert" on public.profiles; create policy "profiles own insert" on public.profiles for insert to public with check ((select auth.uid()) = id); drop policy if exists "profiles own read" on public.profiles; create policy "profiles own read" on public.profiles for select to public using ((select auth.uid()) = id); drop policy if exists "profiles own update" on public.profiles; create policy "profiles own update" on public.profiles for update to public using ((select auth.uid()) = id) with check ((select auth.uid()) = id); drop policy if exists "site owners own read" on public.site_owners; create policy "site owners own read" on public.site_owners for select to public using ((select auth.uid()) = user_id);

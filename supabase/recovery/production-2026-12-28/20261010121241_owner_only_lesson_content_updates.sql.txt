@@ -1,0 +1,9 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261010121241
+-- Remote name: owner_only_lesson_content_updates
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+create policy "Site owner can update lesson content" on public.lesson_content for update to authenticated using (is_site_owner()) with check (is_site_owner());

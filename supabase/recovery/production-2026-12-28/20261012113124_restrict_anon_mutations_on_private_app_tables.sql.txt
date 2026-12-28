@@ -1,0 +1,10 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261012113124
+-- Remote name: restrict_anon_mutations_on_private_app_tables
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+REVOKE INSERT, UPDATE, DELETE ON TABLE public.courses, public.enrollments, public.lesson_progress, public.lesson_quiz_results, public.library_books, public.profiles, public.site_owners FROM anon;
+REVOKE SELECT ON TABLE public.site_owners, public.enrollments, public.lesson_progress, public.lesson_quiz_results, public.profiles FROM anon;

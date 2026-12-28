@@ -1,0 +1,9 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261008054043
+-- Remote name: make_site_owner_table_only_authority
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+create or replace function public.is_site_owner() returns boolean language sql stable security definer set search_path = public, auth as $$ select exists (select 1 from public.site_owners so where so.user_id = auth.uid()); $$;

@@ -1,0 +1,60 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261010085738
+-- Remote name: add_academic_feedback_and_reactions
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+create table if not exists public.academic_feedback (
+  id uuid primary key default gen_random_uuid(),
+  user_id uuid not null references auth.users(id) on delete cascade,
+  author_name text not null default 'بەشداربووی ئەکادێمی',
+  body text not null check (char_length(btrim(body)) between 1 and 1000),
+  created_at timestamptz not null default now()
+);
+create index if not exists academic_feedback_created_at_idx on public.academic_feedback (created_at desc);
+alter table public.academic_feedback enable row level security;
+grant select on public.academic_feedback to anon, authenticated;
+grant insert, delete on public.academic_feedback to authenticated;
+drop policy if exists "Academic feedback is publicly readable" on public.academic_feedback;
+create policy "Academic feedback is publicly readable" on public.academic_feedback for select to anon, authenticated using (true);
+drop policy if exists "Signed-in users can post their own academic feedback" on public.academic_feedback;
+create policy "Signed-in users can post their own academic feedback" on public.academic_feedback for insert to authenticated with check ((select auth.uid()) = user_id);
+drop policy if exists "Users can delete their own academic feedback" on public.academic_feedback;
+create policy "Users can delete their own academic feedback" on public.academic_feedback for delete to authenticated using ((select auth.uid()) = user_id);
+
+create or replace function public.set_academic_feedback_author_name()
+returns trigger
+language plpgsql
+set search_path = ''
+as $$
+declare profile_name text;
+begin
+  select nullif(btrim(p.full_name), '') into profile_name
+  from public.profiles p
+  where p.id = new.user_id;
+  new.author_name := coalesce(profile_name, 'بەشداربووی ئەکادێمی');
+  return new;
+end;
+$$;
+drop trigger if exists academic_feedback_author_name_trigger on public.academic_feedback;
+create trigger academic_feedback_author_name_trigger
+before insert on public.academic_feedback
+for each row execute function public.set_academic_feedback_author_name();
+
+create table if not exists public.academic_reactions (
+  user_id uuid not null references auth.users(id) on delete cascade,
+  reaction_type text not null check (reaction_type in ('agree', 'like')),
+  created_at timestamptz not null default now(),
+  primary key (user_id, reaction_type)
+);
+alter table public.academic_reactions enable row level security;
+grant select on public.academic_reactions to anon, authenticated;
+grant insert, delete on public.academic_reactions to authenticated;
+drop policy if exists "Academic reactions are publicly readable" on public.academic_reactions;
+create policy "Academic reactions are publicly readable" on public.academic_reactions for select to anon, authenticated using (true);
+drop policy if exists "Users can add their own academic reactions" on public.academic_reactions;
+create policy "Users can add their own academic reactions" on public.academic_reactions for insert to authenticated with check ((select auth.uid()) = user_id);
+drop policy if exists "Users can remove their own academic reactions" on public.academic_reactions;
+create policy "Users can remove their own academic reactions" on public.academic_reactions for delete to authenticated using ((select auth.uid()) = user_id);

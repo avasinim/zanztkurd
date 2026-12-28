@@ -1,0 +1,17 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261010085829
+-- Remote name: protect_academic_feedback_user_ids
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+drop policy if exists "Academic feedback is publicly readable" on public.academic_feedback;
+drop policy if exists "Users can read their own academic feedback" on public.academic_feedback;
+create policy "Users can read their own academic feedback" on public.academic_feedback for select to authenticated using ((select auth.uid()) = user_id);
+revoke select on public.academic_feedback from anon;
+grant select on public.academic_feedback to authenticated;
+create or replace view public.academic_feedback_public as
+select id, author_name, body, created_at
+from public.academic_feedback;
+grant select on public.academic_feedback_public to anon, authenticated;
