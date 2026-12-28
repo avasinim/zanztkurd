@@ -2533,3 +2533,22 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 هەمان کۆمیت لە CI ـدا هێشتا workflow ـی `Supabase Preview` بەهۆی `Remote migration versions not found in local migrations directory` شکستی هێناوە. ئەو کێشەیە جیاوازە لە live smoke و چارەسەر نەکراوە. هیچ DB write، migration repair، push، reset یان apply ئەنجام نەدراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٤٤. ئەرشیفی recovery بۆ ٣٤ migration ـی production — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+لە PR #503 پاکێجێکی recovery بۆ ٣٤ تۆماری migration کە لە mapping ـی local ـدا هاوتایان نەبوو، زیاد و merge کرا. پەڕگەکان لە `supabase/recovery/production-2026-12-28/` دانراون، هەموویان بە پاشگری `.sql.txt` و لە دەرەوەی `supabase/migrations/`؛ بۆیە وەک migration ـی جێبەجێکراو یان ئامادەی replay پێشکەش ناکرێن.
+
+### سەرچاوە و سنووری دروستکردنەوە
+- سەرچاوە: production `supabase_migrations.schema_migrations`، خانەکانی `version`، `name` و `statements`.
+- ڕیزبەندی statement array پارێزراوە؛ ئەم پەڕگانە دروستکردنەوەی دەقن لە تۆماری داتابەیس، نە کۆپیی بایت‌بەبایتی فایلە ڕەسەنەکانی migration. کۆمێنت و فۆرماتکردنی سەرەتایی ڕەنگە لەدەست چووبێت.
+- لە پەڕگەی `20261008060447_restore_owner_admin_editor_roles` دوو literal ـی ئیمەیڵ بە `[REDACTED_EMAIL]` گۆڕدراون؛ ئەو پەڕگەیە تەواو وەک SQL ـی ڕەسەن نییە و نابێت جێبەجێ بکرێت.
+- scan ـی خۆکار بۆ JWT، private key، service-role، password، API-key، bearer و phone-like pattern هیچ هاوتایەکی نەدۆزییەوە؛ ئەمە گەرەنتیی نەبوونی هەموو زانیاریی هەستیار نییە.
+
+### CI و پاراستن
+- PR #503: `preview-adapter`، `validate` و `validate-laki-pathway` سەرکەوتوون.
+- `Supabase Preview` لە PR ـدا skipped بوو، چونکە preview branch لە Supabase integration ـدا ناچالاکە.
+- هیچ فایلێک لە `supabase/migrations/` زیاد نەکرا؛ هیچ migration repair، db push، reset، apply یان production DB write ئەنجام نەدرا.
+- ئەم پاکێجە بە تەنیا migration history ڕێک ناخاتەوە و مۆڵەتی replay نییە. پێویستە SQL ـەکان بە deployment records، backup و schema ـی ئێستا بەراورد بکرێن و migration ـە دوو جیاوازەکە و پێنج فایلە local ـی بێ هاوتا بە جیا پشکنین بکرێن.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
