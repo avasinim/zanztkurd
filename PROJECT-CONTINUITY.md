@@ -342,3 +342,9 @@
 - Artifact ـی deployment لەگەڵ main بە blob SHA یەکسانە؛ ٢٠/٢٠ پەڕەی وانە script ـی پێشکەوتن و Supabaseیان هەیە و کاتەلۆگ ٢٠ لینکەکەی دروستە.
 - Snapshot ـی crawler بۆ وانەی ١ کۆن دەرکەوت؛ بەڵام artifact نوێی Pages ناوەڕۆکی main ـی نوێی تێدایە. تاقیکردنەوەی browser ـی بەکارهێنەر و force refresh هێشتا جیاوازە.
 - هیچ production DB، migration، هەژمار، secret یان داتای قوتابی دەست‌کاری نەکرا. پاشکۆی ورد: `courses/kelhuri-grammar/APPENDIX-2026-12-28-PROGRESS-RELEASE-VERIFICATION.md`.
+
+## پاشکۆی 2026-12-28 — Edge Function body limits
+- PR #353 یەکخرایەوە؛ `translate-page` و `translate-text` لە پێش JSON parsing ـەوە سنووری streaming ـی 32 KiB ـیان هەیە.
+- 4 Deno tests و Deno type-check سەرکەوتوون؛ کۆدی fallback ـی nullable بە شێوەی دروست type کرا.
+- ئەم چاکسازییە authorization یان rate limit ـی کەس/IP زیاد ناکات؛ ئەو دوو مەترسییە هێشتا لە پاشکۆی پاراستندا ماون.
+- هیچ Supabase function deploy، production setting، DB، migration یان student data دەست‌کاری نەکرا.
