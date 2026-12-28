@@ -385,3 +385,8 @@
 - هەموو CI ـی PR #582 success؛ HTML بەشەکانی هاوسەنگی هەیە.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-767-2026-12-28-LESSON-03-SOURCE-INTEGRITY.md`.
 - هیچ production DB، migration، student data، secret یان setting دەست‌کاری نەکرا.
+
+## پاشکۆی #768 — پشکنینی static ـی ٢٠ وانە (2026-12-28)
+- ٢٠/٢٠ وانە main، section ـە هاوسەنگەکان و ناوبەری وانەکانیان هەیە؛ وشەکانی سەرچاوە/کتێب/لاپەڕە و دەقی ناوخۆیی لە وانەکانی ١–١٩ نەدۆزرایەوە.
+- workflow ـەکانی release، research package، navigation، Laki test preview و noindex success؛ live smoke لە کاتی تۆماردا in_progress.
+- وردەکاری و سنوور: `courses/kelhuri-grammar/APPENDIX-768-2026-12-28-20-LESSON-STATIC-AUDIT.md`.
