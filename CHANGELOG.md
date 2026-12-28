@@ -516,5 +516,5 @@ Commit:
 - وانەی ٨ هێشتا فۆرمی نوێی گۆڕانی کردار نییە؛ تا کاتی دۆزینەوەی فۆرمی ڕەسەن، هیچ فۆرمێک بە خەمڵاندن پڕ ناکرێتەوە.
 - CI ـی release، research package، lesson navigation، Laki test-only preview و protected noindex بۆ کۆمیتی `fa716c838f1ad76913ef39ad95e188d70d1689fe` success بوون؛ Live dashboard smoke لە کاتی تۆماردا in_progress بوو و Pages deployment ـی نوێ بە success پشتڕاست نەکرایەوە.
 - هیچ production Supabase، migration، داتای قوتابی، هەژمار، secret یان setting دەست‌کاری نەکرا.
-- پاشکۆی تەواو و ژمارەدار: `courses/kelhuri-grammar/APPENDIX-765-2026-12-28-LEARNER-CONTENT-CLEANUP.md`.
+- پاشکۆی تەواو و ژمارەدار: `courses/kelhuri-grammar/APPENDIX-765-2026-12-28-LEARNER-CONTENT-CLEANUP.md`؛ لە PR #572 یەکخرایەوە.
 
