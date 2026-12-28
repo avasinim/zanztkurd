@@ -485,3 +485,5 @@ Commit:
 - PR #353 یەکخرایەوە: shared streaming JSON reader و سنووری 32 KiB بۆ `translate-page` و `translate-text` زیاد کران؛ body ـی گەورە 413 و JSON ـی نادروست 400 وەردەگرێت.
 - چوار تاقیکردنەوەی Deno و type-check ـی هەردوو Edge Function سەرکەوتوون.
 - rate limit ـی کەس/IP و authorization هێشتا کاری داهاتوون؛ هیچ Edge Function ـێک لە production deploy نەکرا.
+
+- PR #371 (`a8b3262`): strengthen isolated PostgreSQL 15 profile student-number collision and immutability tests. All pre-merge CI passed; no production database or student data changes.
