@@ -3,7 +3,7 @@
 > ئەم فایلە سندی یەکگرتوی بەردەوامی پرۆژەی «ئەکادێمای ئاڤاشین — zanztkurd» ـە.
 > مەبەستی ئەوەیە هەر گفتوگۆیەکی نوێ یا هەر هەژمارێکی نوێ بتوانێت بەبێ دەست‌پێ‌کردنەوە لە سەرەتا، لە خاڵی ڕاستەقینەی کارەکەوە بەردەوام بێت.
 
-**کۆتا نوێکردنەوە:** 2026-11-21  
+**کۆتا نوێکردنەوە:** 2026-12-28  
 **خاڵی کاری ئێستا:** دەورەی ١ و دەورەی ٢ تۆمارکراون؛ کارە داهاتووەکان لەسەر بنەمای COURSE-REGISTRY.md و کۆتا دۆخی repository بەردەوام دەبن.
 
 ## 1. ناسنامەی پرۆژە
@@ -348,3 +348,13 @@
 - 4 Deno tests و Deno type-check سەرکەوتوون؛ کۆدی fallback ـی nullable بە شێوەی دروست type کرا.
 - ئەم چاکسازییە authorization یان rate limit ـی کەس/IP زیاد ناکات؛ ئەو دوو مەترسییە هێشتا لە پاشکۆی پاراستندا ماون.
 - هیچ Supabase function deploy، production setting، DB، migration یان student data دەست‌کاری نەکرا.
+
+
+## پاشکۆی بەردەوامی — چاکسازیی ژماردنی وانەی ڕێنووسی کوردی (2026-12-28)
+- پشکنینی supabase/schema.sql دەرخستی کە کۆرسی orthography-kurdik لە seed ـدا ٢٦ وانەی هەیە، بەڵام completion RPC ـی bootstrap ژمارەی ٤٢ پەڕەی سەرچاوەی بە وانەی سەربەخۆ دەژمارد.
+- لە lessons/performance.html، ٤٢ پەڕە بە ٢٦ وانەی لۆژیکی گرووپ کراون؛ migration ـی 20261123230000_enforce_lesson_completion_prefix.sql پێشتر هەمان ژماردنی گرووپی جێبەجێ کردبوو.
+- supabase/schema.sql ئێستا هەمان ژماردنی ٢٦ وانەی لۆژیکی لە bootstrap ـدا بەکار دەهێنێت؛ تەواوبوون بە total_count پێوانە دەکرێت.
+- scripts/validate_supabase_schema.py ئەم ژمارە و گرووپانە دەپارێزێت.
+- PR #356 merged؛ commit: 4d6be4bf13b05158abd15f91c10cef65064cfbe6.
+- CI: دوو validate و validate-laki-pathway هەموویان success.
+- مەودا: تەنها static/bootstrap source؛ هیچ migration یان production DB جێبەجێ نەکرا. ئەم چاکسازییە بەڵگەی چاکبوونی دۆخی production نیە و تەنها baseline ـی نوێی bootstrap ڕێک دەخات.

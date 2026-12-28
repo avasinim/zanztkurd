@@ -49,3 +49,11 @@
 - 4 Deno unit tests سەرکەوتوون؛ `deno check` بۆ هەردوو function ـەکەش سەرکەوتوو بوو. PR run: `52229808120`.
 - تێبینیی کۆن ڕاستکرایەوە: serialization و retry ـی provider 429، rate limit ـی کەس/IP نیە. ئەم PR ـە authorization یان quota ـی durable زیاد ناکات.
 - ئەمە گۆڕانکاریی source ـە؛ هیچ Supabase Edge Function ـێک deploy نەکرا، و هیچ production setting، DB، migration، secret یان داتای قوتابی دەست‌کاری نەکرا.
+
+
+## پاشکۆی سێیەم — هاوتاکردنی ژماردنی ڕێنووسی کوردی لە Bootstrap (2026-12-28)
+- orthography-kurdik لە course seed ـدا total_lessons = 26 ـە، بەڵام ٤٢ page key ـی ناو lesson_order هەیە؛ ئەم ٤٢ پەڕەیە لە داشبۆرددا بە ٢٦ وانەی لۆژیکی گرووپ کراون.
+- migration ـی 20261123230000_enforce_lesson_completion_prefix.sql ژماردنی گرووپی ٢٦ وانەیی جێبەجێ دەکات؛ bootstrap schema پێشتر ٤٢ پەڕەی بە وانەی لۆژیکی دەژمارد و کۆرس بە ٢٦/٤٢ ناتەواو دەهێشتەوە.
+- PR #356، merge commit 4d6be4bf13b05158abd15f91c10cef65064cfbe6، bootstrap complete_lesson لەگەڵ هەمان ژماردنی گرووپی migration هاوتا کرا؛ validator ـیش زیاد کرا.
+- CI ـی دووبارەکراوەوە: validate (٢ job) و validate-laki-pathway هەموویان success.
+- هیچ migration، production SQL، student data، secret یان setting نەگۆڕدرا؛ ئەمە تەنها چاکسازیی bootstrap/static validation ـە.
