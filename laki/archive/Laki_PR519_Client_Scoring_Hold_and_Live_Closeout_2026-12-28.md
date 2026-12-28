@@ -32,3 +32,37 @@
 هیچ Supabase table، row، function، policy، migration، enrollment، progress یان quiz result نەگۆڕدرا. هیچ Git history rewrite نەکرا. سەرکەوتنی Pages deployment بە مانای activation ـی کۆرسەکان لە learner enrollment/progression runtime نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+---
+
+# پاشکۆی نوێ — PR #522: بەڵگەی ستانداردنەبوونی ڕێنووسی لەکی
+
+**بەروار:** ٢٨ی کانوونی یەکەمی ٢٠٢٦  
+**PR:** https://github.com/avasinim/zanztkurd/pull/522  
+**کۆمیتی تێکەڵکردن:** `34f799c151e557c8b248a00a78f29633c3b50998`
+
+## گۆڕانکاری
+- لە پەڕەی کۆرسی یەکەمدا توێژینەوەی Ahmadi, Azin, Belelli و Anastasopoulos (2023) زیاد کرا.
+- بەشی 2.4، لاپەڕەی چاپکراوی 56، بۆ ئەو خاڵە بەکارهاتووە کە لەکی سیستەمی نووسین/ڕێنووسی ستانداردی هاوبەشی دانپێدانراوی نییە.
+- پەڕەکە بە ڕوونی جیاوازیی نێوان فۆرمی سەرچاوە و هەڵبژاردەی ڕێنووسی ئاڤاسین دەپارێزێت؛ ڕێنماییی ئاڤاسین وەک پێشنیاری پرۆژەیی دەناسێنێت، نە ستانداردی هەموو قسەکەرانی لەکی.
+- هیچ نموونەی نوێی زمانەوانی یان یاسای شێوەزاری دروست نەکرا.
+
+## پشکنین و بڵاوکردنەوە
+- PR checks: Validate Avasin Laki pathway integration، Validate lesson navigation، Validate Laki test-only runtime preview — هەموویان success.
+- Main workflows: Laki reader live smoke، Laki test-only runtime preview، lesson navigation، noindex و pathway validation — هەموویان success.
+- GitHub Pages build/deployment: https://github.com/avasinim/zanztkurd/actions/runs/52294093836 — success.
+- Laki reader live smoke: https://github.com/avasinim/zanztkurd/actions/runs/52294096157 — success.
+- Main SHA: `34f799c151e557c8b248a00a78f29633c3b50998`.
+
+## سنووری گۆڕانکاری
+- تەنیا پەڕەی پێشاندانی Course 1 گۆڕدرا.
+- هیچ Supabase table/row/function/policy/migration، enrollment، progress یان quiz result نەگۆڕدرا.
+- ئەم پشکنینانە بڵاوکردنەوەی پەڕەکە پشتڕاست دەکەنەوە، نە تەواوبوونی سیلابسی ڕێنووسی سەرەتایی یان activation ـی learner runtime.
+
+## کاری ماوە
+- سیلابسی ڕێنووسی سەرەتایی بە وانەیەکی بەڵگەدار و پێکهاتەیەکی دیاریکراو تەواو بکرێت؛ نابێت وانەکانی فۆنۆلۆژیی هەرسین بە شوێنی وانەکانی ڕێنووسی گشتی دابنرێن.
+- پێداچوونەوەی ٤٠ ڕەشنووسی Course 2 لەگەڵ بەڵگەی چاپکراو و metadata ـی شێوەزار بەردەوام بێت.
+- migration-history drift و runtime integration هێشتا پێش‌مەرجی activation ـن.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
