@@ -2759,6 +2759,8 @@ Validator ـی نوێ یەکسانیی کۆدەکانی repository دەسەلم�
 - ٤٩ فایل و ٢٤٥ پرسیار پشکنران.
 - ٢٤٥ فیلدی `correctOption` لە سەرچاوە گشتییەکاندا هەیە؛ کلیلەکانی وەڵام لە GitHub ـی گشتی دەستپێگەیشتن‌پێکراون.
 - پشکنینی وردتر هەمان ٢٤٥ فیلدی `explanation` ـیش لە فایلە گشتییەکاندا پشتڕاست دەکاتەوە؛ بۆیە تەنیا کلیل نییە، ڕوونکردنەوەی نمرەدانیش دەردەکەوێت.
+- هەروەها SQL ـی recovery ـی `lesson_quiz_results` نیشان دەدات کە ڕۆڵی authenticated دەتوانێت ئەنجامی خۆی INSERT و UPDATE بکات؛ پشکنینی ownership بە تەنیا ڕاستیی نمرە ناسەلمێنێت. پێویستە نووسینی ئەنجام تەنیا لە ڕێگای server ـەوە بێت.
+- دیزاینی server-side scoring لە `laki/security/Laki_Assessment_Server_Scoring_Design_2026-12-28.md` تۆمار کرا؛ تەنیا دیزاینە و هیچ SQL یان Edge Function جێبەجێ نەکراوە.
 - ڕاپۆرتی پشکنین ئێستا هەردوو جۆری grading material (کلیل و ڕوونکردنەوە) دەژمێرێت و هەردووکیان لە HTML ـی فێرخوازدا قەدەغە دەکات.
 - پشکنینی ٤٩ پێشبینیی HTML هیچ دەرکەوتنی `correctOption` یان پێکهاتەی questions ـی assessment ـی تێدا نەدۆزییەوە.
 - ڕاپۆرتی CI بە ڕوونی `scoredQuizSafeToDeploy: false` و `assessmentRuntime: not_integrated` تۆمار دەکات.
