@@ -77,7 +77,7 @@ if not orthography_course_row or int(orthography_course_row.group(1)) != 26:
     errors.append("orthography-kurdik total_lessons must be 26 in the bootstrap seed.")
 
 orthography_branch = re.search(
-    r"elsif\s+p_course_id\s*=\s*'orthography-kurdik'\s+then([\s\S]*?)else",
+    r"if\s+p_course_id\s*=\s*'orthography-kurdik'\s+then([\s\S]*?)elsif\s+p_course_id\s*=\s*'kelhuri-grammar-20'",
     complete_fn.group(1) if complete_fn else "",
     re.IGNORECASE,
 )
