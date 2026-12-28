@@ -2344,3 +2344,50 @@ helper ـی گشتیی prefix بۆ درێژیی ٩ و ٤٠ وانە بە درو�
 هەنگاوی کۆدی دواتر دەبێت لە branch ـێکی test-only دا protected lesson shell و adapter ـی Markdown/assessment دروست بکات، پاشان function contract ـەکانی test بە تاقیکردنەوەی synthetic learner بسەلمێنێت. پێش ئەوە هیچ candidate ID ـێک بە production course ID ناژمێردرێت.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٣٧. پەڕەی پارێزراوی وانەکان — preview و completion controller — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### گۆڕانکارییەکان
+PR #493 بە کۆمیتی `7c97f1a328522e3dc72e351c386db1f93520acbb` بە سەرکەوتوویی تێکەڵ کرا:
+- `laki/laki-runtime.js`: controller ـی تەواوکردنی وانە زیاد کرا؛ دوای باربوونی ناوەڕۆک، دوگمەی تەواوکردن پیشان دەدات و تەنیا `window.markLessonComplete(courseId, lessonKey)` بانگ دەکات. پێشکەوتن لە `localStorage` دانانێت.
+- `scripts/build_laki_protected_shell_preview.py`: ٤٩ shell ـی HTML بە شێوەی deterministic لەسەر manifest دروست دەکات؛ output لە دەرەوەی repository دەهێڵێتەوە.
+- `tests/test_laki_protected_shell_preview.py`: ژمارەی ٩ + ٤٠، shell ـی سەرەتا/ناوەڕاست/کۆتایی، noindex، key mapping و سنووری no-write دەپشکنێت.
+- Workflow ـی `validate-laki-runtime-preview` ئەم shell preview ـە دروست دەکات و لەگەڵ preview ـی ناوەڕۆکدا artifact ـی پشکنین بڵاو دەکاتەوە.
+
+### تاقیکردنەوە
+هەموو پشکنینەکانی PR #493 سەرکەوتوون:
+- `preview-adapter` — success؛ لەوانە تاقیکردنەوەی نوێی shell preview.
+- `validate` — success.
+- `validate-laki-pathway` — success.
+- `Supabase Preview` — skipped؛ هیچ migration یان نووسینی داتابەیس لە PR ـەکەدا نییە.
+- Artifact ـی `laki-test-only-preview-52279029009` دروست کرا، بە قەبارەی 328,754 bytes.
+
+### سنووری چالاکسازی
+ئەم PR ـە پەڕەکانی shell و controller ـەکە لە repository زیاد دەکات، بەڵام ٤٩ shell ـەکە تەنیا لە artifact ـی تاقیکردنەوەدا دروست کراون؛ نەخرانە ناو root ـی ماڵپەڕ و لینکەکانی دوو پەڕەی کۆرس نەگۆڕدراون. هیچ course row، `lesson_content`، enrollment، progress، RLS یان RPC لە Supabase نەگۆڕدراوە. هەروەها assessment JSON هێشتا بە runtime quiz نەبەستراوەتەوە.
+
+### پێویستییەکانی هەنگاوی دواتر
+1. پشکنینی CI ـی push بۆ کۆمیتی main ـی نوێ و پشتڕاستکردنەوەی ئەوەی shell artifact لەسەر main دروست دەبێت.
+2. تاقیکردنەوەی browser/E2E لە ژینگەی test ـی هاوتاکراو: session، enrollment، load ـی content، قفڵی وانە، completion RPC و کردنەوەی وانەی دواتر.
+3. زیادکردنی assessment runtime و تۆمارکردنی ئەنجامەکان بە شێوەی پارێزراو.
+4. پێش هەر production deployment ـێک، پەسەندی سیلابس و یەکسانیی schema/security لەگەڵ production.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+### تێبینیی CI ـی push بۆ main
+دوای merge ـی PR #493:
+- `build`, `preview-adapter`, `enforce-noindex`, `validate`, `validate-laki-pathway`, `deploy` و `report-build-status` سەرکەوتوون.
+- `Supabase Preview` بە هۆی ناکۆکیی مێژووی migration ـەکان شکستی هێنا: `Remote migration versions not found in local migrations directory.` ئەمە کێشەی migration-history ـە و پێویستە پێش هەر migration ـێک یەکلا بکرێتەوە؛ هیچ migration یان نووسینی داتابەیس لە PR #493 نەکراوە.
+- `probe` ـی live dashboard لە کاتی ئەم پاشکۆیەدا هێشتا لە پشکنین بوو؛ تا ئەنجامی کۆتایی دەرنەچێت، سەرکەوتووبوونی ئەو پشکنینە بانگەشە ناکرێت.
+
+
+### وردەکاریی read-only بۆ migration history
+پشکنینی تەنیا-خوێندنەوەی `supabase_migrations.schema_migrations` لە project ـی production (`hjpmorabqdhuchpnowiw`) لەگەڵ ناوی فایلەکانی `supabase/migrations` لە `main` بەراورد کرا:
+- لە repository ـدا ٣٦ فایل هەن، بەڵام تەنیا ٣٥ version ـی جیاوازن؛ version ـی `20261123230000` دوو فایل هەیە.
+- لە داتابەیسی production ـدا ٦٥ version هەیە.
+- ٥٦ version ـی remote لە ناو فایلە local ـەکاندا نییە.
+- ٢٦ version ـی local لە migration history ـی remote ـدا نییە.
+- تەنیا ٩ version بە یەکدی دەگونجێن.
+
+ئەم ژمارانە تەنیا وەسفی migration-history ـن؛ هیچ `repair`، `push`، `reset`، `apply_migration` یان SQL ـی نووسین ئەنجام نەدراوە. پێویستە سەرچاوە و ناوەڕۆکی migration ـە ونبووەکان و هۆکاری duplicate version ـەکە بە بەڵگە بگەڕێندرێنەوە. تا ئەو کاتە Supabase Preview و هەر migration ـێکی نوێ دەبێت وەستێت.
