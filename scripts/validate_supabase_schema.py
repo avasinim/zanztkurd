@@ -34,6 +34,19 @@ for match in functions:
 if len(definers) != 6:
     errors.append(f"Expected 6 SECURITY DEFINER functions in schema.sql; found {len(definers)}.")
 
+enroll_fn = re.search(
+    r"create\s+or\s+replace\s+function\s+public\.enroll_in_course\b([\s\S]*?)revoke\s+all\s+on\s+function\s+public\.enroll_in_course",
+    SCHEMA, re.IGNORECASE,
+)
+if not enroll_fn or not all(
+    fragment in enroll_fn.group(1).lower()
+    for fragment in (
+        "when public.enrollments.status='withdrawn' then 'active' else public.enrollments.status",
+        "when public.enrollments.status='withdrawn' then null else public.enrollments.completed_at",
+    )
+):
+    errors.append("enroll_in_course must preserve active/completed enrollment state and only reactivate withdrawn rows.")
+
 course_row = re.search(
     r"\('phonetics-phonology-kurdik'[^\n]*?,\s*(\d+)\)",
     SCHEMA,
