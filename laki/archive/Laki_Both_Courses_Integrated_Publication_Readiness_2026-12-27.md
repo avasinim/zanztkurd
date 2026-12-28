@@ -2431,3 +2431,24 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 بەهۆی migration drift ـی هەردوو ژینگە و جیاوازیی شێوازی function ـەکان لە test و production، هیچ migration ـێک repair یان apply نەکرا. هیچ course row، `lesson_content`، enrollment، progress، RLS، grant یان function ـێک نەگۆڕدرا. هەنگاوی دواتر دەبێت recovery ـی migration history بە فایلە ڕەسەنەکان و بەراوردی SQL ـی جێبەجێکراو بێت؛ پاشان function ـەکان لە ژینگەی هاوتاکراوی testدا بە synthetic E2E تاقی بکرێنەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٤٠. بەراوردی ناوی migration و SQL ـی remote بە فایلە local ـەکان — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+ئەم پشکنینە تەنیا-خوێندنەوە بوو؛ `statements` ـی migration ـەکانی production بە `array_to_string` و فایلەکانی `main` بەراورد کران. بۆ پشکنینی هاوتاییی دەق، comment ـەکانی SQL، whitespace و semicolon لە هەردوو لاوە لابران؛ ئەمە پشکنینی دەقی normalized ـە، نە جێگرەوەی پشکنینی semantic یان migration execution.
+
+### ئەنجامی بەراورد
+- لە ٦٥ migration ـی production، ٢١ دانە ناویان لەگەڵ ناوی فایلێکی local هاوتا بوو.
+- لەو ٢١ هاوتایەدا ١٩ دانە دوای normalized-text comparison هاوتای SQL بوون.
+- ٢ دانە ناهاوتایییان هەبوو و پێویستیان بە ڕێکخستنی ڕەسەن و بەڵگەدار هەیە.
+- تەنیا ٩ version ـی remote بە version ـی local یەکسان بوون؛ ١٢ هاوتای ناو، version ـی جیاوازیان هەبوو.
+- هێشتا ٤٤ remote migration ناویان لە local نییە؛ ١٥ فایلە local ـیش ناویان لە remote نییە.
+
+### دوو ناهاوتاییی گرنگ
+1. `align_course_2_to_source_lessons_25_27` — remote version `20261011104927` تەنیا function ـەکانی `can_read_lesson_content` و `complete_lesson` دەگۆڕێت. فایلە local ـی `20261011104927` لە سەرەتاوە `UPDATE public.courses` بۆ `total_lessons = 27` زیاد دەکات و لە کۆتاییدا `REVOKE/GRANT` ـی زیادەی هەیە. بۆیە فایلە local ـەکە وەشانی هاوتای بە تەواوی نییە و نابێت بە version ـی remote جێگیر بکرێت.
+2. `enable_kelhuri_grammar_progress` — remote version `20261226124934` لە migration ـی ڕەسەنیدا transaction، dynamic patch بۆ function ـەکانی `can_read_lesson_content` و `complete_lesson`، و `INSERT ... ON CONFLICT DO NOTHING` بەکاردەهێنێت. فایلە local ـی هەمان ناو بە ڕوونی بە `RECONSTRUCTED` ناسێنراوە و لە definition ـی function ـی ئێستا و row ـی course وەک پێکهاتەیەکی نوێ نووسراوەتەوە؛ ئەو فایلە کۆپییەکی وشەبەوشەی migration ـی ڕەسەن نییە.
+
+### بڕیاری پاراستن
+هیچ فایلێک لە migration ـەکان نەگۆڕدرا و هیچ migration ـێک repair، push یان apply نەکرا. بە تایبەتی فایلە reconstructed ـەکە نابێت بە migration ـی ڕەسەن جێگیر بکرێت، و فایلە Course 2 ـەکەش نابێت بە version ـی remote تێکەڵ بکرێت تا پەیوەندیی version و SQL ـەکان بە شێوەیەکی ڕوون ڕێکبخرێت. ئەم ڕاپۆرتە تەنیا بەڵگەی پشکنینە و authorization بۆ گۆڕینی داتابەیس نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
