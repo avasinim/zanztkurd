@@ -1,5 +1,12 @@
 ## 2026-12-28
 
+### پاراستنی دروستکردنی پرۆفایلی قوتابی
+- PR #363 merged؛ commit: b2306da50080701b21abaecbd6eba0f574a7638a.
+- Client INSERT policy removed; direct INSERT revoked from anon/authenticated in bootstrap. Auth trigger remains responsible for profile creation.
+- CI passed. Source only; no production SQL or migration applied.
+
+## 2026-12-28
+
 ### پاراستنی ACL ـی RPC ـەکانی بەڕێوەبەر
 - بۆ هەر چوار RPC ـی admin لە supabase/admin-dashboard.sql، REVOKE ALL ـی ڕوون بۆ anon زیاد کرا؛ REVOKE ـی PUBLIC و GRANT ـی authenticated و پشکنینی is_site_owner وەک خۆیان ماون.
 - PR #359 merged؛ commit: a28dec32229711d5c1b460ca86d2b94bb8d735f3.
