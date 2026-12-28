@@ -509,3 +509,12 @@ Commit:
 - snapshot ـی crawler دوای deployment هێشتا ناونیشانی کۆنی کاتەلۆگ پیشان دەدا؛ تاقیکردنەوەی browser ـی گرافیکی و cache-bypass هێشتا پێویستە. Live dashboard smoke run `52239347029` لە کاتی ئەم تۆمارەدا in_progress بوو.
 - وردەکاری لە `courses/kelhuri-grammar/APPENDIX-2026-12-28-CATALOG-DIRECT-LINKS.md`. هیچ production DB، migration، داتای قوتابی، secret یان production setting دەست‌کاری نەکرا.
 
+## 2026-12-28 — پاکسازیی ناوەڕۆکی فێرخواز لە کۆرسی ڕێزمانی کەڵهوڕ
+- PR ـەکانی #564، #566، #567، #568 و #569 یەکخرانەوە؛ وانەکانی ١–١٩ پاکسازی و ڕێکخستنیان بۆ دەقی ڕاستەوخۆی فێرخواز وەرگرت.
+- ئاماژە ناوخۆییەکانی پاشکۆ، بەڵگە، فۆرمی تۆمارکراو و پڕۆسەی ئامادەکردنی دەق لە وانەکانی ١–١٩ لابران؛ نموونە و فۆرمە زمانییە هەبووەکان پارێزران.
+- پشکنینی static: ١٩/١٩ وانە `<main>` و هاوسەنگی section ـیان هەیە؛ وشەکانی کتێب/لاپەڕە/سەرچاوە/پاشکۆ و دەقی ناوخۆیی لە وانەکانی ١–١٩ نەدۆزرایەوە.
+- وانەی ٨ هێشتا فۆرمی نوێی گۆڕانی کردار نییە؛ تا کاتی دۆزینەوەی فۆرمی ڕەسەن، هیچ فۆرمێک بە خەمڵاندن پڕ ناکرێتەوە.
+- CI ـی release، research package، lesson navigation، Laki test-only preview و protected noindex بۆ کۆمیتی `fa716c838f1ad76913ef39ad95e188d70d1689fe` success بوون؛ Live dashboard smoke لە کاتی تۆماردا in_progress بوو و Pages deployment ـی نوێ بە success پشتڕاست نەکرایەوە.
+- هیچ production Supabase، migration، داتای قوتابی، هەژمار، secret یان setting دەست‌کاری نەکرا.
+- پاشکۆی تەواو و ژمارەدار: `courses/kelhuri-grammar/APPENDIX-765-2026-12-28-LEARNER-CONTENT-CLEANUP.md`.
+
