@@ -138,8 +138,31 @@ def main():
             errors.append("Missing authenticated Kelhuri lesson-progress client")
         else:
             progress_content = progress_script.read_text(encoding="utf-8")
-            if not all(marker in progress_content for marker in ('const COURSE_ID="kelhuri-grammar-20"', 'sb.rpc("complete_lesson"', 'lesson_progress')):
-                errors.append("Kelhuri progress client is missing its course ID, completion RPC, or progress query")
+            if not all(marker in progress_content for marker in (
+                'const COURSE_ID="kelhuri-grammar-20"',
+                'const TOTAL=20;',
+                'sb.rpc("complete_lesson"',
+                'lesson_progress',
+                'lesson-' + '(0[1-9]|1\\\\d|20)',
+            )):
+                errors.append("Kelhuri progress client is missing its 20-lesson course ID, key pattern, completion RPC, or progress query")
+            if not re.search(r'const\\s+TOTAL\\s*=\\s*20\\s*;', progress_content):
+                errors.append("Kelhuri progress client total must remain exactly 20")
+        progress_migration = ROOT / "supabase/migrations/20261226124934_enable_kelhuri_grammar_progress.sql"
+        if not progress_migration.is_file():
+            errors.append("Missing reconstructed Kelhuri progress migration source")
+        else:
+            migration_content = progress_migration.read_text(encoding="utf-8")
+            required_sql = (
+                "'kelhuri-grammar-20'",
+                "generate_series(1,20)",
+                "public.complete_lesson",
+                "PREVIOUS_LESSON_REQUIRED",
+                "REVOKE ALL ON FUNCTION public.complete_lesson(text,text) FROM PUBLIC",
+                "GRANT EXECUTE ON FUNCTION public.complete_lesson(text,text) TO authenticated",
+            )
+            if not all(marker in migration_content for marker in required_sql):
+                errors.append("Kelhuri progress migration is missing the 20-lesson sequence or least-privilege completion RPC")
         if 'id="kelhuriStudentProgressActive"' not in landing_content or "لە کۆددا جێبەجێ کراوە" not in landing_content or "هێشتا پشتڕاست نەکراوەتەوە" not in landing_content:
             errors.append("Landing page must accurately disclose implemented progress controls and pending live learner verification")
     if not GATE.is_file():
