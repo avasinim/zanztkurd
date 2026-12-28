@@ -2025,3 +2025,32 @@
 - ئەم پشکنینە هیچ گۆڕانکارییەکی لە RLS، RPC، grant، migration، enrollment یان progress نەکردووە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٢٩. پشکنینی وردیی implementation ـی RPC ـی تەواوکردنی وانە — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### وردەکارییە نوێیەکان لە خوێندنەوەی function body
+پاش PR #473، body ـی function ـەکانی `can_read_lesson_content`، `complete_lesson`، `enroll_in_course` و `student_has_enrollment` لە هەردوو ژینگەکەدا خوێندرایەوە. هەروەها `private.complete_lesson_impl` لە test پشکنرا.
+
+- Production، `public.complete_lesson` ـی PL/pgSQL و `SECURITY DEFINER` بە شێوەی ڕاستەوخۆ هەیە.
+- Test، `public.complete_lesson` wrapper ـێکی SQL و `SECURITY INVOKER` ـە؛ ئەو wrapper ـە بانگی `private.complete_lesson_impl` دەکات. implementation ـی ناوخۆ `SECURITY DEFINER` ـە و EXECUTE ـی بۆ authenticated هەیە، نەک anon.
+- بۆیە تێبینیی PR #473 بە وردییەوە: جیاوازیی public wrapper لە test هەیە، بەڵام logic ـی بنەڕەتی لە private implementation ـی test دایە. نابێت بە گومان بڵێین test هیچ completion logic ـێکی نییە.
+
+### خاڵی هاوبەش و کاریگەر
+- لە هەردوو implementation ـدا lesson order ـەکان بە ناوی course ID و lesson key ـی hard-coded دیاری کراون؛ هیچ‌کام Laki ID ـەکانی `laki-course-1` و `laki-course-2` لە لیستەکەدا نییە.
+- `can_read_lesson_content` لە هەردوو ژینگەدا ئەو دوو ID ـە ڕەت دەکاتەوە، چونکە هیچ branch ـێکیان نییە.
+- `complete_lesson` لە هەردوو ژینگەدا بۆ ID ـی نەناسراو `COURSE_NOT_FOUND` دەگەڕێنێتەوە.
+- ژمارەی تەواوبوون و دۆخی enrollment بە `courses.total_lessons` و زنجیرەی hard-coded پەیوەستن؛ زیادکردنی row ـی ناوەڕۆک بە تەنیا completion ـی دروست دروست ناکات.
+- Test implementation هەمان بنەمای hard-coded course sequence ـی production هەیە؛ جیاوازیی wrapper بە مانای چارەسەرکردنی Laki نییە.
+
+### کاری پێویست پێش migration
+1. پێکهاتەی یەکگرتووی lesson order لە یەک شوێنی authoritative دروست بکرێت، بەبێ ئەوەی sequence ـی کۆرسەکانی ئێستا بگۆڕێت.
+2. دوو Laki course ID و ٩ + ٤٠ lesson key لەو پێکهاتەیەدا تۆمار بکرێن.
+3. `can_read_lesson_content` و completion logic لەگەڵ هەمان registry هاوتا بکرێن؛ logic ـی test-private و production-public بە یەک semantics پشکنرێن.
+4. ژمارەی `total_lessons`، idempotency، previous-lesson gate، completed enrollment و owner bypass لە synthetic E2E بە وردی تاقی بکرێنەوە.
+5. تەنیا دوای pass ـی matrix ـی RLS و test، migration ـی production لە PR ـێکی جیاواز و بە backup/rollback plan پێشکەش بکرێت.
+
+### پاراستنی داتا
+ئەم پشکنینە read-only بوو. هیچ function، grant، migration، course، enrollment، progress یان quiz result نەگۆڕدرا. PR #473 و پشکنینی ناوەوەی function body تەنیا بەڵگەی audit ـن؛ بەڵگەی چالاکبوونی کۆرس نیین.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
