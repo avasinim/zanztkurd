@@ -20,6 +20,7 @@ class LakiPreviewFidelityTests(unittest.TestCase):
 | `a|b` | value |
 """
         expected = source_metrics(source)
+        expected.update(source_inline_metrics(source))
         rendered, errors = html_metrics(render_markdown(source))
         self.assertEqual(errors, [])
         self.assertEqual(expected["ol"], 1)
@@ -37,10 +38,12 @@ class LakiPreviewFidelityTests(unittest.TestCase):
 **literal code**
 ```
 """
-        expected = source_inline_metrics(source)
+        inline_expected = source_inline_metrics(source)
+        self.assertEqual(inline_expected, {"code": 2, "a": 1, "strong": 1, "em": 1, "del": 1})
+        expected = source_metrics(source)
+        expected.update(inline_expected)
         rendered, errors = html_metrics(render_markdown(source))
         self.assertEqual(errors, [])
-        self.assertEqual(expected, {"code": 2, "a": 1, "strong": 1, "em": 1, "del": 1})
         self.assertEqual(compare_metrics(expected, rendered), [])
 
     def test_reports_heading_or_list_item_loss(self):
