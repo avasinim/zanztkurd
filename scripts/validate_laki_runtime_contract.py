@@ -101,8 +101,7 @@ def audit(root: Path = ROOT) -> list[str]:
     if r"/^laki-course-[12]-lesson-\d{2}\.html$/.test(target)" not in script:
         errors.append("script.js: Laki links are not recognized as protected lesson targets.")
     for count, course_key in ((9, "laki-course-1"), (40, "laki-course-2")):
-        expected = f'if(/^{course_key}-lesson-\\d{{2}}\\.html$/.test(target)){{
-      return Array.from({{length:{count}}}'
+        expected = f'if(/^{course_key}-lesson-\\d{{2}}\\.html$/.test(target)){{' + "\n      return Array.from({length:" + str(count) + "}"
         if expected not in script:
             errors.append(f"script.js: {course_key} lesson order must contain {count} keys.")
 
