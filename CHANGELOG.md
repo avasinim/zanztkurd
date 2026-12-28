@@ -489,3 +489,5 @@ Commit:
 - PR #371 (`a8b3262`): strengthen isolated PostgreSQL 15 profile student-number collision and immutability tests. All pre-merge CI passed; no production database or student data changes.
 
 - PR #361 (`aaba617`): preserve completed enrollment state on repeated bootstrap enrollment calls; reactivate withdrawn rows only. Static CI passed; production database and runtime behavior not verified.
+
+- PR #372 (`93f3dd5`): add isolated PostgreSQL 15 runtime coverage for enrollment active/completed/withdrawn transitions; all CI checks passed, including RPC state tests and profile-number collision tests. Test transaction rolled back; no production database/student data changes.
