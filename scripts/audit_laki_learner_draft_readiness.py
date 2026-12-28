@@ -101,6 +101,11 @@ def main() -> int:
         print(f"ERROR: {exc}", file=sys.stderr)
         return 1
     print(json.dumps({key: report[key] for key in ("status", "lessonCount", "passedLessons", "failedLessons", "courses")}, ensure_ascii=False, indent=2))
+    for lesson in report["lessons"]:
+        if lesson["status"] != "pass":
+            print(json.dumps({"course": lesson["course"], "number": lesson["number"],
+                              "source": lesson["source"], "errors": lesson["errors"],
+                              "closingLine": lesson.get("closingLine")}, ensure_ascii=False))
     return 0 if report["status"] == "pass" else 1
 
 
