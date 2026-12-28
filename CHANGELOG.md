@@ -1,5 +1,13 @@
 ## 2026-12-28
 
+### چاککردنی دووبارەبوونی ژمارەی خوێندکار
+- PR #370 merged؛ commit: 93b219198889a3bc0a1c9ae28422198d78be5418.
+- Trigger ـی handle_new_user تا پێنج هەوڵ دەدات؛ تەنها دووبارەبوونی profiles_student_number_key دووبارە تاقی دەکاتەوە.
+- PostgreSQL 15 ـی سەربەخۆ بە دوو UUID ـی هاوبەش تاقی کرا؛ هەردوو پرۆفایل بە ژمارەی جیاواز دروست بوون.
+- هیچ production SQL، migration یان داتای خوێندکار نەگۆڕدرا؛ signup ـی production پشتڕاست نەکراوە.
+
+## 2026-12-28
+
 ### پاراستنی دەسەڵاتی بە میرات‌وەرگیراوی پرۆفایل
 - PR #368 merged؛ commit: 01f5e6078639db088ceaf475429614c6a4ca568a.
 - Bootstrap INSERT revoke includes PUBLIC, anon and authenticated; regression validator updated. All four post-merge workflows passed.
