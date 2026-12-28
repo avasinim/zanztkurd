@@ -1,0 +1,113 @@
+# پاشکۆی یەکگرتووی پێشکەوتن و بەڵگەکانی هەردوو کۆرسی لەکی — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+**کۆگای پڕۆژە:** `avasinim/zanztkurd`  
+**لقی بنەڕەت لە کاتی دروستکردنی ئەم پاشکۆیە:** `main`  
+**کۆمیتی بنەڕەت:** `963061b92105a23ddf9fa357233e8826f4027ef2`  
+**مەبەست:** کۆکردنەوەی ئەو کارانەی تا ئەم بەروارە لەسەر کۆرسی ١ و ٢ی لەکی کراون، لەگەڵ بەڵگەی پشکنین، سنوورەکان و کارە ماوەکان. ئەم پاشکۆیە تۆماری بەڵگەییە؛ بە تەنیا هیچ وانەیەک لە runtime چالاک ناکات.
+
+## ١. پوختەی دۆخی ڕاستەقینە
+
+- پەڕە گشتییەکانی ڕێڕەوی لەکی و پەڕەی جیاوازی هەردوو کۆرس لە `main` هەن و لە GitHub Pages بڵاوکراونەتەوە.
+- کۆرسی ١: ٩ ڕەشنووسی وانەی ژمارەدار، لەگەڵ مۆدیولی پشتیوانی و بابەتی پێشنیارکراو. ئەم ٩ وانەیە بەڵگەی تەواوبوونی سیلابسی مێژوویی ٢٥ وانە نین.
+- کۆرسی ٢: ٤٠ ڕەشنووسی وانەی سۆرانی، لەگەڵ پاشکۆ و assessment. ژمارەی ٤٠ ژمارەی فایل/ڕەشنووسە، نە ژمارەی سیلابسی فەرمی؛ پەیوەندیی ٢٤ بابەتی مێژوویی و زنجیرەی ٣٥–٧٧ هێشتا دەبێت بە بەڵگە یەکلا بکرێتەوە.
+- کۆی پێشبینینی runtime: ٤٩ وانە (٩ + ٤٠)، بەڵام هێشتا لە `lessons/index.json` و داتابەیسی learner runtime وەک دوو کۆرسی فەرمی تۆمار نەکراون.
+- دەقی فێرخواز دەتوانێت بە سۆرانی بڵاوبکرێتەوە؛ نەبوونی دەنگی WAV یان پەسەندی قسەکەری هەرسین نابێت ڕێگریی بڵاوکردنەوەی دەقی سۆرانی بێت. ئەمە بە مانای پشتڕاستکردنەوەی هەموو نموونە زمانەوانییەکان نییە.
+
+## ٢. بەڵگەی پێشبینینی ٤٩ وانە
+
+لە workflow run `52309874274`، artifact ـی تاقیکردنەوەی تەنیا preview دروست کرا:
+
+- ناوی artifact: `laki-test-only-preview-52309874274`
+- Artifact ID: `18055823253`
+- قەبارە: 330,531 bytes
+- SHA-256: `fd79aff65c29c607941aa128aa44907c258a7287d822869b9dba24e4dea71bed`
+- workflow لەسەر `main` و کۆمیتی `a71f7f7f85221cf32749c6c95e7724b9e544a88f` جێبەجێ کرا.
+
+ئەنجامی ناو artifact:
+- `preview-summary.json`: دۆخی `test_only_preview_not_database_import`؛ ٩ وانەی Course1 + ٤٠ وانەی Course2؛ ٤٩ assessment؛ نزیکەی 1,147,998 byte HTML.
+- `preview-fidelity-audit.json`: ٤٩/٤٩ پشکنینی ساختاری سەرکەوتوو، ٠ شکستی پشکنین.
+- `learner-draft-readiness.json`: ٤٩/٤٩ پشکنینی پێکهاتە و پەیوەندی assessment سەرکەوتوو.
+- ٤٩ پەڕەی protected-shell دروست کراون؛ هەموویان `laki-runtime.js` و نیشانەی کۆرسیان هەبوو.
+- `shell-preview-summary.json` بە ڕوونی دەڵێت `runtimeRegistration=false` و `databaseWrites=false`.
+
+**سنووری ئەم سەرکەوتنە:** ئەمانە پشکنینی ساختاری و گونجاندنی فایلن؛ پشکنینی تەواوی زمانەوانی، پەسەندی سیلابس، تۆمارکردنی فێرخواز، تاقیکردنەوەی persisted progress یان چالاکسازیی production نین.
+
+## ٣. ئاسایشی assessment و نمرەدان
+
+پشکنینی artifact ـەکە ئەمانەی دۆزییەوە:
+- ٤٩ assessment JSON لە سەرچاوەی گشتی هەن.
+- ٢٤٥ خانەی `correctOption` و ٢٤٥ ڕوونکردنەوەی نمرەدان لە فایلە گشتییەکاندا هەن.
+- `scoredQuizSafeToDeploy=false` و `assessmentRuntime=not_integrated`.
+- پشکنینی HTMLی learner لەو preview ـەدا دەرخستنی answer keyی ڕاستەوخۆی نەدۆزییەوە، بەڵام ئەمە کلیلی وەڵام لە repo یان مێژووی Git ناشارێتەوە.
+
+PR #519 بەڕێگای نمرەدانی لای browser لە خوێنەری گشتی لابرد و ئاگادارییەکی ڕوونی ناچالاکیی نمرەدان زیاد کرد. بەڵام answer key و grading explanation لە مێژووی گشتیی Git هێشتا هەن. بۆ scored quiz پێویستە کلیلی وەڵام لە server-only بپارێزرێت، grading لە server بکرێت، authorization/enrollment و RLS پشکنرێن و E2Eی synthetic تێپەڕێت. تا ئەو کاتە نمرەدانی فەرمی ناچالاک دەمێنێتەوە.
+
+## ٤. بەڵگە و چاکسازییەکانی ناوەڕۆک
+
+- PR #553: پشکنینی سەرچاوەیی Topic 20 بۆ دوو نموونەی پێکهاتەی وشە لە هەرسین؛ فۆرم و پەڕەی چاپکراو تۆمار کراون، ناکۆکیی ناونیشانی گروپی سەرچاوە بە ئاشکرا پارێزراوە، و هیچ گشتی‌کردنەوەیەک بۆ هەموو شێوەزارەکانی لەکی نەکراوە.
+- PR #560: سەرچاوەی کۆرپەسی هەرسین (Belelli 2021، DOI `10.48564/unibafd-53x0k-zxv69`) و زانیاریی تۆمارکردنی دەنگ و transcript زیاد کرا؛ ڕوون کراوەتەوە کە transcript بۆ پشکنینی فۆرمی سەرچاوە بەکاردێت و دەنگ/پەسەندی قسەکەر مەرجی دەقی سۆرانی نییە. PR merged؛ merge commit `247e20f20f77e43f4a4f589eba3a5152338d7d0e`.
+- PR #561: بەڵگەی سەرچاوە و metadataی کۆرپەس زیاتر ڕوون کراوەتەوە؛ PR merged بە commit `1c0baa95882b7d0bf6cea4a0d1f40cf18538e207`.
+- PR #550: پۆلێنکردنی پاشکۆکانی Course1؛ جیاکردنەوەی وانەی بنەڕەتی لە مۆدیولی پشتیوان و بابەتی پێشنیارکراو.
+- PR #545: ژمارەی پاشکۆکانی Course1 ڕاست کرایەوە.
+- PR #519: ناچالاککردنی نمرەدانی لای browser و زیادکردنی validatorی fail-closed.
+- توێژینەوەی Ahmadi et al. (2023) و کتێبی Belelli (2021) وەک بەڵگەی سنووردار بەکارهاتوون. ئەو بەڵگانە جیاوازیی نێوان نووسینی بەڵگەدار، ترانسکریپشنی توێژینەوەیی و پێشنیاری ڕێنمایی ئاڤاسین دەپارێزن؛ هیچ یەکێک بە تەنیا ستانداردی گشتیی ڕێنووسی لەکی ناساندووە.
+
+## ٥. Migration history و هۆکاری وەستانی runtime activation
+
+پشکنینی read-onlyی production و repo ئەمانەی پشتڕاست کردووەتەوە:
+- production: ٦ کۆرس، ١٣٩ `lesson_content`، ١٤ enrollment، ٦١ progress row.
+- هیچ course ID یان lesson row ـێکی Laki لە production یان test project نییە.
+- `lessons/index.json` کۆرسی لەکی تۆمار ناکات؛ preview ـەکانیش بە ئاشکرا test-only ـن.
+- production migration history: ٦٥ version؛ repo: ٣٦ فایل بە ٣٥ versionی جیاواز (دوو فایل versionی هاوبەشیان هەیە).
+- تەنیا ٩ version ID هاوبەشن؛ ٥٦ versionی remote لە ناو migration directoryی ئێستادا نییە؛ ٢٦ versionی یەکتای local لە تۆماری productionدا نییە.
+- لە پشکنینی ناوەڕۆکی SQLدا ٢٩ تۆماری remote لەگەڵ SQLی local دەگونجێن (هەندێک بە ناو/versionی جیاواز)؛ ٢ تۆماری هاوناو/هاوversion ناوەڕۆکیان جیاوازە. ئەم پەیوەندییە بەڵگەی یەکسانیی مێژووی migration نییە.
+- PR #503 تۆماری ٣٤ migrationی remote-only وەک فایلە `.sql.txt` ـی ناچالاک لە `supabase/recovery/production-2026-12-28/` ئەرشیف کرد. ئەمانە لە migration directory دەرەوەن، هەندێک metadata/formattingی ڕەسەنیان نییە، و یەک فایل بەهۆی زانیاریی هەستیار پاککراوەتەوە. **هیچ‌کام نابێت جێبەجێ بکرێن.**
+- workflowی `Supabase Preview` لە main بەهۆی `Remote migration versions not found in local migrations directory` شکستی هەیە.
+
+### گەڕانی سەرچاوەی ڕەسەن
+
+لە ٢٨ی کانوونی یەکەمی ٢٠٢٦دا:
+- لقی پاشەکەوتکراوی پەیوەندیدار بە migration، ledger reconciliation و source recovery پشکنراون؛ چەند لق بە inventoryی ١٤، ١٦ یان ٣٥ فایل هەبوون.
+- لە `fix/kelhuri-migration-source-reconciliation` هەمان lineageی ٣٥ فایل و migrationی کێڵهوری هەبوو، نە ٣٤ فایلە ڕەسەنە ونبووەکان.
+- سێ ناوی migrationی remote-only لە دوو لقی پاشەکەوتکراودا بە پشکنینی path 404 بوون.
+- گەڕانی کۆدی گشتیی GitHub بۆ سێ ناوی دیاریکراوی migration هیچ copyیەکی سەربەخۆی نەدۆزییەوە.
+- ئەم گەڕانە بەڵگەی پشکنینی لقی ناسراو و سەرچاوە گشتییەکانە؛ بانگەشەی پشکنینی هەموو backupی دەرەکی یان private repository ناکرێت.
+
+**پاراستنی داتابەیس:** تا دۆزینەوە و ڕێکخستنی سەرچاوەی ڕەسەن و یەکسانکردنی schema/security، هیچ `migration repair`، `db push`، `reset`، `apply_migration` یان production write ئەنجام نەدراوە و نابێت بە خۆڕایی بکرێت.
+
+## ٦. بەڵگەنامە و پاشکۆ پەیوەندیدارەکان
+
+ئەم پاشکۆیە جێگرەوەی ئەو تۆمارانە نییە؛ ئەوانە وردەکاریی تایبەتی خۆیان دەپارێزن:
+- `laki/archive/Laki_Both_Courses_Integrated_Publication_Readiness_2026-12-27.md`
+- `laki/archive/Laki_Runtime_Integration_Gap_Audit_2026-12-28.md`
+- `laki/archive/Course1_Syllabus_Coverage_Reconciliation_2026-12-28.md`
+- `laki/archive/Course1_21_File_Inventory_and_Sorani_Content_Closeout_2026-12-27.md`
+- `laki/archive/Course2_Lessons01_40_Sorani_Draft_Review_Closeout_2026-12-27.md`
+- `laki/archive/Course2_24_Themes_to_40_Drafts_Initial_Crosswalk_2026-12-27.md`
+- `laki/archive/Laki_Course1_Supplement_Classification_Audit_2026-12-28.md`
+- `laki/archive/Laki_PR519_Client_Scoring_Hold_and_Live_Closeout_2026-12-28.md`
+- `laki/archive/Topic20_Harsini_Compounds_Evidence_Crosscheck_2026-12-28.md`
+- Issue #565: https://github.com/avasinim/zanztkurd/issues/565 — تۆماری هەنگاوەکانی migration recovery و بۆشاییەکانی runtime activation.
+
+## ٧. کارە ماوەکان بە ڕیزبەندیی پێویستی
+
+1. دۆزینەوەی سەرچاوەی ڕەسەنی ٣٤ migrationی remote-only و چارەسەرکردنی migration history بە reviewی ورد؛ هیچ replayی فایلە `.sql.txt` ـەکان مەکەن.
+2. یەکسانکردنی test/staging security و schema لەگەڵ production بە پشکنینی پارێزراو و بێ داتای فێرخواز.
+3. دیاریکردنی canonical course ID و lesson key بۆ هەردوو کۆرس؛ گواستنەوەی ٤٩ ڕەشنووسی Markdown بۆ contractی `lesson_content.content_html` بە adapterی پشکنراو.
+4. تۆمارکردنی کۆرس و ڕیزبەندیی وانەکان لە staging؛ زیادکردنی completion sequence، RLS و authorization.
+5. گواستنەوەی answer key بۆ server-only و جێبەجێکردنی server-side grading؛ تاقیکردنەوەی enrolled/non-enrolled، prerequisite، completion و abuse.
+6. QAی سۆرانی، RTL/Unicode، مۆبایل، چاپ و accessibility؛ پێداچوونەوەی زمانەوانیی هەر وانە بە locatorی سەرچاوە.
+7. یەکلاکردنەوەی سیلابسی Course1 و Course2؛ جیاکردنەوەی ڕەشنووسی ئێستا لە ژمارە و ناونیشانی فەرمی.
+8. تەنیا دوای CI و staging E2Eی سەرکەوتوو، پلان و بڕیاری deploymentی production.
+
+## ٨. ئەوەی ئەم پاشکۆیە نایڵێت
+
+- ناڵێت هەردوو کۆرس لە learner dashboard یان runtime چالاکن.
+- ناڵێت ٤٩ وانە بە تەواوی لە ڕووی زمانەوانی و سیلابس پەسەند کراون.
+- ناڵێت scored quiz ئامادەی deployment ـە.
+- ناڵێت migration history چارەسەر کراوە.
+- هیچ قسەیەک لەسەر زیادکردنی دەنگ، approvalی قسەکەر، یان وەرگێڕانی دەقی فێرخواز بۆ لەکی وەک مەرجی دەقی سۆرانی نییە.
+
+**بڕیاری پاشکۆ:** پێشکەوتنی ناوەڕۆک، پشکنینی ساختاری ٤٩ وانە، بەڵگەی توێژینەوە و recovery audit بە یەک تۆمار کۆکرانەوە. پەڕە گشتییەکان بڵاوکراونەتەوە؛ چالاکسازیی learner runtime و production هێشتا بەهۆی بۆشاییی registration، assessment security و migration governance ڕانەگەیشتووە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
