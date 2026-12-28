@@ -1934,3 +1934,27 @@
 - پاشان prototype ـی course registry و route recognition لە برانچێکی جیاوازدا؛ migration و E2Eی Supabase تەنیا دوای پشکنینی schema/RLS و بە test user ـی تایبەت.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٢٦. پڕۆتۆتایپی adapter ـی Markdown بۆ HTML و تاقیکردنەوەی ٤٩ وانە — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### ئەنجامی کار
+- PR #470 بە شێوەی squash لە main یەکخرایەوە؛ commit: `94a16002be87c81d082dbf3c99af799975acb808`.
+- فایل `scripts/build_laki_runtime_preview.py` adapter ـێکی deterministic و standard-library-only زیاد دەکات بۆ نیشاندانی Markdown بە HTMLی پاککراوە؛ سەرچاوە Markdown ـەکان وەک خۆیان canonical دەمێننەوە.
+- پڕۆتۆتایپەکە سەردێڕ، پەرەگراف، لیست، خشتە، blockquote، fenced code و هەندێک inline formatting پشتگیری دەکات؛ raw HTML escape دەکرێت و link ـەکان تەنیا بە scheme ـی HTTP/HTTPS ڕێگەیان پێدەدرێت.
+- بۆ هەر وانە provenance تۆمار دەکرێت: شوێنی فایل، SHA-256ی سەرچاوە و assessment، ژمارەی پرسیار، و وەشانی renderer.
+- ٤٩ assessment بە جیا پشکنراون: هاوتاییی `lessonFile`، schemaVersion، پێنج پرسیار، یەکتاییی IDی هەڵبژاردەکان و بوونی وەڵامی دروست. Assessment ناخرێتە ناو HTML و بە بەڵگەی completion دانانرێت.
+- artifact ـی دەرچوو تەنیا لە دەرەوەی repository لە `RUNNER_TEMP` دروست دەبێت و status ـی `test_only_preview_not_database_import` هەیە.
+
+### تاقیکردنەوە و دۆخی پاراستن
+- PR #470: unit test ـەکانی renderer و سنووری safety سەرکەوتوون؛ دروستکردنی preview ـی ٤٩ وانە و پشکنینی ٤٩ assessment سەرکەوتووە؛ validation ـی ڕێڕەوی Laki و navigationیش سەرکەوتوون.
+- هیچ فایلێکی Markdown یان assessment نەگۆڕدرا؛ هیچ HTML ـێک بۆ Pages دانەنرا؛ هیچ row ـێکی `lesson_content`، migration، RLS، enrollment، profile، quiz-result یان progress نەگۆڕدرا.
+- candidateCourseId و candidateLessonKey تەنیا ناسنامەی پێشنیارن، نە UUID یان کلیلی تۆمارکراوی Supabase. ئەم artifact ـە نابێت upload/import بکرێت.
+- لە کاتی تۆمارکردنی ئەم پاشکۆیەدا، workflow ـەکانی main بۆ noindex، Laki validation، preview adapter و navigation لە دۆخی queued ـدان؛ ئەنجامی deploy/smoke ـی دوای merge هێشتا چاوەڕێی پشکنینە.
+
+### هەنگاوی داهاتوو
+- پێداچوونەوەی چۆنیەتی render ـکردنی هەموو ٤٩ دەقەکە لە preview artifact، بە تایبەتی خشتە، لیستە ئاڵۆزەکان و لینکە سەرچاوەکان.
+- ئەگەر هەموو پێکهاتە Markdown ـە بەکارهاتووەکان بە دروستی نوێنەرایەتی کران، پاشان لە branch ـێکی جیاوازدا prototype ـی mapping بۆ registry/route recognition لە test-only دروست بکرێت.
+- هیچ migration یان چالاکسازیی production تا پشکنینی schema/RLS و synthetic learner E2E تەواو نەبن.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
