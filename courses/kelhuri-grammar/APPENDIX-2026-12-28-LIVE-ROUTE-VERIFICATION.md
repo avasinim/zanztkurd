@@ -49,3 +49,18 @@ The dashboard response mismatch investigation was resolved by PR #402, squash-me
 - These were public, read-only HTTP/browser checks. No student login or enrollment action was performed.
 - The checks do not prove authenticated learner enrollment or progress persistence.
 - No production Supabase/database, migrations, student records, credentials, or production settings were changed.
+
+
+## Post-#412 live verification — 2026-12-28
+
+After PR #412 corrected the affirmative third-person plural Perfect form in Laki Course 2 Lesson 28, two additional live Pages smoke workflows passed on main commit `1ff854e550162bc3f508fcf377a082a66d8568f1`:
+
+- [Laki reader live smoke — run 52246812290](https://github.com/avasinim/zanztkurd/actions/runs/52246812290) passed.
+  - The deployed reader shell included the pinned Marked and DOMPurify versions, the sanitization call, and the proposed/supplementary file allow-list patterns.
+  - The two live Laki course pages exposed all 20 Course 1 and 45 Course 2 reader links.
+  - Four representative learner source documents were fetched from the public main-branch raw URLs and their expected headings were present.
+- [Live dashboard smoke — run 52246812182](https://github.com/avasinim/zanztkurd/actions/runs/52246812182) passed.
+  - The workflow checked HTTP 200 and content assertions across the dashboard routes, learning page, catalog, Kelhuri grammar index and 20 lessons, Kelhuri orthography index and 12 lessons, required CSS/JS assets, and the listed Laki reader/assessment resources.
+  - The job concluded with `All live probes passed`.
+
+These results establish that the checked public routes and resources were served successfully at the time of the runs. They still do not verify a signed-in student's enrollment or persistent progress. No production database, student records, credentials, or production settings were modified.
