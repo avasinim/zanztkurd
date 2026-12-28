@@ -50,9 +50,9 @@ const failures = [];
     });
     if (!fallback || fallback.status() !== 200) failures.push("legacy fallback HTTP check failed");
     const fallbackHtml = fallback ? await fallback.text() : "";
-    const fallbackLinks = [...fallbackHtml.matchAll(/<a\\b[^>]*href=["']student-dashboard\\.html["'][^>]*>/gi)];
-    if (fallbackLinks.length !== 1) failures.push("legacy no-JavaScript fallback link count in original HTML: " + fallbackLinks.length);
-    const fallbackTarget = fallbackLinks.length === 1 ? "student-dashboard.html" : null;
+    const fallbackLinkCount = fallbackHtml.split('href="student-dashboard.html"').length - 1;
+    if (fallbackLinkCount !== 1) failures.push("legacy no-JavaScript fallback link count in original HTML: " + fallbackLinkCount);
+    const fallbackTarget = fallbackLinkCount === 1 ? "student-dashboard.html" : null;
     if (fallbackTarget !== "student-dashboard.html") failures.push("unexpected fallback target: " + fallbackTarget);
     await noJsContext.close();
 
@@ -61,7 +61,7 @@ const failures = [];
       finalUnauthenticatedUrl: finalUrl.href,
       signInReturnTarget: authNext,
       unauthenticatedPageTitle: authTitle,
-      noJsFallbackLinkCount: fallbackLinks.length,
+      noJsFallbackLinkCount: fallbackLinkCount,
       failures
     }, null, 2));
     if (failures.length) process.exitCode = 1;
