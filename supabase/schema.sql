@@ -52,7 +52,8 @@ drop policy if exists "progress own insert" on public.lesson_progress;
 drop policy if exists "progress own update" on public.lesson_progress;
 
 create policy "profiles own read" on public.profiles for select using(auth.uid()=id);
-create policy "profiles own insert" on public.profiles for insert with check(auth.uid()=id);
+-- Profiles are created only by the auth.users trigger, not by client inserts.
+revoke insert on table public.profiles from anon, authenticated;
 drop policy if exists "profiles own update" on public.profiles;
 create policy "profiles own update" on public.profiles for update
 using(auth.uid()=id)
