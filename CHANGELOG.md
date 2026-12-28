@@ -487,3 +487,5 @@ Commit:
 - rate limit ـی کەس/IP و authorization هێشتا کاری داهاتوون؛ هیچ Edge Function ـێک لە production deploy نەکرا.
 
 - PR #371 (`a8b3262`): strengthen isolated PostgreSQL 15 profile student-number collision and immutability tests. All pre-merge CI passed; no production database or student data changes.
+
+- PR #361 (`aaba617`): preserve completed enrollment state on repeated bootstrap enrollment calls; reactivate withdrawn rows only. Static CI passed; production database and runtime behavior not verified.
