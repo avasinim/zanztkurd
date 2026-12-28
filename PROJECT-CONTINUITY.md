@@ -365,3 +365,11 @@
 - REVOKE FROM PUBLIC و GRANT EXECUTE TO authenticated هەر وەک خۆیان ماون؛ هەر فەنکشنێک پشکنینی public.is_site_owner() ـی ناوخۆیی هەیە.
 - PR #359 merged؛ commit a28dec32229711d5c1b460ca86d2b94bb8d735f3.
 - تەنها source file گۆڕا؛ SQL جێبەجێ نەکرا و دۆخی production لەم کارەدا پشکنین/گۆڕانکاری نەکرا.
+
+## پاشکۆی #765 — پاکسازیی ناوەڕۆکی فێرخواز لە کۆرسی ڕێزمانی کەڵهوڕ (2026-12-28)
+- PR #564، #566، #567، #568 و #569 یەکخرانەوە؛ وانەکانی ١–١٩ ڕێکخران و ئاماژە ناوخۆییەکانی پاشکۆ/بەڵگە/فۆرمی تۆمارکراو لابران.
+- پشکنینی static بۆ ١٩ وانە: main و section ـەکان هاوسەنگن؛ وشەکانی کتێب، لاپەڕە، سەرچاوە و دەقی ناوخۆیی لە وانەکانی ١–١٩ نەدۆزرایەوە.
+- وانەی ٨ بەبێ فۆرمی کردارە خەمڵێنراوەکان ماوەتەوە؛ پێویستی بە فۆرمی ڕەسەنی پشتڕاستکراو هەیە.
+- CI ـی release، research package، navigation، Laki test preview و noindex success؛ live dashboard smoke لە کاتی تۆماردا in_progress بوو و deployment ـی Pages بە success پشتڕاست نەکرایەوە.
+- وردەکاری و سنووری بەڵگەکان: `courses/kelhuri-grammar/APPENDIX-765-2026-12-28-LEARNER-CONTENT-CLEANUP.md`.
+- هیچ production DB، migration، student data، secret یان setting دەست‌کاری نەکرا.
