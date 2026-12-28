@@ -370,6 +370,6 @@
 - PR #564، #566، #567، #568 و #569 یەکخرانەوە؛ وانەکانی ١–١٩ ڕێکخران و ئاماژە ناوخۆییەکانی پاشکۆ/بەڵگە/فۆرمی تۆمارکراو لابران.
 - پشکنینی static بۆ ١٩ وانە: main و section ـەکان هاوسەنگن؛ وشەکانی کتێب، لاپەڕە، سەرچاوە و دەقی ناوخۆیی لە وانەکانی ١–١٩ نەدۆزرایەوە.
 - وانەی ٨ بەبێ فۆرمی کردارە خەمڵێنراوەکان ماوەتەوە؛ پێویستی بە فۆرمی ڕەسەنی پشتڕاستکراو هەیە.
-- CI ـی release، research package، navigation، Laki test preview و noindex success؛ live dashboard smoke لە کاتی تۆماردا in_progress بوو و deployment ـی Pages بە success پشتڕاست نەکرایەوە.
-- وردەکاری و سنووری بەڵگەکان: `courses/kelhuri-grammar/APPENDIX-765-2026-12-28-LEARNER-CONTENT-CLEANUP.md`.
+- CI ـی release، research package، navigation، Laki test preview، noindex و live dashboard smoke (run `52312822981`) success؛ Pages deployment ـی تایبەت بە هەمان کۆمیت بە success پشتڕاست نەکرایەوە.
+- وردەکاری و سنووری بەڵگەکان: `courses/kelhuri-grammar/APPENDIX-765-2026-12-28-LEARNER-CONTENT-CLEANUP.md`؛ پاشکۆ لە PR #572 یەکخرایەوە.
 - هیچ production DB، migration، student data، secret یان setting دەست‌کاری نەکرا.
