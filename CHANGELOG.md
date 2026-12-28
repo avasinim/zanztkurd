@@ -500,3 +500,12 @@ Commit:
 - PR #361 (`aaba617`): preserve completed enrollment state on repeated bootstrap enrollment calls; reactivate withdrawn rows only. Static CI passed; production database and runtime behavior not verified.
 
 - PR #372 (`93f3dd5`): add isolated PostgreSQL 15 runtime coverage for enrollment active/completed/withdrawn transitions; all CI checks passed, including RPC state tests and profile-number collision tests. Test transaction rolled back; no production database/student data changes.
+
+## 2026-12-28 — دەرخستنی ڕاستەوخۆی دوو کۆرسی کەڵهوڕ لە کاتەلۆگ
+- PR #375 یەکخرایەوە: دوو کارتی ڕاستەوخۆ بۆ ڕێنووسی باوی کەڵهوڕی (١٢ وانە) و ڕێزمان و مۆرفۆلۆژی کەڵهوڕی (٢٠ وانە) زیاد کران؛ پێویست نییە بەکارهێنەر سەرەتا REGION 03 بکاتەوە.
+- validator ـی کاتەلۆگ زیاد کرا بۆ پشکنینی ناونیشان، ژمارەی وانە و بەستەری ڕاستەوخۆی هەردوو کۆرس.
+- CI ـی PR: چوار workflow ـی catalog، navigation، Laki integration و Kurmanji package هەموویان success.
+- Pages deployment run `52239346135` و artifact `18026897545` success؛ ناو artifact ـەکە هەردوو کارت و href ـە دروستەکانیان پشتڕاست کرانەوە.
+- snapshot ـی crawler دوای deployment هێشتا ناونیشانی کۆنی کاتەلۆگ پیشان دەدا؛ تاقیکردنەوەی browser ـی گرافیکی و cache-bypass هێشتا پێویستە. Live dashboard smoke run `52239347029` لە کاتی ئەم تۆمارەدا in_progress بوو.
+- وردەکاری لە `courses/kelhuri-grammar/APPENDIX-2026-12-28-CATALOG-DIRECT-LINKS.md`. هیچ production DB، migration، داتای قوتابی، secret یان production setting دەست‌کاری نەکرا.
+
