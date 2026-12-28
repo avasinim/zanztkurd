@@ -42,3 +42,10 @@
 - 6 فەنکشنی SECURITY DEFINER لە schema baseline هەموویان SET search_path = '' ـیان هەیە.
 - script و workflow ـی CI زیاد کران بۆ پاراستنی ئەم invariant ـانە لە گۆڕانکاریی داهاتوودا: scripts/validate_supabase_schema.py و .github/workflows/validate-supabase-schema.yml.
 - ئەم چاکسازییانە تەنها baseline و static validation دەگرنەوە؛ هیچ migration ـی مێژوویی دەست‌کاری نەکرا و هیچ SQL ـێک لە production جێبەجێ نەکرا.
+
+## پاشکۆی 2026-12-28 — سنووردارکردنی body ـی Edge Function
+- PR #353 یەکخرایەوە؛ helper ـی هاوبەشی `supabase/functions/_shared/http.ts` داواکاریی JSON بە شێوەی streaming دەخوێنێتەوە و پێش buffer/parseکردنی body، سنووری byte جێبەجێ دەکات.
+- هەردوو `translate-page` و `translate-text` سنووری 32 KiB ـیان هەیە؛ `Content-Length` بۆ ڕەتکردنەوەی زوو بەکاردێت و ژمارەی byte ـی stream سنووری کۆتایییە. body ـی گەورە HTTP 413 و JSON ـی نادروست HTTP 400 وەردەگرێت.
+- 4 Deno unit tests سەرکەوتوون؛ `deno check` بۆ هەردوو function ـەکەش سەرکەوتوو بوو. PR run: `52229808120`.
+- تێبینیی کۆن ڕاستکرایەوە: serialization و retry ـی provider 429، rate limit ـی کەس/IP نیە. ئەم PR ـە authorization یان quota ـی durable زیاد ناکات.
+- ئەمە گۆڕانکاریی source ـە؛ هیچ Supabase Edge Function ـێک deploy نەکرا، و هیچ production setting، DB، migration، secret یان داتای قوتابی دەست‌کاری نەکرا.
