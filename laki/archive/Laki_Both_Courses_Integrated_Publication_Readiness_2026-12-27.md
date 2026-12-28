@@ -2452,3 +2452,33 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 هیچ فایلێک لە migration ـەکان نەگۆڕدرا و هیچ migration ـێک repair، push یان apply نەکرا. بە تایبەتی فایلە reconstructed ـەکە نابێت بە migration ـی ڕەسەن جێگیر بکرێت، و فایلە Course 2 ـەکەش نابێت بە version ـی remote تێکەڵ بکرێت تا پەیوەندیی version و SQL ـەکان بە شێوەیەکی ڕوون ڕێکبخرێت. ئەم ڕاپۆرتە تەنیا بەڵگەی پشکنینە و authorization بۆ گۆڕینی داتابەیس نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٤١. زیادکردنی پشکنینی migration ـە هاوتاکانی ناوە جیاوازەکان — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+پشکنینی قووڵتر نیشانی دا کە هەندێک migration ـی remote لە repo ـدا بە هەمان SQL، بەڵام بە ناو و timestamp ـی جیاواز هەن. بۆیە ئەنجامی بەراوردی بەشی ١٤٠ نوێکرایەوە:
+
+- ٢١ migration بە ناوی یەکسان لە remote و local؛ ١٩ دانە normalized SQL ـیان هاوتا بوو، ٢ دانە ناهاوتا.
+- ١٠ migration ـی تر بە ناوی جیاواز، بەڵام normalized SQL ـیان بە تەواوی هاوتا بوو: ٩ دانە چاکسازیی وانەکانی Kurmanji Course 2 و ١ دانە چالاککردنی کۆرسی Dengnasî.
+- کۆی گشتی: **٢٩ migration بە SQL ـی هاوتا** لەگەڵ فایلە local ـەکان؛ **٢ ناهاوتاییی SQL**؛ **٣٤ migration ـی remote هێشتا فایل/هاوتای SQL ـی local ـیان نەدۆزراوەتەوە**؛ **٥ فایلە local ـیش هاوتای remote ـیان نەدۆزرایەوە**.
+- لە ٩ version ـی هاوبەشی remote/local، ٢ دانە لە هەمان version ـدا SQL ـیان جیاوازە؛ بۆیە ٧ دانە تەنیا version و SQL ـیان هەردووکیان هاوتان.
+- لە ٢٩ هاوتای SQL ـەکە، ٢٢ دانە version ـی local و remote ـیان جیاوازە. ناوی فایل و ناوی remote بە تەنیا بۆ migration reconciliation بەس نییە.
+
+### ١٠ هاوتای SQL بە ناو و timestamp ـی جیاواز
+| Remote version | Remote name | Local file version |
+|---|---|---|
+| `20261123082224` | `correct_kurmanji_course2_lesson11_word_order_20261123` | `20261123120000` |
+| `20261123082827` | `classify_kurmanji_course2_lesson12_as_review_20261123` | `20261123124000` |
+| `20261123082959` | `narrow_kurmanji_course2_lesson06_scope_20261123` | `20261123130000` |
+| `20261123083123` | `clarify_kurmanji_course2_lesson10_nonverbal_negation_20261123` | `20261123132000` |
+| `20261123083316` | `standardize_kurmanji_course2_lesson09_aspect_gloss_20261123` | `20261123134000` |
+| `20261123084235` | `add_course2_lesson01_morpheme_segmentation_20261123` | `20261123140000` |
+| `20261123084505` | `enrich_course2_lesson02_affix_examples_20261123` | `20261123150000` |
+| `20261123084749` | `enrich_course2_lesson03_gender_number_ezafe_20261123` | `20261123160000` |
+| `20261123084926` | `correct_course2_lesson04_case_ezafe_20261123` | `20261123170000` |
+| `20261124112806` | `activate_kurmanji_dengnasi_course_production` | `20261124130000` |
+
+### هەنگاوی پاراستن
+ئەم ١٠ هاوتایە بەڵگەیەکی بەهێزن کە هەندێک migration تەنیا بە timestamp و ناوی جیاواز لە repo هەن؛ بەڵام فایلەکان هێشتا نەگۆڕدراون و نەگوازراون. پێویستە پێش هەر reconciliation ـێک mapping ـی تەواوی ٦٥ remote version بە ٣٦ فایلە local ـەکان دروست بکرێت و هەموو ٣٤ migration ـی remote ـی ماوەش بە SQL ـی ڕەسەنەوە بدۆزرێنەوە. هیچ migration repair/push/apply یان DB write نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
