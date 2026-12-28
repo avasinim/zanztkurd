@@ -45,6 +45,18 @@ class MarkdownPreviewTests(unittest.TestCase):
         self.assertIn('rel="noopener noreferrer"', rendered)
         self.assertNotIn('href="javascript:', rendered)
 
+
+    def test_table_split_preserves_escaped_and_code_span_pipes(self):
+        cells = MODULE.split_table_row(r"| `a|b` | left\\|right | plain |")
+        self.assertEqual(cells, ["`a|b`", "left|right", "plain"])
+
+    def test_task_lists_render_as_accessible_text_markers(self):
+        rendered = MODULE.render_markdown("- [ ] ناوەڕۆک
+- [x] پشکنراو
+")
+        self.assertIn("<li>☐ ناوەڕۆک</li>", rendered)
+        self.assertIn("<li>☑ پشکنراو</li>", rendered)
+
     def test_unclosed_fence_fails_closed(self):
         with self.assertRaises(ValueError):
             MODULE.render_markdown("```text\nnever closed")
