@@ -559,3 +559,9 @@ Commit:
 - پەڕەی وانەی ٩ لە وەرگرتنی وێبدا هێشتا پوختەی پێشوو پیشان دەدا، هەرچەند Pages deployment سەرکەوتوو بوو؛ ناوەڕۆکی پوختەی نوێ تا پشکنینی browserی دووبارە بە live text پشتڕاستکراو ناژمێردرێت.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-771-2026-12-28-PAGES-DEPLOYMENT-PROOF.md`.
 
+## 2026-12-28 — ئەنجامی کۆتاییی live smoke بۆ کۆرسی کەڵهوڕ
+- Live dashboard smoke بۆ کۆمیتی `b354d87f129bd33ab9467ab7eaf14b4751794880`، run `52316171435` — success؛ step ـی Probe public dashboard routes تەواو بوو.
+- Pages build/deployment بۆ هەمان کۆمیت run `52316169336` — success.
+- وەرگرتنی دەقی گشتیی وانەی ٩ دوای deployment هێشتا سطرە کۆنەکەی پوختە پیشان دەدا؛ بۆیە ئەو گۆڕانکارییەی پوختە لە live text ـدا هێشتا پشتڕاست نەکراوەتەوە.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-772-2026-12-28-LIVE-SMOKE-FINAL-RESULT.md`.
+
