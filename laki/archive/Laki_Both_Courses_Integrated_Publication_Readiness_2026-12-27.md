@@ -2054,3 +2054,36 @@
 ئەم پشکنینە read-only بوو. هیچ function، grant، migration، course، enrollment، progress یان quiz result نەگۆڕدرا. PR #473 و پشکنینی ناوەوەی function body تەنیا بەڵگەی audit ـن؛ بەڵگەی چالاکبوونی کۆرس نیین.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٣٠. تۆماری چاکسازیی Markdown preview و پشکنینی CI ـی main — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### چاکسازیی PR #475
+- PR #475: `fix(laki): improve Markdown table and task-list preview rendering`.
+- کۆمیتی تێکەڵکردن: `9cba0474d484d196555af776e698ff3b5392de95`.
+- لە `split_table_row` ـدا جیاکردنەوەی خانەکانی خشتە چاک کرا بۆ ئەوەی `|` لە ناو inline-code و `\|` ـی هەڵگیراو نەبڕێتەوە.
+- نیشانەکانی task-list ـی Markdown وەک نیشانەی دەقی `☐` و `☑` دەردەکەون؛ هیچ input ـی HTML یان کاریگەریی تاقیکردنەوەی interactive زیاد نەکرا.
+- دوو regression test زیاد کران. لە CI ـی سەرەتایی، تاقیکردنەوەی pipe شکستی هێنا؛ هۆکارەکە بەراوردی نادروستی backtick بوو. دوای چاککردنی literal ـی backtick، هەموو سێ check ـی PR سەرکەوتوون و PR بە squash تێکەڵ کرا.
+
+### پشتڕاستکردنەوەی دوای merge
+لە commit ـی `9cba0474`:
+- `Validate Laki test-only runtime preview`: success، run 19.
+- `Validate lesson navigation`: success، run 8559.
+- `Validate Avasin Laki pathway integration`: success، run 4051.
+- `Enforce protected lesson noindex`: success، run 2494.
+
+Preview workflow لە runner ـدا ٤٩ وانە و ٤٩ assessment metadata پشکنێت؛ output لە `RUNNER_TEMP` دروست دەکرێت و artifact ـێکی دابەزێنراو/پێداچوونەوەی دەستی لەم workflow ـەدا هەڵناگیرێت. بۆیە success ـی CI بە مانای پشکنینی بینراوی هەموو HTML ـەکان نییە.
+
+### خاڵەکانی runtime کە هێشتا چارەسەر نەکراون
+- `lessons/index.json` هێشتا کۆرس و وانەکانی لەکی لە registry ـی وانە پارێزراوەکەدا تۆمار ناکات.
+- `script.js` ـی access gate هێشتا pattern ـی route و course mapping ـی Laki ناناسێت؛ fallback ـی course ID بۆ فایلە نەناسراوەکان بۆ `orthography-kurdik` ـە.
+- `can_read_lesson_content` و `complete_lesson` هێشتا branch ـی Laki ـیان نییە؛ course IDs ـی candidate هێشتا active نین.
+- Markdown reader ـی گشتی و preview ـی HTML بە مانای enrollment، completion، quiz persistence یان runtime activation نین.
+
+### بڕیاری پاراستن و هەنگاوی داهاتوو
+هەنگاوی داهاتوو پێداچوونەوەی corpus ـی ٤٩ فایلە Markdown ـە بە بەراوردی source و HTML ـی دروستکراوە، بە پشکنینی ڕیزبەندی heading، خشتە، لیست، لینک و نیشانەکانی Markdown. پێویستە ئەم audit ـە بە report ـێکی inspectable/CI artifact تەواو بکرێت؛ workflow ـی ئێستا تەنیا ژمارە و schema ـی preview پشتڕاست دەکاتەوە.
+دوای ئەوە، registry و route adapter و completion contract لە branch ـی test-only و بە synthetic learner تاقی بکرێنەوە. جیاوازیی schema/RLS ـی test و production کە لە پاشکۆکانی ١٢٧–١٢٩ تۆمار کراون دەبێت پێش هەر migration ـێک چارەسەر بکرێن.
+
+ئەم PR ـە تەنیا renderer و test ـی preview گۆڕی؛ هیچ migration، course row، lesson_content، enrollment، progress، profile یان quiz result ـێک لە Supabase نەگۆڕدرا. چالاکسازیی فەرمیی هیچ‌کام لە دوو کۆرسەکە ئەنجام نەدراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
