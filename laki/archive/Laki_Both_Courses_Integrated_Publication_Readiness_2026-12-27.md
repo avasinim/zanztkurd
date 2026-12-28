@@ -2276,3 +2276,32 @@ helper ـی گشتیی prefix بۆ درێژیی ٩ و ٤٠ وانە بە درو�
 4. تەنیا دوای E2E و security review، پلانی production migration پێشکەش بکرێت؛ هیچ production write لەم قۆناغەدا ڕێگەپێدراو نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ١٣٥. چاککردنی destination page gate و پشکنینی پاراستنی وانەکانی لەکی — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### PR و گۆڕانکاری
+- PR #489، fix(laki): recognize protected lessons in destination page gate، لە کۆمیتی branch ـەکە 6544a0fcef826a3f4bbd0e2e00f76af42f9dc991 بە شێوەی squash تێکەڵ کرا.
+- کۆمیتی تێکەڵکردن: a9ae1047c105fb13d130e41777e974e02bd17e40.
+- لە script.js، regex ـی isLesson فراوان کرا بۆ ناسینەوەی پەڕەکانی laki-course-[12]-lesson-XX.html. بەمەش پەڕەی وانەی لەکی دەچێتە ناو destination-page gate ـی authentication، enrollment، prerequisite و protected-content.
+- تاقیکردنەوەی tests/test_laki_protected_route_contract.py زیاد کرا بۆ دڵنیابوون لە ناساندنی هەردوو ڕێڕەوی کۆرسی لەکی.
+- classifier ـی پاراستنی target پێشتر هەبوو، بەڵام destination page gate ـەکە Laki لە isLesson ـدا نەدەناسی؛ ئەم PR ـە ئەو کەلێنەی runtime داخست.
+
+### ئەنجامی CI
+هەموو چوار workflow ـی PR #489 بە سەرکەوتوویی تەواو بوون:
+1. Validate Laki test-only runtime preview — success؛ route contract، Markdown renderer، structural/readiness audit، preview ـی ٤٩ وانە و پشکنینی ٤٩ assessment metadata.
+2. Validate Avasin Laki pathway integration — success.
+3. Validate lesson navigation — success.
+4. Validate Kurmanji course package — success؛ لەگەڵ browser regression tests ـی Playwright.
+
+### سنووری ئەنجام
+- ئەم merge ـە تەنیا ناساندنی پەڕەی وانەی لەکی بە destination-page gate چاک دەکات؛ هیچ lesson shell ـێکی نوێ، course manifest ـی پەسەندکراو، یان row ـێکی Laki لە داتابەیس زیاد ناکات.
+- هیچ schema، migration، RPC، RLS، grant، course row، lesson_content، enrollment، profile، quiz result یان progress row ـێکی production دەستکاری نەکرا.
+- کۆرسی یەکەم ٩ دەقی وانەی ئامادەی هەیە و کۆرسی دووەم ٤٠ دەقی وانە؛ ئەم ژمارانە بە تەنیا سەلماندنی تەواوبوونی syllabus ـی کۆتایی نین.
+- چالاکسازیی فێرخواز هێشتا پێویستی بە manifest و ڕیزبەندیی کۆتاییی پەسەندکراو، هاوتاکردنی security/schema ـی test لەگەڵ production، و synthetic learner E2E هەیە.
+
+### هەنگاوی داهاتوو
+1. پێداچوونەوە بە template ـی پەڕەی وانەی پارێزراو و دیاریکردنی شێوەی گونجاوی HTML shell بۆ دەقی Markdown و assessment ـەکان.
+2. دیاریکردنی manifest ـی ڕوون بۆ هەردوو کۆرس؛ ژمارە و ناونیشانی وانەکان نابێت بە گومان کۆتایی پێبدرێن.
+3. تاقیکردنەوەی adapter و shell لە ژینگەی test ـی هاوتاکراو، پێش هەر نووسینێک بۆ داتابەیسی بەرهەمهێنان.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
