@@ -8,7 +8,6 @@ from __future__ import annotations
 
 import json
 from pathlib import Path
-import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -73,7 +72,6 @@ def audit(root: Path = ROOT) -> list[str]:
                 continue
             if lesson.get("runtimeCourseId") is not None or lesson.get("runtimeLessonKey") is not None:
                 errors.append(f"{course_key} lesson {number}: runtime IDs must remain null until registered.")
-            expected_key = f"{course_key}-lesson-{number:02d}.html"
             if lesson.get("sourceFile") is None or lesson.get("assessmentFile") is None:
                 errors.append(f"{course_key} lesson {number}: source and assessment provenance are required.")
             if lesson.get("publicationState") != "public_sorani_draft":
