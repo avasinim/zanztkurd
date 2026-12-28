@@ -2149,3 +2149,30 @@ artifact ـەکە candidate preview ـی test-only ـە؛ warning ـی ناو JS
 ئەم گۆڕانکارییە تەنیا script، regression tests و CI ـی preview ـی test-only زیاد دەکات. هیچ runtime route، registry، migration، Supabase row، enrollment، progress، profile یان quiz result ناگۆڕێت. چالاکسازیی فەرمیی دوو کۆرسەکە هێشتا پێویستی بە تۆمارکردنی course/lesson لە runtime، route mapping، completion contract و تاقیکردنەوەی test/staging هەیە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٣٣. پشکنینی ئامادەییی ٤٩ دەقی فێرخواز و ڕێکخستنی کۆتایی وانەکان — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### PR و CI
+- PR #481، `test(laki): audit learner draft readiness markers`، بە کۆمیتی `edc50812b80399edb5dbacfe50402185c7a26e5c` تێکەڵ کرا.
+- هەرسێ workflow ـی pathway integration، lesson navigation و test-only preview سەرکەوتوون.
+- تاقیکردنەوەی readiness لەگەڵ structural fidelity audit لە هەمان workflow ـدا جێبەجێ دەکرێت؛ report ـی وردی هەر وانە لە artifact ـدا دەمێنێتەوە.
+
+### ئەنجامی پشکنینی ٤٩ وانە
+- <badge>49/49 PASS</badge> لە readiness report ـدا.
+- کۆرسی یەکەم: ٩/٩؛ کۆرسی دووەم: ٤٠/٤٠.
+- هەموو ٤٩ دەقەکە: سەردێڕ، بەشی سەرچاوە، نیشانەی دۆخی دەقی فێرخواز، پێکهاتەی پێویست، کۆتاییی ئاڤاسین و assessment ـی پەیوەستکراوی پێنج‌پرسیاریان هەیە.
+- هیچ token ـی editorial placeholder ـی `TODO/TBD/FIXME/PLACEHOLDER` لە پشکنینەکەدا نەدۆزرایەوە.
+- پشکنینی یەکەم ١٨ ئاگاداریی دەرخست. لە پشکنینی دەستییەوە دەرکەوت ١٤ دانەیان جیاوازیی نووسینی دۆخی دەق یان bold ـکردنی کۆتایی بوون، نەک کەموکوڕیی ناوەڕۆک؛ validator بۆ ئەو فۆرمانەی هەبوون ڕێکخرا.
+- تەنیا کەموکوڕیی ڕاستەقینە: وانەکانی ٣١–٣٤ی کۆرسی دووەم کۆتاییی ئاڤاسینیان نەبوو. تەنیا ئەو هێڵەی کۆتایی زیاد کرا؛ نموونە، gloss، شیکردنەوە و دەقی زانستییان نەگۆڕدرا.
+
+### بەڵگەی artifact
+- Workflow run: `52263397952`، run number 40.
+- Artifact ID: `18035724015`، ناو: `laki-test-only-preview-52263397952`.
+- SHA-256 digest ـی ZIP: `d109b82899fd0d19722d76c0167af96accbd2fbfbf9a4fa3594e9e8bcc37b28e`.
+- artifact پێکهاتووە لە preview JSON، preview summary، structural fidelity audit و `learner-draft-readiness.json`; ماوەی پاراستنی ٧ ڕۆژە.
+
+### سنووری ئەم پشکنینە
+ئەم PASS ـە پێکهاتەی دەق، نیشانەی دۆخ، کۆتایی و پەیوەندیی assessment دەسەلمێنێت؛ بەڵام بەڵگەی پەسەندکردنی زانستی، دروستیی هەموو gloss و نموونە، یان پشکنینی دەنگی نییە. چالاکسازیی runtime ـی دوو کۆرسەکە هێشتا جیاوازە و لەبەر نەبوونی course/content rows و branch ـەکانی RPC لە Supabase ئەنجام نەدراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
