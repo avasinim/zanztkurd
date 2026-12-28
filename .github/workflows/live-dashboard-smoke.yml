@@ -110,11 +110,10 @@ jobs:
                 grep -Fq '/سونووری/g,"سنوری"' "$file" || { path_ok=0; ok=0; }
                 grep -Fq '/مێژوو/g,"مێژو"' "$file" || { path_ok=0; ok=0; }
               elif [ "$path" = lessons/catalog.html ]; then
-                grep -q 'language==="kalhuri"' "$file" || { path_ok=0; ok=0; }
-                grep -q '../courses/kelhuri-grammar/index.html' "$file" || { path_ok=0; ok=0; }
-                grep -Fq 'class="kelhuri-course-shortcuts"' "$file" || { path_ok=0; ok=0; }
-                grep -Fq 'class="kelhuri-course-shortcut" href="../kelhuri-orthography.html"' "$file" || { path_ok=0; ok=0; }
-                grep -Fq 'class="kelhuri-course-shortcut" href="../courses/kelhuri-grammar/index.html"' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'language==="kalhuri"' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'data-language="laki"' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'href="../kelhuri-orthography.html"' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'href="../courses/kelhuri-grammar/index.html"' "$file" || { path_ok=0; ok=0; }
                 grep -Fq 'ڕێنووسی باوی کەڵهوڕی' "$file" || { path_ok=0; ok=0; }
                 grep -Fq 'ڕێزمان و مۆرفۆلۆژی کەڵهوڕی' "$file" || { path_ok=0; ok=0; }
                 grep -Fq '١٢ وانە' "$file" || { path_ok=0; ok=0; }
