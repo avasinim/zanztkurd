@@ -57,8 +57,47 @@ def is_table_row(line: str) -> bool:
 
 
 def split_table_row(line: str) -> list[str]:
-    value = line.strip().strip("|")
-    return [cell.strip() for cell in value.split("|")]
+    """Split a Markdown table row without breaking escaped or code-span pipes."""
+    value = line.strip()
+    cells: list[str] = []
+    current: list[str] = []
+    code_ticks = 0
+    index = 0
+    while index < len(value):
+        char = value[index]
+        if char == "\\" and index + 1 < len(value):
+            following = value[index + 1]
+            if following == "|":
+                current.append("|")
+                index += 2
+                continue
+            current.extend((char, following))
+            index += 2
+            continue
+        if char == "\`":
+            run_end = index
+            while run_end < len(value) and value[run_end] == "\`":
+                run_end += 1
+            run_length = run_end - index
+            if code_ticks == 0:
+                code_ticks = run_length
+            elif code_ticks == run_length:
+                code_ticks = 0
+            current.extend(value[index:run_end])
+            index = run_end
+            continue
+        if char == "|" and code_ticks == 0:
+            cells.append("".join(current).strip())
+            current.clear()
+        else:
+            current.append(char)
+        index += 1
+    cells.append("".join(current).strip())
+    if cells and cells[0] == "":
+        cells.pop(0)
+    if cells and cells[-1] == "":
+        cells.pop()
+    return cells
 
 
 def render_markdown(source: str) -> str:
@@ -145,7 +184,13 @@ def render_markdown(source: str) -> str:
                 item = re.match(r"^\s{0,3}([-+*]|\d+[.)])\s+(.+)$", lines[index])
                 if not item or item.group(1)[0].isdigit() != ordered:
                     break
-                items.append("<li>" + inline(item.group(2)) + "</li>")
+                task = re.match(r"^\[([ xX])\]\s+(.+)$", item.group(2))
+                if task:
+                    marker = "☑ " if task.group(1).lower() == "x" else "☐ "
+                    item_text = marker + task.group(2)
+                else:
+                    item_text = item.group(2)
+                items.append("<li>" + inline(item_text) + "</li>")
                 index += 1
             output.append(f"<{tag}>" + "".join(items) + f"</{tag}>")
             continue
