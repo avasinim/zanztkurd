@@ -64,7 +64,7 @@ class ProtectedShellPreviewTests(unittest.TestCase):
         self.assertIn('getAttribute("data-lesson-key")||target', site_script)
         self.assertIn('.eq("lesson_key",lessonKey)', site_script)
         self.assertIn("await loadProtectedLessonContent(got.sb,target)", site_script)
-        self.assertIn(r"^laki-course-[12]-lesson-\\d{2}\\.html$", site_script)
+        self.assertIn(r"^laki-course-[12]-lesson-\d{2}\.html$", site_script)
         controller = MODULE.CONTROLLER.read_text(encoding="utf-8")
         self.assertIn("window.markLessonComplete(courseId, lessonKey)", controller)
 
