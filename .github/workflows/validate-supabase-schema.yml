@@ -43,7 +43,7 @@ jobs:
           create role authenticated;
           create schema auth;
           create table auth.users(id uuid primary key, raw_user_meta_data jsonb, email_confirmed_at timestamptz, phone_confirmed_at timestamptz);
-          create function auth.uid() returns uuid language sql stable as $fixture$ select null::uuid $fixture$;
+          create function auth.uid() returns uuid language sql stable as $fixture$ select nullif(current_setting('request.jwt.claim.sub', true),'')::uuid $fixture$;
           create function auth.email() returns text language sql stable as $fixture$ select null::text $fixture$;
           SQL
           psql -h localhost -U postgres -d avasin_test -v ON_ERROR_STOP=1 -f supabase/schema.sql
@@ -85,6 +85,29 @@ jobs:
                'abcdef00-0000-4000-8000-000000000002')) <> 2 then
               raise exception 'Expected distinct student numbers';
             end if;
+          end $test$;
+          rollback;
+          SQL
+      - name: Test enrollment RPC idempotency
+        env:
+          PGPASSWORD: postgres
+        run: |
+          psql -h localhost -U postgres -d avasin_test -v ON_ERROR_STOP=1 <<'SQL'
+          begin;
+          insert into auth.users(id,email_confirmed_at) values ('12345678-0000-4000-8000-000000000001',now());
+          select set_config('request.jwt.claim.sub','12345678-0000-4000-8000-000000000001',true);
+          select public.enroll_in_course('kelhuri-grammar-20');
+          do $test$
+          declare r public.enrollments;
+          begin
+            r := public.enroll_in_course('kelhuri-grammar-20');
+            if r.status is distinct from 'active' or r.completed_at is not null then raise exception 'Active enrollment changed'; end if;
+            update public.enrollments set status='completed',completed_at='2020-01-01' where user_id=r.user_id and course_id=r.course_id;
+            r := public.enroll_in_course('kelhuri-grammar-20');
+            if r.status is distinct from 'completed' or r.completed_at is distinct from '2020-01-01'::timestamptz then raise exception 'Completed enrollment changed'; end if;
+            update public.enrollments set status='withdrawn' where user_id=r.user_id and course_id=r.course_id;
+            r := public.enroll_in_course('kelhuri-grammar-20');
+            if r.status is distinct from 'active' or r.completed_at is not null then raise exception 'Withdrawn enrollment not reset'; end if;
           end $test$;
           rollback;
           SQL
