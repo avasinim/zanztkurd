@@ -408,3 +408,8 @@
 - پەڕەی learning کۆرسی کەڵهوڕی ١٢ وانە و ٢٠ وانە پیشان دەدات؛ پەڕەی کۆرس و وانەکانی ٣، ١٨ و ١٩ ڕاستەوخۆ پشکنران.
 - پەڕەی ٩ لە وەرگرتنی وێبدا هێشتا پوختەی پێشوو پیشان دەدا؛ deployment success بە مانای live text refreshی ئەو سطرە نییە.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-771-2026-12-28-PAGES-DEPLOYMENT-PROOF.md`.
+
+## پاشکۆی #772 — ئەنجامی live smoke (2026-12-28)
+- Pages deployment run `52316169336` و Live dashboard smoke run `52316171435` بۆ کۆمیتی `b354d87` هەردووکیان success.
+- وەرگرتنی دەقی وانەی ٩ هێشتا پوختەی کۆن پیشان دەدا؛ گۆڕانی سطرە نوێیەکە بە live text پشتڕاست نەکراوەتەوە.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-772-2026-12-28-LIVE-SMOKE-FINAL-RESULT.md`.
