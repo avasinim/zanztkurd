@@ -29,12 +29,18 @@ jobs:
           print("PASS: 49 sanitized previews and 49 assessment metadata checks; no runtime activation.")
           PY
 
-      - name: Upload inspectable test-only preview for manual fidelity review
+      - name: Compare Markdown structure with rendered HTML
+        run: |
+          python scripts/audit_laki_preview_fidelity.py \
+            --preview "${RUNNER_TEMP}/laki-runtime-preview/candidate_lesson_content.preview.json" \
+            --output "${RUNNER_TEMP}/laki-runtime-preview/preview-fidelity-audit.json"
+      - name: Upload inspectable test-only preview and fidelity report
         uses: actions/upload-artifact@v4
         with:
           name: laki-test-only-preview-${{ github.run_id }}
           path: |
             ${{ runner.temp }}/laki-runtime-preview/candidate_lesson_content.preview.json
             ${{ runner.temp }}/laki-runtime-preview/preview-summary.json
+            ${{ runner.temp }}/laki-runtime-preview/preview-fidelity-audit.json
           if-no-files-found: error
           retention-days: 7
