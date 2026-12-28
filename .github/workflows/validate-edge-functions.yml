@@ -1,0 +1,30 @@
+name: Validate Supabase Edge Function request limits
+
+on:
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "supabase/functions/**"
+      - ".github/workflows/validate-edge-functions.yml"
+  push:
+    branches: ["main"]
+    paths:
+      - "supabase/functions/**"
+      - ".github/workflows/validate-edge-functions.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: denoland/setup-deno@v2
+        with:
+          deno-version: v2.x
+      - name: Test bounded JSON body reader
+        run: deno test supabase/functions/_shared/http_test.ts
+      - name: Type-check translation Edge Functions
+        run: deno check supabase/functions/translate-page/index.ts supabase/functions/translate-text/index.ts

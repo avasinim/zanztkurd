@@ -1,10 +1,12 @@
 import "jsr:@supabase/functions-js/edge-runtime.d.ts";
+import { BodyTooLargeError, readBoundedJson } from "../_shared/http.ts";
 
 const ALLOWED_ORIGINS = new Set([
   "https://avasinim.github.io",
   "https://zanztkurd.github.io"
 ]);
 const ALLOWED_LANGS = new Set(["en","ar","tr","fa","az","ru","de","fr","es"]);
+const MAX_BODY_BYTES = 32 * 1024;
 const corsHeaders = (origin: string) => ({
   "Access-Control-Allow-Origin": ALLOWED_ORIGINS.has(origin) ? origin : "https://avasinim.github.io",
   "Access-Control-Allow-Headers": "authorization, apikey, content-type, x-client-info",
@@ -14,8 +16,8 @@ const corsHeaders = (origin: string) => ({
 const json = (data: unknown, status: number, headers: Record<string,string>) =>
   new Response(JSON.stringify(data), { status, headers: { ...headers, "Content-Type": "application/json; charset=utf-8" } });
 
-// The free endpoint rate-limits bursts. Keep a small isolate-local cache and
-// make provider requests sequentially, with bounded retries for HTTP 429.
+// Free translation providers may rate-limit bursts. Requests are serialized
+// and provider 429 responses are retried; no per-user/IP request quota is enforced here.
 const translationCache = new Map<string,string>();
 const MAX_CACHE_ENTRIES = 1200;
 const wait = (ms: number) => new Promise(resolve => setTimeout(resolve, ms));
@@ -180,8 +182,15 @@ Deno.serve(async (req: Request) => {
   if (req.method !== "POST") return json({ error: "Method not allowed" }, 405, headers);
   if (!ALLOWED_ORIGINS.has(origin)) return json({ error: "Origin not allowed" }, 403, headers);
 
+  let body: { target?: unknown; texts?: unknown };
   try {
-    const body = await req.json();
+    body = await readBoundedJson<{ target?: unknown; texts?: unknown }>(req, MAX_BODY_BYTES);
+  } catch (error) {
+    if (error instanceof BodyTooLargeError) return json({ error: "Request body too large" }, 413, headers);
+    return json({ error: "Invalid JSON body" }, 400, headers);
+  }
+
+  try {
     const target = String(body?.target || "");
     const texts = body?.texts;
     if (!ALLOWED_LANGS.has(target)) return json({ error: "Unsupported language" }, 400, headers);
@@ -192,7 +201,7 @@ Deno.serve(async (req: Request) => {
     const total = texts.reduce((sum: number, t: string) => sum + t.length, 0);
     if (total > 5000) return json({ error: "Batch too large" }, 413, headers);
 
-    const translations: string[] = [];
+    const translations: (string | null)[] = [];
     for (const text of texts as string[]) {
       translations.push(await translateOne(text, target));
     }
