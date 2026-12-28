@@ -64,3 +64,18 @@ After PR #412 corrected the affirmative third-person plural Perfect form in Laki
   - The job concluded with `All live probes passed`.
 
 These results establish that the checked public routes and resources were served successfully at the time of the runs. They still do not verify a signed-in student's enrollment or persistent progress. No production database, student records, credentials, or production settings were modified.
+
+
+## Post-#425 live verification — 2026-12-28
+
+After PR #425 clarified that optional page/audio review for Laki Course 2 Lesson 37 is future research QA, not a publication prerequisite or mandatory Harsini speaker approval, the post-merge public-site checks completed successfully on main commit `0217b01430f28fe70aea164f5d1714a16297dec6`:
+
+- [Laki reader live smoke — run 52247993787](https://github.com/avasinim/zanztkurd/actions/runs/52247993787) passed.
+  - The deployed reader shell contained the pinned Marked and DOMPurify versions, the sanitization call, and the proposed/supplementary file allow-list patterns.
+  - The two live Laki course pages exposed all 20 Course 1 and 45 Course 2 reader links.
+  - Four representative learner source documents were fetched from the public main-branch raw URLs and their expected headings were present.
+- [Live dashboard/public resource probe — run 52247993805](https://github.com/avasinim/zanztkurd/actions/runs/52247993805) passed.
+  - The probe checked the published dashboard and learning routes and a broad set of public course and assessment resources, including Laki Course 2 assessment JSON files.
+  - Every checked resource returned HTTP 200; the job concluded with `All live probes passed`.
+
+These are public, read-only deployment checks. They do not establish signed-in student enrollment or persistent progress. No production database, migrations, student records, credentials, or production settings were changed.
