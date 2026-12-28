@@ -2720,3 +2720,33 @@ candidate_lesson_content.preview.json بۆ هەر وانە ئەمانەی هەی
 ئەم پشکنینە تەنیا schema و داتای گشتیی test ـی خوێندووەتەوە. هیچ table، row، function، policy، enrollment یان progress نەگۆڕدرا. هیچ داتای production نەخوێندرایەوە بۆ ئەم بەراوردە و هیچ نووسینێک لە production ئەنجام نەدرا. بڕیاری چالاککردن یان import هێشتا نەدراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٥٢. پشتڕاستکردنەوەی runtime contract و دۆخی test database — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### CI و validator ـی نوێ
+PR #514 merge کرا بۆ main:
+- PR: https://github.com/avasinim/zanztkurd/pull/514
+- Merge commit: 7d59f1ee4e9f67cd6806ca0e6ef958e4c058e319
+- Validator ـی نوێ: scripts/validate_laki_runtime_contract.py
+- Test ـی نوێ: tests/test_laki_runtime_contract_consistency.py
+- Workflow ـی Laki runtime preview ئێستا پێش دروستکردنی preview، یەکسانیی manifest، course IDs، lesson keys، route protection، ٩/٤٠ sequence، RPC wiring و سنووری proposal-only دەپشکنێت.
+- CI ـی PR: runtime preview، pathway integration و navigation هەموویان success بوون. CI ـی main دوای merge ـیش هەموو ئەم پشکنینانەی بە success تەواو کرد.
+
+### ئەنجامی read-only لە Supabase test
+پشکنینی SQL ـی تەنیا خوێندنەوە لە project ـی juwsjljbdwyncicybwoq:
+- laki_courses = 0
+- laki_lesson_content = 0
+- laki_enrollments = 0
+- laki_progress = 0
+- completion_supports_course_1 = false
+- completion_supports_course_2 = false
+
+واتە لە ژینگەی test ـدا هێشتا هیچ course، lesson content، enrollment یان progress ـی Laki نییە؛ private.complete_lesson_impl ـیش هێشتا دوو course ID ـەکەی Laki پشتگیری ناکات.
+
+### ئەنجامی کار و سنووری پاراستن
+Validator ـی نوێ یەکسانیی کۆدەکانی repository دەسەلمێنێت، بەڵام بە ئەنقەست ناتوانێت تۆماربوونی course لە Supabase بسەلمێنێت. ئەمە جیاوازییەکی گرنگە لە نێوان پێشبینیی HTML و activation ـی ڕاستەقینە.
+
+هیچ migration، SQL write، course registration، lesson import، enrollment، progress، profile یان quiz result نەگۆڕدرا. migration-history drift ـی production هێشتا هەڵنەوەشاوەتەوە؛ بۆیە هەر نووسینێکی DB تا پشکنینی migration و E2E ـی test/staging ڕاگیراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
