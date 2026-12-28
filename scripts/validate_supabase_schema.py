@@ -107,7 +107,7 @@ if re.search(r"create\s+policy\s+[\"']?profiles own insert[\"']?", SCHEMA, re.IG
     errors.append("profiles own insert policy must not be recreated")
 
 # Student-number collisions must retry only the intended unique constraint.
-handle = re.search(r"create\\s+or\\s+replace\\s+function\\s+public\\.handle_new_user\\b([\\s\\S]*?)\\$\\$;", SCHEMA, re.IGNORECASE)
+handle = re.search(r"create\\s+or\\s+replace\\s+function\\s+public\\.handle_new_user\\b[\\s\\S]*?\\bas\\s*\\$\\$([\\s\\S]*?)\\$\\$;", SCHEMA, re.IGNORECASE)
 handle_sql = handle.group(1) if handle else ""
 for pattern, message in (
     (r"for\\s+attempt\\s+in\\s+1\\.\\.5\\s+loop", "handle_new_user must bound retries to five"),
