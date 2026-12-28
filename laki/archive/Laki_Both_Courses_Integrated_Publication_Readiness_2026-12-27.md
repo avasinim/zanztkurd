@@ -2200,3 +2200,34 @@ helper ـی گشتیی prefix بۆ درێژیی ٩ و ٤٠ وانە بە درو�
 پێویستە route/key mapping، course registry، `can_read_lesson_content`، `complete_lesson` و RLS بە یەک migration ـی پێداچوونەوەکراو لە test ـدا تاقی بکرێنەوە؛ پاشان synthetic learner ـێک بە sequence ـی ٩ و ٤٠ وانە، completion و dashboard E2E بپشکنرێت. تا ئەو تاقیکردنەوەیە سەرکەوتوو نەبێت، production migration و چالاکسازی نابێت بکرێت.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٣٣. پشکنینی فۆرماتکردنی ناوەکی و ئامادەییی ٤٩ دەقی فێرخواز — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### PR و ئەنجامی CI
+- PR #484، `test(laki): compare inline Markdown markup fidelity`، بە کۆمیتی `24bad2a821bdcf90b23af974a8f3f77e2cf56e63` تێکەڵ کرا.
+- لە پشکنینی کۆتاییی PR هەرسێ workflow سەرکەوتوون: Laki pathway integration، lesson navigation و Laki test-only runtime preview.
+- تاقیکردنەوەی سەرەتاییی PR #484 دوو هەڵەی test fixture دەرخست؛ fixture ـەکان چاک کران و commit ـی دووبارە هەرسێ workflow ـی سەرکەوتوو تێپەڕاند.
+
+### بەراوردی فۆرماتکردنی Markdown و HTML
+- پشکنینی نوێ ژمارەی `strong`، `em`، `del`، لینکە HTTP(S) ـە پارێزراوەکان و `code` ـی ناو دەق/کۆدی fence لە سەرچاوە و HTML بەراورد دەکات.
+- ئەنجامی artifact: ٤٩/٤٩ وانە سەرکەوتوو، ٠ هەڵە.
+- ژمارەی سەرچاوە و HTML یەکسانە: `strong=1820`، `em=160`، `code=3558`، `del=0`، `a=0`.
+- هەمان پشکنینی ساختاریی پێشوو هێشتا یەکسانیی ٩٣٦ heading، ١١٥ خشتە، ١٨٠٨ خانەی خشتە و ٢٩٩٧ list item پشتڕاست دەکاتەوە.
+
+### ئامادەییی دەقی فێرخواز و assessment
+- artifact ـی workflow ـی ئەم قۆناغە پشکنینی publication markers و assessment linkage ـیش لەخۆدەگرێت.
+- ئەنجامی readiness: ٤٩/٤٩ وانە pass؛ کۆرسی یەکەم ٩/٩ و کۆرسی دووەم ٤٠/٤٠.
+- ئەم پشکنینە کۆتاییی Avasin، بەشی سەرچاوە، دۆخی دەقی فێرخواز، بوونی assessment ـی پێنج‌پرسیاری، filename mapping و placeholder ـە نەچارەسەرکراوەکان دەبینێت. ئەمە پشکنینی شێوە و پەیوەندیی فایلەکانە، نەک پەسەندکردنی زانستیی هەموو بانگەشە و نموونەکان.
+
+### artifact و سنووری پاراستن
+- Workflow run: `52264448997`.
+- Artifact ID: `18036282863`; ناو: `laki-test-only-preview-52264448997`.
+- SHA-256 digest: `2be6a56da594e03601f32871d71bf4debd5b00c2275f3d5f601bd4f22f206ec2`.
+- artifact بۆ ٧ ڕۆژ پارێزراوە و تەنیا بۆ پشکنینە؛ candidate ID ـەکان runtime course ID نین.
+- هیچ runtime route، registry، migration، Supabase row، enrollment، progress، profile یان quiz result ـێک لەم PR ـەدا نەگۆڕدراوە.
+
+### هەنگاوی داهاتوو
+هەنگاوی پاش ئەمە پشکنینی editorial و زمانەوانیی نموونەکان، glossary، ڕێنووس و بەڵگەی سەرچاوەی هەر وانەیە؛ چونکە پشکنینی فۆرمات و readiness بەڵگەی دروستی زانستی نییە. چالاکسازیی فەرمی هێشتا پێویستی بە registry، route mapping، RPC/RLS و synthetic learner E2E لە test environment هەیە. جیاوازیی schema/RLS ـی test و production پێش هەر migration ـێک دەبێت چارەسەر بکرێت.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
