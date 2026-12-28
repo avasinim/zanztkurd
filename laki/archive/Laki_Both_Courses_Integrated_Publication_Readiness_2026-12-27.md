@@ -1519,3 +1519,24 @@
 **ئەنجامی پشکنین:** Laki لە ئاستی پەڕە و خوێنەری گشتی بڵاوکراوەتەوە؛ لە ئاستی enrollment/progressionی Supabase چالاک نییە. ئەم دۆخە بەڵگەدارە و پێویستە لە هەر release checklist ـێکدا وەک blocker ـی integration بنووسرێت، نەک blocker ـی دەقی سۆرانی یان دەنگ.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ١٠٩. پشکنینی دەقی وانەکانی ٠١–٠٣ی کۆرسی یەکەم و چاکسازییەکان — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### پشکنینی بنکەدراوە و سیستەم
+- PR #435 یەکخرا: پشکنینی read-only لە Supabase production و test پشتڕاستی کردەوە کە هیچ course row و هیچ `lesson_content` row بۆ Laki نییە. کۆرسی کەڵهوڕیی ٢٠ وانەیی لە هەردوو projectدا course row هەیە، بەڵام ٠ ناوەڕۆکی وانەی هەیە؛ ئەمە وەک نموونەی ghost-course تۆمار کرا.
+- PR #435 هەروەها پشتڕاستی کردەوە کە `script.js`، `student-dashboard.html` و `complete_lesson()` هێشتا mappingی Lakiیان نییە. هیچ production row، enrollment، progress یان migration لەم پشکنینەدا نەگۆڕدرا.
+
+### پشکنینی ناوەڕۆکی وانە
+- PR #436 یەکخرا: لە Course1 Lesson01 پێناسەی minimal pair ورد کراوەتەوە؛ دوو وشە دەبێت لە هەمان ژینگەدا بە یەک فۆنیم جیاوازن، نە بە گشتی بە یەک دەنگ. هەروەها «دوو شێوەی دەنگی» لە ڕوونکردنەوەی ئەلوفۆن بەکارهێنرا.
+- PR #437 یەکخرا: لە Course1 Lesson02 تێبینیی کۆنی «پشکنینی Table 5 ماوە» لابرا، چونکە وێنەی چاپکراو پێشتر پشکنراوە و شوێنی /i/ لە ستوونی ناوەندی پشتڕاست کراوەتەوە. تەنیا گوێگرتنی WAV بۆ بانگەشە فۆنێتیکییە تایبەتەکان وەک کاری جیاواز ماوەتەوە، نەک مەرجی دەقی سۆرانی.
+- PR #437 هەروەها سەرچاوەی «Oxford Handbook» بە تەواوی ناساند: Ahmadi, Akram, Zahra Malmir, Michelle Pascoe, Talieh Zarifian, and Marjan Larimian. 2026. “Laki speech development.” In Sharynne McLeod (ed.), *The Oxford Handbook of Speech Development in Languages of the World*, ch.49, pp.890–898. DOI `10.1093/9780191964909.003.0078`. ئەبستراکتی OUP ٨ بزوێن بۆ Laki ڕاپۆرت دەکات، بەڵام شێوەزار و بنەمای ژماردن دیاری ناکات؛ بۆیە بەراوردی ڕاستەوخۆ لەگەڵ ٩ فۆنیمی coreی هارسین ناکرێت.
+- Course1 Lesson03 پشکنرا: ژمارەی ٢٤ نیشانە، سێ نیشانەی نادڵنیا، دوو نیمەبزوێن و سێ فۆنیمی سنووری بە جیا پارێزراون. پشکنینی وێنەی چاپکراوی Table 4 و گوێگرتنی WAV بۆ بانگەشە تایبەتەکان هێشتا بە سنووری خۆیان ماون؛ هیچ پۆلێنکردنی ناپشتڕاستکراو زیاد نەکرا.
+
+### CI و دۆخی گۆڕانکاری
+- بۆ PR #436، `Validate lesson navigation` و `Validate Avasin Laki pathway integration` هەردووکیان `success` بوون.
+- بۆ PR #437، هەمان دوو workflow هەردووکیان `success` بوون.
+- PR #435 پشکنینی بنکەدراوەی خوێندنەوەیی و بەڵگەنامەی architecture بوو؛ هیچ migration یان گۆڕانکاریی schemaی Supabase نەکرا.
+
+**دۆخی کار:** پشکنینی وردی Course1 Lesson01–03 دەستی پێکردووە؛ چاکسازییەکانی Lesson01 و Lesson02 لە `main` ـدان. ئەمە بە مانای proofread ـی هەموو ٩ وانەی Course1 یان هەموو ٤٠ وانەی Course2 نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
