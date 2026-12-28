@@ -2176,3 +2176,27 @@ artifact ـەکە candidate preview ـی test-only ـە؛ warning ـی ناو JS
 ئەم PASS ـە پێکهاتەی دەق، نیشانەی دۆخ، کۆتایی و پەیوەندیی assessment دەسەلمێنێت؛ بەڵام بەڵگەی پەسەندکردنی زانستی، دروستیی هەموو gloss و نموونە، یان پشکنینی دەنگی نییە. چالاکسازیی runtime ـی دوو کۆرسەکە هێشتا جیاوازە و لەبەر نەبوونی course/content rows و branch ـەکانی RPC لە Supabase ئەنجام نەدراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٣٤. تاقیکردنەوەی خوێندنەوەییی یاسای prefix بۆ ڕیزبەندیی ٩ و ٤٠ وانە — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### شوێن و سنووری تاقیکردنەوە
+- لە پڕۆژەی Supabase ـی test ـی `zanztkurd-kurmanji-test` تەنیا query ـی `SELECT` جێبەجێ کرا.
+- هیچ course row، lesson_content، enrollment، progress، profile یان function/policy گۆڕانکارییان بەسەردا نەهات.
+- تاقیکردنەوەکە helper ـی ئێستای `public.has_completed_lesson_prefix` بە key ـە candidate ـەکانی `laki-course-1` (٩) و `laki-course-2` (٤٠) بەکارهێنا.
+
+### ئەنجامی هەردوو ڕێڕەو
+- وانەی یەکەم بەبێ پێشینە: `true` — کراوە.
+- وانەی دووەم بەبێ تەواوکردنی وانەی یەکەم: `false` — قفڵ.
+- وانەی کۆتایی دوای تەواوکردنی هەموو پێشینەکان: `true` — کراوە.
+- وانەی کۆتایی ئەگەر پێشینەی پێویست نەبێت: `false` — قفڵ.
+- وانەی کۆتایی ئەگەر لە ناو prefix ـدا بۆشایی هەبێت: `false` — قفڵ.
+- `can_read_lesson_content` بۆ یەکەم key بەبێ enrollment: `false` — دەستگەیشتنی بێ‌مۆڵەت ڕەت دەکرێتەوە.
+
+### بڕیاری پشکنین
+helper ـی گشتیی prefix بۆ درێژیی ٩ و ٤٠ وانە بە دروستی کار دەکات. بەڵام ئەمە تاقیکردنەوەی RPC ـی Laki نییە: `can_read_lesson_content` و `complete_lesson` هێشتا branch ـی Laki ـیان نییە، course ID و content row ـی Laki لە test DB ـدا بوونیان نییە، و هیچ learner ـێک تاقی نەکراوەتەوە. بۆیە ئەنجامەکە بەڵگەی ئامادەییی helper ـە، نەک بەڵگەی چالاکبوونی کۆرس.
+
+### هەنگاوی داهاتوو
+پێویستە route/key mapping، course registry، `can_read_lesson_content`، `complete_lesson` و RLS بە یەک migration ـی پێداچوونەوەکراو لە test ـدا تاقی بکرێنەوە؛ پاشان synthetic learner ـێک بە sequence ـی ٩ و ٤٠ وانە، completion و dashboard E2E بپشکنرێت. تا ئەو تاقیکردنەوەیە سەرکەوتوو نەبێت، production migration و چالاکسازی نابێت بکرێت.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
