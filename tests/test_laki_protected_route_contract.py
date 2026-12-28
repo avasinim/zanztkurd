@@ -34,7 +34,8 @@ class LakiProtectedRouteContractTests(unittest.TestCase):
         valid = re.compile(r"^laki-course-[12]-lesson-\d{2}\.html$")
         self.assertIsNotNone(valid.fullmatch("laki-course-1-lesson-09.html"))
         self.assertIsNotNone(valid.fullmatch("laki-course-2-lesson-40.html"))
-        self.assertIsNone(valid.fullmatch("laki-course-1-lesson-1.html"))\n        self.assertIsNone(valid.fullmatch("laki-course-2-lesson-040.html"))
+        self.assertIsNone(valid.fullmatch("laki-course-1-lesson-1.html"))
+        self.assertIsNone(valid.fullmatch("laki-course-2-lesson-040.html"))
 
 
 if __name__ == "__main__":
