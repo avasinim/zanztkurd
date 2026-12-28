@@ -434,3 +434,10 @@ Commit:
 - ژمارەی seed و lesson order ـی phonetics-phonology-kurdik لە 25 بۆ 32 یەکسان کران؛ وانەکانی 26–32 زیاد کران بۆ complete_lesson.
 - validator و GitHub Actions workflow زیاد کران بۆ پشکنینی syntax delimiter، search_path و ژمارەی 32 وانە.
 - هیچ migration یان production DB جێبەجێ/دەست‌کاری نەکرا.
+
+## 2026-12-28 — پشکنینی artifact و بەهێزکردنی تاقیکردنەوەی کۆرسی کەڵهوڕ
+- PR #351 یەکخرایەوە: validator ـی release ئێستا ناسنامەی کۆرس، ژمارەی ٢٠ وانە، lesson-key pattern، completion RPC و migration ـی تایبەت بە کەڵهوڕ دەپشکنێت؛ workflow ـەکە لە Pull Request ـەکانیش کار دەکات.
+- کۆمیتی main: `bf82716d9c974df14d4be5c35aeeef7aa13e16c5`; Pages run `52229088164` سەرکەوتوو بوو.
+- Artifact ـی Pages پشکنرا: ٢٠/٢٠ وانە script ـی پێشکەوتن و Supabaseیان هەیە؛ ٢٠ لینکەکەی کاتەلۆگ دروستن؛ فایلەکەی وانەی ١ لە artifact و main هەمان Git blob SHA ـیان هەیە.
+- جیاوازیی snapshot ـی crawler لەگەڵ artifact تۆمار کرا؛ snapshot ـی کۆن بەڵگەی deployment ـی شکستخواردوو نیە.
+- هیچ production DB، migration، هەژمار یان داتای قوتابی دەست‌کاری نەکرا. وردەکاری لە `courses/kelhuri-grammar/APPENDIX-2026-12-28-PROGRESS-RELEASE-VERIFICATION.md`.
