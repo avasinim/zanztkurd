@@ -396,3 +396,9 @@
 - CI ـی PR #588 هەمووی success.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-769-2026-12-28-LESSON-09-SOURCE-SCOPE.md`.
 - هیچ production DB، migration، student data، secret یان setting دەست‌کاری نەکرا.
+
+## پاشکۆی #770 — دەرکەوتنی کۆرسی کەڵهوڕ لە ماڵپەڕی زیندوو (2026-12-28)
+- پەڕەی فێربوون کۆرسی ڕێنووسی کەڵهوڕی ١٢ وانە و کۆرسی ڕێزمان ٢٠ وانە پیشان دەدات؛ پەڕەی کۆرس و وانەکانی ٣، ٩، ١٨ و ١٩ ڕاستەوخۆ کرانەوە.
+- live dashboard smoke بۆ کۆمیتی PR #588 success؛ بۆ کۆمیتی PR #590 لە کاتی تۆماردا in_progress.
+- پوختەی نوێی وانەی ٩ لە کاتی پشکنینی live ـدا هێشتا نەردەکەوت؛ Pages deployment بە تەواوی پشتڕاست نەکراوەتەوە.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-770-2026-12-28-LIVE-COURSE-VERIFICATION.md`.
