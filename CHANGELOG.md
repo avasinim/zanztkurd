@@ -532,3 +532,10 @@ Commit:
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-767-2026-12-28-LESSON-03-SOURCE-INTEGRITY.md`.
 - هیچ production DB، migration، داتای قوتابی، secret یان setting دەست‌کاری نەکرا.
 
+## 2026-12-28 — پشکنینی static ـی ٢٠ وانەی کەڵهوڕ
+- ٢٠/٢٠ وانە `<main>`، section ـە هاوسەنگەکان و ناوبەری وانەکانیان هەیە.
+- وشەکانی کتێب/لاپەڕە/سەرچاوە/پاشکۆ/ناوخۆیی و ئاماژە پەیوەندیدارەکان لە دەقی وانەکانی ١–١٩ نەدۆزرایەوە؛ وانەی ٢٠ بە ئەنقەست جیاوازە.
+- پاشکۆی #768 ئەم ئەنجامە و سنووری پشکنینی static تۆمار دەکات.
+- لە کۆمیتی `c839a4014c22690bb12cafaff4808a11e7e33c9e`، workflow ـەکانی release، research، navigation، Laki test preview و noindex success بوون؛ live dashboard smoke لە کاتی تۆماردا in_progress بوو.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-768-2026-12-28-20-LESSON-STATIC-AUDIT.md`.
+
