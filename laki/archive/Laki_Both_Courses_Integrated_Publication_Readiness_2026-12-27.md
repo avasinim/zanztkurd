@@ -2575,3 +2575,24 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 ئەم بەراوردە پشتیوانی لەو بڕیارە دەکات کە ٣٤ دەقی recovery نابێت بە شێوەی گشتی replay بکرێن. پێویستە migration ـەکان بە پێی dependency و deployment history یەک بە یەک ڕێکبخرێنەوە، بە تایبەتی RLS، grant، SECURITY DEFINER، storage و lesson completion. هیچ migration repair، db push، reset، apply یان production DB write ئەنجام نەدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٤٦. پۆلێنکردنی مەترسیی دەقەکانی production migration ـی recovery — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+ئەم بەشە تەنیا پشت بە خوێندنەوەی ١٢ فایل لە ٣٤ فایلەکەی `supabase/recovery/production-2026-12-28/` دەبەستێت؛ ئەمە پشکنینی نموونەییە، نەک گواهیی تەواوی هەموو ٣٤ migration.
+
+### پۆلێنی نموونەیی
+- **مەترسیی بەرز — دەسەڵات و RPC:** `20261007133042`، `20261008054043` و `20261008061315` دەسەڵاتی EXECUTE، فەنکشنی site-owner و چەند RPC ـی SECURITY DEFINER دەگۆڕن. پێویستە body، owner، search_path و grant ـی هەر فەنکشنێک لەگەڵ دۆخی ئێستا بەراورد بکرێت.
+- **مەترسیی بەرز — داتای هەژمار و ڕۆڵ:** `20261008060447` دوو email literal ـی لە دەقی recovery ـدا بە هۆی پاراستنی نهێنی گۆڕدراون؛ ئەم فایلە تەواو نییە و بە هیچ شێوەیەک نابێت جێبەجێ بکرێت. هەروەها ڕۆڵی app metadata و site_owners دەگۆڕێت.
+- **مەترسیی بەرز — completion و enrollment:** `20261007135545` و `20261009084023` فەنکشنی `enroll_in_course` نوێ دەکەنەوە؛ یەکێک تەنیا email verification و ئەوی دیکە email یان phone verification قبوڵ دەکات. `20261008055104` فەنکشنی `complete_lesson` و ڕیزبەندی وانەکان دیاری دەکات و Course 1 ـی کوردی بە شێوەی تایبەت مامەڵەی لەگەڵ دەکات؛ ئەم منطقە هیچ Laki course ID ـێک ناناسێت.
+- **مەترسیی بەرز — RLS و ناوەڕۆکی وانە:** `20261008113217` policy ـی سەرەتایی بۆ خوێندنەوەی lesson_content دروست دەکات؛ `20261008140945` دەستگەیشتن بۆ enrollment ـی completed فراوان دەکات. policy ـی ئێستای production هەروەها `can_read_lesson_content` بەکاردەهێنێت، بۆیە recovery ـی سەرەتایی بە تەنیا وەک دۆخی کۆتایی تەواو نییە.
+- **مەترسیی مامناوەند تا بەرز — RLS و performance:** `20261008053944` index زیاد دەکات؛ `20261008054015` policy ـەکانی خاوەندارێتی نوێ دەکاتەوە. پێویستە کاریگەریی query plan و policy semantics جیاواز پشکنرێت.
+- **مەترسیی بەرز — enrollment RPC:** `20261008141312` فەنکشنی `student_has_enrollment` بە SECURITY DEFINER دروست دەکات و EXECUTE ـی بۆ authenticated سنووردار دەکات؛ پێویستە body و search_path لەگەڵ دۆخی ئێستا یەکسان بکرێن.
+
+### دەرئەنجامی کارپێکردن
+١. ئەم فایلانە دەقی recovery ـن، نەک migration ـی ڕەسەن؛ دوو email literal لە فایلێکدا redacted کراون.
+٢. هیچ migration ـێک لەم پشکنینەدا جێبەجێ نەکرا.
+٣. پێش هەر چارەسەرێک، پێویستە هەموو ٣٤ فایلەکە بە migration history، دۆخی schema، function definition، grants، policy، trigger و data effects بەراورد بکرێن؛ پاشان تەنیا لە test/staging ـی هاوشێوەی production تاقی بکرێنەوە.
+٤. هیچکامیان بە تەنیا بەڵگەی مافی چالاککردنی کۆرسەکانی لەکی یان زیادکردنی course row و lesson_content نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
