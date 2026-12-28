@@ -1482,3 +1482,40 @@
 **سنووری ئەم پشکنینە:** هیچ `lessons/index.json`، `script.js`، SQL migration، Supabase schema، production data، enrollment یان learner progress نەگۆڕدرا. ئەم بەشە پشکنینی architecture ـە و خۆی چالاکسازی نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ١٠٨. پشکنینی ڕاستەوخۆی بنکەدراوەی production/test و کۆدی enrollment — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+پشکنینەکە تەنیا خوێندنەوە بوو؛ هیچ SQLی گۆڕانکار، migration، enrollment، یان progress تۆمار نەکرا.
+
+### تۆماری کۆرس و ناوەڕۆک
+
+| کۆرس | Production: تۆماری کۆرس | Production: ناوەڕۆکی `lesson_content` | Test: تۆماری کۆرس | Test: ناوەڕۆکی `lesson_content` |
+|---|---:|---:|---:|---:|
+| Laki Course 1 | ٠ | ٠ | ٠ | ٠ |
+| Laki Course 2 | ٠ | ٠ | ٠ | ٠ |
+| Kelhuri Grammar | ١ (total_lessons=20) | ٠ | ١ (total_lessons=20) | ٠ |
+| Kurmanji Course 1 | ١ | ٢٦ | ١ | ٢٦ |
+| Kurmanji Course 2 | ١ | ١٢ | ١ | ١٢ |
+| Kurmanji Dengnasi | ١ | ٢٧ | ١ | ٢٧ |
+| Orthography Kurdik | ١ | ٤٢ | ١ | ٠ |
+| Phonetics/Phonology Kurdik | ١ | ٣٢ | ١ | ٠ |
+
+پشکنین لە هەردوو project ـی Supabase بە جیاوازی کرا: production `zanztkurd` و test `zanztkurd-kurmanji-test`. Test لە هەندێک ناوەڕۆکی کۆرسەکانی Kurdik خاوێن/seed ـی تەواوی نییە؛ نابێت تەنیا بە هۆی بوونی course row وەک تاقیکردنەوەی تەواوی کۆرسەکان دابنرێت.
+
+### پشکنینی کۆدی وێب
+
+- `script.js` ناسینەوەی پەڕەی پارێزراو و `courseIdForTarget()` بۆ کورمانجی، فۆنێتیک و ڕێنووسی ئێستا هەیە؛ patternی Laki نییە.
+- `laki/reader.html` خوێنەری Markdown ـە و خۆی لە `pageGate()` ـی پەڕە وانە پارێزراوەکاندا ناگرێتەوە؛ لینکەکانی Course1/2 بە `reader.html?course=...&file=...` دەچنەوە.
+- `student-dashboard.html` config ـی کۆرسەکانی ئێستا هەیە، بەڵام configی Laki نییە.
+- `complete_lesson()` لە زنجیرەی lesson-key ـی ناسراوەکاندا هیچ course ID ـی Laki نییە. زیادکردنی row لە `courses` بە تەنیا هەڵەی `COURSE_NOT_FOUND` یان ناکۆکیی progression چارەسەر ناکات.
+
+### بڕیاری پاراستن و ڕێگای پێشەوە
+
+١. نابێت `total_lessons=9` بۆ Course1 دابنرێت؛ ٩ ژمارەی ڕەشنووسی وانەییە و سیلابسی ٢٥ بابەتی مێژوویی بە تەواوی نەگەڕاوەتەوە. هەروەها نابێت `total_lessons=40` بۆ Course2 بە بڕیاری خۆکار دابنرێت، چونکە ژمارەی ڕەشنووسەکان لەگەڵ نەخشەی ژمارەیی مێژوویی و سیلابسی فەرمی یەکسان نییە.
+٢. تۆماری کەڵهوڕی کە ٢٠ وانەی بۆ دانراوە بەڵام ٠ ناوەڕۆکی وانەی هەیە، نموونەیەکی ڕوونە بۆ ئەوەی Laki بە کورسی بەتاڵ/ghost-course تۆمار نەکرێت.
+٣. پێش تۆمارکردنی Laki، دەبێت manifest ـێکی فەرمی هەبێت کە lesson ID، ترتیب، ژمارەی کۆتایی، support-only/inactive items، assessment و learner content بە یەکەوە ببەستێتەوە. پاشان هەمان mapping بە تاقیکردنەوەی `complete_lesson`, `can_read_lesson_content`, RLS و dashboard لە testدا تاقی بکرێتەوە.
+٤. تا ئەو mapping ـە پشتڕاست نەکراوەتەوە، هیچ course row یان total count زیاد ناکرێت و production بە دەست ناگۆڕدرێت.
+
+**ئەنجامی پشکنین:** Laki لە ئاستی پەڕە و خوێنەری گشتی بڵاوکراوەتەوە؛ لە ئاستی enrollment/progressionی Supabase چالاک نییە. ئەم دۆخە بەڵگەدارە و پێویستە لە هەر release checklist ـێکدا وەک blocker ـی integration بنووسرێت، نەک blocker ـی دەقی سۆرانی یان دەنگ.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
