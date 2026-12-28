@@ -390,3 +390,9 @@
 - ٢٠/٢٠ وانە main، section ـە هاوسەنگەکان و ناوبەری وانەکانیان هەیە؛ وشەکانی سەرچاوە/کتێب/لاپەڕە و دەقی ناوخۆیی لە وانەکانی ١–١٩ نەدۆزرایەوە.
 - workflow ـەکانی release، research package، navigation، Laki test preview و noindex success؛ live smoke لە کاتی تۆماردا in_progress.
 - وردەکاری و سنوور: `courses/kelhuri-grammar/APPENDIX-768-2026-12-28-20-LESSON-STATIC-AUDIT.md`.
+
+## پاشکۆی #769 — وردکردنەوەی بەڵگەی وانەی ٩ (2026-12-28)
+- PR #588 یەکخرایەوە؛ سنووری بەڵگەی «توانستن ـ ویستن» ڕوون کرا و ڕستەی دووبارەکراو لابرا؛ هیچ فۆرمی نوێ زیاد نەکرا.
+- CI ـی PR #588 هەمووی success.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-769-2026-12-28-LESSON-09-SOURCE-SCOPE.md`.
+- هیچ production DB، migration، student data، secret یان setting دەست‌کاری نەکرا.
