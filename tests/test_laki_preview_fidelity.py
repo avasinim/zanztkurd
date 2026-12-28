@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from audit_laki_preview_fidelity import compare_metrics, html_metrics, source_metrics
+from audit_laki_preview_fidelity import compare_metrics, html_metrics, source_inline_metrics, source_metrics
 from build_laki_runtime_preview import render_markdown
 
 
@@ -28,6 +28,19 @@ class LakiPreviewFidelityTests(unittest.TestCase):
         self.assertEqual(expected["table"], 1)
         self.assertEqual(expected["th"], 2)
         self.assertEqual(expected["td"], 2)
+        self.assertEqual(compare_metrics(expected, rendered), [])
+
+    def test_inline_markup_counts_match_rendered_html(self):
+        source = """# Heading
+**bold** *italic* ~~deleted~~ `code **not bold**` [safe link](https://example.com)
+```text
+**literal code**
+```
+"""
+        expected = source_inline_metrics(source)
+        rendered, errors = html_metrics(render_markdown(source))
+        self.assertEqual(errors, [])
+        self.assertEqual(expected, {"code": 2, "a": 1, "strong": 1, "em": 1, "del": 1})
         self.assertEqual(compare_metrics(expected, rendered), [])
 
     def test_reports_heading_or_list_item_loss(self):
