@@ -2483,3 +2483,34 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 ئەم ١٠ هاوتایە بەڵگەیەکی بەهێزن کە هەندێک migration تەنیا بە timestamp و ناوی جیاواز لە repo هەن؛ بەڵام فایلەکان هێشتا نەگۆڕدراون و نەگوازراون. پێویستە پێش هەر reconciliation ـێک mapping ـی تەواوی ٦٥ remote version بە ٣٦ فایلە local ـەکان دروست بکرێت و هەموو ٣٤ migration ـی remote ـی ماوەش بە SQL ـی ڕەسەنەوە بدۆزرێنەوە. هیچ migration repair/push/apply یان DB write نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٤٢. تەواوکردنی mapping ـی migration ـەکانی production بە SQL — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+پشکنینی ناوەڕۆکی SQL ـی ٣٤ migration ـی remote کە ناویان لە فایلە local ـەکاندا نەبوو، لەگەڵ هەموو ٥ فایلە local ـەکەی ماوە، تەواو کرا. هیچ هاوتاییی SQL ـی تر نەدۆزرایەوە. پشکنینەکە string literal و dollar-quoted function body ـەکان دەپارێزێت و تەنیا comment و whitespace ـی دەرەوەی token ـەکان normalize دەکات.
+
+### کۆی mapping ـی production (٦٥ remote / ٣٦ local)
+| پۆل | ژمارە |
+|---|---:|
+| SQL ـی هاوتای ڕەسەن بە local (بە ناوی یەکسان یان جیاواز) | ٢٩ |
+| ناوی هاوتا، بەڵام SQL جیاواز | ٢ |
+| Remote migration ـی بێ هاوتای local | ٣٤ |
+| Local migration ـی بێ هاوتای remote | ٥ |
+| کۆی remote migration | ٦٥ |
+| کۆی فایلە local ـەکان | ٣٦ |
+
+لە ٩ version ـی هاوبەشی remote/local، دوو migration ـەکەی `align_course_2_to_source_lessons_25_27` و `enable_kelhuri_grammar_progress` SQL ـیان جیاوازە؛ تەنیا ٧ version هاوبەش، SQL ـیشیان هاوتایە. لە ٢٩ هاوتای SQL، ٢٢ دانە بە version ـی جیاواز لە repo دانراون.
+
+### پێنج فایلە local ـی بێ هاوتا
+- `20261010060000_repair_site_owner_email_fallback.sql`
+- `20261010110000_standardize_sabir_source_cards.sql`
+- `20261123235900_correct_course1_lesson19_question_glosses.sql`
+- `20261124001000_correct_course1_lesson14_spi_gloss.sql`
+- `20261124003000_standardize_course2_sorani_spelling.sql`
+
+هەموو ئەم پێنج فایلە بەراورد کران بە SQL ـی ٣٤ remote migration ـی بێ هاوتا؛ هیچ هاوتاییی دەقی SQL ـیان نەدۆزرایەوە. ئەمە تەنیا دەڵێت لە مێژووی production ـی ئێستادا هاوتایەکی SQL ـیان نییە؛ نابێت بە تەنیا وەک بەڵگەی ئەوە بخوێندرێتەوە کە migration ـەکان هەرگیز جێبەجێ نەکراون.
+
+### دۆخی پڕۆژە و پاراستن
+ئێستا mapping ـی تەواوی ٦٥ remote migration بە ٣٦ فایلە local ـەکان لە ئاستی ناو و SQL ـدا تۆمار کراوە. هێشتا ئەمە ڕێکخستنی migration history نییە؛ هەنگاوی دواتر دەبێت بڕیار لەسەر ٣٤ SQL ـی ڕەسەنەی ماوە و ٥ فایلە local ـی جیاواز بدرێت، پاشان migration set ـێکی پاک و یەکسان لە branch ـی جیاواز دروست بکرێت و بە Supabase Preview/test ـدا بپشکنرێت. تا ئەو کاتە هیچ `migration repair`، `db push`، `reset`، `apply_migration` یان DB write نابێت.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
