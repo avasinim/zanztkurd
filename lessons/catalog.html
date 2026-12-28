@@ -128,13 +128,13 @@
 <div class="language-hub-head"><div><span class="eyebrow">AVASIN · LANGUAGE PATHWAYS</span><h3 id="languageHubTitle">زوانەکان و ڕێڕەوەکانی وانە</h3><p>یەکێک لە زوانەکان هەڵ‌بژێرە. ڕێڕەوەکانی کورمانجی لە ژێر «بازنەی باکور» کۆکراونەتەوە؛ وانەی زوانەکانی دیکە بە زوانی خۆیان زیاد دەکرێن.</p></div></div>
 <div class="kelhuri-course-shortcuts" aria-label="کۆرسە سەربەخۆکانی کەڵهوڕ">
 <a class="kelhuri-course-shortcut" href="../kelhuri-orthography.html"><span class="course-code">KELHURI · COURSE 01 · ١٢ وانە</span><strong>ڕێنووسی باوی کەڵهوڕی</strong><span class="course-detail">کۆرسی ڕێنووسی کەڵهوڕی بە نوسینی عەرەبی/کوردی و بەڵگەکانی سەرچاوە.</span><span class="course-open">بینینی ١٢ وانە ←</span></a>
-<a class="kelhuri-course-shortcut" href="../courses/kelhuri-grammar/index.html"><span class="course-code">KELHURI · COURSE 02 · ٢٠ وانە</span><strong>ڕێزمان و مۆرفۆلۆژی کەڵهوڕی</strong><span class="course-detail">ڕوونکردنەوە بە کوردیی ناوەندی (سۆرانی) و نموونە سەرچاوەدارەکانی کەڵهوڕی.</span><span class="course-open">بینینی ٢٠ وانە ←</span></a>
+<a class="kelhuri-course-shortcut" href="../courses/kelhuri-grammar/index.html"><span class="course-code">KELHURI · COURSE 02 · ٢٠ وانە</span><strong>ڕێزمان و مۆرفۆلۆژی کەڵهوڕی</strong><span class="course-detail">ڕوونکردنەوە بە کوردی ناوەندی (سۆرانی) و نمونە سەرچاوەدارەکانی کەڵهوڕی.</span><span class="course-open">بینینی ٢٠ وانە ←</span></a>
 </div>
 <div class="language-hub-grid region-card-grid" role="group" aria-label="هەڵبژاردنی بازنە">
 <div class="region-column">
 <button class="language-choice" type="button" data-region="north" aria-pressed="false"><span class="language-code">REGION 01</span><span><strong>بازنەی باکور</strong></span></button>
 <div class="language-hub-grid region-language-list" id="northChoices" role="group" aria-label="زوانی بازنەی باکور" hidden>
-<button class="language-choice" type="button" data-language="kurmanji-course-1" aria-pressed="false"><span class="language-code">COURSE 01</span><span><strong>ڕێنووسی سەرەتاییی کورمانجی</strong><small>٢٦ وانە · ئەلفبێ و ڕێنووس</small></span></button><button class="language-choice" type="button" data-language="kurmanji-course-2" aria-pressed="false"><span class="language-code">COURSE 02</span><span><strong>مۆرفۆلۆجی و ڕێزمانی کورمانجی</strong><small>١٢ وانە · وشە و ڕستە</small></span></button><p class="region-course-note">کۆرسی چالاکی دەنگناسیی کورمانجی، بە ٢٧ وانە، لە کارتی تایبەتی سەرەوەدا پیشان دراوە.</p>
+<button class="language-choice" type="button" data-language="kurmanji-course-1" aria-pressed="false"><span class="language-code">COURSE 01</span><span><strong>ڕێنووسی سەرەتایی کورمانجی</strong><small>٢٦ وانە · ئەلفبێ و ڕێنووس</small></span></button><button class="language-choice" type="button" data-language="kurmanji-course-2" aria-pressed="false"><span class="language-code">COURSE 02</span><span><strong>مۆرفۆلۆجی و ڕێزمانی کورمانجی</strong><small>١٢ وانە · وشە و ڕستە</small></span></button><p class="region-course-note">کۆرسی چالاکی دەنگناسی کورمانجی، بە ٢٧ وانە، لە کارتی تایبەتی سەرەوەدا پیشان دراوە.</p>
 </div></div>
 <div class="region-column">
 <button class="language-choice" type="button" data-region="central" aria-pressed="false"><span class="language-code">REGION 02</span><span><strong>بازنەی ناوەندی</strong></span></button>
@@ -157,7 +157,7 @@
 const catalog=document.getElementById("catalog"),search=document.getElementById("catalogSearch"),courseFilter=document.getElementById("courseFilter"),filter=document.getElementById("sectionFilter"),overall=document.getElementById("overallProgress");
 let lessons=[],courses=[],progression={enabled:false,requirePreviousCompletion:true},activeLanguage=null,catalogReady=false,ownerCanOpenAll=false;
 const hub=document.getElementById("languageHub"),languageComing=document.getElementById("languageComing"),languageComingTitle=document.getElementById("languageComingTitle"),languageComingText=document.getElementById("languageComingText"),catalogTools=document.getElementById("catalogTools");
-const languageLabels={kalhuri:"ڕێزمان و مۆرفۆلۆژی کەڵهوڕی","kalhuri-orthography":"ڕێنووسی باوی کەڵهوڕی",laki:"لەکی",hawrami:"هەورامی",kurmanji:"کورمانجی","kurmanji-course-1":"ڕێنووسی سەرەتاییی کورمانجی","kurmanji-course-2":"مۆرفۆلۆجی و ڕێزمانی کورمانجی",mukriani:"موکریانی",slemani:"سلێمانی"};
+const languageLabels={kalhuri:"ڕێزمان و مۆرفۆلۆژی کەڵهوڕی","kalhuri-orthography":"ڕێنووسی باوی کەڵهوڕی",laki:"لەکی",hawrami:"هەورامی",kurmanji:"کورمانجی","kurmanji-course-1":"ڕێنووسی سەرەتایی کورمانجی","kurmanji-course-2":"مۆرفۆلۆجی و ڕێزمانی کورمانجی",mukriani:"موکریانی",slemani:"سلێمانی"};
 const northChoices=document.getElementById("northChoices");
 const centralChoices=document.getElementById("centralChoices");
 const southChoices=document.getElementById("southChoices");
