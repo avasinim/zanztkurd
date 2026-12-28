@@ -143,10 +143,10 @@ def main():
                 'const TOTAL=20;',
                 'sb.rpc("complete_lesson"',
                 'lesson_progress',
-                'lesson-' + '(0[1-9]|1\\\\d|20)',
+                'lesson-' + '(0[1-9]|1\\d|20)',
             )):
                 errors.append("Kelhuri progress client is missing its 20-lesson course ID, key pattern, completion RPC, or progress query")
-            if not re.search(r'const\\s+TOTAL\\s*=\\s*20\\s*;', progress_content):
+            if not re.search(r'const\s+TOTAL\s*=\s*20\s*;', progress_content):
                 errors.append("Kelhuri progress client total must remain exactly 20")
         progress_migration = ROOT / "supabase/migrations/20261226124934_enable_kelhuri_grammar_progress.sql"
         if not progress_migration.is_file():
