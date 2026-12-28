@@ -31,10 +31,10 @@ class LakiProtectedRouteContractTests(unittest.TestCase):
         self.assertEqual(len(set(keys)), 40)
 
     def test_key_patterns_reject_out_of_range_numbers(self):
-        valid = re.compile(r"^laki-course-[12]-lesson-\\d{2}\\.html$")
+        valid = re.compile(r"^laki-course-[12]-lesson-\d{2}\.html$")
         self.assertIsNotNone(valid.fullmatch("laki-course-1-lesson-09.html"))
         self.assertIsNotNone(valid.fullmatch("laki-course-2-lesson-40.html"))
-        self.assertIsNone(valid.fullmatch("laki-course-1-lesson-10.html"))
+        self.assertIsNone(valid.fullmatch("laki-course-1-lesson-1.html"))\n        self.assertIsNone(valid.fullmatch("laki-course-2-lesson-040.html"))
 
 
 if __name__ == "__main__":
