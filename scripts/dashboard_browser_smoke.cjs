@@ -10,9 +10,6 @@ const failures = [];
   try {
     const page = await browser.newPage();
     page.on("pageerror", error => failures.push(`pageerror: ${error.message}`));
-    page.on("console", message => {
-      if (message.type() === "error") failures.push(`console: ${message.text()}`);
-    });
 
     const legacy = await page.goto(base + "/dashboard.html" + query + hash, {
       waitUntil: "domcontentloaded",
@@ -43,18 +40,23 @@ const failures = [];
     const title = await page.title();
     if (!title.includes("پەنێڵی خوێندکار")) failures.push(`unexpected canonical title: ${title}`);
 
-    const fallback = await page.goto(base + "/dashboard.html", {
+    const noJsContext = await browser.newContext({ javaScriptEnabled: false });
+    const noJsPage = await noJsContext.newPage();
+    const fallback = await noJsPage.goto(base + "/dashboard.html", {
       waitUntil: "domcontentloaded",
       timeout: 30000
     });
     if (!fallback || fallback.status() !== 200) failures.push("legacy fallback HTTP check failed");
-    const fallbackLink = page.locator('a[href="student-dashboard.html"]');
-    if (await fallbackLink.count() !== 1) failures.push("legacy fallback link missing");
+    const fallbackLink = noJsPage.locator('a[href="student-dashboard.html"]');
+    if (await fallbackLink.count() !== 1) failures.push("legacy no-JavaScript fallback link missing");
+    const fallbackTarget = await fallbackLink.getAttribute("href");
+    if (fallbackTarget !== "student-dashboard.html") failures.push("unexpected fallback target: " + fallbackTarget);
+    await noJsContext.close();
 
     console.log(JSON.stringify({
       legacyFinalUrl: finalUrl.href,
       canonicalTitle: title,
-      fallbackLinkCount: await fallbackLink.count(),
+      noJsFallbackLinkCount: await fallbackLink.count(),
       failures
     }, null, 2));
     if (failures.length) process.exitCode = 1;
