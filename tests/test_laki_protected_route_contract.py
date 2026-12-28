@@ -15,6 +15,12 @@ class LakiProtectedRouteContractTests(unittest.TestCase):
         self.assertLess(c1, fallback)
         self.assertLess(c2, fallback)
 
+
+    def test_laki_targets_enter_the_destination_page_gate(self):
+        gate = re.search(r"const isLesson=([^;]+);", SCRIPT)
+        self.assertIsNotNone(gate)
+        self.assertIn(r"/^laki-course-[12]-lesson-\\d{2}\\.html$/.test(path)", gate.group(1))
+
     def test_both_laki_course_targets_are_protected(self):
         self.assertIn('return /^laki-course-[12]-lesson-\\d{2}\\.html$/.test(target)||', SCRIPT)
 
