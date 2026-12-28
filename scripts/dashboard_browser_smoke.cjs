@@ -9,6 +9,10 @@ const failures = [];
   const browser = await chromium.launch({ headless: true });
   try {
     const page = await browser.newPage();
+    const navigations = [];
+    page.on("framenavigated", frame => {
+      if (frame === page.mainFrame()) navigations.push(frame.url());
+    });
     page.on("pageerror", error => failures.push(`pageerror: ${error.message}`));
 
     const legacy = await page.goto(base + "/dashboard.html" + query + hash, {
@@ -18,27 +22,25 @@ const failures = [];
     if (!legacy || legacy.status() !== 200) {
       failures.push(`legacy HTTP status: ${legacy && legacy.status()}`);
     }
-    await page.waitForURL(url =>
-      url.pathname.endsWith("/student-dashboard.html") &&
-      url.search === query &&
-      url.hash === hash,
-      { timeout: 10000 }
-    ).catch(() => failures.push(`redirect URL mismatch: ${page.url()}`));
+
+    const requestedDashboard = new URL(base + "/student-dashboard.html" + query + hash).href;
+    if (!navigations.includes(requestedDashboard)) {
+      failures.push("legacy page did not navigate to canonical dashboard with original query/hash: " + navigations.join(" -> "));
+    }
 
     const finalUrl = new URL(page.url());
-    if (!finalUrl.pathname.endsWith("/student-dashboard.html")) failures.push("canonical route not reached");
-    if (finalUrl.search !== query) failures.push(`query not preserved: ${finalUrl.search}`);
-    if (finalUrl.hash !== hash) failures.push(`hash not preserved: ${finalUrl.hash}`);
-
-    const canonical = await page.goto(base + "/student-dashboard.html", {
-      waitUntil: "domcontentloaded",
-      timeout: 30000
-    });
-    if (!canonical || canonical.status() !== 200) {
-      failures.push(`canonical HTTP status: ${canonical && canonical.status()}`);
+    const authNext = finalUrl.searchParams.get("next");
+    if (!finalUrl.pathname.endsWith("/auth.html")) {
+      failures.push("unauthenticated visitor was not sent to the sign-in page: " + finalUrl.href);
     }
-    const title = await page.title();
-    if (!title.includes("پەنێڵی خوێندکار")) failures.push(`unexpected canonical title: ${title}`);
+    if (authNext !== "student-dashboard.html") {
+      failures.push("sign-in return target mismatch: " + authNext);
+    }
+
+    const authTitle = await page.title();
+    if (!authTitle.includes("چوونەژورەوە")) {
+      failures.push("unexpected unauthenticated page title: " + authTitle);
+    }
 
     const noJsContext = await browser.newContext({ javaScriptEnabled: false });
     const noJsPage = await noJsContext.newPage();
@@ -48,15 +50,17 @@ const failures = [];
     });
     if (!fallback || fallback.status() !== 200) failures.push("legacy fallback HTTP check failed");
     const fallbackLink = noJsPage.locator('a[href="student-dashboard.html"]');
-    if (await fallbackLink.count() !== 1) failures.push("legacy no-JavaScript fallback link missing");
-    const fallbackTarget = await fallbackLink.getAttribute("href");
     const fallbackLinkCount = await fallbackLink.count();
+    const fallbackTarget = await fallbackLink.getAttribute("href");
+    if (fallbackLinkCount !== 1) failures.push("legacy no-JavaScript fallback link missing");
     if (fallbackTarget !== "student-dashboard.html") failures.push("unexpected fallback target: " + fallbackTarget);
     await noJsContext.close();
 
     console.log(JSON.stringify({
-      legacyFinalUrl: finalUrl.href,
-      canonicalTitle: title,
+      navigationSequence: navigations,
+      finalUnauthenticatedUrl: finalUrl.href,
+      signInReturnTarget: authNext,
+      unauthenticatedPageTitle: authTitle,
       noJsFallbackLinkCount: fallbackLinkCount,
       failures
     }, null, 2));
