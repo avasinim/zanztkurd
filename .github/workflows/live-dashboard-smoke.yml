@@ -112,6 +112,13 @@ jobs:
               elif [ "$path" = lessons/catalog.html ]; then
                 grep -q 'language==="kalhuri"' "$file" || { path_ok=0; ok=0; }
                 grep -q '../courses/kelhuri-grammar/index.html' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'class="kelhuri-course-shortcuts"' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'class="kelhuri-course-shortcut" href="../kelhuri-orthography.html"' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'class="kelhuri-course-shortcut" href="../courses/kelhuri-grammar/index.html"' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'ڕێنووسی باوی کەڵهوڕی' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'ڕێزمان و مۆرفۆلۆژی کەڵهوڕی' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '١٢ وانە' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '٢٠ وانە' "$file" || { path_ok=0; ok=0; }
               elif [ "$path" = courses/kelhuri-grammar/index.html ]; then
                 grep -q 'lesson-20.html' "$file" || { path_ok=0; ok=0; }
                 grep -q 'style.css' "$file" || { path_ok=0; ok=0; }
