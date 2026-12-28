@@ -2305,3 +2305,42 @@ helper ـی گشتیی prefix بۆ درێژیی ٩ و ٤٠ وانە بە درو�
 3. تاقیکردنەوەی adapter و shell لە ژینگەی test ـی هاوتاکراو، پێش هەر نووسینێک بۆ داتابەیسی بەرهەمهێنان.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٣٦. پشکنینی ڕاستەوخۆی runtime و RPC بۆ لەکی — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### دۆخی پشکنینی CI لەسەر main
+کۆمیتی پاشکۆی پێشوو `37656cc0b13e9070bca4805cc3b96daa7ec9c135` بە هەموو پێنج workflow ـەکەی بە سەرکەوتوویی تێپەڕی:
+1. Validate Avasin Laki pathway integration — success.
+2. Enforce protected lesson noindex — success.
+3. Validate lesson navigation — success.
+4. Validate Laki test-only runtime preview — success؛ ٤٩ preview و ٤٩ assessment metadata.
+5. Live dashboard smoke check — success؛ ئەو workflow ـەی پێشتر لە کاردا بوو ئێستا تەواو بووە.
+
+### پشکنینی کۆدی runtime
+- `script.js` ئێستا `laki-course-[12]-lesson-XX.html` وەک target دەناسێنێت؛ `courseIdForTarget`، `isProtectedLessonTarget`، `lessonOrderFor` و destination `isLesson` gate ڕێڕەوی لەکییان هەیە.
+- `loadProtectedLessonContent` نێوەڕۆک لە `public.lesson_content.content_html` بە `lesson_key` دەخوێنێتەوە؛ واتە فایلێکی Markdown لە reader بە خۆی جێگرەوەی row ـی runtime نییە.
+- لە پشکنینی repo، پەڕگەی `laki-course-1-lesson-01.html` لە root نەدۆزرایەوە (GitHub 404). پەڕەی کۆرسی ١ بە ڕوونی ٩ لینک بۆ `laki/reader.html?course=1&file=...` دەدات، نەک بۆ protected HTML lesson shell. کۆرسی ٢یش ٤٠ لینکەکەی بە هەمان reader ـی جیاواز دەباتەوە.
+- `markLessonComplete` بانگی `complete_lesson(p_course_id,p_lesson_key)` دەکات؛ تەنیا زیادکردنی regex لە JavaScript ئەم RPC ـە بە Laki ناگونجێنێت.
+
+### ئەنجامی پشکنینی Supabase test
+پشکنینەکان تەنیا SELECT/metadata بوون؛ هیچ write، migration یان RPC ـی completion بە فێرخوازێکی ڕاستەقینە بانگ نەکرا:
+- لە `public.can_read_lesson_content`، لیستی `lesson_order` هیچ `laki-course-1` یان `laki-course-2` ـێکی تێدا نییە؛ ئەو function ـە بۆ course ID ـی نەناسراو `false` دەگەڕێنێتەوە.
+- لە `private.complete_lesson_impl`، لیستی course ID ـەکان هەمان دوو کۆرسی لەکییان تێدا نییە؛ لەبەر ئەوە RPC ـەکە `COURSE_NOT_FOUND` هەڵدەدات.
+- Test project: هیچ course row ـێک بۆ candidate ID ـەکان نییە؛ `lesson_content` بۆ `laki-course-%` = 0 row؛ `lesson_progress` بۆ `laki-course-%` = 0 row.
+- ئەمە پشتڕاست دەکاتەوە کە Laki لە runtime ـی فێرخوازدا چالاک نییە، هەرچەندە public reader وەک پەڕەی خوێندنەوە بەردەستە.
+
+### کەلێنی ڕاستەقینە و بڕیاری پاراستن
+بۆ چالاکسازیی ڕاستەقینە پێویستە ئەمانە بە یەکەوە تەواو بکرێن:
+1. دروستکردنی protected lesson shell ـە ڕاستەقینەکان یان adapter ـێکی runtime کە source Markdown بە شێوەیەکی deterministic بگۆڕێت بۆ `content_html`؛ تەنیا route regex بەس نییە.
+2. course registry و manifest ـی پەسەندکراو، بە ڕوونکردنەوەی ئەوەی ٩ وانەی کۆرسی ١ تەواوی سیلابسی ڕێنووسی سەرەتایی نین و ٤٠ ژمارەی کۆرسی ٢ ناسنامەی ڕەشنووسن، نەک سیلابسی فەرمی.
+3. زیادکردنی Laki بە sequence ـی هاوتا لە `can_read_lesson_content` و `private.complete_lesson_impl`، لەگەڵ ژماردنی دروستی `courses.total_lessons` و enrollment status.
+4. adapter ـی assessment JSON بۆ runtime؛ هەڵسەنگاندنی ٥ پرسیار لە JSON بە تەنیا بەڵگەی تاقیکردنەوەی فێرخواز لە runtime نییە.
+5. synthetic learner E2E لە test ـێکی schema/security ـی هاوتاکراو: enrollment، وانەی یەکەم، قفڵی وانەی دواتر، completion، progress و course completion.
+
+هیچ production schema، RPC، RLS، course row، content row، enrollment، progress، profile یان quiz result لەم پشکنینەدا نەگۆڕدرا. تا E2E ـی پارێزراو سەرکەوتوو نەبێت، چالاکسازیی production ڕێگەپێدراو نییە. دەنگ و پەسەندی قسەکەری هەرسین بۆ بڵاوکردنەوەی دەقی سۆرانی مەرجی ئەم قۆناغە نین.
+
+### هەنگاوی داهاتوو
+هەنگاوی کۆدی دواتر دەبێت لە branch ـێکی test-only دا protected lesson shell و adapter ـی Markdown/assessment دروست بکات، پاشان function contract ـەکانی test بە تاقیکردنەوەی synthetic learner بسەلمێنێت. پێش ئەوە هیچ candidate ID ـێک بە production course ID ناژمێردرێت.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
