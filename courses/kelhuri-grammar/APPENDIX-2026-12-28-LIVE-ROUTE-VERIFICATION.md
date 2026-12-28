@@ -2,7 +2,7 @@
 
 ## Scope
 
-This appendix records a read-only public-site check of the two Kelhuri courses. It does not certify authenticated enrollment, saved progress, production database behavior, or full linguistic correctness.
+This appendix records read-only public-site checks of the two Kelhuri courses and the dashboard route. It does not certify authenticated enrollment, saved progress, production database behavior, or full linguistic correctness.
 
 ## Public entry points checked
 
@@ -10,6 +10,10 @@ This appendix records a read-only public-site check of the two Kelhuri courses. 
   - Displays the Kelhuri orthography course as 12 lessons.
   - Displays the Kelhuri grammar/morphology course as 20 lessons, with Sorani instructional text.
   - The page itself explicitly says that full live verification of enrollment and learner progress with a student account remains outstanding.
+- Course catalog: https://avasinim.github.io/zanztkurd/lessons/catalog.html
+  - Live browser/source verification confirms direct-link cards for both Kelhuri courses.
+  - The catalog displays the orthography course as 12 lessons and grammar/morphology as 20 lessons.
+  - The earlier crawler extraction discrepancy was resolved by the post-deployment live HTTP assertions; it was not evidence of a missing live card.
 - Orthography course index: https://avasinim.github.io/zanztkurd/kelhuri-orthography.html
   - Opened from the learning pathway.
   - Shows the 12-lesson plan.
@@ -24,12 +28,24 @@ This appendix records a read-only public-site check of the two Kelhuri courses. 
 - Grammar lesson 20: https://avasinim.github.io/zanztkurd/courses/kelhuri-grammar/lesson-20.html
   - Opened from the index; title, consolidation content, source notes, and course navigation visible.
 
-## Catalog discrepancy requiring care
+## Dashboard route verification
 
-The current GitHub `main` source for `lessons/catalog.html` contains the two visible direct-link cards for the independent Kelhuri courses. A public web extraction of the live catalog page still returned the older Region 03 “DIALECT” labels and did not expose those cards. This is an extraction/deployment/cache discrepancy, not proof by itself that the cards are absent in a normal browser. The current live dashboard smoke check is the authoritative pending probe for the catalog HTML assertions; record its final result separately when it completes.
+The dashboard response mismatch investigation was resolved by PR #402, squash-merged as `d31f5ad70f060613e00ad55655b4664e20f2f4d0`.
+
+- Chromium browser smoke on the live Pages site passed: [run 52245688494](https://github.com/avasinim/zanztkurd/actions/runs/52245688494).
+  - Legacy `dashboard.html` redirects to `student-dashboard.html`.
+  - Query string and hash are preserved.
+  - An unauthenticated visitor follows the expected sign-in redirect with `next=student-dashboard.html`.
+  - The no-JavaScript fallback link is present.
+  - The test reported `failures: []`.
+- Post-merge live HTTP smoke passed: [run 52245688431](https://github.com/avasinim/zanztkurd/actions/runs/52245688431).
+  - Waited for Pages deployment and then checked HTTP 200 plus content assertions.
+  - Covered dashboard routes, learning page, catalog, grammar index, all 12 orthography lesson pages, all 20 grammar lesson pages, required CSS/JS assets, and sampled Laki reader/assessment resources.
+  - The job concluded with `All live probes passed`.
+- Tracking issue [#163](https://github.com/avasinim/zanztkurd/issues/163) was closed as completed after both post-merge checks passed.
 
 ## Verification boundary
 
-- Read-only public navigation checks only; no login or enrollment action was performed.
+- These were public, read-only HTTP/browser checks. No student login or enrollment action was performed.
+- The checks do not prove authenticated learner enrollment or progress persistence.
 - No production Supabase/database, migrations, student records, credentials, or production settings were changed.
-- Public HTML availability does not prove authenticated student progress persistence.
