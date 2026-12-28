@@ -199,6 +199,40 @@ def main() -> int:
         except (UnicodeDecodeError, json.JSONDecodeError) as exc:
             fail(errors, f"{assessment_name}: invalid JSON: {exc}")
 
+    # Verify the explicit pre-activation inventory without registering it in the live platform.
+    manifest_path = ROOT / "laki" / "course-content-manifest.json"
+    try:
+        manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+        if manifest.get("schemaVersion") != 1 or manifest.get("status") != "content_inventory_only_not_runtime_activation":
+            fail(errors, "Laki content manifest must remain explicitly pre-activation")
+        courses = manifest.get("courses", [])
+        expected = {"laki-course-1": 9, "laki-course-2": 40}
+        if len(courses) != 2:
+            fail(errors, "Laki content manifest must contain exactly two courses")
+        for course in courses:
+            key = course.get("courseKey")
+            lessons = course.get("lessons", [])
+            if key not in expected or len(lessons) != expected.get(key):
+                fail(errors, f"{key}: numbered lesson inventory does not match the approved public draft count")
+            if course.get("runtimeCourseId") is not None:
+                fail(errors, f"{key}: runtime course ID must remain unset before platform integration")
+            numbers = [item.get("number") for item in lessons]
+            if numbers != list(range(1, len(lessons) + 1)):
+                fail(errors, f"{key}: lesson numbering must be contiguous and ordered")
+            for item in lessons:
+                for field in ("sourceFile", "assessmentFile"):
+                    rel = item.get(field)
+                    if rel is not None and not (ROOT / rel).is_file():
+                        fail(errors, f"{key} lesson {item.get('number')}: missing {field} {rel}")
+                if item.get("runtimeCourseId") is not None or item.get("runtimeLessonKey") is not None:
+                    fail(errors, f"{key} lesson {item.get('number')}: runtime IDs must remain unset before integration")
+                source_name = Path(item.get("sourceFile", "")).name
+                expected_assessment = f"laki/assessments/{source_name[:-3]}.json"
+                if item.get("assessmentFile") not in (expected_assessment, None):
+                    fail(errors, f"{key} lesson {item.get('number')}: assessment filename does not match source draft")
+    except (UnicodeDecodeError, json.JSONDecodeError) as exc:
+        fail(errors, f"The Laki content manifest is invalid: {exc}")
+
     # Published learner drafts are served through the dedicated public Sorani reader.
     learner_dir = ROOT / "laki" / "learner-drafts"
     course1_drafts = sorted(learner_dir.glob("Course1_*.md"))
