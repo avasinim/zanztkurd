@@ -2552,3 +2552,26 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 - ئەم پاکێجە بە تەنیا migration history ڕێک ناخاتەوە و مۆڵەتی replay نییە. پێویستە SQL ـەکان بە deployment records، backup و schema ـی ئێستا بەراورد بکرێن و migration ـە دوو جیاوازەکە و پێنج فایلە local ـی بێ هاوتا بە جیا پشکنین بکرێن.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٤٥. بەراوردی recovery statement ـەکان لەگەڵ schema ـی ئێستای production — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+پاش ئەرشیفکردنی ٣٤ تۆماری migration لە PR #503، پشکنینێکی تەنها-خوێندنەوە لە catalog ـی PostgreSQL ـی production کرا. هیچ statement ـێکی recovery جێبەجێ نەکرا.
+
+### ئەو شتانەی لە schema ـی ئێستادا پشتڕاست کرانەوە
+- خشتەکانی `lesson_content`، `lesson_quiz_results`، `academic_feedback`، `academic_reactions`، `academic_reaction_totals`، `site_feedback_submissions` و `library_books` هەن و RLS ـیان چالاکە.
+- policy ـەکانی quiz results سنووردارن بە خاوەنی تۆمار یان site owner؛ policy ـەکانی feedback ـی ماڵپەڕ خوێندنەوەی تەنیا بۆ پەسەندکراوەکان و ناردنی pending ڕێگەپێدەدەن.
+- policy ـی `lesson_content` لە schema ـی ئێستا، جگە لە دۆخی enrollment، بانگکردنی `can_read_lesson_content(course_id, lesson_key)` ـیش بەکار دەهێنێت.
+- function ـەکانی `admin_list_site_feedback` و `admin_moderate_site_feedback` بە `SECURITY DEFINER` دانراون و `search_path` ـیان بە شێوەی بەتاڵ سنووردار کراوە؛ function ـی trigger ـی `guard_site_feedback_submission` بە `SECURITY INVOKER` ـە.
+- policy ـەکانی storage بۆ bucket ـی `avasin-library` لە ئێستادا پەیوەندیی file path بە کتێبی بڵاوکراوەوە پشکنین دەکەن؛ ئەمە لە policy ـی سەرەتایی recovery وردترە.
+
+### خاڵەکانی پێویستیان بە بەراوردی زیاتر هەیە
+- دەقی recovery بۆ `lesson_content` تەنیا enrollment ـی active/completed و owner دەبینێت؛ policy ـی ئێستا هەروەها `can_read_lesson_content` دەخاتە ناو مەرجەکە. ئەمە نیشانەی ئەوەیە migration ـەکانی دواتر یان گۆڕانکارییەکی دیکە لە schema ـی ئێستا کاریگەریان هەبووە؛ دەقی recovery نابێت وەک دۆخی کۆتایی جێبەجێ بکرێت.
+- recovery ـی library policy ـی سەرەتایی بۆ storage بە `bucket_id` سنووردارە؛ policy ـی ئێستا هەروەها published file record لە `library_books` پشکنین دەکات. پێویستە migration ـەکانی دواتر و deployment history بۆ ئەم جیاوازییە بدۆزرێنەوە.
+- لە policy ـەکانی academic feedback/reactions، ڕیزبەندی recovery ـەکان لە یەک چەند migration ـدا public read، projection views و column grants دەگۆڕێت؛ لە schema ـی ئێستادا policy و grant ـەکان بە شێوەی وردتر جیاکراونەتەوە. پێویستە هەموو grants و view definitions لەگەڵ SQL ـی remote و فایلە local ـەکان بەراورد بکرێن.
+- پشکنینی ئێستا تەنیا object existence، RLS flag، policy expression و تایبەتمەندیی چەند function ـێکی دیاریکراوی دەرخست؛ بەڵگەی تەواوی grants، view security mode، trigger ordering، data state یان semantic equivalence نییە.
+
+### بڕیاری پاراستن
+ئەم بەراوردە پشتیوانی لەو بڕیارە دەکات کە ٣٤ دەقی recovery نابێت بە شێوەی گشتی replay بکرێن. پێویستە migration ـەکان بە پێی dependency و deployment history یەک بە یەک ڕێکبخرێنەوە، بە تایبەتی RLS، grant، SECURITY DEFINER، storage و lesson completion. هیچ migration repair، db push، reset، apply یان production DB write ئەنجام نەدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
