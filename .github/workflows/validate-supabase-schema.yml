@@ -63,6 +63,23 @@ jobs:
                'abcdef00-0000-4000-8000-000000000002')) <> 2 then
               raise exception 'Expected two profiles';
             end if;
+            if (select student_number from public.profiles where id =
+              'abcdef00-0000-4000-8000-000000000001') IS DISTINCT FROM
+              'AK-' || to_char(now(),'YYYY') || '-ABCDEF' then
+              raise exception 'Expected the first UUID-derived student number';
+            end if;
+            if (select student_number from public.profiles where id =
+              'abcdef00-0000-4000-8000-000000000002') IS NOT DISTINCT FROM
+              'AK-' || to_char(now(),'YYYY') || '-ABCDEF' then
+              raise exception 'Expected the colliding UUID to use a fallback number';
+            end if;
+            update public.profiles set student_number = 'AK-INVALID'
+            where id = 'abcdef00-0000-4000-8000-000000000001';
+            if (select student_number from public.profiles where id =
+              'abcdef00-0000-4000-8000-000000000001') IS DISTINCT FROM
+              'AK-' || to_char(now(),'YYYY') || '-ABCDEF' then
+              raise exception 'Student number protection failed';
+            end if;
             if (select count(distinct student_number) from public.profiles where id in
               ('abcdef00-0000-4000-8000-000000000001',
                'abcdef00-0000-4000-8000-000000000002')) <> 2 then
