@@ -1993,3 +1993,35 @@
 - هیچ گۆڕانکاریی production یان test لەم پشکنینەدا نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٢٨. پشکنینی RLS و مۆڵەتی RPC ـی Supabase — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### سنووری پشکنین
+لە هەردوو ژینگەی production و test، metadata ـی `pg_policies`، RLS flags و مۆڵەتی EXECUTE ـی چوار RPC ـی پەیوەندیدار بە وانە خوێندرایەوە. تەنیا read-only بوو؛ هیچ policy، grant، function یان داتایەک نەگۆڕدرا.
+
+### ئەنجامی RLS
+- لە هەردوو ژینگەدا RLS لەسەر `courses`، `lesson_content`، `enrollments` و `lesson_progress` چالاکە؛ لە production هەروەها `lesson_quiz_results` RLS ـی چالاکی هەیە.
+- `courses` بە شێوەی گشتی خوێندنەوەی بۆ هەمووان هەیە؛ نووسین/گۆڕین/سڕینەوە بۆ site owner سنووردارە.
+- `enrollments` و `lesson_progress`: فێرخواز تەنیا داتای خۆی دەبینێت؛ owner دەسەڵاتی بەڕێوەبردنی هەیە.
+- `lesson_content`: owner دەیبینێت؛ فێرخواز تەنیا کاتێک enrollment ـی active/completed هەبێت و `can_read_lesson_content` ڕێگە بدات.
+- لە production، `lesson_quiz_results` هەیە و policy ـەکانی خوێندنەوە/نووسین/گۆڕین/سڕینەوە بە user_id یان owner سنووردارن؛ لە test ئەم خشتەیە نییە.
+
+### جیاوازییە گرنگەکانی RPC
+| RPC | Production | Test |
+|---|---|---|
+| `can_read_lesson_content` | SECURITY DEFINER | SECURITY INVOKER |
+| `complete_lesson` | SECURITY DEFINER | SECURITY INVOKER |
+| `enroll_in_course` | SECURITY DEFINER | SECURITY DEFINER |
+| `student_has_enrollment` | SECURITY DEFINER | SECURITY DEFINER |
+
+لە هەردوو ژینگەدا چوار RPC ـەکە بۆ `authenticated` EXECUTE ـیان هەیە و بۆ `anon` نییە. بەڵام production و test لە security context ـی دوو function ـی بنەڕەتی جیاوازن؛ ئەمە نابێت بە گۆڕینی سادەی یەک function چارەسەر بکرێت، چونکە `SECURITY DEFINER` و `SECURITY INVOKER` لە ژێر RLS دەسەڵاتی جیاواز دروست دەکەن.
+
+### پەیوەندی بە چالاککردنی لەکی
+- زیادکردنی course و ٤٩ lesson row بە تەنیا بەس نییە: policy ـی `lesson_content` پێویستی بە enrollment ـی دروست و `can_read_lesson_content` ـی هاوتا هەیە.
+- `complete_lesson` دەبێت بە زنجیرەی دروستی وانەکان بۆ هەر دوو course ـی لەکی کار بکات، بەڵام لە هەمان کاتدا نابێت دەروازەی وانەکانی کۆرسەکانی تر بشکێنێت.
+- لەبەر جیاوازییەکانی production/test، تاقیکردنەوەی RLS لە ژینگەی test دەبێت لەسەر migration ـێکی کە schema ـەکەی بە production هاوتا کراوە ئەنجام بدرێت؛ تەنیا pass ـی workflow بەڵگەی هاوتاییی security نییە.
+- پێش هەر migration ـێک، matrix ـی anon/authenticated/enrolled/un-enrolled/owner، cross-user isolation، first/middle/last lesson completion، duplicate completion، و enrollment status transitions پێویستە.
+- ئەم پشکنینە هیچ گۆڕانکارییەکی لە RLS، RPC، grant، migration، enrollment یان progress نەکردووە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
