@@ -1,0 +1,35 @@
+name: Dashboard browser redirect smoke
+
+on:
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - "dashboard.html"
+      - "student-dashboard.html"
+      - "scripts/dashboard_browser_smoke.cjs"
+      - ".github/workflows/dashboard-browser-smoke.yml"
+  push:
+    branches: [main]
+    paths:
+      - "dashboard.html"
+      - "student-dashboard.html"
+      - "scripts/dashboard_browser_smoke.cjs"
+      - ".github/workflows/dashboard-browser-smoke.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  browser-smoke:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Install Playwright and Chromium
+        run: |
+          npm install --no-save playwright
+          npx playwright install --with-deps chromium
+      - name: Verify live dashboard redirect in Chromium
+        run: node scripts/dashboard_browser_smoke.cjs
