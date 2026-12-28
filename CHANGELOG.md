@@ -1,5 +1,12 @@
 ## 2026-12-28
 
+### پاراستنی ACL ـی RPC ـەکانی بەڕێوەبەر
+- بۆ هەر چوار RPC ـی admin لە supabase/admin-dashboard.sql، REVOKE ALL ـی ڕوون بۆ anon زیاد کرا؛ REVOKE ـی PUBLIC و GRANT ـی authenticated و پشکنینی is_site_owner وەک خۆیان ماون.
+- PR #359 merged؛ commit: a28dec32229711d5c1b460ca86d2b94bb8d735f3.
+- ئەم فایلە جێبەجێ نەکراوە؛ هیچ production DB، migration، داتای قوتابی، secret یان setting نەگۆڕدراوە.
+
+## 2026-12-28
+
 ### چاککردنی ژماردنی پێشکەوتنی ڕێنووسی کوردی لە Bootstrap
 - لە supabase/schema.sql، ٤٢ پەڕەی سەرچاوە بە ٢٦ وانەی لۆژیکی ژمێردران؛ هەمان گرووپ‌بەندیی migration ـی پێشتر هەبوو بەکار هێنرا.
 - ئاستی تەواوبوون ئێستا بە courses.total_lessons بەراورد دەکرێت، نەک بە ژمارەی پەڕەکان؛ کۆرس دوای ٢٦ وانە تەواو دەبێت، نەک دوای ٤٢ پەڕە.

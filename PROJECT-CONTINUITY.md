@@ -358,3 +358,10 @@
 - PR #356 merged؛ commit: 4d6be4bf13b05158abd15f91c10cef65064cfbe6.
 - CI: دوو validate و validate-laki-pathway هەموویان success.
 - مەودا: تەنها static/bootstrap source؛ هیچ migration یان production DB جێبەجێ نەکرا. ئەم چاکسازییە بەڵگەی چاکبوونی دۆخی production نیە و تەنها baseline ـی نوێی bootstrap ڕێک دەخات.
+
+
+## پاشکۆ — ACL ـی RPC ـەکانی پەنێڵی بەڕێوەبەر (2026-12-28)
+- لە supabase/admin-dashboard.sql بۆ admin_list_users، admin_list_enrollments، admin_list_progress و admin_set_enrollment_status، REVOKE ALL FROM anon بە شێوەی ڕوون زیاد کرا.
+- REVOKE FROM PUBLIC و GRANT EXECUTE TO authenticated هەر وەک خۆیان ماون؛ هەر فەنکشنێک پشکنینی public.is_site_owner() ـی ناوخۆیی هەیە.
+- PR #359 merged؛ commit a28dec32229711d5c1b460ca86d2b94bb8d735f3.
+- تەنها source file گۆڕا؛ SQL جێبەجێ نەکرا و دۆخی production لەم کارەدا پشکنین/گۆڕانکاری نەکرا.
