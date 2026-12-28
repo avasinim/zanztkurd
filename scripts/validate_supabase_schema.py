@@ -53,7 +53,7 @@ if keys != [f"{n:02d}" for n in range(1, 33)]:
     errors.append("complete_lesson must contain the ordered course-2-01.html through course-2-32.html sequence.")
 
 kelhuri_course_row = re.search(
-    r"\\('kelhuri-grammar-20'[^\\n]*?,\\s*(\\d+)\\)",
+    r"\('kelhuri-grammar-20'[^\n]*?,\s*(\d+)\)",
     SCHEMA,
     re.IGNORECASE,
 )
@@ -61,11 +61,11 @@ if not kelhuri_course_row or int(kelhuri_course_row.group(1)) != 20:
     errors.append("kelhuri-grammar-20 total_lessons must be 20 in the bootstrap seed.")
 
 kelhuri_branch = re.search(
-    r"elsif\\s+p_course_id\\s*=\\s*'kelhuri-grammar-20'\\s+then([\\s\\S]*?)elsif\\s+p_course_id",
+    r"elsif\s+p_course_id\s*=\s*'kelhuri-grammar-20'\s+then([\s\S]*?)elsif\s+p_course_id",
     complete_fn.group(1) if complete_fn else "",
     re.IGNORECASE,
 )
-if not kelhuri_branch or not re.search(r"generate_series\\s*\\(\\s*1\\s*,\\s*20\\s*\\)", kelhuri_branch.group(1), re.IGNORECASE):
+if not kelhuri_branch or not re.search(r"generate_series\s*\(\s*1\s*,\s*20\s*\)", kelhuri_branch.group(1), re.IGNORECASE):
     errors.append("complete_lesson baseline must include the ordered 20-lesson Kelhuri sequence.")
 
 if errors:
