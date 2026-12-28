@@ -216,6 +216,8 @@ def main() -> int:
                 fail(errors, f"{key}: numbered lesson inventory does not match the approved public draft count")
             if course.get("runtimeCourseId") is not None:
                 fail(errors, f"{key}: runtime course ID must remain unset before platform integration")
+            if len({item.get("sourceFile") for item in lessons}) != len(lessons):
+                fail(errors, f"{key}: duplicate learner source file in numbered lesson inventory")
             numbers = [item.get("number") for item in lessons]
             if numbers != list(range(1, len(lessons) + 1)):
                 fail(errors, f"{key}: lesson numbering must be contiguous and ordered")
