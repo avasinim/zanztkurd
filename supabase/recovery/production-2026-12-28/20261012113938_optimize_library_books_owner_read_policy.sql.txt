@@ -1,0 +1,12 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261012113938
+-- Remote name: optimize_library_books_owner_read_policy
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+DROP POLICY IF EXISTS "Public reads published and owner reads all library books" ON public.library_books;
+CREATE POLICY "Public reads published and owner reads all library books" ON public.library_books
+FOR SELECT TO anon, authenticated
+USING (is_published = true OR ((SELECT auth.uid()) IS NOT NULL AND (SELECT public.is_site_owner())));

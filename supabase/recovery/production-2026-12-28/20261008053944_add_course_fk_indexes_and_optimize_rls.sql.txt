@@ -1,0 +1,9 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261008053944
+-- Remote name: add_course_fk_indexes_and_optimize_rls
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+create index if not exists idx_enrollments_course_id on public.enrollments (course_id); create index if not exists idx_lesson_progress_course_id on public.lesson_progress (course_id);

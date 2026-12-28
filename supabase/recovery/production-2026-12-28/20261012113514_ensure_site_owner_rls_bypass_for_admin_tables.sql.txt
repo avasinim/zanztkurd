@@ -1,0 +1,16 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261012113514
+-- Remote name: ensure_site_owner_rls_bypass_for_admin_tables
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+CREATE POLICY "Site owner manages courses" ON public.courses FOR ALL TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner manages enrollments" ON public.enrollments FOR ALL TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner manages lesson progress" ON public.lesson_progress FOR ALL TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner manages quiz results" ON public.lesson_quiz_results FOR ALL TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner manages profiles" ON public.profiles FOR ALL TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner manages owner registry" ON public.site_owners FOR ALL TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner can insert lesson content" ON public.lesson_content FOR INSERT TO authenticated WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner can delete lesson content" ON public.lesson_content FOR DELETE TO authenticated USING (public.is_site_owner());

@@ -1,0 +1,24 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261010090229
+-- Remote name: tighten_academic_feedback_grants_and_index
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+create index if not exists academic_feedback_user_id_idx on public.academic_feedback (user_id);
+
+revoke all on table public.academic_feedback from anon, authenticated;
+grant select (id, author_name, body, created_at) on public.academic_feedback to anon, authenticated;
+grant insert (user_id, body) on public.academic_feedback to authenticated;
+
+revoke all on table public.academic_feedback_public from anon, authenticated;
+grant select on public.academic_feedback_public to anon, authenticated;
+
+revoke all on table public.academic_reactions from anon, authenticated;
+grant select (user_id, reaction_type) on public.academic_reactions to authenticated;
+grant insert (user_id, reaction_type) on public.academic_reactions to authenticated;
+grant delete on public.academic_reactions to authenticated;
+
+revoke all on table public.academic_reaction_totals from anon, authenticated;
+grant select on public.academic_reaction_totals to anon, authenticated;

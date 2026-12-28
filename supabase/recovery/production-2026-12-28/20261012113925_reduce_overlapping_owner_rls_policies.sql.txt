@@ -1,0 +1,62 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261012113925
+-- Remote name: reduce_overlapping_owner_rls_policies
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+-- Replace broad owner ALL policies with action-specific policies to reduce overlapping RLS checks.
+-- Preserve the owner’s full access and each student's own-row access.
+
+DROP POLICY IF EXISTS "Site owner manages courses" ON public.courses;
+CREATE POLICY "Site owner inserts courses" ON public.courses FOR INSERT TO authenticated WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner updates courses" ON public.courses FOR UPDATE TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner deletes courses" ON public.courses FOR DELETE TO authenticated USING (public.is_site_owner());
+
+DROP POLICY IF EXISTS "Site owner manages enrollments" ON public.enrollments;
+DROP POLICY IF EXISTS "enrollments own read" ON public.enrollments;
+CREATE POLICY "Students and owner read enrollments" ON public.enrollments FOR SELECT TO authenticated USING ((SELECT auth.uid()) = user_id OR public.is_site_owner());
+CREATE POLICY "Site owner inserts enrollments" ON public.enrollments FOR INSERT TO authenticated WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner updates enrollments" ON public.enrollments FOR UPDATE TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner deletes enrollments" ON public.enrollments FOR DELETE TO authenticated USING (public.is_site_owner());
+
+DROP POLICY IF EXISTS "Site owner manages lesson progress" ON public.lesson_progress;
+DROP POLICY IF EXISTS "progress own read" ON public.lesson_progress;
+CREATE POLICY "Students and owner read lesson progress" ON public.lesson_progress FOR SELECT TO authenticated USING ((SELECT auth.uid()) = user_id OR public.is_site_owner());
+CREATE POLICY "Site owner inserts lesson progress" ON public.lesson_progress FOR INSERT TO authenticated WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner updates lesson progress" ON public.lesson_progress FOR UPDATE TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner deletes lesson progress" ON public.lesson_progress FOR DELETE TO authenticated USING (public.is_site_owner());
+
+DROP POLICY IF EXISTS "Site owner manages quiz results" ON public.lesson_quiz_results;
+DROP POLICY IF EXISTS "students delete own quiz results" ON public.lesson_quiz_results;
+DROP POLICY IF EXISTS "students insert own quiz results" ON public.lesson_quiz_results;
+DROP POLICY IF EXISTS "students read own quiz results" ON public.lesson_quiz_results;
+DROP POLICY IF EXISTS "students update own quiz results" ON public.lesson_quiz_results;
+CREATE POLICY "Students and owner read quiz results" ON public.lesson_quiz_results FOR SELECT TO authenticated USING ((SELECT auth.uid()) = user_id OR public.is_site_owner());
+CREATE POLICY "Students and owner insert quiz results" ON public.lesson_quiz_results FOR INSERT TO authenticated WITH CHECK ((SELECT auth.uid()) = user_id OR public.is_site_owner());
+CREATE POLICY "Students and owner update quiz results" ON public.lesson_quiz_results FOR UPDATE TO authenticated USING ((SELECT auth.uid()) = user_id OR public.is_site_owner()) WITH CHECK ((SELECT auth.uid()) = user_id OR public.is_site_owner());
+CREATE POLICY "Students and owner delete quiz results" ON public.lesson_quiz_results FOR DELETE TO authenticated USING ((SELECT auth.uid()) = user_id OR public.is_site_owner());
+
+DROP POLICY IF EXISTS "Site owner manages library books" ON public.library_books;
+DROP POLICY IF EXISTS "Public reads published library books" ON public.library_books;
+CREATE POLICY "Public reads published and owner reads all library books" ON public.library_books FOR SELECT TO anon, authenticated USING (is_published = true OR (auth.uid() IS NOT NULL AND public.is_site_owner()));
+CREATE POLICY "Site owner inserts library books" ON public.library_books FOR INSERT TO authenticated WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner updates library books" ON public.library_books FOR UPDATE TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner deletes library books" ON public.library_books FOR DELETE TO authenticated USING (public.is_site_owner());
+
+DROP POLICY IF EXISTS "Site owner manages profiles" ON public.profiles;
+DROP POLICY IF EXISTS "profiles own insert" ON public.profiles;
+DROP POLICY IF EXISTS "profiles own read" ON public.profiles;
+DROP POLICY IF EXISTS "profiles own update" ON public.profiles;
+CREATE POLICY "Users and owner read profiles" ON public.profiles FOR SELECT TO authenticated USING ((SELECT auth.uid()) = id OR public.is_site_owner());
+CREATE POLICY "Users and owner insert profiles" ON public.profiles FOR INSERT TO authenticated WITH CHECK ((SELECT auth.uid()) = id OR public.is_site_owner());
+CREATE POLICY "Users and owner update profiles" ON public.profiles FOR UPDATE TO authenticated USING ((SELECT auth.uid()) = id OR public.is_site_owner()) WITH CHECK ((SELECT auth.uid()) = id OR public.is_site_owner());
+CREATE POLICY "Site owner deletes profiles" ON public.profiles FOR DELETE TO authenticated USING (public.is_site_owner());
+
+DROP POLICY IF EXISTS "Site owner manages owner registry" ON public.site_owners;
+DROP POLICY IF EXISTS "site owners own read" ON public.site_owners;
+CREATE POLICY "Site owner and registry users read owner registry" ON public.site_owners FOR SELECT TO authenticated USING ((SELECT auth.uid()) = user_id OR public.is_site_owner());
+CREATE POLICY "Site owner inserts owner registry" ON public.site_owners FOR INSERT TO authenticated WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner updates owner registry" ON public.site_owners FOR UPDATE TO authenticated USING (public.is_site_owner()) WITH CHECK (public.is_site_owner());
+CREATE POLICY "Site owner deletes owner registry" ON public.site_owners FOR DELETE TO authenticated USING (public.is_site_owner());

@@ -1,0 +1,25 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261007133042
+-- Remote name: harden_security_definer_rpc_permissions
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+revoke execute on function public.admin_list_enrollments() from public;
+revoke execute on function public.admin_list_progress() from public;
+revoke execute on function public.admin_list_users() from public;
+revoke execute on function public.admin_set_enrollment_status(uuid,text,text) from public;
+revoke execute on function public.complete_lesson(text,text) from public;
+revoke execute on function public.enroll_in_course(text) from public;
+revoke execute on function public.handle_new_user() from public;
+revoke execute on function public.is_site_owner() from public;
+revoke execute on function public.protect_student_number() from public;
+
+grant execute on function public.admin_list_enrollments() to authenticated;
+grant execute on function public.admin_list_progress() to authenticated;
+grant execute on function public.admin_list_users() to authenticated;
+grant execute on function public.admin_set_enrollment_status(uuid,text,text) to authenticated;
+grant execute on function public.complete_lesson(text,text) to authenticated;
+grant execute on function public.enroll_in_course(text) to authenticated;
+grant execute on function public.is_site_owner() to authenticated;

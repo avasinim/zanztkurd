@@ -1,0 +1,18 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261010085813
+-- Remote name: protect_academic_reaction_identities
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+drop policy if exists "Academic reactions are publicly readable" on public.academic_reactions;
+drop policy if exists "Users can read their own academic reactions" on public.academic_reactions;
+create policy "Users can read their own academic reactions" on public.academic_reactions for select to authenticated using ((select auth.uid()) = user_id);
+revoke select on public.academic_reactions from anon;
+grant select on public.academic_reactions to authenticated;
+create or replace view public.academic_reaction_counts as
+select reaction_type, count(*)::bigint as reaction_count
+from public.academic_reactions
+group by reaction_type;
+grant select on public.academic_reaction_counts to anon, authenticated;

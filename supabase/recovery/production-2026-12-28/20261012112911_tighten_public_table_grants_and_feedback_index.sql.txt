@@ -1,0 +1,10 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261012112911
+-- Remote name: tighten_public_table_grants_and_feedback_index
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+CREATE INDEX IF NOT EXISTS site_feedback_submissions_user_id_idx ON public.site_feedback_submissions (user_id);
+DROP POLICY IF EXISTS "Site owner reads all library books" ON public.library_books;

@@ -1,0 +1,50 @@
+-- RECOVERY ARCHIVE ONLY — NOT AN EXECUTABLE MIGRATION.
+-- Reconstructed 2026-12-28 from production supabase_migrations.schema_migrations.statements.
+-- Remote version: 20261007135545
+-- Remote name: preserve_completed_course_enrollments
+-- Statement array order preserved; not original migration file bytes.
+-- Automated credential/email scan: no obvious match.
+-- DO NOT copy into supabase/migrations/ or execute.
+
+create or replace function public.enroll_in_course(p_course_id text)
+returns public.enrollments
+language plpgsql
+security definer
+set search_path to 'public', 'pg_temp'
+as $function$
+declare
+  result_row public.enrollments;
+begin
+  if auth.uid() is null then raise exception 'AUTH_REQUIRED'; end if;
+
+  if not exists(
+    select 1 from auth.users u
+    where u.id=auth.uid() and u.email_confirmed_at is not null
+  ) then
+    raise exception 'EMAIL_NOT_VERIFIED';
+  end if;
+
+  if not exists(
+    select 1 from public.courses c where c.id=p_course_id
+  ) then
+    raise exception 'COURSE_NOT_FOUND';
+  end if;
+
+  select *
+  into result_row
+  from public.enrollments
+  where user_id=auth.uid() and course_id=p_course_id;
+
+  if result_row.status='completed' then
+    return result_row;
+  end if;
+
+  insert into public.enrollments(user_id,course_id,status)
+  values(auth.uid(),p_course_id,'active')
+  on conflict(user_id,course_id) do update
+    set status='active', completed_at=null
+  returning * into result_row;
+
+  return result_row;
+end;
+$function$;
