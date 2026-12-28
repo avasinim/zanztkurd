@@ -2514,3 +2514,22 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 ئێستا mapping ـی تەواوی ٦٥ remote migration بە ٣٦ فایلە local ـەکان لە ئاستی ناو و SQL ـدا تۆمار کراوە. هێشتا ئەمە ڕێکخستنی migration history نییە؛ هەنگاوی دواتر دەبێت بڕیار لەسەر ٣٤ SQL ـی ڕەسەنەی ماوە و ٥ فایلە local ـی جیاواز بدرێت، پاشان migration set ـێکی پاک و یەکسان لە branch ـی جیاواز دروست بکرێت و بە Supabase Preview/test ـدا بپشکنرێت. تا ئەو کاتە هیچ `migration repair`، `db push`، `reset`، `apply_migration` یان DB write نابێت.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٤٣. پشتڕاستکردنەوەی Live dashboard smoke لە کۆمیتی migration mapping — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+دوای تۆمارکردنی بەشی ١٤٢، دۆخی workflow ـەکانی push بۆ کۆمیتی `b3b5a05e811ea82ce4ec53c1ca2cad1154deff70` دووبارە خوێندرایەوە. پشکنینی live dashboard smoke کە لە کاتی پاشکۆی پێشوو هێشتا لە کاردا بوو، ئێستا بە تەواوی سەرکەوتووە.
+
+| Workflow | Run ID | دۆخ |
+|---|---:|---|
+| Validate Avasin Laki pathway integration | 52282088679 | success |
+| Validate lesson navigation | 52282088464 | success |
+| Enforce protected lesson noindex | 52282088463 | success |
+| Validate Laki test-only runtime preview | 52282088429 | success |
+| Live dashboard smoke check | 52282088417 | success |
+
+ئەم دۆخە پشتڕاست دەکاتەوە کە workflow ـی live dashboard smoke بۆ ئەو کۆمیتە بە سەرکەوتوویی تەواو بووە. بەڵام ئەمە تەنیا پشکنینی route و smoke ـی دیاریکراوی workflow ـە؛ بەڵگەی تۆمارکردنی کۆرسەکانی لەکی لە lesson catalog، enrollment، completion persistence یان assessment runtime نییە.
+
+هەمان کۆمیت لە CI ـدا هێشتا workflow ـی `Supabase Preview` بەهۆی `Remote migration versions not found in local migrations directory` شکستی هێناوە. ئەو کێشەیە جیاوازە لە live smoke و چارەسەر نەکراوە. هیچ DB write، migration repair، push، reset یان apply ئەنجام نەدراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
