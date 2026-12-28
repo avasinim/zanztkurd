@@ -51,9 +51,7 @@ class MarkdownPreviewTests(unittest.TestCase):
         self.assertEqual(cells, ["`a|b`", "left|right", "plain"])
 
     def test_task_lists_render_as_accessible_text_markers(self):
-        rendered = MODULE.render_markdown("- [ ] ناوەڕۆک
-- [x] پشکنراو
-")
+        rendered = MODULE.render_markdown("- [ ] ناوەڕۆک\\n- [x] پشکنراو\\n")
         self.assertIn("<li>☐ ناوەڕۆک</li>", rendered)
         self.assertIn("<li>☑ پشکنراو</li>", rendered)
 
