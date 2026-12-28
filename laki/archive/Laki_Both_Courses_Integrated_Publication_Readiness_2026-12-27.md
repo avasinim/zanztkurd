@@ -2087,3 +2087,32 @@ Preview workflow لە runner ـدا ٤٩ وانە و ٤٩ assessment metadata پ
 ئەم PR ـە تەنیا renderer و test ـی preview گۆڕی؛ هیچ migration، course row، lesson_content، enrollment، progress، profile یان quiz result ـێک لە Supabase نەگۆڕدرا. چالاکسازیی فەرمیی هیچ‌کام لە دوو کۆرسەکە ئەنجام نەدراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٣١. artifact ـی پشکنینی دەستی و audit ـی پێکهاتەی HTML ـی ٤٩ وانە — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### PR و CI
+- PR #476، پاشکۆی چاکسازیی renderer و ئەنجامی CI، بە کۆمیتی `3fddc6073c68a3ab000111efe9346e0e31e32590` تێکەڵ کرا.
+- PR #477، `ci(laki): upload isolated preview for manual review`، بە کۆمیتی `701c5f4445c65b5e67d2f20c65124a7b35e7e13a` تێکەڵ کرا.
+- لە PR #477 هەرسێ workflow ـی pathway integration، lesson navigation و test-only preview سەرکەوتوون.
+- Preview workflow ئێستا دوای تێپەڕاندنی unit test و completeness assertions، دوو فایل وەک artifact ـی ٧ ڕۆژ upload دەکات: `candidate_lesson_content.preview.json` و `preview-summary.json`.
+
+### artifact ـی بەدەستهاتوو
+- Workflow run: `52261467778`، run number 22.
+- Artifact ID: `18034449385`.
+- ناو: `laki-test-only-preview-52261467778`.
+- SHA-256 digest ـی ZIP: `a1e3ca8dc205e83651e1ebac488f0440aacfe61dc533b826a3100f3c0467612e`.
+- کاتی بەسەرچوون: ٤ی کانوونی دووەمی ٢٠٢٧.
+- preview ـەکە ٤٩ record ـی HTML، ٩ + ٤٠ وانە، ٤٩ assessment metadata و نزیکەی ١,١٣٧,٠٤١ byte HTML لەخۆدەگرێت. artifact ـەکە لە workflow ـی test ـدا هەڵگیراوە؛ نەک لە repository یان لە Pages.
+
+### ئەنجامی پشکنینی دەستیی پێکهاتە
+- ٤٩ record ـەکە HTML ـی بەتاڵیان نییە.
+- parser ـی HTML هیچ تێکچوونی tag nesting لە هیچ‌کام لە ٤٩ record ـەکەدا نەدۆزییەوە.
+- ژمارەی سەردێڕەکانی Markdown لە سەرچاوەکان لەگەڵ ژمارەی heading tag ـە دروستکراوەکان یەکسانە: ٩٣٦ بەرامبەر ٩٣٦.
+- ئەم پشکنینە پشکنینی پێکهاتەیە، نەک بەراوردی وشەبەوشەی هەموو دەق، gloss، نموونە، خشتە و واتای زمانەوانی. بۆیە نابێت بەڵگەی تەواوبوونی editorial/linguistic review بێت.
+
+### سنووری پاراستن و کاری داهاتوو
+artifact ـەکە candidate preview ـی test-only ـە؛ warning ـی ناو JSON بە ڕوونی دەڵێت ناسنامەکان course ID ـی runtime نین و نابێت upload/deploy بکرێن. هیچ row، migration، enrollment، progress، quiz result، profile یان policy ـی Supabase نەگۆڕدراوە.
+هەنگاوی داهاتوو پشکنینی ڕیزبەندی و ژمارەی خشتە/لیست، و بەراوردی هەڵبژێردراوی source-to-rendered text ـە؛ پاشان ئەگەر هەڵەیەک دەرکەوت، چاکسازیی renderer و regression test. چالاکسازیی فەرمیی دوو کۆرسەکە هێشتا ئەنجام نەدراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
