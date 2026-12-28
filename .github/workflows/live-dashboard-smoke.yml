@@ -46,8 +46,42 @@ jobs:
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
                 grep -q "ئاڤاشین" "$file" || { path_ok=0; ok=0; }
                 grep -q "style.css?v=20261227-kelhuri-font-loading" "$file" || { path_ok=0; ok=0; }
+                if [[ "$path" == kelhuri-orthography.html ]]; then
+                  if python3 - "$file" <<'PY'
+          import sys
+          html = open(sys.argv[1], encoding="utf-8").read()
+          forbidden = ("سەرچاوە", "کتێب", "لاپەڕە")
+          found = [term for term in forbidden if term in html]
+          if found:
+              print("Orthography overview must not include source/book/page references:", found)
+              sys.exit(1)
+          PY
+                  then :; else path_ok=0; ok=0; fi
+                fi
                 if [[ "$path" == kelhuri-orthography-lesson-*.html ]]; then
                   grep -Fq 'گردەکۆ و داڕژتن: سابیر ژاکاو' "$file" || { path_ok=0; ok=0; }
+                  if python3 - "$file" "$path" <<'PY'
+          import sys
+          html = open(sys.argv[1], encoding="utf-8").read()
+          path = sys.argv[2]
+          start = html.find("<article")
+          end = html.find("</article>", start)
+          content = html[start:end] if start >= 0 and end >= 0 else html
+          final = path.endswith("lesson-12.html")
+          marker = '<section class="lesson-sources'
+          if final:
+              pos = content.find(marker)
+              if pos < 0 or "سەرچاوەکان" not in content[pos:]:
+                  print("Orthography bibliography must appear in lesson 12.")
+                  sys.exit(1)
+              content = content[:pos]
+          forbidden = ("کتێب", "لاپەڕە", "سەرچاوە")
+          found = [term for term in forbidden if term in content]
+          if found:
+              print("Inline orthography lesson references are not allowed:", found)
+              sys.exit(1)
+          PY
+                  then :; else path_ok=0; ok=0; fi
                   if python3 - "$file" <<'PY'
           import sys
           text = open(sys.argv[1], encoding="utf-8").read()
@@ -82,6 +116,28 @@ jobs:
                 then :; else path_ok=0; ok=0; fi
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
+                if python3 - "$file" "$path" <<'PY'
+          import sys
+          html = open(sys.argv[1], encoding="utf-8").read()
+          path = sys.argv[2]
+          start = html.find("<main>")
+          end = html.find("</main>", start)
+          content = html[start:end] if start >= 0 and end >= 0 else html
+          final = path.endswith("lesson-20.html")
+          marker = '<section class="course-sources'
+          if final:
+              pos = content.find(marker)
+              if pos < 0 or "سەرچاوەکان" not in content[pos:]:
+                  print("Grammar course bibliography must appear in lesson 20.")
+                  sys.exit(1)
+              content = content[:pos]
+          forbidden = ("کتێب", "لاپەڕە", "سەرچاوە")
+          found = [term for term in forbidden if term in content]
+          if found:
+              print("Inline grammar lesson references are not allowed:", found)
+              sys.exit(1)
+          PY
+                then :; else path_ok=0; ok=0; fi
                 if [[ "$path" == courses/kelhuri-grammar/lesson-01.html ]]; then
                   grep -Fq "نوسین و پیت" "$file" || { path_ok=0; ok=0; }
                   if grep -Fq "نووسین و پیت" "$file"; then
@@ -121,11 +177,19 @@ jobs:
               elif [ "$path" = courses/kelhuri-grammar/index.html ]; then
                 grep -q 'lesson-20.html' "$file" || { path_ok=0; ok=0; }
                 grep -q 'style.css' "$file" || { path_ok=0; ok=0; }
-                grep -Fq 'نوسینی سەرچاوە' "$file" || { path_ok=0; ok=0; }
-                if grep -Fq 'نووسینی سەرچاوە' "$file"; then
-                  echo "Avasin spelling regression in Kelhuri grammar index"
-                  path_ok=0; ok=0
-                fi
+                if python3 - "$file" <<'PY'
+          import sys
+          html = open(sys.argv[1], encoding="utf-8").read()
+          start = html.find("<main>")
+          end = html.find("</main>", start)
+          content = html[start:end] if start >= 0 and end >= 0 else html
+          forbidden = ("سەرچاوە", "کتێب", "لاپەڕە")
+          found = [term for term in forbidden if term in content]
+          if found:
+              print("Course overview must not include source/book/page references:", found)
+              sys.exit(1)
+          PY
+                then :; else path_ok=0; ok=0; fi
               elif [ "$path" = learning.html ]; then
                 grep -Fq "پێنج کۆرسی ڕێک‌خراوەوە" "$file" || { path_ok=0; ok=0; }
                 grep -Fq "courses/kelhuri-grammar/index.html" "$file" || { path_ok=0; ok=0; }
