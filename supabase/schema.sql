@@ -80,7 +80,8 @@ begin
   insert into public.enrollments(user_id,course_id,status)
   values(auth.uid(),p_course_id,'active')
   on conflict(user_id,course_id) do update
-    set status='active', completed_at=null
+    set status=case when public.enrollments.status='withdrawn' then 'active' else public.enrollments.status end,
+        completed_at=case when public.enrollments.status='withdrawn' then null else public.enrollments.completed_at end
   returning * into result_row;
   return result_row;
 end;
