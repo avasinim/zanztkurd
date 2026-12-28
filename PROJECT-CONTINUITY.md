@@ -379,3 +379,9 @@
 - CI ـی PR #577 هەمووی success؛ هیچ فۆرمێک بە خەمڵاندن دروست نەکرا.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-766-2026-12-28-SOURCE-BACKED-LESSON-FIXES.md`.
 - هیچ production DB، migration، student data، secret یان setting دەست‌کاری نەکرا.
+
+## پاشکۆی #767 — پاراستنی دروستی سەرچاوە لە وانەی ٣ (2026-12-28)
+- PR #582 یەکخرایەوە؛ نموونە وشەییە نەسەلمێنراوەکان لە وانەی ٣ لابران، پۆلێن و پێکهاتەی گشتی پارێزران.
+- هەموو CI ـی PR #582 success؛ HTML بەشەکانی هاوسەنگی هەیە.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-767-2026-12-28-LESSON-03-SOURCE-INTEGRITY.md`.
+- هیچ production DB، migration، student data، secret یان setting دەست‌کاری نەکرا.
