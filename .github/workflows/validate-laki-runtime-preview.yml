@@ -12,6 +12,8 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+      - name: Validate complete Laki manifest and all linked assessments
+        run: python3 scripts/validate_laki_content_manifest.py
       - name: Unit-test Laki protected runtime route contract
         run: python -m unittest discover -s tests -p 'test_laki_protected_route_contract.py' -v
       - name: Unit-test generated protected Laki lesson shells
