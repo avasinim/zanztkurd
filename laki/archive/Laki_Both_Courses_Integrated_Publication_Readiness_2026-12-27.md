@@ -836,3 +836,22 @@
 **بڕیاری پاشکۆ:** GitHub Pages و چوار validationی سەرەکی بۆ b2306da سەرکەوتوون. Live smoke بۆ هەمان SHA و پشکنینی دەستی/زانستی بە جیاوازی وەک کاری ماوە تۆمار کران.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٦٦. دۆخی بڵاوکردنەوە و Live smoke بۆ mainی نوێ — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+ئەم بەشە ئەنجامی پشکنینەکانی کۆمیتی `1f6c245aab9b1e06e31238cf540aa0f0895398f2` تۆمار دەکات؛ ئەم کۆمیتە پاش یەکخستنی PR #365 بووەتە main.
+
+### ٦٦.١. ئەنجامی deployment و تاقیکردنەوەکان
+- Pages build and deployment run `52233278342` بە success تەواو بوو.
+- Live dashboard smoke check run `52233280433` بە success تەواو بوو؛ jobی `probe` و هەنگاوی `Probe public dashboard routes` سەرکەوتوون.
+- Validate Avasin Laki pathway integration run `52233280445`، Validate lesson navigation run `52233280479` و Enforce protected lesson noindex run `52233280409` هەموویان بە success تەواو بوون.
+
+### ٦٦.٢. سنووری ئەنجام
+- ئەم workflowانە deployment و کارکردنی ڕێڕەوە گشتییەکان بە شێوەی ئۆتۆماتیکی پشتڕاست دەکەنەوە؛ جێگرەوەی پشکنینی بینراوی دەستیی RTL، مۆبایل، چاپ و accessibility نین.
+- پشکنینی زانستیی هەموو وانەکان و یەکلاکردنەوەی سیلابسی مێژوویی هێشتا کاری جیاوازن؛ ئەم بەشە بەڵگەی تەواوبوونی ناوەڕۆکی زانستی نییە.
+- هیچ دەستکاریی داتای production یان گۆڕانکاریی Supabase لەم closeoutەدا نەکرا.
+
+**بڕیاری پاشکۆ:** GitHub Pages، Live smoke، pathway، navigation و noindex بۆ کۆمیتی `1f6c245a` هەموویان سەرکەوتوون. پشکنینی دەستی و زانستی بە جیاوازی لە لیستی کاری ماوەدا دەمێننەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
