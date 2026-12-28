@@ -117,12 +117,28 @@ set search_path=''
 as $$
 declare
   generated_student_number text;
+  attempt integer;
+  violated_constraint text;
 begin
-  generated_student_number := 'AK-' || to_char(now(),'YYYY') || '-' ||
-    upper(substr(replace(new.id::text,'-',''),1,6));
-  insert into public.profiles(id,full_name,student_number)
-  values(new.id,coalesce(new.raw_user_meta_data->>'full_name',''),generated_student_number)
-  on conflict(id) do nothing;
+  -- Keep the existing UUID-derived number when it is available.
+  for attempt in 1..5 loop
+    generated_student_number := 'AK-' || to_char(now(),'YYYY') || '-' ||
+      upper(substr(replace(
+        case when attempt = 1 then new.id else pg_catalog.gen_random_uuid() end::text,
+        '-',''),1,6));
+    begin
+      insert into public.profiles(id,full_name,student_number)
+      values(new.id,coalesce(new.raw_user_meta_data->>'full_name',''),generated_student_number)
+      on conflict(id) do nothing;
+      return new;
+    exception when unique_violation then
+      get stacked diagnostics violated_constraint = CONSTRAINT_NAME;
+      if violated_constraint is distinct from 'profiles_student_number_key'
+         or attempt = 5 then
+        raise;
+      end if;
+    end;
+  end loop;
   return new;
 end;
 $$;
