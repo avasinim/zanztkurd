@@ -114,9 +114,62 @@ def html_metrics(fragment: str) -> tuple[dict, list[str]]:
     return dict(parser.counts), parser.errors
 
 
+def source_inline_metrics(source: str) -> dict:
+    """Count the inline Markdown constructs supported by the preview renderer."""
+    counts = Counter()
+    in_fence = False
+    table_mode = False
+    for raw_line in source.replace("\\r\\n", "\\n").replace("\\r", "\\n").split("\\n"):
+        line = raw_line
+        if FENCE.match(line):
+            if not in_fence:
+                counts["code"] += 1
+            in_fence = not in_fence
+            table_mode = False
+            continue
+        if in_fence or not line.strip():
+            continue
+        if (line.strip().startswith("|") and
+                TABLE_SEPARATOR.match(line) is not None):
+            table_mode = True
+            continue
+        if table_mode and is_table_row(line):
+            fragments = split_table_row(line)
+        else:
+            table_mode = False
+            heading = HEADING.match(line)
+            if heading:
+                line = heading.group(2)
+            elif line.strip().startswith(">"):
+                line = re.sub(r"^\\s*>\\s?", "", line)
+            else:
+                item = LIST_ITEM.match(line)
+                if item:
+                    line = item.group(2)
+                elif re.match(r"^\\s{0,3}([-*_])(?:\\s*\\1){2,}\\s*$", line):
+                    continue
+            fragments = [line]
+        for fragment in fragments:
+            code_spans = re.findall(r"(?<!`)\`([^\`\\n]+)\`(?!`)", fragment)
+            counts["code"] += len(code_spans)
+            visible = re.sub(r"(?<!`)\`[^\`\\n]+\`(?!`)", "", fragment)
+            links = re.findall(r"\\[[^\\]]+\\]\\(https?://[^\\s)]+\\)", visible)
+            counts["a"] += len(links)
+            visible = re.sub(r"\\[([^\\]]+)\\]\\(https?://[^\\s)]+\\)", r"\\1", visible)
+            for tag, pattern in (
+                ("strong", r"\\*\\*(.+?)\\*\\*"),
+                ("del", r"~~(.+?)~~"),
+                ("em", r"(?<!\\*)\\*([^*\\n]+)\\*(?!\\*)"),
+            ):
+                matches = re.findall(pattern, visible)
+                counts[tag] += len(matches)
+                visible = re.sub(pattern, r"\\1", visible)
+    return dict(counts)
+
+
 def compare_metrics(source: dict, rendered: dict) -> list[str]:
     keys = [*(f"h{i}" for i in range(1, 7)), "table", "th", "td",
-            "ul", "ol", "li", "blockquote", "pre", "hr"]
+            "ul", "ol", "li", "blockquote", "pre", "hr", "strong", "em", "del", "a", "code"]
     return [f"{key}: source={source.get(key, 0)} html={rendered.get(key, 0)}"
             for key in keys if source.get(key, 0) != rendered.get(key, 0)]
 
@@ -141,6 +194,7 @@ def audit(preview_path: Path) -> dict:
             source_path = ROOT / lesson["sourceFile"]
             source = source_path.read_text(encoding="utf-8")
             expected = source_metrics(source)
+            expected.update(source_inline_metrics(source))
             actual, html_errors = html_metrics(record["content_html"])
             differences = compare_metrics(expected, actual)
             errors = html_errors + differences
