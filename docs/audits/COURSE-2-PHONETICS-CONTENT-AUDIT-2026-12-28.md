@@ -47,3 +47,16 @@ The source-page map establishes that the book discusses a topic; it does not by 
 - The source's general Kurdish examples are not automatically Kalhori examples.
 - This audit is a correction plan, not a replacement lesson text and not approval to write to production Supabase.
 - No learner-facing production lesson has been edited or redeployed as part of this audit.
+
+
+## Follow-up source-page verification (2026-12-28)
+
+A second focused pass checked the source text for printed pp. 191–193 and 206–223. The PDF's rendered page images were unavailable in this read, so this pass relies on extracted OCR text and must not be treated as visual/OCR correction.
+
+- **pp. 191–193 (Lesson 25 framework):** the author connects phonological rules/processes with phonetic realization, underlying and phonetic representations, and morphological/lexical/syntactic levels. The passage supports a broad theoretical introduction; it does not, by itself, define every specialist term or validate an inventory of minimal pairs. Lesson 25's glossary and examples therefore still need separate, term-by-term evidence.
+- **pp. 206–207 (Lesson 27 dissimilation):** the source defines dissimilation as adjacent/nearby sounds becoming less alike and contrasts its effect with assimilation. Examples include consonant and nasal patterns. Some examples involve lexical or morphological forms; the lesson should not automatically treat every pair as a purely phonological alternation.
+- **pp. 208–214 (Lesson 27 deletion/elision):** the source describes deletion at word/syllable onset, medial position and word-final position, and also discusses deletion at morpheme boundaries. It explicitly includes examples whose forms may be analyzed in morphological contexts (including suffix-related cases). When reusing them, identify the exact segment, position and conditioning context; do not flatten all into one undifferentiated deletion rule.
+- **pp. 215–220 (Lesson 27 metathesis):** the source defines metathesis as a change in the ordering/position of segments, often consonants, and gives examples with different segment sequences. The author also distinguishes ordinary metathesis from atypical/non-natural transpositions and discusses syllable-shape implications. Preserve that distinction rather than describing every spelling variant as the same process.
+- **pp. 221–223 (Lesson 28 replacement):** the source describes one phoneme/sound being replaced by another without a lexical meaning change in the stated cases, and gives correspondences including /b/–/w/, /t/–/d/, /w/–/v/, /ʃ/–/ʒ/ and /s/–/z/, with lexical examples. These are source-level correspondences in the book's Kurdish analysis; they are not automatically productive rules for Kalhori.
+
+**Updated disposition:** the source-topic alignment for Lessons 27–28 is strengthened, but example-level classification and dialect attribution remain open. Lesson 25's broad framework is supported; its specialized glossary/minimal-pair inventory is not thereby cleared. No lesson body, production database row, or student data was changed or accessed in this follow-up.
