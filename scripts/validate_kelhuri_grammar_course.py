@@ -91,13 +91,16 @@ for relative, forbidden_spellings in REQUESTED_SPELLING_CHECKS.items():
 readme = (COURSE / "README.md").read_text(encoding="utf-8")
 audit = (COURSE / "CONTENT_AUDIT.md").read_text(encoding="utf-8")
 sources = (COURSE / "SOURCE_REGISTER.md").read_text(encoding="utf-8")
-if "چالاک نییە" not in readme or "دەقی خوێندکاریی کەڵهوڕی" not in readme:
-    errors.append("README: دۆخی پێش‌نووس/ناچالاکبوونی کۆرس بە ڕوونی دیاری نییە")
+if "APPROVED_CKB_STATIC_RELEASE" not in readme or "٢٠ وانە" not in readme:
+    errors.append("README: دۆخی ئێستای پەکیجی ٢٠ وانەیی پەسەندکراو دیاری نییە")
 # Printed-page ranges belong in the internal source register, not student-facing lessons.
 if "٩٧–١٠٦" not in sources or "١٠٧–١٠٩" not in sources or "١١٠–١١٢" not in sources or "١١٣" not in sources:
     errors.append("SOURCE_REGISTER: تۆماری سنووری پەڕەکانی ٩٧–١١٣ ناتەواوە")
-if "هیچ وانەیەک بە پێوەری دەقی خوێندکاریی تەواو پەسەند نەکراوە" not in audit:
-    errors.append("CONTENT_AUDIT: دۆخی ئامادەیی خوێندکاران بە ڕوونی تۆمار نەکراوە")
+if "دۆخی ئێستا — 2026-12-28" not in audit or "APPROVED_CKB_STATIC_RELEASE" not in audit:
+    errors.append("CONTENT_AUDIT: ئەرشیفی پشکنین لە دۆخی ئێستای بڵاوکردنەوە جیا نەکراوەتەوە")
+gate = (COURSE / "FINALIZATION_GATE.md").read_text(encoding="utf-8")
+if "ئەرشیفی مێژووییە، نە دەروازەی چالاکیی ئێستا" not in gate or "APPROVED_CKB_STATIC_RELEASE" not in gate:
+    errors.append("FINALIZATION_GATE: دۆخی کۆنی پێوەرەکان بە مێژوویی نیشان نەدراوە")
 
 if errors:
     print("\n".join("ERROR: " + item for item in errors))
