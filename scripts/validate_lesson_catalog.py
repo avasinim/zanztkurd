@@ -31,6 +31,28 @@ def collect_entries(value: object, output: list[dict]) -> None:
 
 def main() -> int:
     errors: list[str] = []
+
+    # The two standalone Kelhuri courses must be directly discoverable,
+    # not hidden behind the optional southern-region selector.
+    catalog_path = ROOT / "lessons" / "catalog.html"
+    if not catalog_path.is_file():
+        errors.append("پەڕەی کاتەلۆگی وانەکان نەدۆزرایەوە")
+    else:
+        catalog_html = catalog_path.read_text(encoding="utf-8")
+        shortcuts = (
+            ("../kelhuri-orthography.html", "ڕێنووسی باوی کەڵهوڕی", "١٢ وانە"),
+            ("../courses/kelhuri-grammar/index.html", "ڕێزمان و مۆرفۆلۆژی کەڵهوڕی", "٢٠ وانە"),
+        )
+        for href, title, count in shortcuts:
+            pattern = re.compile(
+                r'<a class="kelhuri-course-shortcut" href="' + re.escape(href) + r'">(.*?)</a>',
+                re.S,
+            )
+            matches = pattern.findall(catalog_html)
+            if len(matches) != 1:
+                errors.append(f"کاتەلۆگ پێویستە یەک بەستەری ڕاستەوخۆی دیار بۆ {title} هەبێت")
+            elif title not in matches[0] or count not in matches[0]:
+                errors.append(f"ناونیشان یان ژمارەی وانەکانی {title} لە کاتەلۆگدا ناتەواوە")
     if not INDEX_PATH.is_file():
         print("ERROR: lessons/index.json نەدۆزرایەوە")
         return 1
