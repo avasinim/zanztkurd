@@ -94,62 +94,13 @@ document.getElementById("sourceLink").href="https://github.com/avasinim/zanztkur
 document.getElementById("readerMeta").textContent="کۆرسی "+(course==="1"?"١":"٢")+" · "+file.replace(/\.md$/,"");
 function setNav(id,name,label){const a=document.getElementById(id);if(!name){a.setAttribute("aria-disabled","true");a.removeAttribute("href");return;}a.href="reader.html?course="+course+"&file="+encodeURIComponent(name);a.removeAttribute("aria-disabled");a.textContent=label;}
 
-function renderAssessment(data){
- if(!data||data.schemaVersion!==1||!Array.isArray(data.questions)||!data.questions.length)return;
+function showAssessmentNotice(){
  const section=document.getElementById("assessment");
  section.hidden=false;
- const title=document.createElement("h2");title.id="assessmentTitle";title.textContent=data.title||"تاقیکردنەوەی وانە";
- const intro=document.createElement("p");intro.className="lr-assessment-intro";intro.textContent=data.instructions||"هەڵبژاردەی دروست بۆ هەر پرسیارێک دیاری بکە.";
- section.append(title,intro);
- const form=document.createElement("form");form.noValidate=true;
- const questionNodes=[];
- data.questions.forEach((q,index)=>{
-  const fieldset=document.createElement("fieldset");fieldset.className="lr-question";fieldset.dataset.questionId=q.id;
-  const legend=document.createElement("legend");legend.textContent=(index+1)+". "+q.prompt;fieldset.append(legend);
-  const group="laki-assessment-"+q.id;
-  q.options.forEach(option=>{
-   const label=document.createElement("label");label.className="lr-option";
-   const input=document.createElement("input");input.type="radio";input.name=group;input.value=option.id;
-   const span=document.createElement("span");span.textContent=option.text;
-   label.append(input,span);fieldset.append(label);
-  });
-  const feedback=document.createElement("p");feedback.className="lr-question-feedback";feedback.hidden=true;feedback.setAttribute("aria-live","polite");fieldset.append(feedback);
-  form.append(fieldset);questionNodes.push({q,fieldset,feedback});
- });
- const controls=document.createElement("div");controls.className="lr-assessment-controls";
- const submit=document.createElement("button");submit.type="submit";submit.textContent="پشکنینی وەڵامەکان";
- const reset=document.createElement("button");reset.type="reset";reset.className="secondary";reset.textContent="دەستپێکردنەوە";
- const result=document.createElement("p");result.className="lr-assessment-result";result.setAttribute("aria-live","polite");
- controls.append(submit,reset,result);form.append(controls);section.append(form);
- form.addEventListener("submit",event=>{
-  event.preventDefault();
-  let answered=0,correct=0;
-  questionNodes.forEach(({q,fieldset,feedback})=>{
-   const selected=fieldset.querySelector('input[type="radio"]:checked');
-   if(!selected){feedback.hidden=true;return;}
-   answered++;
-   const isCorrect=selected.value===q.correctOption;
-   if(isCorrect)correct++;
-   feedback.hidden=false;feedback.dataset.correct=String(isCorrect);
-   feedback.textContent=(isCorrect?"دروستە. ":"هەڵەیە. ")+(isCorrect?(q.explanation||""):(q.explanation||""));
-  });
-  if(answered!==questionNodes.length){result.textContent="هەموو پرسیارەکان وەڵام بدەرەوە؛ ئێستا "+answered+" لە "+questionNodes.length+" پرسیارت هەڵبژاردووە.";return;}
-  result.textContent="ئەنجام: "+correct+" لە "+questionNodes.length+" وەڵامی دروست.";
- });
- form.addEventListener("reset",()=>{
-  questionNodes.forEach(({feedback})=>{feedback.hidden=true;feedback.textContent="";delete feedback.dataset.correct;});
-  result.textContent="";
- });
-}
-async function loadAssessment(){
- try{
-  const assessmentName=file.replace(/\.md$/,".json");
-  const response=await fetch("https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/assessments/"+encodeURIComponent(assessmentName),{cache:"no-store"});
-  if(!response.ok)return;
-  const data=await response.json();
-  if(data.lessonFile!==file)return;
-  renderAssessment(data);
- }catch(error){console.warn("[Avasin Laki Assessment]",error);}
+ const title=document.createElement("h2");title.id="assessmentTitle";title.textContent="تاقیکردنەوەی وانە";
+ const note=document.createElement("p");note.className="lr-assessment-note";
+ note.textContent="تاقیکردنەوەی نمرەدار بۆ پاراستنی دادپەروەریی هەڵسەنگاندن و نهێنیی وەڵامەکان بە شێوەی کاتی ناچالاک کراوە. وانەکە و دەقی فێرخواز بەردەوام بەردەستن؛ دوای دامەزراندنی نمرەدانی سێرڤەری و پشکنینی پاراستن، تاقیکردنەوەکان دەگەڕێنەوە.";
+ section.append(title,note);
 }
 async function load(){
  try{
@@ -173,7 +124,7 @@ async function load(){
   reader.className="lr-article";
   reader.innerHTML=window.DOMPurify.sanitize(rendered,{USE_PROFILES:{html:true}});
   reader.querySelectorAll("a[href]").forEach(a=>{const u=new URL(a.href,location.href);if(u.origin!==location.origin){a.target="_blank";a.rel="noopener noreferrer";}});
-  await loadAssessment();
+  showAssessmentNotice();
   const heading=reader.querySelector("h1");
   if(heading)document.title=heading.textContent+" | ئاڤاسین";
   document.getElementById("readerMeta").textContent="کۆرسی "+(course==="1"?"١":"٢")+" · "+(heading?heading.textContent:file);
