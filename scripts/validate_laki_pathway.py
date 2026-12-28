@@ -203,6 +203,15 @@ def main() -> int:
     learner_dir = ROOT / "laki" / "learner-drafts"
     course1_drafts = sorted(learner_dir.glob("Course1_*.md"))
     course2_drafts = sorted(learner_dir.glob("Course2_*.md"))
+    lesson37_path = learner_dir / "Course2_Lesson37_Harsini_Postverbal_Particles_Functions_Learner_Draft_2026-12-22.md"
+    if lesson37_path.is_file():
+        lesson37_text = lesson37_path.read_text(encoding="utf-8")
+        if "پشکنینی WAV یان پەسەندی قسەکەر مەرجی گشتیی تەواوکردن نییە" not in lesson37_text:
+            fail(errors, "Course 2 Lesson 37 must keep WAV/native-speaker review outside the general completion gate")
+        if "مەرجی بڵاوکردنەوە یان پەسەندی قسەکەری هارسین نییە" not in lesson37_text:
+            fail(errors, "Course 2 Lesson 37 must explicitly state that further audio/speaker review is not a publication prerequisite")
+        if "پشکنینی وێنەی لاپەڕەکانی ١٥٥–١٥٧، گوێگرتن لە دەنگی کۆرپەس و پەسەندکردنی قسەکەری هارسین پێویستە" in lesson37_text:
+            fail(errors, "Course 2 Lesson 37 still contains a contradictory speaker-approval requirement")
     course1_archived_duplicate = "Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md"
     course1_public_drafts = [p for p in course1_drafts if p.name != course1_archived_duplicate]
     course1_core = [p for p in course1_public_drafts if re.match(r"Course1_Lesson[0-9][0-9]_", p.name)]
