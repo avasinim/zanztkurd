@@ -2619,3 +2619,26 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 ٥. هیچ SQL جێبەجێ نەکرا و هیچ داتای production نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٤٨. تەواوکردنی پشکنینی دەقی ٣٤ تۆماری recovery ـی production — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+**ڕاستکردنەوەی ژمارەی بەشی ١٤٧:** لە کاتی نووسینی ئەو بەشەدا ٢٨ فایل خوێندرابوونەوە. پاشان ٦ فایلە ماوەکەش خوێندرایەوە؛ ئێستا هەموو ٣٤ فایلەکە بە دەق پشکنراون. ئەمە پشکنینی ناوەڕۆکی فایلە بازسازی‌کراوەکانە، نەک گواهیی یەکسانی لەگەڵ فایلە ڕەسەنەکان یان پشکنینی runtime ـی هەموو SQL.
+
+### پۆلێنی گشتیی هەموو تۆمارەکان
+- **Migration history و authorization:** چەند تۆمارێک دەسەڵاتی RPC، `SECURITY DEFINER`، `search_path`، site-owner registry و grant ـەکان دەگۆڕن. هەر گۆڕانکارییەک لەم بەشانەدا پێویستی بە بەراوردی function owner، body، grants، policy و role ـی live هەیە.
+- **Enrollment و progression:** تۆمارەکان email/phone verification، completed enrollment، sequential lesson completion و bypass ـی site owner دەگۆڕن. لیستی course ID ـەکان کوردی/کەلهوڕی و کۆرسە هەبووەکان دەگرێتەوە؛ Laki تێدا نییە.
+- **Lesson content و RLS:** policy ـەکانی خوێندنەوە/نووسین و completed enrollment لە recovery ـدا هەن. دەبێت لەگەڵ policy ـی live کە `can_read_lesson_content` بەکاردەهێنێت بەراورد بکرێن.
+- **Quiz results:** خشتە و policy ـی student-scoped هەیە، بەڵام دەقی recovery بەڵگەی server-side scoring یان پاراستنی answer key نییە.
+- **Academic feedback، reactions و site feedback:** policy، grant، trigger، view و RPC ـی moderation دەگۆڕن؛ semantic ـی داتا و public visibility پێویستی بە بەراوردی live هەیە.
+- **Library و Storage:** bucket، published record و policy ـی خوێندنەوەی فایل دەگۆڕن؛ recovery policy ـی bucket-only هەمان پاراستنی policy ـی ئێستای پەیوەست بە `library_books.is_published` نادات.
+- **Indexes و performance:** index ـەکان و شێوازی policy ـی auth.uid دەگۆڕن؛ کاریگەریی query plan و overlap ـی policy لە live schema ـدا هێشتا پێویستی بە پشکنینی جیاواز هەیە.
+
+### سنووری ئەنجام
+١. هەموو ٣٤ فایلەکە خوێندرایەوە؛ بەڵام ئەمە تەنیا text-level inventory ـە، نەک SQL execution simulation، dependency graph ـی تەواو، یان proof ـی schema equivalence.
+٢. فایلەکان لە `supabase/recovery/production-2026-12-28/` تۆماری بازسازی‌کراون، نەک bytes ـی migration ـی ڕەسەن. فایلەکەی `20261008060447_restore_owner_admin_editor_roles` دوو email ـی تێدا redacted کراون و بە هیچ شێوەیەک executable نییە.
+٣. ٣٤ تۆمارەکە نابێت بە ناوی migration ـی ڕەسەن بگەڕێندرێنەوە ناو `supabase/migrations/`; هیچ `migration repair`، `db push`، reset یان apply نەکراوە.
+٤. CI ـی Supabase Preview هێشتا لە commit ـی پێشوو لە کاردایە؛ تا ئەنجامی کۆتایی نەدەرچێت، دۆخی نوێیەکە پشتڕاست ناکرێت.
+٥. هیچ یەک لەم ٣٤ تۆمارە Laki course ID، Laki lesson key، assessment verification یان mapping ـی فەرمیی وانەکانی لەکی زیاد ناکات.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
