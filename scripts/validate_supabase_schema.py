@@ -95,6 +95,17 @@ else:
     if not re.search(r"completed_count\s*>=\s*total_count", complete_fn.group(1) if complete_fn else "", re.IGNORECASE):
         errors.append("complete_lesson must compare logical completed_count with courses.total_lessons.")
 
+# Profile rows must be created by the auth trigger, never by client INSERT.
+profile_checks = (
+    (r"revoke\s+insert\s+on\s+table\s+public\.profiles\s+from\s+anon\s*,\s*authenticated\s*;", "profiles must revoke client INSERT"),
+    (r"create\s+trigger\s+on_auth_user_created[\s\S]*?execute\s+(?:function|procedure)\s+public\.handle_new_user", "profile creation trigger is missing"),
+)
+for pattern, message in profile_checks:
+    if not re.search(pattern, SCHEMA, re.IGNORECASE):
+        errors.append(message)
+if re.search(r"create\s+policy\s+[\"']?profiles own insert[\"']?", SCHEMA, re.IGNORECASE):
+    errors.append("profiles own insert policy must not be recreated")
+
 if errors:
     print("Supabase bootstrap schema validation failed:")
     for error in errors:
