@@ -107,15 +107,15 @@ if re.search(r"create\s+policy\s+[\"']?profiles own insert[\"']?", SCHEMA, re.IG
     errors.append("profiles own insert policy must not be recreated")
 
 # Student-number collisions must retry only the intended unique constraint.
-handle = re.search(r"create\\s+or\\s+replace\\s+function\\s+public\\.handle_new_user\\b[\\s\\S]*?\\bas\\s*\\$\\$([\\s\\S]*?)\\$\\$;", SCHEMA, re.IGNORECASE)
+handle = re.search(r"create\s+or\s+replace\s+function\s+public\.handle_new_user\b[\s\S]*?\bas\s*\$\$([\s\S]*?)\$\$;", SCHEMA, re.IGNORECASE)
 handle_sql = handle.group(1) if handle else ""
 for pattern, message in (
-    (r"for\\s+attempt\\s+in\\s+1\\.\\.5\\s+loop", "handle_new_user must bound retries to five"),
-    (r"attempt\\s*=\\s*1\\s+then\\s+new\\.id", "handle_new_user must preserve the original first candidate"),
-    (r"pg_catalog\\.gen_random_uuid\\s*\\(\\s*\\)", "handle_new_user must generate a new retry candidate"),
-    (r"on\\s+conflict\\s*\\(\\s*id\\s*\\)\\s+do\\s+nothing", "handle_new_user must retain ID idempotency"),
-    (r"get\\s+stacked\\s+diagnostics\\s+violated_constraint\\s*=\\s*constraint_name", "handle_new_user must inspect the violated constraint"),
-    (r"violated_constraint\\s+is\\s+distinct\\s+from\\s+'profiles_student_number_key'\\s+or\\s+attempt\\s*=\\s*5\\s+then\\s+raise", "handle_new_user must rethrow unrelated or exhausted errors"),
+    (r"for\s+attempt\s+in\s+1\.\.5\s+loop", "handle_new_user must bound retries to five"),
+    (r"attempt\s*=\s*1\s+then\s+new\.id", "handle_new_user must preserve the original first candidate"),
+    (r"pg_catalog\.gen_random_uuid\s*\(\s*\)", "handle_new_user must generate a new retry candidate"),
+    (r"on\s+conflict\s*\(\s*id\s*\)\s+do\s+nothing", "handle_new_user must retain ID idempotency"),
+    (r"get\s+stacked\s+diagnostics\s+violated_constraint\s*=\s*constraint_name", "handle_new_user must inspect the violated constraint"),
+    (r"violated_constraint\s+is\s+distinct\s+from\s+'profiles_student_number_key'\s+or\s+attempt\s*=\s*5\s+then\s+raise", "handle_new_user must rethrow unrelated or exhausted errors"),
 ):
     if not re.search(pattern, handle_sql, re.IGNORECASE):
         errors.append(message)
