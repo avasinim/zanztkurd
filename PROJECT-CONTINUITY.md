@@ -402,3 +402,9 @@
 - live dashboard smoke بۆ کۆمیتی PR #588 success؛ بۆ کۆمیتی PR #590 لە کاتی تۆماردا in_progress.
 - پوختەی نوێی وانەی ٩ لە کاتی پشکنینی live ـدا هێشتا نەردەکەوت؛ Pages deployment بە تەواوی پشتڕاست نەکراوەتەوە.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-770-2026-12-28-LIVE-COURSE-VERIFICATION.md`.
+
+## پاشکۆی #771 — بەڵگەی Pages deployment (2026-12-28)
+- GitHub Pages build/deploy بۆ کۆمیتی `b354d87f129bd33ab9467ab7eaf14b4751794880`، run `52316169336` success بوو.
+- پەڕەی learning کۆرسی کەڵهوڕی ١٢ وانە و ٢٠ وانە پیشان دەدات؛ پەڕەی کۆرس و وانەکانی ٣، ١٨ و ١٩ ڕاستەوخۆ پشکنران.
+- پەڕەی ٩ لە وەرگرتنی وێبدا هێشتا پوختەی پێشوو پیشان دەدا؛ deployment success بە مانای live text refreshی ئەو سطرە نییە.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-771-2026-12-28-PAGES-DEPLOYMENT-PROOF.md`.
