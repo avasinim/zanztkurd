@@ -42,19 +42,13 @@ const failures = [];
       failures.push("unexpected unauthenticated page title: " + authTitle);
     }
 
-    const noJsContext = await browser.newContext({ javaScriptEnabled: false });
-    const noJsPage = await noJsContext.newPage();
-    const fallback = await noJsPage.goto(base + "/dashboard.html", {
-      waitUntil: "domcontentloaded",
-      timeout: 30000
-    });
-    if (!fallback || fallback.status() !== 200) failures.push("legacy fallback HTTP check failed");
-    const fallbackHtml = fallback ? await fallback.text() : "";
+    const fallbackResponse = await fetch(base + "/dashboard.html", { redirect: "manual" });
+    const fallbackHtml = await fallbackResponse.text();
+    if (fallbackResponse.status !== 200) failures.push("legacy fallback HTTP status: " + fallbackResponse.status);
     const fallbackLinkCount = fallbackHtml.split('href="student-dashboard.html"').length - 1;
-    if (fallbackLinkCount !== 1) failures.push("legacy no-JavaScript fallback link count in original HTML: " + fallbackLinkCount);
+    if (fallbackLinkCount !== 1) failures.push("legacy no-JavaScript fallback link count in original HTTP HTML: " + fallbackLinkCount);
     const fallbackTarget = fallbackLinkCount === 1 ? "student-dashboard.html" : null;
     if (fallbackTarget !== "student-dashboard.html") failures.push("unexpected fallback target: " + fallbackTarget);
-    await noJsContext.close();
 
     console.log(JSON.stringify({
       navigationSequence: navigations,
