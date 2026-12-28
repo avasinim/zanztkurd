@@ -47,11 +47,11 @@ class MarkdownPreviewTests(unittest.TestCase):
 
 
     def test_table_split_preserves_escaped_and_code_span_pipes(self):
-        cells = MODULE.split_table_row(r"| `a|b` | left\\|right | plain |")
+        cells = MODULE.split_table_row(r"| `a|b` | left\|right | plain |")
         self.assertEqual(cells, ["`a|b`", "left|right", "plain"])
 
     def test_task_lists_render_as_accessible_text_markers(self):
-        rendered = MODULE.render_markdown("- [ ] ناوەڕۆک\\n- [x] پشکنراو\\n")
+        rendered = MODULE.render_markdown("- [ ] ناوەڕۆک\n- [x] پشکنراو\n")
         self.assertIn("<li>☐ ناوەڕۆک</li>", rendered)
         self.assertIn("<li>☑ پشکنراو</li>", rendered)
 
