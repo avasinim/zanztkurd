@@ -1958,3 +1958,38 @@
 - هیچ migration یان چالاکسازیی production تا پشکنینی schema/RLS و synthetic learner E2E تەواو نەبن.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٢٧. پشکنینی ڕاستەوخۆی جیاوازیی production و test ـی Supabase — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### ئەنجامی پشکنینی read-only
+پڕۆژەکان بە ناوی `zanztkurd` (production) و `zanztkurd-kurmanji-test` (test) ناسێنران. تەنیا SELECT و schema metadata خوێندرانەوە؛ هیچ DDL/DML، migration، enrollment یان progress نوێ نەکرا.
+
+| پێوانە | Production | Test |
+|---|---:|---:|
+| `public.courses` | ٦ | ٦ |
+| `public.lesson_content` | ١٣٩ | ٦٥ |
+| `public.enrollments` | ١٤ | ١ |
+| `public.lesson_progress` | ٦١ | ٥ |
+| `public.lesson_quiz_results` | هەیە | نییە |
+
+### جیاوازیی ناوەڕۆکی وانە
+- Production: کورمانجی ٢٦ + ١٢، دەنگناسی ٢٧، ڕێنووسی کوردی ٤٢ row، فۆنێتیک/فۆنۆلۆجی ٣٢ row؛ کۆی ١٣٩.
+- Test: تەنیا کورمانجی ٢٦ + ١٢ و دەنگناسی ٢٧ row؛ کۆی ٦٥. لە `lesson_content` ـدا ٤٢ row ـی ڕێنووسی کوردی و ٣٢ row ـی فۆنێتیک/فۆنۆلۆجی نییە، هەرچەندە هەردوو course row ـەکە لە `courses` هەن.
+- هیچ‌کام لە دوو بنکەکەدا course ID ـی `laki-course-1` یان `laki-course-2` نییە و هیچ Laki row ـێک لە `lesson_content` نییە.
+
+### جیاوازیی schema و RPC
+- `profiles.full_name`: لە production nullable نییە و default ـی `''` هەیە؛ لە test nullable ـە.
+- `enrollments.status`: production بە `active/completed/withdrawn` سنووردارە؛ test بە `active/completed/cancelled` سنووردارە.
+- `lesson_quiz_results`: لە production هەیە، لە test نییە. ئەمە جیاوازە لە تێبینیی پێشووی پاشکۆی #١٢٤/#١٢٥؛ ئەو تێبینییە بە ئەم پشکنینە نوێیە پێویستی بە ڕاستکردنەوە هەیە.
+- `complete_lesson`: لە production function ـی `SECURITY DEFINER` ڕاستەوخۆی PL/pgSQL ـە؛ لە test wrapper ـێکی SQL ـە کە بانگی `private.complete_lesson_impl` دەکات. هەردوو implementation ـەکە هێشتا branch ـی Laki نییە.
+- لە هەردوو بنکەدا sequence ـی `complete_lesson` بۆ دوو ناسنامەی Laki دیاری نەکراوە؛ course registration، content row و enrollment/progress flow ـی Laki نییە.
+
+### بڕیاری پاراستن و کاری داهاتوو
+- ئەم جیاوازییانە واتە test branch ـی ئێستا mirror ـێکی تەواوی production نییە؛ migration ـی Laki نابێت تەنیا بە سەرکەوتنی test پشتڕاست بکرێتەوە.
+- پێش هەر migration: migration history و schema ـی هەردوو ژینگە reconcile بکرێن؛ جیاوازیی enrollment status و quiz table بە بڕیارێکی دیاریکراو چارەسەر بکرێن.
+- پاشان test-only migration ـێکی Laki بۆ `courses`، `lesson_content`، sequence ـی completion، route recognition و RLS دروست بکرێت؛ پێش تاقیکردنەوەی synthetic learner، هیچ row ـێکی بەکارهێنەری ڕاستەقینە نابێت دروست بکرێت.
+- پێش production deploy، پێویستە migration ـی پاک، test matrix ـی RLS (anon/authenticated/owner)، sequential completion E2E، و backup/rollback plan پەسەند بکرێن.
+- هیچ گۆڕانکاریی production یان test لەم پشکنینەدا نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
