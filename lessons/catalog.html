@@ -27,6 +27,7 @@
 .region-column{display:flex;flex-direction:column;align-items:stretch;gap:8px;min-width:0}
 .region-language-list{grid-template-columns:minmax(0,1fr);gap:8px;margin:0}
 .region-language-list .language-choice{width:100%;box-sizing:border-box;min-height:112px}
+.region-course-note{margin:0;padding:12px 14px;border:1px dashed #c4cfc2;border-radius:12px;background:#f9f8f3;color:#526457;font-size:.82rem;line-height:1.8}
 .language-choice{display:flex;flex-direction:column;align-items:flex-start;justify-content:space-between;gap:12px;min-height:148px;padding:17px 15px;text-align:right;font:inherit;color:#253b30;background:#fff;border:1px solid #d8ded4;border-radius:14px;cursor:pointer;transition:transform .18s,border-color .18s,box-shadow .18s}
 .language-choice:hover{transform:translateY(-3px);border-color:#9dad9d;box-shadow:0 9px 22px rgba(27,42,35,.08)}
 .language-choice[aria-pressed="true"]{background:#223b30;color:#fff;border-color:#b99a69;box-shadow:0 8px 22px rgba(34,59,48,.17)}
@@ -111,10 +112,10 @@
 <div class="container">
 <div class="student-access-mark" aria-hidden="true">A</div>
 <div class="student-access-copy"><span class="eyebrow">ئاڤاشین · بەشی خوێندکار</span><h2 id="student-access-title">پەنێڵی خوێندکار</h2><p>پێشکەوتنی فێربون، وانە تەواوکراوەکان و زانیاری هەژمارەکەت لە یەک شوێن‌دا ببینەوە.</p></div>
-<a class="student-access-button" href="../dashboard.html">چوونە نێو پەنێڵی خوێندکار <span aria-hidden="true">←</span></a>
+<a class="student-access-button" href="../student-dashboard.html">چوونە نێو پەنێڵی خوێندکار <span aria-hidden="true">←</span></a>
 </div>
 </section>
-<section class="lesson-catalog"><div class="container"><div class="catalog-intro"><div><span class="eyebrow">ئەکادێمیای ئاڤاشین · پلانی خوێندن</span><h2>وانەکانت بە ڕێڕەوی خۆت هەڵ‌بژێرە</h2><p>پێنج کۆرسی ئەکادێمیک بۆ فێربونی زانستی زوانی کوردیک و کورمانجی؛ کۆرسەکان لە ژێر ڕێڕەوەکانیان ڕێک‌خراون.</p><div class="catalog-course-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px"><span style="display:inline-flex;padding:8px 12px;border-radius:999px;border:1px solid rgba(91,112,90,.3);background:rgba(91,112,90,.07);font-weight:750">کوردی · ٢ کۆرس · ٥٨ وانە</span><span style="display:inline-flex;padding:8px 12px;border-radius:999px;border:1px solid rgba(114,95,66,.3);background:rgba(114,95,66,.07);font-weight:750">کورمانجی · ٣ کۆرس · ٦٥ وانە</span></div></div><div class="catalog-index-mark"><strong>٥٨</strong><span>وانەی کوردی</span></div></div><section class="dn-preview-card" aria-labelledby="dn-preview-title">
+<section class="lesson-catalog"><div class="container"><div class="catalog-intro"><div><span class="eyebrow">ئەکادێمیای ئاڤاشین · پلانی خوێندن</span><h2>وانەکانت بە ڕێڕەوی خۆت هەڵ‌بژێرە</h2><p>پێنج کۆرسی سەرەکی لە ڕێڕەوەکانی کوردی ناوەندی و کورمانجی، لەگەڵ دوو کۆرسی سەربەخۆی کەڵهوڕی؛ کۆرسەکان بە زمانی خۆیان جیاکراونەتەوە.</p><div class="catalog-course-tags" style="display:flex;flex-wrap:wrap;gap:8px;margin-top:14px"><span style="display:inline-flex;padding:8px 12px;border-radius:999px;border:1px solid rgba(91,112,90,.3);background:rgba(91,112,90,.07);font-weight:750">کوردی ناوەندی · ٢ کۆرس · ٥٨ وانە</span><span style="display:inline-flex;padding:8px 12px;border-radius:999px;border:1px solid rgba(114,95,66,.3);background:rgba(114,95,66,.07);font-weight:750">کورمانجی · ٣ کۆرس · ٦٥ وانە</span></div></div><div class="catalog-index-mark"><strong>٥٨</strong><span>وانەی کوردی ناوەندی</span></div></div><section class="dn-preview-card" aria-labelledby="dn-preview-title">
 <style>
 .dn-preview-card{display:flex;align-items:center;justify-content:space-between;gap:22px;margin:0 0 24px;padding:22px 24px;border:1px solid rgba(49,83,68,.2);border-left:4px solid #b38a58;border-radius:17px;background:linear-gradient(120deg,#fffefa,#eeeee6);box-shadow:0 12px 28px rgba(27,42,35,.055)}
 .dn-preview-copy{min-width:0}.dn-preview-kicker{color:#927448;font-size:.76rem;font-weight:800;letter-spacing:.06em}.dn-preview-card h3{margin:6px 0;color:#263d31;font-size:1.2rem}.dn-preview-card p{margin:0;color:#657168;line-height:1.85}.dn-preview-meta{display:flex;flex-wrap:wrap;gap:7px;margin-top:10px}.dn-preview-meta span{padding:5px 9px;border:1px solid rgba(49,83,68,.14);border-radius:999px;color:#526457;font-size:.76rem;font-weight:700}.dn-preview-link{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;padding:11px 15px;border:1px solid #315344;border-radius:10px;background:#315344;color:#fff!important;text-decoration:none!important;font-weight:800}.dn-preview-link:hover{background:#243f32}
@@ -126,14 +127,14 @@
 <section class="language-hub" id="languageHub" aria-labelledby="languageHubTitle">
 <div class="language-hub-head"><div><span class="eyebrow">AVASIN · LANGUAGE PATHWAYS</span><h3 id="languageHubTitle">زوانەکان و ڕێڕەوەکانی وانە</h3><p>یەکێک لە زوانەکان هەڵ‌بژێرە. ڕێڕەوەکانی کورمانجی لە ژێر «بازنەی باکور» کۆکراونەتەوە؛ وانەی زوانەکانی دیکە بە زوانی خۆیان زیاد دەکرێن.</p></div></div>
 <div class="kelhuri-course-shortcuts" aria-label="کۆرسە سەربەخۆکانی کەڵهوڕ">
-<a class="kelhuri-course-shortcut" href="../kelhuri-orthography.html"><span class="course-code">COURSE 01 · ١٢ وانە</span><strong>ڕێنووسی باوی کەڵهوڕی</strong><span class="course-detail">کۆرسی ڕێنووسی کەڵهوڕی بە نوسینی عەرەبی/کوردی و بەڵگەکانی سەرچاوە.</span><span class="course-open">بینینی ١٢ وانە ←</span></a>
-<a class="kelhuri-course-shortcut" href="../courses/kelhuri-grammar/index.html"><span class="course-code">COURSE 02 · ٢٠ وانە</span><strong>ڕێزمان و مۆرفۆلۆژی کەڵهوڕی</strong><span class="course-detail">ڕوونکردنەوە بە کوردیی ناوەندی (سۆرانی) و نموونە سەرچاوەدارەکانی کەڵهوڕی.</span><span class="course-open">بینینی ٢٠ وانە ←</span></a>
+<a class="kelhuri-course-shortcut" href="../kelhuri-orthography.html"><span class="course-code">KELHURI · COURSE 01 · ١٢ وانە</span><strong>ڕێنووسی باوی کەڵهوڕی</strong><span class="course-detail">کۆرسی ڕێنووسی کەڵهوڕی بە نوسینی عەرەبی/کوردی و بەڵگەکانی سەرچاوە.</span><span class="course-open">بینینی ١٢ وانە ←</span></a>
+<a class="kelhuri-course-shortcut" href="../courses/kelhuri-grammar/index.html"><span class="course-code">KELHURI · COURSE 02 · ٢٠ وانە</span><strong>ڕێزمان و مۆرفۆلۆژی کەڵهوڕی</strong><span class="course-detail">ڕوونکردنەوە بە کوردیی ناوەندی (سۆرانی) و نموونە سەرچاوەدارەکانی کەڵهوڕی.</span><span class="course-open">بینینی ٢٠ وانە ←</span></a>
 </div>
 <div class="language-hub-grid region-card-grid" role="group" aria-label="هەڵبژاردنی بازنە">
 <div class="region-column">
 <button class="language-choice" type="button" data-region="north" aria-pressed="false"><span class="language-code">REGION 01</span><span><strong>بازنەی باکور</strong></span></button>
 <div class="language-hub-grid region-language-list" id="northChoices" role="group" aria-label="زوانی بازنەی باکور" hidden>
-<button class="language-choice" type="button" data-language="kurmanji-course-1" aria-pressed="false"><span class="language-code">COURSE 01</span><span><strong>ڕێنووسی سەرەتاییی کورمانجی</strong><small>٢٦ وانە · ئەلفبێ و ڕێنووس</small></span></button><button class="language-choice" type="button" data-language="kurmanji-course-2" aria-pressed="false"><span class="language-code">COURSE 02</span><span><strong>مۆرفۆلۆجی و ڕێزمانی کورمانجی</strong><small>١٢ وانە · وشە و ڕستە</small></span></button><button class="language-choice" type="button" data-language="kurmanji-dengnasi" aria-pressed="false"><span class="language-code">COURSE 03</span><span><strong>دەنگناسیی کورمانجی</strong><small>٢٧ وانە · Dengnasî di kurdî de</small></span></button>
+<button class="language-choice" type="button" data-language="kurmanji-course-1" aria-pressed="false"><span class="language-code">COURSE 01</span><span><strong>ڕێنووسی سەرەتاییی کورمانجی</strong><small>٢٦ وانە · ئەلفبێ و ڕێنووس</small></span></button><button class="language-choice" type="button" data-language="kurmanji-course-2" aria-pressed="false"><span class="language-code">COURSE 02</span><span><strong>مۆرفۆلۆجی و ڕێزمانی کورمانجی</strong><small>١٢ وانە · وشە و ڕستە</small></span></button><p class="region-course-note">کۆرسی چالاکی دەنگناسیی کورمانجی، بە ٢٧ وانە، لە کارتی تایبەتی سەرەوەدا پیشان دراوە.</p>
 </div></div>
 <div class="region-column">
 <button class="language-choice" type="button" data-region="central" aria-pressed="false"><span class="language-code">REGION 02</span><span><strong>بازنەی ناوەندی</strong></span></button>
@@ -144,7 +145,7 @@
 <div class="region-column">
 <button class="language-choice" type="button" data-region="south" aria-pressed="false"><span class="language-code">REGION 03</span><span><strong>بازنەی باشور</strong></span></button>
 <div class="language-hub-grid region-language-list" id="southChoices" role="group" aria-label="زوانەکانی بازنەی باشور" hidden>
-<button class="language-choice" type="button" data-language="kalhuri-orthography" aria-pressed="false"><span class="language-code">COURSE 01</span><span><strong>ڕێنووسی باوی کەڵهوڕی</strong><small>١٢ وانە · نوسینی عەرەبی/کوردی</small></span></button><button class="language-choice" type="button" data-language="kalhuri" aria-pressed="false"><span class="language-code">COURSE 02</span><span><strong>ڕێزمان و مۆرفۆلۆژی کەڵهوڕی</strong><small>٢٠ وانە · ڕوونکردنەوە بە سۆرانی</small></span></button>
+<p class="region-course-note">دوو کۆرسی سەربەخۆی کەڵهوڕی لە کارتی تایبەتی سەرەوەدا پیشان دراون.</p>
 <button class="language-choice" type="button" data-language="laki" aria-pressed="false"><span class="language-code">DIALECT 02</span><span><strong>لەکی</strong><small>ڕێڕەوی تایبەت بە زوانی لەکی</small></span></button>
 </div></div></div></section></section>
 <div class="language-coming" id="languageComing" role="status" hidden><h3 id="languageComingTitle"></h3><p id="languageComingText"></p><button type="button" class="language-back" id="languageBack">گەڕانەوە بۆ هەڵبژاردنی زوانەکان</button></div>
@@ -212,7 +213,7 @@ const data=await res.json(),course=data.course||{};progression={...progression,.
 const course2={id:"course-2",number:2,title:"کۆرسی ئەکادێمیک و زانستی فۆنێتیک و فۆنۆلۆجی زوانی کوردیک"};
 if(!courses.some(c=>c.id===course2.id))courses.push(course2);
 document.getElementById("courseTitle").textContent="کاتەلۆگی وانەکان";
-document.getElementById("courseMeta").textContent="٤ کۆرسی ئەکادێمیک · ١٢٣ وانە · ٥٨ وانەی زوانی کوردیک و ٦٥ وانەی کورمانجی";
+document.getElementById("courseMeta").textContent="٧ کۆرس · ١٥٥ وانە · ٥٨ کوردی ناوەندی · ٦٥ کورمانجی · ٣٢ کەڵهوڕی";
 courses.forEach(c=>{const o=document.createElement("option");o.value=c.id;o.textContent=c.title;courseFilter.appendChild(o)});
 lessons=(data.sections||[]).flatMap(s=>(s.lessons||[]).map(l=>({...l,sectionTitle:s.title,sectionNumber:s.number,sectionId:s.id,courseId:l.courseId||s.courseId||null,originalNumber:l.number,courseLessonNumber:l.courseLessonNumber||null})));
 
