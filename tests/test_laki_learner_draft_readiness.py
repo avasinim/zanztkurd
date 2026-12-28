@@ -36,6 +36,13 @@ class LakiLearnerDraftReadinessTests(unittest.TestCase):
                 result = audit.inspect_lesson("laki-course-1", lesson)
             self.assertEqual(result["status"], "pass", result["errors"])
 
+    def test_markdown_bold_closing_line_passes(self):
+        with tempfile.TemporaryDirectory() as directory:
+            lesson = self.make_fixture(directory, ending="**گردەکۆ و کۆکردنەوە: سابیر ژاکاو**")
+            with patch.object(audit, "ROOT", Path(directory)):
+                result = audit.inspect_lesson("laki-course-1", lesson)
+            self.assertEqual(result["status"], "pass", result["errors"])
+
     def test_missing_closing_line_fails(self):
         with tempfile.TemporaryDirectory() as directory:
             lesson = self.make_fixture(directory, ending="پایان")
