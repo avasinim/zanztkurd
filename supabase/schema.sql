@@ -223,15 +223,40 @@ begin
   on conflict(user_id,course_id,lesson_key) do update set completed_at=excluded.completed_at;
 
   select c.total_lessons into total_count from public.courses c where c.id=p_course_id;
-  if p_course_id='kelhuri-grammar-20' then
+  if p_course_id='orthography-kurdik' then
+    -- 42 source pages represent 26 logical lessons; mirror the production
+    -- migration's grouped completion accounting.
+    select count(*) into completed_count
+    from public.lesson_progress lp
+    where lp.user_id=uid and lp.course_id=p_course_id
+      and lp.lesson_key=any(array[
+        '017.html','018.html','019.html','020.html','021.html','022.html','023.html',
+        '024.html','025.html','026.html','027.html','028.html','029.html','030.html',
+        '031.html','032.html','033.html','034.html','035.html','036.html','037.html'
+      ]);
+
+    if (select count(*) from public.lesson_progress lp where lp.user_id=uid and lp.course_id=p_course_id
+      and lp.lesson_key=any(array['038.html','039.html','040.html','041.html','042.html','043.html','044.html']))=7
+      then completed_count := completed_count + 1; end if;
+    if (select count(*) from public.lesson_progress lp where lp.user_id=uid and lp.course_id=p_course_id
+      and lp.lesson_key=any(array['046.html','047.html','048.html','049.html','050.html','051.html']))=6
+      then completed_count := completed_count + 1; end if;
+    if exists(select 1 from public.lesson_progress lp where lp.user_id=uid and lp.course_id=p_course_id and lp.lesson_key='045.html')
+      then completed_count := completed_count + 1; end if;
+    if (select count(*) from public.lesson_progress lp where lp.user_id=uid and lp.course_id=p_course_id
+      and lp.lesson_key=any(array['052.html','053.html','054.html','055.html','056.html','057.html']))=6
+      then completed_count := completed_count + 1; end if;
+    if exists(select 1 from public.lesson_progress lp where lp.user_id=uid and lp.course_id=p_course_id and lp.lesson_key='058.html')
+      then completed_count := completed_count + 1; end if;
+  elsif p_course_id='kelhuri-grammar-20' then
     select count(*) into completed_count from public.lesson_progress lp
       where lp.user_id=uid and lp.course_id=p_course_id and lp.lesson_key=any(lesson_order);
   else
     select count(*) into completed_count from public.lesson_progress lp
-      where lp.user_id=uid and lp.course_id=p_course_id;
+      where lp.user_id=uid and lp.course_id=p_course_id and lp.lesson_key=any(lesson_order);
   end if;
 
-  if completed_count >= array_length(lesson_order,1) then
+  if completed_count >= total_count then
     new_status := 'completed';
     update public.enrollments
       set status='completed', completed_at=coalesce(completed_at,now())
