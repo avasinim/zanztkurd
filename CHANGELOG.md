@@ -539,3 +539,10 @@ Commit:
 - لە کۆمیتی `c839a4014c22690bb12cafaff4808a11e7e33c9e`، workflow ـەکانی release، research، navigation، Laki test preview و noindex success بوون؛ live dashboard smoke لە کاتی تۆماردا in_progress بوو.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-768-2026-12-28-20-LESSON-STATIC-AUDIT.md`.
 
+## 2026-12-28 — وردکردنەوەی سنووری بەڵگە لە وانەی ٩ی کەڵهوڕ
+- PR #588 یەکخرایەوە؛ دەقی وانەی ٩ جیاوازیی نێوان ناونیشانی هاوبەشی «توانستن ـ ویستن» و فۆرمی پشتڕاستکراوی توانستن ڕوون دەکاتەوە؛ گەردانی خەمڵێنراوی ویستن زیاد نەکرا.
+- دووبارەیی ڕستەیەک لە بەشی پێکهاتەی یاریدەدەری دووەم لابرا.
+- هەموو CI ـی PR #588 success بوو.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-769-2026-12-28-LESSON-09-SOURCE-SCOPE.md`.
+- هیچ production DB، migration، داتای قوتابی، secret یان setting دەست‌کاری نەکرا.
+
