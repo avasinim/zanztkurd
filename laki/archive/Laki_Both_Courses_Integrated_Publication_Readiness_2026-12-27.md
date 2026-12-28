@@ -1465,3 +1465,20 @@
 **بڕیاری دۆخ:** «بڵاوکردنەوەی ڕەشنووسەکان لە پەڕەی Laki» بەردەستە؛ «چالاکسازیی تەواوی کۆرسی خوێندکار لە سیستەمی فێربون» هێشتا جیاوازە و ئەنجام نەدراوە. پێشنیار ناکرێت تەنیا بۆ ئەوەی ٤٠ ڕەشنووس هەن، چالاکسازیی production بکرێت؛ پێویستە یەکەم schema، `courseId`، ڕێڕەوی progression، ناوی فەرمی وانەکان و هاوتاییی دەق/assessment بە PRێکی تایبەتی و تاقیکردنەوەی پارێزراو دیاری بکرێن. هیچ داتای بەرهەمهێنان لەم پشکنینەدا نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ١٠٧. پشکنینی تەکنیکیی پێویستییەکانی چالاکسازیی enrollment و progression — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+پشکنینی schema و کۆدی سیستەمی فێربوون بۆ دیاریکردنی کارە پێویستەکان، بەبێ هیچ گۆڕانکارییەک لە production:
+
+1. `script.js` تەنیا pattern ـە ناسراوەکانی `kurmanji-course-*`، `kurmanji-dengnasi-*` و کۆرسە فۆنێتیک/ڕێنووسی ئێستاکان دەناسێتەوە. `courseIdForTarget()` بۆ فایلەکانی Laki هیچ mappingێکی نییە؛ بە شێوەی default دەیانخاتە ژێر `orthography-kurdik`.
+2. `isProtectedLessonTarget()` فایلەکانی `laki/reader.html` یان Markdown draftەکانی Laki وەک وانەی پارێزراوی سیستەمی گشتی ناناسێتەوە؛ خوێنەری ئێستا خوێنەرێکی جیاوازە.
+3. `lessons/index.json` registryی کاتەلۆگی گشتییە و هیچ Laki course/lesson تۆمار ناکات. `lessons/catalog.html` هەڵبژاردنی Laki بۆ `laki.html` دەگوازێتەوە، نەک بۆ course groupی enrollment.
+4. `complete_lesson()` لە migrationی بەردەستدا orderی وانەکان بۆ کورمانجی، کەڵهوڕی، فۆنێتیک و ڕێنووسی ناوەندی بە ناوی course ID و lesson-keyی دیاریکراو ڕێکدەخات؛ هیچ Laki ID یان lesson orderێکی نییە. بەهۆی ئەمەوە زیادکردنی course row بە تەنیا progression چالاک ناکات.
+5. ٤٠ دەقی Course2 و ٩ دەقی Course1 لە Markdown ـدان، و assessment JSONەکانیش بە `lessonFile` پەیوەستن؛ migrationی ئێستا `lesson_content.content_html` و lesson keyی HTML وەک `...lesson-01.html` چاوەڕێ دەکات. پێویستی بە adapter/renderer یان وەرگێڕانی پارێزراوی Markdown بۆ HTMLی پاککراو هەیە؛ نابێت دەقی Markdown بە خۆکار لە SQLدا دانرێت.
+6. ژمارەی ٩ و ٤٠ ناسنامەی ڕەشنووسەکانن؛ پێش migration پێویستە mappingی فەرمیی Course1/2، total_lessons، هەڵبژاردنی ٢٤ theme، و پەیوەندیی assessment ـەکان دیاری بکرێن. نابێت ٢٥ بابەتی ئامادەکاریی Course1 یان ٢٤ themeی Course2 بە ژمارەی فەرمیی وانە وەربگیرێن.
+
+**ڕێگای پێشنیارکراوی پارێزراو:** یەکەم schema و manifestی Laki لە لقێکی جیاواز دروست بکرێت؛ پاشان converterی Markdown/assessment بۆ runtime بە testی sanitization، RTL، link validation و mappingی یەک‌بەیەک زیاد بکرێت؛ دواتر migrationی `courses`، `lesson_content`، enrollment/progression RPC و catalog/route لە PRێکی تایبەتی بخرێتەڕوو؛ CI و preview لە داتای تاقیکردنەوەدا تاقی بکرێنەوە. تەنیا دوای پەسەندی mapping و تاقیکردنەوەی end-to-end بڕیار لەسەر production deployment بدرێت.
+
+**سنووری ئەم پشکنینە:** هیچ `lessons/index.json`، `script.js`، SQL migration، Supabase schema، production data، enrollment یان learner progress نەگۆڕدرا. ئەم بەشە پشکنینی architecture ـە و خۆی چالاکسازی نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
