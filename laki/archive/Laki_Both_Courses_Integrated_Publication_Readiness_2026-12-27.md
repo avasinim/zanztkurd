@@ -2665,3 +2665,33 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 تا کاتی پڕکردنەوەی بۆشاییەکانی سیلابسی Course 1 بە سەرچاوەی پشتڕاستکراو، ناونیشانی کۆرس و ئاگاداریی سنوری ٩ وانەکە دەبێت ڕوون بمێنێتەوە. دەنگی قسەکەر و پەسەندی هەرسین مەرجی بڵاوکردنەوەی ڕەشنووسی سۆرانی نین؛ بەڵام ئەمە مۆڵەتی زیادکردنی داتای ناپشتڕاستکراوی Laki نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٥٠. پشکنینی تەواوی پێشبینیی ٤٩ وانە و بڵاوکردنەوەی main — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### ئەنجامی CI دوای merge ـی PR #511
+PR #511 بە شێوەی squash merge کرا بۆ main:
+- Merge commit: 159f3e612725bfb806f5d256b914b46498c0852a.
+- PR: https://github.com/avasinim/zanztkurd/pull/511
+- CI ـی سەر commit ـی mergeکراو: پشکنینی manifest، pathway، runtime preview، navigation، noindex و GitHub Pages build/deployment هەموویان بە success کۆتاییان هات.
+- GitHub Pages deployment run: https://github.com/avasinim/zanztkurd/actions/runs/52287776454
+
+### پشکنینی ناوەڕۆکی artifact ـی تاقیکردنەوە
+Artifact ـی laki-test-only-preview-52287778411 بە شێوەی ZIP وەرگیرا و ناوەڕۆکەکەی لەژێر پشکنین دانرا:
+- preview-summary.json: ٤٩ وانە و ٤٩ assessment؛ Course 1 = ٩ و Course 2 = ٤٠. دۆخەکە بە ڕوونی test_only_preview_not_database_import ـە.
+- preview-fidelity-audit.json: ٤٩/٤٩ وانە سەرکەوتوو، ٠ شکست. ئەمە بەراوردی پێکهاتەی Markdown و HTML ـە، نەک پشکنینی ڕاستیی زانستی یان دروستیی زمانەوانی.
+- learner-draft-readiness.json: ٤٩/٤٩ وانە سەرکەوتوو، ٠ شکست؛ پشکنینی پێکهاتەی دەق، سەرچاوە، کۆتایی و پەیوەندی assessment ـە.
+- protected-shells/shell-preview-summary.json: ٤٩ پەڕەی پارێزراوی پێشبینی دروست کراون؛ runtimeRegistration=false و databaseWrites=false.
+- ژمارەی تاقیکردنەوەکان و artifact ـەکە بە تەنیا سەلمێنەری پەسەندی فەرمیی سیلابسی یان activation ـی فێرخواز نین.
+
+### سنوری ئەنجام و هەنگاوی داهاتوو
+١. پێکهاتە و بەستەری ٤٩ وانە/assessment لە CI ـدا پشکنراون؛ پێویستە پشکنینی ناوەڕۆکی زانستی و بەڵگەی سەرچاوەکان بە جیاوازی بەردەوام بێت.
+٢. ئەم artifact ـە تەنیا بۆ پێداچوونەوەی تاقیکردنەوەییە و نابێت وەک import ـی lesson_content یان deployment ـی protected lesson بەکاربهێنرێت.
+٣. runtimeCourseId و runtimeLessonKey و تۆمارەکانی Laki لە Supabase هێشتا پێویستیان بە mapping و تاقیکردنەوەی staging/test ـی پارێزراو هەیە.
+٤. کێشەی migration-history drift ـی production هێشتا چارەسەر نەکراوە؛ هیچ migration repair، db push، reset، apply یان نووسینی production ئەنجام نەدراوە.
+٥. GitHub Pages build/deployment سەرکەوتووە، بەڵام سەرکەوتنی deployment بە مانای چالاکبوونی کۆرسەکان لە سیستەمی enrollment و progression نییە.
+
+### پاراستنی پڕۆژە
+هیچ داتای فێرخواز، enrollment، progress، quiz result یان policy ـی production نەگۆڕدرا. دەنگی قسەکەر و پەسەندی هەرسین هێشتا مەرجی بڵاوکردنەوەی ڕەشنووسی سۆرانی نین.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
