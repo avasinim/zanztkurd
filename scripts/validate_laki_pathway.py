@@ -115,8 +115,10 @@ def main() -> int:
         if required_reader_feature not in reader:
             fail(errors, f"The Laki public reader is missing required feature: {required_reader_feature}")
 
-    if "function renderAssessment(data)" not in reader or "loadAssessment()" not in reader:
-        fail(errors, "The Laki reader is missing its optional structured assessment renderer")
+    if "function showAssessmentNotice()" not in reader or "تاقیکردنەوەی نمرەدار" not in reader:
+        fail(errors, "The Laki reader must disclose that scored assessment is temporarily disabled pending trusted server-side scoring")
+    if "loadAssessment()" in reader or "correctOption" in reader or "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/assessments/" in reader:
+        fail(errors, "The public Laki reader must not fetch answer keys or grade assessments in the browser")
     assessment_dir = ROOT / "laki" / "assessments"
     expected_assessments = {
         "Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.json": "Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.md",
