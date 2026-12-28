@@ -180,9 +180,16 @@ jobs:
                 if python3 - "$file" <<'PY'
           import sys
           html = open(sys.argv[1], encoding="utf-8").read()
-          start = html.find("<main>")
-          end = html.find("</main>", start)
-          content = html[start:end] if start >= 0 and end >= 0 else html
+          import re
+          match = re.search(r"<main\b[^>]*>", html, flags=re.IGNORECASE)
+          if not match:
+              print("Course overview is missing its main landmark.")
+              sys.exit(1)
+          end = html.find("</main>", match.end())
+          if end < 0:
+              print("Course overview main landmark is not closed.")
+              sys.exit(1)
+          content = html[match.end():end]
           forbidden = ("سەرچاوە", "کتێب", "لاپەڕە")
           found = [term for term in forbidden if term in content]
           if found:
