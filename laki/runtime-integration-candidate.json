@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "status": "proposal_only_not_active",
+  "purpose": "Deterministic candidate mapping from the public Laki draft inventory to protected lesson platform identifiers. This file does not register courses, publish lesson_content rows, authorize enrollment, or alter Supabase.",
+  "runtimeContract": {
+    "contentTable": "public.lesson_content",
+    "contentKeyColumn": "lesson_key",
+    "courseForeignKeyColumn": "course_id",
+    "htmlColumn": "content_html",
+    "sourceFormat": "Markdown",
+    "assessmentSourceFormat": "JSON",
+    "assessmentRuntime": "not_integrated_client_side_reader_only"
+  },
+  "courses": [
+    {
+      "courseKey": "laki-course-1",
+      "candidateCourseId": "laki-course-1",
+      "lessonCount": 9,
+      "lessonKeyPattern": "laki-course-1-lesson-{NN}.html",
+      "sourceDirectory": "laki/learner-drafts",
+      "assessmentDirectory": "laki/assessments",
+      "publicationGate": "course1_syllabus_incomplete_disclosure_required"
+    },
+    {
+      "courseKey": "laki-course-2",
+      "candidateCourseId": "laki-course-2",
+      "lessonCount": 40,
+      "lessonKeyPattern": "laki-course-2-lesson-{NN}.html",
+      "sourceDirectory": "laki/learner-drafts",
+      "assessmentDirectory": "laki/assessments",
+      "publicationGate": "sorani_draft_and_source_provenance_review"
+    }
+  ],
+  "invariants": [
+    "Candidate IDs and keys are not active until a reviewed Supabase migration and runtime registry change are merged and deployed.",
+    "All 49 source Markdown files remain canonical; generated HTML must retain source-file provenance and be reproducible.",
+    "Assessment JSON must be validated independently and must not be treated as persisted completion evidence.",
+    "No learner enrollment, profile, quiz-result, or progress rows may be created or modified by this candidate mapping.",
+    "Course 1 must not be represented as a complete basic-orthography syllabus; its nine numbered drafts primarily cover Harsin phonology."
+  ]
+}
