@@ -50,13 +50,14 @@ const failures = [];
     const fallbackLink = noJsPage.locator('a[href="student-dashboard.html"]');
     if (await fallbackLink.count() !== 1) failures.push("legacy no-JavaScript fallback link missing");
     const fallbackTarget = await fallbackLink.getAttribute("href");
+    const fallbackLinkCount = await fallbackLink.count();
     if (fallbackTarget !== "student-dashboard.html") failures.push("unexpected fallback target: " + fallbackTarget);
     await noJsContext.close();
 
     console.log(JSON.stringify({
       legacyFinalUrl: finalUrl.href,
       canonicalTitle: title,
-      noJsFallbackLinkCount: await fallbackLink.count(),
+      noJsFallbackLinkCount: fallbackLinkCount,
       failures
     }, null, 2));
     if (failures.length) process.exitCode = 1;
