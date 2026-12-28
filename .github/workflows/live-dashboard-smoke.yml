@@ -59,7 +59,12 @@ jobs:
                   then :; else path_ok=0; ok=0; fi
                 fi
                 if [[ "$path" == kelhuri-orthography-lesson-*.html ]]; then
-                  grep -Fq 'گردەکۆ و داڕژتن: سابیر ژاکاو' "$file" || { path_ok=0; ok=0; }
+                  if [[ "$path" == kelhuri-orthography-lesson-12.html ]]; then
+                    grep -Fq 'گردەکۆ و داڕژتن: سابیر ژاکاو' "$file" || { path_ok=0; ok=0; }
+                  elif grep -Fq 'گردەکۆ و داڕژتن: سابیر ژاکاو' "$file"; then
+                    echo "Compiler/source credit must appear only in orthography lesson 12: $path"
+                    path_ok=0; ok=0
+                  fi
                   if python3 - "$file" "$path" <<'PY'
           import sys
           html = open(sys.argv[1], encoding="utf-8").read()
