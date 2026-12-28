@@ -37,12 +37,20 @@ def audit(root: Path, preview_path: Path) -> dict:
                 1 for question in questions
                 if isinstance(question, dict) and isinstance(question.get("correctOption"), str)
             )
+            explanation_count = sum(
+                1 for question in questions
+                if isinstance(question, dict) and isinstance(question.get("explanation"), str)
+                and question["explanation"].strip()
+            )
             if key_count != len(questions):
                 raise ValueError(f"{path}: every question must have one answer key for this audit.")
+            if explanation_count != len(questions):
+                raise ValueError(f"{path}: every question must have one explanation for this audit.")
             assessments.append({
                 "path": lesson["assessmentFile"],
                 "questionCount": len(questions),
                 "answerKeyCount": key_count,
+                "gradingExplanationCount": explanation_count,
             })
 
     preview_lessons = preview.get("lessons", [])
@@ -54,11 +62,12 @@ def audit(root: Path, preview_path: Path) -> dict:
         fragment = lesson.get("content_html", "")
         if not isinstance(fragment, str):
             raise ValueError("Preview content_html must be a string.")
-        if "correctOption" in fragment or '"questions"' in fragment:
+        if "correctOption" in fragment or '"questions"' in fragment or '"explanation"' in fragment:
             html_leaks.append(lesson.get("candidateLessonKey", "unknown"))
 
     key_total = sum(item["answerKeyCount"] for item in assessments)
     question_total = sum(item["questionCount"] for item in assessments)
+    explanation_total = sum(item["gradingExplanationCount"] for item in assessments)
     report = {
         "schemaVersion": 1,
         "status": "security_review_only_not_scored_quiz_ready",
@@ -66,12 +75,14 @@ def audit(root: Path, preview_path: Path) -> dict:
         "assessmentQuestionCount": question_total,
         "answerKeyFieldsInPublicSource": key_total,
         "publicSourceContainsAnswerKeys": key_total > 0,
+        "gradingExplanationFieldsInPublicSource": explanation_total,
+        "publicSourceContainsGradingMaterial": key_total > 0 or explanation_total > 0,
         "learnerHtmlAnswerKeyStructureLeaks": html_leaks,
         "learnerHtmlAnswerKeyStructureLeakCount": len(html_leaks),
         "scoredQuizSafeToDeploy": False,
         "assessmentRuntime": "not_integrated",
         "requiredBeforeScoredQuiz": [
-            "Move correctOption and any grading-only explanations out of the public repository.",
+            "Move correctOption and grading explanations out of the public repository and purge them from reachable Git history before any scored quiz release.",
             "Store answer keys in a server-only schema or equivalent private service.",
             "Implement server-side answer validation and scoring with authenticated enrollment checks.",
             "Return only learner-safe question prompts/options to the browser.",
@@ -101,7 +112,8 @@ def main() -> int:
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({k: report[k] for k in (
         "status", "publicRepositoryAssessmentFiles", "assessmentQuestionCount",
-        "answerKeyFieldsInPublicSource", "learnerHtmlAnswerKeyStructureLeakCount",
+        "answerKeyFieldsInPublicSource", "gradingExplanationFieldsInPublicSource",
+        "learnerHtmlAnswerKeyStructureLeakCount",
         "scoredQuizSafeToDeploy"
     )}, ensure_ascii=False, indent=2))
     return 0
