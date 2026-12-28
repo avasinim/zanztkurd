@@ -1,6 +1,17 @@
 name: Check Kelhuri student release
 
 on:
+  pull_request:
+    branches: ["main"]
+    paths:
+      - "kelhuri-grammar.html"
+      - "learning.html"
+      - "dashboard.html"
+      - "courses/kelhuri-grammar/**"
+      - "supabase/migrations/20261226124934_enable_kelhuri_grammar_progress.sql"
+      - "scripts/validate_kelhuri_student_release.py"
+      - "scripts/test_kelhuri_student_html.py"
+      - ".github/workflows/check-kelhuri-student-release.yml"
   workflow_dispatch:
     inputs:
       validation_mode:
@@ -14,6 +25,7 @@ on:
       - "learning.html"
       - "dashboard.html"
       - "courses/kelhuri-grammar/**"
+      - "supabase/migrations/20261226124934_enable_kelhuri_grammar_progress.sql"
       - "scripts/validate_kelhuri_student_release.py"
       - "scripts/test_kelhuri_student_html.py"
       - ".github/workflows/check-kelhuri-student-release.yml"
