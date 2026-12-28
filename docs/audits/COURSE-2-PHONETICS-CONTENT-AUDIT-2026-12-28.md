@@ -85,3 +85,15 @@ The next focused review confirms the three-part topic sequence but also shows wh
 - **Variety and scope:** the book's examples and explanations are framed as Kurdish-system observations with regional and lexical contexts. They are not sufficient to label every form as Kalhori or to claim a productive rule in Kalhori without independent evidence.
 
 **Lesson 27 disposition:** direct source support is strong for dissimilation, deletion/elision and metathesis as topics. The unresolved risk is example-level analysis: lexical/morphological alternations, regional forms, orthographic variation and syllable-shape-changing transpositions must be distinguished explicitly. This read returned extracted OCR text only; page images were unavailable, so OCR-sensitive spellings should be checked visually before quotation in learner-facing material. No lesson body or production database content was changed.
+
+
+## Lesson 28 detailed source review (printed pp. 221–223)
+
+A focused read of the source confirms that the author's heading is **Replacement** (جێگرتنەوەی دەنگ; p. 221), but the definition is narrower and more carefully qualified than a general sound-change rule:
+
+- The author describes a phoneme in a syllable or morpheme being replaced by another phoneme, without changing the lexical meaning/semantic structure in the cases under discussion. The text says this pattern is more active in morphology and lexicology, is relatively broad, and varies with linguistic, environmental and regional development. It compares the phenomenon with assimilation but does not say they are identical.
+- The source groups correspondences by segment pairs/sequences, including /b/→/w/ (باران/واران, بەهار/وەهار, خراب/خراو, سەبز/سەوز), /t/→/d/ (سەت/سەد and other listed forms), /w/↔/v/ forms (چاو/چاڤ/چاو; ئاو/ئاڤ/ئاڤ-like variants), /ʃ/↔/ʒ/ forms, /s/↔/z/ forms, /d/↔/y/ examples, and additional liquid/uvular/velar and nasal/glide correspondences on p. 223.
+- These are presented as source-level correspondences and lexical/regional variants, not as evidence that each pair is a productive sound rule in every dialect. Some rows show chains or multiple forms rather than a simple two-form alternation; the lesson must preserve the direction/sequence actually printed and must not silently normalize OCR-sensitive spellings.
+- The source explicitly frames the examples in a broad Kurdish linguistic and regional setting. They cannot be relabelled Kalhori solely because they appear in this book.
+
+**Lesson 28 disposition:** the source directly supports the topic and the author's replacement analysis, including the absence of lexical-meaning change in the described cases and its morphology/lexicon/regional scope. The lesson should explain that scope, distinguish replacement from assimilation, and label examples as source-specific correspondences rather than universal or Kalhori-specific rules. Rendered page images were unavailable; the extracted text contains OCR spacing/character errors, especially on p. 223, so those forms require visual verification before learner-facing quotation. No learner-facing lesson or production database content was changed.
