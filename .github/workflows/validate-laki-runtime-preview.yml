@@ -1,0 +1,30 @@
+name: Validate Laki test-only runtime preview
+
+on:
+  push:
+    branches: ["main"]
+  pull_request:
+    branches: ["main"]
+
+jobs:
+  preview-adapter:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Unit-test Markdown renderer and safety boundary
+        run: python -m unittest tests/test_laki_runtime_preview.py -v
+      - name: Build isolated 49-lesson preview outside repository
+        run: python scripts/build_laki_runtime_preview.py --output-dir "${RUNNER_TEMP}/laki-runtime-preview"
+      - name: Verify preview artifact is proposal-only and complete
+        run: |
+          python - "${RUNNER_TEMP}/laki-runtime-preview/preview-summary.json" <<'PY'
+          import json, sys
+          from pathlib import Path
+          summary = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          assert summary["status"] == "test_only_preview_not_database_import"
+          assert summary["courseCounts"] == {"laki-course-1": 9, "laki-course-2": 40}
+          assert summary["lessonCount"] == 49
+          assert summary["assessmentCount"] == 49
+          print("PASS: 49 sanitized previews and 49 assessment metadata checks; no runtime activation.")
+          PY
