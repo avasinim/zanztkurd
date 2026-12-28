@@ -2695,3 +2695,28 @@ Artifact ـی laki-test-only-preview-52287778411 بە شێوەی ZIP وەرگی�
 هیچ داتای فێرخواز، enrollment، progress، quiz result یان policy ـی production نەگۆڕدرا. دەنگی قسەکەر و پەسەندی هەرسین هێشتا مەرجی بڵاوکردنەوەی ڕەشنووسی سۆرانی نین.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٥١. بەراوردی پێشبینیی Laki لەگەڵ schema ـی test runtime — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### بەڵگەی خوێندنەوەی تەنیا لە test project
+پشکنینی read-only ـی پڕۆژەی Supabase ـی test بە project ref ـی juwsjljbdwyncicybwoq ئەم schema ـیەی پشتڕاست کردەوە:
+- public.courses: فیلدەکانی id، title، description و total_lessons؛ هیچ یەک لە ٦ course ـی ئێستا Laki نییە.
+- public.lesson_content: فیلدەکانی lesson_key، course_id، title، content_html و updated_at؛ primary key بریتییە لە lesson_key و course_id foreign key ـە بۆ courses.id.
+- public.lesson_progress و public.enrollments بە course_id پەیوەستن؛ بۆیە زیادکردنی course و lesson key بە تەنیا بەس نییە، sequence و RPC ـی completion ـیش دەبێت بە یەکەوە هاوتا بکرێن.
+- لە test project ـەکەدا خشتەی lesson_quiz_results نییە؛ assessment ـە JSON ـە جیاوازەکانی Laki لە candidate preview ـدا تێکەڵ بە content_html نەکراون.
+
+### بەراورد لەگەڵ artifact ـی ٤٩ وانە
+candidate_lesson_content.preview.json بۆ هەر وانە ئەمانەی هەیە: candidateCourseId، candidateLessonKey، content_html و provenance. provenance هاشی سەرچاوە و assessment، ژمارەی پرسیار و زانیاریی renderer هەڵدەگرێت. ئەم پێکهاتەیە بە مەبەستی پاراستن candidate ـە، نەک row ـی ئامادەی insert بۆ database.
+
+### بۆشاییە پێویستەکان پێش runtime registration
+١. بڕیاری فەرمی لەسەر course ID ـەکان و lesson_key ـەکان و mapping ـی manifest.
+٢. پڕکردنەوەی title ـی هەر row و پشکنینی یەکسانی course_id/lesson_key لەگەڵ sequence ـی server-side.
+٣. دیاریکردنی شوێنی پاراستنی assessment، شێوازی server-side scoring، و ڕێگریکردن لە دەرخستنی answer key لە client.
+٤. زیادکردنی Laki بە sequence ـی RPC ـی complete_lesson و پشکنینی enrollment، prerequisite، RLS و authorization لە ژینگەی test ـی هاوتای production.
+٥. پێش هەر migration ـێک، جیاوازیی security ـی test و production و migration-history drift ـی production دەبێت چارەسەر/ڕوون بکرێتەوە.
+
+### سنوری پاراستن
+ئەم پشکنینە تەنیا schema و داتای گشتیی test ـی خوێندووەتەوە. هیچ table، row، function، policy، enrollment یان progress نەگۆڕدرا. هیچ داتای production نەخوێندرایەوە بۆ ئەم بەراوردە و هیچ نووسینێک لە production ئەنجام نەدرا. بڕیاری چالاککردن یان import هێشتا نەدراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
