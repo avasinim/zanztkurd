@@ -69,7 +69,7 @@ if not kelhuri_branch or not re.search(r"generate_series\s*\(\s*1\s*,\s*20\s*\)"
     errors.append("complete_lesson baseline must include the ordered 20-lesson Kelhuri sequence.")
 
 orthography_course_row = re.search(
-    r"\\('orthography-kurdik'[^\\n]*?,\\s*(\\d+)\\)",
+    r"\('orthography-kurdik'[^\n]*?,\s*(\d+)\)",
     SCHEMA,
     re.IGNORECASE,
 )
@@ -77,7 +77,7 @@ if not orthography_course_row or int(orthography_course_row.group(1)) != 26:
     errors.append("orthography-kurdik total_lessons must be 26 in the bootstrap seed.")
 
 orthography_branch = re.search(
-    r"elsif\\s+p_course_id\\s*=\\s*'orthography-kurdik'\\s+then([\\s\\S]*?)else",
+    r"elsif\s+p_course_id\s*=\s*'orthography-kurdik'\s+then([\s\S]*?)else",
     complete_fn.group(1) if complete_fn else "",
     re.IGNORECASE,
 )
@@ -92,7 +92,7 @@ else:
     for group in expected_groups:
         if group not in orthography_branch.group(1):
             errors.append(f"Orthography logical lesson grouping is missing: {group}")
-    if not re.search(r"completed_count\\s*>=\\s*total_count", complete_fn.group(1) if complete_fn else "", re.IGNORECASE):
+    if not re.search(r"completed_count\s*>=\s*total_count", complete_fn.group(1) if complete_fn else "", re.IGNORECASE):
         errors.append("complete_lesson must compare logical completed_count with courses.total_lessons.")
 
 if errors:
