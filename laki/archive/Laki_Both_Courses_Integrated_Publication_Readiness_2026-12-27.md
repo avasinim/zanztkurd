@@ -2231,3 +2231,48 @@ helper ـی گشتیی prefix بۆ درێژیی ٩ و ٤٠ وانە بە درو�
 هەنگاوی پاش ئەمە پشکنینی editorial و زمانەوانیی نموونەکان، glossary، ڕێنووس و بەڵگەی سەرچاوەی هەر وانەیە؛ چونکە پشکنینی فۆرمات و readiness بەڵگەی دروستی زانستی نییە. چالاکسازیی فەرمی هێشتا پێویستی بە registry، route mapping، RPC/RLS و synthetic learner E2E لە test environment هەیە. جیاوازیی schema/RLS ـی test و production پێش هەر migration ـێک دەبێت چارەسەر بکرێت.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٣٤. پشکنینی نوێی جیاوازیی بنکەدراوەی production و test — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### سنووری پشکنین
+پشکنینەکە تەنیا خوێندنەوەی schema، ژمارەی row، migration history، function definition و RLS policy ـی دوو پڕۆژەی Supabase بوو:
+- Production: `zanztkurd` (`hjpmorabqdhuchpnowiw`).
+- Test: `zanztkurd-kurmanji-test` (`juwsjljbdwyncicybwoq`).
+
+هیچ SQL ـی نووسین، migration، insert، update، delete یان deployment ئەنجام نەدرا.
+
+### ئەنجامی نوێی row/schema
+| پێوانە | Production | Test |
+|---|---:|---:|
+| `courses` | ٦ | ٦ |
+| `lesson_content` | ١٣٩ | ٦٥ |
+| `enrollments` | ١٤ | ١ |
+| `lesson_progress` | ٦١ | ٥ |
+| `lesson_quiz_results` | هەیە | نییە |
+| `profiles.full_name` | NOT NULL | NULLABLE |
+
+دابەشبوونی `lesson_content`:
+- Production: Kurmanji Course 1 = 26، Course 2 = 12، Dengnasî = 27، `orthography-kurdik` = 42، `phonetics-phonology-kurdik` = 32.
+- Test: Kurmanji Course 1 = 26، Course 2 = 12، Dengnasî = 27؛ دوو کۆرسی `orthography-kurdik` و `phonetics-phonology-kurdik` لە test ـدا نیین.
+- هیچ `laki-course-1` یان `laki-course-2` لە هیچ‌کامدا تۆمار نەکراون و هیچ Laki `lesson_content` row ـێک نییە.
+
+### جیاوازیی migration و contract ـی پاراستن
+- Migration history: production = 65 migration، test = 38؛ 64 version ـی production لە test history ـدا نییە و 37 version ـی test تەنیا لە test ـدان. ئەمە نیشانەی دوو مێژووی migration ـی جیاوازە، نەک test mirror ـێکی هاوتای production.
+- `enrollments.status`: production پێکهاتەی `active/completed/withdrawn` هەیە؛ test `active/completed/cancelled` بەکاردەهێنێت.
+- `can_read_lesson_content(text,text)`: production = PL/pgSQL و SECURITY DEFINER؛ test = PL/pgSQL و SECURITY INVOKER.
+- `complete_lesson(text,text)`: production = PL/pgSQL و SECURITY DEFINER؛ test = SQL و SECURITY INVOKER، کە بانگی `private.complete_lesson_impl` دەکات.
+- `enroll_in_course` و `student_has_enrollment` لە هەردوو پڕۆژەدا SECURITY DEFINER ـن، بەڵام body ـەکان بە تەواوی یەکسان نین.
+- RLS ـی `lesson_content` هەردوو پڕۆژەکە بۆ خوێندنەوەی فێرخواز بە enrollment و `can_read_lesson_content` دەبەستن؛ بەڵام جیاوازیی security mode ـی function ـەکە کاریگەریی ڕاستەوخۆی لەسەر authorization contract هەیە.
+- `lesson_quiz_results` و policy ـەکانی لە production هەن؛ لە test نیین.
+
+### بڕیاری فنی
+ئەم test project ـە بەڵگەی E2E ـی باوەڕپێکراو بۆ چالاکسازیی Laki نادات تا schema، migration، function mode، enrollment status، quiz-result table و RLS ـی لەگەڵ contract ـی production هاوتا نەکرێن. نابێت بە زیادکردنی دوو course row و ٤٩ content row ئەم جیاوازییانە پشتگوێ بخرێن.
+
+### هەنگاوی داهاتوو
+1. پێداچوونەوەی migration history و دیاریکردنی baseline ـی پارێزراوی test، بەبێ replay ـی خۆکارانەی migration ـە کۆنەکان.
+2. دیاریکردنی migration ـی هاوتاکردنی schema و security contract، بە پشکنینی SQL و RLS policy.
+3. تاقیکردنەوەی course registry، Laki lesson sequence، content SELECT، enrollment و completion بە synthetic learner لە ژینگەی test ـی هاوتاکراو.
+4. تەنیا دوای E2E و security review، پلانی production migration پێشکەش بکرێت؛ هیچ production write لەم قۆناغەدا ڕێگەپێدراو نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
