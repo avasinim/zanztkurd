@@ -74,9 +74,9 @@ def split_table_row(line: str) -> list[str]:
             current.extend((char, following))
             index += 2
             continue
-        if char == "\`":
+        if char == "`":
             run_end = index
-            while run_end < len(value) and value[run_end] == "\`":
+            while run_end < len(value) and value[run_end] == "`":
                 run_end += 1
             run_length = run_end - index
             if code_ticks == 0:
