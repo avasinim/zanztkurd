@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Fail-closed consistency audit for the proposed Laki protected runtime contract.
 
-This checks repository artifacts only. It does not connect to Supabase, register
-courses, import lesson content, or authorize learner activation.
+Repository-only checks. No Supabase connection, course registration, content import,
+or learner activation is performed.
 """
 from __future__ import annotations
 
@@ -18,7 +18,7 @@ def read_json(path: Path, errors: list[str]):
     try:
         return json.loads(path.read_text(encoding="utf-8"))
     except (OSError, UnicodeError, json.JSONDecodeError) as exc:
-        errors.append(f"{path.relative_to(ROOT)}: cannot read JSON: {exc}")
+        errors.append(f"{path}: cannot read JSON: {exc}")
         return None
 
 
@@ -57,7 +57,8 @@ def audit(root: Path = ROOT) -> list[str]:
         proposed = candidate_by_key.get(course_key)
         if not course or not proposed:
             continue
-        if course.get("numberedLessonCount") != count or len(course.get("lessons", [])) != count:
+        lessons = course.get("lessons", [])
+        if course.get("numberedLessonCount") != count or len(lessons) != count:
             errors.append(f"{course_key}: manifest count must be exactly {count}.")
         if course.get("runtimeCourseId") is not None:
             errors.append(f"{course_key}: manifest runtimeCourseId must remain null before registration.")
@@ -65,14 +66,13 @@ def audit(root: Path = ROOT) -> list[str]:
             errors.append(f"{course_key}: candidate course ID must match the stable route namespace.")
         if proposed.get("lessonCount") != count or proposed.get("lessonKeyPattern") != f"{course_key}-lesson-{{NN}}.html":
             errors.append(f"{course_key}: candidate lesson count/key pattern mismatch.")
-        lessons = course.get("lessons", [])
         for number, lesson in enumerate(lessons, start=1):
             if not isinstance(lesson, dict) or lesson.get("number") != number:
                 errors.append(f"{course_key}: lesson sequence must be contiguous at {number}.")
                 continue
             if lesson.get("runtimeCourseId") is not None or lesson.get("runtimeLessonKey") is not None:
                 errors.append(f"{course_key} lesson {number}: runtime IDs must remain null until registered.")
-            if lesson.get("sourceFile") is None or lesson.get("assessmentFile") is None:
+            if not lesson.get("sourceFile") or not lesson.get("assessmentFile"):
                 errors.append(f"{course_key} lesson {number}: source and assessment provenance are required.")
             if lesson.get("publicationState") != "public_sorani_draft":
                 errors.append(f"{course_key} lesson {number}: unexpected publication state.")
@@ -93,7 +93,7 @@ def audit(root: Path = ROOT) -> list[str]:
     preview_builder = preview_builder_path.read_text(encoding="utf-8")
 
     for course_key in EXPECTED:
-        route = f'if(/^' + course_key + r'-lesson-\\d{2}\\.html$/.test(target)) return "' + course_key + '";'
+        route = f'if(/^{course_key}-lesson-\\d{{2}}\\.html$/.test(target)) return "{course_key}";'
         if route not in script:
             errors.append(f"script.js: course route does not resolve {course_key} before legacy fallback.")
     if r"/^laki-course-[12]-lesson-\d{2}\.html$/.test(path)" not in script:
@@ -101,7 +101,8 @@ def audit(root: Path = ROOT) -> list[str]:
     if r"/^laki-course-[12]-lesson-\d{2}\.html$/.test(target)" not in script:
         errors.append("script.js: Laki links are not recognized as protected lesson targets.")
     for count, course_key in ((9, "laki-course-1"), (40, "laki-course-2")):
-        if f"if(/^" + course_key + r"-lesson-\\d{2}\\.html$/.test(target)){\n      return Array.from({length}:" + str(count) not in script:
+        expected = f'if(/^{course_key}-lesson-\\d{{2}}\\.html$/.test(target)){{\n      return Array.from({{length}}:{count}'
+        if expected not in script:
             errors.append(f"script.js: {course_key} lesson order must contain {count} keys.")
 
     if 'sb.rpc("complete_lesson"' not in script or "async function markLessonComplete(courseId, lessonKey)" not in script:
@@ -127,7 +128,7 @@ def audit(root: Path = ROOT) -> list[str]:
 def main() -> int:
     errors = audit()
     if errors:
-        print("\\n".join(f"FAIL: {item}" for item in errors), file=sys.stderr)
+        print("\n".join(f"FAIL: {item}" for item in errors), file=sys.stderr)
         return 1
     print("PASS: 49 Laki lesson IDs, protected routes, sequence lengths, completion RPC wiring, and proposal-only safeguards are consistent.")
     print("NOTE: This repository audit does not prove that Supabase has registered either course or supports Laki completion.")
