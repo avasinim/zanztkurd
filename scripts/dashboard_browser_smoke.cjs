@@ -49,10 +49,10 @@ const failures = [];
       timeout: 30000
     });
     if (!fallback || fallback.status() !== 200) failures.push("legacy fallback HTTP check failed");
-    const fallbackLink = noJsPage.locator('a[href="student-dashboard.html"]');
-    const fallbackLinkCount = await fallbackLink.count();
-    const fallbackTarget = await fallbackLink.getAttribute("href");
-    if (fallbackLinkCount !== 1) failures.push("legacy no-JavaScript fallback link missing");
+    const fallbackHtml = fallback ? await fallback.text() : "";
+    const fallbackLinks = [...fallbackHtml.matchAll(/<a\\b[^>]*href=["']student-dashboard\\.html["'][^>]*>/gi)];
+    if (fallbackLinks.length !== 1) failures.push("legacy no-JavaScript fallback link count in original HTML: " + fallbackLinks.length);
+    const fallbackTarget = fallbackLinks.length === 1 ? "student-dashboard.html" : null;
     if (fallbackTarget !== "student-dashboard.html") failures.push("unexpected fallback target: " + fallbackTarget);
     await noJsContext.close();
 
