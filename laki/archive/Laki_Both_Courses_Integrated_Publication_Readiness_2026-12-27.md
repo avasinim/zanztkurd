@@ -1891,3 +1891,23 @@
 - Course1 پێویستی بە بڕیاری ناوەڕۆکیی جیاواز هەیە: یان ناونیشان/ئامانج بگونجێندرێت لەگەڵ وانە دەنگناسییەکانی هەنووکە، یان وانەکانی ڕێنووسی سەرەتایی بە سیلابسی بەڵگەدار زیاد بکرێن. ناوی کۆرس بە تەنیا بەڵگەی تەواوبوونی سیلابس نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٢٤. جیاوازیی schema لە نێوان production و test و مەرجی migration — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### بەراوردی ڕاستەوخۆی خشتە و migration history
+- پڕۆژەی test (juwsjljbdwyncicybwoq) و production (hjpmorabqdhuchpnowiw) هەردووکیان خشتە سەرەکییەکانی courses، enrollments، lesson_progress و lesson_contentیان هەیە؛ بەڵام schema ـەکانیان تەواو یەکسان نین.
+- جیاوازیی دڵنیای پشکنراو: سنووری enrollments.status لە test ـدا active/completed/cancelled ـە، بەڵام لە production ـدا active/completed/withdrawn ـە. هەروەها profiles.full_name لە test ـدا non-null بە defaultی empty string ـە، لە production ـدا nullable ـە.
+- خشتەی lesson_quiz_results لە schema ـی test هەیە، بەڵام لە لیستی خشتەکانی production ـدا نییە. بۆیە migration ـێک کە بەو خشتەیە پشت ببەستێت نابێت بەبێ پشکنینی جیاواز بۆ production دابنرێت.
+- migration history ـی دوو پڕۆژەکەش لە version و ناوەکاندا جیاوازە؛ لە test ـدا هەندێک migration ـی زیاتر بۆ academic feedback/library هەیە، لە production ـدا هەندێک migration ـی جیاواز بۆ baseline/test setup و hardening هەیە. ژمارەی migration یان ناوی فایل بە تەنیا بەڵگەی هاوتاییی schema نییە.
+
+### کاریگەری بۆ چالاکسازیی Laki
+- هەر migration ـێکی داهاتوو بۆ ناسنامەی laki-course-1 و laki-course-2 دەبێت لەسەر schema ـی هەردوو پڕۆژەکە بە جیا پشکنرێت؛ بە تایبەتی status constraint، RLS policy، function signature و grant ـەکان.
+- زیادکردنی course row بە تەنیا بەس نییە: can_read_lesson_content و complete_lesson_impl دەبێت هەمان lesson key و ڕیزبەندیی ٩ و ٤٠ وانەکە بە یەک شێوە بناسن.
+- هیچ migration ـێک لەم پشکنینەدا نەجێبەجێ کرا؛ هیچ row، enrollment، progress یان schema ـێک نەگۆڕدرا. ئەم بەراوردە تەنیا-خوێندنەوەیە و بۆ ڕێگریکردن لە migration ـی ناهەماهنگ تۆمار کراوە.
+
+### بڕیاری پاراستن
+- تا کاتی هاوتاکردنی migration history و نووسینی migration ـێکی idempotent کە لە هەردوو schema ـدا بە جیا تاقی کراوەتەوە، چالاکسازیی Laki لە production ناچالاک دەمێنێتەوە.
+- هەنگاوی داهاتوو: دروستکردنی migration ـی test-first، پشکنینی RLS و progression بە test user ـی تایبەت، و پاش ئەوە review ـی جیاوازیی production. تەنیا دوای E2E و پەسەندی release دەکرێت migration ـی production هەڵبژێردرێت.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
