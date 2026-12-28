@@ -2391,3 +2391,23 @@ PR #493 بە کۆمیتی `7c97f1a328522e3dc72e351c386db1f93520acbb` بە سەر
 - تەنیا ٩ version بە یەکدی دەگونجێن.
 
 ئەم ژمارانە تەنیا وەسفی migration-history ـن؛ هیچ `repair`، `push`، `reset`، `apply_migration` یان SQL ـی نووسین ئەنجام نەدراوە. پێویستە سەرچاوە و ناوەڕۆکی migration ـە ونبووەکان و هۆکاری duplicate version ـەکە بە بەڵگە بگەڕێندرێنەوە. تا ئەو کاتە Supabase Preview و هەر migration ـێکی نوێ دەبێت وەستێت.
+
+
+## ١٣٨. پشکنینی پەیوەندیی shell بە runtime ـی پارێزراو — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ کرا. تاقیکردنەوەی regression زیاد کرا بۆ ئەوەی پەیوەندیی shell ـە دروستکراوەکانی لەکی بە runtime ـی ئێستای `script.js` پشتڕاست بکات:
+- بوونی `markLessonComplete(courseId, lessonKey)` و بانگکردنی `complete_lesson` RPC.
+- بوونی `loadProtectedLessonContent` و خوێندنەوەی `data-lesson-key` بۆ هەڵبژاردنی `lesson_content.lesson_key`.
+- بەکارهێنانی هەمان target ـی پەڕە لە loader ـی پارێزراودا.
+- هاوتاییی regex ـی ناساندنی پەڕەی وانەی لەکی و controller ـی completion.
+
+### ئەنجامی CI
+- `preview-adapter` — success؛ لەوانە تاقیکردنەوەی نوێی integration contract.
+- `validate-laki-pathway` — success.
+- `validate` — success.
+- ٤٩ shell ـی HTML و preview ـی ناوەڕۆک بە سەرکەوتوویی دروست کران و artifact ـی تاقیکردنەوە بارکرا.
+
+### سنووری گۆڕانکاری
+ئەم PR ـە تەنیا regression test زیاد کرد؛ هیچ کۆدی runtime، migration، course row، lesson_content، enrollment یان progress نەگۆڕا. هیچ گۆڕانکارییەکی داتابەیسی production نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
