@@ -441,3 +441,8 @@ Commit:
 - Artifact ـی Pages پشکنرا: ٢٠/٢٠ وانە script ـی پێشکەوتن و Supabaseیان هەیە؛ ٢٠ لینکەکەی کاتەلۆگ دروستن؛ فایلەکەی وانەی ١ لە artifact و main هەمان Git blob SHA ـیان هەیە.
 - جیاوازیی snapshot ـی crawler لەگەڵ artifact تۆمار کرا؛ snapshot ـی کۆن بەڵگەی deployment ـی شکستخواردوو نیە.
 - هیچ production DB، migration، هەژمار یان داتای قوتابی دەست‌کاری نەکرا. وردەکاری لە `courses/kelhuri-grammar/APPENDIX-2026-12-28-PROGRESS-RELEASE-VERIFICATION.md`.
+
+## 2026-12-28 — پاراستنی قەبارەی داواکاریی وەرگێڕان
+- PR #353 یەکخرایەوە: shared streaming JSON reader و سنووری 32 KiB بۆ `translate-page` و `translate-text` زیاد کران؛ body ـی گەورە 413 و JSON ـی نادروست 400 وەردەگرێت.
+- چوار تاقیکردنەوەی Deno و type-check ـی هەردوو Edge Function سەرکەوتوون.
+- rate limit ـی کەس/IP و authorization هێشتا کاری داهاتوون؛ هیچ Edge Function ـێک لە production deploy نەکرا.
