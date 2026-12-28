@@ -27,6 +27,8 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
         self.assertEqual(report["publicRepositoryAssessmentFiles"], 49)
         self.assertEqual(report["learnerHtmlAnswerKeyStructureLeakCount"], 0)
         self.assertGreater(report["answerKeyFieldsInPublicSource"], 0)
+        self.assertEqual(report["gradingExplanationFieldsInPublicSource"], report["assessmentQuestionCount"])
+        self.assertTrue(report["publicSourceContainsGradingMaterial"])
         self.assertFalse(report["scoredQuizSafeToDeploy"])
 
     def test_rejects_answer_key_structure_in_learner_html(self):
