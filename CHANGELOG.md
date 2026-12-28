@@ -1,3 +1,13 @@
+## 2026-12-28
+
+### چاککردنی ژماردنی پێشکەوتنی ڕێنووسی کوردی لە Bootstrap
+- لە supabase/schema.sql، ٤٢ پەڕەی سەرچاوە بە ٢٦ وانەی لۆژیکی ژمێردران؛ هەمان گرووپ‌بەندیی migration ـی پێشتر هەبوو بەکار هێنرا.
+- ئاستی تەواوبوون ئێستا بە courses.total_lessons بەراورد دەکرێت، نەک بە ژمارەی پەڕەکان؛ کۆرس دوای ٢٦ وانە تەواو دەبێت، نەک دوای ٤٢ پەڕە.
+- scripts/validate_supabase_schema.py پشکنینی seed ـی ٢٦ وانە و گرووپەکانی 038–044، 046–051 و 052–057 زیاد دەکات.
+- PR #356: https://github.com/avasinim/zanztkurd/pull/356
+- Merge commit: 4d6be4bf13b05158abd15f91c10cef65064cfbe6؛ CI ـی schema، validation و Laki pathway سەرکەوتوو بوون.
+- تەنها bootstrap SQL و static validation گۆڕان؛ هیچ migration ـێک دروست یان جێبەجێ نەکرا و هیچ production DB، داتای قوتابی، secret یان setting نەگۆڕدرا.
+
 ## 2026-11-21
 
 ### چاککردنی یاسای ڕێنووسی کۆدی ئاڤاشین
