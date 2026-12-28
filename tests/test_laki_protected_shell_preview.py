@@ -55,6 +55,19 @@ class ProtectedShellPreviewTests(unittest.TestCase):
         self.assertNotIn("localStorage", source)
         self.assertNotIn("sessionStorage", source)
 
+
+    def test_shell_controller_matches_existing_protected_page_runtime(self):
+        site_script = (MODULE.ROOT / "script.js").read_text(encoding="utf-8")
+        self.assertIn("async function markLessonComplete(courseId, lessonKey)", site_script)
+        self.assertIn('sb.rpc("complete_lesson"', site_script)
+        self.assertIn("async function loadProtectedLessonContent(sb,target)", site_script)
+        self.assertIn('getAttribute("data-lesson-key")||target', site_script)
+        self.assertIn('.eq("lesson_key",lessonKey)', site_script)
+        self.assertIn("await loadProtectedLessonContent(got.sb,target)", site_script)
+        self.assertIn(r"^laki-course-[12]-lesson-\d{2}\.html$", site_script)
+        controller = MODULE.CONTROLLER.read_text(encoding="utf-8")
+        self.assertIn("window.markLessonComplete(courseId, lessonKey)", controller)
+
     def test_manifest_stays_unregistered_and_preview_is_not_deployed(self):
         with tempfile.TemporaryDirectory() as temporary:
             output = Path(temporary) / "preview"
