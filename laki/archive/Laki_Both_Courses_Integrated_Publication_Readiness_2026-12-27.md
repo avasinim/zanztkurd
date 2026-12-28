@@ -2411,3 +2411,23 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 ئەم PR ـە تەنیا regression test زیاد کرد؛ هیچ کۆدی runtime، migration، course row، lesson_content، enrollment یان progress نەگۆڕا. هیچ گۆڕانکارییەکی داتابەیسی production نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٣٩. پشکنینی migration history و RPC ـی هەردوو ژینگەی Supabase — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### دۆخی migration history
+بەراوردی تەنیا-خوێندنەوەی version ـەکانی `supabase_migrations.schema_migrations` لەگەڵ ٣٥ version ـی جیاوازی فایلەکانی `supabase/migrations` لە `main`:
+- **Production**: ٦٥ migration لە remote؛ ٩ version هاوبەش؛ ٥٦ remote version لە فایلە local ـەکاندا نییە؛ ٢٦ version ـی local لە remote تۆمار نەکراون.
+- **Test**: ٣٨ migration لە remote؛ هیچ version ـێک لەگەڵ ٣٥ version ـی local هاوبەش نییە؛ هەموو ٣٨ remote version لە local نییە و هەموو ٣٥ local version ـیش لە test remote تۆمار نەکراون.
+- لە repository ـدا ٣٦ فایل هەن، بەڵام ٣٥ version ـی جیاوازن؛ دوو فایل هەمان version ـی `20261123230000`یان هەیە.
+
+### دۆخی RPC ـی test
+خوێندنەوەی definition ـی function ـەکانی test project پشتڕاستی کردەوە:
+- `private.complete_lesson_impl(text,text)` ڕێڕەوی کۆرسەکانی phonetics، Kurmanji، Kelhuri و orthography هەیە؛ هیچ branch ـێکی `laki-course-1` یان `laki-course-2` تێدا نییە.
+- `public.can_read_lesson_content(text,text)`یش هەمان سنووری کۆرسەکان هەیە و Laki لە order ـەکەیدا نییە.
+- `public.has_completed_lesson_prefix` بە گشتی دەتوانێت order ـی ٩ و ٤٠ وانە بپشکنێت، بەڵام ئەمە جێگرەوەی پەسەندی enrollment، content access و completion RPC نییە.
+
+### بڕیاری پاراستن
+بەهۆی migration drift ـی هەردوو ژینگە و جیاوازیی شێوازی function ـەکان لە test و production، هیچ migration ـێک repair یان apply نەکرا. هیچ course row، `lesson_content`، enrollment، progress، RLS، grant یان function ـێک نەگۆڕدرا. هەنگاوی دواتر دەبێت recovery ـی migration history بە فایلە ڕەسەنەکان و بەراوردی SQL ـی جێبەجێکراو بێت؛ پاشان function ـەکان لە ژینگەی هاوتاکراوی testدا بە synthetic E2E تاقی بکرێنەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
