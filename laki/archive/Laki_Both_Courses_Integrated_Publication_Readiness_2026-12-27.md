@@ -1911,3 +1911,26 @@
 - هەنگاوی داهاتوو: دروستکردنی migration ـی test-first، پشکنینی RLS و progression بە test user ـی تایبەت، و پاش ئەوە review ـی جیاوازیی production. تەنیا دوای E2E و پەسەندی release دەکرێت migration ـی production هەڵبژێردرێت.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٢٥. ناسنامەی پێشنیارکراوی runtime و پشکنینی CI — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### پێشنیاری ناسنامە و کلیلی وانە
+- PR #467 بە شێوەی squash لە main یەکخرایەوە؛ commit: `848b0e4ec42700e4360fce569b86cf0390730d3e`.
+- فایل `laki/runtime-integration-candidate.json` دوو ناسنامەی پێشنیارکراو دیاری دەکات: `laki-course-1` بۆ ٩ وانە و `laki-course-2` بۆ ٤٠ وانە. کلیلی وانەکان بە شێوەی `{course}-lesson-{NN}.html` پێشنیار کراون.
+- mapping ـەکە بە ئاشکرا `proposal_only_not_active` ـە؛ مانای ئەوەیە ناسنامەکان هێشتا لە `lessons/index.json` یان Supabase تۆمار نەکراون و هیچ enrollment/progress دروست ناکەن.
+- validator پشکنینی یەکسانیی ناسنامەکان، ژمارەی ٩+٤٠، فۆرماتی کلیلی HTML، یەکتاییی کلیلی وانەکان و پاراستنی دۆخی proposal-only دەکات.
+- قراردادەکە پشتڕاست دەکاتەوە کە ناوەڕۆکی canonical بە Markdown دەمێنێتەوە، خشتەی runtime ـی ئامانج `public.lesson_content.content_html` ـە، و assessment JSON هێشتا لە خوێنەری ستاتیکییەکەدایە؛ adapter و یەکخستنی assessment هێشتا دروست نەکراون.
+
+### تاقیکردنەوە و سنووری گۆڕانکاری
+- لە PR #467 هەردوو workflow ـی `validate-laki-pathway` و `validate` سەرکەوتووانە تەواو بوون؛ Supabase Preview بەهۆی ناچالاکبوونی preview branching لە settings ـدا skipped بوو.
+- پاش merge، workflow ـەکانی main بۆ Laki validation، navigation، noindex، dashboard smoke و Pages deployment دەستیان پێکرد؛ ئەنجامی کۆتایییان لە کاتی نووسینی ئەم پاشکۆیەدا هێشتا پشتڕاست نەکراوەتەوە.
+- هیچ runtime route، `lessons/index.json`، migration/schema، RLS policy، enrollment، profile، quiz-result یان progress row لەم PR ـەدا نەگۆڕدرا.
+- ئەم mapping ـە تەنیا بنەمای یەکگرتووی پێشنیارە؛ بەڵگەی چالاکبوونی فەرمیی هیچ‌کام لە دوو کۆرسەکە نییە.
+
+### هەنگاوی داهاتوو
+- دروستکردنی adapter ـێکی deterministic و test-only بۆ Markdown → HTMLی پاککراوە، بە provenance و hash بۆ هەر فایلێک.
+- تاقیکردنەوەی ٤٩ فایل و ٤٩ assessment بە synthetic fixtures؛ دڵنیابوون لە HTMLی پارێزراو، هەڵەی parse، ناوەڕۆکی RTL و هاوتاییی lessonFile.
+- پاشان prototype ـی course registry و route recognition لە برانچێکی جیاوازدا؛ migration و E2Eی Supabase تەنیا دوای پشکنینی schema/RLS و بە test user ـی تایبەت.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
