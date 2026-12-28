@@ -78,6 +78,12 @@ def main() -> int:
         fail(errors, "laki.html is missing its canonical URL")
     if "دەقی فێرخواز بە سۆرانی بڵاوکراونەتەوە" not in landing:
         fail(errors, "The Laki landing page must disclose that Sorani learner drafts are published")
+    course1_scope_notice = (
+        "٩ وانەی ژمارەدار کە لەم پەڕەیەدا بڵاوکراونەتەوە",
+        "سیلابسی تەواوی «ڕێنووسی سەرەتایی لەکی» پێک ناهێنن",
+    )
+    if any(fragment not in course1 for fragment in course1_scope_notice):
+        fail(errors, "Course 1 must disclose that its nine numbered phonology drafts do not constitute a complete basic-orthography syllabus")
     for title in ("ڕێنووسی سەرەتایی لەکی", "ڕێزمان و مۆرفۆلۆجی لەکی"):
         if title not in landing:
             fail(errors, f"Canonical Laki course title is missing: {title}")
