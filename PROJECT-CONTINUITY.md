@@ -373,3 +373,9 @@
 - CI ـی release، research package، navigation، Laki test preview، noindex و live dashboard smoke (run `52312822981`) success؛ Pages deployment ـی تایبەت بە هەمان کۆمیت بە success پشتڕاست نەکرایەوە.
 - وردەکاری و سنووری بەڵگەکان: `courses/kelhuri-grammar/APPENDIX-765-2026-12-28-LEARNER-CONTENT-CLEANUP.md`؛ پاشکۆ لە PR #572 یەکخرایەوە.
 - هیچ production DB، migration، student data، secret یان setting دەست‌کاری نەکرا.
+
+## پاشکۆی #766 — چاکسازیی بەڵگەدار لە وانەکانی ١٨ و ١٩ (2026-12-28)
+- PR #577 یەکخرایەوە؛ لە وانەی ١٨ چوار نموونەی نهاد/گوزارەی پەڕەی ١١٧ی سایە زیاد کران، و نموونەی یەکەمی ڕستەی مەرج لە وانەی ١٩ بە فۆرمی چاپکراوی پەڕەی ١٢٥ ڕاست کرایەوە.
+- CI ـی PR #577 هەمووی success؛ هیچ فۆرمێک بە خەمڵاندن دروست نەکرا.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-766-2026-12-28-SOURCE-BACKED-LESSON-FIXES.md`.
+- هیچ production DB، migration، student data، secret یان setting دەست‌کاری نەکرا.
