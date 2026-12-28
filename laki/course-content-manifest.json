@@ -84,7 +84,6 @@
       ],
       "supplementaryResources": [
         "laki/learner-drafts/Course1_Intro_Language_Variety_and_Research_Method_Learner_Draft_2026-12-22.md",
-        "laki/learner-drafts/Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md",
         "laki/learner-drafts/Course1_Morphological_Boundaries_Hyphen_Clitic_Equals_Harsini_Learner_Draft_2026-12-22.md",
         "laki/learner-drafts/Course1_Proposed_Topic06_Grapheme_Evidence_and_Inventory_Method_Learner_Draft_2026-12-23.md",
         "laki/learner-drafts/Course1_Proposed_Topic15_Sound_Writing_Correspondence_Evidence_Learner_Draft_2026-12-23.md",
@@ -95,6 +94,9 @@
         "laki/learner-drafts/Course1_Text_Composition_Revision_and_Editorial_Checklist_Avasin_Learner_Draft_2026-12-22.md",
         "laki/learner-drafts/Course1_Word_Boundaries_Spacing_and_Half_Space_Avasin_Draft_2026-12-22.md",
         "laki/learner-drafts/Course1_Writing_Systems_and_Avasin_Project_Orthography_Learner_Draft_2026-12-22.md"
+      ],
+      "excludedResources": [
+        "laki/learner-drafts/Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md"
       ]
     },
     {
