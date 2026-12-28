@@ -2457,6 +2457,7 @@ PR #495 بە کۆمیتی `cf1102ed305a0526919533ac9561c260d98aeb78` تێکەڵ 
 ## ١٤١. زیادکردنی پشکنینی migration ـە هاوتاکانی ناوە جیاوازەکان — ٢٨ی کانوونی یەکەمی ٢٠٢٦
 
 پشکنینی قووڵتر نیشانی دا کە هەندێک migration ـی remote لە repo ـدا بە هەمان SQL، بەڵام بە ناو و timestamp ـی جیاواز هەن. بۆیە ئەنجامی بەراوردی بەشی ١٤٠ نوێکرایەوە:
+لە بەراوردی دووبارەدا string literal و dollar-quoted function body پارێزراون؛ تەنیا comment ـەکان و whitespace ـی دەرەوەی token ـەکان normalize کراون و semicolon ـی جیاکەرەوە لابراوە. بۆیە پشکنینەکە تەنیا بە لابردنی هەموو whitespace ـی ناو string ـەکان نەبوو.
 
 - ٢١ migration بە ناوی یەکسان لە remote و local؛ ١٩ دانە normalized SQL ـیان هاوتا بوو، ٢ دانە ناهاوتا.
 - ١٠ migration ـی تر بە ناوی جیاواز، بەڵام normalized SQL ـیان بە تەواوی هاوتا بوو: ٩ دانە چاکسازیی وانەکانی Kurmanji Course 2 و ١ دانە چالاککردنی کۆرسی Dengnasî.
