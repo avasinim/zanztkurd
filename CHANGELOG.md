@@ -1,5 +1,12 @@
 ## 2026-12-28
 
+### پاراستنی دەسەڵاتی بە میرات‌وەرگیراوی پرۆفایل
+- PR #368 merged؛ commit: 01f5e6078639db088ceaf475429614c6a4ca568a.
+- Bootstrap INSERT revoke includes PUBLIC, anon and authenticated; regression validator updated. All four post-merge workflows passed.
+- Source only; no production SQL or migration applied; actual ACL and signup remain unverified.
+
+## 2026-12-28
+
 ### پاراستنی دروستکردنی پرۆفایلی قوتابی
 - PR #363 merged؛ commit: b2306da50080701b21abaecbd6eba0f574a7638a.
 - Client INSERT policy removed; direct INSERT revoked from anon/authenticated in bootstrap. Auth trigger remains responsible for profile creation.
