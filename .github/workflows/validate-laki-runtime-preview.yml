@@ -14,6 +14,8 @@ jobs:
         uses: actions/checkout@v4
       - name: Unit-test Laki protected runtime route contract
         run: python -m unittest discover -s tests -p 'test_laki_protected_route_contract.py' -v
+      - name: Unit-test generated protected Laki lesson shells
+        run: python -m unittest discover -s tests -p 'test_laki_protected_shell_preview.py' -v
       - name: Unit-test Markdown renderer and safety boundary
         run: python -m unittest discover -s tests -p 'test_laki_runtime_preview.py' -v
       - name: Unit-test source-to-preview structural audit
@@ -22,6 +24,22 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_laki_learner_draft_readiness.py' -v
       - name: Build isolated 49-lesson preview outside repository
         run: python scripts/build_laki_runtime_preview.py --output-dir "${RUNNER_TEMP}/laki-runtime-preview"
+      - name: Build 49 protected HTML shells as an isolated preview
+        run: python scripts/build_laki_protected_shell_preview.py --output-dir "${RUNNER_TEMP}/laki-runtime-preview/protected-shells"
+      - name: Verify protected shell preview is complete and not deployed
+        run: |
+          python - "${RUNNER_TEMP}/laki-runtime-preview/protected-shells/shell-preview-summary.json" <<'PY'
+          import json, sys
+          from pathlib import Path
+          summary = json.loads(Path(sys.argv[1]).read_text(encoding="utf-8"))
+          assert summary["status"] == "test_only_protected_shell_preview_not_deployed"
+          assert summary["courseCounts"] == {"laki-course-1": 9, "laki-course-2": 40}
+          assert summary["shellCount"] == 49
+          assert summary["runtimeRegistration"] is False
+          assert summary["databaseWrites"] is False
+          assert Path(sys.argv[1]).parent.joinpath("laki/laki-runtime.js").is_file()
+          print("PASS: 49 protected HTML shell previews; no database writes or runtime registration.")
+          PY
       - name: Verify preview artifact is proposal-only and complete
         run: |
           python - "${RUNNER_TEMP}/laki-runtime-preview/preview-summary.json" <<'PY'
@@ -53,5 +71,6 @@ jobs:
             ${{ runner.temp }}/laki-runtime-preview/preview-summary.json
             ${{ runner.temp }}/laki-runtime-preview/preview-fidelity-audit.json
             ${{ runner.temp }}/laki-runtime-preview/learner-draft-readiness.json
+            ${{ runner.temp }}/laki-runtime-preview/protected-shells/
           if-no-files-found: error
           retention-days: 7
