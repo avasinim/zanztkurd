@@ -35,7 +35,7 @@ if len(definers) != 6:
     errors.append(f"Expected 6 SECURITY DEFINER functions in schema.sql; found {len(definers)}.")
 
 enroll_fn = re.search(
-    r"create\\s+or\\s+replace\\s+function\\s+public\\.enroll_in_course\\b([\\s\\S]*?)revoke\\s+all\\s+on\\s+function\\s+public\\.enroll_in_course",
+    r"create\s+or\s+replace\s+function\s+public\.enroll_in_course\b([\s\S]*?)revoke\s+all\s+on\s+function\s+public\.enroll_in_course",
     SCHEMA, re.IGNORECASE,
 )
 if not enroll_fn or not all(
