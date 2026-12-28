@@ -169,6 +169,9 @@ def main():
         errors.append("Missing student release gate")
     else:
         gate = GATE.read_text(encoding="utf-8")
+        header = gate.split("## تۆماری مێژوویی", 1)[0]
+        if "دۆخی ئێستا: APPROVED_CKB_STATIC_RELEASE" not in header or "هەموو ٢٠ وانە" not in header:
+            errors.append("Current release gate header must identify the approved 20-lesson Sorani static release")
         current = gate.rsplit("## ١٠٠. بڕیاری ئێستای بڵاوکردنەوە", 1)[-1]
         if current == gate or "APPROVED_CKB_STATIC_RELEASE" not in current:
             errors.append("Missing current explicit Sorani static release approval")
