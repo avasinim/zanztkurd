@@ -309,6 +309,49 @@ def main() -> int:
     ):
         fail(errors, "Draft Laki lessons must not be registered in the live lessons/index.json")
 
+
+    # Validate a deterministic candidate runtime contract without activating it.
+    candidate_path = ROOT / "laki" / "runtime-integration-candidate.json"
+    try:
+        candidate = json.loads(candidate_path.read_text(encoding="utf-8"))
+        if candidate.get("schemaVersion") != 1 or candidate.get("status") != "proposal_only_not_active":
+            fail(errors, "Laki runtime candidate must remain explicitly proposal-only")
+        contract = candidate.get("runtimeContract", {})
+        if contract != {
+            "contentTable": "public.lesson_content",
+            "contentKeyColumn": "lesson_key",
+            "courseForeignKeyColumn": "course_id",
+            "htmlColumn": "content_html",
+            "sourceFormat": "Markdown",
+            "assessmentSourceFormat": "JSON",
+            "assessmentRuntime": "not_integrated_client_side_reader_only",
+        }:
+            fail(errors, "Laki candidate runtime content/assessment contract changed unexpectedly")
+        candidate_courses = candidate.get("courses", [])
+        candidate_by_key = {item.get("courseKey"): item for item in candidate_courses if isinstance(item, dict)}
+        if len(candidate_courses) != 2 or set(candidate_by_key) != {"laki-course-1", "laki-course-2"}:
+            fail(errors, "Candidate runtime mapping must define exactly the two Laki pathways")
+        expected_counts = {"laki-course-1": 9, "laki-course-2": 40}
+        generated_keys = []
+        for course_key, count in expected_counts.items():
+            item = candidate_by_key.get(course_key, {})
+            if item.get("candidateCourseId") != course_key:
+                fail(errors, f"{course_key}: candidate course ID must be stable and match the course key")
+            if item.get("lessonCount") != count:
+                fail(errors, f"{course_key}: candidate lesson count must be {count}")
+            if item.get("lessonKeyPattern") != f"{course_key}-lesson-{{NN}}.html":
+                fail(errors, f"{course_key}: candidate lesson key pattern is invalid")
+            keys = [f"{course_key}-lesson-{number:02d}.html" for number in range(1, count + 1)]
+            generated_keys.extend(keys)
+            if any(not re.fullmatch(r"[a-z0-9-]+[.]html", key) for key in keys):
+                fail(errors, f"{course_key}: generated lesson keys must be safe HTML filenames")
+        if len(generated_keys) != len(set(generated_keys)):
+            fail(errors, "Candidate runtime lesson keys must be globally unique")
+        if candidate.get("invariants") is None or len(candidate.get("invariants", [])) < 5:
+            fail(errors, "Candidate runtime contract must preserve the required non-activation and provenance invariants")
+    except (OSError, UnicodeDecodeError, json.JSONDecodeError) as exc:
+        fail(errors, f"The Laki runtime candidate contract is missing or invalid: {exc}")
+
     try:
         sitemap = ET.parse(sitemap_path).getroot()
         sitemap_text = ET.tostring(sitemap, encoding="unicode")
