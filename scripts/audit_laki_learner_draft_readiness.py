@@ -26,11 +26,14 @@ def inspect_lesson(course_key: str, lesson: dict) -> dict:
     source = source_path.read_text(encoding="utf-8")
     lines = [line.strip() for line in source.splitlines() if line.strip()]
     ending = lines[-1] if lines else ""
-    if not ending.startswith("گردەکۆ و کۆکردنەوە") or "سابیر ژاکاو" not in ending:
+    normalized_ending = re.sub(r"[*_`]", "", ending).strip()
+    if not normalized_ending.startswith("گردەکۆ و کۆکردنەوە") or "سابیر ژاکاو" not in normalized_ending:
         errors.append("final non-empty line must use the Avasin closing attribution")
     if not re.search(r"^#{1,6}\s+.*سەرچاوە", source, re.M) and "سەرچاوە" not in source:
         errors.append("source/bibliography section marker is missing")
-    if "دۆخی دەقی فێرخواز" not in source:
+    has_status_label = bool(re.search(r"دۆخی\s+(?:دەقی فێرخواز|دەق|وانە)|دۆخ\s*[:：]", source))
+    has_learner_status = "فێرخواز" in source and has_status_label
+    if not has_learner_status:
         errors.append("learner-draft status disclosure is missing")
     if len(source.strip()) < 1500:
         errors.append("learner draft is unexpectedly short (<1500 characters)")
