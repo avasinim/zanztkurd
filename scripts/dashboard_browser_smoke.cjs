@@ -61,7 +61,7 @@ const failures = [];
       finalUnauthenticatedUrl: finalUrl.href,
       signInReturnTarget: authNext,
       unauthenticatedPageTitle: authTitle,
-      noJsFallbackLinkCount: fallbackLinkCount,
+      noJsFallbackLinkCount: fallbackLinks.length,
       failures
     }, null, 2));
     if (failures.length) process.exitCode = 1;
