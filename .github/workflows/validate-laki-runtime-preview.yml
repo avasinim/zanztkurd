@@ -26,8 +26,15 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_laki_preview_fidelity.py' -v
       - name: Unit-test learner draft readiness audit
         run: python -m unittest discover -s tests -p 'test_laki_learner_draft_readiness.py' -v
+      - name: Unit-test Laki assessment publication security audit
+        run: python -m unittest discover -s tests -p 'test_laki_assessment_publication_security.py' -v
       - name: Build isolated 49-lesson preview outside repository
         run: python scripts/build_laki_runtime_preview.py --output-dir "${RUNNER_TEMP}/laki-runtime-preview"
+      - name: Audit public answer-key exposure and learner HTML separation
+        run: |
+          python scripts/audit_laki_assessment_publication_security.py \
+            --preview "${RUNNER_TEMP}/laki-runtime-preview/candidate_lesson_content.preview.json" \
+            --output "${RUNNER_TEMP}/laki-runtime-preview/assessment-security-audit.json"
       - name: Build 49 protected HTML shells as an isolated preview
         run: python scripts/build_laki_protected_shell_preview.py --output-dir "${RUNNER_TEMP}/laki-runtime-preview/protected-shells"
       - name: Verify protected shell preview is complete and not deployed
@@ -75,6 +82,7 @@ jobs:
             ${{ runner.temp }}/laki-runtime-preview/preview-summary.json
             ${{ runner.temp }}/laki-runtime-preview/preview-fidelity-audit.json
             ${{ runner.temp }}/laki-runtime-preview/learner-draft-readiness.json
+            ${{ runner.temp }}/laki-runtime-preview/assessment-security-audit.json
             ${{ runner.temp }}/laki-runtime-preview/protected-shells/
           if-no-files-found: error
           retention-days: 7

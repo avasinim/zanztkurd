@@ -1,0 +1,49 @@
+import json
+import sys
+import tempfile
+import unittest
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "scripts"))
+import audit_laki_assessment_publication_security as security
+
+
+class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
+    def test_real_preview_is_explicitly_not_scored_quiz_ready(self):
+        manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
+        self.assertEqual(sum(len(c["lessons"]) for c in manifest["courses"]), 49)
+        with tempfile.TemporaryDirectory() as temp:
+            preview_path = Path(temp) / "preview.json"
+            preview = {
+                "status": "test_only_preview_not_database_import",
+                "lessons": [
+                    {"candidateLessonKey": f"lesson-{i:02d}", "content_html": "<p>Lesson body</p>"}
+                    for i in range(1, 50)
+                ],
+            }
+            preview_path.write_text(json.dumps(preview), encoding="utf-8")
+            report = security.audit(ROOT, preview_path)
+        self.assertEqual(report["publicRepositoryAssessmentFiles"], 49)
+        self.assertEqual(report["learnerHtmlAnswerKeyStructureLeakCount"], 0)
+        self.assertGreater(report["answerKeyFieldsInPublicSource"], 0)
+        self.assertFalse(report["scoredQuizSafeToDeploy"])
+
+    def test_rejects_answer_key_structure_in_learner_html(self):
+        with tempfile.TemporaryDirectory() as temp:
+            preview_path = Path(temp) / "preview.json"
+            preview = {
+                "status": "test_only_preview_not_database_import",
+                "lessons": [
+                    {"candidateLessonKey": f"lesson-{i:02d}", "content_html": "<p>Lesson body</p>"}
+                    for i in range(1, 50)
+                ],
+            }
+            preview["lessons"][0]["content_html"] += "<p>correctOption</p>"
+            preview_path.write_text(json.dumps(preview), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "leaked"):
+                security.audit(ROOT, preview_path)
+
+
+if __name__ == "__main__":
+    unittest.main()
