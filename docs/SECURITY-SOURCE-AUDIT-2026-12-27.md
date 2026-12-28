@@ -57,3 +57,10 @@
 - PR #356، merge commit 4d6be4bf13b05158abd15f91c10cef65064cfbe6، bootstrap complete_lesson لەگەڵ هەمان ژماردنی گرووپی migration هاوتا کرا؛ validator ـیش زیاد کرا.
 - CI ـی دووبارەکراوەوە: validate (٢ job) و validate-laki-pathway هەموویان success.
 - هیچ migration، production SQL، student data، secret یان setting نەگۆڕدرا؛ ئەمە تەنها چاکسازیی bootstrap/static validation ـە.
+
+
+## پاشکۆی چوارەم — ڕوونکردنەوەی ACL ـی RPC ـەکانی بەڕێوەبەر (2026-12-28)
+- چوار RPC ـی admin لە supabase/admin-dashboard.sql هەر یەک پشکنینی public.is_site_owner() و search_path ـی بەتاڵیان هەیە.
+- بۆ ڕوونکردنەوەی سنووری role، REVOKE ALL FROM anon بە جیا زیاد کرا؛ REVOKE FROM PUBLIC و GRANT TO authenticated پارێزراون.
+- PR #359 merged؛ commit a28dec32229711d5c1b460ca86d2b94bb8d735f3.
+- ئەم کارە source-only ـە؛ نە SQL جێبەجێ کرا، نە production ACL metadata خوێندرایەوە. بۆیە دۆخی ACL ـی ڕاستەقینەی production هێشتا پشتڕاست نەکراوەتەوە.
