@@ -2750,3 +2750,34 @@ Validator ـی نوێ یەکسانیی کۆدەکانی repository دەسەلم�
 هیچ migration، SQL write، course registration، lesson import، enrollment، progress، profile یان quiz result نەگۆڕدرا. migration-history drift ـی production هێشتا هەڵنەوەشاوەتەوە؛ بۆیە هەر نووسینێکی DB تا پشکنینی migration و E2E ـی test/staging ڕاگیراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٥٣. پشکنینی پاراستنی assessment و دەرکەوتنی کلیلەکانی وەڵام — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### ئەنجامی پشکنینی سەرچاوەی گشتی
+ڕێپۆزیتۆری `avasinim/zanztkurd` گشتییە. لە پشکنینی ٤٩ فایلە assessment ـی پەیوەست بە ٤٩ وانەدا:
+- ٤٩ فایل و ٢٤٥ پرسیار پشکنران.
+- ٢٤٥ فیلدی `correctOption` لە سەرچاوە گشتییەکاندا هەیە؛ کلیلەکانی وەڵام لە GitHub ـی گشتی دەستپێگەیشتن‌پێکراون.
+- پشکنینی ٤٩ پێشبینیی HTML هیچ دەرکەوتنی `correctOption` یان پێکهاتەی questions ـی assessment ـی تێدا نەدۆزییەوە.
+- ڕاپۆرتی CI بە ڕوونی `scoredQuizSafeToDeploy: false` و `assessmentRuntime: not_integrated` تۆمار دەکات.
+
+### کۆدی نوێ و CI
+PR #516 merge کرا:
+- PR: https://github.com/avasinim/zanztkurd/pull/516
+- Merge commit: ed5d29b0af71ab19e7031ce67da2e3266e80274b
+- Script: `scripts/audit_laki_assessment_publication_security.py`
+- Tests: `tests/test_laki_assessment_publication_security.py`
+- Artifact ـی تاقیکردنەوە: `laki-test-only-preview-52289467316`؛ ڕاپۆرتی `assessment-security-audit.json` بە شێوەی ڕاستەوخۆ پشکنرا.
+- CI ـی PR و CI ـی main بۆ runtime preview، pathway integration و navigation سەرکەوتوون.
+
+### بڕیاری پاراستن و پێویستی پێش تاقیکردنەوەی نمرەدار
+١. تا کلیلەکان لە سەرچاوەی گشتی نەگوازرێنەوە، assessment نابێت وەک تاقیکردنەوەی نمرەدار بەکاربهێنرێت.
+٢. `correctOption` و هەر ڕوونکردنەوەی تایبەت بە نمرەدان دەبێت لە repository ـی گشتی دەرکرێت و لە schema ـێکی server-only یان خزمەتگوزارییەکی تایبەتی هەڵبگیرێت.
+٣. پڕۆسەی scoring دەبێت لە server بێت؛ browser تەنیا پرسیار و هەڵبژاردەی بێ‌کلیل وەربگرێت.
+٤. پێویستە enrollment، authorization، RLS، rate-limit و E2E ـی هەژماری دەستکرد پشکنرێن.
+٥. پشکنینی ئێستا تەنیا سەرچاوەی ئێستا و HTML ـی پێشبینی دەگرێتەوە؛ سڕینەوەی مێژووی Git یان پاکبوونی هەموو deployment ـە کۆنەکان ناسەلمێنێت.
+
+### سنووری پاراستن
+هیچ assessment file، Git history، database، migration، enrollment، progress یان quiz result نەگۆڕدرا. ئەم پشکنینە کلیلەکان نهێنی ناکات؛ تەنیا مەترسییەکە دەستنیشان دەکات و ڕێگری لە چالاککردنی نمرەدان دەکات تا چارەسەری server-side ئامادە بێت.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
