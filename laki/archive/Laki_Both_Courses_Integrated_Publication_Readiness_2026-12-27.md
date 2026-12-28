@@ -2373,3 +2373,10 @@ PR #493 بە کۆمیتی `7c97f1a328522e3dc72e351c386db1f93520acbb` بە سەر
 4. پێش هەر production deployment ـێک، پەسەندی سیلابس و یەکسانیی schema/security لەگەڵ production.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+### تێبینیی CI ـی push بۆ main
+دوای merge ـی PR #493:
+- `build`, `preview-adapter`, `enforce-noindex`, `validate`, `validate-laki-pathway`, `deploy` و `report-build-status` سەرکەوتوون.
+- `Supabase Preview` بە هۆی ناکۆکیی مێژووی migration ـەکان شکستی هێنا: `Remote migration versions not found in local migrations directory.` ئەمە کێشەی migration-history ـە و پێویستە پێش هەر migration ـێک یەکلا بکرێتەوە؛ هیچ migration یان نووسینی داتابەیس لە PR #493 نەکراوە.
+- `probe` ـی live dashboard لە کاتی ئەم پاشکۆیەدا هێشتا لە پشکنین بوو؛ تا ئەنجامی کۆتایی دەرنەچێت، سەرکەوتووبوونی ئەو پشکنینە بانگەشە ناکرێت.
