@@ -68,6 +68,33 @@ kelhuri_branch = re.search(
 if not kelhuri_branch or not re.search(r"generate_series\s*\(\s*1\s*,\s*20\s*\)", kelhuri_branch.group(1), re.IGNORECASE):
     errors.append("complete_lesson baseline must include the ordered 20-lesson Kelhuri sequence.")
 
+orthography_course_row = re.search(
+    r"\('orthography-kurdik'[^\n]*?,\s*(\d+)\)",
+    SCHEMA,
+    re.IGNORECASE,
+)
+if not orthography_course_row or int(orthography_course_row.group(1)) != 26:
+    errors.append("orthography-kurdik total_lessons must be 26 in the bootstrap seed.")
+
+orthography_branch = re.search(
+    r"if\s+p_course_id\s*=\s*'orthography-kurdik'\s+then([\s\S]*?)elsif\s+p_course_id\s*=\s*'kelhuri-grammar-20'",
+    complete_fn.group(1) if complete_fn else "",
+    re.IGNORECASE,
+)
+if not orthography_branch:
+    errors.append("complete_lesson baseline must include the orthography-kurdik branch.")
+else:
+    expected_groups = (
+        "'038.html','039.html','040.html','041.html','042.html','043.html','044.html'",
+        "'046.html','047.html','048.html','049.html','050.html','051.html'",
+        "'052.html','053.html','054.html','055.html','056.html','057.html'",
+    )
+    for group in expected_groups:
+        if group not in orthography_branch.group(1):
+            errors.append(f"Orthography logical lesson grouping is missing: {group}")
+    if not re.search(r"completed_count\s*>=\s*total_count", complete_fn.group(1) if complete_fn else "", re.IGNORECASE):
+        errors.append("complete_lesson must compare logical completed_count with courses.total_lessons.")
+
 if errors:
     print("Supabase bootstrap schema validation failed:")
     for error in errors:
