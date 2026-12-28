@@ -130,6 +130,8 @@ window.ZANSTI_GET_SUPABASE_CLIENT = window.ZANSTI_GET_SUPABASE_CLIENT || functio
     return (href||"").split("?")[0].split("#")[0].split("/").pop().toLowerCase();
   }
   function courseIdForTarget(target){
+    if(/^laki-course-1-lesson-\d{2}\.html$/.test(target)) return "laki-course-1";
+    if(/^laki-course-2-lesson-\d{2}\.html$/.test(target)) return "laki-course-2";
     if(/^kurmanji-course-1-lesson-\d{2}\.html$/.test(target)) return "kurmanji-course-1";
     if(/^kurmanji-course-2-lesson-\d{2}\.html$/.test(target)) return "kurmanji-course-2";
     if(/^kurmanji-dengnasi-lesson-\d{2}\.html$/.test(target)) return "kurmanji-dengnasi-27";
@@ -137,7 +139,7 @@ window.ZANSTI_GET_SUPABASE_CLIENT = window.ZANSTI_GET_SUPABASE_CLIENT || functio
   }
   function isProtectedLessonTarget(href){
     const target=targetOf(href);
-    return /^0(?:1[7-9]|[2-4]\d|5[0-8])\.html$/.test(target)||/^course-2-\d+\.html$/.test(target)||/^kurmanji-course-[12]-lesson-\d{2}\.html$/.test(target)||/^kurmanji-dengnasi-lesson-\d{2}\.html$/.test(target);
+    return /^laki-course-[12]-lesson-\d{2}\.html$/.test(target)||/^0(?:1[7-9]|[2-4]\d|5[0-8])\.html$/.test(target)||/^course-2-\d+\.html$/.test(target)||/^kurmanji-course-[12]-lesson-\d{2}\.html$/.test(target)||/^kurmanji-dengnasi-lesson-\d{2}\.html$/.test(target);
   }
   let supabaseReadyPromise=null;
   function loadScriptOnce(src,id){
@@ -189,6 +191,12 @@ window.ZANSTI_GET_SUPABASE_CLIENT = window.ZANSTI_GET_SUPABASE_CLIENT || functio
     return !error && data===true;
   }
   function lessonOrderFor(target){
+    if(/^laki-course-1-lesson-\d{2}\.html$/.test(target)){
+      return Array.from({length:9},(_,i)=>"laki-course-1-lesson-"+String(i+1).padStart(2,"0")+".html");
+    }
+    if(/^laki-course-2-lesson-\d{2}\.html$/.test(target)){
+      return Array.from({length:40},(_,i)=>"laki-course-2-lesson-"+String(i+1).padStart(2,"0")+".html");
+    }
     if(/^kurmanji-course-1-lesson-\d{2}\.html$/.test(target)){
       return Array.from({length:26},(_,i)=>"kurmanji-course-1-lesson-"+String(i+1).padStart(2,"0")+".html");
     }
