@@ -119,7 +119,7 @@ def source_inline_metrics(source: str) -> dict:
     counts = Counter()
     in_fence = False
     table_mode = False
-    for raw_line in source.replace("\\r\\n", "\\n").replace("\\r", "\\n").split("\\n"):
+    for raw_line in source.replace("\r\n", "\n").replace("\r", "\n").split("\n"):
         line = raw_line
         if FENCE.match(line):
             if not in_fence:
@@ -129,8 +129,7 @@ def source_inline_metrics(source: str) -> dict:
             continue
         if in_fence or not line.strip():
             continue
-        if (line.strip().startswith("|") and
-                TABLE_SEPARATOR.match(line) is not None):
+        if line.strip().startswith("|") and TABLE_SEPARATOR.match(line):
             table_mode = True
             continue
         if table_mode and is_table_row(line):
@@ -141,29 +140,31 @@ def source_inline_metrics(source: str) -> dict:
             if heading:
                 line = heading.group(2)
             elif line.strip().startswith(">"):
-                line = re.sub(r"^\\s*>\\s?", "", line)
+                line = re.sub(r"^\s*>\s?", "", line)
             else:
                 item = LIST_ITEM.match(line)
                 if item:
                     line = item.group(2)
-                elif re.match(r"^\\s{0,3}([-*_])(?:\\s*\\1){2,}\\s*$", line):
+                elif re.match(r"^\s{0,3}([-*_])(?:\s*\1){2,}\s*$", line):
                     continue
             fragments = [line]
         for fragment in fragments:
-            code_spans = re.findall(r"(?<!`)\`([^\`\\n]+)\`(?!`)", fragment)
+            code_pattern = r"(?<!\x60)\x60[^\x60\n]+\x60(?!\x60)"
+            code_spans = re.findall(code_pattern, fragment)
             counts["code"] += len(code_spans)
-            visible = re.sub(r"(?<!`)\`[^\`\\n]+\`(?!`)", "", fragment)
-            links = re.findall(r"\\[[^\\]]+\\]\\(https?://[^\\s)]+\\)", visible)
+            visible = re.sub(code_pattern, "", fragment)
+            link_pattern = r"\[[^\]]+\]\(https?://[^\s)]+\)"
+            links = re.findall(link_pattern, visible)
             counts["a"] += len(links)
-            visible = re.sub(r"\\[([^\\]]+)\\]\\(https?://[^\\s)]+\\)", r"\\1", visible)
+            visible = re.sub(r"\[([^\]]+)\]\(https?://[^\s)]+\)", r"\1", visible)
             for tag, pattern in (
-                ("strong", r"\\*\\*(.+?)\\*\\*"),
+                ("strong", r"\*\*(.+?)\*\*"),
                 ("del", r"~~(.+?)~~"),
-                ("em", r"(?<!\\*)\\*([^*\\n]+)\\*(?!\\*)"),
+                ("em", r"(?<!\*)\*([^*\n]+)\*(?!\*)"),
             ):
                 matches = re.findall(pattern, visible)
                 counts[tag] += len(matches)
-                visible = re.sub(pattern, r"\\1", visible)
+                visible = re.sub(pattern, r"\1", visible)
     return dict(counts)
 
 
