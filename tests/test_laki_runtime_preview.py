@@ -1,0 +1,54 @@
+"""Unit tests for the isolated Laki Markdown preview adapter."""
+import importlib.util
+from pathlib import Path
+import unittest
+
+SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "build_laki_runtime_preview.py"
+SPEC = importlib.util.spec_from_file_location("laki_preview", SCRIPT)
+MODULE = importlib.util.module_from_spec(SPEC)
+SPEC.loader.exec_module(MODULE)
+
+
+class MarkdownPreviewTests(unittest.TestCase):
+    def test_renders_basic_blocks_and_table(self):
+        source = """# سەردێڕ
+
+دەقێکی **گرنگ** و `token`.
+
+- یەک
+- دوو
+
+| A | B |
+|---|---|
+| x | y |
+
+> تێبینی
+"""
+        rendered = MODULE.render_markdown(source)
+        self.assertIn("<h1>سەردێڕ</h1>", rendered)
+        self.assertIn("<strong>گرنگ</strong>", rendered)
+        self.assertIn("<code>token</code>", rendered)
+        self.assertIn("<ul><li>یەک</li><li>دوو</li></ul>", rendered)
+        self.assertIn("<table>", rendered)
+        self.assertIn("<blockquote>", rendered)
+
+    def test_raw_html_is_escaped_not_executed(self):
+        rendered = MODULE.render_markdown('<script>alert("x")</script>\n\n<img src=x onerror=alert(1)>')
+        self.assertNotIn("<script>", rendered)
+        self.assertNotIn("<img", rendered)
+        self.assertIn("&lt;script&gt;", rendered)
+        self.assertIn("&lt;img", rendered)
+
+    def test_external_links_are_restricted_and_safe(self):
+        rendered = MODULE.render_markdown("[safe](https://example.org/a) [unsafe](javascript:alert(1))")
+        self.assertIn('href="https://example.org/a"', rendered)
+        self.assertIn('rel="noopener noreferrer"', rendered)
+        self.assertNotIn("javascript:", rendered)
+
+    def test_unclosed_fence_fails_closed(self):
+        with self.assertRaises(ValueError):
+            MODULE.render_markdown("```text\nnever closed")
+
+
+if __name__ == "__main__":
+    unittest.main()
