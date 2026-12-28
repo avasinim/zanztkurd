@@ -818,3 +818,21 @@
 **بڕیاری پاشکۆ:** Live smoke بۆ `4963fbfe` سەرکەوتووە؛ Pages deployment و سێ validationی سەرەکی بۆ mainی نوێ `ce1f796` سەرکەوتوون. ئەنجامی smokeی SHAی نوێتر بە جیاوازی وەک پشتڕاست‌نەکراوە هێڵدرایەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٦٥. ئەنجامی Pages و validation بۆ کۆمیتی b2306da — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+ئەم بەشە دۆخی پشکنینەکانی کۆمیتی b2306da50080701b21abaecbd6eba0f574a7638a تۆمار دەکات؛ ئەم کۆمیتە دوای PR #363 بووەتە main.
+
+### ٦٥.١. ئەنجامی بڵاوکردنەوە و validation
+- Pages build and deployment run 52233066536 بە success تەواو بوو؛ هەنگاوەکانی build، Deploy to GitHub Pages و Report Build Status سەرکەوتوون.
+- Validate Avasin Laki pathway integration run 52233068226، Validate lesson navigation run 52233068269، Enforce protected lesson noindex run 52233068258 و Validate Supabase bootstrap schema run 52233068521 هەموویان بە success تەواو بوون.
+
+### ٦٥.٢. سنووری ئەنجام
+- لە لیستی workflowەکانی mainدا Live dashboard smokeێکی نوێ بۆ SHAی b2306da نەدۆزرایەوە؛ بۆیە ئەنجامی smokeی کۆمیتی پێشوو بە ئەم SHAیە نادەبەسترێتەوە.
+- ئەنجامی Pages و validationەکان بەڵگەی deployment و تاقیکردنەوە ئۆتۆماتیکییەکانن؛ بەڵگەی پشکنینی بینراوی دەستیی RTL، مۆبایل، چاپ و accessibility نین.
+- پشکنینی زانستیی تەواوی وانەکان و یەکلاکردنەوەی سیلابسی مێژوویی هێشتا کاری جیاوازن. هیچ گۆڕانکاریی دەقی وانە یان داتای production لەم پاشکۆیەدا نەکرا.
+
+**بڕیاری پاشکۆ:** GitHub Pages و چوار validationی سەرەکی بۆ b2306da سەرکەوتوون. Live smoke بۆ هەمان SHA و پشکنینی دەستی/زانستی بە جیاوازی وەک کاری ماوە تۆمار کران.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
