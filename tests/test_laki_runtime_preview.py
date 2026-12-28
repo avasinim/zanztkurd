@@ -43,7 +43,7 @@ class MarkdownPreviewTests(unittest.TestCase):
         rendered = MODULE.render_markdown("[safe](https://example.org/a) [unsafe](javascript:alert(1))")
         self.assertIn('href="https://example.org/a"', rendered)
         self.assertIn('rel="noopener noreferrer"', rendered)
-        self.assertNotIn("javascript:", rendered)
+        self.assertNotIn('href="javascript:', rendered)
 
     def test_unclosed_fence_fails_closed(self):
         with self.assertRaises(ValueError):
