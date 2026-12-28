@@ -67,6 +67,21 @@ for number, filename in enumerate(EXPECTED, start=1):
     if re.search(r"^#{1,6}\s*(?:ڕاهێنان|تاقیکردنەوە|پرسیاری خوێندکار)", content, re.M):
         errors.append(f"{filename}: سەردێڕی ڕاهێنان/تاقیکردنەوە لە وانەدا هەیە")
 
+# Apply the same legacy-term guard to every learner draft and every published lesson page.
+STUDENT_FACING_FILES = [
+    *(f"learner-drafts/lesson-{number:02d}.md" for number in range(1, 21)),
+    *(f"lesson-{number:02d}.html" for number in range(1, 21)),
+]
+for relative in STUDENT_FACING_FILES:
+    path = COURSE / relative
+    if not path.is_file():
+        errors.append(f"{relative}: فایلی خوێندکار ونە")
+        continue
+    content = path.read_text(encoding="utf-8")
+    for term in FORBIDDEN:
+        if term in content:
+            errors.append(f"{relative}: زاراوەی کۆنی قەدەغەکراو هەیە: {term}")
+
 # Keep the explicitly requested spelling corrections in student-facing material.
 REQUESTED_SPELLING_CHECKS = {
     "learner-drafts/lesson-01.md": ("ڕێنووسی", "گشتییەکان", "دەنگیی"),
