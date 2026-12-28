@@ -144,9 +144,13 @@ end;
 $$;
 
 revoke all on function public.admin_list_users() from public;
+revoke all on function public.admin_list_users() from anon;
 revoke all on function public.admin_list_enrollments() from public;
+revoke all on function public.admin_list_enrollments() from anon;
 revoke all on function public.admin_list_progress() from public;
+revoke all on function public.admin_list_progress() from anon;
 revoke all on function public.admin_set_enrollment_status(uuid,text,text) from public;
+revoke all on function public.admin_set_enrollment_status(uuid,text,text) from anon;
 
 grant execute on function public.admin_list_users() to authenticated;
 grant execute on function public.admin_list_enrollments() to authenticated;
