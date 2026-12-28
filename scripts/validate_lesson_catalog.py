@@ -45,7 +45,7 @@ def main() -> int:
         )
         for href, title, count in shortcuts:
             pattern = re.compile(
-                r'<a class="kelhuri-course-shortcut" href="' + re.escape(href) + r'">(.*?)</a>',
+                r'<a class="language-choice" href="' + re.escape(href) + r'">(.*?)</a>',
                 re.S,
             )
             matches = pattern.findall(catalog_html)
