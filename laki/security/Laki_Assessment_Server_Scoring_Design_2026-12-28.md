@@ -1,0 +1,93 @@
+# Laki assessment: server-side scoring design
+Date: 2026-12-28
+Status: design proposal only; not deployed
+
+## Why this is required
+
+The repository is public. The current 49 assessment JSON files contain 245 `correctOption` fields and 245 grading `explanation` fields. Those values are publicly readable from the repository. The learner HTML preview currently has no detected answer-key structure, but that does not make the assessment source private.
+
+There is a second integrity issue: the recovered production definition for `public.lesson_quiz_results` grants authenticated users their own INSERT and UPDATE operations, and the recovered policies check row ownership rather than whether the submitted score was actually earned. A browser client can therefore be treated as untrusted for `passed`, `score`, `total_questions`, and `passed_at`. RLS ownership alone does not prove a score.
+
+## Required trust boundaries
+
+1. Browser sends only a lesson key and selected option IDs. It never sends a user ID, score, pass flag, total question count, correct option, or explanation.
+2. Edge Function validates the bearer token with Supabase Auth and obtains the user ID from the validated JWT only.
+3. Edge Function verifies an active enrollment and that the lesson belongs to that enrolled Laki course. This cannot be enabled until the Laki course IDs and lesson rows exist and the current production access policy is reconciled.
+4. The grading key is stored server-side. No anon/authenticated role receives SELECT access to it; no client policy is created for the key table.
+5. The Edge Function compares submitted option IDs to server-held keys and computes score, total, pass state, and pass timestamp itself.
+6. Only the server/service role may insert or update quiz-result rows. Authenticated learners may read only their own result rows.
+7. Rate limiting, attempt idempotency, duplicate question/answer rejection, payload size limits, and audit logging are required.
+
+## Suggested data separation
+
+- Learner-safe assessment table or view: lesson key, assessment version, question IDs, prompts, and option IDs/text only.
+- Server-only key table: lesson key, assessment version, question ID, correct option ID, and grading-only explanation.
+- Result table: user ID, lesson key, assessment version, score, total, pass state, attempt ID, and server-generated timestamps.
+
+Do not put the server-only key table in a schema exposed to PostgREST unless the API exposure and grants are explicitly proven safe. If a public-schema table is used for operational reasons, enable RLS, create no anon/authenticated policies, revoke all table privileges from anon/authenticated, and grant only the server role. The service-role secret must exist only in Edge Function secrets and must never be embedded in the browser bundle or repository.
+
+## Existing result-table policy change required
+
+Before scored quizzes are enabled:
+- Remove authenticated INSERT, UPDATE, and DELETE privileges/policies on `public.lesson_quiz_results`.
+- Retain authenticated SELECT only for the row where `user_id = auth.uid()`.
+- Permit result writes only through the trusted server path.
+- Add database constraints such as `score <= total_questions` and consistent pass-state invariants, but do not rely on constraints alone to authenticate the score.
+- Verify owner/admin operational access separately and preserve least privilege.
+
+The recovered production SQL is evidence, not an executable migration. Production migration history is currently inconsistent with the local migration directory. Do not repair migration history, push, reset, apply SQL, or write production data until original migration history and SQL are reconciled.
+
+## Proposed request/response contract
+
+Request:
+```json
+{
+  "lessonKey": "laki-course-1-lesson-01.html",
+  "answers": [
+    { "questionId": "q1", "optionId": "b" }
+  ]
+}
+```
+
+The function derives the user identity from the validated JWT. It rejects unknown lesson keys, inactive/missing enrollment, duplicate question IDs, unknown option IDs, missing/extra questions, oversized payloads, and unsupported assessment versions.
+
+Response (after server-side grading):
+```json
+{
+  "attemptId": "server-generated-id",
+  "score": 4,
+  "totalQuestions": 5,
+  "passed": false
+}
+```
+
+Never return correct option IDs or grading-only explanations in the response. Learner feedback must be a separate, deliberately reviewed safe field.
+
+## Acceptance tests before any activation
+
+- Anonymous request rejected.
+- Invalid/expired JWT rejected.
+- User A cannot submit as User B.
+- User without active enrollment rejected.
+- Course 1 user cannot submit Course 2 assessment without its own enrollment.
+- Unknown lesson key and stale assessment version rejected.
+- Duplicate, missing, extra, and unknown option IDs rejected.
+- Forged `score`, `passed`, `total_questions`, `passed_at`, and `user_id` fields ignored or rejected.
+- Authenticated client cannot INSERT/UPDATE/DELETE result rows directly.
+- Authenticated client cannot SELECT any answer key or grading explanation.
+- Server calculates and stores result; learner can SELECT only their own result.
+- Rate-limit and replay/idempotency behavior tested.
+- Full synthetic end-to-end test passes in a security-matched staging environment.
+
+## Release blockers
+
+1. Move the current grading material out of public repository and plan Git-history cleanup with explicit approval; do not assume deleting current files erases public history or caches.
+2. Resolve production migration-history drift with original migration evidence; no blind migration repair.
+3. Create and validate Laki course records and lesson content in staging.
+4. Implement the trusted Edge Function and private key store.
+5. Close client-side quiz-result write privileges.
+6. Pass the acceptance suite above before production activation.
+
+## Explicit non-actions in this change
+
+No SQL was executed. No database rows, RLS policies, migrations, Edge Functions, assessment JSON, Git history, enrollment, or progress records were changed. This document is a design artifact only.
