@@ -67,6 +67,27 @@ for number, filename in enumerate(EXPECTED, start=1):
     if re.search(r"^#{1,6}\s*(?:ڕاهێنان|تاقیکردنەوە|پرسیاری خوێندکار)", content, re.M):
         errors.append(f"{filename}: سەردێڕی ڕاهێنان/تاقیکردنەوە لە وانەدا هەیە")
 
+# Keep the explicitly requested spelling corrections in student-facing material.
+REQUESTED_SPELLING_CHECKS = {
+    "learner-drafts/lesson-01.md": ("ڕێنووسی", "گشتییەکان", "دەنگیی"),
+    "learner-drafts/lesson-03.md": ("ڕێنووسی",),
+    "learner-drafts/lesson-04.md": ("ڕێنووسی",),
+    "learner-drafts/lesson-20.md": ("دەنگییەکان", "ڕێنووس"),
+    "lesson-03.html": ("ڕێنووسی",),
+    "lesson-04.html": ("ڕێنووسی",),
+    "lesson-08.html": ("ڕێنووسی",),
+    "lesson-20.html": ("دەنگییەکان",),
+}
+for relative, forbidden_spellings in REQUESTED_SPELLING_CHECKS.items():
+    path = COURSE / relative
+    if not path.is_file():
+        errors.append(f"{relative}: فایلی پشکنینی شێوەنووس ونە")
+        continue
+    content = path.read_text(encoding="utf-8")
+    for spelling in forbidden_spellings:
+        if spelling in content:
+            errors.append(f"{relative}: شێوەنووسی پێشوو ماوەتەوە: {spelling}")
+
 readme = (COURSE / "README.md").read_text(encoding="utf-8")
 audit = (COURSE / "CONTENT_AUDIT.md").read_text(encoding="utf-8")
 sources = (COURSE / "SOURCE_REGISTER.md").read_text(encoding="utf-8")
