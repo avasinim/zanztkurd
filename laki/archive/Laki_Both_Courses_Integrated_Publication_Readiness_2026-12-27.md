@@ -793,3 +793,28 @@
 **بڕیاری پاشکۆ:** دۆخی Live smoke و Pages deployment لە `in_progress` بۆ `success` نوێ کرایەوە و هەردوو run ID و SHAی کۆمیتی تاقیکراو تۆمار کران. هیچ دەقی وانە، سیلابس یان داتای production لەم پاشکۆیەدا نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٦٤. نوێکردنەوەی ئەنجامی Live smoke و Pages deployment — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+ئەم بەشە دوو ئەنجامی جیاواز تۆمار دەکات و SHAی هەر workflowێک بە ڕوونی جیا دەکاتەوە.
+
+### ٦٤.١. Live smoke بۆ کۆمیتی 4963fbfe
+- Live dashboard smoke run `52232396685` لەسەر کۆمیتی `4963fbfee8924cfbb979016089fd97c82b989` بە `success` تەواو بوو.
+- jobی `probe` و هەنگاوی `Probe public dashboard routes` هەردووکیان بە `success` تەواو بوون.
+- ئەم ئەنجامە دۆخی پێشووی `in_progress` بۆ ئەو SHAیە بە سەرکەوتوویی کۆتایی پێ دەهێنێت؛ بەڵام نابێت وەک Live smokeی کۆمیتی دواتری main بخوێندرێتەوە.
+
+### ٦٤.٢. Pages deployment و validation بۆ mainی نوێ
+- کۆمیتی main لە پشکنینی دوایین: `ce1f79686027a20e712c247fe338e08455b826a0`.
+- Pages build and deployment run `52232499569` بۆ ئەم SHAیە بە `success` تەواو بوو؛ هەنگاوەکانی `build`، `deploy` و `report-build-status` سەرکەوتوون.
+- Validate Avasin Laki pathway integration run `52232501855`، Validate lesson navigation run `52232501747` و Enforce protected lesson noindex run `52232501796` هەموویان بۆ هەمان SHA بە `success` تەواو بوون.
+- Supabase Preview لە checkەکانی ئەم کۆمیتەدا `skipped` بوو؛ ئەمە نە بەڵگەی migrationی سەرکەوتووە و نە بەڵگەی گۆڕانکاریی production. هیچ migration یان داتای production لەم کارەدا دەستکاری نەکرا.
+
+### ٦٤.٣. سنووری ئەنجام
+- Live smokeی سەرەوە تەنیا کۆمیتی `4963fbfe` دەگرێتەوە؛ Pages deployment و validationی بەشی ٦٤.٢ بۆ mainی نوێ `ce1f796` پشتڕاست کراونەتەوە. لە ئەنجامی بەردەستدا Live smokeی جیاواز بۆ `ce1f796` پشتڕاست نەکراوەتەوە.
+- سەرکەوتنی workflowەکان جێگرەوەی پشکنینی بینراوی دەستیی RTL، مۆبایل، چاپ و accessibility نییە.
+- پشکنینی زانستیی هەموو وانەکان و یەکلاکردنەوەی سیلابسی مێژوویی هێشتا کاری جیاوازن؛ ئەم پاشکۆیە تەنیا دۆخی CI و deployment تۆمار دەکات.
+
+**بڕیاری پاشکۆ:** Live smoke بۆ `4963fbfe` سەرکەوتووە؛ Pages deployment و سێ validationی سەرەکی بۆ mainی نوێ `ce1f796` سەرکەوتوون. ئەنجامی smokeی SHAی نوێتر بە جیاوازی وەک پشتڕاست‌نەکراوە هێڵدرایەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
