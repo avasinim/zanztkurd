@@ -140,18 +140,29 @@ jobs:
           path: ${{ runner.temp }}/pages-candidate/
           if-no-files-found: error
           retention-days: 7
+  prepare:
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy == true && github.ref == 'refs/heads/main'
+    needs: stage
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+    steps:
+      - name: Download curated candidate
+        uses: actions/download-artifact@v4
+        with:
+          name: curated-pages-candidate-without-laki-assessments-${{ github.run_id }}
+          path: ${{ runner.temp }}/pages-candidate
       - name: Configure GitHub Pages
-        if: github.event_name == 'workflow_dispatch' && inputs.deploy == true && github.ref == 'refs/heads/main'
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
-        if: github.event_name == 'workflow_dispatch' && inputs.deploy == true && github.ref == 'refs/heads/main'
         uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/pages-candidate
 
   deploy:
     if: github.event_name == 'workflow_dispatch' && inputs.deploy == true && github.ref == 'refs/heads/main'
-    needs: stage
+    needs: prepare
     runs-on: ubuntu-latest
     permissions:
       pages: write
