@@ -6,13 +6,13 @@
 
 ## ١. هاوتاکردنی دوو نموونە لەگەڵ کتێبی بنەڕەتی
 
-دەقی کتێبی Sara Belelli (2021) لە بەشی §4.3.2، بەشی descriptive determinative compounds، هەردوو فۆرمی māŋašöw و pīražin و واتاکانیان دەهێنێت. هەروەها لە §3.1.5.2، پەڕەی چاپکراوی 86، -a- بە morphological linker وەسف دەکات و جیاوازیی لەگەڵ compound marker =a ڕوون دەکاتەوە.
+دەقی کتێبی Sara Belelli (2021) لە بەشی §4.3.2، بەشی descriptive determinative compounds، هەردوو فۆرمی māŋašöw و pīražin و واتاکانیان دەهێنێت. لە شیکردنەوەدا تەنیا māŋašöw بە -a- پەیوەستکراوە؛ pīražin بە pīr + žin هاتووە و -a-ی تێدا نییە. هەروەها لە §3.1.5.2، پەڕەی چاپکراوی 86، -a- بە morphological linker وەسف دەکات و جیاوازیی لەگەڵ compound marker =a ڕوون دەکاتەوە.
 
 | خانە | نموونەی ١ | نموونەی ٢ |
 |---|---|---|
 | فۆرمی سەرچاوە | māŋašöw | pīražin |
 | بەشەکان بە پێی سەرچاوە | māŋ ‘moon’ + šöw ‘night’ | pīr ‘old’ + žin ‘woman’ |
-| پەیوەستکەری ناوخۆیی | -a- لە فۆرمەکەدا | -a- لە فۆرمەکەدا |
+| پەیوەستکەری ناوخۆیی | -a- هەیە | نییە؛ pīr + žin |
 | واتای سەرچاوە | ‘moonlight night’ | ‘old woman, old lady’ |
 | ڕیزبەندی | qualifier پێش qualified | qualified پێش qualifier |
 | پۆلێنی بەڵگەدار | descriptive determinative compound؛ noun + noun | descriptive determinative compound؛ پۆلێنی ناوخۆیی بە ئاگادارییەوە |
@@ -44,4 +44,23 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamb
 PDF ـی کراوەی زانکۆی بامبێرگ: https://fis.uni-bamberg.de/server/api/core/bitstreams/78dfee78-f166-440d-86ca-efb2d0001faa/content
 
 ---
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٦. چاکسازیی وردی پەیوەستکەری ناوخۆیی — ٢٩ی کانوونی یەکەمی ٢٠٢٦
+
+پشکنینی دووبارەی تۆماری سەرچاوەی *Harsini Compounding — Source-Verified Correction Note* و دەقی §4.3.2ی Belelli (2021) نیشانیدا کە خشتەی بەشی ١ی ئەم audit ـە هەڵەیەکی بچوکی شیکاری هەبوو: فۆرمی `pīražin` بە هەڵە وەک `pīr + -a- + žin` تۆمار کرابوو.
+
+**ڕاستکردنەوە:**
+- `māŋašöw` = `māŋ + -a- + šöw`; پەیوەستکەری ناوخۆیی `-a-` هەیە.
+- `pīražin` = `pīr + žin`; لە شیکردنەوەی سەرچاوەدا `-a-` نییە.
+- هەردوو فۆرم compound ـی دیاریکەریی وەسفین لە Harsini؛ بەڵام بوونی `-a-` لە یەکێکدا نابێت بۆ ئەوی تر بگوازرێتەوە.
+- `=a` لە compound marker ـی گروپی ناو هەروا لە `-a-`ی ناوخۆی compound جیاوازە.
+
+بەشی ١ی خشتەکە نوێ کرایەوە تا خانەی پەیوەستکەر بۆ `pīražin` بە «نییە» دیاری بکرێت. تێبینیی پۆلێنی سەرچاوە لە بەشی ٢دا بە ئاگادارییەوە پارێزراوە؛ ئەم چاکسازییە هیچ سەردێڕێکی کتێب ناگۆڕێت.
+
+**کاریگەری:** دەقی ڕەشنووسی Topic20 و ئەم audit ـە چاک کرانەوە. هیچ فۆرمی سەرچاوە، ژمارەی وانە، assessment، runtime، enrollment، progress یان Supabase ناگۆڕێت.
+
+**سەرچاوە:** Belelli (2021), §4.3.2, p. 225؛ §3.1.5.2, p. 86؛ هەروەها پاشکۆی پشکنینی بەڵگەیی ئاڤاسین بۆ compounding، 2026-12-09.
+
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
