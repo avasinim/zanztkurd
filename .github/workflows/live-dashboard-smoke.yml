@@ -145,6 +145,10 @@ jobs:
                 then :; else path_ok=0; ok=0; fi
                 if [[ "$path" == courses/kelhuri-grammar/lesson-01.html ]]; then
                   grep -Fq "نوسین و پیت" "$file" || { path_ok=0; ok=0; }
+                  grep -Fq "مۆرفیم بچووکترین بەشی وشەیە" "$file" || {
+                    echo "Live lesson 01 does not contain the current learner-facing morphology definition."
+                    path_ok=0; ok=0
+                  }
                   if grep -Fq "نووسین و پیت" "$file"; then
                     echo "Avasin spelling regression in lesson 01"
                     path_ok=0; ok=0
@@ -206,6 +210,10 @@ jobs:
                 grep -Fq "پێنج کۆرسی ڕێک‌خراوەوە" "$file" || { path_ok=0; ok=0; }
                 grep -Fq "courses/kelhuri-grammar/index.html" "$file" || { path_ok=0; ok=0; }
                 grep -Fq "kelhuri-orthography.html" "$file" || { path_ok=0; ok=0; }
+                if grep -Fq "kelhuri-grammar-research.html" "$file"; then
+                  echo "Internal Kelhuri research register must not be linked from the learner learning portal."
+                  path_ok=0; ok=0
+                fi
                 grep -Fq "ڕێک‌خستنی" "$file" || { path_ok=0; ok=0; }
                 grep -Fq "شی‌کردنەوە" "$file" || { path_ok=0; ok=0; }
                 if grep -Fq "ڕێکخستن" "$file" || grep -Fq "شیکردنەوە" "$file"; then
