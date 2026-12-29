@@ -237,3 +237,24 @@ A follow-up read-only check ran inside explicit read-only transactions with `SET
 **Updated conclusion:** the public feedback view's intended read behavior is not established, and the absence of a SELECT policy is a concrete reason to investigate whether the view is intentionally non-readable. Because the base table is empty, the role-context count result is inconclusive about actual intended content visibility. Do not add a SELECT policy or change view security mode without confirming the product's intended privacy boundary.
 
 No data was inserted or modified. Role changes were transaction-local and read-only; each transaction was rolled back.
+
+
+## Academic feedback: historical intent and final access boundary clarified
+
+A further read-only comparison retrieved the archived production SQL for migrations `20261010090000_secure_public_academic_feedback_and_totals` and `20261014073809_restrict_legacy_academic_feedback_public_read`, then compared those statements with the current production catalog.
+
+### Findings
+
+- The earlier migration deliberately created a public SELECT policy on `academic_feedback`, limited SELECT to the public projection columns (`id`, `author_name`, `body`, `created_at`), and created `academic_feedback_public` as a `security_invoker=true` view.
+- The later migration `20261014073809_restrict_legacy_academic_feedback_public_read` explicitly drops that public SELECT policy. The current catalog matches this later restriction: the only current policy on `academic_feedback` is authenticated INSERT; there is no SELECT policy for anon or authenticated.
+- Column-level SELECT grants on the four projection columns remain for anon/authenticated, but grants do not override RLS. Consequently, the current public view returning zero rows is consistent with the later intentional policy removal; it is not evidence by itself of a broken grant or accidental drift.
+- The previously unidentified aggregate is a table, not a view: `academic_reaction_totals`. It has RLS enabled, anon/authenticated SELECT grants, and a public-read policy. Its current values are `agree = 0` and `like = 1`.
+- Current row counts are zero for `academic_feedback` and `academic_feedback_public`. `academic_reactions` contains one row. No individual reaction identity is publicly selectable.
+
+### Revised assessment
+
+The earlier follow-up item describing `academic_feedback_public` as potentially unintentionally unreadable is superseded. The production history shows a deliberate later restriction of public feedback reads. Do not restore public SELECT or alter the view security mode unless the product owner explicitly changes the intended privacy policy.
+
+The earlier note that no aggregate *view* was found remains technically true, but the follow-up now identifies the intended aggregate *table* `academic_reaction_totals`; this item is resolved.
+
+All queries were read-only. No data, grants, policies, views, functions, settings, or migration history were changed. The archived SQL files are reconstructed evidence, not original migration bytes and must not be executed.
