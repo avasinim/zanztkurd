@@ -144,3 +144,28 @@ PR #519 بەڕێگای نمرەدانی لای browser لە خوێنەری گش�
 ئەم پاشکۆیە تەنیا بەڵگەی گۆڕانکارییەکان و دۆخی CI نوێ دەکاتەوە. هیچ runtime registration، assessment import، Supabase write، migration repair، enrollment یان production data change ئەنجام نەدراوە. بە تایبەتی، شکستی `Supabase Preview` و هەڵوەشاندنەوەی `deploy` بە شێوەی ڕوون تۆمار کراون؛ سەرکەوتنی static validation نابێت بە چالاکبوونی کۆرس یان deployment لێک بدرێتەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ١٠. پاشکۆی پشکنینی Topic 06/15 و دۆخی CI — ٢٩ی کانوونی یەکەمی ٢٠٢٦
+
+### پشکنینی ناوەڕۆکی Topic 06
+پەڕگەی `Course1_Proposed_Topic06_Grapheme_Evidence_and_Inventory_Method_Learner_Draft_2026-12-23.md` دووبارە خوێندرایەوە. ناوەڕۆکەکە جیاوازیی نێوان فۆرمی سەرچاوە، دەنگ، ترانسکریپشن، شیکردنەوەی فۆنۆلۆژی و گرافیمی کاندید دەپارێزێت. نموونەکانی DEMO بە ڕوونی ساختە و ڕێکارین و هیچ ئەلفبێ یان گرافیمی لەکی پەسەند ناکات. بڕیاری پۆلێنکردن: وەک پاشکۆ/مۆدیولی ڕێکار بمێنێتەوە، نە وانەی ژمارەدار.
+
+### پشکنینی ناوەڕۆکی Topic 15
+ڕەشنووسی `Course1_Proposed_Topic15_Sound_Writing_Correspondence_Evidence_Learner_Draft_2026-12-23.md` جیاوازیی فۆرمی سەرچاوە، ترانسکریپشن، segmentation و gloss دەپارێزێت و هاوتاییی یەک‌بەیەک دانانێت. بەڵام کەیس‌ستەدیی کۆرپەسەکە نموونەی وشەیی locatorدار لە خودی کۆرپەس نادات؛ بۆیە هیچ بانگەشەی هاوتاییی دەنگ/گرافیم لەو وانەیەوە پشتڕاست ناکرێتەوە. بڕیاری پۆلێنکردن: ڕەشنووسی پێشنیارکراو بمێنێتەوە تا نموونەی ڕاستەقینە و locatorی چاپ/دەنگ زیاد بکرێت؛ نابێت بە یاسای ڕێنووسی پەسەندکراو بڵاو بکرێتەوە.
+
+### پشکنینی CIی commitی `76652b802c0d6fae9a545af14324b242e694212e`
+لە کاتی نووسینی ئەم پاشکۆیە:
+- `build`: success
+- `validate`: success
+- `validate-laki-pathway`: success
+- `preview-adapter`: success
+- `enforce-noindex`: success
+- `Supabase Preview`: failure؛ هەمان کێشەی migration-history drift.
+- `probe`: لە پشکنین‌دابوو.
+- `deploy`: queued؛ ئەم دۆخە بەڵگەی deploymentی تەواو نییە.
+
+### بڕیاری پاراستن
+ئەم پاشکۆیە تەنیا پشکنینی ناوەڕۆک و دۆخی CI تۆمار دەکات. هیچ ژمارەی وانە، سیلابسی فەرمی، inventoryی گرافیم، assessment، runtime key، enrollment، Supabase schema یان production data ناگۆڕێت. چالاکسازیی learner runtime هێشتا بە migration governance، course registration، mappingی وانەکان و assessment security وەستاوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
