@@ -565,3 +565,12 @@ Commit:
 - وەرگرتنی دەقی گشتیی وانەی ٩ دوای deployment هێشتا سطرە کۆنەکەی پوختە پیشان دەدا؛ بۆیە ئەو گۆڕانکارییەی پوختە لە live text ـدا هێشتا پشتڕاست نەکراوەتەوە.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-772-2026-12-28-LIVE-SMOKE-FINAL-RESULT.md`.
 
+
+## 2026-12-29 — پشکنینی هاوتاییی assessment و دۆخی GitHub Pages
+- پشکنینی دستی PR #668 (وانەی ٢٩): ٥/٥ پرسیار، هەڵبژاردە و کلیلی وەڵام هاوتان؛ `=DRCT` و `=IND` جیا کراونەتەوە و `EU?`ی نموونەی (341) بە نادیاری ماوەتەوە؛ PR هێشتا Draft/open.
+- پشکنینی PR #673 (وانەی ٣٥)، #674 (وانەی ٣٦) و #675 (وانەی ٣٧): هەر یەک ٥/٥ پرسیار هاوتان؛ هەرسێ PR داخراون و merge نەکراون.
+- PR #703 (Course 1، وانەکانی 01 و 06–09): assessment parity و schema checks، 241 پرسیار لە 49 assessment؛ 5 workflow سەرکەوتوو؛ PR Draft/open.
+- PR #704: workflowی opt-inی curated Pages artifact؛ 230 entries، 0 Laki assessment JSON، تەنها reader.html لە Laki و 20 وانەی کەڵهوڕ؛ 5 workflow سەرکەوتوو؛ PR Draft/open و deployment نەکراوە.
+- پشکنینی Pages دەرخستی workflowی بنەڕەتی دوای mergeی #688/#689 و runی 52531563993 artifactی repository root بە `path: .`ی deploy کردووە؛ staging artifactی پاککراو نەبوو. Pages source هێشتا پێویستی بە گۆڕینی owner بۆ GitHub Actions هەیە؛ ئەم settingە نەگۆڕدراوە.
+- scored assessments هێشتا ناچالاکن؛ دۆخی public repository و گەیشتنی مێژووی Git بە answer keys هێشتا مەترسییە. هیچ production DB، migration، student data، secret، Pages setting یان runtime دەست‌کاری نەکرا.
+- پاشکۆی ورد: `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md`.
