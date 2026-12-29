@@ -31,6 +31,22 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
         self.assertTrue(report["publicSourceContainsGradingMaterial"])
         self.assertFalse(report["scoredQuizSafeToDeploy"])
 
+    def test_rejects_answer_key_that_does_not_match_an_option(self):
+        manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
+        assessment_path = ROOT / manifest["courses"][0]["lessons"][0]["assessmentFile"]
+        assessment = json.loads(assessment_path.read_text(encoding="utf-8"))
+        assessment["questions"][0]["correctOption"] = "not-an-option"
+        with self.assertRaisesRegex(ValueError, "does not match"):
+            security.validate_assessment(assessment, assessment_path)
+
+    def test_rejects_duplicate_question_ids(self):
+        manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
+        assessment_path = ROOT / manifest["courses"][0]["lessons"][0]["assessmentFile"]
+        assessment = json.loads(assessment_path.read_text(encoding="utf-8"))
+        assessment["questions"][1]["id"] = assessment["questions"][0]["id"]
+        with self.assertRaisesRegex(ValueError, "duplicate question ID"):
+            security.validate_assessment(assessment, assessment_path)
+
     def test_rejects_answer_key_structure_in_learner_html(self):
         with tempfile.TemporaryDirectory() as temp:
             preview_path = Path(temp) / "preview.json"
