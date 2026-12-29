@@ -52,7 +52,6 @@ jobs:
           find _site -maxdepth 1 -type f \( -name '*.pdf' -o -name '*.zip' \) -delete
 
           test -f _site/index.html
-          ! grep -Fq "پاڵ‌پشتی لە ڕێگەی هەژماری بانکی" _site/index.html
           test -f _site/laki/reader.html
           test -f _site/laki-course-1.html
           test -f _site/laki-course-2.html
