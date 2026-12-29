@@ -422,3 +422,9 @@
 - Pages workflowی بنەڕەتی artifactی root (`path: .`)ی deploy کردووە؛ Pages source هێشتا branch-based ـە و دەبێت owner بگۆڕێت بۆ GitHub Actions. تا پشتڕاستکردنەوە، mergeی main و deploymentی curated ڕاگیراون.
 - Scored assessments ناچالاکن؛ هیچ production Supabase، migration، student data، secret، Pages setting یان runtime دەست‌کاری نەکرا.
 - وردەکاری: `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md`.
+
+
+## نوێکردنەوەی پاشکۆی #773 — PR #666 (2026-12-29)
+- وانەی ٢٧: Q1–Q4 لە تاقیکردنەوەدا لەگەڵ دەقی فێرخواز هاوتانن؛ Q5 mismatchی وشەیی لە هەڵبژاردەی B هەیە («ڕیزبەندی» بەرامبەر «شوێن»)، هەرچەند کلیلی وەڵام دروستە.
+- کۆمێنتی پشکنین زیاد کرا؛ پێنج workflowی CI success؛ PR #666 هێشتا Draft/open و merge نەکراوە.
+- پاشکۆی ورد: `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md`، بەشی ٨.
