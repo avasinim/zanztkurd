@@ -11,7 +11,7 @@ import audit_laki_learner_draft_readiness as audit
 
 
 class LakiLearnerDraftReadinessTests(unittest.TestCase):
-    def make_fixture(self, directory, ending="گردەکۆ و کۆکردنەوە: سابیر ژاکاو", placeholder=""):
+    def make_fixture(self, directory, ending="گردەکۆ و کۆکردنەوە: سابیر ژاکاو", placeholder="", question_count=5):
         root = Path(directory)
         source = root / "lesson.md"
         assessment = root / "lesson.json"
@@ -25,7 +25,7 @@ class LakiLearnerDraftReadinessTests(unittest.TestCase):
         assessment.write_text(json.dumps({
             "schemaVersion": 1,
             "lessonFile": "lesson.md",
-            "questions": [{ "id": str(i), "prompt": "Q", "explanation": "E" } for i in range(5)]
+            "questions": [{ "id": str(i), "prompt": "Q", "explanation": "E" } for i in range(question_count)]
         }), encoding="utf-8")
         return {"number": 1, "sourceFile": "lesson.md", "assessmentFile": "lesson.json"}
 
@@ -35,6 +35,21 @@ class LakiLearnerDraftReadinessTests(unittest.TestCase):
             with patch.object(audit, "ROOT", Path(directory)):
                 result = audit.inspect_lesson("laki-course-1", lesson)
             self.assertEqual(result["status"], "pass", result["errors"])
+
+    def test_source_aligned_quiz_question_counts_can_vary(self):
+        for count in (3, 5, 7):
+            with self.subTest(question_count=count), tempfile.TemporaryDirectory() as directory:
+                lesson = self.make_fixture(directory, question_count=count)
+                with patch.object(audit, "ROOT", Path(directory)):
+                    result = audit.inspect_lesson("laki-course-1", lesson)
+                self.assertEqual(result["status"], "pass", result["errors"])
+
+    def test_empty_assessment_fails(self):
+        with tempfile.TemporaryDirectory() as directory:
+            lesson = self.make_fixture(directory, question_count=0)
+            with patch.object(audit, "ROOT", Path(directory)):
+                result = audit.inspect_lesson("laki-course-1", lesson)
+            self.assertTrue(any("at least one question" in error for error in result["errors"]))
 
     def test_markdown_bold_closing_line_passes(self):
         with tempfile.TemporaryDirectory() as directory:
