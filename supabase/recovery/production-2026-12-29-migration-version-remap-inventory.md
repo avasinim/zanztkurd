@@ -194,8 +194,8 @@ These five affect RLS/search_path or policy cleanup and need current policy/func
 - 12 of the 13 same-name candidates are exact SQL matches to local files at different version prefixes.
 - 1 same-name candidate (`enforce_lesson_completion_prefix`) is materially divergent: production includes an enrollment guard in `can_read_lesson_content`; the local counterpart does not.
 - 10 additional different-name candidates are exact SQL matches to local files at different version prefixes.
-- 20 production-only records have no direct exact local-file match established by this audit (the 5 above plus 15 records reviewed in earlier batches). This does not prove that no later migration or current database object provides equivalent behavior.
+- 33 production-only records have no direct exact local-file match established by this audit (the 5 above plus 28 records from the first two batches, for which statement-level candidate matching against all local files has not yet been completed). This does not prove that no later migration or current database object provides equivalent behavior.
 
-Therefore, the audit establishes **22 exact SQL remap candidates, 1 confirmed SQL divergence, and 20 unresolved/no-direct-file-match records** among the 56 production-only versions. The 22 exact matches are not automatically safe to remap: the local duplicate timestamp collision, full migration ordering, current schema state, and the separately documented divergence still require a controlled recovery design.
+Therefore, the audit establishes **22 exact SQL remap candidates, 1 confirmed SQL divergence, and 33 unresolved/no-direct-file-match records** among the 56 production-only versions. The 22 exact matches are not automatically safe to remap: the local duplicate timestamp collision, full migration ordering, current schema state, and the separately documented divergence still require a controlled recovery design.
 
 No database objects, migration history, project settings, secrets, or executable migration files were changed.
