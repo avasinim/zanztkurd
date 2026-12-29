@@ -86,7 +86,7 @@
     },
     {
       "id": "q5",
-      "prompt": "کام فۆرم لە دەقی PDFی Belelli لە لاپەڕەی ٦٣دا تۆمار کراوە؟",
+      "prompt": "text layerی PDFی Belelli لە لاپەڕەی ٦٣ کام فۆرم دەخوێنێتەوە؟",
       "options": [
         {
           "id": "a",
@@ -101,8 +101,8 @@
           "text": "هەردووکیان وەک دوو variantی یەکسان"
         }
       ],
-      "correctOption": "b",
-      "explanation": "گۆڕینی qwi بۆ gwi لە پشکنینی دەقی چاپکراو پشتڕاست کراوەتەوە؛ qwi.rān.xwan هەڵەی OCRی پێشووترە، نەک variantێکی هاوتای چاپی."
+      "correctOption": "a",
+      "explanation": "text layerی PDF لە p.63 فۆرمی qwi.rān.xwan دەخوێنێتەوە. بەبێ پشکنینی وێنەی چاپکراو ناتوانرێت gwi بە دڵنیایی فۆرمی چاپکراو یان qwi هەڵەی OCR ناوزەد بکرێت."
     }
   ]
 }
