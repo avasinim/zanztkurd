@@ -37,12 +37,19 @@ class LakiLearnerDraftReadinessTests(unittest.TestCase):
             self.assertEqual(result["status"], "pass", result["errors"])
 
     def test_source_aligned_quiz_question_counts_can_vary(self):
-        for count in (3, 5, 6):
+        for count in (3, 5, 7):
             with self.subTest(question_count=count), tempfile.TemporaryDirectory() as directory:
                 lesson = self.make_fixture(directory, question_count=count)
                 with patch.object(audit, "ROOT", Path(directory)):
                     result = audit.inspect_lesson("laki-course-1", lesson)
                 self.assertEqual(result["status"], "pass", result["errors"])
+
+    def test_empty_assessment_fails(self):
+        with tempfile.TemporaryDirectory() as directory:
+            lesson = self.make_fixture(directory, question_count=0)
+            with patch.object(audit, "ROOT", Path(directory)):
+                result = audit.inspect_lesson("laki-course-1", lesson)
+            self.assertTrue(any("at least one question" in error for error in result["errors"]))
 
     def test_markdown_bold_closing_line_passes(self):
         with tempfile.TemporaryDirectory() as directory:
