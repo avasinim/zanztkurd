@@ -259,3 +259,22 @@ The five remaining production-only records without a direct local-file match wer
 - No remapping, replay, migration repair, schema change, policy change, data write, setting change, or secret access was performed.
 
 All queries in this follow-up were read-only.
+
+
+## Superseding clarification: academic feedback privacy and site-owner predicate
+
+This section supersedes the earlier tentative wording in the "Follow-up items" and "Academic feedback/reactions" sections above where those sections suggested the public feedback view might simply be broken or that its intended public-read behavior was unknown.
+
+### Academic feedback
+
+The archived production migration sequence establishes the intent more clearly: migration `20261010090000_secure_public_academic_feedback_and_totals` introduced public feedback reading, while the later migration `20261014073809_restrict_legacy_academic_feedback_public_read` deliberately dropped the public SELECT policy. The current catalog matches that later restriction. The zero-row role-context test is therefore not evidence of a broken public view; the absence of a base-table SELECT policy reflects the later privacy boundary. Do not restore public SELECT or alter the view's security mode absent an explicit product decision to change that boundary.
+
+The aggregate is the `academic_reaction_totals` table, not a view. Its current public-readable aggregate contains only aggregate values; the individual reaction identity remains protected. These findings supersede the earlier exploratory note that the aggregate might be missing.
+
+### Site-owner predicate
+
+A fresh read-only inspection of the production `is_site_owner()` function confirms that it is `SECURITY DEFINER`, uses an empty `search_path`, and returns true for either a matching `site_owners.user_id = auth.uid()` row **or** a hard-coded email-based fallback. The literal is deliberately omitted from this report. The owner registry currently contains one row.
+
+Consequently, the owner registry is **not currently the sole authority** for this predicate. This is a material governance/design dependency: changing or removing the fallback could affect access for the account relying on it, while leaving it in place means owner authorization is not exclusively registry-controlled. No change was made. Before any future removal, confirm the intended owner account is represented in the registry and prepare a reviewed, tested transition that preserves authorized access. Do not expose the literal in public audit artifacts.
+
+All checks in this section were read-only. No function, grant, policy, row, setting, or migration history was changed.
