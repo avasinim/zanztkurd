@@ -85,3 +85,36 @@ These seven production versions match their corresponding local SQL files byte-f
 The five candidates reviewed in the earlier pass also matched exactly. Exact statement equality does not by itself authorize changing production migration history: the duplicate local version prefix remains unresolved, and the overall mapping still needs a controlled, separately approved recovery plan.
 
 No database, migration history, schema, project setting, secret, or executable migration was changed during this comparison.
+
+
+## First 15 of the 43 remaining production-only records: statement review
+
+The production SQL statements for the first 15 unmapped records (versions `20261007133042` through `20261009171955`) were retrieved read-only and inspected by purpose. None has a local migration file with the same migration name. This is a scope-limited review; it does not prove that no later migration or current schema object provides equivalent behavior.
+
+| Production version | Migration | Initial classification |
+|---|---|---|
+| 20261007133042 | harden_security_definer_rpc_permissions | Security-sensitive function EXECUTE grants/revokes |
+| 20261007135545 | preserve_completed_course_enrollments | Enrollment RPC behavior; later enrollment migrations exist |
+| 20261008053944 | add_course_fk_indexes_and_optimize_rls | Two course-id indexes |
+| 20261008054015 | optimize_user_rls_auth_uid_initplan | Recreates owner-scoped RLS policies using initplan-friendly auth.uid() |
+| 20261008054043 | make_site_owner_table_only_authority | Replaces site-owner predicate with site_owners-table lookup |
+| 20261008055104 | align_course_completion_and_harden_rpc | Security-definer lesson completion RPC and course sequencing |
+| 20261008060447 | restore_owner_admin_editor_roles | Sensitive account-role restoration; contains a personal email literal in production SQL, intentionally not reproduced here |
+| 20261008061315 | harden_rpc_search_paths_preserve_signatures | Security-definer admin RPC definitions and search-path hardening |
+| 20261008113217 | protect_lesson_content | Creates lesson_content table, RLS, and authenticated read policy |
+| 20261008140945 | allow_completed_enrollments_to_read_lessons | Expands lesson-content read policy to completed enrollments |
+| 20261008141312 | add_student_enrollment_access_rpc | Adds student_has_enrollment security-definer RPC |
+| 20261009084023 | allow_verified_phone_course_enrollment | Replaces enrollment RPC to accept email- or phone-verified accounts |
+| 20261009084950 | allow_phone_verified_lesson_completion | Guarded text replacement in complete_lesson verification check |
+| 20261009091718 | enforce_course1_owner_sequential_completion | Replaces lesson completion RPC with sequencing and completion logic |
+| 20261009171955 | create_student_scoped_quiz_results | Creates student-scoped quiz result table and RLS policies |
+
+### Priority and handling
+
+- **Highest review priority:** RPC EXECUTE grants, security-definer functions, search_path, lesson-content RLS, enrollment checks, and student quiz-result policies. These affect authorization and data access.
+- **Sensitive historical SQL:** the role-restoration record includes a personal email literal. Any further archival or quotation must redact it; the original production history remains the authoritative source.
+- **No replay recommendation:** these records are historical evidence, not a deployment queue. Several later production records alter the same functions/policies, so applying an early historical statement today could regress behavior.
+- **No schema equivalence conclusion:** current object definitions, policy catalogs, grants, and the complete migration chain must be compared before deciding whether any behavior is already represented by current local files.
+- **Remaining scope:** 28 of the 43 production-only records have not yet received this statement-level review.
+
+No database objects, migration history, project settings, secrets, or executable migration files were changed.
