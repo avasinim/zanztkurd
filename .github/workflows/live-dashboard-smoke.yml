@@ -121,6 +121,14 @@ jobs:
                 then :; else path_ok=0; ok=0; fi
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'src="../../supabase-config.js?v=20261226-kelhuri-progress"' "$file" || {
+                  echo "Kelhuri lesson is missing the Supabase client configuration include: $path"
+                  path_ok=0; ok=0
+                }
+                grep -Fq 'src="kelhuri-progress.js?v=20261226-1"' "$file" || {
+                  echo "Kelhuri lesson is missing the authenticated progress controller include: $path"
+                  path_ok=0; ok=0
+                }
                 if python3 - "$file" "$path" <<'PY'
           import sys
           html = open(sys.argv[1], encoding="utf-8").read()
