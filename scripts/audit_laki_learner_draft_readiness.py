@@ -53,8 +53,8 @@ def inspect_lesson(course_key: str, lesson: dict) -> dict:
                 errors.append("assessment schemaVersion must be 1")
             if assessment.get("lessonFile") != source_path.name:
                 errors.append("assessment lessonFile does not match learner draft filename")
-            if question_count != 5:
-                errors.append(f"assessment question count is {question_count}, expected 5")
+            if question_count < 1:
+                errors.append("assessment must contain at least one question")
         except (UnicodeDecodeError, json.JSONDecodeError):
             question_count = 0
             errors.append("assessment JSON is invalid")

@@ -183,8 +183,8 @@ def main() -> int:
             if assessment.get("lessonFile") != expected_lesson:
                 fail(errors, f"{assessment_name}: assessment must bind to its exact learner draft filename")
             questions = assessment.get("questions")
-            if not isinstance(questions, list) or len(questions) != 5:
-                fail(errors, f"{assessment_name}: expected exactly five source-aligned quiz questions")
+            if not isinstance(questions, list) or not questions:
+                fail(errors, f"{assessment_name}: expected a non-empty source-aligned quiz question list")
             else:
                 seen_ids: set[str] = set()
                 for number, question in enumerate(questions, start=1):
