@@ -413,3 +413,12 @@
 - Pages deployment run `52316169336` و Live dashboard smoke run `52316171435` بۆ کۆمیتی `b354d87` هەردووکیان success.
 - وەرگرتنی دەقی وانەی ٩ هێشتا پوختەی کۆن پیشان دەدا؛ گۆڕانی سطرە نوێیەکە بە live text پشتڕاست نەکراوەتەوە.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-772-2026-12-28-LIVE-SMOKE-FINAL-RESULT.md`.
+
+## پاشکۆی #773 — هاوتاییی assessment و ڕێڕەوی Pages (2026-12-29)
+- PR #668 وانەی ٢٩: ٥/٥ هاوتان؛ `=DRCT`/`=IND` جیا کراونەتەوە و `EU?` بە نادیاری ماوەتەوە؛ Draft/open.
+- PR #673 وانەی ٣٥، #674 وانەی ٣٦، #675 وانەی ٣٧: هەر یەک ٥/٥ هاوتان؛ داخراون و merge نەکراون.
+- PR #703: Course 1 وانەکانی 01 و 06–09، 241 پرسیار/49 assessment؛ 5 CI success؛ Draft/open.
+- PR #704: curated Pages workflowی opt-in، 230 entries و 0 Laki assessment JSON؛ 5 CI success؛ Draft/open، deployment نەکراوە.
+- Pages workflowی بنەڕەتی artifactی root (`path: .`)ی deploy کردووە؛ Pages source هێشتا branch-based ـە و دەبێت owner بگۆڕێت بۆ GitHub Actions. تا پشتڕاستکردنەوە، mergeی main و deploymentی curated ڕاگیراون.
+- Scored assessments ناچالاکن؛ هیچ production Supabase، migration، student data، secret، Pages setting یان runtime دەست‌کاری نەکرا.
+- وردەکاری: `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md`.
