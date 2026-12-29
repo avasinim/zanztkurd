@@ -60,5 +60,50 @@ class MarkdownPreviewTests(unittest.TestCase):
             MODULE.render_markdown("```text\nnever closed")
 
 
+    def test_assessments_allow_lesson_specific_question_counts(self):
+        import json
+        import tempfile
+
+        for count in (3, 5, 6):
+            with self.subTest(question_count=count), tempfile.TemporaryDirectory() as folder:
+                assessment_path = Path(folder) / "assessment.json"
+                questions = [
+                    {
+                        "id": f"q{index}",
+                        "prompt": f"Question {index}",
+                        "options": [
+                            {"id": "a", "text": "A"},
+                            {"id": "b", "text": "B"},
+                        ],
+                        "correctOption": "a",
+                        "explanation": "Grounded explanation",
+                    }
+                    for index in range(1, count + 1)
+                ]
+                assessment_path.write_text(
+                    json.dumps({
+                        "schemaVersion": 1,
+                        "lessonFile": "lesson.md",
+                        "questions": questions,
+                    }),
+                    encoding="utf-8",
+                )
+                parsed, _ = MODULE.validate_assessment(assessment_path, "lesson.md")
+                self.assertEqual(len(parsed["questions"]), count)
+
+        with tempfile.TemporaryDirectory() as folder:
+            assessment_path = Path(folder) / "empty.json"
+            assessment_path.write_text(
+                json.dumps({
+                    "schemaVersion": 1,
+                    "lessonFile": "lesson.md",
+                    "questions": [],
+                }),
+                encoding="utf-8",
+            )
+            with self.assertRaisesRegex(ValueError, "non-empty assessment question list"):
+                MODULE.validate_assessment(assessment_path, "lesson.md")
+
+
 if __name__ == "__main__":
     unittest.main()
