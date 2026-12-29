@@ -223,3 +223,17 @@ A read-only catalog query inspected current RLS policies and table grants for co
 4. **RPC behavioral coverage:** function definitions were inspected, but no role-switched execution tests were run. Do not infer end-to-end authorization from catalog metadata alone.
 
 This snapshot does not establish that the database is wholly secure or insecure. It records current catalog facts and follow-up checks only. All queries were read-only; no grants, policies, functions, data, settings, or migration history were changed.
+
+
+## Academic feedback/reactions: follow-up role-context verification
+
+A follow-up read-only check ran inside explicit read-only transactions with `SET LOCAL ROLE anon` and `SET LOCAL ROLE authenticated`.
+
+- Both roles returned `visible_rows = 0` from `academic_feedback_public`.
+- The underlying `academic_feedback` table currently has zero rows, so this test cannot distinguish an intentionally empty public feed from a view blocked by underlying-table RLS.
+- Current RLS catalog shows only an authenticated INSERT policy on `academic_feedback`; there is no SELECT policy for anon or authenticated in the inspected policy list. The view is `security_invoker=true`, and its grants alone do not bypass the underlying table's RLS.
+- Current `academic_reactions` has authenticated INSERT, SELECT-own-row, and DELETE-own-row policies. It contains one row. No public aggregate view was found among public views with academic/feedback names.
+
+**Updated conclusion:** the public feedback view's intended read behavior is not established, and the absence of a SELECT policy is a concrete reason to investigate whether the view is intentionally non-readable. Because the base table is empty, the role-context count result is inconclusive about actual intended content visibility. Do not add a SELECT policy or change view security mode without confirming the product's intended privacy boundary.
+
+No data was inserted or modified. Role changes were transaction-local and read-only; each transaction was rolled back.
