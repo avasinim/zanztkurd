@@ -105,5 +105,15 @@ class MarkdownPreviewTests(unittest.TestCase):
                 MODULE.validate_assessment(assessment_path, "lesson.md")
 
 
+    def test_preview_summary_counts_all_linked_assessments_and_questions(self):
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as folder:
+            summary = MODULE.build(Path(folder))
+        self.assertEqual(summary["lessonCount"], 49)
+        self.assertEqual(summary["assessmentCount"], 49)
+        self.assertEqual(summary["assessmentQuestionCount"], 244)
+
+
 if __name__ == "__main__":
     unittest.main()
