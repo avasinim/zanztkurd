@@ -1,0 +1,56 @@
+name: Stage GitHub Pages without Laki assessment keys
+
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "laki/assessments/**"
+      - "laki/**"
+      - "laki-course-1.html"
+      - "laki-course-2.html"
+      - ".github/workflows/stage-pages-without-laki-assessments.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Build a non-deployed Pages candidate without assessment JSON
+        shell: bash
+        run: |
+          set -euxo pipefail
+          out="${RUNNER_TEMP}/pages-candidate"
+          mkdir -p "$out"
+          source_count="$(find laki/assessments -maxdepth 1 -type f -name '*.json' | wc -l)"
+          echo "Found $source_count source assessment JSON files."
+          test "$source_count" -eq 49
+          git archive HEAD | tar -x -C "$out"
+          rm -rf "$out/laki/assessments"
+          test -f "$out/index.html"
+          test -f "$out/laki/reader.html"
+          test -f "$out/laki-course-1.html"
+          test -f "$out/laki-course-2.html"
+          staged_count="$(find "$out" -type f -path '*/laki/assessments/*.json' | wc -l)"
+          echo "Found $staged_count assessment JSON files in candidate."
+          test "$staged_count" -eq 0
+          cat > "$out/PAGES-CANDIDATE-SECURITY-AUDIT.txt" <<EOF
+          status=staged_not_deployed
+          source_assessment_json_count=$source_count
+          candidate_assessment_json_count=$staged_count
+          preserved_routes=index.html,laki/reader.html,laki-course-1.html,laki-course-2.html
+          deployment=not_performed
+          pages_settings=unchanged
+          EOF
+          cat "$out/PAGES-CANDIDATE-SECURITY-AUDIT.txt"
+      - name: Upload inspectable candidate (no deployment)
+        uses: actions/upload-artifact@v4
+        with:
+          name: pages-candidate-without-laki-assessments-${{ github.run_id }}
+          path: ${{ runner.temp }}/pages-candidate/
+          if-no-files-found: error
+          retention-days: 7
