@@ -62,14 +62,14 @@ Supabase documents that a history version without a matching migration file fail
 
 A direct comparison was completed against the production `schema_migrations.statements` records for all 13 candidates. Seven additional candidates were compared in this pass; six were exact matches, and one was materially different. Together with the five previously inspected candidates, the resulting classification is:
 
-- **12 of 13** same-name candidates have production SQL statement text exactly matching the local file at a different version prefix.
-- **1 of 13** is materially different: production version `20261123091305`, `enforce_lesson_completion_prefix`, versus local file `20261123230000_enforce_lesson_completion_prefix.sql`.
+- **12 of 13** same-name candidates have production SQL statement text exactly matching the local file at a different version prefix after trimming outer whitespace.
+- **1 of 13** (`20261123091305` production versus local `20261123230000_enforce_lesson_completion_prefix.sql`) is not byte-for-byte identical, but a fresh direct comparison of the full production `statements` array with the local file found the SQL bodies identical after removing line comments and normalizing whitespace. The differing text is limited to comments/formatting; both versions contain the same active/completed-enrollment guard in `can_read_lesson_content`.
 
-### Confirmed divergence: lesson access enrollment guard
+### Correction: lesson access enrollment guard
 
-The production `can_read_lesson_content(text,text)` function checks that a non-owner user has an active or completed enrollment for the requested course before checking the lesson sequence. The local file's corresponding function returns after the owner check and then validates course/lesson ordering and completed-prefix progress, but does **not** contain the same enrollment guard.
+An earlier version of this report incorrectly stated that the local `can_read_lesson_content(text,text)` definition omitted the active/completed-enrollment guard. This was false. A fresh read-only query of production `supabase_migrations.schema_migrations` for version `20261123091305`, compared directly with the current local file, confirmed normalized SQL equality. Both definitions reject non-owner users without an active or completed enrollment before checking lesson order.
 
-This is a material access-control difference. The local file must not be treated as an equivalent replacement for the production migration record, and the two versions must not be remapped or replayed as though interchangeable. This finding is based on direct SQL statement text comparison, not a live authorization test.
+Accordingly, this candidate is **not a confirmed access-control divergence**. It is a normalized SQL-equivalence candidate, but it remains subject to the separate duplicate local version-prefix collision described above. No authorization test was performed and no migration history change is proposed.
 
 ### Exact matches in the completed pass
 
@@ -196,7 +196,7 @@ These five affect RLS/search_path or policy cleanup and need current policy/func
 - 10 additional different-name candidates are exact SQL matches to local files at different version prefixes.
 - 33 production-only records have no direct exact local-file match established by this audit (the 5 above plus 28 records from the first two batches, for which statement-level candidate matching against all local files has not yet been completed). This does not prove that no later migration or current database object provides equivalent behavior.
 
-Therefore, the audit establishes **22 exact SQL remap candidates, 1 confirmed SQL divergence, and 33 unresolved/no-direct-file-match records** among the 56 production-only versions. The 22 exact matches are not automatically safe to remap: the local duplicate timestamp collision, full migration ordering, current schema state, and the separately documented divergence still require a controlled recovery design.
+Therefore, the audit establishes **22 byte-exact SQL remap candidates, 1 additional normalized SQL-equivalence candidate (comments/formatting differ), 0 confirmed SQL divergences in the reviewed same-name cohort, and 33 unresolved/no-direct-file-match records** among the 56 production-only versions. The 22 exact matches are not automatically safe to remap: the local duplicate timestamp collision, full migration ordering, current schema state, and the separately documented divergence still require a controlled recovery design.
 
 No database objects, migration history, project settings, secrets, or executable migration files were changed.
 
@@ -310,3 +310,8 @@ The read-only production snapshot also recorded:
 - `academic_reaction_totals`: `agree = 0`, `like = 1`.
 
 These counts are point-in-time observations, not a guarantee of future values. The one reaction's identity is not included in this report. This completes the factual follow-up originally recorded in PR #655 while retaining the corrected privacy interpretation above.
+
+
+## Correction log — 2026-12-29
+
+A fresh direct read-only query of production migration version `20261123091305` retrieved the complete `statements` array. Comparing it with local `20261123230000_enforce_lesson_completion_prefix.sql` after removing SQL line comments and normalizing whitespace produced identical SQL bodies. The previous enrollment-guard divergence finding was incorrect and is superseded by the correction above. The raw texts are not byte-identical because comments and formatting differ. The duplicate local timestamp collision remains unresolved; no migration remapping, repair, replay, or database write was performed.
