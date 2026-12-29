@@ -18,8 +18,10 @@ jobs:
   stage:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout current main as the Pages source
         uses: actions/checkout@v4
+        with:
+          ref: main
       - name: Build a curated, non-deployed Pages candidate
         shell: bash
         run: |
@@ -52,6 +54,7 @@ jobs:
           find "$out" -maxdepth 1 -type f \( -name '*.pdf' -o -name '*.zip' \) -delete
 
           test -f "$out/index.html"
+          ! grep -Fq "پاڵ‌پشتی لە ڕێگەی هەژماری بانکی" "$out/index.html"
           test -f "$out/laki/reader.html"
           test -f "$out/laki-course-1.html"
           test -f "$out/laki-course-2.html"
