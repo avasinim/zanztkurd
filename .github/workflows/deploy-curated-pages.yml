@@ -29,6 +29,16 @@ jobs:
           mkdir -p _site "$linked/docs" "$linked/courses/kelhuri-grammar"
           source_count="$(find laki/assessments -maxdepth 1 -type f -name '*.json' | wc -l | tr -d ' ')"
           test "$source_count" -eq 49
+
+          # Fail closed until the public homepage contains no bank-account details.
+          if grep -Eq '[0-9]{4}[[:space:]-]?[0-9]{4}[[:space:]-]?[0-9]{4}[[:space:]-]?[0-9]{4}' index.html; then
+            echo "Refusing Pages release: homepage contains a bank-card-number pattern."
+            exit 1
+          fi
+          if grep -Fq 'سابیر تەیموربەیگی' index.html; then
+            echo "Refusing Pages release: homepage contains a cardholder identifier."
+            exit 1
+          fi
           cp docs/KURMANJI-COURSE-2-OWNER-DECISION-REGISTER-AND-FINAL-SIGNOFF-CHECKLIST-2026-11-23.md "$linked/docs/"
           cp docs/KURMANJI-COURSE-2-TERMINOLOGY-STANDARD-2026-11-23.md "$linked/docs/"
           cp -a courses/kelhuri-grammar/. "$linked/courses/kelhuri-grammar/"
