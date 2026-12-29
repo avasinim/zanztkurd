@@ -25,20 +25,55 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          set -euo pipefail
+          linked="${RUNNER_TEMP}/pages-linked"
+          mkdir -p _site "$linked/docs" "$linked/courses/kelhuri-grammar"
           source_count="$(find laki/assessments -maxdepth 1 -type f -name '*.json' | wc -l | tr -d ' ')"
           test "$source_count" -eq 49
-          mkdir -p _site
+          cp docs/KURMANJI-COURSE-2-OWNER-DECISION-REGISTER-AND-FINAL-SIGNOFF-CHECKLIST-2026-11-23.md "$linked/docs/"
+          cp docs/KURMANJI-COURSE-2-TERMINOLOGY-STANDARD-2026-11-23.md "$linked/docs/"
+          cp -a courses/kelhuri-grammar/. "$linked/courses/kelhuri-grammar/"
           git archive HEAD | tar -x -C _site
-          rm -rf _site/laki/assessments
-          test ! -e _site/laki/assessments
+
+          # Remove repository engineering, recovery, assessment, and research material.
+          rm -rf _site/.github _site/scripts _site/supabase _site/tests _site/docs _site/laki _site/courses
+          mkdir -p _site/laki _site/courses/kelhuri-grammar _site/docs
+          cp laki/reader.html _site/laki/reader.html
+          cp -a "$linked/courses/kelhuri-grammar/." _site/courses/kelhuri-grammar/
+          cp "$linked/docs/"*.md _site/docs/
+
+          # Keep only browser-delivered lesson pages and their public index.
+          find _site/lessons -type f ! -name '*.html' ! -name 'index.json' -delete
+          find _site/lessons -depth -type d -empty -delete
+          # Course lesson pages are self-contained HTML; retain their required styles/scripts only.
+          find _site/courses/kelhuri-grammar -type f ! -name '*.html' ! -name '*.css' ! -name '*.js' -delete
+          find _site/courses/kelhuri-grammar -depth -type d -empty -delete
+          # Keep the existing public changelog link, but no repository handoff/recovery files.
+          find _site -maxdepth 1 -type f -name '*.md' ! -name 'CHANGELOG.md' -delete
+          find _site -maxdepth 1 -type f \\( -name '*.pdf' -o -name '*.zip' \\) -delete
+
           test -f _site/index.html
           test -f _site/laki/reader.html
           test -f _site/laki-course-1.html
           test -f _site/laki-course-2.html
+          test -f _site/courses/kelhuri-grammar/index.html
+          test -f _site/courses/kelhuri-grammar/lesson-01.html
+          test -f _site/docs/KURMANJI-COURSE-2-OWNER-DECISION-REGISTER-AND-FINAL-SIGNOFF-CHECKLIST-2026-11-23.md
+          test ! -e _site/.github
+          test ! -e _site/supabase
+          test ! -e _site/scripts
+          test ! -e _site/tests
+          test ! -e _site/laki/assessments
+          test "$(find _site/laki -type f | wc -l | tr -d ' ')" -eq 1
+          test "$(find _site -type f -path '*/laki/assessments/*.json' | wc -l | tr -d ' ')" -eq 0
+          test "$(find _site -type f -path '*/supabase/*' | wc -l | tr -d ' ')" -eq 0
+          test "$(find _site -type f \\( -name '*.zip' -o -name '*.pdf' \\) | wc -l | tr -d ' ')" -eq 0
+
           cat > _site/PAGES-SECURITY-RELEASE.txt <<EOF
           release=curated_pages_without_laki_assessments
           source_assessment_json_count=$source_count
           published_assessment_json_count=0
+          excluded_repository_material=.github,scripts,supabase,tests,laki-private-sources,repository-archives,PDF-and-ZIP-files
           source_branch=main
           EOF
       - name: Configure Pages
