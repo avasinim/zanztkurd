@@ -81,8 +81,9 @@ jobs:
           grep -Fq '## وانەی ٠١:' "${RUNNER_TEMP}/laki-reader-smoke.md"
 
           python - <<'PY'
+          import os
           from pathlib import Path
-          index = Path("${RUNNER_TEMP}/pages-candidate/courses/kelhuri-grammar/index.html").read_text(encoding="utf-8")
+          index = (Path(os.environ["RUNNER_TEMP"]) / "pages-candidate/courses/kelhuri-grammar/index.html").read_text(encoding="utf-8")
           for number in range(1, 21):
               route = f'href="lesson-{number:02d}.html"'
               assert route in index, f"Missing learner route: {route}"
