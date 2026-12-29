@@ -40,3 +40,14 @@ The current Laki reader does not load assessment JSON or render scored questions
 - This audit reviewed repository visibility, the assessment security audit script, the Laki reader, the Pages staging workflow, and the proposed PR #641 diff.
 - It did not download and manually inspect all 49 assessment JSON payloads or exhaustively scan every Git object and historical commit for duplicate copies of answer keys.
 - No repository visibility, history, Pages configuration, database, student data, or assessment runtime was changed.
+
+
+## Follow-up: reachable Git history check
+
+A GitHub commit-history query for `laki/assessments/` returned **67 commits** (the API's full result for this path at the time of review), spanning from the latest observed assessment-path change on 2026-12-29 back to the initial structured assessment pilot commit:
+
+- Initial observed assessment-path commit: `d70e56568872ed0355aded0ce3ea0d5dc60371a3` — 2026-12-27, “feat(laki): add structured interactive assessment pilot (#273)”.
+- Latest observed assessment-path commit at review: `277cd98c9dd7939d079020e53ed66c558918852c` — 2026-12-29.
+- The history query for the Course 1 Lesson 01 assessment file returned two commits, including its initial assessment addition `b9de00ad1dd8a1cecbaddc6b8d82389842c7a72d` and a subsequent assessment update `0266120708111c463dc24a7d50ccbbf7d36e2484`.
+
+This confirms that assessment files have a reachable history in the public repository, not just a current-tree copy. The query was path-scoped; it is not an exhaustive scan of every Git object, fork, cache, or external mirror. A full history-remediation plan must therefore be handled carefully and verified separately.
