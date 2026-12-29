@@ -33,8 +33,10 @@ jobs:
     steps:
       - name: Checkout candidate source
         uses: actions/checkout@v4
-      - name: Build curated, non-deployed Pages candidate
+      - name: Build curated Pages candidate
         shell: bash
+        env:
+          INPUT_DEPLOY: ${{ inputs.deploy }}
         run: |
           set -euo pipefail
           out="${RUNNER_TEMP}/pages-candidate"
