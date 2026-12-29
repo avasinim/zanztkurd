@@ -111,3 +111,36 @@ PR #519 بەڕێگای نمرەدانی لای browser لە خوێنەری گش�
 **بڕیاری پاشکۆ:** پێشکەوتنی ناوەڕۆک، پشکنینی ساختاری ٤٩ وانە، بەڵگەی توێژینەوە و recovery audit بە یەک تۆمار کۆکرانەوە. پەڕە گشتییەکان بڵاوکراونەتەوە؛ چالاکسازیی learner runtime و production هێشتا بەهۆی بۆشاییی registration، assessment security و migration governance ڕانەگەیشتووە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+
+## ٩. پاشکۆی نوێکردنەوەی Course1 و پشکنینی CI — ٢٨ی کانوونی یەکەمی ٢٠٢٦
+
+### چاکسازییە تێکەڵکراوەکان
+- PR #619: ڕوونکردنەوەی بەڵگەی Table 5ی بزوێنی /i/ لە وێنەی چاپکراوی p.54؛ پاشکۆی inventory نوێ کراوەتەوە. تێکەڵکراوە.
+- PR #621: لە وانەی ٠٤ پرسیاری ٨ بە «text layerی PDF» سنووردار کرا؛ وەڵامی `qwi.rān.xwan` لەگەڵ assessment JSON یەکسانە. کلیلی پرسیاری ٥ بێ گۆڕانکاریی ناخوازی گەڕێندرایەوە. تێکەڵکراوە.
+- PR #622: پاشکۆی Course1 بۆ پشکنینی وانەکانی ٠٤ و ٠٧–٠٩ و سنووری بەڵگە زیاد کرا؛ تەنیا فایلێکی ئەرشیفی Markdown گۆڕا. تێکەڵکراوە بە commit `37cdab1499a3cb6d4b291358a008061785de588d`.
+- پشکنینی کۆمیتی PR #622: `validate`، `preview-adapter` و `validate-laki-pathway` سەرکەوتوون؛ `Supabase Preview` بەهۆی دۆخی preview جێبەجێ نەکرا لە PR.
+
+### پشکنینی دوای تێکەڵکردن
+لە check-runی کۆمیتی main بە SHAی `37cdab1499a3cb6d4b291358a008061785de588d`:
+- `build`: success
+- `preview-adapter`: success
+- `validate`: success
+- `validate-laki-pathway`: success
+- `enforce-noindex`: success
+- `report-build-status`: success
+- `Supabase Preview`: failure؛ هەمان کێشەی ناسراوی migration versions not found in local migrations directory.
+- `deploy`: cancelled؛ بۆیە ئەم check-runە بەڵگەی deployی تەواو نییە.
+- `probe`: لە کاتی تۆمارکردنی ئەم پاشکۆیەدا in progress بوو؛ لە ئەنجامی deploymentدا هیچ بانگەشەیەک ناکرێت.
+
+### دۆخی ناوەڕۆکی Course1
+- ٩ وانەی ژمارەدار و assessmentی هەر یەک لە manifestدا هەن؛ هەموو runtime ID و lesson key ـەکان بە مەبەست `null` ـن.
+- مۆدیولی «سیستەمی نووسین و ڕێنووسی پڕۆژەی ئاڤاسین» و چەند ڕەشنووسی Topic 06/15/20/24/25 لە readerدا وەک پاشکۆ/پێشنیار بەردەستن؛ ئەمانە نابێت بە وانەی ژمارەدار و پەسەندکراو هەژمار بکرێن.
+- سیلابسی مێژوویی ٢٥ بابەت بە تەواوی بە ناونیشان و ناوەڕۆکی تاک‌تاک نەگەڕێندراوەتەوە؛ هیچ ناونیشانێک لە خۆمانەوە دانانرێت.
+- جیاوازیی `qwi.rān.xwan` و `gwi.rān.xwan` لە text layer و وێنەی چاپکراوی p.63 هێشتا کراوەیە و پێویستی بە پشکنینی وێنەی ڕەسەن هەیە.
+
+### بڕیاری پاراستن
+ئەم پاشکۆیە تەنیا بەڵگەی گۆڕانکارییەکان و دۆخی CI نوێ دەکاتەوە. هیچ runtime registration، assessment import، Supabase write، migration repair، enrollment یان production data change ئەنجام نەدراوە. بە تایبەتی، شکستی `Supabase Preview` و هەڵوەشاندنەوەی `deploy` بە شێوەی ڕوون تۆمار کراون؛ سەرکەوتنی static validation نابێت بە چالاکبوونی کۆرس یان deployment لێک بدرێتەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
