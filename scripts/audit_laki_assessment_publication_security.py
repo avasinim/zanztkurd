@@ -13,6 +13,51 @@ import json
 from pathlib import Path
 
 
+def validate_assessment(data: dict, path: Path) -> dict:
+    questions = data.get("questions")
+    if not isinstance(questions, list) or not questions:
+        raise ValueError(f"{path}: questions must be a non-empty array.")
+    question_ids = set()
+    key_count = 0
+    explanation_count = 0
+    for index, question in enumerate(questions, start=1):
+        if not isinstance(question, dict):
+            raise ValueError(f"{path}: question {index} must be an object.")
+        question_id = question.get("id")
+        if not isinstance(question_id, str) or not question_id.strip():
+            raise ValueError(f"{path}: question {index} has no stable ID.")
+        if question_id in question_ids:
+            raise ValueError(f"{path}: duplicate question ID {question_id!r}.")
+        question_ids.add(question_id)
+        if not isinstance(question.get("prompt"), str) or not question["prompt"].strip():
+            raise ValueError(f"{path}: question {question_id} has no prompt.")
+        options = question.get("options")
+        if not isinstance(options, list) or len(options) < 2:
+            raise ValueError(f"{path}: question {question_id} must have at least two options.")
+        option_ids = set()
+        for option in options:
+            if not isinstance(option, dict):
+                raise ValueError(f"{path}: question {question_id} contains a malformed option.")
+            option_id = option.get("id")
+            if not isinstance(option_id, str) or not option_id.strip():
+                raise ValueError(f"{path}: question {question_id} has an option without an ID.")
+            if option_id in option_ids:
+                raise ValueError(f"{path}: question {question_id} has duplicate option ID {option_id!r}.")
+            option_ids.add(option_id)
+            if not isinstance(option.get("text"), str) or not option["text"].strip():
+                raise ValueError(f"{path}: question {question_id} has an option without text.")
+        correct_option = question.get("correctOption")
+        if not isinstance(correct_option, str) or correct_option not in option_ids:
+            raise ValueError(f"{path}: question {question_id} answer key does not match an option ID.")
+        key_count += 1
+        explanation = question.get("explanation")
+        if not isinstance(explanation, str) or not explanation.strip():
+            raise ValueError(f"{path}: question {question_id} has no grading explanation.")
+        explanation_count += 1
+    return {"questionCount": len(questions), "answerKeyCount": key_count,
+            "gradingExplanationCount": explanation_count}
+
+
 def audit(root: Path, preview_path: Path) -> dict:
     manifest_path = root / "laki/course-content-manifest.json"
     manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
@@ -30,27 +75,10 @@ def audit(root: Path, preview_path: Path) -> dict:
             if root.resolve() not in path.parents:
                 raise ValueError("Assessment path escaped repository root.")
             data = json.loads(path.read_text(encoding="utf-8"))
-            questions = data.get("questions")
-            if not isinstance(questions, list):
-                raise ValueError(f"{path}: questions must be an array.")
-            key_count = sum(
-                1 for question in questions
-                if isinstance(question, dict) and isinstance(question.get("correctOption"), str)
-            )
-            explanation_count = sum(
-                1 for question in questions
-                if isinstance(question, dict) and isinstance(question.get("explanation"), str)
-                and question["explanation"].strip()
-            )
-            if key_count != len(questions):
-                raise ValueError(f"{path}: every question must have one answer key for this audit.")
-            if explanation_count != len(questions):
-                raise ValueError(f"{path}: every question must have one explanation for this audit.")
+            counts = validate_assessment(data, path)
             assessments.append({
                 "path": lesson["assessmentFile"],
-                "questionCount": len(questions),
-                "answerKeyCount": key_count,
-                "gradingExplanationCount": explanation_count,
+                **counts,
             })
 
     preview_lessons = preview.get("lessons", [])
