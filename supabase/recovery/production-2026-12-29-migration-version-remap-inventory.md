@@ -278,3 +278,14 @@ A fresh read-only inspection of the production `is_site_owner()` function confir
 Consequently, the owner registry is **not currently the sole authority** for this predicate. This is a material governance/design dependency: changing or removing the fallback could affect access for the account relying on it, while leaving it in place means owner authorization is not exclusively registry-controlled. No change was made. Before any future removal, confirm the intended owner account is represented in the registry and prepare a reviewed, tested transition that preserves authorized access. Do not expose the literal in public audit artifacts.
 
 All checks in this section were read-only. No function, grant, policy, row, setting, or migration history was changed.
+
+
+### Aggregate and row-count snapshot
+
+The read-only production snapshot also recorded:
+- `academic_feedback`: 0 rows.
+- `academic_feedback_public`: 0 visible rows.
+- `academic_reactions`: 1 row.
+- `academic_reaction_totals`: `agree = 0`, `like = 1`.
+
+These counts are point-in-time observations, not a guarantee of future values. The one reaction's identity is not included in this report. This completes the factual follow-up originally recorded in PR #655 while retaining the corrected privacy interpretation above.
