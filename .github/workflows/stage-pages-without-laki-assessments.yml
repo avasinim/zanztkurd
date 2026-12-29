@@ -20,8 +20,7 @@ on:
 
 permissions:
   contents: read
-  pages: write
-  id-token: write
+  pages: read
 
 concurrency:
   group: pages
@@ -140,12 +139,23 @@ jobs:
         uses: actions/upload-pages-artifact@v3
         with:
           path: ${{ runner.temp }}/pages-candidate
+
+  deploy:
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy == true
+    needs: stage
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
       - name: Deploy curated Pages artifact
         id: deployment
-        if: github.event_name == 'workflow_dispatch' && inputs.deploy == true
         uses: actions/deploy-pages@v5
       - name: Record deployment result
-        if: always() && github.event_name == 'workflow_dispatch' && inputs.deploy == true
+        if: always()
         env:
           PAGE_URL: ${{ steps.deployment.outputs.page_url }}
           DEPLOY_OUTCOME: ${{ steps.deployment.outcome }}
