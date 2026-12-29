@@ -348,7 +348,8 @@ def build(output_dir: Path) -> dict:
         "status": payload["status"],
         "courseCounts": counts,
         "lessonCount": len(records),
-        "assessmentCount": sum(1 for item in records if item["provenance"]["assessmentQuestionCount"] == 5),
+        "assessmentCount": len(records),
+        "assessmentQuestionCount": sum(item["provenance"]["assessmentQuestionCount"] for item in records),
         "output": str(output_path),
         "htmlBytes": sum(len(item["content_html"].encode("utf-8")) for item in records),
     }
