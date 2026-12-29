@@ -1,6 +1,8 @@
 """Unit tests for the isolated Laki Markdown preview adapter."""
 import importlib.util
+import json
 from pathlib import Path
+import tempfile
 import unittest
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "build_laki_runtime_preview.py"
@@ -10,6 +12,39 @@ SPEC.loader.exec_module(MODULE)
 
 
 class MarkdownPreviewTests(unittest.TestCase):
+    def test_assessment_accepts_lesson_specific_question_counts(self):
+        for count in (3, 5, 7):
+            with self.subTest(question_count=count), tempfile.TemporaryDirectory() as folder:
+                path = Path(folder) / "assessment.json"
+                questions = [
+                    {
+                        "id": f"q{index}",
+                        "prompt": f"Question {index}",
+                        "options": [{"id": "a", "text": "A"}, {"id": "b", "text": "B"}],
+                        "correctOption": "a",
+                        "explanation": "Evidence-based explanation",
+                    }
+                    for index in range(1, count + 1)
+                ]
+                path.write_text(json.dumps({
+                    "schemaVersion": 1,
+                    "lessonFile": "lesson.md",
+                    "questions": questions,
+                }), encoding="utf-8")
+                parsed, _ = MODULE.validate_assessment(path, "lesson.md")
+                self.assertEqual(len(parsed["questions"]), count)
+
+    def test_assessment_rejects_empty_question_list(self):
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / "assessment.json"
+            path.write_text(json.dumps({
+                "schemaVersion": 1,
+                "lessonFile": "lesson.md",
+                "questions": [],
+            }), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "non-empty assessment question list"):
+                MODULE.validate_assessment(path, "lesson.md")
+
     def test_renders_basic_blocks_and_table(self):
         source = """# سەردێڕ
 
