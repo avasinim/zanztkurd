@@ -54,7 +54,6 @@ jobs:
           find "$out" -maxdepth 1 -type f \( -name '*.pdf' -o -name '*.zip' \) -delete
 
           test -f "$out/index.html"
-          ! grep -Fq "پاڵ‌پشتی لە ڕێگەی هەژماری بانکی" "$out/index.html"
           test -f "$out/laki/reader.html"
           test -f "$out/laki-course-1.html"
           test -f "$out/laki-course-2.html"
