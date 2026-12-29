@@ -61,7 +61,8 @@ jobs:
           assert summary["courseCounts"] == {"laki-course-1": 9, "laki-course-2": 40}
           assert summary["lessonCount"] == 49
           assert summary["assessmentCount"] == 49
-          print("PASS: 49 sanitized previews and 49 assessment metadata checks; no runtime activation.")
+          assert summary["assessmentQuestionCount"] > 0
+          print("PASS: 49 sanitized previews, 49 linked assessments, and a non-empty lesson-specific question inventory; no runtime activation.")
           PY
 
       - name: Compare Markdown structure with rendered HTML
