@@ -199,3 +199,27 @@ These five affect RLS/search_path or policy cleanup and need current policy/func
 Therefore, the audit establishes **22 exact SQL remap candidates, 1 confirmed SQL divergence, and 33 unresolved/no-direct-file-match records** among the 56 production-only versions. The 22 exact matches are not automatically safe to remap: the local duplicate timestamp collision, full migration ordering, current schema state, and the separately documented divergence still require a controlled recovery design.
 
 No database objects, migration history, project settings, secrets, or executable migration files were changed.
+
+
+## Current production security-catalog snapshot (read-only)
+
+A read-only catalog query inspected current RLS policies and table grants for courses, enrollments, lesson progress, quiz results, profiles, site owners, lesson content, academic feedback/reactions, site feedback submissions, and library books. A separate function query inspected selected security-definer RPC definitions, search_path configuration, and EXECUTE ACLs.
+
+### Confirmed controls in the current catalog
+
+- `lesson_content` SELECT is limited to authenticated users and requires either site-owner status or an active/completed enrollment plus `can_read_lesson_content(course_id, lesson_key)`. The current `can_read_lesson_content` definition itself checks enrollment before applying the sequential lesson-prefix rule.
+- Student reads of `enrollments` and `lesson_progress` are owner-row scoped; site-owner policies are separate.
+- Quiz-result SELECT/INSERT/UPDATE/DELETE policies scope student rows to `auth.uid()`, with a separate site-owner exception.
+- Library SELECT is limited to published books for anon/authenticated users, with an owner exception; owner-only write policies are present.
+- Site-feedback SELECT is restricted by policy to `moderation_status = 'approved'`; INSERT policy constrains pending status, user association, and input lengths.
+- The inspected security-definer functions (`can_read_lesson_content`, `complete_lesson`, `student_has_enrollment`, `is_site_owner`, and the two site-feedback moderation RPCs) have an empty search_path and explicit EXECUTE ACLs for authenticated/service_role, with no PUBLIC EXECUTE grant detected across the public-schema security-definer functions.
+- Site-feedback moderation RPCs explicitly check site-owner status before listing or changing feedback.
+
+### Follow-up items (not declared vulnerabilities)
+
+1. **Academic feedback public view:** `academic_feedback_public` currently has `security_invoker=true` and SELECT grants for anon/authenticated, while the underlying `academic_feedback` table has no anon SELECT grant in the inspected grant catalog. This combination may make the public view unreadable to anon users. Verify intended public-read behavior with a safe role-context test before changing grants.
+2. **Academic reactions aggregate:** the expected aggregate view name was not present in the current public view catalog query; only `academic_feedback_public` was found among public views with academic/feedback names. Confirm whether the aggregate is a table, a differently named view, or was removed.
+3. **Owner predicate:** `is_site_owner()` currently includes a hard-coded email-based exception in addition to the `site_owners` table lookup. The literal is intentionally omitted from this report. Confirm whether this exception is still required and whether the owner registry is intended to be the sole authority. Do not remove or alter it without an explicitly reviewed recovery plan.
+4. **RPC behavioral coverage:** function definitions were inspected, but no role-switched execution tests were run. Do not infer end-to-end authorization from catalog metadata alone.
+
+This snapshot does not establish that the database is wholly secure or insecure. It records current catalog facts and follow-up checks only. All queries were read-only; no grants, policies, functions, data, settings, or migration history were changed.
