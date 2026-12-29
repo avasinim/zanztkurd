@@ -1,0 +1,55 @@
+name: Stage GitHub Pages without Laki assessment keys
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  stage:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Build a non-deployed Pages candidate without assessment JSON
+        shell: bash
+        run: |
+          set -euo pipefail
+          out="${RUNNER_TEMP}/pages-candidate"
+          mkdir -p "$out"
+          source_count="$(find laki/assessments -maxdepth 1 -type f -name '*.json' | wc -l)"
+          test "$source_count" -eq 49
+          while IFS= read -r -d '' path; do
+            case "$path" in
+              laki/assessments/*) continue ;;
+            esac
+            mkdir -p "$out/$(dirname "$path")"
+            cp "$path" "$out/$path"
+          done < <(git ls-files -z)
+          test -f "$out/index.html"
+          test -f "$out/laki/reader.html"
+          test -f "$out/laki-course-1.html"
+          test -f "$out/laki-course-2.html"
+          staged_count="$(find "$out/laki/assessments" -type f -name '*.json' 2>/dev/null | wc -l)"
+          test "$staged_count" -eq 0
+          if find "$out" -type f -path '*/laki/assessments/*.json' | grep -q .; then
+            echo "Assessment JSON unexpectedly present in Pages candidate."
+            exit 1
+          fi
+          cat > "$out/PAGES-CANDIDATE-SECURITY-AUDIT.txt" <<EOF
+          status=staged_not_deployed
+          source_assessment_json_count=$source_count
+          candidate_assessment_json_count=$staged_count
+          preserved_routes=index.html,laki/reader.html,laki-course-1.html,laki-course-2.html
+          deployment=not_performed
+          pages_settings=unchanged
+          EOF
+          cat "$out/PAGES-CANDIDATE-SECURITY-AUDIT.txt"
+      - name: Upload inspectable candidate (no deployment)
+        uses: actions/upload-artifact@v4
+        with:
+          name: pages-candidate-without-laki-assessments-${{ github.run_id }}
+          path: ${{ runner.temp }}/pages-candidate/
+          if-no-files-found: error
+          retention-days: 7
