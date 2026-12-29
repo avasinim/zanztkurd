@@ -37,7 +37,7 @@ class LakiLearnerDraftReadinessTests(unittest.TestCase):
             self.assertEqual(result["status"], "pass", result["errors"])
 
     def test_source_aligned_quiz_question_counts_can_vary(self):
-        for count in (3, 5, 7):
+        for count in (3, 5, 6, 7):
             with self.subTest(question_count=count), tempfile.TemporaryDirectory() as directory:
                 lesson = self.make_fixture(directory, question_count=count)
                 with patch.object(audit, "ROOT", Path(directory)):
