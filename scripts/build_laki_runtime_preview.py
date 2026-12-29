@@ -261,8 +261,8 @@ def validate_assessment(path: Path, source_name: str) -> tuple[dict, bytes]:
     if data.get("schemaVersion") != 1 or data.get("lessonFile") != source_name:
         raise ValueError(f"{path}: schemaVersion/lessonFile does not match {source_name}")
     questions = data.get("questions")
-    if not isinstance(questions, list) or len(questions) != 5:
-        raise ValueError(f"{path}: expected exactly five assessment questions")
+    if not isinstance(questions, list) or not questions:
+        raise ValueError(f"{path}: expected a non-empty assessment question list")
     seen_ids: set[str] = set()
     for question in questions:
         qid = question.get("id")
