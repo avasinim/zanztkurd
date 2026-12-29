@@ -237,3 +237,25 @@ A follow-up read-only check ran inside explicit read-only transactions with `SET
 **Updated conclusion:** the public feedback view's intended read behavior is not established, and the absence of a SELECT policy is a concrete reason to investigate whether the view is intentionally non-readable. Because the base table is empty, the role-context count result is inconclusive about actual intended content visibility. Do not add a SELECT policy or change view security mode without confirming the product's intended privacy boundary.
 
 No data was inserted or modified. Role changes were transaction-local and read-only; each transaction was rolled back.
+
+
+## Final five production-only records: current-catalog comparison
+
+The five remaining production-only records without a direct local-file match were revisited using their archived production statement text and a fresh read-only query of current production policy/function catalogs.
+
+### Findings
+
+1. **`20261012113514 ensure_site_owner_rls_bypass_for_admin_tables`** — this historical migration created broad owner `FOR ALL` policies on courses, enrollments, lesson progress, quiz results, profiles, and owner registry, plus owner INSERT/DELETE policies on lesson content. The next policy-cleanup migration replaced the broad policies with action-specific policies. Current catalog contains those action-specific policies and the separate lesson-content owner INSERT/UPDATE/DELETE policies. The broad historical policies are not present by name. This is consistent with the later cleanup sequence.
+2. **`20261012113654 harden_student_enrollment_function_search_path`** — current `student_has_enrollment(text)` has `search_path = ''`; the current function definition confirms the hardening is present.
+3. **`20261012113925 reduce_overlapping_owner_rls_policies`** — current policies across courses, enrollments, lesson progress, quiz results, profiles, owner registry, and library books match the action-specific policy structure described in the archived SQL. Student row-scoped SELECT/INSERT/UPDATE/DELETE conditions remain present where expected.
+4. **`20261012113938 optimize_library_books_owner_read_policy`** — current library SELECT policy uses the optimized scalar-subquery form for `auth.uid()` and `is_site_owner()`, while allowing public reads only for published books. This matches the archived final policy expression.
+5. **`20261014073809 restrict_legacy_academic_feedback_public_read`** — addressed in the separate academic-feedback follow-up: the archived migration drops the public feedback SELECT policy, and the current catalog has no SELECT policy on `academic_feedback`.
+
+### Classification update
+
+- The final five records now have current-catalog evidence consistent with their archived production effects or later superseding policy state.
+- This is not a byte-for-byte match to a local migration file and does not change the earlier count of 33 records without a direct local-file match.
+- Current catalog state cannot prove the full historical order or recover original migration file bytes. The 22 exact SQL remap candidates remain candidates only; the lesson-enrollment guard divergence remains a hard stop; and the duplicate local version prefix remains unresolved.
+- No remapping, replay, migration repair, schema change, policy change, data write, setting change, or secret access was performed.
+
+All queries in this follow-up were read-only.
