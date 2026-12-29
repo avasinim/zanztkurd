@@ -118,3 +118,36 @@ The production SQL statements for the first 15 unmapped records (versions `20261
 - **Remaining scope:** 28 of the 43 production-only records have not yet received this statement-level review.
 
 No database objects, migration history, project settings, secrets, or executable migration files were changed.
+
+
+## Second batch: 13 further production-only records reviewed
+
+The SQL statement summaries for the next 13 unmapped records (versions `20261010085738` through `20261012113124`) were retrieved read-only. None has a local migration file with the same migration name.
+
+| Production version | Migration | Initial classification |
+|---|---|---|
+| 20261010085738 | add_academic_feedback_and_reactions | Creates academic feedback/reactions tables, public read policy and authenticated write policies |
+| 20261010085813 | protect_academic_reaction_identities | Removes public reaction identity reads; exposes aggregate counts through a view |
+| 20261010085829 | protect_academic_feedback_user_ids | Restricts raw feedback rows; exposes a public projection view |
+| 20261010090229 | tighten_academic_feedback_grants_and_index | Column-level grants and indexes for feedback/reactions; grants on aggregate views |
+| 20261010090624 | add_public_homepage_site_feedback | Creates homepage feedback submissions table, RLS and initial grants |
+| 20261010090909 | add_owner_site_feedback_moderation_rpcs | Adds owner-gated moderation RPCs |
+| 20261010091214 | grant_public_access_to_homepage_site_feedback | Grants anon/authenticated SELECT and INSERT on site feedback submissions |
+| 20261010105417 | create_public_academic_library | Creates library_books table, RLS, indexes and storage-related metadata |
+| 20261010105626 | split_public_and_owner_library_read_policies | Splits public published-book read policy and owner read policy |
+| 20261010121241 | owner_only_lesson_content_updates | Adds owner-only lesson-content UPDATE policy |
+| 20261012112911 | tighten_public_table_grants_and_feedback_index | Adds feedback user index and changes library policy |
+| 20261012113025 | allow_site_owner_to_bypass_lesson_completion_gates | Replaces complete_lesson RPC to give site owners a progression/verification bypass |
+| 20261012113124 | restrict_anon_mutations_on_private_app_tables | Revokes anon mutations and selected reads from private app tables |
+
+### Review priorities
+
+1. **Public feedback data path:** inspect the complete sequence of table grants, RLS policies, public views, and owner moderation RPCs. The sequence contains multiple successive tightening migrations, so reviewing an isolated early statement would be misleading.
+2. **Academic feedback/reactions:** inspect the final grants and view definitions together; the history deliberately changes from public raw-table reads to restricted rows and public projections/aggregates.
+3. **Library access:** compare final grants, RLS policies, and storage policies before concluding that published library content is public and unpublished content is owner-only.
+4. **Lesson content:** the owner-only UPDATE policy is a narrow historical change; verify final policies and grants together with the later protected-content migrations.
+5. **Completion RPC:** the owner bypass is a historical function replacement and must be compared with later replacements before describing current behavior.
+
+These are initial classifications from production migration statements, not findings that the current live database is vulnerable or safe. No current policy/grant catalog audit was run in this pass. No database, migration history, project settings, secrets, or executable migration files were changed.
+
+**Remaining statement-level review:** 15 of the 43 production-only records have been reviewed in the first batch and 13 in this batch; 15 records remain for the final batch.
