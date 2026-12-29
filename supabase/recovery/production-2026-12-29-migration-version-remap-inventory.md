@@ -151,3 +151,51 @@ The SQL statement summaries for the next 13 unmapped records (versions `20261010
 These are initial classifications from production migration statements, not findings that the current live database is vulnerable or safe. No current policy/grant catalog audit was run in this pass. No database, migration history, project settings, secrets, or executable migration files were changed.
 
 **Remaining statement-level review:** 15 of the 43 production-only records have been reviewed in the first batch and 13 in this batch; 15 records remain for the final batch.
+
+
+## Final batch: remaining 15 production-only records reviewed
+
+The final 15 production-only records were retrieved read-only. Ten have exact SQL statement text matches in local files under different version prefixes (and, in some cases, normalized migration names); five remain without a direct local-file match.
+
+### Ten exact SQL matches found
+
+The following production statement arrays match the listed local migration file byte-for-byte after trimming outer whitespace:
+
+| Production version | Production migration name | Exact local file |
+|---|---|---|
+| 20261123082224 | correct_kurmanji_course2_lesson11_word_order_20261123 | 20261123120000_correct_kurmanji_course2_lesson11_word_order.sql |
+| 20261123082827 | classify_kurmanji_course2_lesson12_as_review_20261123 | 20261123124000_classify_kurmanji_course2_lesson12_as_review.sql |
+| 20261123082959 | narrow_kurmanji_course2_lesson06_scope_20261123 | 20261123130000_narrow_kurmanji_course2_lesson06_scope.sql |
+| 20261123083123 | clarify_kurmanji_course2_lesson10_nonverbal_negation_20261123 | 20261123132000_clarify_kurmanji_course2_lesson10_nonverbal_negation.sql |
+| 20261123083316 | standardize_kurmanji_course2_lesson09_aspect_gloss_20261123 | 20261123134000_standardize_kurmanji_course2_lesson09_aspect_gloss.sql |
+| 20261123084235 | add_course2_lesson01_morpheme_segmentation_20261123 | 20261123140000_add_course2_lesson01_morpheme_segmentation.sql |
+| 20261123084505 | enrich_course2_lesson02_affix_examples_20261123 | 20261123150000_enrich_course2_lesson02_affix_examples.sql |
+| 20261123084749 | enrich_course2_lesson03_gender_number_ezafe_20261123 | 20261123160000_enrich_course2_lesson03_gender_number_ezafe.sql |
+| 20261123084926 | correct_course2_lesson04_case_ezafe_20261123 | 20261123170000_correct_course2_lesson04_case_ezafe.sql |
+| 20261124112806 | activate_kurmanji_dengnasi_course_production | 20261124130000_activate_kurmanji_dengnasi_course.sql |
+
+These are exact statement matches, not permission to change migration history. In particular, the Dengnasi activation migration is historical production evidence; do not replay it against production.
+
+### Five records still without a direct local-file match
+
+| Production version | Migration | Initial classification |
+|---|---|---|
+| 20261012113514 | ensure_site_owner_rls_bypass_for_admin_tables | Owner RLS policies across admin-managed tables |
+| 20261012113654 | harden_student_enrollment_function_search_path | Sets empty search_path on student_has_enrollment |
+| 20261012113925 | reduce_overlapping_owner_rls_policies | Replaces broad owner ALL policies with action-specific policies |
+| 20261012113938 | optimize_library_books_owner_read_policy | Combines public-published and owner-read library policy |
+| 20261014073809 | restrict_legacy_academic_feedback_public_read | Removes a legacy public academic-feedback read policy |
+
+These five affect RLS/search_path or policy cleanup and need current policy/function/grant comparison before any equivalence conclusion.
+
+## Complete review totals for the 43 production-only versions
+
+- 43/43 production-only migration records had their stored statement text retrieved and reviewed at a summary/classification level.
+- 12 of the 13 same-name candidates are exact SQL matches to local files at different version prefixes.
+- 1 same-name candidate (`enforce_lesson_completion_prefix`) is materially divergent: production includes an enrollment guard in `can_read_lesson_content`; the local counterpart does not.
+- 10 additional different-name candidates are exact SQL matches to local files at different version prefixes.
+- 20 production-only records have no direct exact local-file match established by this audit (the 5 above plus 15 records reviewed in earlier batches). This does not prove that no later migration or current database object provides equivalent behavior.
+
+Therefore, the audit establishes **22 exact SQL remap candidates, 1 confirmed SQL divergence, and 20 unresolved/no-direct-file-match records** among the 56 production-only versions. The 22 exact matches are not automatically safe to remap: the local duplicate timestamp collision, full migration ordering, current schema state, and the separately documented divergence still require a controlled recovery design.
+
+No database objects, migration history, project settings, secrets, or executable migration files were changed.
