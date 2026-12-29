@@ -258,3 +258,55 @@ The earlier follow-up item describing `academic_feedback_public` as potentially 
 The earlier note that no aggregate *view* was found remains technically true, but the follow-up now identifies the intended aggregate *table* `academic_reaction_totals`; this item is resolved.
 
 All queries were read-only. No data, grants, policies, views, functions, settings, or migration history were changed. The archived SQL files are reconstructed evidence, not original migration bytes and must not be executed.
+
+
+## Final five production-only records: current-catalog comparison
+
+The five remaining production-only records without a direct local-file match were revisited using their archived production statement text and a fresh read-only query of current production policy/function catalogs.
+
+### Findings
+
+1. **`20261012113514 ensure_site_owner_rls_bypass_for_admin_tables`** — this historical migration created broad owner `FOR ALL` policies on courses, enrollments, lesson progress, quiz results, profiles, and owner registry, plus owner INSERT/DELETE policies on lesson content. The next policy-cleanup migration replaced the broad policies with action-specific policies. Current catalog contains those action-specific policies and the separate lesson-content owner INSERT/UPDATE/DELETE policies. The broad historical policies are not present by name. This is consistent with the later cleanup sequence.
+2. **`20261012113654 harden_student_enrollment_function_search_path`** — current `student_has_enrollment(text)` has `search_path = ''`; the current function definition confirms the hardening is present.
+3. **`20261012113925 reduce_overlapping_owner_rls_policies`** — current policies across courses, enrollments, lesson progress, quiz results, profiles, owner registry, and library books match the action-specific policy structure described in the archived SQL. Student row-scoped SELECT/INSERT/UPDATE/DELETE conditions remain present where expected.
+4. **`20261012113938 optimize_library_books_owner_read_policy`** — current library SELECT policy uses the optimized scalar-subquery form for `auth.uid()` and `is_site_owner()`, while allowing public reads only for published books. This matches the archived final policy expression.
+5. **`20261014073809 restrict_legacy_academic_feedback_public_read`** — addressed in the separate academic-feedback follow-up: the archived migration drops the public feedback SELECT policy, and the current catalog has no SELECT policy on `academic_feedback`.
+
+### Classification update
+
+- The final five records now have current-catalog evidence consistent with their archived production effects or later superseding policy state.
+- This is not a byte-for-byte match to a local migration file and does not change the earlier count of 33 records without a direct local-file match.
+- Current catalog state cannot prove the full historical order or recover original migration file bytes. The 22 exact SQL remap candidates remain candidates only; the lesson-enrollment guard divergence remains a hard stop; and the duplicate local version prefix remains unresolved.
+- No remapping, replay, migration repair, schema change, policy change, data write, setting change, or secret access was performed.
+
+All queries in this follow-up were read-only.
+
+
+## Superseding clarification: academic feedback privacy and site-owner predicate
+
+This section supersedes the earlier tentative wording in the "Follow-up items" and "Academic feedback/reactions" sections above where those sections suggested the public feedback view might simply be broken or that its intended public-read behavior was unknown.
+
+### Academic feedback
+
+The archived production migration sequence establishes the intent more clearly: migration `20261010090000_secure_public_academic_feedback_and_totals` introduced public feedback reading, while the later migration `20261014073809_restrict_legacy_academic_feedback_public_read` deliberately dropped the public SELECT policy. The current catalog matches that later restriction. The zero-row role-context test is therefore not evidence of a broken public view; the absence of a base-table SELECT policy reflects the later privacy boundary. Do not restore public SELECT or alter the view's security mode absent an explicit product decision to change that boundary.
+
+The aggregate is the `academic_reaction_totals` table, not a view. Its current public-readable aggregate contains only aggregate values; the individual reaction identity remains protected. These findings supersede the earlier exploratory note that the aggregate might be missing.
+
+### Site-owner predicate
+
+A fresh read-only inspection of the production `is_site_owner()` function confirms that it is `SECURITY DEFINER`, uses an empty `search_path`, and returns true for either a matching `site_owners.user_id = auth.uid()` row **or** a hard-coded email-based fallback. The literal is deliberately omitted from this report. The owner registry currently contains one row.
+
+Consequently, the owner registry is **not currently the sole authority** for this predicate. This is a material governance/design dependency: changing or removing the fallback could affect access for the account relying on it, while leaving it in place means owner authorization is not exclusively registry-controlled. No change was made. Before any future removal, confirm the intended owner account is represented in the registry and prepare a reviewed, tested transition that preserves authorized access. Do not expose the literal in public audit artifacts.
+
+All checks in this section were read-only. No function, grant, policy, row, setting, or migration history was changed.
+
+
+### Aggregate and row-count snapshot
+
+The read-only production snapshot also recorded:
+- `academic_feedback`: 0 rows.
+- `academic_feedback_public`: 0 visible rows.
+- `academic_reactions`: 1 row.
+- `academic_reaction_totals`: `agree = 0`, `like = 1`.
+
+These counts are point-in-time observations, not a guarantee of future values. The one reaction's identity is not included in this report. This completes the factual follow-up originally recorded in PR #655 while retaining the corrected privacy interpretation above.
