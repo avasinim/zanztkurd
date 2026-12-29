@@ -574,3 +574,10 @@ Commit:
 - پشکنینی Pages دەرخستی workflowی بنەڕەتی دوای mergeی #688/#689 و runی 52531563993 artifactی repository root بە `path: .`ی deploy کردووە؛ staging artifactی پاککراو نەبوو. Pages source هێشتا پێویستی بە گۆڕینی owner بۆ GitHub Actions هەیە؛ ئەم settingە نەگۆڕدراوە.
 - scored assessments هێشتا ناچالاکن؛ دۆخی public repository و گەیشتنی مێژووی Git بە answer keys هێشتا مەترسییە. هیچ production DB، migration، student data، secret، Pages setting یان runtime دەست‌کاری نەکرا.
 - پاشکۆی ورد: `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md`.
+
+
+## 2026-12-29 — پشکنینی هاوتاییی وانەی ٢٧ی Laki
+- PR #666: پێنج پرسیار بە دەقی فێرخواز بەراورد کران؛ Q1–Q4 بە prompt، هەڵبژاردە و کلیلی وەڵام هاوتانن.
+- Q5: کلیلی B دروستە، بەڵام دەربڕینی هەڵبژاردەی B لە «ڕیزبەندی» بەرامبەر «شوێن» جیاوازە؛ کۆمێنتی چاکسازی لە PR تۆمار کرا.
+- پێنج workflowی CI لە headی `009fabc046a1c5d38f29e01f44ab686179507d23` success؛ PR Draft/open و merge نەکراوە.
+- وردەکاری لە پاشکۆی #773، بەشی ٨.
