@@ -56,3 +56,32 @@ The production history contains distinct versions for these two migration names 
 6. Do not use `migration repair`, `db push`, reset, placeholder migrations, or replay to force alignment. No production or test database operation is proposed by this report.
 
 Supabase documents that a history version without a matching migration file fails the branching migration step. That explains the integration failure mode but does not determine which local files are semantically equivalent.
+
+
+## Completed SQL-body comparison of the 13 same-name candidates
+
+A direct comparison was completed against the production `schema_migrations.statements` records for all 13 candidates. Seven additional candidates were compared in this pass; six were exact matches, and one was materially different. Together with the five previously inspected candidates, the resulting classification is:
+
+- **12 of 13** same-name candidates have production SQL statement text exactly matching the local file at a different version prefix.
+- **1 of 13** is materially different: production version `20261123091305`, `enforce_lesson_completion_prefix`, versus local file `20261123230000_enforce_lesson_completion_prefix.sql`.
+
+### Confirmed divergence: lesson access enrollment guard
+
+The production `can_read_lesson_content(text,text)` function checks that a non-owner user has an active or completed enrollment for the requested course before checking the lesson sequence. The local file's corresponding function returns after the owner check and then validates course/lesson ordering and completed-prefix progress, but does **not** contain the same enrollment guard.
+
+This is a material access-control difference. The local file must not be treated as an equivalent replacement for the production migration record, and the two versions must not be remapped or replayed as though interchangeable. This finding is based on direct SQL statement text comparison, not a live authorization test.
+
+### Exact matches in the completed pass
+
+These seven production versions match their corresponding local SQL files byte-for-byte after trimming the outer whitespace:
+- `20261123085602` → `20261123190000_correct_course2_lesson05_ezafe_clarity.sql`
+- `20261123085718` → `20261123200000_enrich_course2_lesson07_pronouns_ergativity.sql`
+- `20261123085909` → `20261123210000_fix_course2_lessons09_11_sorani_spelling.sql`
+- `20261123090640` → `20261123220000_sync_kurmanji_course1_content.sql`
+- `20261123091515` → `20261123233000_fix_course2_lesson01_spelling.sql`
+- `20261123092131` → `20261123230000_fix_course2_lesson03_ezafe_table_headings.sql`
+- `20261123092625` → `20261123234000_standardize_course1_sorani_spelling.sql`
+
+The five candidates reviewed in the earlier pass also matched exactly. Exact statement equality does not by itself authorize changing production migration history: the duplicate local version prefix remains unresolved, and the overall mapping still needs a controlled, separately approved recovery plan.
+
+No database, migration history, schema, project setting, secret, or executable migration was changed during this comparison.
