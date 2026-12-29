@@ -428,3 +428,8 @@
 - وانەی ٢٧: Q1–Q4 لە تاقیکردنەوەدا لەگەڵ دەقی فێرخواز هاوتانن؛ Q5 mismatchی وشەیی لە هەڵبژاردەی B هەیە («ڕیزبەندی» بەرامبەر «شوێن»)، هەرچەند کلیلی وەڵام دروستە.
 - کۆمێنتی پشکنین زیاد کرا؛ پێنج workflowی CI success؛ PR #666 هێشتا Draft/open و merge نەکراوە.
 - پاشکۆی ورد: `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md`، بەشی ٨.
+
+## نوێکردنەوەی پاشکۆی #773 — پشکنینی وانەی ١٣ (2026-12-29)
+- PR #596: پشکنینی سەرچاوەییی Belelli (2021) و هاوتاییی ٥ پرسیاری assessment تەواو کرا؛ هەموو کلیلی وەڵامەکان گونجاون.
+- ٤ CI workflow success؛ PR بەهۆی `mergeable=false` merge نەکرا. پێویستە دوای چارەسەری Pages و نوێکردنەوەی base دووبارە پشکنین بکرێت.
+- وردەکاری: `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md`، بەشی ٩.
