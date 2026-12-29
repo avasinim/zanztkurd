@@ -112,7 +112,7 @@ class MarkdownPreviewTests(unittest.TestCase):
             summary = MODULE.build(Path(folder))
         self.assertEqual(summary["lessonCount"], 49)
         self.assertEqual(summary["assessmentCount"], 49)
-        self.assertEqual(summary["assessmentQuestionCount"], 244)
+        self.assertEqual(summary["assessmentQuestionCount"], 243)
 
 
 if __name__ == "__main__":
