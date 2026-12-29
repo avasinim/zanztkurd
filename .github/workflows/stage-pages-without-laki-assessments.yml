@@ -23,28 +23,21 @@ jobs:
       - name: Build a non-deployed Pages candidate without assessment JSON
         shell: bash
         run: |
-          set -euo pipefail
+          set -euxo pipefail
           out="${RUNNER_TEMP}/pages-candidate"
           mkdir -p "$out"
           source_count="$(find laki/assessments -maxdepth 1 -type f -name '*.json' | wc -l)"
+          echo "Found $source_count source assessment JSON files."
           test "$source_count" -eq 49
-          while IFS= read -r -d '' path; do
-            case "$path" in
-              laki/assessments/*) continue ;;
-            esac
-            mkdir -p "$out/$(dirname "$path")"
-            cp "$path" "$out/$path"
-          done < <(git ls-files -z)
+          git archive HEAD | tar -x -C "$out"
+          rm -rf "$out/laki/assessments"
           test -f "$out/index.html"
           test -f "$out/laki/reader.html"
           test -f "$out/laki-course-1.html"
           test -f "$out/laki-course-2.html"
-          staged_count="$(find "$out/laki/assessments" -type f -name '*.json' 2>/dev/null | wc -l)"
+          staged_count="$(find "$out" -type f -path '*/laki/assessments/*.json' | wc -l)"
+          echo "Found $staged_count assessment JSON files in candidate."
           test "$staged_count" -eq 0
-          if find "$out" -type f -path '*/laki/assessments/*.json' | grep -q .; then
-            echo "Assessment JSON unexpectedly present in Pages candidate."
-            exit 1
-          fi
           cat > "$out/PAGES-CANDIDATE-SECURITY-AUDIT.txt" <<EOF
           status=staged_not_deployed
           source_assessment_json_count=$source_count
