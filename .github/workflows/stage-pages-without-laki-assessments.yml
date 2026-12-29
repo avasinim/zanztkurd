@@ -11,9 +11,21 @@ on:
       - "docs/**"
       - ".github/workflows/stage-pages-without-laki-assessments.yml"
   workflow_dispatch:
+    inputs:
+      deploy:
+        description: "Deploy the curated candidate (only after Pages Source is set to GitHub Actions)"
+        required: true
+        default: false
+        type: boolean
 
 permissions:
   contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
 
 jobs:
   stage:
@@ -90,8 +102,9 @@ jobs:
           print("PASS: Kelhuri public index links to all 20 lesson pages.")
           PY
 
+          deploy_requested="${INPUT_DEPLOY:-false}"
           cat > "$out/PAGES-CANDIDATE-SECURITY-AUDIT.txt" <<EOF
-          status=staged_not_deployed
+          status=curated_candidate
           source_assessment_json_count=$source_count
           candidate_assessment_json_count=0
           public_laki_files=reader.html
@@ -99,14 +112,38 @@ jobs:
           kelhuri_lesson_count=20
           internal_docs=excluded
           draft_course_index=excluded
-          deployment=not_performed
-          pages_settings=unchanged
+          deployment_requested=$deploy_requested
+          deployment=performed_only_when_requested_and_workflow_succeeds
+          pages_source_requirement=GitHub_Actions
+          pages_settings_modified_by_workflow=no
           EOF
           cat "$out/PAGES-CANDIDATE-SECURITY-AUDIT.txt"
-      - name: Upload inspectable candidate (no deployment)
+      - name: Upload inspectable candidate
         uses: actions/upload-artifact@v4
         with:
           name: curated-pages-candidate-without-laki-assessments-${{ github.run_id }}
           path: ${{ runner.temp }}/pages-candidate/
           if-no-files-found: error
           retention-days: 7
+      - name: Configure GitHub Pages
+        if: github.event_name == 'workflow_dispatch' && inputs.deploy == true
+        uses: actions/configure-pages@v5
+      - name: Upload Pages artifact
+        if: github.event_name == 'workflow_dispatch' && inputs.deploy == true
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: ${{ runner.temp }}/pages-candidate
+      - name: Deploy curated Pages artifact
+        id: deployment
+        if: github.event_name == 'workflow_dispatch' && inputs.deploy == true
+        uses: actions/deploy-pages@v5
+      - name: Record deployment result
+        if: always() && github.event_name == 'workflow_dispatch' && inputs.deploy == true
+        env:
+          PAGE_URL: ${{ steps.deployment.outputs.page_url }}
+          DEPLOY_OUTCOME: ${{ steps.deployment.outcome }}
+        run: |
+          echo "Curated Pages deployment outcome: ${DEPLOY_OUTCOME}" >> "$GITHUB_STEP_SUMMARY"
+          if [ -n "${PAGE_URL}" ]; then
+            echo "Published URL: ${PAGE_URL}" >> "$GITHUB_STEP_SUMMARY"
+          fi
