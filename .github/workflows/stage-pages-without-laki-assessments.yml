@@ -1,6 +1,14 @@
 name: Stage GitHub Pages without Laki assessment keys
 
 on:
+  pull_request:
+    branches: [main]
+    paths:
+      - "laki/assessments/**"
+      - "laki/**"
+      - "laki-course-1.html"
+      - "laki-course-2.html"
+      - ".github/workflows/stage-pages-without-laki-assessments.yml"
   workflow_dispatch:
 
 permissions:
