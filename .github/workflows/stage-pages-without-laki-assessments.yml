@@ -1,13 +1,14 @@
-name: Stage GitHub Pages without Laki assessment keys
+name: Stage curated GitHub Pages without Laki assessment keys
 
 on:
   pull_request:
     branches: [main]
     paths:
-      - "laki/assessments/**"
       - "laki/**"
       - "laki-course-1.html"
       - "laki-course-2.html"
+      - "courses/kelhuri-grammar/**"
+      - "docs/**"
       - ".github/workflows/stage-pages-without-laki-assessments.yml"
   workflow_dispatch:
 
@@ -18,31 +19,86 @@ jobs:
   stage:
     runs-on: ubuntu-latest
     steps:
-      - name: Checkout
+      - name: Checkout candidate source
         uses: actions/checkout@v4
-      - name: Build a non-deployed Pages candidate without assessment JSON
+      - name: Build curated, non-deployed Pages candidate
         shell: bash
         run: |
-          set -euxo pipefail
+          set -euo pipefail
           out="${RUNNER_TEMP}/pages-candidate"
-          mkdir -p "$out"
-          source_count="$(find laki/assessments -maxdepth 1 -type f -name '*.json' | wc -l)"
-          echo "Found $source_count source assessment JSON files."
+          linked="${RUNNER_TEMP}/pages-linked"
+          course="courses/kelhuri-grammar"
+          mkdir -p "$out" "$linked/kelhuri-grammar"
+
+          source_count="$(find laki/assessments -maxdepth 1 -type f -name '*.json' | wc -l | tr -d ' ')"
           test "$source_count" -eq 49
+
+          # Preserve only the public Kelhuri course index, 20 lesson pages, and runtime assets.
+          cp "$course/index.html" "$linked/kelhuri-grammar/"
+          cp "$course"/lesson-[0-9][0-9].html "$linked/kelhuri-grammar/"
+          cp "$course"/*.css "$course"/*.js "$linked/kelhuri-grammar/"
+
           git archive HEAD | tar -x -C "$out"
-          rm -rf "$out/laki/assessments"
+
+          # Remove repository engineering, research, assessment, and internal documentation.
+          rm -rf "$out/.github" "$out/scripts" "$out/supabase" "$out/tests" "$out/docs" "$out/laki" "$out/courses"
+          mkdir -p "$out/laki" "$out/courses/kelhuri-grammar"
+          cp laki/reader.html "$out/laki/reader.html"
+          cp -a "$linked/kelhuri-grammar/." "$out/courses/kelhuri-grammar/"
+
+          # Keep only browser-delivered lesson pages and the public lesson catalogue.
+          find "$out/lessons" -type f ! -name '*.html' ! -name 'index.json' -delete
+          find "$out/lessons" -depth -type d -empty -delete
+
+          # Keep the existing public changelog, but no repository handoff/recovery Markdown.
+          find "$out" -maxdepth 1 -type f -name '*.md' ! -name 'CHANGELOG.md' -delete
+          find "$out" -maxdepth 1 -type f \( -name '*.pdf' -o -name '*.zip' \) -delete
+
           test -f "$out/index.html"
           test -f "$out/laki/reader.html"
           test -f "$out/laki-course-1.html"
           test -f "$out/laki-course-2.html"
-          staged_count="$(find "$out" -type f -path '*/laki/assessments/*.json' | wc -l)"
-          echo "Found $staged_count assessment JSON files in candidate."
-          test "$staged_count" -eq 0
+          test -f "$out/courses/kelhuri-grammar/index.html"
+          test ! -e "$out/courses/kelhuri-grammar/draft-index.html"
+          test "$(find "$out/courses/kelhuri-grammar" -maxdepth 1 -type f -name 'lesson-[0-9][0-9].html' | wc -l | tr -d ' ')" -eq 20
+          test "$(find "$out/courses/kelhuri-grammar" -maxdepth 1 -type f -name '*.html' | wc -l | tr -d ' ')" -eq 21
+          test "$(find "$out/courses/kelhuri-grammar" -type f -name '*.md' | wc -l | tr -d ' ')" -eq 0
+          test "$(find "$out/laki" -type f | wc -l | tr -d ' ')" -eq 1
+          test ! -e "$out/docs"
+          test ! -e "$out/.github"
+          test ! -e "$out/supabase"
+          test ! -e "$out/scripts"
+          test ! -e "$out/tests"
+          test "$(find "$out" -type f -path '*/laki/assessments/*.json' | wc -l | tr -d ' ')" -eq 0
+          test "$(find "$out" -type f \( -name '*.zip' -o -name '*.pdf' \) | wc -l | tr -d ' ')" -eq 0
+
+          # Confirm the reader still points to the learner-draft source and sanitizes rendered HTML.
+          grep -Fq 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$out/laki/reader.html"
+          grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
+          curl --fail --silent --show-error \
+            "https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" \
+            -o "${RUNNER_TEMP}/laki-reader-smoke.md"
+          grep -Fq '## وانەی ٠١:' "${RUNNER_TEMP}/laki-reader-smoke.md"
+
+          python - <<'PY'
+          import os
+          from pathlib import Path
+          index = (Path(os.environ["RUNNER_TEMP"]) / "pages-candidate/courses/kelhuri-grammar/index.html").read_text(encoding="utf-8")
+          for number in range(1, 21):
+              route = f'href="lesson-{number:02d}.html"'
+              assert route in index, f"Missing learner route: {route}"
+          print("PASS: Kelhuri public index links to all 20 lesson pages.")
+          PY
+
           cat > "$out/PAGES-CANDIDATE-SECURITY-AUDIT.txt" <<EOF
           status=staged_not_deployed
           source_assessment_json_count=$source_count
-          candidate_assessment_json_count=$staged_count
-          preserved_routes=index.html,laki/reader.html,laki-course-1.html,laki-course-2.html
+          candidate_assessment_json_count=0
+          public_laki_files=reader.html
+          kelhuri_public_html_count=21
+          kelhuri_lesson_count=20
+          internal_docs=excluded
+          draft_course_index=excluded
           deployment=not_performed
           pages_settings=unchanged
           EOF
@@ -50,7 +106,7 @@ jobs:
       - name: Upload inspectable candidate (no deployment)
         uses: actions/upload-artifact@v4
         with:
-          name: pages-candidate-without-laki-assessments-${{ github.run_id }}
+          name: curated-pages-candidate-without-laki-assessments-${{ github.run_id }}
           path: ${{ runner.temp }}/pages-candidate/
           if-no-files-found: error
           retention-days: 7
