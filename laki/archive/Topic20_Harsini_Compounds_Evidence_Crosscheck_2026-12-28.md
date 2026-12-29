@@ -12,7 +12,7 @@
 |---|---|---|
 | فۆرمی سەرچاوە | māŋašöw | pīražin |
 | بەشەکان بە پێی سەرچاوە | māŋ ‘moon’ + šöw ‘night’ | pīr ‘old’ + žin ‘woman’ |
-| پەیوەستکەری ناوخۆیی | -a- لە فۆرمەکەدا | -a- لە فۆرمەکەدا |
+| پەیوەستکەری ناوخۆیی | -a- هەیە | نییە؛ pīr + žin |
 | واتای سەرچاوە | ‘moonlight night’ | ‘old woman, old lady’ |
 | ڕیزبەندی | qualifier پێش qualified | qualified پێش qualifier |
 | پۆلێنی بەڵگەدار | descriptive determinative compound؛ noun + noun | descriptive determinative compound؛ پۆلێنی ناوخۆیی بە ئاگادارییەوە |
