@@ -26,8 +26,9 @@ LINE_KEY = re.compile(
     re.I,
 )
 BOLD_KEY_HEADING = re.compile(
-    r"^\s*\*\*(?:کلیلی[\s‌]*[^*]*|کلیلەوەڵام|وەڵامی[\s‌]*ڕێنمایی[^*]*|answer[\s_-]*(?:key|section)[^*]*)\*\*\s*$", re.I
+    r"^\s*\*\*(?:کلیلی[\s‌]*[^*]*|کلیلەوەڵام|وەڵامەکان|وەڵامی[\s‌]*ڕێنمایی[^*]*|answer[\s_-]*(?:key|section)[^*]*)\*\*\s*$", re.I
 )
+BOLD_SECTION_BOUNDARY = re.compile(r"^\s*\*\*[^*]{2,}\*\*\s*$")
 PLAIN_KEY_HEADING = re.compile(
     r"^\s*(?:کلیلی[\s‌]*[^*]*|کلیلەوەڵام|answer[\s_-]*(?:key|section))\s*[:：]?\s*$", re.I
 )
@@ -103,6 +104,10 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
                 continue
         if bold_drop:
             if heading:
+                bold_drop = False
+            elif BOLD_SECTION_BOUNDARY.match(line) and not BOLD_KEY_HEADING.match(line):
+                # A new standalone bold heading (e.g. task, rubric, teacher note)
+                # ends the answer block; keep that learner-facing section.
                 bold_drop = False
             else:
                 mark_removed(index, "inside_bold_answer_block")
