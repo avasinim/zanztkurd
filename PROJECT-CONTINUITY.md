@@ -682,3 +682,10 @@
 - Git refs pages 1–33 fully read: 3,272 refs (pages 1–32 had 100 each; page 33 had 72). Every ref was either refs/heads/ or refs/pull/; no refs/tags/ appeared in the complete listing.
 - Fork inventory remains unverified because the connector returned 400 for the /forks endpoint. Do not infer zero forks. No refs/history/branches/tags/PRs/files were modified; no rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student-data changes.
 - Appendix §58 commit: 32c9e32a33e36855351dfb24149e34040bbd9c26.
+
+
+### 2026-12-30 — PR #705 Stage run 182 artifact audit (Appendix §59)
+- Head `d19c0063033e934318318a34448ed0350474e24c`: all four PR workflows completed/success (Stage 182, Laki preview 612, pathway 4644, navigation 9152).
+- Artifact 18219040535 independently inspected: 230 entries, 707,663 bytes, SHA-256 `c4b12c280d4af7aae328c555efcc9ac77123cc26d8f7ad7741b5d499a07ab765`; 0 assessment JSON, 0 local `laki/learner-drafts/`, only `laki/reader.html`; audit says staged_not_deployed and deployment not_performed.
+- `laki/reader.html` still fetches raw.githubusercontent.com; therefore candidate is not ready for Laki publication despite CI success. No merge/deploy, Pages setting, source/history, Supabase, production DB, or student-data changes.
+- Appendix §59 commit: 4883440947072cd9558e81a34f7f3b306db770f3.
