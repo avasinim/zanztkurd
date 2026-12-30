@@ -1418,7 +1418,7 @@ PR #708 (`security/laki-sanitize-public-learner-drafts-2026-12-30`) remains Draf
 Repairs made on the PR branch only:
 - Corrected escaped Bash line continuations in the staging workflow.
 - Removed an invalid assertion that pre-filter source marker count must be zero; the field is audit context, while the sanitizer fails closed if any configured marker remains in its generated learner copies.
-- Restored the Avasin closing attribution on 19 learner drafts whose last line was a task after answer-key removal; restored the learner-status disclosure in Course 2 Lesson 36.
+- Restored the Avasin closing attribution on 18 learner drafts whose last line was a task after answer-key removal; restored the learner-status disclosure in Course 2 Lesson 36.
 - Added the explicit Lesson 37 statement that WAV/native-speaker review is not a general completion or publication prerequisite.
 - Clarified CI success text to say that all 66 sanitized learner copies, not the pre-filter sources, contain zero configured answer-key markers.
 
