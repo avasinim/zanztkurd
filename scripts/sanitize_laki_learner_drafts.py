@@ -34,54 +34,86 @@ SOURCE_KEY_MARKERS = re.compile(
 )
 
 
+def _table_cells(line: str) -> list[str]:
+    value = line.strip()
+    if value.startswith('|'):
+        value = value[1:]
+    if value.endswith('|'):
+        value = value[:-1]
+    return [cell.strip() for cell in re.split(r'(?<!\\)\\|', value)]
+
+
+def _answer_table_span(lines: list[str], start: int) -> tuple[int, bool] | None:
+    """Return the end and whether an answer-column table contains filled answers."""
+    if start + 1 >= len(lines) or not lines[start].lstrip().startswith('|'):
+        return None
+    headers = _table_cells(lines[start])
+    answer_columns = [i for i, cell in enumerate(headers) if re.search(r'وەڵام|answer', cell, re.I)]
+    if not answer_columns:
+        return None
+    separators = _table_cells(lines[start + 1])
+    if len(separators) != len(headers) or not all(re.fullmatch(r':?-{3,}:?', cell) for cell in separators):
+        return None
+    answer_column = answer_columns[0]
+    end = start + 2
+    has_filled_answer = False
+    while end < len(lines) and lines[end].lstrip().startswith('|'):
+        cells = _table_cells(lines[end])
+        if answer_column < len(cells) and cells[answer_column].strip():
+            has_filled_answer = True
+        end += 1
+    return end, has_filled_answer
+
+
 def sanitize(text: str) -> str:
-    lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
+    lines = text.replace("\\r\\n", "\\n").replace("\\r", "\\n").split("\\n")
     output: list[str] = []
     dropping_level: int | None = None
     bold_drop = False
-    dropping_answer_table = False
-    current_heading_level = 0
+    index = 0
 
-    for line in lines:
-        if dropping_answer_table:
-            if line.strip().startswith('|'):
-                continue
-            dropping_answer_table = False
-        if ANSWER_TABLE_HEADER.match(line):
-            dropping_answer_table = True
+    while index < len(lines):
+        line = lines[index]
+        table_span = _answer_table_span(lines, index)
+        if table_span and table_span[1]:
+            index = table_span[0]
             continue
-        heading = re.match(r"^(#{1,6})\s+(.+?)\s*#*\s*$", line)
+
+        heading = re.match(r"^(#{1,6})\\s+(.+?)\\s*#*\\s*$", line)
         if dropping_level is not None:
             if heading and len(heading.group(1)) <= dropping_level:
                 dropping_level = None
             else:
+                index += 1
                 continue
         if bold_drop:
             if heading:
                 bold_drop = False
             else:
+                index += 1
                 continue
 
-        if heading:
-            current_heading_level = len(heading.group(1))
-            if HEADING_KEY.search(heading.group(2)):
-                dropping_level = current_heading_level
-                continue
+        if heading and HEADING_KEY.search(heading.group(2)):
+            dropping_level = len(heading.group(1))
+            index += 1
+            continue
 
         if BOLD_KEY_HEADING.match(line):
             bold_drop = True
+            index += 1
             continue
 
         # Remove any line explicitly labelled as an answer/key/explanation.
         # This deliberately prefers omission over accidentally publishing a key.
         if LINE_KEY.search(line):
+            index += 1
             continue
 
         output.append(line)
+        index += 1
 
-    cleaned = "\n".join(output).strip() + "\n"
+    cleaned = "\\n".join(output).strip() + "\\n"
     return cleaned
-
 
 def build(source: Path, destination: Path, expected_count: int) -> dict:
     files = sorted(source.glob("*.md"))
