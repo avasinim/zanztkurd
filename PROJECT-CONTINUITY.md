@@ -485,3 +485,10 @@
 - لە کۆمیتی `main`ی `25a4507de2a76855b5e7d618d8b3a1434a5800dd`، run 380ی Live dashboard smoke check وەڵامی HTTP 200ی هەموو ١٢ پەڕەی ڕێنووس و ٢٠ پەڕەی ڕێزمان، index و فایلە پێویستەکانیان تۆمار کرد؛ بەڵام workflow بەهۆی assertionی ژمارەی پرسیاری دوو assessmentی لەکی شکستی هێنا (٣ و ٦ پرسیار لە بەرامبەر داواکاری ٥). ئەمە کێشەی کۆرسی کەڵهوڕی نییە.
 - وردەکاری لە بەشی ٢٨ی `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md` زیاد کرا. assessment ـەکانی لەکی دەستکاری نەکران؛ PR #705 open/Draft و merged=false مایەوە.
 - هیچ Pages setting، merge/deployment، production DB، migration، student data یان secret دەستکاری نەکرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (هەڵسەنگاندنی candidateی Pages و دۆخی answer key)
+- PR #704 لە headی `b4103c4be96065dda44a9e1226c3b3f0a6f32852` چوار CIی completed/success هەبوو؛ run 127 candidateی stagingی 707,663 bytes دروست کرد، بەڵام هیچ deployment ـێک نەکرا.
+- log ـی run 127 ژمارەی exposureی answer key لە ٦٦ فایلدا صفر ڕاپۆرت کرد؛ پشکنینی سەربەخەی فایلەکانی Course1 L01، Course1 L03 و Course2 L01 لە هەمان شاخەدا هێشتا `وەڵامی ڕاست` و `کلیلی وەڵام`ی ڕوون دەبینێت. بۆیە detector ـەکە false-negative یان ناکافییە و ئەنجامی صفر بەڵگەی پاراستنی answer key نییە.
+- PR #704 و #705 هێشتا Draft/open و merged=false ـن. candidate ـەکە assessment JSON ـەکان لە output لادەبات و ٢٠ وانەی کەڵهوڕی هەڵدەگرێت، بەڵام پێش deployment پێویستە sanitization و detector لەسەر نموونەی واقعی و artifactی candidate پشتڕاست بکرێنەوە. هیچ merge/deployment، Pages setting، production DB، migration، student data یان secret دەستکاری نەکرا.
+- وردەکاری لە بەشی ٢٩ی پاشکۆی #773 تۆمار کرا.
