@@ -603,3 +603,12 @@
 - Artifactی Stage ID `18219144716` سەربەخۆ داگیرا و پشکنرا: 296 entries، 1,068,101 bytes، SHA-256 `5960487f157862c46375b6c9ec221576f011e1b4be29ca95d12ac8e84a502167`؛ 66 learner Markdown، 0 assessment JSON، 0 configured answer-key marker، 0 match بۆ `وەڵام:`، `کلیلی وەڵام:`، `وەڵامی ڕاست` یان `نموونەی وەڵام` لە learner copies؛ Laki reader raw GitHub fetchی تێدا نییە.
 - Audit هێشتا `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked` نیشان دەدات. پاککردنەوەی candidate بە مانای پاککردنەوەی source یان Git history نییە؛ deployment `not_performed` و Pages settings `unchanged` ـە.
 - PR #705 هێشتا open/Draft و merge نەکراوە. هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+## ٧٣. پلانی کۆنترۆڵکراو بۆ چارەسەری source و مێژووی Laki (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- Runbookی تایبەت زیاد کرا: `laki/security/Laki_Public_Source_Remediation_Runbook_2026-12-30.md`. ئەمە پلانە، نە جێبەجێکردنی پاککردنەوەی source یان rewriteی مێژوو.
+- بەڵگەی نوێی code search: ٢١ فایل لە 66 learner drafts بە `وەڵام:`ی ڕاستەوخۆ دەرکەوتن. بۆیە پێویستە source-content remediation بە پشکنینی diffی هەر فایلێک بکرێت؛ marker count بە تەنیا بەس نییە.
+- پلانەکە جیاوازیی نێوان current-tree sanitization و Git-history rewrite ڕوون دەکاتەوە؛ inventoryی هەموو refs/PRs/forks، mirror backup، پشکنینی disposable clone، کۆنتڕۆڵی force-push و ڕێنمایی re-clone/rebase پێش هەر rewriteێک داواکراون.
+- Fork inventory هێشتا نادیارە؛ هەوڵی پێشووی connector بۆ endpointی forks سەرکەوتوو نەبوو. هیچ بانگەشەیەک لەسەر نەبوونی fork ناکرێت.
+- هیچ source fileی learner، assessment JSON، ref، branch، PR، Git history، Pages setting، deployment، Supabase یان production DB لەم هەنگاوەدا نەگۆڕدرا؛ تەنها runbook و پاشکۆ زیاد کران.
+- بەڵێنی پاکبوونەوەی تەواوی cache/PR/fork ناکرێت؛ ڕێنمایی فەرمی GitHub خۆی دەڵێت rewrite بە تەنیا بەس نییە بۆ پاککردنەوەی clone/fork/cached commit/PR و دەتوانێت SHA و PR diff بگۆڕێت. <https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository>
+- کۆمیتی runbook: `2ae7031834c66448ee69d0e2a608db3b4668db24`.
