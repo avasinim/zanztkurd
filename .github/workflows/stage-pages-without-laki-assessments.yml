@@ -51,8 +51,9 @@ jobs:
           course="courses/kelhuri-grammar"
           mkdir -p "$out" "$linked/kelhuri-grammar"
 
-          source_count="$(find laki/assessments -maxdepth 1 -type f -name '*.json' | wc -l | tr -d ' ')"
-          test "$source_count" -eq 49
+          source_count="$(find laki/assessments -type f -name '*.json' 2>/dev/null | wc -l | tr -d ' ')"
+          test "$source_count" -eq 0
+          if [ -d laki/assessments ]; then test -z "$(find laki/assessments -type f -print -quit)"; fi
 
           # Preserve only the public Kelhuri course index, 20 lesson pages, and runtime assets.
           cp "$course/index.html" "$linked/kelhuri-grammar/"
