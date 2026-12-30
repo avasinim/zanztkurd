@@ -288,3 +288,14 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - بۆ pushی کۆمیتی ئەرشیفی `d752dbe791f9ff36b19e96224ee9f88ae7a14edb`، workflow ـەکانی navigation (١–١٩)، research package (٢٠ وانە)، release parser/gate، Laki pathway و preview adapter سەرکەوتوون. workflowی noindex metadataیش سەرکەوتوو بوو.
 - public dashboard route probe بە Run ID `52748391414` لە کاتی ئەم تۆمارەدا هێشتا `in_progress` بوو؛ بۆیە ئەنجامی smoke test، deploy و نمایش لە ماڵپەڕی زیندوو بە دڵنیایی پشتڕاست نەکراونەتەوە.
 - دۆخی پێوەری release لە `STUDENT_RELEASE_GATE.md` بە `APPROVED_CKB_STATIC_RELEASE` ـە؛ ئەم بڕیارە تەنها پەکیجی HTMLی ٢٠ وانە بە ڕوونکردنەوەی سۆرانی دەگرێتەوە. پشکنینی تۆماربوون/پێشکەوتنی قوتابی بە هەژماری ڕاستەقینە جیاوازە و هیچ دەستکاریی Supabase، migration یان داتای قوتابی لێوە نەکراوە.
+
+
+## ٣٠-١٢-٢٠٢٦ — پاککردنەوەی ئاماژەی ناوخۆیی لە وانەکانی ١٣، ١٤، ١٨ و ١٩
+
+- پشکنینی live route run `52748391414` هەموو route ـە سەرەکییەکان، پەڕەکانی ڕێنووسی ١٢ وانە و پەڕەکانی ڕێزمانی ٢٠ وانەی بە HTTP 200 دۆزییەوە؛ هەروەها URL ـە کۆنەکانی assessment بە HTTP 404 گەڕانەوە.
+- ئەو run ـە بەهۆی پشکنینی ناوەڕۆک شکستی هێنا: لە ناوەڕۆکی فێرکاریی وانەکانی ١٣، ١٤، ١٨ و ١٩ وشەی «سەرچاوە» لە تێبینییە ڕوونکەرەوەکاندا مابووەوە؛ ئەمە لەگەڵ ڕێنماییی نەهێنانی سەرچاوە بۆ ناوەڕۆکی خوێندکار ناگونجا.
+- PR #749 بە squash merge کرا؛ کۆمیتی merge: `5880b7e807282caca7e0050bf250bfac6a8ee363`. تێبینییەکان بەبێ گۆڕینی فۆرم و نموونەی کەڵهوڕی پاککرانەوە. سنووری زانیاریی وانەکان پارێزرا: فۆرمی پشتڕاست‌نەکراو زیاد نەکرا، لیستی کاتەکان بە خشتەی گەردانی تەواو ناژمێردرێت، ناوی نموونە ڕەسەنەکان پارێزراون، و پۆلێنی مەبەست بۆ ڕستەی سادە سنوردارە.
+- پشکنینی ناوخۆیی لە branch پێش merge پشتڕاستی کردەوە کە هیچ‌کام لە بەشی `<main>`ی ئەو چوار وانەیە وشەی «سەرچاوە»ی تێدا نییە.
+- هەموو ٦ workflow ـی PR #749 سەرکەوتوون: Laki preview، Pages staging، navigation، research package، student release check و Laki pathway integration.
+- هێشتا دووبارەکردنەوەی public dashboard route probe لەسەر کۆمیتی نوێ پشتڕاست نەکراوەتەوە؛ سەرکەوتنی workflow ـەکانی PR بەڵگەی deploy/live smokeی نوێ نییە.
+- هیچ Supabase، migration، production setting یان داتای قوتابی دەستکاری نەکرا.
