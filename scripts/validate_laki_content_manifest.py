@@ -99,7 +99,9 @@ def validate() -> int:
             if not isinstance(assessment, dict):
                 continue
             if assessment.get("lessonFile") != Path(source_name).name:
-                fail(errors, f"{key} lesson {number}: assessment lessonFile does not match sourceFile basename.")
+                fail(errors, f"{key} lesson {number}: practice bank lessonFile does not match sourceFile basename.")
+            if assessment.get("status") != "unscored_practice_only" or assessment.get("scoringEnabled") is not False:
+                fail(errors, f"{key} lesson {number}: practice bank must be explicitly unscored.")
 
             questions = assessment.get("questions")
             if not isinstance(questions, list) or not questions:
@@ -131,8 +133,8 @@ def validate() -> int:
                     fail(errors, f"{label}: every option must be an object with a non-empty id.")
                 elif len(set(option_ids)) != len(option_ids):
                     fail(errors, f"{label}: option ids must be unique.")
-                if question.get("correctOption") not in option_ids:
-                    fail(errors, f"{label}: correctOption does not match an option id.")
+                if any(field in question for field in ("correctOption", "explanation", "answerKey", "correctAnswer", "gradingExplanation")):
+                    fail(errors, f"{label}: public practice bank must not contain answer keys or grading explanations.")
 
             lesson_runtime_id = lesson.get("runtimeCourseId")
             lesson_runtime_key = lesson.get("runtimeLessonKey")
@@ -152,7 +154,7 @@ def validate() -> int:
             print(f"- {error}")
         return 1
 
-    print(f"Laki content manifest validation PASSED: {len(courses)} courses, {total_lessons} lessons, all linked assessment files and answer keys valid.")
+    print(f"Laki content manifest validation PASSED: {len(courses)} courses, {total_lessons} lessons, all linked practice banks explicitly unscored and key-free.")
     return 0
 
 
