@@ -104,3 +104,12 @@
 - کۆمیتی پاشکۆ `24d76b6681a86c522836d1a037bfcb4c31c2da07` پشکنرا؛ چوار workflowی گەڕێنراوە هەموویان completed/success بوون: Avasin Laki pathway integration، lesson navigation، curated Pages staging، و Laki test-only runtime preview (4/4).
 - ئەم پشکنینە بەڵگەی successی چوار workflow ـە، نەک deploymentی Pages یان گۆڕینی Pages Source. هیچ live route لەم پشکنینەدا تاقی نەکرایەوە.
 - هیچ گۆڕانکارییەکی production، assessment activation، merge یان deployment ئەنجام نەدرا.
+
+
+## ١٨. پشکنینی ڕێڕەوی کۆرسەکان و پشتڕاستکردنەوەی merge — 2026-12-30
+- PR #653، Course 1: تەنها فایلێکی crosswalk گۆڕاوە؛ ٩ وانەی ژمارەدار لە مۆدیولی پشتیوانی و بابەتە پێشنیارکراوەکان جیا دەکاتەوە و سیلابسی مێژوویی بەبێ بەڵگە پەسەند ناکات. headی `9346cac1d96a9d2efcc0504f33ec46d9304ffa8a` چوار workflowی CIی completed/success هەیە.
+- PR #654، Course 2: تەنها فایلێکی crosswalk گۆڕاوە؛ ٤٠ ڕەشنووس لە چوار قۆناغدا ڕێکخراون و پەیوەندییان بە ٢٤ بابەتی پێشنیارکراوەوە دیاری کراوە، بە ڕوونی وەک سیلابسی ناپەسەندکراو. headی `a173e92fabacd85a2f48e5abb1cce53b8c79eecb` چوار workflowی CIی completed/success هەیە.
+- هەردوو PR #653 و #654 open، non-draft، mergeable=true و merged=false ـن؛ ئەم پشکنینە بە تەنیا پەسەندی سیلابس یان بڕیاری merge نییە.
+- PR #161ی پاشکۆی کەڵهوڕ: GitHub دۆخی closed/merged و merge commitی `aa1cb62d61e284bc7f440f4c9db9ad4000da0804` لە 2026-12-26 14:23 UTC پشتڕاست کردەوە. پێنج workflowی merge commit completed/success بوون: Check Kelhuri student release، Avasin Laki pathway integration، lesson navigation، public lesson SEO، و Kelhuri research package validation (5/5).
+- لە پشکنینی PR #151، دۆخ open/Draft و mergeable=false بوو. تەنها corpus access auditی پێشوو بەردەوامە؛ هەبوونی ٧ فایل بەڵگەی acoustic alignment یان timestamp نییە و تەواوی PR پشکنراو نەبوو.
+- هیچ mergeی نوێ، deployment، production DB، migration، student data، secret یان Pages setting لەم پشکنینەدا دەستکاری نەکرا.
