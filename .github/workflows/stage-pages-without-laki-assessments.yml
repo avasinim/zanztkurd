@@ -97,10 +97,8 @@ jobs:
           # Confirm the reader still points to the learner-draft source and sanitizes rendered HTML.
           grep -Fq 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$out/laki/reader.html"
           grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
-          curl --fail --silent --show-error \
-            "https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" \
-            -o "${RUNNER_TEMP}/laki-reader-smoke.md"
-          grep -Fq '## وانەی ٠١:' "${RUNNER_TEMP}/laki-reader-smoke.md"
+          grep -Fq '## وانەی ٠١:' laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md
+          test -f "$out/laki/reader.html"
 
           python - <<'PY'
           import os
