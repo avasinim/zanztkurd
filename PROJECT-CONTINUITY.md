@@ -423,3 +423,12 @@
 - PR #712 was closed without merge after all 49 proposed JSON files were checked: 244 unscored practice prompts/options, no answer-key fields, but publishing them as 49 public JSON endpoints would violate the zero-public-assessment-JSON policy. Their content was not re-published.
 - PR #704 is superseded by #715. PR #705's stage/reader changes are superseded by #711/#715; its design doc and appendix evidence are already in main. A separate public-source remediation runbook is now being added without reintroducing its obsolete staging workflow changes.
 - Scored assessments remain disabled; no server scoring implementation. Git history, old branches, forks, caches, and clones remain unpurged. No history rewrite, force-push, Supabase, production database, student data, or Pages settings changes.
+
+
+## Laki preview sanitization and Course 2 pathway archive — 2026-12-30
+
+- PR #713 merged as `240c7c3891bfcbe0b396e543cf625ce674176436`: sanitize Markdown before HTML preview rendering; fidelity audit compares sanitized source; publication security audit rejects both structural and visible-text answer-key leaks. Post-merge CI all passed: noindex #2683, navigation #9285, preview #747, pathway #4779. Artifact #747 `18227608098`, 307,257 bytes: 49 learner previews, 0 public assessment JSON, 0 structural answer-key leaks, scoredQuizSafeToDeploy=false; historical Git exposure remains not purged/unverified.
+- PR #717 merged as `e042b00dc57fbe34fe497154d7a263cc7d436359`: add `learnerHtmlAnswerKeyTextLeakCount` to concise security audit log output. Three PR checks passed before merge.
+- PR #654 merged as `389f69a2e48a7ef9ecc7569165c040b09131df73`: archive evidence-bounded Course 2 pathway for 40 drafts mapped generally to 24 proposed topics; not a formal syllabus. Five post-merge workflows passed, including live dashboard smoke #385.
+- Closed #144 due to 9 teacher/research key files in its PR diff (not present in main); closed #148 as superseded older course-page snapshot; closed #704/#705/#707/#709 as superseded by newer merged changes. PR #151 remains Draft with a review hold: 98 research-draft files require complete public-safety, teacher-material and source-rights classification before any merge.
+- No scored assessment activation or server scoring. No Supabase, production DB, student data, Pages settings, branch deletion, history rewrite, or force-push.
