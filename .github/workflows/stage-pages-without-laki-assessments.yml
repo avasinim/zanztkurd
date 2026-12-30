@@ -116,16 +116,16 @@ jobs:
               r"(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*(?:key|section))", re.I
           )
           bold_key_heading = re.compile(
-              r"^\s*\*\*(?:کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*\s*$", re.I
+              r"^\\s*\\*\\*(?:وەڵام|کلیلەوەڵام|کلیلی\\s*وەڵام)[^*]*\\*\\*\\s*$", re.I
           )
           inline_answer = re.compile(
-              r"(?:وەڵامی\s*ڕاست|کلیلی\s*وەڵام|کلیلەوەڵام|correct\s*answer)\s*[:：]", re.I
+              r"(?:وەڵام(?:ەکان|ی(?:\\s*(?:ڕاست|ڕاهێنان|نموونە(?:یی)?|شیکاری|تاقیکردنەوە))?)|کلیلی\\s*وەڵام|کلیلەوەڵام|correct\\s*answer)\\s*[:：]", re.I
           )
           source_markers = [
-              re.compile(r"وەڵامی\s*ڕاست\s*[:：]", re.I),
-              re.compile(r"^\s*#{1,6}\s.*(?:کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*key)", re.I | re.M),
-              re.compile(r"^\s*\*\*(?:کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*", re.I | re.M),
-              re.compile(r"correctOption|answer\s*key|correct\s*answer", re.I),
+              re.compile(r"(?:وەڵامی\\s*(?:ڕاست|ڕاهێنان|نموونە)|وەڵامەکان|کلیلی\\s*وەڵام|کلیلەوەڵام)\\s*[:：]?", re.I),
+              re.compile(r"^\\s*#{1,6}\\s.*(?:وەڵام|کلیلەوەڵام|کلیلی\\s*وەڵام|answer\\s*(?:key|section))", re.I | re.M),
+              re.compile(r"^\\s*\\*\\*(?:وەڵام|کلیلەوەڵام|کلیلی\\s*وەڵام)[^*]*\\*\\*", re.I | re.M),
+              re.compile(r"correctOption|answer\\s*key|correct\\s*answer", re.I),
           ]
           output_markers = [
               re.compile(r"وەڵامی\s*ڕاست\s*[:：]", re.I),
