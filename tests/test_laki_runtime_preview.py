@@ -75,8 +75,6 @@ class MarkdownPreviewTests(unittest.TestCase):
                             {"id": "a", "text": "A"},
                             {"id": "b", "text": "B"},
                         ],
-                        "correctOption": "a",
-                        "explanation": "Grounded explanation",
                     }
                     for index in range(1, count + 1)
                 ]
@@ -84,6 +82,8 @@ class MarkdownPreviewTests(unittest.TestCase):
                     json.dumps({
                         "schemaVersion": 1,
                         "lessonFile": "lesson.md",
+                        "status": "unscored_practice_only",
+                        "scoringEnabled": False,
                         "questions": questions,
                     }),
                     encoding="utf-8",
@@ -97,12 +97,39 @@ class MarkdownPreviewTests(unittest.TestCase):
                 json.dumps({
                     "schemaVersion": 1,
                     "lessonFile": "lesson.md",
+                    "status": "unscored_practice_only",
+                    "scoringEnabled": False,
                     "questions": [],
                 }),
                 encoding="utf-8",
             )
-            with self.assertRaisesRegex(ValueError, "non-empty assessment question list"):
+            with self.assertRaisesRegex(ValueError, "non-empty practice question list"):
                 MODULE.validate_assessment(assessment_path, "lesson.md")
+
+
+    def test_practice_bank_rejects_retired_scoring_fields(self):
+        import json
+        import tempfile
+
+        with tempfile.TemporaryDirectory() as folder:
+            practice_path = Path(folder) / "practice.json"
+            practice_path.write_text(
+                json.dumps({
+                    "schemaVersion": 1,
+                    "lessonFile": "lesson.md",
+                    "status": "unscored_practice_only",
+                    "scoringEnabled": False,
+                    "questions": [{
+                        "id": "q1",
+                        "prompt": "Question",
+                        "options": [{"id": "a", "text": "A"}, {"id": "b", "text": "B"}],
+                        "correctOption": "a",
+                    }],
+                }),
+                encoding="utf-8",
+            )
+            with self.assertRaisesRegex(ValueError, "retired answer-key or grading fields"):
+                MODULE.validate_assessment(practice_path, "lesson.md")
 
 
     def test_preview_summary_counts_all_linked_assessments_and_questions(self):
@@ -111,8 +138,8 @@ class MarkdownPreviewTests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as folder:
             summary = MODULE.build(Path(folder))
         self.assertEqual(summary["lessonCount"], 49)
-        self.assertEqual(summary["assessmentCount"], 49)
-        self.assertEqual(summary["assessmentQuestionCount"], 244)
+        self.assertEqual(summary["practiceBankCount"], 49)
+        self.assertEqual(summary["practiceQuestionCount"], 244)
 
 
 if __name__ == "__main__":
