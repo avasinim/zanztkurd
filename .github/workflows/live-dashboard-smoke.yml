@@ -115,8 +115,12 @@ jobs:
           import json, sys
           data = json.load(open(sys.argv[1], encoding="utf-8"))
           assert data.get("schemaVersion") == 1
-          assert len(data.get("questions", [])) == 5
-          assert all(q.get("correctOption") in {o.get("id") for o in q.get("options", [])} for q in data["questions"])
+          assert data.get("status") == "unscored_practice_only"
+          assert data.get("scoringEnabled") is False
+          assert len(data.get("questions", [])) > 0
+          forbidden = {"correctOption", "explanation", "answerKey", "correctAnswer", "gradingExplanation"}
+          assert all(not (forbidden & set(q)) for q in data["questions"])
+          assert all(len(q.get("options", [])) >= 2 for q in data["questions"])
           PY
                 then :; else path_ok=0; ok=0; fi
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
