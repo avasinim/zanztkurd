@@ -479,3 +479,9 @@
 ## نوێکردنەوەی بەردەوامی — 2026-12-30 (CIی 695c3696 تەواو بوو)
 - هەموو ٤ workflow بۆ کۆمیتی `695c3696855034ad178c5bdf44646661bb03b5a0` completed/success بوون (runs 538، 9078، 4570، 110). وردەکاری لە بەشی ٢٧ی پاشکۆی #773 تۆمار کرا.
 - CI success بەڵگەی deployment یان live Pages نییە؛ PR #705 بە Draft مایەوە و merge نەکرا. هیچ production DB/migration، student data، secret یان چالاککردنی scored assessments نەکرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (پشکنینی liveی کەڵهوڕ و smoke check)
+- لە کۆمیتی `main`ی `25a4507de2a76855b5e7d618d8b3a1434a5800dd`، run 380ی Live dashboard smoke check وەڵامی HTTP 200ی هەموو ١٢ پەڕەی ڕێنووس و ٢٠ پەڕەی ڕێزمان، index و فایلە پێویستەکانیان تۆمار کرد؛ بەڵام workflow بەهۆی assertionی ژمارەی پرسیاری دوو assessmentی لەکی شکستی هێنا (٣ و ٦ پرسیار لە بەرامبەر داواکاری ٥). ئەمە کێشەی کۆرسی کەڵهوڕی نییە.
+- وردەکاری لە بەشی ٢٨ی `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md` زیاد کرا. assessment ـەکانی لەکی دەستکاری نەکران؛ PR #705 open/Draft و merged=false مایەوە.
+- هیچ Pages setting، merge/deployment، production DB، migration، student data یان secret دەستکاری نەکرا.
