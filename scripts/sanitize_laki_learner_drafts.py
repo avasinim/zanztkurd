@@ -30,6 +30,10 @@ BOLD_KEY_HEADING = re.compile(
 )
 BOLD_SECTION_BOUNDARY = re.compile(r"^\s*\*\*[^*]{2,}\*\*(?:\s+.*)?\s*$")
 CLOSING_ATTRIBUTION = re.compile(r"^\s*گردەکۆ و کۆکردنەوە.*سابیر ژاکاو\s*$")
+KEY_REFERENCE = re.compile(
+    r"کلیلی|کلیلەوەڵام|وەڵامی\s*(?:ڕاست|ڕێنمایی)|answer[\s_-]*(?:key|section)|correctOption|grading[\s_-]*explanation",
+    re.I,
+)
 PLAIN_KEY_HEADING = re.compile(
     r"^\s*(?:کلیلی[\s‌]*[^*]*|کلیلەوەڵام|answer[\s_-]*(?:key|section))\s*[:：]?\s*$", re.I
 )
@@ -107,7 +111,8 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
                 dropping_level = None
             elif (BOLD_SECTION_BOUNDARY.match(line)
                   and not BOLD_KEY_HEADING.match(line)
-                  and not LINE_KEY.search(line)):
+                  and not LINE_KEY.search(line)
+                  and not KEY_REFERENCE.search(line)):
                 # Preserve a new bold task/rubric/teacher section inside a key heading block.
                 dropping_level = None
             else:
