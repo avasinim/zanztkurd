@@ -413,3 +413,12 @@
 - Pages deployment run `52316169336` و Live dashboard smoke run `52316171435` بۆ کۆمیتی `b354d87` هەردووکیان success.
 - وەرگرتنی دەقی وانەی ٩ هێشتا پوختەی کۆن پیشان دەدا؛ گۆڕانی سطرە نوێیەکە بە live text پشتڕاست نەکراوەتەوە.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-772-2026-12-28-LIVE-SMOKE-FINAL-RESULT.md`.
+
+
+## 2026-12-30 — Laki public practice-bank key retirement (PR #712)
+
+- Retired 49 public JSON banks as unscored practice-only files: 244 questions retained; 488 correctOption/grading explanation fields removed.
+- Every bank now declares status=unscored_practice_only and scoringEnabled=false; learner instructions explicitly describe unscored practice. Current question wording/options are retired for scored use because earlier public Git commits exposed their keys.
+- Updated the content-manifest validator, pathway validator, test-only preview builder, security audit, readiness report, unit tests, preview workflow, live smoke assertions, and Course 1/2 public status disclosures.
+- Residual exposure remains: historical Git commits retain the old keys, and nine teacher/research key drafts remain on open public PR #144. No history rewrite or deletion of those drafts was performed; a private archive route is required first.
+- PR #712 is a Draft stacked on PR #708's learner-source remediation branch. The content-manifest workflow passed; remaining validation is pending. No merge, deployment, Pages settings, Supabase/production database, or student-data changes. Scored assessment remains disabled.
