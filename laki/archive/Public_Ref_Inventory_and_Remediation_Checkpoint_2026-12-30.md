@@ -464,3 +464,15 @@ Using the same fresh branch-ref response (647 matching refs; 564 distinct matchi
 Cumulative observations for this fresh snapshot: positions 121–220 checked (100 tip commits total). Positions 121–162 and 165, 179–180, 190–191 have neither exact target directory (47 trees); positions 163–164, 166–170, 181, 192, 196–217, and 219–220 contain both target directories (33 trees); positions 171–178, 182–189, 193–195, and 218 contain learner-draft files only (20 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. The source-provenance branch at position 218 still contains learner drafts but no assessment directory; the other four new branch tips retain both target directories.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Follow-up publication-gate status revalidation (2026-12-30)
+
+A fresh read of the archive and current pull-request metadata confirmed:
+
+- The bounded fresh-snapshot ref-tree scan is documented through positions 216–220 (100 distinct tip commits checked across positions 121–220 of 564 matching distinct tips).
+- PR #704 (curated Pages deployment gate) remains open, Draft, and unmerged at head `2aae8e41005bc88595aaef2a8d94f52e22143937`.
+- PR #707 (live dashboard smoke checks) remains open, Draft, and unmerged at head `cb0da77e083d788abb3b8a1374a64af1153a60af`.
+- Therefore no Pages deployment, production course activation, or answer-key exposure remediation is established by these PR states. The known source-history exposure gate remains a blocker; staging a sanitized artifact alone does not remove public Git history exposure.
+
+This was a read-only status revalidation plus archive documentation. No PR was merged, no workflow dispatched, no Pages setting changed, and no repository refs, Git history, Supabase objects, or learner data were modified.
