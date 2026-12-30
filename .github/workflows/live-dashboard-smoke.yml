@@ -111,7 +111,9 @@ jobs:
                 grep -q 'marked@15.0.7' "$file" || { path_ok=0; ok=0; }
                 grep -q 'dompurify@3.2.4' "$file" || { path_ok=0; ok=0; }
                 grep -q 'DOMPurify.sanitize' "$file" || { path_ok=0; ok=0; }
-                grep -q 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'fetch("learner-drafts/"+encodeURIComponent(file)' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'sourceLink").href="learner-drafts/"' "$file" || { path_ok=0; ok=0; }
+                if grep -Fq 'raw.githubusercontent.com' "$file"; then echo "Reader must use same-origin learner drafts"; path_ok=0; ok=0; fi
                 if grep -Eq 'correctOption|loadAssessment|laki/assessments/' "$file"; then echo "Reader must not contain public answer-key loading or client grading"; path_ok=0; ok=0; fi
               elif [[ "$path" == laki/assessments/*.json ]]; then
                 echo "Retired public assessment URL returned 404 as required."

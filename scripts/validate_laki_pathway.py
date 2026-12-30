@@ -112,7 +112,7 @@ def main() -> int:
     for required_reader_feature in (
         "lang=\"ckb\"", "dir=\"rtl\"", "marked@15.0.7", "dompurify@3.2.4",
         "DOMPurify.sanitize",
-        "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/",
+        'fetch("learner-drafts/"+encodeURIComponent(file)',
         "reader.html?course=",
         "Proposed_[A-Za-z0-9_-]+",
     ):
@@ -123,6 +123,8 @@ def main() -> int:
         fail(errors, "The Laki reader must disclose that scored assessment is temporarily disabled pending trusted server-side scoring")
     if "loadAssessment()" in reader or "correctOption" in reader or "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/assessments/" in reader:
         fail(errors, "The public Laki reader must not fetch answer keys or grade assessments in the browser")
+    if "raw.githubusercontent.com" in reader or 'sourceLink").href="learner-drafts/"' not in reader:
+        fail(errors, "The public Laki reader must use same-origin sanitized learner documents, not raw GitHub sources")
     assessment_dir = ROOT / "laki" / "assessments"
     public_assessments = list(assessment_dir.rglob("*.json")) if assessment_dir.exists() else []
     if public_assessments:

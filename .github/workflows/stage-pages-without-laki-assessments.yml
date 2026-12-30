@@ -70,6 +70,9 @@ jobs:
           rm -rf "$out/.github" "$out/scripts" "$out/supabase" "$out/tests" "$out/docs" "$out/laki" "$out/courses"
           mkdir -p "$out/laki" "$out/courses/kelhuri-grammar"
           cp laki/reader.html "$out/laki/reader.html"
+          # Publish only the already-sanitized learner copies alongside the same-origin reader.
+          mkdir -p "$out/laki/learner-drafts"
+          cp -a "${RUNNER_TEMP}/laki-sanitized-audit/." "$out/laki/learner-drafts/"
           cp -a "$linked/kelhuri-grammar/." "$out/courses/kelhuri-grammar/"
 
           # Keep only browser-delivered lesson pages and the public lesson catalogue.
@@ -89,7 +92,8 @@ jobs:
           test "$(find "$out/courses/kelhuri-grammar" -maxdepth 1 -type f -name 'lesson-[0-9][0-9].html' | wc -l | tr -d ' ')" -eq 20
           test "$(find "$out/courses/kelhuri-grammar" -maxdepth 1 -type f -name '*.html' | wc -l | tr -d ' ')" -eq 21
           test "$(find "$out/courses/kelhuri-grammar" -type f -name '*.md' | wc -l | tr -d ' ')" -eq 0
-          test "$(find "$out/laki" -type f | wc -l | tr -d ' ')" -eq 1
+          test "$(find "$out/laki" -type f | wc -l | tr -d ' ')" -eq 67
+          test "$(find "$out/laki/learner-drafts" -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 66
           test ! -e "$out/docs"
           test ! -e "$out/.github"
           test ! -e "$out/supabase"
@@ -98,10 +102,15 @@ jobs:
           test "$(find "$out" -type f -path '*/laki/assessments/*.json' | wc -l | tr -d ' ')" -eq 0
           test "$(find "$out" -type f \( -name '*.zip' -o -name '*.pdf' \) | wc -l | tr -d ' ')" -eq 0
 
-          # Confirm the reader still points to the learner-draft source and sanitizes rendered HTML.
-          grep -Fq 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$out/laki/reader.html"
+          # Reader must use same-origin sanitized copies; never fetch raw GitHub drafts.
           grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
-          grep -Fq '## وانەی ٠١:' laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md
+          grep -Fq 'fetch("learner-drafts/"+encodeURIComponent(file)' "$out/laki/reader.html"
+          grep -Fq 'sourceLink").href="learner-drafts/"' "$out/laki/reader.html"
+          if grep -Fq 'raw.githubusercontent.com' "$out/laki/reader.html"; then
+            echo "FAIL: reader must not fetch raw GitHub learner drafts." >&2
+            exit 1
+          fi
+          grep -Fq '## وانەی ٠١:' "$out/laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md"
           test -f "$out/laki/reader.html"
 
 
@@ -109,7 +118,7 @@ jobs:
           status=staged_not_deployed
           source_assessment_json_count=$source_count
           candidate_assessment_json_count=0
-          public_laki_files=reader.html
+          public_laki_files=reader.html+66_sanitized_learner_drafts
           kelhuri_public_html_count=21
           kelhuri_lesson_count=20
           internal_docs=excluded
