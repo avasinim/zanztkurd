@@ -113,22 +113,22 @@ jobs:
               raise SystemExit(f"FAIL: expected 66 source drafts, found {len(files)}")
 
           answer_heading = re.compile(
-              r"(?:وەڵامەکان|کلیلەوەڵام|کلیلی\\s*وەڵام|answer\\s*key|answer\\s*section)", re.I
+              r"(?:وەڵامەکان|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*key|answer\s*section)", re.I
           )
           inline_answer = re.compile(
-              r"(?:وەڵامی\\s*ڕاست|کلیلی\\s*وەڵام|کلیلەوەڵام|correct\\s*answer)\\s*[:：]", re.I
+              r"(?:وەڵامی\s*ڕاست|کلیلی\s*وەڵام|کلیلەوەڵام|correct\s*answer)\s*[:：]", re.I
           )
           source_markers = [
-              re.compile(r"وەڵامی\\s*ڕاست\\s*[:：]", re.I),
-              re.compile(r"^\\s*#{1,6}\\s.*(?:کلیلەوەڵام|کلیلی\\s*وەڵام|answer\\s*key)", re.I | re.M),
-              re.compile(r"^\\s*\\*\\*(?:کلیلەوەڵام|کلیلی\\s*وەڵام)[^*]*\\*\\*", re.I | re.M),
-              re.compile(r"correctOption|answer\\s*key|correct\\s*answer", re.I),
+              re.compile(r"وەڵامی\s*ڕاست\s*[:：]", re.I),
+              re.compile(r"^\s*#{1,6}\s.*(?:کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*key)", re.I | re.M),
+              re.compile(r"^\s*\*\*(?:کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*", re.I | re.M),
+              re.compile(r"correctOption|answer\s*key|correct\s*answer", re.I),
           ]
           output_markers = [
-              re.compile(r"وەڵامی\\s*ڕاست\\s*[:：]", re.I),
-              re.compile(r"^\\s*#{1,6}\\s.*(?:وەڵامەکان|کلیلەوەڵام|کلیلی\\s*وەڵام|answer\\s*key)", re.I | re.M),
-              re.compile(r"^\\s*\\*\\*(?:کلیلەوەڵام|کلیلی\\s*وەڵام)[^*]*\\*\\*", re.I | re.M),
-              re.compile(r"correctOption|answer\\s*key|correct\\s*answer", re.I),
+              re.compile(r"وەڵامی\s*ڕاست\s*[:：]", re.I),
+              re.compile(r"^\s*#{1,6}\s.*(?:وەڵامەکان|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*key)", re.I | re.M),
+              re.compile(r"^\s*\*\*(?:کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*", re.I | re.M),
+              re.compile(r"correctOption|answer\s*key|correct\s*answer", re.I),
           ]
 
           source_exposed = 0
@@ -140,7 +140,7 @@ jobs:
               result = []
               dropping_level = None
               for line in original.splitlines():
-                  heading = re.match(r"^(#{1,6})\\s+(.+)$", line)
+                  heading = re.match(r"^(#{1,6})\s+(.+)$", line)
                   if dropping_level is not None:
                       if heading and len(heading.group(1)) <= dropping_level:
                           dropping_level = None
@@ -156,7 +156,7 @@ jobs:
                           result.append(prefix)
                       continue
                   result.append(line)
-              cleaned = "\\n".join(result).strip() + "\\n"
+              cleaned = "\n".join(result).strip() + "\n"
               if any(pattern.search(cleaned) for pattern in output_markers):
                   sanitized_with_markers.append(path.name)
               (output / path.name).write_text(cleaned, encoding="utf-8")
