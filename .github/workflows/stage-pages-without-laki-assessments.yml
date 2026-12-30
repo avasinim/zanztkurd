@@ -10,6 +10,8 @@ on:
       - "courses/kelhuri-grammar/**"
       - "docs/**"
       - ".github/workflows/stage-pages-without-laki-assessments.yml"
+      - "scripts/sanitize_laki_learner_drafts.py"
+      - "tests/test_laki_learner_draft_sanitizer.py"
   workflow_dispatch:
 
 permissions:
