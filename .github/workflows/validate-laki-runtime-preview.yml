@@ -12,7 +12,7 @@ jobs:
     steps:
       - name: Checkout
         uses: actions/checkout@v4
-      - name: Validate complete Laki manifest and all linked assessments
+      - name: Validate source-only Laki manifest and retired public assessments
         run: python3 scripts/validate_laki_content_manifest.py
       - name: Unit-test Laki runtime contract consistency and inactive safeguards
         run: python -m unittest discover -s tests -p 'test_laki_runtime_contract_consistency.py' -v
@@ -28,7 +28,7 @@ jobs:
         run: python -m unittest discover -s tests -p 'test_laki_learner_draft_readiness.py' -v
       - name: Unit-test Laki assessment publication security audit
         run: python -m unittest discover -s tests -p 'test_laki_assessment_publication_security.py' -v
-      - name: Build isolated 49-lesson preview outside repository
+      - name: Build isolated source-only 49-lesson preview outside repository
         run: python scripts/build_laki_runtime_preview.py --output-dir "${RUNNER_TEMP}/laki-runtime-preview"
       - name: Audit public answer-key exposure and learner HTML separation
         run: |
@@ -60,9 +60,9 @@ jobs:
           assert summary["status"] == "test_only_preview_not_database_import"
           assert summary["courseCounts"] == {"laki-course-1": 9, "laki-course-2": 40}
           assert summary["lessonCount"] == 49
-          assert summary["assessmentCount"] == 49
-          assert summary["assessmentQuestionCount"] == 244
-          print("PASS: 49 sanitized previews, 49 linked assessments, and 244 questions; no runtime activation.")
+          assert summary["publicAssessmentSourceCount"] == 0
+          assert summary["assessmentRuntime"] == "disabled_public_keys_retired_server_scoring_not_implemented"
+          print("PASS: 49 source-only previews, zero public assessment JSON, and no runtime activation.")
           PY
 
       - name: Compare Markdown structure with rendered HTML
@@ -70,7 +70,7 @@ jobs:
           python scripts/audit_laki_preview_fidelity.py \
             --preview "${RUNNER_TEMP}/laki-runtime-preview/candidate_lesson_content.preview.json" \
             --output "${RUNNER_TEMP}/laki-runtime-preview/preview-fidelity-audit.json"
-      - name: Audit learner draft publication markers and assessment linkage
+      - name: Audit learner draft publication markers without assessment linkage
         run: |
           python scripts/audit_laki_learner_draft_readiness.py \
             --output "${RUNNER_TEMP}/laki-runtime-preview/learner-draft-readiness.json"
