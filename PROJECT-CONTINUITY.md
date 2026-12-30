@@ -436,3 +436,12 @@
 
 - Runbook `laki/security/Laki_Public_Source_Remediation_Runbook_2026-12-30.md` refreshed after merges: it now records zero current-tree assessment JSON, 49 live 404s, sanitized 66 learner documents, PR closures, and unresolved history/fork/cache/clone exposure; it no longer claims the 49 JSON files or source markers remain in current main.
 - PR #151 review clarification: sampled answer-key references in three teacher-preparation files are planning notes, not actual key values in those samples. The full 98-file review remains incomplete; PR stays Draft and unmerged pending public-safety, audience, and source-rights classification.
+
+
+## PR #151 full research-draft review — 2026-12-30 (supersedes earlier Draft status)
+
+- Reviewed all 98 changed Markdown files on `docs/laki-harsin-corpus-audit-clean-2026-12-19`.
+- Confirmed two actual answer-key-bearing word-formation drafts: `Harsini_Word_Formation_Learner_Draft_v0_1.md` and `Harsini_Word_Formation_Lesson_Draft_v4_11.md`. Each has five quiz questions; four show explicit A/B keys and the fifth has a guidance answer. The editorial QA file confirms the five-item quiz and key.
+- Other teacher-preparation files mostly contain future-work checklist references to answer keys, not completed answer values. The source cross-check states CC BY 4.0 excludes quotations and figures; the draft source quotations/figures need separate rights review before public redistribution.
+- PR #151 is now closed and unmerged. Its public diff, branch and commits remain accessible; closure is not erasure. No branch deletion, history rewrite, force-push, or database/Pages change.
+- Appendix section 93 and the public-source remediation runbook record the findings.
