@@ -39,8 +39,8 @@ def audit(root: Path = ROOT) -> list[str]:
         errors.append("Candidate content contract does not match the protected lesson content table.")
     if contract.get("courseForeignKeyColumn") != "course_id" or contract.get("htmlColumn") != "content_html":
         errors.append("Candidate course/content columns do not match the protected lesson schema.")
-    if contract.get("assessmentRuntime") != "not_integrated_client_side_reader_only":
-        errors.append("Assessment runtime must remain explicitly unintegrated until a server-side design is approved.")
+    if contract.get("assessmentRuntime") != "disabled_public_keys_retired_server_scoring_not_implemented":
+        errors.append("Assessment runtime must remain disabled after public key retirement.")
 
     manifest_courses = manifest.get("courses")
     candidate_courses = candidate.get("courses")
@@ -72,8 +72,8 @@ def audit(root: Path = ROOT) -> list[str]:
                 continue
             if lesson.get("runtimeCourseId") is not None or lesson.get("runtimeLessonKey") is not None:
                 errors.append(f"{course_key} lesson {number}: runtime IDs must remain null until registered.")
-            if not lesson.get("sourceFile") or not lesson.get("assessmentFile"):
-                errors.append(f"{course_key} lesson {number}: source and assessment provenance are required.")
+            if not lesson.get("sourceFile") or "assessmentFile" in lesson:
+                errors.append(f"{course_key} lesson {number}: source provenance is required and public assessment linkage is forbidden.")
             if lesson.get("publicationState") != "public_sorani_draft":
                 errors.append(f"{course_key} lesson {number}: unexpected publication state.")
 
@@ -117,8 +117,8 @@ def audit(root: Path = ROOT) -> list[str]:
         errors.append("Protected shell preview must explicitly report its non-registered, no-write status.")
     if "runtimeCourseId" not in shell_builder or "runtimeLessonKey" not in shell_builder:
         errors.append("Protected shell generator must refuse manifest runtime IDs before registration.")
-    if "assessmentIncludedInContentHtml" not in preview_builder or "False" not in preview_builder:
-        errors.append("Assessment JSON must remain separate from rendered lesson HTML.")
+    if "assessmentFile" in preview_builder or "correctOption" in preview_builder or '"publicAssessmentSourceCount": 0' not in preview_builder:
+        errors.append("Preview builder must not load or expose public assessment JSON or answer keys.")
     if "runtimeActivation" not in preview_builder or "False" not in preview_builder:
         errors.append("Markdown preview must explicitly remain non-activated.")
 
@@ -130,7 +130,7 @@ def main() -> int:
     if errors:
         print("\n".join(f"FAIL: {item}" for item in errors), file=sys.stderr)
         return 1
-    print("PASS: 49 Laki lesson IDs, protected routes, sequence lengths, completion RPC wiring, and proposal-only safeguards are consistent.")
+    print("PASS: 49 Laki lesson IDs, source-only preview, protected routes, sequence lengths, and proposal-only safeguards are consistent.")
     print("NOTE: This repository audit does not prove that Supabase has registered either course or supports Laki completion.")
     return 0
 
