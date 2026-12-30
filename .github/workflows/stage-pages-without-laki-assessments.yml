@@ -51,7 +51,11 @@ jobs:
           course="courses/kelhuri-grammar"
           mkdir -p "$out" "$linked/kelhuri-grammar"
 
-          source_count="$(find laki/assessments -type f -name '*.json' 2>/dev/null | wc -l | tr -d ' ')"
+          if [ -d laki/assessments ]; then
+            source_count="$(find laki/assessments -type f -name '*.json' | wc -l | tr -d ' ')"
+          else
+            source_count=0
+          fi
           test "$source_count" -eq 0
           if [ -d laki/assessments ]; then test -z "$(find laki/assessments -type f -print -quit)"; fi
 
