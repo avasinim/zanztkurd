@@ -129,3 +129,29 @@ Interpretation:
 - Continue scanning the remaining 468 distinct matching tip commits in bounded batches; after that, inspect file blob SHAs/content signatures to determine whether there are distinct historical variants.
 
 No refs, branches, tags, files, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed during this scan.
+
+
+## Continued matching-tip tree scan: positions 41–80 of 508 (2026-12-30)
+
+A further 40 distinct matching branch-tip commits were inspected in five bounded batches. All 40 recursive tree requests succeeded and none were truncated.
+
+Results:
+- Positions 41–45: 5 trees each contained 66 learner-draft paths and 49 assessment JSON paths.
+- Positions 46–48: 3 older backup tips contained 0 paths under either target directory.
+- Positions 49–56: 8 older backup tips contained 0 paths under either target directory.
+- Positions 57–64: 8 older backup tips contained 0 paths under either target directory.
+- Positions 65–72: 8 older backup tips contained 0 paths under either target directory.
+- Positions 73–80: 8 older backup/review tips contained 0 paths under either target directory.
+
+Cumulative matching-tip scan:
+- 80 of 508 distinct matching tip commits inspected.
+- 45 trees contain the current 115-path inventory (66 learner drafts + 49 assessment JSON files).
+- 35 trees contain neither target directory.
+- 0 request errors; 0 truncated trees.
+
+Interpretation:
+- The matching refs do not all point to the same content era: some older tips predate the current Laki draft/assessment directories.
+- This is path-presence evidence only. It does not establish file-content identity, answer-bearing status in each historical file version, or absence of equivalent answer material under differently named paths.
+- The remaining 428 matching tip commits still need scanning. Ancestor commits, tags, forks, and external mirrors are not covered by this sample.
+
+No repository refs, branches, tags, files outside this archive, settings, Git history, Pages settings, Supabase objects, or learner data were changed.
