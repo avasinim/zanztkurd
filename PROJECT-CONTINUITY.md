@@ -506,3 +506,9 @@
 - پشکنینی کۆدی reader دەرخستی کە Markdownی Laki لە raw.githubusercontent.comی شاخەی main دەخوێنێتەوە و DOMPurify تەنها HTML پاک دەکاتەوە، نەک answer key. run 132ی PR #704 پێشتر ٦٦ source Markdownی هەڵگری نیشانەی answer key دۆزیبووەوە؛ بۆیە run 133ی staging چارەسەری ئەم مەترسییە نییە.
 - candidate ـەکە deployment نەکرا؛ PR #704 و #705 Draft دەمێننەوە. تا پاککردنەوەی source drafts/reader و پشکنینی دووبارە، merge/deploy و چالاککردنی assessment قەدەغەیە. هیچ production DB، migration، student data، secret یان Pages setting نەگۆڕدرا.
 - وردەکاری لە بەشی ٣١ی `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md` زیاد کرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (auditی ZIPی candidateی PR #705)
+- artifactی واقعی run 135 داگیرا و پشکنرا: 230 فایل، 707,663 bytes، 0 assessment JSON، و 20 وانەی کەڵهوڕ لەگەڵ index. SHA-256: `78a2cdde7c62cb98d69be30e1ce5b4e8d2550914a09b92b01993876f5ee80fa1`.
+- reader لە ZIP ـەکەدا هێشتا Markdownی Laki لە raw.githubusercontent.comی شاخەی main دەخوێنێتەوە؛ بۆیە پاکیی ZIP بە تەنیا answer key لە پەڕەی reader ناپارێزێت. پێویستە reader بە دەقی فێرخوازێکی پاک ببەسترێتەوە یان sourceی کلیلی وەڵام لە گشتیبوون دەربهێنرێت.
+- وردەکاری لە بەشی ٣٢ی پاشکۆی #773 زیاد کرا. هیچ source draft، assessment، Pages setting، production DB، migration، student data یان secret نەگۆڕدرا؛ هیچ deploymentێک نەکرا.
