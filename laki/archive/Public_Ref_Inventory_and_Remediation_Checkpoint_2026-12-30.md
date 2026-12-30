@@ -569,3 +569,14 @@ No merge, deployment, Pages setting change, public Git history rewrite, ref dele
 - Latest-head artifact ID `18218003847` was downloaded and independently scanned: 296 ZIP entries, 66 learner Markdown files, 0 Laki assessment JSON files; 0 answer-label lines, 0 answer-key headings, and 0 `correctOption` / grading-explanation markers in the 66 learner copies.
 - The staging run's source-side gate remains blocked because 66 original learner-draft source files still contain answer material. No deployment was performed. The sanitized artifact is only a candidate, not source-history cleanup or learner-course activation.
 - PR #705 remains open/Draft/unmerged at this verification. Keep scored assessments disabled and do not attest that public source/history exposure has been remediated.
+
+
+## Latest PR #705 head and repeat artifact inspection (2026-12-30)
+
+- Refreshed PR #705 head is `dd9b9712d60553116fa214df87913184ddfd1e6c`; PR remains open, Draft, unmerged.
+- Four workflows for this exact head all completed successfully: curated Pages staging `52698919986`, test-only runtime preview `52698919866`, lesson navigation `52698919812`, and pathway integration `52698919809`.
+- Latest staged artifact `18218838112` was independently downloaded and inspected: 296 ZIP entries; 66 learner Markdown copies; 0 assessment JSON files. Scans found 0 plain/bold answer labels, 0 answer-key headings, 0 `correctOption` markers, and 0 grading-explanation markers in the learner copies.
+- Staging log confirms six sanitizer tests passed, `remainingKeyMarkerCount=0`, `sourceFilesWithKeyMarkers=66`, `public_draft_answer_key_gate=blocked`, and `deployment=not_performed`.
+- Read-only GitHub repository metadata confirms the repository remains public. Main currently contains 66 learner-draft Markdown files and 49 assessment JSON files; an example public assessment JSON includes `correctOption` and grading explanation fields. The public source/history exposure is therefore still real and is not cured by the clean staged artifact.
+
+No PR was merged, no Pages deployment/settings changed, no repository visibility or Git history changed, no refs deleted, and no Supabase/database action performed. Keep scored assessments disabled and the source-remediation gate blocked.
