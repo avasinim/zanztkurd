@@ -513,3 +513,17 @@ Latest observed PR head: `7096a8faa76a9c863102f6962a4842818c288aca`. Four pull_r
 This confirms the stale raw-GitHub URL expectation in the pathway validator was corrected in the newer head and the integration workflow now passes. These are PR validation/staging results only. The PR remains open and Draft at the time checked; no merge or Pages deployment was performed. Public Git history/source answer-key exposure and learner-platform registration/progression remain separate unresolved gates. Scored assessment remains disabled.
 
 No production Supabase, migration, Pages setting, Git ref, Git history, or learner data was modified.
+
+
+## PR #705 current-head validation refresh (2026-12-30)
+
+- Refreshed PR metadata: PR #705 remains open, Draft, and unmerged. Current head is `180706ada30fe373062d1a8845d88dbc168c9856` (newer than the previously recorded passing head).
+- All four pull_request workflows for this exact current head completed successfully:
+  - Laki test-only runtime preview: `52697432480`.
+  - Lesson navigation: `52697432419`.
+  - Avasin Laki pathway integration: `52697432426`.
+  - Curated Pages staging: `52697432453`.
+- PR #704 and #707 were also rechecked and remain open, Draft, and unmerged.
+- Passing CI does not equal deployment. The current PR state confirms no merge; the known public source/history answer-material exposure gate and learner-platform registration/progression work remain unresolved. Keep scored assessments disabled until keys are private/server-side and authorization/grading controls are validated.
+
+This was read-only status verification and archive documentation only. No PR merge, deployment, Pages settings change, Git history/ref rewrite, Supabase write, or learner-data change was performed.
