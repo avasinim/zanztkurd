@@ -50,6 +50,20 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("ئەم بەشە بمێنێتەوە.", cleaned)
         self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
 
+    def test_preserves_blank_answer_table_as_learner_template(self):
+        source = (
+            "## ڕاهێنان\n"
+            "| خانە | وەڵام |\n"
+            "|---|---|\n"
+            "| ناوی نووسەر و ساڵ | |\n"
+            "| ناونیشانی کار | |\n"
+        )
+        cleaned = sanitize(source)
+        self.assertIn("| خانە | وەڵام |", cleaned)
+        self.assertIn("| ناوی نووسەر و ساڵ | |", cleaned)
+        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+
+
     def test_removes_plain_answer_lines_and_structured_key_fields(self):
         source = "پرسیار: فۆنیم چییە؟\nوەڵام: یەکەی سیستەمی دەنگە.\ncorrectOption: B\ngrading_explanation: private rationale\n"
         cleaned = sanitize(source)
