@@ -1038,3 +1038,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative positions 121–400:** prior totals through position 390 were 65 neither, 115 full-both, 34 learner-only, and 56 learner-plus-partial-assessment. This batch adds 5 neither, 2 full-both, and 3 learner-only trees. Corrected totals: **70 neither, 117 full-both, 37 learner-only, 56 learner-plus-partial-assessment** = 280 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 401–410 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 401 | `fix/course2-lesson01-morpheme-example-2026-11-23` | 0 | 0 | neither target directory |
+| 402 | `fix/course2-lesson01-sorani-spelling-2026-11-23` | 0 | 0 | neither target directory |
+| 403 | `fix/course2-lesson01-wana-suffix-etymology-2026-12-28` | 66 | 49 | both full target directories |
+| 404 | `fix/course2-lesson02-ezafe-vs-reduplication-linker-2026-12-28` | 66 | 49 | both full target directories |
+| 405 | `fix/course2-lesson02-noun-phrase-structure-2026-11-23` | 0 | 0 | neither target directory |
+| 406 | `fix/course2-lesson02-peyvist-spelling-2026-11-23` | 0 | 0 | neither target directory |
+| 407 | `fix/course2-lesson03-ezafe-table-headings-2026-11-23` | 0 | 0 | neither target directory |
+| 408 | `fix/course2-lesson03-gender-number-ezafe-2026-11-23` | 0 | 0 | neither target directory |
+| 409 | `fix/course2-lesson04-assessment-na-na-wording-2026-12-28` | 66 | 49 | both full target directories |
+| 410 | `fix/course2-lesson04-case-ezafe-forms-2026-11-23` | 0 | 0 | neither target directory |
+
+**Cumulative positions 121–410:** prior totals through position 400 were 70 neither, 117 full-both, 37 learner-only, and 56 learner-plus-partial-assessment. This batch adds 7 neither and 3 full-both trees. Corrected totals: **77 neither, 120 full-both, 37 learner-only, 56 learner-plus-partial-assessment** = 290 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
