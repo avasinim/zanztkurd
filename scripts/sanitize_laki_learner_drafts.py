@@ -26,7 +26,6 @@ LINE_KEY = re.compile(
 BOLD_KEY_HEADING = re.compile(
     r"^\s*\*\*(?:" + KEY_TERMS + r"|وەڵام)\s*[:：]?\*\*\s*$", re.I
 )
-ANSWER_TABLE_HEADER = re.compile(r"^\s*\|.*(?:وەڵام|answer).*\|\s*$", re.I)
 SOURCE_KEY_MARKERS = re.compile(
     r"(?:" + KEY_TERMS + r")|(?:\*{1,3}|_{1,3})?\s*(?:وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：](?:\*{1,3}|_{1,3})?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|"
     r"grading[\s_-]*explanation",
