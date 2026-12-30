@@ -757,3 +757,10 @@
 - Stage artifact 18217999674 was generated (1,068,101 bytes). Its content was not re-downloaded in this pass; prior independently inspected equivalent artifact is 18220090617 (Appendix §70).
 - PR #705 remains open/Draft/unmerged; no deployment, Pages setting, main, Supabase, production DB, student data, or Git-history rewrite.
 - Appendix §71 commit: 599b5f7928a0dbe5fd9ae74232914b7ce09c3c4e.
+### 2026-12-30 — Plain answer-key headings stripped and latest artifact inspected (Appendix §72)
+- GitHub code search on main found explicit `وەڵام:` answer lines in 21 `laki/learner-drafts/` files. This confirms learner-source files themselves contain answer material, beyond the 49 JSON assessment files.
+- Added `PLAIN_KEY_HEADING` handling to strip unformatted answer-key headings through the next Markdown heading, plus a regression test.
+- Head 334e5a65a4cf13c5843b937879b652c521a01c97: Stage 52700247551, pathway 52700247579, preview-adapter 52700247469, validate/navigation 52700247515 all success; Supabase Preview skipped.
+- Artifact 18219144716 independently inspected: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 configured answer-key markers; no hits for explicit Sorani answer labels; reader has no raw GitHub fetch. ZIP SHA-256 5960487f157862c46375b6c9ec221576f011e1b4be29ca95d12ac8e84a502167.
+- Source exposure remains 66 and publication gate blocked. Candidate not deployed. PR #705 remains open/Draft/unmerged. No main/Pages/DB/student data/history rewrite changes.
+- Appendix §72 commit: 57302c6faa2b38c93096aded3b2a8b88f47a60d1.
