@@ -450,3 +450,17 @@ Using the same fresh branch-ref response (647 matching refs; 564 distinct matchi
 Cumulative observations for this fresh snapshot: positions 121–215 checked (95 tip commits total). Positions 121–162 and 165, 179–180, 190–191 have neither exact target directory (47 trees); positions 163–164, 166–170, 181, 192, and 196–215 contain both target directories (29 trees); positions 171–178 and 182–189, 193–195 contain learner-draft files only (19 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. All five additional runtime-contract/section/archive preview branch tips retain both target directories, including all 49 assessment JSON paths.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Continued fresh-snapshot tree scan: positions 216–220 (2026-12-30)
+
+Using the same fresh branch-ref response (647 matching refs; 564 distinct matching tip SHAs), five additional distinct tip commits were resolved and their recursive Git trees inspected:
+
+- Positions 216–220: all five commit/tree lookups succeeded; 0/5 recursive trees were truncated.
+- All five contain 66 blobs under `laki/learner-drafts/`.
+- Positions 216, 217, 219, and 220 each contain 49 blobs under `laki/assessments/`; position 218 contains 0 assessment blobs.
+- Refs: `docs/laki-archive-supabase-runtime-audit-2026-12-28`, `docs/laki-b2306da-pages-closeout-2026-12-28`, `docs/laki-clause-types-source-provenance-audit-2026-12-27`, `docs/laki-completion-rpc-implementation-audit-2026-12-28`, and `docs/laki-consolidated-archive-closeout-refresh`.
+
+Cumulative observations for this fresh snapshot: positions 121–220 checked (100 tip commits total). Positions 121–162 and 165, 179–180, 190–191 have neither exact target directory (47 trees); positions 163–164, 166–170, 181, 192, 196–217, and 219–220 contain both target directories (33 trees); positions 171–178, 182–189, 193–195, and 218 contain learner-draft files only (20 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. The source-provenance branch at position 218 still contains learner drafts but no assessment directory; the other four new branch tips retain both target directories.
+
+No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
