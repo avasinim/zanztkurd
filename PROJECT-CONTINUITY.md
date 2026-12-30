@@ -784,3 +784,10 @@
 - Updated sanitizer KEY_TERMS to include «ڕێنمایی»; bold answer heading detection now starts at the heading prefix and drops the entire block through the next Markdown heading.
 - Added a regression test ensuring answer bullets are removed and the following lesson section remains. Script commit be44f35c2472b234986ecaeab74ab37e7236e6ed; test commit 212464f8db38535bb3b4bc6bf19d72c6836045db.
 - CI for the updated head was pending at record time. Prior artifact must not be treated as fully clean; a fresh successful Stage artifact and independent inspection are required. PR #705 remains open/Draft/unmerged. No source cleanup, history rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student data changes.
+
+
+### 2026-12-30 — Guided-answer sanitizer fixed, CI green, fresh Stage artifact inspected (Appendix §77)
+- Initial Stage run 52701530498 failed on the new regression test because the bold-heading regex did not consume the full label. Fixed the regex; final sanitizer commit 30e449b380cad9029fad0e36db238ab12e29a459.
+- Latest head 30e449b380cad9029fad0e36db238ab12e29a459: Stage 52701621971, Laki runtime 52701621959, navigation 52701621998, pathway 52701622255 all completed/success. Stage log: 9 unit tests; 66 source drafts, 66 sanitized drafts, 0 remaining key markers.
+- Artifact 18220451538 independently inspected: 296 entries, 66 learner Markdown, 0 guided-answer/answer-label/correct-answer/teacher-key marker hits; 0 candidate assessment JSON; source still has 49 assessment JSON. SHA-256 07cd63f3c85690c57adc934a93a5864a7face1b233bd085ff4775025b5a33bf2.
+- Audit remains staged_not_deployed and public_draft_answer_key_gate=blocked. PR #705 open/Draft/unmerged. No source cleanup, Git-history rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student data changes.
