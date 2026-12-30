@@ -430,12 +430,12 @@
 - PR #713 merged as `240c7c3891bfcbe0b396e543cf625ce674176436`: sanitize Markdown before HTML preview rendering; fidelity audit compares sanitized source; publication security audit rejects both structural and visible-text answer-key leaks. Post-merge CI all passed: noindex #2683, navigation #9285, preview #747, pathway #4779. Artifact #747 `18227608098`, 307,257 bytes: 49 learner previews, 0 public assessment JSON, 0 structural answer-key leaks, scoredQuizSafeToDeploy=false; historical Git exposure remains not purged/unverified.
 - PR #717 merged as `e042b00dc57fbe34fe497154d7a263cc7d436359`: add `learnerHtmlAnswerKeyTextLeakCount` to concise security audit log output. Three PR checks passed before merge.
 - PR #654 merged as `389f69a2e48a7ef9ecc7569165c040b09131df73`: archive evidence-bounded Course 2 pathway for 40 drafts mapped generally to 24 proposed topics; not a formal syllabus. Five post-merge workflows passed, including live dashboard smoke #385.
-- Closed #144 due to 9 teacher/research key files in its PR diff (not present in main); closed #148 as superseded older course-page snapshot; closed #704/#705/#707/#709 as superseded by newer merged changes. PR #151 remains Draft with a review hold: 98 research-draft files require complete public-safety, teacher-material and source-rights classification before any merge.
+- Closed #144 due to 9 teacher/research key files in its PR diff (not present in main); closed #148 as superseded older course-page snapshot; closed #704/#705/#707/#709 as superseded by newer merged changes. PR #151 was still Draft at this checkpoint; its later full 98-file review and closure are recorded below.
 - No scored assessment activation or server scoring. No Supabase, production DB, student data, Pages settings, branch deletion, history rewrite, or force-push.
 
 
 - Runbook `laki/security/Laki_Public_Source_Remediation_Runbook_2026-12-30.md` refreshed after merges: it now records zero current-tree assessment JSON, 49 live 404s, sanitized 66 learner documents, PR closures, and unresolved history/fork/cache/clone exposure; it no longer claims the 49 JSON files or source markers remain in current main.
-- PR #151 review clarification: sampled answer-key references in three teacher-preparation files are planning notes, not actual key values in those samples. The full 98-file review remains incomplete; PR stays Draft and unmerged pending public-safety, audience, and source-rights classification.
+- PR #151 initial sample-based review was not conclusive; the later full 98-file review supersedes this preliminary note and is recorded below.
 
 
 ## PR #151 full research-draft review — 2026-12-30 (supersedes earlier Draft status)
