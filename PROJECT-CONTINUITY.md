@@ -432,3 +432,7 @@
 - PR #654 merged as `389f69a2e48a7ef9ecc7569165c040b09131df73`: archive evidence-bounded Course 2 pathway for 40 drafts mapped generally to 24 proposed topics; not a formal syllabus. Five post-merge workflows passed, including live dashboard smoke #385.
 - Closed #144 due to 9 teacher/research key files in its PR diff (not present in main); closed #148 as superseded older course-page snapshot; closed #704/#705/#707/#709 as superseded by newer merged changes. PR #151 remains Draft with a review hold: 98 research-draft files require complete public-safety, teacher-material and source-rights classification before any merge.
 - No scored assessment activation or server scoring. No Supabase, production DB, student data, Pages settings, branch deletion, history rewrite, or force-push.
+
+
+- Runbook `laki/security/Laki_Public_Source_Remediation_Runbook_2026-12-30.md` refreshed after merges: it now records zero current-tree assessment JSON, 49 live 404s, sanitized 66 learner documents, PR closures, and unresolved history/fork/cache/clone exposure; it no longer claims the 49 JSON files or source markers remain in current main.
+- PR #151 review clarification: sampled answer-key references in three teacher-preparation files are planning notes, not actual key values in those samples. The full 98-file review remains incomplete; PR stays Draft and unmerged pending public-safety, audience, and source-rights classification.
