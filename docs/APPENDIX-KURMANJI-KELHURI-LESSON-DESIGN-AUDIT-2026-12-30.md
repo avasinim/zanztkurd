@@ -82,3 +82,32 @@
 
 ### سنووری بەڵگە
 ئەمە پشکنینی ساختاری CSS و بڵاوکردنەوەی GitHub Pages ـە؛ screenshot ـی وێبگەڕ و visual regression ـی دەستی لە مۆبایل/دێسکتۆپ ئەنجام نەدراوە. پشکنینی live smoke ـی ڕێڕەوە گشتییەکانیش لە کاتی نووسینی ئەم پاشکۆیەدا هێشتا لە کاردایە. هیچ ناوەڕۆکی وانە، داتای قوتابی، داتابەیسی production یان پێشکەوتنی خوێندکار نەگۆڕدرا.
+
+
+---
+
+## پاشکۆی زیادە — چاکسازیی پشکنینی live و تۆمارکردنی بڵاوکردنەوە
+
+**بەروار:** 2026-12-30  
+**PR ـەکان:** [#767](https://github.com/avasinim/zanztkurd/pull/767)، [#769](https://github.com/avasinim/zanztkurd/pull/769)  
+**Commit ـی cache version:** `3192b4804cb2ea6ebdf8e87846af85f7aa14c3cb`  
+**Commit ـی چاکسازیی live smoke:** `e06fb0bb0b1daf49ca0d264acee9e905ae101b59`
+
+### دۆزینەوە و چاکسازی
+
+- لە پشکنینی live ـی پێش PR #769، ڕێڕەوەکانی وانەکانی کەڵهوڕی بە HTTP 200 وەڵامیان دەدایەوە؛ بەڵام assertion ـی workflow وەشانی کۆنی `kelhuri-lesson.css` ـی بەراورد دەکرد.
+- پشکنینی سەرچاوەی `.github/workflows/live-dashboard-smoke.yml` دەرخست کە وەشانی CSS ـی وانەکانی ڕێزمانی کەڵهوڕی لە پەڕەکاندا `20261230-academic-tables` بوو، بەڵام پشکنەر `20261230-compiler-credit` ـی چاوەڕوان دەکرد.
+- PR #769 تەنها assertion و URL ـی stylesheet ـی پشکنەری live ـی نوێ کردەوە؛ هیچ دەستکارییەک لە دەقی وانە، نموونە زمانەوانی، داتای قوتابی یان Supabase نەکرا.
+- پێش تێکەڵکردن، سێ workflow ـی PR (#769) ـی Validate lesson navigation، Validate Laki test-only runtime preview و Validate Avasin Laki pathway integration هەموویان بە `success` کۆتاییان هات.
+
+### بڵاوکردنەوە
+
+- PR #769 بە سەرکەوتوویی تێکەڵ کرا؛ commit: `e06fb0bb0b1daf49ca0d264acee9e905ae101b59`.
+- Pages build and deployment بۆ ئەم commit ـە بە `success` تەواو بوو: [run 52768715235](https://github.com/avasinim/zanztkurd/actions/runs/52768715235).
+
+### دۆخی پشکنینی live و سنووری بەڵگە
+
+- Live dashboard smoke check بۆ commit ـی نوێ دروست کرا: [run 52768718058](https://github.com/avasinim/zanztkurd/actions/runs/52768718058).
+- لە کاتی زیادکردنی ئەم پاشکۆیەدا ئەم run ـە هێشتا `in_progress` بوو؛ بۆیە هیچ بانگەشەیەک لەسەر `All live probes passed` یان تەواوبوونی پشکنینی live ناکرێت. ئەنجامی کۆتایی دەبێت لە تۆمارەکانی Actions بپشکنرێت و ئەگەر سەرکەوتوو بوو، لە پاشکۆیەکی دواتردا زیاد بکرێت.
+- پشکنینی screenshot/visual regression لە مۆبایل و دێسکتۆپ هێشتا ئەنجام نەدراوە؛ هەروەها session ـی ڕاستەقینەی خوێندکار بۆ تۆماربوون و پێشکەوتنی وانەکان تاقی نەکراوەتەوە.
+- هیچ داتای خوێندکار، enrollment، progress یان production database لەم قۆناغەدا نەگۆڕدرا.
