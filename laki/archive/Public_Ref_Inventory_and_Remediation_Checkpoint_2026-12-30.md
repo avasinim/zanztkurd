@@ -1427,3 +1427,22 @@ Latest test-only preview reports 49/49 numbered lesson drafts ready, 49 protecte
 Latest staging artifact: `curated-pages-candidate-without-laki-assessments-52708372321`, ID `18222549716`, 706,514 bytes, SHA-256 `9d16432b70071dbd2e6848791499e36e7baf2c4221ff3271188e316ead561c4a`, expires 2027-01-06. Audit reports 49 assessment JSON files in source and 0 in candidate; `deployment=not_performed`; `pages_settings=unchanged`. The artifact includes the reader only; this PR's reader currently points to raw GitHub `main` Markdown, so sanitized source would only be served after merge. PR #704 has a separate same-origin reader + sanitized-copy workflow, and PR #707 expects same-origin fetching in live smoke; coordinate these before merging to avoid incompatible reader/workflow versions.
 
 Unresolved blockers: 49 assessment JSON files and historical Git copies remain publicly reachable; public source/history exposure is not remediated by the staging artifact. PR #708 does not rewrite history, remove assessment JSON, change repository visibility, deploy Pages, alter Pages settings, modify Supabase, or activate learner courses. Supabase production/test migration-history drift and missing Laki runtime course/lesson registrations remain separate blockers.
+
+
+## Curated Pages candidate expanded answer-marker verification — PR #710 (2026-12-30)
+
+PR #710 remains Draft/open/unmerged against `main`, latest verified head `990ba70614cd5d53ce9b54f7b1f6a3bd8a3861a7`, mergeable at last read. Four workflows passed at this head: curated Pages staging, Avasin Laki pathway integration, lesson navigation, and test-only runtime preview.
+
+A prior independent inspection found an inline answer-option disclosure (`وەڵامی C`) in a learner-facing status/audit line that was outside the original marker set. The sanitizer, regression test, and artifact marker scan were extended to redact/detect explicit answer-option labels. The regenerated staging artifact was downloaded and inspected:
+
+- Artifact: `curated-pages-candidate-without-laki-assessments-52712531673`, ID `18224307786`
+- 296 archive entries
+- 66 non-empty learner Markdown copies
+- 0 assessment JSON files in the candidate
+- 0 configured and expanded answer-key/option marker hits in the 66 copies
+- Reader uses same-origin learner-draft fetching; no raw GitHub URL in the reader
+- SHA-256: `169865d52acf2bc4036196f3242774b7944d17e7def0625539a7c6ae070e7afb`
+
+This is a finite marker-based artifact audit, not a proof against every possible semantic disclosure. The source audit still reports 66 answer-bearing originals in public repository/history and 49 assessment JSON files in public source. The artifact is `deployment=not_performed`; `pages_settings=unchanged`. No PR merge, Pages deployment/settings change, repository visibility change, Git history rewrite, Supabase write, or learner-record change was performed.
+
+The expanded audit finding and artifact hash were logged in PR #710 comment 8215111568. This checkpoint is archival evidence only and does not change the remaining source/history exposure or production course activation blockers.
