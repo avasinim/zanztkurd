@@ -106,3 +106,20 @@ Before a scored release:
 5. Treat Git-history cleanup as a separate exposure-reduction task, not as the mechanism that makes the old assessments safe again. GitHub documents that history rewrites change commit hashes, can affect open pull requests and clones, and do not automatically remove copies in forks or cached commit views. GitHub Support's sensitive-data removal process is not a guaranteed removal path for ordinary educational answer keys.
 
 Until fresh assessment items, server-side scoring, enrollment authorization, result-write restrictions, and staging acceptance tests are complete, scored quizzes remain disabled. This addendum is design-only: no database, migration, Edge Function, assessment file, or production setting was changed.
+
+
+## Runtime boundary audit — keep Laki out of the legacy browser-scored quiz engine
+
+A separate repository-wide runtime review found an existing generic quiz implementation in the root `lesson.html`:
+
+- `renderQuiz(quiz)` reads each question's `correct` or `answer` value in the browser, calculates the score client-side, and declares a pass when every question is answered correctly.
+- On pass, `markQuizPassed()` uses the browser Supabase client to upsert `user_id`, `lesson_id`, `passed`, `score`, `total_questions`, `passed_at`, and `updated_at` directly into `lesson_quiz_results`.
+- Recovered production migration records show authenticated student INSERT/UPDATE/DELETE policies on that table; a later recovered policy definition also allows student-owned INSERT/UPDATE/DELETE. These are recovery records, not executable migration files, and must not be applied blindly.
+
+This generic quiz path is not the Laki assessment runtime. The current `laki/reader.html` loads only the learner-draft Markdown and displays a notice that scored assessments are disabled; `laki/runtime-integration-candidate.json` explicitly says `assessmentRuntime=not_integrated_client_side_reader_only`. Preserve this separation. Do not pass Laki assessment JSON or answer keys into the generic `lesson.html` `quiz` field, and do not treat its client-calculated result as authoritative progress or a Laki score.
+
+Before any future scored release, the generic browser-scoring/write path must either be replaced with a trusted server request or be strictly excluded from the Laki course routes. The Laki endpoint must validate the user JWT, derive the user ID server-side, check active enrollment and lesson eligibility, grade with fresh private keys, and persist the result through a narrowly scoped server-only operation. The browser must not send score/pass/user ID fields or write authoritative result rows directly.
+
+Supabase's current guidance distinguishes a user JWT from a publishable API key and notes that privileged server clients bypass RLS; therefore the implementation must authenticate the user separately and scope any privileged operation to the verified user. The project's current JWT signing mode and actual deployed policies still require a test-environment verification before selecting the Edge Function auth wrapper. References: https://supabase.com/docs/guides/functions/auth and https://supabase.com/docs/guides/functions/auth-headers.
+
+This is a repository/code and recovered-schema review only. No browser runtime, SQL, migration, Edge Function, Supabase project, or student record was changed.
