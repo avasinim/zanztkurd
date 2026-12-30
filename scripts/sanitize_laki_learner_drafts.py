@@ -49,7 +49,7 @@ PUBLIC_KEY_MARKERS = re.compile(
 
 
 MIXED_KEY_HEADING_END = re.compile(r"\s*(?:و\s*)?(?:کلیلەوەڵام|کلیلی\s+وەڵام)\s*$", re.I)
-KEY_PHRASE_IN_TEXT = re.compile(r"\s*(?:،\s*)?(?:و\s*)?(?:کلیلەوەڵام|کلیلی\s+وەڵام)", re.I)
+KEY_PHRASE_IN_TEXT = re.compile(r"\s*(?:،\s*)?(?:و\s*)?(?:کلیلەوەڵام|کلیلی\s+وەڵام|وەڵامی\s*(?:[A-D]|[١-٤])(?=[\s‌،.:)]|$)|(?:correct\s+answer|answer)\s*[:=]\s*[A-D])", re.I)
 LEARNER_STATUS_LINE = re.compile(r"^\s*\*\*دۆخی دەقی فێرخواز:\*\*")
 
 
