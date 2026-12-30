@@ -99,3 +99,8 @@
 - `assessmentQuestionCount > 0` لە workflowی preview بۆ دڵنیایی لە inventoryی بەتاڵ‌نەبوونە؛ unit test بە جیاوازی snapshotی ئێستای 241 دەپشکنێت. نابێت ئەم دوو مەرجە بە خۆیان وەک ناهەماهنگی یان هەڵەی پشتڕاستکراو ناوبنرێن.
 - تاقیکردنەوەی empty assessment لە readiness test زیاد کراوە؛ ژمارەکانی 3،5،6،7 قبوڵ دەکرێن، بەڵام inventoryی بەتاڵ ڕەت دەکرێتەوە.
 - ئەم وردکردنەوەیە پشکنینی دۆکیومێنتە؛ هیچ کۆدێک لە #703 نەگۆڕدرا، هیچ assessment چالاک نەکرا، و هیچ merge/deployment یان گۆڕانکاریی DB ئەنجام نەدرا.
+
+## ١٧. CIی پاشکۆی نوێکراوە — 2026-12-30
+- کۆمیتی پاشکۆ `24d76b6681a86c522836d1a037bfcb4c31c2da07` پشکنرا؛ چوار workflowی گەڕێنراوە هەموویان completed/success بوون: Avasin Laki pathway integration، lesson navigation، curated Pages staging، و Laki test-only runtime preview (4/4).
+- ئەم پشکنینە بەڵگەی successی چوار workflow ـە، نەک deploymentی Pages یان گۆڕینی Pages Source. هیچ live route لەم پشکنینەدا تاقی نەکرایەوە.
+- هیچ گۆڕانکارییەکی production، assessment activation، merge یان deployment ئەنجام نەدرا.
