@@ -625,3 +625,9 @@
 - لە 32 PRی Laki-relatedی کراوە، 21 Draft PR فایلەکانی `laki/assessments/*.json` دەگۆڕن؛ نموونەی JSONی #702 بە ڕوونی `correctOption` و `explanation` لە client-readable fileدا هەیە.
 - PR #144ی Draft 297 فایل دەگۆڕێت و دوو TeacherKey و دوو StudentDraft و scoring/rubric/QAی assessmentی تێدایە؛ TeacherKey بە confidential internal draft ناونراوە. PR #596 learner draft دەگۆڕێت؛ PR #151 98 research drafts دەگۆڕێت و ناوەڕۆکی تەواویان لەم پاسەدا نەخوێندرایەوە.
 - ئەم PR diff/ref ـانە دەبێت لە planی cleanupدا هەژمار بکرێن؛ 21 PR ژمارەی PRە، نە 21 assessmentی جیاواز. هیچ PR داخراو/merge نەکرا، هیچ history/branch نەگۆڕدرا. وردەکاری لە بەشی ٤٩ی پاشکۆی #773.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (PR diff + Stage artifact run170)
+- PR #151: 98 patch/file پشکنران؛ پلانی دروستکردنی key وەک keyی ئێستا جیاکرایەوە. PR #144: 297 patch؛ دوو TeacherKeyی confidential و pilot answer-key ـەکانی Lesson 1,3,5,6,7,8,9 دۆزرایەوە؛ 75 فایل keyword-hit ژمارەی فایلە keyدارە ڕاستەوخۆ نییە چونکە QA/planningیشی تێدایە.
+- PR #705 run170 چوار checkی سەرکەوتووی هەیە. Artifact ID 18216822772 بە SHA-256 94c6045e750f896a37add20c65e181aee641c56bd758303e8cc44b82bf408b16 پشکنرا: 230 entry، 0 assessment JSON، تەنها laki/reader.html. Reader هێشتا raw.githubusercontent.com/…/laki/learner-drafts/ دەخوێنێتەوە؛ هیچ learner-draftsی پاککراو لە artifactدا نییە. deployment HOLD.
+- وردەکاری لە بەشی ٥٠ی پاشکۆی #773. هیچ merge/deployment/history rewrite/force-push/DB change نەکرا.
