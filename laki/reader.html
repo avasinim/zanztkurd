@@ -69,7 +69,7 @@
 </header>
 <main class="lr-page"><div class="lr-wrap">
 <div class="lr-top"><a id="courseBack" href="../laki.html">← گەڕانەوە بۆ کۆرس</a><span class="lr-meta" id="readerMeta">ئاڤاسین · خوێندنەوەی دەقی فێرخواز بە سۆرانی</span></div>
-<div class="lr-actions"><a id="sourceLink" class="secondary" href="#" rel="noopener" target="_blank">بینینی فایلە سەرچاوەکە</a><a href="#" onclick="window.print();return false;">چاپکردنی وانە</a></div>
+<div class="lr-actions"><a id="sourceLink" class="secondary" href="#" rel="noopener" target="_blank">بینینی دەقی فێرخواز</a><a href="#" onclick="window.print();return false;">چاپکردنی وانە</a></div>
 <nav class="lr-nav" aria-label="ناوبەری وانە"><a id="previousLesson" href="#" aria-disabled="true">← پێشوو</a><a id="nextLesson" href="#" aria-disabled="true">دواتر →</a></nav>
 <div id="reader" class="lr-loading" role="status" aria-live="polite">دەقی وانە بار دەکرێت...</div>
 <section id="assessment" class="lr-assessment" aria-labelledby="assessmentTitle" hidden></section>
@@ -90,7 +90,7 @@ const allowed=course==="1"?/^Course1_(?!Letter_Grapheme_Sound_and_Phoneme_)[A-Za
 if(!allowed||!allowed.test(file)){reader.className="lr-error";reader.textContent="لینکی وانەکە نادروستە. تکایە لە پەڕەی کۆرسەوە وانەکە هەڵ‌بژێرە.";return;}
 const coursePage="../laki-course-"+course+".html";
 document.getElementById("courseBack").href=coursePage;
-document.getElementById("sourceLink").href="https://github.com/avasinim/zanztkurd/blob/main/laki/learner-drafts/"+encodeURIComponent(file);
+document.getElementById("sourceLink").href="learner-drafts/"+encodeURIComponent(file);
 document.getElementById("readerMeta").textContent="کۆرسی "+(course==="1"?"١":"٢")+" · "+file.replace(/\.md$/,"");
 function setNav(id,name,label){const a=document.getElementById(id);if(!name){a.setAttribute("aria-disabled","true");a.removeAttribute("href");return;}a.href="reader.html?course="+course+"&file="+encodeURIComponent(name);a.removeAttribute("aria-disabled");a.textContent=label;}
 
@@ -117,7 +117,7 @@ async function load(){
   setNav("previousLessonBottom",prev,"← پێشوو");
   setNav("nextLessonBottom",next,"دواتر →");
   if(!window.marked||!window.DOMPurify)throw new Error("markdown renderer unavailable");
-  const response=await fetch("https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/"+encodeURIComponent(file),{cache:"no-store"});
+  const response=await fetch("learner-drafts/"+encodeURIComponent(file),{cache:"no-store"});
   if(!response.ok)throw new Error("lesson file");
   const markdown=await response.text();
   const rendered=window.marked.parse(markdown,{gfm:true,breaks:false});
