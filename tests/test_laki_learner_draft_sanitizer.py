@@ -298,11 +298,11 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
 
     def test_removes_compact_sorani_quiz_answer_summary(self):
         source = (
-            "## تاقیکردنەوە\\n"
-            "١. پرسیاری یەکەم\\n"
-            "**تاقیکردنەوە:** ١-B، ٢-C، ٣-A، ٤-ڕاست، ٥-هەڵە.\\n"
-            "## سەرچاوەکان\\n"
-            "کتێب.\\n"
+            "## تاقیکردنەوە\n"
+            "١. پرسیاری یەکەم\n"
+            "**تاقیکردنەوە:** ١-B، ٢-C، ٣-A، ٤-ڕاست، ٥-هەڵە.\n"
+            "## سەرچاوەکان\n"
+            "کتێب.\n"
         )
         cleaned = sanitize(source)
         self.assertIn("١. پرسیاری یەکەم", cleaned)
