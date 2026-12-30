@@ -14,7 +14,7 @@ import sys
 
 KEY_TERMS = (
     r"کلیلی[\s‌]*وەڵام|کلیلەوەڵام|"
-    r"وەڵامی[\s‌]*(?:ڕاست|چاوەڕوانکراو|نموونەیی|نموونە|ڕاهێنان|شیکاری|تاقیکردنەوە)|"
+    r"وەڵامی[\s‌]*(?:ڕاست|چاوەڕوانکراو|نموونەیی|نموونە|ڕاهێنان|ڕێنمایی|شیکاری|تاقیکردنەوە)|"
     r"وەڵامەکان|"
     r"answer[\s_-]*(?:key|section)|correct[\s_-]*answers?|model[\s_-]*answers?"
 )
@@ -24,7 +24,7 @@ LINE_KEY = re.compile(
     re.I,
 )
 BOLD_KEY_HEADING = re.compile(
-    r"^\s*\*\*(?:" + KEY_TERMS + r"|وەڵام)\s*[:：]?\*\*\s*$", re.I
+    r"^\s*\*\*(?:" + KEY_TERMS + r"|وەڵام)\s*[:：]?\*\*", re.I
 )
 PLAIN_KEY_HEADING = re.compile(
     r"^\s*(?:" + KEY_TERMS + r"|وەڵام)\s*[:：]?\s*$", re.I
