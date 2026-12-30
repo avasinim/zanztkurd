@@ -374,3 +374,15 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ١٩. تۆماری خاڵی پێویست بە بەڵگە لە نموونەی (420) — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+فایل: `Course2_Supplementary_Candidate_Harsini_Clause_Types_and_Subordination_Learner_Draft_2026-12-22.md`
+- فۆرمی سەرچاوە، دابەشکردنی مۆرفۆلۆژی، واتای وشەبەوشە و وەرگێڕانی نموونەی (420) لە دەقی ڕەشنووسدا بە جیا هەن.
+- locatorی `[laki_conv_1, audio timestamp 08:38–08:43]` بە ڕوونی locatorی دەنگە، نە locatorی چاپی؛ بەڵام دەنگ لەم هەنگاوەدا گوێی لێ نەگیراوە و هاوتاییی دەنگ/دەق پشتڕاست نەکراوەتەوە.
+- segmentationی کۆتایی `NEG-happen.PST-NA=COP.PRS.3SG` لە فۆرمی `na-kat-e=a`دا خاڵێکی پێویست بە بەراوردی وێنەی سەرچاوە و دەنگە. هیچ چاکسازییەکی گریمانەیی لەسەر نەکرا؛ فۆرمی ئێستا وەک خۆی پارێزراوە تا بەڵگەی ڕاستەوخۆ بەردەست بێت.
+- نموونەی (417) بە Fattah (2000:701) پشتبەستووە و نابێت وەک نموونەی ڕاستەوخۆی کۆرپەسی Belelli هەژمار بکرێت.
+- دەرئەنجام: ئەم مۆدیولە لە ڕووی جیاکردنەوەی خانەکانی نموونە ڕێکخراوە؛ بەڵام پشکنینی دەنگ، وێنەی چاپ و هەندێک segmentation هێشتا پێویستە.
+- هیچ فۆرمی لەکی یان یاسایەکی نوێ زیاد نەکرا و هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
