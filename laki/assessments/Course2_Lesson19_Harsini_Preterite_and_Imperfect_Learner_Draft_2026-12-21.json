@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "lessonFile": "Course2_Lesson19_Harsini_Preterite_and_Imperfect_Learner_Draft_2026-12-21.md",
   "title": "تاقیکردنەوەی ڕابردووی سادە و ڕابردووی بەردەوام لە هارسین",
-  "instructions": "بۆ هەر پرسیارێک یەک وەڵامی دروست هەڵبژێرە.",
+  "instructions": "بۆ هەر پرسیارێک یەک هەڵبژاردە هەڵبژێرە؛ ئەم بانکە تەنیا بۆ ڕاهێنانی بێ‌نمرەیە.",
   "questions": [
     {
       "id": "q1",
@@ -24,9 +24,7 @@
           "id": "d",
           "text": "تەنیا پاشگر"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "ڕابردووی سادە لە بنەڕەتی ڕابردوو و کۆتایی کەسیی ڕابردوو پێکدێت."
+      ]
     },
     {
       "id": "q2",
@@ -48,9 +46,7 @@
           "id": "d",
           "text": "-ā"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "پێکهاتەکە ma- + بنەڕەتی ڕابردوو + کۆتایی کەسیی ڕابردووە."
+      ]
     },
     {
       "id": "q3",
@@ -72,9 +68,7 @@
           "id": "d",
           "text": "فەرمان"
         }
-      ],
-      "correctOption": "a",
-      "explanation": "na- پێشگری نەفییە و لە پێش بنەڕەتی ڕابردوو دێت؛ -im کەسی یەکەمی تاک دیاری دەکات."
+      ]
     },
     {
       "id": "q4",
@@ -96,9 +90,7 @@
           "id": "d",
           "text": "تەنیا =a"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "ni- پێشگری نەفییە و ma- نیشانەی پێکهاتەی Imperfect ـە؛ نموونەکە NEG-IND-do.PST-1SG گڵۆس کراوە."
+      ]
     },
     {
       "id": "q5",
@@ -120,9 +112,9 @@
           "id": "d",
           "text": "هەمان کۆتایی کەسییە."
         }
-      ],
-      "correctOption": "c",
-      "explanation": "سەرچاوە لە footnote 132 چەند ئەگەری باس دەکات؛ بۆیە نیشانەی IMPF? و نادڵنیایی دەبێت بپارێزرێت."
+      ]
     }
-  ]
+  ],
+  "status": "unscored_practice_only",
+  "scoringEnabled": false
 }
