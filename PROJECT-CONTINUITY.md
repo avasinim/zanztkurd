@@ -558,3 +558,9 @@
 - PR #705 head `799d73a89831ef9b0e4fdfef807030ec85e50419`: ٤ CI سەرکەوتوو؛ stage run 155 تەنها candidateی non-deployed ـە، 0 assessment JSON و 20 Kelhuri lesson لە candidateدا تۆمار کرد.
 - PR #707 head `cb0da77e083d788abb3b8a1374a64af1153a60af`: ٣ CI سەرکەوتوو؛ live smoke test هێشتا لە PR eventدا جێبەجێ نابێت، چونکە trigger ـەکەی push بۆ main ـە. بۆیە ئەمانە بەڵگەی live HTTP response نین.
 - هەموو ٣ PR هێشتا Draft/open/unmerged ـن. هیچ Pages setting، deployment، main، Supabase، migration یان production DB نەگۆڕدرا. هەنگاوی Pages Source پێویستی بە admin/maintainer هەیە؛ وردەکاری لە بەشی ٣٩ی پاشکۆی #773 زیاد کرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (live assessment 404)
+- پشکنینی PR #707 دەریدەخات کە live smoke workflow تەنها لە push بۆ main trigger دەبێت؛ سێ CIی PR تەنها validation ـن و HTTP 404ی ماڵپەڕی زیندوو ناپشکنن.
+- گۆڕانکاریی workflow پێشنیار دەکات assessment JSON URL ـەکان 404 بن و reader learner copyی curated لە same-origin بخوێنێتەوە؛ ئەم دەرئەنجامە تەنها دوای deployment بە live smoke log پشتڕاست دەکرێتەوە.
+- سنووری بەڵگە و مەرجی پشکنینی دوای deployment لە بەشی ٤٠ی پاشکۆی #773 زیاد کرا. هیچ deployment/merge/Pages setting/production DB گۆڕانکاری نەکرا.
