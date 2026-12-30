@@ -250,3 +250,13 @@
 - پێش هەر چالاککردنێک، یاخود generic browser-scoring/write path دەبێت بگۆڕدرێت بۆ داواکاریی serverی پشتڕاستکراو، یاخود Laki بە تەواوی لێی داببڕدرێت. Edge Function دەبێت JWT پشتڕاست بکات، user ID لە token وەربگرێت، enrollment بپشکنێت، بە کلیلی نوێی private نمرە بدات و ئەنجام تەنها لە ڕێگای server بنووسێت. وردەکاری لە دیزاینی server-side scoring زیاد کرا.
 - Supabase docs جیاوازیی user JWT و publishable key و مەترسیی RLS-bypass لە server client ڕوون دەکاتەوە: https://supabase.com/docs/guides/functions/auth ؛ https://supabase.com/docs/guides/functions/auth-headers. شێوازی JWT ـی پرۆژە و policy ـی زیندوو پێویستیان بە پشتڕاستکردنەوەی test environment هەیە.
 - تەنها کۆد و recovery evidence پشکنرا؛ هیچ runtime، SQL، migration، Edge Function، Supabase project یان داتای قوتابی نەگۆڕدرا.
+
+
+## ٣٨. پشکنینی ئامادەیی Edge Function و گونجانی JWT — 2026-12-30
+- لە source ـی repository تەنها `translate-page` و `translate-text` وەک Edge Function دۆزرانەوە؛ هەردووکیان Origin/method/body پشکنین، بەڵام user JWT، enrollment یان مۆڵەتی قوتابی پشتڕاست ناکەنەوە. CORS و Origin authorization نین.
+- هیچ فەنکشنی scoring ـی Laki و هیچ `supabase/config.toml` ـێک لە repository نییە. candidate ـی Laki هێشتا proposal-only ـە و assessmentRuntime ـی client-side-reader-only دیاری کراوە.
+- بە پێی ڕێنمایی نوێی Supabase، `withSupabase({auth:'user'})` بۆ JWT ـی asymmetric ـە؛ ئەگەر پرۆژە هێشتا legacy HS256 بەکاربهێنێت، ئەم wrapper ـە JWT ـەکان ڕەت دەکاتەوە. پێش هەڵبژاردنی implementation دەبێت signing mode لە test project پشتڕاست بکرێتەوە؛ هیچ 401 ـێک نابێت بە disableکردنی بێ‌جێی JWT check چارەسەر بکرێت.
+- `ctx.supabase` بۆ query ـی RLS-scoped و `ctx.supabaseAdmin` تەنها بۆ کاری serverی پێویستە؛ admin client RLS bypass دەکات و پێویستی بە scopeکردنی user ID ـی verified هەیە.
+- ڕێنماییەکان: https://supabase.com/docs/guides/functions/auth ؛ https://supabase.com/docs/guides/functions/auth-headers ؛ https://supabase.com/docs/guides/functions/auth-legacy-jwt ؛ https://supabase.com/docs/guides/database/postgres/row-level-security.
+- پێوەرەکانی داهاتوو: verified identity، enrollment check، fresh private keys، no client-submitted score/user ID، server-only persistence، rate limiting، و test ـی unauthorized/unenrolled/cross-user/replay/retired-version/key-leak.
+- تەنها پشکنینی source و نوێکردنەوەی بەڵگەنامەکان؛ هیچ Edge Function، config، migration، SQL، Supabase project یان داتای قوتابی نەگۆڕدرا.
