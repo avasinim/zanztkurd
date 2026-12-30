@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "lessonFile": "Course2_Lesson25_Harsini_Passive_Constructions_Learner_Draft_2026-12-21.md",
   "title": "تاقیکردنەوەی دروستکردنی ڕستەی نەکراو لە هارسین",
-  "instructions": "بۆ هەر پرسیارێک یەک وەڵامی دروست هەڵبژێرە.",
+  "instructions": "بۆ هەر پرسیارێک یەک هەڵبژاردە هەڵبژێرە؛ ئەم بانکە تەنیا بۆ ڕاهێنانی بێ‌نمرەیە.",
   "questions": [
     {
       "id": "q1",
@@ -24,9 +24,7 @@
           "id": "d",
           "text": "-ī-"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "بنەڕەتی ئێستای نەکراو بە زیادکردنی -ir- لە بنەڕەتی ئێستای چالاک دروست دەبێت؛ ئەم نیشانەیە تایبەتە بە گروپی لەکی-کرماشان."
+      ]
     },
     {
       "id": "q2",
@@ -48,9 +46,7 @@
           "id": "d",
           "text": "-in"
         }
-      ],
-      "correctOption": "a",
-      "explanation": "وەسفی سەرچاوە PST passive stem بە -yā- دەناسێنێت."
+      ]
     },
     {
       "id": "q3",
@@ -72,9 +68,7 @@
           "id": "d",
           "text": "فۆرمی ناو"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "*biřir- بە ئەستێرە نیشان دراوە و بنەڕەتێکی بازسازی‌کراوە؛ فۆرمی تۆمارکراوی نەکراو böwřire [1:90] ـە."
+      ]
     },
     {
       "id": "q4",
@@ -96,9 +90,7 @@
           "id": "d",
           "text": "بە لابردنی کۆتایی کەسی"
         }
-      ],
-      "correctOption": "c",
-      "explanation": "تێبینیی سەرچاوە بە تایبەتی بۆ causatives ـە: نەکراو بە شێوەی وشەیی و هەڵبژاردنی کرداری سووک/یاریدەدەر دەردەبڕدرێت؛ نابێت بۆ هەموو کردارە ئاڵۆزەکان گشتێندرێت."
+      ]
     },
     {
       "id": "q5",
@@ -120,9 +112,9 @@
           "id": "d",
           "text": "چونکە passive لە هارسین نییە"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "manire [4:30] فۆرمی تۆمارکراوی PRS passive ـە؛ *niryā- PST passive stem ـی پێشنیارکراوە و سەرچاوە بەڵگەی بەس بۆ گشتی‌کردنی -iryā- نادات."
+      ]
     }
-  ]
+  ],
+  "status": "unscored_practice_only",
+  "scoringEnabled": false
 }
