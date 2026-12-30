@@ -108,7 +108,7 @@ def main() -> int:
     for required_reader_feature in (
         "lang=\"ckb\"", "dir=\"rtl\"", "marked@15.0.7", "dompurify@3.2.4",
         "DOMPurify.sanitize",
-        'fetch("learner-drafts/encodeURIComponent(file)",{cache:"no-store"})',
+        'fetch("learner-drafts/"+encodeURIComponent(file),{cache:"no-store"})',
         "reader.html?course=",
         "Proposed_[A-Za-z0-9_-]+",
     ):
