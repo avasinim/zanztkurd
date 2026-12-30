@@ -84,3 +84,26 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 **هۆشیاریی پابەند:** `historicalGitExposure=not_purged_or_verified` و `scoredQuizSafeToDeploy=false`؛ assessment runtime هێشتا `disabled_public_keys_retired_server_scoring_not_implemented` ـە. ئەم artifactە تەنیا previewی تاقیکردنەوەیە، نە importی داتابەیس، نە بڵاوکردنەوەی Pages، نە چالاککردنی learner platform. پشکنینی ٤٩/٤٩ی structure هیچ پەسەندی زمانەوانی یان ئەکادیمی بۆ وانەکان نادات.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٨. پشکنینی contract و manifestی runtime — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+دوو فایلی `main` بە جیاوازی خوێندرایەوە:
+- `laki/runtime-integration-candidate.json` — دۆخی `proposal_only_not_active`؛ IDی پێشنیارکراوی کۆرسەکان `laki-course-1` و `laki-course-2` ـە، بەڵام خۆی دەڵێت هیچ course registration، `lesson_content` publication، enrollment یان گۆڕینی Supabase ناکات.
+- `laki/course-content-manifest.json` — دۆخی `content_inventory_only_not_runtime_activation`؛ ٩ وانەی کۆرسی یەکەم و ٤٠ وانەی کۆرسی دووەم لە inventory ـدا هەن، بەڵام `runtimeCourseId` و `runtimeLessonKey` بۆ هەموو وانەکان `null` ـن.
+
+**واتای کارگێڕی:** ٤٩ دەقی فێرخواز و پێشبینینی HTML هەیە، بەڵام mappingی runtime بۆ هیچ یەکێک لە ٤٩ وانەکان دانەنراوە. نابێت تەنیا بە دانانی IDی پێشنیارکراو، وەک چالاککردن پیشان بدرێت.
+
+### Gate ـەکانی بڵاوکردنەوە کە لە candidate ـدا نووسراون
+- کۆرسی یەکەم: `course1_syllabus_incomplete_disclosure_required`؛ کۆرسی ٩ وانەی ژمارەدارەکە بە تەواوی سیلابسی ڕێنووسی سەرەتایی ناژمێردرێت.
+- کۆرسی دووەم: `sorani_draft_and_source_provenance_review`؛ دەقی سۆرانی و سەرچاوە/بەڵگەی هەر وانەیەک دەبێت پێداچوونەوەی بۆ بکرێت.
+- هەردوو کۆرس: هیچ enrollment، profile، quiz-result یان learner progress row نابێت لە candidate mapping ـەوە دروست یان بگۆڕدرێت.
+- Assessment: `disabled_public_keys_retired_server_scoring_not_implemented`؛ هیچ نمرەدانێکی client-side ڕێگەپێدراو نییە.
+
+### بڕیاری داهاتوو
+١. پێشنیاری course ID و lesson key ـەکان وەک **candidate** بهێڵرێنەوە تا خاوەن پڕۆژە و خاوەنی schema پشتڕاستیان بکەنەوە.
+٢. پێش migration، schema، constraints، policies، completion RPC و migration sourceی ڕەسەن reconcile بکرێن.
+٣. پاش پەسەندی سیلابس و mapping، migrationی reviewکراو و testی لە ژینگەی تاقیکردنەوە جێبەجێ بکرێت؛ پاشان production بە بڕیاری جیاواز.
+٤. هیچ progress/enrollmentی فێرخواز دروست یان reset نەکرێت لە پرۆسەی importی ناوەڕۆکدا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
