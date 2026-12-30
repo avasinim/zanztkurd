@@ -1627,3 +1627,15 @@ order by c.title;
 These are remote migration-history facts, not proof of SQL equivalence or an instruction to repair the histories. Given the existing history drift and unresolved source provenance, do not apply a Laki migration, run `db push`, use migration repair, or perform direct DDL until the original migration provenance and environment-specific schema differences are reconciled.
 
 No database objects, course rows, lesson-content rows, enrollments, or learner progress records were changed by this audit.
+
+
+## Current branch-tip comparison after assessment retirement — PR #710 vs #713 (2026-12-30)
+
+Recursive Git tree checks were performed for both current PR head commits; both trees were untruncated.
+
+| Ref | Learner Markdown files | Public assessment JSON |
+|---|---:|---:|
+| PR #710 head `b33035143e3719a82ea26aa7e2353eef7c2fcb6d` | 66 | 49 |
+| PR #713 head `5e845a5beea7f8f4f3aea32c831520ac6f6a632c` | 66 | 0 |
+
+PR #713 is based on the latest `main` tree after public assessment JSON retirement. PR #710 still has the old public assessment JSON in its branch-tip tree. PR #713's clean current tree does not mean historical Git exposure has been removed: its parent history still descends from earlier commits where the answer keys existed. The old PR #710 branch is not merged and should not be used as a deployment source.
