@@ -1465,3 +1465,19 @@ File blob SHAs at the audited head:
 - `laki/reader.html`: `833ca381da427cbdf699f02ce475784945e34db4`
 
 This resolves the reader-route count discrepancy only. It does not establish linguistic approval, public-source/history remediation, Pages deployment, database registration, enrollment/progression activation, or scored-assessment safety. PR #710 remains Draft/unmerged; no deployment or database write was performed.
+
+
+## Bold answer-option sanitizer regression and CI checkpoint — PR #710 (2026-12-30)
+
+A targeted review found a sanitizer edge case: standalone bold answer options (for example `**A) ...**` or bold numbered choices) could be misclassified as a new bold section boundary and terminate removal of an answer-key block. The sanitizer now recognizes bold option-label lines and keeps dropping them while an answer-key block is active. Added a regression test covering both Markdown heading-based and bold-heading-based answer blocks, while asserting that the next learner task/teacher note is preserved.
+
+At PR #710 head `94518e87d5a013a4fbe3edc4daa35869e00385fa`:
+- Sanitizer regression suite: 18 tests passed.
+- Four GitHub Actions workflows passed: curated Pages staging, Laki pathway integration, lesson navigation, and test-only runtime preview.
+- Staging run: `52714885347`; job `163145907769` completed successfully.
+- Artifact: `curated-pages-candidate-without-laki-assessments-52714885347`, ID `18224474218`, 1,064,681 bytes; created 2026-12-30T08:47:49Z; expires 2027-01-06T08:47:47Z.
+- Uploaded ZIP SHA-256: `9152ed202da13ddf687b8aa72e2018407f892f9b0d2ec3d5e934682b4e830ead`.
+- Build log confirms 66 sanitized learner copies, zero configured key markers in generated copies, 49 source assessment JSON files, and successful public route checks.
+- Source exposure audit still counts 66 answer-bearing source drafts; 49 assessment JSON remain in public source/history. The staging artifact excludes assessment JSON and is not deployed.
+
+PR #710 remains Draft/open/unmerged. `deployment=not_performed`; `pages_settings=unchanged`. This regression fix and staging success do not remediate public source/history exposure, do not make scored assessments safe, and do not activate Laki course enrollment/progression in Supabase. No production database write, Pages deployment/settings change, repository visibility change, or history rewrite was performed.
