@@ -546,3 +546,16 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ learner draft لە `main` نەگۆڕدرا و هیچ چالاکسازییەک لە Supabase، Pages یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٣٣. پشکنینی دەقی سەرچاوەی Table 4 بۆ وانەی ٣ — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- پاشکۆ: `Course1_Lesson03_Table4_Source_Text_Extraction_and_Correction_Notes_2026-12-30.md`.
+- دەقی PDFی کتێبی Belelli (2021)، §2.1، Table 4، چاپکراو p.39 و §2.1.1–2.1.2 خوێندرایەوە.
+- پشتڕاستکراوە: 24 consonants؛ نادڵنیایی فۆنیمیی `/ŋ, ɫ, ř/`؛ دوو نیمەبزوێن `/w, y/`؛ سێ marginal phonemes `/ʔ, ġ, ʕ/`.
+- جیاوازیی Table 1 (نیشانەکانی transcription و core phonetic values) لە Table 4 (phonemic inventory) ڕوون کراوەتەوە. سەرچاوە دەڵێت ڕێنووسی transcriptionی هارسین provisional ـە.
+- پشکنینی وێنەی PDF لەم هەنگاوەدا سەرکەوتوو نەبوو؛ بۆیە شوێنی وردی نیشانەکان لە ستوونەکانی شوێنی دەرچوون بە چاوی مرۆڤ پشتڕاست نەکراوەتەوە و خشتەی شوێن × شێواز دروست نەکرا.
+- پاشکۆ لە برانچی archive زیاد و دووبارە خوێندرایەوە؛ کۆمیت: `834d18b01dbb53b32c653710b5d04d4eca7ac7a4`; SHAی فایل: `92e4bee2b445f41c3d360c50eb447c4e70e1dc13`.
+- هیچ learner draft لە `main` نەگۆڕدرا؛ هیچ گۆڕانکارییەک لە Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
