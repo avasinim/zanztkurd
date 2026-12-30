@@ -383,3 +383,18 @@ Using the same fresh branch-ref response (647 matching refs; 564 distinct matchi
 Cumulative observations for this fresh snapshot: positions 121–190 checked (70 tip commits total). Positions 121–162 and 165, 179–180, 190 have neither exact target directory (46 trees); positions 163–164, 166–170, and 181 contain both target directories (8 trees); positions 171–178 and 182–189 contain learner-draft files only (16 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. The four Course 2 closeout/review branches in positions 186–189 retain all 66 learner-draft paths.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Continued fresh-snapshot tree scan: positions 191–195 (2026-12-30)
+
+Using the same fresh branch-ref response (647 matching refs; 564 distinct matching tip SHAs), five additional distinct tip commits were resolved and their recursive Git trees inspected:
+
+- Positions 191–195: all five commit/tree lookups succeeded; 0/5 recursive trees were truncated.
+- Position 191 (`docs/course2-morphology-terminology-closeout-2026-11-23`) contains neither exact target directory; its tree has 264 entries.
+- Position 192 (`docs/course2-phonetics-audit-2026-12-28`) contains 66 blobs under `laki/learner-drafts/` and 49 under `laki/assessments/`.
+- Positions 193–195 each contain 66 blobs under `laki/learner-drafts/` and 0 under `laki/assessments/`.
+- Refs: `docs/course2-morphology-terminology-closeout-2026-11-23`, `docs/course2-phonetics-audit-2026-12-28`, `docs/course2-supplementary-five-modules-review-2026-12-27`, `docs/course2-word-order-bibliography-precision-2026-12-27`, and `docs/course2-word-order-clause-candidate-check-2026-12-27`.
+
+Cumulative observations for this fresh snapshot: positions 121–195 checked (75 tip commits total). Positions 121–162 and 165, 179–180, 190–191 have neither exact target directory (47 trees); positions 163–164, 166–170, 181, and 192 contain both target directories (9 trees); positions 171–178, 182–189, and 193–195 contain learner-draft files only (19 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. Position 192 confirms another Course 2 audit branch retains both public target directories.
+
+No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
