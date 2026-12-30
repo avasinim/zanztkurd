@@ -323,3 +323,16 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+
+## ١٥. چاکسازیی دەربڕینی دووبارە لە وانەی پێشنیاری ١٥ — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+فایل: `Course1_Proposed_Topic15_Sound_Writing_Correspondence_Evidence_Learner_Draft_2026-12-23.md`
+- لە ناونیشانی بەشی ٦دا دەربڕینی دووبارەی «هەرسینی هەرسین» بە «لەکیی هەرسین» گۆڕدرا.
+- ئەم چاکسازییە تەنیا دەربڕین و ڕوونیی ناونیشان دەگرێتەوە؛ هیچ فۆرمی سەرچاوە، نموونە، segmentation، gloss، locator یان بانگەشەی زانستی نەگۆڕدرا.
+- پاش چاکسازی، ناونیشان و ناوەڕۆکی فایل دووبارە خوێندرایەوە؛ واژۆی کۆتایی پارێزراوە.
+- کۆمیتی فایل: `8fdd3623d909375c5ca83706a2e6cc979231c824`.
+- هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
