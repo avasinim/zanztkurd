@@ -128,14 +128,17 @@ jobs:
           available = {p.name for p in output.glob("*.md")}
           missing = linked - available
           unlinked = available - linked
-          expected_unlinked = {"Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md"}
+          expected_archived = {"Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md"}
           assert not missing, f"Course pages link to missing learner drafts: {sorted(missing)}"
-          assert unlinked == expected_unlinked, f"Unexpected unlinked source drafts: {sorted(unlinked)}"
+          assert unlinked == expected_archived, f"Unexpected unlinked source drafts: {sorted(unlinked)}"
           for name in unlinked:
+              source = (root / "laki/learner-drafts" / name).read_text(encoding="utf-8")
+              assert source.startswith("# [ئەرشیڤ]"), f"Excluded draft is not explicitly archived: {name}"
+              assert "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" in source, f"Archived draft replacement not documented: {name}"
               (output / name).unlink()
           assert len(list(output.glob("*.md"))) == 65
           print("PASS: Course 1 links 20 drafts; Course 2 links 45; all 65 resolve and pass reader allowlists.")
-          print("PASS: excluded exactly one unlinked source draft; no linked learner content removed.")
+          print("PASS: excluded exactly one explicitly archived draft whose content is consolidated in Course 1 Lesson 01.")
           PY
           test "$(find "$out/laki/learner-drafts" -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 65
           grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
@@ -164,7 +167,8 @@ jobs:
           public_draft_answer_key_gate=$(if [ "$source_exposed" -eq 0 ]; then echo passed; else echo blocked; fi)
           source_learner_markdown_count=66
           linked_learner_markdown_count=65
-          unlinked_source_draft_count=1
+          archived_source_draft_excluded_count=1
+          unlinked_active_source_draft_count=0
           sanitized_learner_markdown_count=$(find "$out/laki/learner-drafts" -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')
           public_laki_files=reader.html plus sanitized learner drafts
           kelhuri_public_html_count=21
