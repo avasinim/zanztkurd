@@ -30,3 +30,12 @@
 - ئەمە بەڵگەی تاقیکردنەوەی migration و RPC ـەکان لە PostgreSQL ـی تاقیکردنەوەییە؛ تاقیکردنەوەی browser ـی هەژماری قوتابی یان نوێکردنەوەی production DB نییە.
 - PR #723 تەنها دوو گۆڕانکاریی بەڵگەنامەیی بوو؛ شەش workflow ـی pull_request ـی بەردەست هەموویان success بوون. Workflow ـی migration replay بەهۆی ئەوەی PR #723 فایلە trigger ـەکانی migration/test نەگۆڕی، لەو PR ـەدا نەبوو.
 - هیچ production data، migration، هەژمار یان داتای قوتابی لەو run ـەدا بەکارنەهاتووە؛ ژینگەکە ephemeral و synthetic بوو.
+
+
+## پشکنینی دوای بڵاوکردنەوە و ڕێڕەوی داشبۆرد (2026-12-30)
+- لە دوای یەکخستنی PR #724، کۆمیتی `401762c19a9d807ed7bd6a33bdb4d3abaf3e37f2` لە `main` بە شێوەی سەرکەوتوو بڵاوکرایەوە؛ Pages build/deploy run `52742043117` هەموو job ـەکانی success بوون.
+- Live dashboard smoke run `52742049473` success بوو. ئەم workflow ـە پەڕەی dashboard، student-dashboard، learning، کاتەلۆگ، هەردوو index ـی کەڵهوڕ و ١٢ پەڕەی ڕێنووس و ٢٠ پەڕەی ڕێزمان بە HTTP 200 دەپشکنێت؛ ٤٩ URL ـی assessment ـی کۆنیش دەبێت HTTP 404 بن.
+- Browser smoke ـەکە ڕێڕەوی نەچوونەژوورەوە تاقی دەکاتەوە: dashboard ـی کۆن بۆ student-dashboard دەگوازێتەوە و query/hash دەپارێزێت؛ بەکارهێنەری نەچووەژوورەوە بۆ auth دەگوازرێتەوە و `next=student-dashboard.html` دەپارێزێت؛ fallback ـی no-JavaScriptیش پشکنین دەکرێت.
+- لە هەمان کۆمیتدا هەموو ٧ workflow ـی push و Pages deployment success بوون.
+- سنووری بەڵگە: ئەم smoke ـە پەڕە گشتییەکان و ڕێڕەوی نەچوونەژوورەوە دەپشکنێت؛ چوونەژوورەوە بە هەژماری verified، خۆتۆمارکردنی قوتابی، تەواوکردنی وانە و پاشەکەوتبوونی progress بە هەژمارێکی ڕاستەقینە تاقی نەکراوەتەوە.
+- هیچ production Supabase/database، migration، داتای قوتابی، secret یان setting دەست‌کاری نەکرا.
