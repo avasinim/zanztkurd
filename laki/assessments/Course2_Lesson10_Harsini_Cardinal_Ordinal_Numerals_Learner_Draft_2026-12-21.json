@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "lessonFile": "Course2_Lesson10_Harsini_Cardinal_Ordinal_Numerals_Learner_Draft_2026-12-21.md",
   "title": "تاقیکردنەوەی ژمارەی ڕەها و ڕیزبەندی لە هارسین",
-  "instructions": "بۆ هەر پرسیارێک ڕاست یان هەڵە هەڵبژێرە؛ دوای ناردنی وەڵامەکان ئەنجام و ڕوونکردنەوە دەبینیت.",
+  "instructions": "بۆ هەر پرسیارێک یەک هەڵبژاردە هەڵبژێرە؛ ئەم بانکە تەنیا بۆ ڕاهێنانی بێ‌نمرەیە.",
   "questions": [
     {
       "id": "q1",
@@ -16,9 +16,7 @@
           "id": "false",
           "text": "هەڵە"
         }
-      ],
-      "correctOption": "true",
-      "explanation": "وانەکە ڕیزبەندیی ئاسایی بە ژمارە + ناوی ژمێردراو دەناسێنێت؛ ئیزافە لە نێوانیاندا نییە."
+      ]
     },
     {
       "id": "q2",
@@ -32,9 +30,7 @@
           "id": "false",
           "text": "هەڵە"
         }
-      ],
-      "correctOption": "true",
-      "explanation": "نموونەکانی haštād ruž، čihel šöw و haf(t) kwinā ناوی ژمێردراویان بە تاک هێناوە."
+      ]
     },
     {
       "id": "q3",
@@ -48,9 +44,7 @@
           "id": "false",
           "text": "هەڵە"
         }
-      ],
-      "correctOption": "true",
-      "explanation": "وانەکە دەڵێت =ö دەتوانێت بە دەنگێکی هاوشێوەی /i/ کورت بکرێتەوە یان بسڕدرێتەوە؛ ئەم گۆڕانە فۆرمی سەربەخۆی ژمارە نییە."
+      ]
     },
     {
       "id": "q4",
@@ -64,9 +58,7 @@
           "id": "false",
           "text": "هەڵە"
         }
-      ],
-      "correctOption": "false",
-      "explanation": "وانەکە ئاگاداری دەدات کە لانی‌کەم یەک نموونە واتای partitive بە ڕوونی نادات و duān لەوانەیە شێوەیەکی جێگرەوەی dö بێت."
+      ]
     },
     {
       "id": "q5",
@@ -80,9 +72,9 @@
           "id": "false",
           "text": "هەڵە"
         }
-      ],
-      "correctOption": "true",
-      "explanation": "بەشی ژمارەی ڕیزبەندی -im و -om دەناسێنێت؛ فۆرمەکە بە پێی کۆتایی ژمارە و گۆڕانی دەنگییەوە دەگۆڕێت."
+      ]
     }
-  ]
+  ],
+  "status": "unscored_practice_only",
+  "scoringEnabled": false
 }
