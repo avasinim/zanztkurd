@@ -49,3 +49,19 @@
 ئەم فایلە تەنیا پاشکۆی ئەرشیفییە. لەم هەنگاوەدا هیچ دەقی فێرخواز، `main`، PR، Supabase، enrollment، learner progress، Pages یان deployment نەگۆڕدراوە. هەر کارێکی نووسین/چالاککردن لە داتابەیس و بڵاوکردنەوەدا بە پشکنینی تایبەت و ڕەزامەندیی ڕوونی خاوەن پڕۆژە پێویستە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+## ٦. نوێکردنەوەی پشتڕاستکراوی PR #713 — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+پشکنینی نوێی GitHub پشتڕاستی کردەوە کە PR #713 (`Sanitize Laki learner previews before HTML rendering`) لە `2026-12-30T09:15:30Z` merge کراوە؛ merge commit: `240c7c3891bfcbe0b396e543cf625ce674176436`. سەرچاوە: `https://github.com/avasinim/zanztkurd/pull/713`.
+
+برانچی `main` لە پشکنینی ئێستادا لە commitی `6c27fcc4f1d34f60f04ce121df67121174b9ceb9` بوو؛ ١٠ commit لە merge commitی PR #713 پێشتر بوو و behind نەبوو. Treeی recursive ناتەواو نەبوو (untruncated) و ئەمانەی پشتڕاست کردەوە:
+- `scripts/build_laki_runtime_preview.py` لە main هەیە؛
+- ٦٦ فایل Markdown لە `laki/learner-drafts/` هەیە؛
+- هیچ فایلێکی `laki/assessments/*.json` لە treeی ئێستای mainدا نییە.
+
+بۆ commitی ئێستای main، ئەم چوار workflow ـە بە `success` تەواو بوون: `Validate lesson navigation`، `Validate Laki test-only runtime preview`، `Validate Avasin Laki pathway integration`، `Enforce protected lesson noindex`. Run IDی preview validation: `52721150349`؛ artifact: `laki-test-only-preview-52721150349`، ID `18228626005`، 307,135 bytes، دروستکراو `2026-12-30T09:27:41Z` و کاتی بەسەرچوونی `2027-01-06T09:27:40Z`.
+
+**سنووری پشتڕاستکردنەوە:** تەنیا سەرکەوتنی workflow و بوونی artifact پشتڕاست کراون؛ ناوەڕۆکی ZIPی artifactی نوێ لەم پشکنینەدا بە سەربەخۆیی نەخوێندراوەتەوە. هەروەها ژمارەی ٦٦ فایل، ژمارەی فایلە Markdownەکانە، نە ژمارەی وانە؛ پێشتر previewی ٤٩ وانەی فێرخواز (٩+٤٠) بە جیاواز پشتڕاست کرابوو.
+
+**کاریگەری:** remediationی sanitizerی PR #713 ئێستا لە main ـە و CIی پەیوەندیدار سەرکەوتووە. بەڵام ئەمە مێژووی Gitی کۆن پاک ناکاتەوە، assessment runtimeی نمرەدار چالاک ناکات، Laki course/lesson rows لە Supabase دروست ناکات و بە مانای deploymentی Pages یان چالاکبوونی learner platform نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
