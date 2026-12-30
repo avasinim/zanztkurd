@@ -880,3 +880,12 @@
 - Rechecked the 21 previously identified PRs (#703, #702, #701, #700, #699, #698, #697, #696, #695, #694, #693, #687, #668, #667, #666, #665, #664, #663, #661, #660, #659): all remain open, Draft, and unmerged.
 - 19 change only public assessment JSON files; #703 and #687 also modify workflow/validator/test files. Their changed paths are superseded by the current remediation PR #711, but their public branch histories remain accessible.
 - Closing these PRs would not erase Git objects or branch histories. No legacy PR was closed in this checkpoint. At this time PR #711 is still Draft and main still contains 49 public assessment JSON files.
+
+
+## Laki assessment retirement merged and live-verified — 2026-12-30
+
+- PR #711 merged to main as `333984f73cf9fad31883d1b699dedff2fbec5931`. Main manifest has zero assessmentFile links; public assessment directory is absent from the current tree.
+- Live dashboard smoke #381 passed: all 49 retired assessment URLs returned HTTP 404; Laki reader/dashboard/catalog, all 12 Kelhuri orthography pages, and all 20 Kelhuri grammar pages returned HTTP 200.
+- Laki reader live smoke #76 passed: reader/sanitizer loaded, course pages exposed 20 + 45 reader links, and four raw learner source probes succeeded. Other push checks also passed: navigation #9275, manifest #181, runtime preview #737, pathway #4769, and noindex #2678.
+- Closed the 21 superseded draft assessment PRs (#703, #702, #701, #700, #699, #698, #697, #696, #695, #694, #693, #687, #668, #667, #666, #665, #664, #663, #661, #660, #659) with explicit comments that closure does not purge branch/history/fork/cache/clone copies.
+- No scored assessment activation, server scoring implementation, Supabase, production DB, student data, Pages settings, branch deletion, history rewrite, or force-push. Historical Git exposure remains unresolved.
