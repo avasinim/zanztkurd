@@ -1,4 +1,4 @@
-/* Avasin — authenticated progress tracking for the 20-lesson Kelhuri grammar course.
+/* Avasin — authenticated progress tracking for the 12-lesson Kelhuri orthography course.
    Lesson content remains public; this control records completion only for enrolled learners. */
 (function(){
   "use strict";
