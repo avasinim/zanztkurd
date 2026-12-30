@@ -646,3 +646,14 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - ئەم چاکسازییە تەنیا لە برانچی archive ـە؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی ڕووی نەداوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٤١. پشکنینی ناوخۆیی وانەی ٠٥ — سڕینەوەی /i/ی کورت — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- پەڕگەی سەرچاوە لە main خوێندرایەوە: `laki/learner-drafts/Course1_Lesson05_Harsin_Short_I_Deletion_Learner_Draft_2026-12-21.md`; SHA: `7f3ac3e5b5ee99dc9b1e4e2919e6f7f05f1ef1a1`.
+- پاشکۆی ناوخۆیی دروست کرا: `laki/archive/Course1_Lesson05_Short_i_Deletion_Internal_Consistency_Audit_2026-12-30.md`; کۆمیت: `ae71959687e7c16ea2c670123cd2101ea515d982`; SHAی دووبارەخوێندراوە: `74ef48abf8921eee87a7ee5af6d0b78fa95f76d9`.
+- پشکنین سنووری یاسای /i/ی کورت، جیاوازیی نموونەکانی (20)–(23)، locatorەکان و سنووری دەنگدراوی نموونەکانی (21) و (22)ی تۆمار کرد.
+- خاڵە پێویستەکان: جیاکردنەوەی زیاتر لە نێوان `ī` و `(i)` لە نموونەی (22)، جیاکردنەوەی /i/ی سڕاوە لە [ɘ]ی نموونەی (23)، پشکنینی گڵۆسەکان لەگەڵ چاپی سەرچاوە، و mappingی locator بۆ WAV. WAV گوێی لێ نەگیراوە.
+- ئەم audit ـە پەسەندی ئەکادیمی یان گوێگرتنی دەنگ نییە؛ هیچ learner draftی main، Pages، Supabase، runtime یان داتای فێرخوازان نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
