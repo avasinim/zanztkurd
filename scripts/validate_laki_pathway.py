@@ -108,13 +108,16 @@ def main() -> int:
     for required_reader_feature in (
         "lang=\"ckb\"", "dir=\"rtl\"", "marked@15.0.7", "dompurify@3.2.4",
         "DOMPurify.sanitize",
-        "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/",
+        'fetch("learner-drafts/"+encodeURIComponent(file)',
+        'sourceLink").href="learner-drafts/"',
         "reader.html?course=",
         "Proposed_[A-Za-z0-9_-]+",
     ):
         if required_reader_feature not in reader:
             fail(errors, f"The Laki public reader is missing required feature: {required_reader_feature}")
 
+    if "raw.githubusercontent.com" in reader:
+        fail(errors, "The public Laki reader must use same-origin sanitized learner copies, not raw GitHub source")
     if "function showAssessmentNotice()" not in reader or "تاقیکردنەوەی نمرەدار" not in reader:
         fail(errors, "The Laki reader must disclose that scored assessment is temporarily disabled pending trusted server-side scoring")
     if "loadAssessment()" in reader or "correctOption" in reader or "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/assessments/" in reader:
