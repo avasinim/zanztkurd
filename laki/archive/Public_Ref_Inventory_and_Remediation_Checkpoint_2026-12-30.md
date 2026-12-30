@@ -1409,3 +1409,21 @@ Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching bran
 Position 565 is a notable outlier: it contains 68 Markdown files in laki/learner-drafts/ and no laki/assessments/*.json; the other four contain 66 learner drafts and 49 assessment JSON files each. These counts describe branch-tip tree contents only, not whether all files are current, safe, deployed, or historically reachable.
 
 This completes the 565-entry deduplicated branch-tip list generated from the current API response. It is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors; the refs endpoint's pagination behavior was previously observed to be unreliable, so it is not an authoritative exhaustive ref manifest. No erasure claim. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Follow-up CI remediation checkpoint — PR #708 (2026-12-30)
+
+PR #708 (`security/laki-sanitize-public-learner-drafts-2026-12-30`) remains Draft/open/unmerged. Latest head: `415f3ff48f19905000daa085408f255117442a80`. All five checks passed at this head: Laki content manifest, lesson navigation, pathway integration, test-only runtime preview, and curated Pages staging.
+
+Repairs made on the PR branch only:
+- Corrected escaped Bash line continuations in the staging workflow.
+- Removed an invalid assertion that pre-filter source marker count must be zero; the field is audit context, while the sanitizer fails closed if any configured marker remains in its generated learner copies.
+- Restored the Avasin closing attribution on 19 learner drafts whose last line was a task after answer-key removal; restored the learner-status disclosure in Course 2 Lesson 36.
+- Added the explicit Lesson 37 statement that WAV/native-speaker review is not a general completion or publication prerequisite.
+- Clarified CI success text to say that all 66 sanitized learner copies, not the pre-filter sources, contain zero configured answer-key markers.
+
+Latest test-only preview reports 49/49 numbered lesson drafts ready, 49 protected HTML shells, 49 linked assessments, and 244 assessment questions. It explicitly reports `runtimeRegistration=false` and `databaseWrites=false`; this is not production activation.
+
+Latest staging artifact: `curated-pages-candidate-without-laki-assessments-52708372321`, ID `18222549716`, 706,514 bytes, SHA-256 `9d16432b70071dbd2e6848791499e36e7baf2c4221ff3271188e316ead561c4a`, expires 2027-01-06. Audit reports 49 assessment JSON files in source and 0 in candidate; `deployment=not_performed`; `pages_settings=unchanged`. The artifact includes the reader only; this PR's reader currently points to raw GitHub `main` Markdown, so sanitized source would only be served after merge. PR #704 has a separate same-origin reader + sanitized-copy workflow, and PR #707 expects same-origin fetching in live smoke; coordinate these before merging to avoid incompatible reader/workflow versions.
+
+Unresolved blockers: 49 assessment JSON files and historical Git copies remain publicly reachable; public source/history exposure is not remediated by the staging artifact. PR #708 does not rewrite history, remove assessment JSON, change repository visibility, deploy Pages, alter Pages settings, modify Supabase, or activate learner courses. Supabase production/test migration-history drift and missing Laki runtime course/lesson registrations remain separate blockers.
