@@ -72,6 +72,9 @@ jobs:
           test "$(find "$out" -type f -path '*/laki/assessments/*.json' | wc -l | tr -d ' ')" -eq 0
           test "$(find "$out" -type f \( -name '*.zip' -o -name '*.pdf' \) | wc -l | tr -d ' ')" -eq 0
 
+          # Exercise the publication filter against representative English/Kurdish key formats.
+          python scripts/test_sanitize_laki_learner_drafts.py
+
           # Generate local learner-only copies; source Git history remains exposed.
           python scripts/sanitize_laki_learner_drafts.py \
             --source laki/learner-drafts \
