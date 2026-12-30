@@ -1560,3 +1560,16 @@ A fail-closed fix was pushed to the existing draft PR #710 branch:
 At the time of this archive entry, GitHub Actions had not yet reported a workflow run for the new head; validation remains pending. Do not treat the fix as passed until CI runs and a fresh artifact is independently inspected.
 
 No production database import, deployment, merge, repository visibility change, Git-history rewrite, or source-key remediation was performed. The 66 public learner-draft originals and 49 public assessment JSON files remain a separate source/history exposure issue.
+
+
+## Follow-up state after sanitizer fix push — PR #710 head b330351 (2026-12-30)
+
+The draft PR #710 branch now points to `b33035143e3719a82ea26aa7e2353eef7c2fcb6d`. This includes the five-file remediation commit `cc05eec0e1451f1a20d931f16c9d8003e1a2c324`, a follow-up scan correction `18d4ed59ecd4d23787e34958836b8d2c26aac58a`, and a documentation clarification commit `b33035143e3719a82ea26aa7e2353eef7c2fcb6d`.
+
+The PR remains open, Draft, unmerged, and based on `main`. At the latest check, GitHub Actions had not produced any workflow run for the new head; the only reported check was the Supabase Preview check, completed as `skipped`. Therefore:
+- The sanitizer-before-render change is committed but NOT CI-validated.
+- No new runtime preview artifact exists for the fixed builder.
+- The previous artifact `18226525058` remains a known-bad test-only artifact and must not be imported or deployed.
+- The fix is pending until CI is actually triggered, all tests pass, and a fresh artifact is independently scanned for visible answer text.
+
+No deployment, merge, database import, or source/history remediation was performed.
