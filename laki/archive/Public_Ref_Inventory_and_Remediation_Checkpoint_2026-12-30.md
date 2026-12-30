@@ -994,3 +994,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative positions 121–380:** prior totals through position 370 were 59 neither, 105 full-both, 30 learner-only, and 56 learner-plus-partial-assessment. This batch adds 4 neither trees, 5 full-both trees, and 1 learner-only tree. Corrected totals: **63 neither, 110 full-both, 31 learner-only, 56 learner-plus-partial-assessment** = 260 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 381–390 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 381 | `fix/course-1-kurdish-copy-keyboard-accessibility-2026-11-21` | 0 | 0 | neither target directory |
+| 382 | `fix/course-2-kurdish-terminology-2026-11-21` | 0 | 0 | neither target directory |
+| 383 | `fix/course1-archived-duplicate-public-link-2026-12-27` | 66 | 0 | learner drafts only |
+| 384 | `fix/course1-lesson01-minimal-pair-precision-2026-12-28` | 66 | 49 | both full target directories |
+| 385 | `fix/course1-lesson02-oxford-citation-table-note-2026-12-28` | 66 | 49 | both full target directories |
+| 386 | `fix/course1-lesson02-stale-vowel-placement-note-2026-12-27` | 66 | 0 | learner drafts only |
+| 387 | `fix/course1-lesson02-vowel-table-position-2026-12-27` | 66 | 0 | learner drafts only |
+| 388 | `fix/course1-lesson04-audio-not-blocker-2026-12-28` | 66 | 49 | both full target directories |
+| 389 | `fix/course1-lesson04-record-source-form-conflict-2026-12-28` | 66 | 49 | both full target directories |
+| 390 | `fix/course1-lesson04-source-onset-examples-2026-12-28` | 66 | 49 | both full target directories |
+
+**Cumulative positions 121–390:** prior totals through position 380 were 63 neither, 110 full-both, 31 learner-only, and 56 learner-plus-partial-assessment. This batch adds 2 neither, 5 full-both, and 3 learner-only trees. Corrected totals: **65 neither, 115 full-both, 34 learner-only, 56 learner-plus-partial-assessment** = 270 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
