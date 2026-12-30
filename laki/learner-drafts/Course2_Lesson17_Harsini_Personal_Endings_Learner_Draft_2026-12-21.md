@@ -149,6 +149,7 @@ D) /t/ هەمیشە و لە هەموو شوێنێکدا دەخوێندرێتەو
 ١. `řasī-tin` لە Fattah (2000:486) لە نموونەکانی کۆرپەسی هەرسین جیا بکەرەوە.
 ٢. بۆچی `bī-t?` دەبێت بە نیشانەی `?` بپارێزرێت؟
 
+**پێوەری هەڵسەنگاندن (١٠ خاڵ):** بەراوردی کاتەکان (٣)، ژینگەی دەنگی (٣)، فەرمان/قەدەغە (٢)، بەڵگە و پاراستنی نیشانەی گومان (٢).
 ### سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg: University of Bamberg Press. §3.13.5، لاپەڕەکانی 159–162، خشتەکانی 12–14، نموونەکانی (319)–(328). DOI: 10.20378/irb-51703.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. DOI: 10.48564/unibafd-53x0k-zxv69.

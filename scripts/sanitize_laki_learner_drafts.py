@@ -28,7 +28,8 @@ LINE_KEY = re.compile(
 BOLD_KEY_HEADING = re.compile(
     r"^\s*\*\*(?:کلیلی[\s‌]*[^*]*|کلیلەوەڵام|وەڵامەکان|وەڵامی[\s‌]*ڕێنمایی[^*]*|answer[\s_-]*(?:key|section)[^*]*)\*\*\s*$", re.I
 )
-BOLD_SECTION_BOUNDARY = re.compile(r"^\s*\*\*[^*]{2,}\*\*\s*$")
+BOLD_SECTION_BOUNDARY = re.compile(r"^\s*\*\*[^*]{2,}\*\*(?:\s+.*)?\s*$")
+CLOSING_ATTRIBUTION = re.compile(r"^\s*گردەکۆ و کۆکردنەوە.*سابیر ژاکاو\s*$")
 PLAIN_KEY_HEADING = re.compile(
     r"^\s*(?:کلیلی[\s‌]*[^*]*|کلیلەوەڵام|answer[\s_-]*(?:key|section))\s*[:：]?\s*$", re.I
 )
@@ -96,7 +97,18 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
 
         heading = re.match(r"^(#{1,6})\s+(.+?)\s*#*\s*$", line)
         if dropping_level is not None:
+            if CLOSING_ATTRIBUTION.match(line):
+                # Preserve the required closing credit even when it follows a key block.
+                output.append(line)
+                dropping_level = None
+                index += 1
+                continue
             if heading and len(heading.group(1)) <= dropping_level:
+                dropping_level = None
+            elif (BOLD_SECTION_BOUNDARY.match(line)
+                  and not BOLD_KEY_HEADING.match(line)
+                  and not LINE_KEY.search(line)):
+                # Preserve a new bold task/rubric/teacher section inside a key heading block.
                 dropping_level = None
             else:
                 mark_removed(index, "inside_heading_block")

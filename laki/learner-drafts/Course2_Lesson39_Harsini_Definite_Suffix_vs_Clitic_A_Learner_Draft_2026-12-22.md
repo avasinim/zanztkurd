@@ -195,6 +195,8 @@
 ٥. لە نموونەی (٣٢)دا بۆچی دوو `=a`ی هاوشێوەنووس گڵۆسی جیاوازیان هەیە؟
 ٦. ئەگەر فۆرمێک تەنیا `-a`ی تێدا بوو و کۆنتێکست و گڵۆسی سەرچاوە نەبوو، بۆچی شیکردنەوەی کۆتایی ناکرێت؟
 
+**پێوەری هەڵسەنگاندن:** ٦ خاڵ؛ هەر وەڵامێکی دروست ١ خاڵ. لە وەڵامی ١ و ٥دا پاراستنی نادڵنیایی و جیاوازیی گڵۆس مەرجی وەرگرتنی خاڵە.
+
 ### ١٢. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.1.3.1، لاپەڕەکانی چاپکراوی ٧٤–٧٧، نموونەکانی (٣٠)–(٤٢). DOI: https://doi.org/10.20378/irb-51703.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. University of Bamberg. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
@@ -208,3 +210,5 @@
 
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو

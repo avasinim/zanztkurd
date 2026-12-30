@@ -218,6 +218,22 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("ئەم ئەرکە فێرکارییە.", cleaned)
         self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
+    def test_preserves_inline_rubric_and_teacher_note_after_heading_key_block(self):
+        source = (
+            "### کلیلی وەڵام\n"
+            "- A1. وەڵامی نهێنی.\n"
+            "**پێوەری هەڵسەنگاندن (١٠ خاڵ):** ناسینەوەی پێکهاتە (٤)، بەڵگە (٣)، سنووری گشتاندن (٣).\n"
+            "**تێبینیی مامۆستا:** ئەم ئەرکە فێرکارییە و نمرەی فەرمی نییە.\n"
+            "گردەکۆ و کۆکردنەوە: سابیر ژاکاو\n"
+        )
+        cleaned = sanitize(source)
+        self.assertNotIn("A1. وەڵامی نهێنی", cleaned)
+        self.assertIn("**پێوەری هەڵسەنگاندن (١٠ خاڵ):**", cleaned)
+        self.assertIn("سنووری گشتاندن (٣)", cleaned)
+        self.assertIn("**تێبینیی مامۆستا:**", cleaned)
+        self.assertIn("گردەکۆ و کۆکردنەوە: سابیر ژاکاو", cleaned)
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
+
     def test_keeps_ordinary_discussion_of_the_word_answer(self):
         source = "## وانە\nوشەی وەڵام لە گفتوگۆدا بەکاردێت.\n"
         cleaned = sanitize(source)
