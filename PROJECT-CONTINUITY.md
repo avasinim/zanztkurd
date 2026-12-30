@@ -827,3 +827,11 @@
 - Latest docs head `a4b4018187a6622463eb338edf658a669214a2ce`: Stage run 52704680341 (#250), Laki runtime preview 52704680415 (#680), lesson navigation 52704680323 (#9220), Laki pathway 52704680411 (#4712) all completed/success.
 - Stage #250 reconfirmed 15 tests, 66 source/sanitized drafts, 1,171 classified removals, 0 remaining key markers, 65 linked learner Markdown, candidate assessment JSON=0, source assessment JSON=49, gate=blocked, status=staged_not_deployed.
 - PR #705 remains open/Draft/unmerged. No deployment, source cleanup, Git-history rewrite, force-push, merge, Pages setting, Supabase, production DB, or student data changes.
+
+
+### 2026-12-30 — Archived Laki draft correctly classified (Appendix §81)
+- Found the one source draft not in the 65 learner links: `Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md`. It is explicitly `[ئەرشیڤ]` and states it was consolidated into Course 1 Lesson 01; not a missing active lesson.
+- Stage workflow now validates the archive marker and replacement lesson reference before exclusion. Audit fields: `archived_source_draft_excluded_count=1`, `unlinked_active_source_draft_count=0`.
+- Head `09099d11eed804f24243844cad1b35c475bda365`: Stage #252, runtime #682, navigation #9222, pathway #4714 all successful; 15 tests; 66 source drafts, 65 linked sanitized drafts, 0 candidate assessment JSON, 0 remaining key markers.
+- Artifact 18221033753 independently inspected: 295 entries, 65 learner Markdown, archive absent by design; SHA-256 `709f3ba4116f1495a6b28fd97af3a3433f83ad99035341c0af8ab0b5fcd21b2f`.
+- Source assessment JSON 49 and source answer-key exposure 66 remain, gate blocked; staged_not_deployed. PR #705 open/Draft/unmerged. No source cleanup, Git-history rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student data changes.
