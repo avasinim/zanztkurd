@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "lessonFile": "Course2_Lesson39_Harsini_Definite_Suffix_vs_Clitic_A_Learner_Draft_2026-12-22.md",
   "title": "تاقیکردنەوەی نیشانەی ناسراویی -a/-ka و کلیتیکی =a",
-  "instructions": "بۆ هەر پرسیارێک یەک وەڵامی دروست هەڵبژێرە.",
+  "instructions": "بۆ هەر پرسیارێک یەک هەڵبژاردە هەڵبژێرە؛ ئەم بانکە تەنیا بۆ ڕاهێنانی بێ‌نمرەیە.",
   "questions": [
     {
       "id": "q1",
@@ -20,9 +20,7 @@
           "id": "c",
           "text": "ستڕێس وەرناگرێت و کلیتیکە"
         }
-      ],
-      "correctOption": "a",
-      "explanation": "نیشانەی ناسراویی -a/-ka مۆرفیمی ناوە؛ دەتوانێت ستڕێس وەربگرێت، بە جیاوازیی کلیتیکی =a."
+      ]
     },
     {
       "id": "q2",
@@ -40,9 +38,7 @@
           "id": "c",
           "text": "-e"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "سەرچاوە شێوەی -ka بۆ نیشانەی ناسراویی دوای ناوی کۆتایی‌هاتوو بە /ā/ تۆمار دەکات؛ ئەمە لە کلیتیکی =a جیاوازە."
+      ]
     },
     {
       "id": "q3",
@@ -60,9 +56,7 @@
           "id": "c",
           "text": "یەکەمیان VOC و دووەمیان COP.PRS.3SG"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "šǘ=a بە IND گڵۆس کراوە و ma-ka-m=a بە DRCT؛ هەمان نووسین بەڵگەی هەمان ئەرک نییە."
+      ]
     },
     {
       "id": "q4",
@@ -80,9 +74,7 @@
           "id": "c",
           "text": "IND"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "kwiř-a و birā-ka=m بە VOC گڵۆس کراون؛ نیشانەی بانگکردنن، نەک نیشانەی ناسراویی."
+      ]
     },
     {
       "id": "q5",
@@ -100,9 +92,9 @@
           "id": "c",
           "text": "چونکە نیشانەی کۆن"
         }
-      ],
-      "correctOption": "a",
-      "explanation": "Belelli بۆ =ya گڵۆسی ? دادەنێت و چەند ئەگەری شیکردنەوە دەهێڵێتەوە؛ نادڵنیاییەکە دەبێت وەک خۆی بپارێزرێت."
+      ]
     }
-  ]
+  ],
+  "status": "unscored_practice_only",
+  "scoringEnabled": false
 }
