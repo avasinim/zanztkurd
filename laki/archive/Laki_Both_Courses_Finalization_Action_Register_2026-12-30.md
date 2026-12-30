@@ -763,3 +763,13 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - ئەم چاککردنەوەیە تەنیا لە برانچی archive ـە؛ main، Pages، Supabase، runtime و داتای فێرخوازان نەگۆڕدراون. چالاکسازی نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+## ٥١. پشکنینی سەرچاوەیی وانەی ٢٣ — ئێستای ئاماژەیی، لەنگەری و فەرمان — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- ڕەشنووسی main: `laki/learner-drafts/Course2_Lesson23_Harsini_Present_Indicative_Subjunctive_Imperative_Learner_Draft_2026-12-21.md`؛ SHA: `b066b46d7e9548cb7c168f5919b11ca95432d738`.
+- پاشکۆی بەراوردی سەرچاوە: `laki/archive/Course2_Lesson23_Present_Indicative_Subjunctive_Imperative_Source_Crosscheck_2026-12-30.md`؛ کۆمیت: `b92a62b00a636c3215af039b40481b43d10ab8ab`.
+- بنەمای `ma-` بۆ Present Indicative، `bi-` بۆ Present Subjunctive و Imperative، و `na-` بۆ نەفیی Subjunctive/Prohibitive لە Belelli (2021), §§3.13.3–3.13.6.3 پشتڕاست کرانەوە. خشتەکانی 12–13 و فۆرمە تایبەتەکانی `dāštin` هاوتای سەرچاوەن.
+- نموونەی (341) `na-kwiš-a=m!` بەڵگەی کۆرپەسی هارسینە؛ نموونەی (340) `bi-ka-t=e!` لە Fattah (2000:286) ـە. `EU?` بە نادڵنیاری پارێزراوە.
+- کێشەی دەقی دیار: ژمارەدانی بەشەکان ٧→٩ دەچێت و بەشی ٨ لە دەقی ئێستا نییە؛ پێش گۆڕینی ژمارەکان مێژووی Git بپشکنرێت. خشتەی سەرەتایی ma- باشترە بە «ma- + PRS stem» سنووردار بکرێت.
+- هیچ HOLDی بنەڕەتی بۆ سێ پێکهاتەکە نییە؛ audit پشکنینی دەقی سەرچاوەیە، نە WAV/وێنەی چاپ. تەنیا archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
