@@ -13,6 +13,11 @@ on:
       - "courses/kelhuri-grammar/**"
       - "kelhuri-orthography.html"
       - "kelhuri-orthography-lesson-*.html"
+      - "kurmanji-course-1-lesson-*.html"
+      - "kurmanji-course-2-lesson-*.html"
+      - "lessons/kurmanji-dengnasi-lesson-*.html"
+      - "style.css"
+      - "courses/kelhuri-grammar/kelhuri-lesson.css"
       - ".github/workflows/live-dashboard-smoke.yml"
 permissions:
   contents: read
