@@ -362,3 +362,15 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ١٨. ڕوونکردنەوەی سنووری شێوەزار و locatorی دەنگ لە مۆدیولی ڕستە لکێنراوەکان — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+فایل: `Course2_Supplementary_Candidate_Harsini_Clause_Types_and_Subordination_Learner_Draft_2026-12-22.md`
+- لە سنووری زمان/زاراوەدا دەربڕینی ناڕوونی «هەرسینیی هەرسین» بە «لەکیی هەرسین» چاک کرایەوە؛ ناوچە و پشتبەستن بە Belelli (2021) هەروا پارێزراون.
+- locatorی نموونەی (420) بە «audio timestamp 08:38–08:43» ڕوون کرایەوە تا لە locatorی لاپەڕە/نموونەی چاپکراو جیا بێتەوە.
+- هیچ فۆرمی سەرچاوە، segmentation، gloss، وەرگێڕان یان بانگەشەی ڕێزمانی نەگۆڕدرا.
+- کۆمیتی چاکسازی: `03c629743e119111cd366b74fd8689795b9827b0`.
+- ئەم چاکسازییە تەنیا ڕوونیی دەربڕین و locatorە؛ پشکنینی دەنگ و وێنەی لاپەڕەکان هێشتا جیاوازە و ئەنجام نەدراوە.
+- هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
