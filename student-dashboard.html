@@ -186,7 +186,7 @@ else{
     if(!enrollment&&!owner){
       const {data,error}=await sb.from('enrollments').select('status,enrolled_at').eq('user_id',user.id).eq('course_id',cfg.id).maybeSingle();
       if(error){
-        enrollmentReadFailed=cfg.id==='kelhuri-grammar-20';
+        enrollmentReadFailed=cfg.id==='kelhuri-grammar-20'||cfg.id==='kelhuri-orthography-12';
         $(cfg.status).textContent='دۆخی تۆماربون نەخوێندرایەوە؛ دەتوانیت لێرە خۆتۆمار بکەیت.';
         console.error('enrollment read failed',{course:cfg.id,code:error.code,message:error.message});
       }else{
