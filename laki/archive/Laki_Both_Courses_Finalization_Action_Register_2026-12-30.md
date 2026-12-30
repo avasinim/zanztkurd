@@ -559,3 +559,15 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ learner draft لە `main` نەگۆڕدرا؛ هیچ گۆڕانکارییەک لە Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٣٤. بەراوردی نموونەکانی جووتە کەمینەکان و خشتەی وانەی ٣ — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- پاشکۆ: `Course1_Lesson03_Minimal_Pairs_and_Table_Structure_Source_Crosscheck_2026-12-30.md`.
+- چوار جووتەی وانەی ٣ بە §2.1.2ی Belelli (2021:48–49) بەراورد کران: `mān/māŋ`، `bār/bāɫ`، `pař/pal`، `parī/pařī`. فۆرم و glossەکانیان بە گشتی دروستن؛ تێبینیی `pal` ‘leaf’ (also ‘feather’) و glossی `pařī` ‘he/she/it jumped’ دەبێت بپارێزرێن.
+- پێداچوونەوەی Table 4 و لیستی خشتەکانی کتێب نیشانیدا کە «خشتەی ١٢»ی وانە نابێت بە Table 12ی کتێب تێکەڵ بکرێت؛ Table 12ی کتێب بۆ personal endings ـە.
+- پێشنیاری ڕوونکردنەوە: `/ġ/` و `/ʕ/` لە پۆلی voiced fricatives ـی marginal بە تێبینیی جیا نیشان بدرێن؛ نیشانەی نووسین و دەرکردنی دەنگی [ʕ] نابێت یەک بگیرێن.
+- پاشکۆ لە برانچی archive زیاد و دووبارە خوێندرایەوە؛ کۆمیت: `8afa9b692969eec48e05b61b5319b29e10a7d2dd`; SHAی فایل: `dfa8f41a736e536f6487a4cf2349ea04c46021ca`.
+- هیچ learner draft لە `main` نەگۆڕدرا؛ هیچ گۆڕانکارییەک لە Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
