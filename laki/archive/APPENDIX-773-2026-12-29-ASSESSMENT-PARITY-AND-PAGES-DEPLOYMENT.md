@@ -355,3 +355,18 @@
 - PR #596 (نە-Draft، open) learner-draft Markdown و source crosscheck دەگۆڕێت؛ PR #151 (Draft، open) 98 فایلە research-drafts دەگۆڕێت بەبێ فایلێکی بە ناوی teacher-key/answer-key لە filename inventory. ناوەڕۆکی تەواوی ئەم 98 فایلە لەو پشکنینەدا نەخوێندرایەوە، بۆیە بڕیار لەسەر ئەوە نادرێت کە هیچ scoring/key contentیان نییە.
 - ئەم پشکنینە scopeی cleanup فراوانتر دەکات: لە پاککردنەوەی main و assessment JSONی 49 دانە تەنها قسە ناکەین؛ PR refs/diffsی کراوە و فایلە TeacherKey ـەکانیش دەبێت لە پلانی ref/PR inventoryدا هەژمار بکرێن. لەبەر ئەوەی PRەکان کاری لەسەر یەک فایل دووبارە دەکەن، ژمارەی 21 نابێت بە 21 assessmentی جیاواز لێک بدرێتەوە.
 - هیچ PRێک نەداخرا، نەmerge کرا، هیچ branch/PR/history/فایلێک نەسڕایەوە، هیچ force-push یان deployment نەکرا. ئەم بەشە تەنها پشکنینی metadataی PR، filename و نموونەی دوو فایل تۆمار دەکات.
+
+
+## ٥٠. پشکنینی ناوەڕۆکی PR #144/#151 و artifactی نوێی Stage run 170 — 2026-12-30
+### PR diff ـەکان
+- PR #151: 98 فایل و 98 patch بە تەواوی وەک diff پشکنران. لەو فایلانەدا هەندێک تەنها پلانی داهاتووی دروستکردنی answer keyیان هەیە؛ بەڵام فایلەکانی `Course1_Lesson03`, `Lesson05`, `Lesson06`, `Lesson07`, `Lesson08`, `Lesson09` لە PR #144ی پێشوو answer keyی مامۆستایان تێدایە. لە PR #151دا پێداچوونەوەی ئەم ناوەڕۆکانە لە diffی ئەم PRەدا نیشان نادات کە کلیلی نوێ زیاد کراوە؛ پێویستە بەڵام لە repository history/ref inventoryدا هەژمار بکرێن.
+- PR #144: 297 فایل/patch پشکنران. پشکنینی وشەیی 75 فایل لە وشەکانی teacher key/answer key/rubric هێنایەوە، بەڵام ئەم ژمارەیە ژمارەی فایلەکانی keyی ڕاستەوخۆ نییە؛ چونکە فایلەکانی پلاندانان و QAیش لەخۆدەگرێت. لە ناوەڕۆکی ڕاستەوخۆدا فایلی TeacherKeyی 16 نمرەیی و فایلی TeacherKeyی source-interpretation هەردووکیان بە confidential/internal draft ناسێنراون. هەروەها pilotەکانی وانەکانی 1، 3، 5، 6، 7، 8 و 9 کلیلی وەڵامی مامۆستایان لەخۆدەگرن.
+- لەبەر ئەوەی ئەم فایلانە لە research-drafts/branch/PR diff ـدان، ئەمە بەڵگەی بڵاوکردنەوەیان لە Pagesی live نییە؛ بەڵام هەڵگری answer-key contentن و نابێت بە artifactی گشتی/learner payload تێکەڵ بکرێن.
+### Stage run 170 — پشکنینی artifactی سەربەخۆ
+- PR #705 لە کۆمیتی `8149f8231a9fd96ec79fbca8ed33e0ade682d14c` چوار CI checkی سەرکەوتوو هەیە؛ Stage run #170، run ID `52694696520`، artifact ID `18216822772`.
+- Artifact بە سەربەخۆیی داگیرا و پشکنرا: 230 entry، 707,663 bytes، SHA-256 `94c6045e750f896a37add20c65e181aee641c56bd758303e8cc44b82bf408b16`.
+- `PAGES-CANDIDATE-SECURITY-AUDIT.txt` تۆمار دەکات: source assessment JSON=49، candidate assessment JSON=0، public Laki files تەنها `reader.html`، deployment=not_performed، Pages settings=unchanged.
+- پشکنینی ناوەڕۆکی `laki/reader.html` دەرخستی: reader وانەی Markdown لە `raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/` دەخوێنێتەوە و هەمان لینکی GitHub بۆ source file پیشان دەدات. هیچ فایلێکی learner-drafts لە artifactی 230-entryدا نییە. `DOMPurify` لە readerدا HTML/XSS پاک دەکات؛ ئەمە answer-key secrecy یان sanitizationی دەقی source پشتڕاست ناکاتەوە.
+- بۆیە artifactی run170 لە ڕووی assessment JSONی بڵاوکراوەدا پاکە، بەڵام هێشتا کاندیدی تەواوی Laki نییە: payloadی learnerی پاککراو لە artifactدا نییە و reader بە raw public Markdownی سەرچاوە دەبەسترێتەوە. تا ئەم gapە چارەسەر نەکرێت deployment HOLD دەمێنێتەوە.
+### سنووری گۆڕانکاری
+- هیچ PR داخراو/merge نەکرا، هیچ branch/history rewrite، force-push، Pages setting، deployment، Supabase، migration یان production DB نەگۆڕدرا.
