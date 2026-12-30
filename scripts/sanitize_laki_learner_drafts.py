@@ -36,28 +36,28 @@ SOURCE_KEY_MARKERS = re.compile(
 
 def _table_cells(line: str) -> list[str]:
     value = line.strip()
-    if value.startswith('|'):
+    if value.startswith("|"):
         value = value[1:]
-    if value.endswith('|'):
+    if value.endswith("|"):
         value = value[:-1]
-    return [cell.strip() for cell in re.split(r'(?<!\\)\\|', value)]
+    return [cell.strip() for cell in re.split(r"(?<!\\)\|", value)]
 
 
 def _answer_table_span(lines: list[str], start: int) -> tuple[int, bool] | None:
     """Return the end and whether an answer-column table contains filled answers."""
-    if start + 1 >= len(lines) or not lines[start].lstrip().startswith('|'):
+    if start + 1 >= len(lines) or not lines[start].lstrip().startswith("|"):
         return None
     headers = _table_cells(lines[start])
-    answer_columns = [i for i, cell in enumerate(headers) if re.search(r'وەڵام|answer', cell, re.I)]
+    answer_columns = [i for i, cell in enumerate(headers) if re.search(r"وەڵام|answer", cell, re.I)]
     if not answer_columns:
         return None
     separators = _table_cells(lines[start + 1])
-    if len(separators) != len(headers) or not all(re.fullmatch(r':?-{3,}:?', cell) for cell in separators):
+    if len(separators) != len(headers) or not all(re.fullmatch(r":?-{3,}:?", cell) for cell in separators):
         return None
     answer_column = answer_columns[0]
     end = start + 2
     has_filled_answer = False
-    while end < len(lines) and lines[end].lstrip().startswith('|'):
+    while end < len(lines) and lines[end].lstrip().startswith("|"):
         cells = _table_cells(lines[end])
         if answer_column < len(cells) and cells[answer_column].strip():
             has_filled_answer = True
@@ -66,7 +66,7 @@ def _answer_table_span(lines: list[str], start: int) -> tuple[int, bool] | None:
 
 
 def sanitize(text: str) -> str:
-    lines = text.replace("\\r\\n", "\\n").replace("\\r", "\\n").split("\\n")
+    lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
     output: list[str] = []
     dropping_level: int | None = None
     bold_drop = False
@@ -79,7 +79,7 @@ def sanitize(text: str) -> str:
             index = table_span[0]
             continue
 
-        heading = re.match(r"^(#{1,6})\\s+(.+?)\\s*#*\\s*$", line)
+        heading = re.match(r"^(#{1,6})\s+(.+?)\s*#*\s*$", line)
         if dropping_level is not None:
             if heading and len(heading.group(1)) <= dropping_level:
                 dropping_level = None
@@ -112,8 +112,9 @@ def sanitize(text: str) -> str:
         output.append(line)
         index += 1
 
-    cleaned = "\\n".join(output).strip() + "\\n"
+    cleaned = "\n".join(output).strip() + "\n"
     return cleaned
+
 
 def build(source: Path, destination: Path, expected_count: int) -> dict:
     files = sorted(source.glob("*.md"))
