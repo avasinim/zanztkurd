@@ -13,7 +13,7 @@ Status: current-tree remediation merged and live-smoke-verified; historical Git 
 - PR #717 added the visible-text leak count to the concise CI audit output. The full audit already fails closed if text markers are detected.
 - The old 49 assessment versions are retired for scored use. PR #712 proposed 49 public JSON files with 244 unscored prompts/options and no answer-key fields, but it was not merged because publishing them would reintroduce public assessment JSON endpoints.
 - Nine teacher/research answer-key or assessment-bank files were found in the diff of PR #144. None of those nine files are present in current `main`; PR #144 was closed with a security warning. Its public PR diff and branch/history were not erased.
-- PR #151 remains Draft with a review hold: it contains 98 `laki/research-drafts/` files. Full classification of teacher-preparation material, answer-bearing content, and source rights is not complete. Do not merge it until that review is completed.
+- PR #151 was closed after a full review of all 98 changed files. Two word-formation lesson drafts contain explicit five-item quiz answer keys (four A/B keys plus a guidance answer), and the associated QA file confirms the key. Several other teacher-preparation files mention future answer-key preparation only; those planning notes are not actual answer keys. The PR's public diff/branch/history remain accessible unless separately remediated.
 
 ## 2. Immediate publication controls
 
@@ -22,7 +22,7 @@ Status: current-tree remediation merged and live-smoke-verified; historical Git 
 3. Keep test-only preview artifacts separate from deployment and database import. A successful CI artifact is not evidence that a runtime or scored assessment was activated.
 4. Do not treat zero markers in the current tree or a preview artifact as proof that Git history, pull-request diffs, forks, caches, or clones are clean.
 5. Keep new answer keys, grading explanations, and scoring logic out of public Git, static assets, downloadable artifacts, and client-readable database rows.
-6. Keep PR #151 in Draft until its 98 research-draft files are fully classified and approved for public release.
+6. PR #151 is closed. Do not reopen or merge its 98-file branch as-is: it contains two answer-key-bearing word-formation drafts and needs a fresh, sanitized, rights-reviewed replacement if any material is later selected for publication.
 
 ## 3. Current-tree remediation completed
 
@@ -75,5 +75,5 @@ This runbook records the state after the PR closures and merges above. It does n
 Current residual limitations:
 - Git history and public PR diffs may still contain previously exposed answer keys or teacher material.
 - Forks, caches, and clones have not been inventoried or purged.
-- PR #151's 98 research-draft files remain unclassified and unmerged.
+- PR #151 is closed and unmerged; its 98-file public diff contains two confirmed word-formation answer-key drafts. The branch and historical commits remain public; closure is not erasure.
 - No scored assessment is active; server-side scoring has not been implemented.
