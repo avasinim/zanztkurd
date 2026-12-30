@@ -614,3 +614,8 @@
 - PR #705 لە head `10d35ea3d81737c75c17a7b8b9db96eebd9181d6` چوار CI checkی سەرکەوتووی هەبوو. Artifactی Stage run 167 پشکنرا: 230 entries، 0 assessment JSON، 20 Kelhuri lessons، 707,663 bytes؛ SHA-256 `4753d44de209e3ac51a4f91aa0210f1d50d2c278bab8de02114755b60061c60c`.
 - Audit دەڵێت `staged_not_deployed`. تەنها `laki/reader.html` لە artifactە؛ reader هێشتا raw.githubusercontent.comی learner-drafts دەخوێنێتەوە، بەڵام هیچ learner-drafts لە ZIPدا نییە. بۆیە artifact بۆ Laki live publication ئامادە نییە.
 - وردەکاری و چارەسەری پێشنیارکراو لە بەشی ٤٧ی پاشکۆی #773. هیچ deployment، Pages setting، source، branch، history یان DB نەگۆڕدرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (بەراوردی candidate)
+- بەراوردی Stage artifacts: PR #704 run163، 294 entries و 66 learner Markdownی پاککراوەی ناوخۆی artifact، 0 assessment JSON؛ بەڵام source/history exposure count=66 و publication gate blocked. PR #705 run167، 230 entries، 0 assessment JSON، بەڵام reader تەنها raw GitHub learner-drafts دەخوێنێتەوە و local learner payload نییە.
+- هیچ کام بۆ Laki deploymentی پارێزراو ئامادە نییە. PR #704 packagingی reader باشترە؛ بەڵام source/history gate پێویستە چارەسەر بکرێت. وردەکاری لە بەشی ٤٨ی پاشکۆی #773.
