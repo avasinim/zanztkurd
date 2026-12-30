@@ -851,3 +851,10 @@
 - Stage #270 generated 66 sanitized learner copies with zero configured key markers; 16 tests passed. Its artifact contains zero assessment JSON while 49 remain in the source tree. No deployment or Pages setting change occurred.
 - Before merge, audit all 66 diffs for preservation of learner questions, options, rubrics, teacher notes and references; classify the one source file still matching a configured marker. Public assessment JSON retirement remains a separate required step.
 - PR #708 remains open/Draft/unmerged; no production data, deployment, history rewrite, or force-push occurred.
+
+
+## Laki sanitizer rubric boundary CI — 2026-12-30
+
+- Fixed bullet-prefixed bold boundary handling in PR #708 so `-**Rubric...**` and `-**Teacher note...**` survive answer-key block filtering; added a regression test.
+- Head `939892648299d80135ad26eb23cc89013e0e0da4`: all five workflows passed. Stage #277 ran 17 tests, source marker pre-filter count 0, and all 66 sanitized copies had zero configured answer-key markers.
+- Candidate contains zero assessment JSON; source tree still contains 49 public assessment JSON files. Staging only; no deployment. PR #708 remains Draft/unmerged.
