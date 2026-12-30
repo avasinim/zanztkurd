@@ -1368,3 +1368,25 @@ Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching bran
 **Cumulative positions 121–550:** prior totals through position 540 were 99 neither, 209 full-both, 53 learner-only, and 59 learner-plus-partial-assessment. This batch adds 2 neither, 6 full-both, and 2 learner-only trees. Corrected totals: **101 neither, 215 full-both, 55 learner-only, 59 learner-plus-partial-assessment** = 430 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 551–560 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching branch names; 565 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 551 | `release/laki-sorani-content-2026-12-26` | 66 | 0 | neither |
+| 552 | `review/c2-course12-consolidated-matrix-2026-11-23` | 0 | 0 | neither |
+| 553 | `review/c2-course12-matrix-source-status-refresh-2026-11-23` | 0 | 0 | neither |
+| 554 | `review/laki-course1-supplement-classification-2026-12-28` | 66 | 49 | both full target directories |
+| 555 | `security/disable-client-side-laki-scoring-2026-12-28` | 66 | 49 | both full target directories |
+| 556 | `security/laki-assessment-answer-key-exposure-audit-2026-12-28` | 66 | 49 | both full target directories |
+| 557 | `security/laki-assessment-grading-material-audit-2026-12-28` | 66 | 49 | both full target directories |
+| 558 | `security/laki-sanitize-public-learner-drafts-2026-12-30` | 66 | 49 | both full target directories |
+| 559 | `security/stage-pages-without-laki-assessments-2026-12-29` | 66 | 49 | both full target directories |
+| 560 | `test/laki-assessment-schema-integrity-2026-12-29` | 66 | 49 | both full target directories |
+
+**Cumulative positions 121–560:** prior totals through position 550 were 101 neither, 215 full-both, 55 learner-only, and 59 learner-plus-partial-assessment. This batch adds 2 neither, 7 full-both, and 1 learner-only tree. Corrected totals: **103 neither, 222 full-both, 56 learner-only, 59 learner-plus-partial-assessment** = 440 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
