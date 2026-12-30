@@ -702,3 +702,12 @@
 - سنووری گرنگ: ئەم PRە دەقی learner draftەکان لە sourceی branchی خۆیدا پاک دەکاتەوە، بەڵام ٤٩ assessment JSONی گشتی لە کۆگادا هێشتا هەن. بۆیە PR #708 بە تەنیا مەترسیی answer key لە assessment JSONەکان چارەسەر ناکات و scored assessment نابێت چالاک بکرێت.
 - پێش merge، پێویستە diffی ٦٦ دەق لە ڕووی پاراستنی پرسیار، هەڵبژاردە، rubric، تێبینیی مامۆستا و سەرچاوەکان بە شێوەی نموونەیی و بە auditی هەموو فایلەکان پشکنرێت؛ هەروەها markerی تاکە فایلەکە لە سەرچاوەدا دەبێت بە پێی هۆکارەکەی class بندی بکرێت. PR #708 هێشتا open/Draft/unmerged ـە.
 - هیچ merge، deployment، Pages setting، Supabase، production DB، student data، Git history rewrite یان force-push نەکرا.
+
+
+## ٨٥. چاککردنی boundaryی rubricی bullet-prefixed لە PR #708 (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- پشکنینی patchی هەموو ٦٦ learner draft دەرخستی کە سەردێڕی boldی دەستپێکراو بە bulletی `-**...` لە یاسای boundaryی sanitizerدا نەناسراوە؛ بۆیە هەندێک rubric و تێبینیی مامۆستا لە ناو بلوکی کلیلی وەڵامدا بە هەڵە لادەچوون. ئەمە regressionێکی ڕاستەقینە بوو و لە تاقیکردنەوەی پێشوودا نەگیرابوو.
+- لە PR #708دا `BOLD_SECTION_BOUNDARY` و `BOLD_KEY_HEADING` نوێ کرانەوە بۆ ناسینەوەی سەردێڕی bold کە بە bulletی Markdown دەست پێ دەکات؛ تاقیکردنەوەی نوێش زیاد کرا بۆ پاراستنی rubric و تێبینیی مامۆستا بە شێوازی `-**...` لەگەڵ لابردنی هێڵی وەڵامی نهێنی.
+- کۆمیتەکان: sanitizer `7e68011bebe01a6ce79d1740a0184dced3187139`؛ regression test `939892648299d80135ad26eb23cc89013e0e0da4`. Headی PR #708: `939892648299d80135ad26eb23cc89013e0e0da4`.
+- لە کاتی تۆمارکردنی ئەم بەشەدا پێنج workflowی نوێ trigger کراون و هێشتا هەموویان کۆتاییان نەهاتووە؛ بۆیە هیچ بانگەشەیەک لەسەر سەرکەوتنیان ناکرێت تا logی کۆتایی بپشکنرێت.
+- PR #708 هێشتا open/Draft/unmerged ـە. ٤٩ assessment JSONی گشتی هێشتا لە sourceدا ماونەتەوە؛ gate بەردەوام blocked ـە. هیچ deployment، Pages setting، Supabase، production DB، student data، Git history rewrite یان force-push نەکرا.
