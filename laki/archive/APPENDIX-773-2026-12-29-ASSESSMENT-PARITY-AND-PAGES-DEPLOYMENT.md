@@ -384,3 +384,23 @@
 - پشکنینی دووبارەی workflow runs بۆ کۆمیتی `185b446aebcc5b4f65b12c2aa5d19228fc458276` پشتڕاستی کردەوە کە هەموو چوار check تەواو بوون و successیان هەیە: Stage run171، Laki preview run601، pathway integration run4633 و lesson navigation run9141.
 - ئەم چوار success ـە تەنها CI evidence ـن. Artifactی run171 بەشی 51 هێشتا تەنها reader.html و raw source fetchی تێدایە؛ deployment readiness و live Pages verification لێیەوە دەرناچێت.
 - لە کۆمیتی نوێتری docs `ff5795600b249129d2b4d80c63f48e93e6b4e928`دا هیچ workflow runێک لە کاتی پشکنین نەگەڕایەوە؛ ئەمە نە success ـە و نە failure، تەنها no run returned بۆ ئەو کۆمیتە.
+
+
+## ٥٣. پشکنینی تەواوی ناوەڕۆکی فایلە هەڵگری کلیلی مامۆستا لە PR #144 — 2026-12-30
+### فایلە پشتڕاستکراوەکان
+پشکنینی فایلە تەواوەکان لە branchی PR #144 `feat/avasin-laki-pathway-activation-2026-12-12` ئەم فایلانەی دیاریکرد:
+1. `laki/research-drafts/Course1_Lesson03_Harsini_ConsonantSystem_Pilot_2026-12-13.md` — teacher keyی پرسیارەکانی pilot لە ناو دەقەکەدا.
+2. `laki/research-drafts/Course1_Lesson05_Harsini_Short_i_Deletion_Pilot_2026-12-13.md` — بەشی formative tasks و teacher key.
+3. `laki/research-drafts/Course1_Lesson06_Harsini_Vowel_Coalescence_Pilot_2026-12-13.md` — بەشی formative tasks و teacher key.
+4. `laki/research-drafts/Course1_Lesson07_Harsini_N_Epenthesis_Retention_Pilot_2026-12-13.md` — بەشی formative tasks و teacher key.
+5. `laki/research-drafts/Course1_Lesson08_Harsini_Lexical_and_Morphological_Stress_Pilot_2026-12-13.md` — بەشی formative tasks و teacher key.
+6. `laki/research-drafts/Course1_Lesson09_Harsini_T_Epenthesis_Pilot_2026-12-13.md` — بەشی formative task و teacher key.
+7. `laki/research-drafts/Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md` — bankی هەڵسەنگاندن، بەشی وەڵامی مامۆستا و rubric.
+8. `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_TeacherKey_Full16Marks_v1_0_2026-12-16.md` — کلیلی مامۆستای 16 نمرەیی؛ بە confidential/internal draft ناسێنراوە و بۆ دابەشکردن پەسەند نەکراوە.
+9. `laki/research-drafts/Course2_Laki_PronominalClitics_Assessment_TeacherKey_SourceInterpretation_v1_0_2026-12-16.md` — بەشی teacher keyی source interpretation؛ بە confidential teacher/research draft ناسێنراوە و بۆ بڵاوکردنەوە پەسەند نەکراوە.
+### جیاکردنەوەی ئەنجامەکان
+- ئەم 9 فایلە ناوەڕۆکی teacher-key/answer-keyی ڕاستەوخۆیان هەیە؛ ژمارەی 75 فایل لە پشکنینی وشەیی پێشوو ژمارەی هەموو فایلە keyدارەکان نییە، چونکە blueprint، QA و پلانیش لەخۆدەگرێت.
+- PR #144 لە patchی پشکنراودا هیچ `laki/assessments/*.json`ێکی نەگۆڕیوە. ئەمە جیاوازە لە 21 PRی Draftی تر کە لە inventoryی بەشی 49دا گۆڕینی assessment JSONیان هەبوو.
+- PR #151 لە 98 patchی پشکنراودا هیچ lineی زیادکراوی ڕاستەوخۆی `Teacher key:`، `correctOption` یان `correct answer:` نەبوو؛ هەندێک فایل تەنها پلانی داهاتووی دروستکردنی keyیان باس کردووە. ئەمە تەنها دەربارەی diffی PR #151 ـە، نەک هەموو مێژوو و ref ـەکانی repository.
+- ئەم فایلە research-draft ـانە بەڵگەی بوونی key لە branch/PR ـدان، نە بەڵگەی ئەوەی لە Pagesی live بڵاوکراونەتەوە. بەڵام نابێت بە learner artifact یان static public payload بخرێن.
+- هیچ فایلێک لە branchی سەرچاوە نەسڕایەوە و هیچ PR، branch، tag، Git history، force-push، Pages setting، deployment، Supabase یان production DB نەگۆڕدرا.
