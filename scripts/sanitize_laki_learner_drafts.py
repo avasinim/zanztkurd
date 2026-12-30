@@ -48,7 +48,7 @@ PUBLIC_KEY_MARKERS = re.compile(
 )
 
 
-MIXED_KEY_HEADING_END = re.compile(r"(?:و\s*)?(?:کلیلەوەڵام|کلیلی\s+وەڵام)\s*$", re.I)
+MIXED_KEY_HEADING_END = re.compile(r"(?:و\s*)?کلیلەوەڵام\s*$", re.I)
 LEARNER_STATUS_LINE = re.compile(r"^\s*\*\*دۆخی دەقی فێرخواز:\*\*")
 
 
