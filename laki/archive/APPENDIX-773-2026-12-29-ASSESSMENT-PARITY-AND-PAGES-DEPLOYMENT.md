@@ -749,3 +749,14 @@
 - ١٩ PR تەنها فایل/فایلەکانی `laki/assessments/*.json` دەگۆڕن؛ دوو PR (#703 و #687) جگە لە assessment JSON، workflow و validator/test filesیش دەگۆڕن. هەموو ئەو path ـانە لە PR #711 ـی ئێستادا هەن و لە چارچێوەی source-only remediation ـەکەدا جێگرەوەیان هەیە.
 - داخستنی ئەم PR ـانە کلیلی وەڵام لە branch، commit history، fork یان clone ناسڕێتەوە. بۆیە هیچ PR ـێک لەم قۆناغەدا بە مەبەستی پاککردنەوەی داتا داخراو نییە؛ پاش mergeی PR #711 دەتوانرێت تەنها وەک PRی کۆن و superseded بە پێداچوونەوەی دۆخیان داخراو بکرێن، بەڵام ئەوەش پاککردنەوەی history نییە.
 - تا کاتی ئەم پشکنینە، PR #711 هێشتا Draft ـە و `main` هێشتا ٤٩ assessment JSONی هەیە. هیچ یەک لە ٢١ PR ـە کۆنەکە merge نەکراوە یان داخراوە.
+
+
+## ٩٠. یەکگرتن و پشتڕاستکردنەوەی live بۆ retirementی assessment ـەکان (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- PR #711 لە `main` یەکگرتەوە؛ merge commit: `333984f73cf9fad31883d1b699dedff2fbec5931`. هەموو ٤٩ فایلە public assessment JSON لە treeی ئێستای `main` لابراون و manifest ئیتر `assessmentFile` نادات.
+- دوای merge، `Live dashboard smoke check` #381 سەرکەوتوو بوو. لۆگەکە پشتڕاستی کردەوە کە ٤٩ URLی assessment هەریەکەیان HTTP 404 دەگەڕێننەوە؛ پەڕەی Laki reader و dashboard/catalog و ١٢ پەڕەی ڕێنووسی کەڵهوڕی و ٢٠ پەڕەی ڕێزمان HTTP 200 بوون. هەموو live probes passed.
+- `Laki reader live smoke` #76 سەرکەوتوو بوو: reader shell و sanitizer باربوون، پەڕەکانی کۆرس هەموو ٢٠ لینکەکانی کۆرسی یەکەم و ٤٥ لینکی کۆرسی دووەم پیشان دا، و چوار raw learner documentی تاقیکراو بە سەرکەوتوویی خوێندرایەوە.
+- هەموو هەفت workflowی push بۆ merge commit سەرکەوتوون: navigation #9275، reader smoke #76، manifest #181، runtime preview #737، pathway #4769، protected noindex #2678 و live dashboard smoke #381.
+- ٢١ PR ـی کۆنی assessment (#703، #702، #701، #700، #699، #698، #697، #696، #695، #694، #693، #687، #668، #667، #666، #665، #664، #663، #661، #660، #659) هەموویان بە commentی ئاگادارکردنەوە داخراون و بە PR #711 جێگرەوە کران. داخستنیان branch/history پاک ناکاتەوە؛ branch و Git objects هێشتا پێویستیان بە remediationی جیاواز هەیە.
+- گەیتی security auditی نوێکراوە هەموو ٦٦ فایلە Markdown ـی `laki/learner-drafts/` دەگرێتەوە و لە CI سەرکەوتوو بوو. هیچ assessmentی نمرەدار چالاک نەکرا؛ scoringی سێرڤەری هێشتا پیادە نەکراوە.
+- هیچ Supabase، production database، student data، Pages settings، history rewrite، force-push یان پاککردنەوەی branch نەگۆڕدرا. Live 404 پشتڕاست کراوەتەوە، بەڵام Git history، forks، caches و clones هێشتا پاک نەکراون و پشتڕاستی پاکبوونیان نییە.
