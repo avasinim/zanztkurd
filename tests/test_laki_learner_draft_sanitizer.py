@@ -148,7 +148,8 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
             "کتێب.\n"
         )
         cleaned = sanitize(source)
-        self.assertIn("## ١٠. پرسیارە شیکارییەکان و کلیلی وەڵام", cleaned)
+        self.assertIn("## ١٠. پرسیارە شیکارییەکان", cleaned)
+        self.assertNotIn("کلیلی وەڵام", cleaned)
         self.assertIn("١. بۆچی دەنگ و فۆنیم جیاوازن؟", cleaned)
         self.assertIn("- أ) چونکە یەکسانن", cleaned)
         self.assertIn("- ب) چونکە ئەرکی جیاوازیان هەیە", cleaned)
@@ -234,7 +235,7 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("گردەکۆ و کۆکردنەوە: سابیر ژاکاو", cleaned)
         self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
-    def test_removes_mixed_trailing_key_heading_and_redacts_status_reference(self):
+    def test_redacts_mixed_answer_key_heading_and_metadata_mentions(self):
         mixed = (
             "## ١٢. ڕاهێنانی شیکاری و کلیلەوەڵام\n"
             "**کلیلی وەڵام:** وەڵامی نهێنی.\n"
@@ -242,17 +243,24 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
             "کتێب.\n"
         )
         cleaned = sanitize(mixed)
-        self.assertNotIn("١٢. ڕاهێنانی شیکاری و کلیلەوەڵام", cleaned)
+        self.assertIn("## ١٢. ڕاهێنانی شیکاری", cleaned)
+        self.assertNotIn("کلیلەوەڵام", cleaned)
+        self.assertNotIn("کلیلی وەڵام", cleaned)
         self.assertNotIn("وەڵامی نهێنی", cleaned)
         self.assertIn("## سەرچاوەکان", cleaned)
 
         status = (
             "**دۆخی دەقی فێرخواز:** دەقی سۆرانی، ئامانجەکان و کلیلەوەڵام ئامادەن.\n"
+            "**دۆخی دەق:** ڕەشنووسی فێرکاری و کلیلی وەڵام هەیە.\n"
+            "ئەم مۆدیولە تاقیکردنەوە و کلیلی وەڵام لەخۆ دەگرێت.\n"
             "**سنووری شێوەزار:** تەنیا بەڵگەی هارسین.\n"
         )
         cleaned_status = sanitize(status)
         self.assertIn("**دۆخی دەقی فێرخواز:** دەقی سۆرانی، ئامانجەکان ئامادەن.", cleaned_status)
+        self.assertIn("**دۆخی دەق:** ڕەشنووسی فێرکاری هەیە.", cleaned_status)
+        self.assertIn("ئەم مۆدیولە تاقیکردنەوە لەخۆ دەگرێت.", cleaned_status)
         self.assertNotIn("کلیلەوەڵام", cleaned_status)
+        self.assertNotIn("کلیلی وەڵام", cleaned_status)
         self.assertIn("**سنووری شێوەزار:**", cleaned_status)
 
     def test_keeps_ordinary_discussion_of_the_word_answer(self):
