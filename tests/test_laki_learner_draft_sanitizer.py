@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from sanitize_laki_learner_drafts import PUBLIC_KEY_MARKERS, sanitize
+from sanitize_laki_learner_drafts import PUBLIC_KEY_MARKERS, sanitize, sanitize_with_audit
 
 
 class LakiLearnerDraftSanitizerTests(unittest.TestCase):
@@ -172,6 +172,23 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertNotIn("کلیلی سەرەوە", cleaned)
         self.assertIn("## 8. پوختە", cleaned)
         self.assertIn("ئەم بەشە فێرکارییە بمێنێتەوە.", cleaned)
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
+
+    def test_per_file_audit_classifies_removed_answers_and_preserves_prompts(self):
+        source = (
+            "## ڕاهێنان\n"
+            "١. فۆنیم چییە؟\n"
+            "**وەڵامی ڕاست: ب)**\n"
+            "٢. فۆنیم بە چی دیاری دەکرێت؟\n"
+            "- أ) تەنیا بە شێوەی نووسین\n"
+            "- ب) بە توانای جیاکردنەوەی واتا\n"
+        )
+        cleaned, removed = sanitize_with_audit(source)
+        self.assertEqual(removed, [{"line": 3, "reason": "answer_line"}])
+        self.assertIn("١. فۆنیم چییە؟", cleaned)
+        self.assertIn("٢. فۆنیم بە چی دیاری دەکرێت؟", cleaned)
+        self.assertIn("- أ) تەنیا بە شێوەی نووسین", cleaned)
+        self.assertIn("- ب) بە توانای جیاکردنەوەی واتا", cleaned)
         self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
     def test_keeps_ordinary_discussion_of_the_word_answer(self):
