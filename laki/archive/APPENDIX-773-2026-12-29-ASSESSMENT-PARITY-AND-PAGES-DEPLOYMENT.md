@@ -86,3 +86,8 @@
 - deploy=false بنەڕەتە. prepare/deploy تەنها بۆ workflow_dispatch + deploy=true + refs/heads/main ڕێگەپێدراون؛ deploy پێویستی بە pages:write و id-token:write هەیە.
 - configure-pages@v5 و deploy-pages@v5 پشکنینی سەرکەوتنی ڕاستەوخۆی Pages Source لەم patch ـەدا ناکەن؛ merge gate ـی خاوەن repository هەر پێویستە. workflow خۆی Settings ناگۆڕێت.
 - پاش گۆڕینی Source: پشتڕاستکردنەوەی Settings، پاشان merge و manual dispatch لە main، دواتر پشکنینی live URL و artifact. هیچ کام لەم هەنگاوانە لێرەدا ئەنجام نەدرا.
+
+## ١٥. CIی سەرکەوتوو و پشکنینی سنووری ژمارەی پرسیار (#703)
+- چوار workflowی headی `5ef5a52292bedf640ce98871d4fddb10deb91cfb` success بوون (4/4).
+- patchی #703 پشکنرا: workflowی preview ژمارەی گشتی لە 244 بۆ مەرجی زیاتر لە سفر گۆڕیوە، بەڵام unit test ژمارەی 241 بە وردی دەخوازێت. ئەمە ناهەماهنگی نییە ئەگەر 241 snapshotی ئێستا بێت، بەڵام سنووری دوو test جیاوازە: workflow بۆ inventoryی نەتەوە و unit test بۆ snapshotی دیاریکراو.
+- testی پرسیاری بەتاڵ و ژمارە جیاوازەکان (3،5،6،7) زیاد کراون. بۆ ڕێگرتن لە تێپەڕینی کەمبوونەوەی پرسیارەکان، پێویستە snapshot یان minimum count بە ئاشکرا بەڕێوە ببرێت؛ ئەمە تەنها تێبینی پشکنینە و گۆڕانکاریی کۆد نەکرا.
