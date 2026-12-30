@@ -551,3 +551,10 @@
 - `supabase/config.toml` لە repository نییە؛ deployment ـی `verify_jwt` لە source ناتوانرێت پشتڕاست بکرێتەوە. Laki candidate هێشتا proposal-only و reader-only ـە.
 - Supabase docs ـی 2026-12-30 دەڵێت `withSupabase({auth:'user'})` پێویستی بە asymmetric JWT ـە؛ لە legacy HS256 ـدا دەبێت ڕێگای گونجاوی `getUser(token)` بە وردی هەڵسەنگێندرێت. signing mode ـی test project هێشتا نەپشکنراوە.
 - دیزاینی server scoring و پاشکۆی #773 بە بەشی ٣٨ نوێ کرانەوە؛ هیچ function، config، migration، SQL، production Supabase یان داتای قوتابی نەگۆڕدرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (CI و deployment boundary)
+- PR #704 head `721c15eaf96262ab9b70afa67a49f922f0fdac88`: ٤ CI سەرکەوتوو؛ staging run 142 هێشتا 66 source draftی گشتیی هەڵگری answer-key marker دەستنیشان دەکات و deployment gate blocked ـە.
+- PR #705 head `799d73a89831ef9b0e4fdfef807030ec85e50419`: ٤ CI سەرکەوتوو؛ stage run 155 تەنها candidateی non-deployed ـە، 0 assessment JSON و 20 Kelhuri lesson لە candidateدا تۆمار کرد.
+- PR #707 head `cb0da77e083d788abb3b8a1374a64af1153a60af`: ٣ CI سەرکەوتوو؛ live smoke test هێشتا لە PR eventدا جێبەجێ نابێت، چونکە trigger ـەکەی push بۆ main ـە. بۆیە ئەمانە بەڵگەی live HTTP response نین.
+- هەموو ٣ PR هێشتا Draft/open/unmerged ـن. هیچ Pages setting، deployment، main، Supabase، migration یان production DB نەگۆڕدرا. هەنگاوی Pages Source پێویستی بە admin/maintainer هەیە؛ وردەکاری لە بەشی ٣٩ی پاشکۆی #773 زیاد کرا.
