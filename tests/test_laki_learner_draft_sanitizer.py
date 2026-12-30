@@ -326,5 +326,21 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
 
+    def test_removes_true_false_answer_key_lines_inside_multiline_text(self):
+        source = (
+            "## Assessment audit\\n"
+            "1. Claim — ڕاست.\\n"
+            "2. Claim — هەڵە.\\n"
+            "## سەرچاوەکان\\n"
+            "کتێب.\\n"
+        )
+        cleaned = sanitize(source)
+        self.assertIn("## Assessment audit", cleaned)
+        self.assertNotIn("1. Claim — ڕاست.", cleaned)
+        self.assertNotIn("2. Claim — هەڵە.", cleaned)
+        self.assertIn("## سەرچاوەکان", cleaned)
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
+
+
 if __name__ == "__main__":
     unittest.main()
