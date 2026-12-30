@@ -29,6 +29,7 @@ BOLD_KEY_HEADING = re.compile(
     r"^\s*\*\*(?:کلیلی[\s‌]*[^*]*|کلیلەوەڵام|وەڵامەکان|وەڵامی[\s‌]*ڕێنمایی[^*]*|answer[\s_-]*(?:key|section)[^*]*)\*\*(?:\s+.*)?\s*$", re.I
 )
 BOLD_SECTION_BOUNDARY = re.compile(r"^\s*\*\*[^*]{2,}\*\*(?:\s+.*)?\s*$")
+BOLD_OPTION_LINE = re.compile(r"^\s*\*\*(?:[A-Da-dأ-د]|[١-٤1-4])\s*[.)\-:]\s*.+\*\*\s*$")
 CLOSING_ATTRIBUTION = re.compile(r"^\s*گردەکۆ و کۆکردنەوە.*سابیر ژاکاو\s*$")
 KEY_REFERENCE = re.compile(
     r"کلیلی|کلیلەوەڵام|وەڵامی\s*(?:ڕاست|ڕێنمایی)|answer[\s_-]*(?:key|section)|correctOption|grading[\s_-]*explanation",
@@ -115,6 +116,7 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
             if heading and len(heading.group(1)) <= dropping_level:
                 dropping_level = None
             elif (BOLD_SECTION_BOUNDARY.match(line)
+                  and not BOLD_OPTION_LINE.match(line)
                   and not BOLD_KEY_HEADING.match(line)
                   and not LINE_KEY.search(line)
                   and not KEY_REFERENCE.search(line)):
@@ -127,7 +129,9 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
         if bold_drop:
             if heading:
                 bold_drop = False
-            elif BOLD_SECTION_BOUNDARY.match(line) and not BOLD_KEY_HEADING.match(line):
+            elif (BOLD_SECTION_BOUNDARY.match(line)
+                  and not BOLD_OPTION_LINE.match(line)
+                  and not BOLD_KEY_HEADING.match(line)):
                 # A new standalone bold heading (e.g. task, rubric, teacher note)
                 # ends the answer block; keep that learner-facing section.
                 bold_drop = False
