@@ -411,3 +411,16 @@ Using the same fresh branch-ref response (647 matching refs; 564 distinct matchi
 Cumulative observations for this fresh snapshot: positions 121–200 checked (80 tip commits total). Positions 121–162 and 165, 179–180, 190–191 have neither exact target directory (47 trees); positions 163–164, 166–170, 181, 192, and 196–200 contain both target directories (14 trees); positions 171–178 and 182–189, 193–195 contain learner-draft files only (19 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. All five additional Laki activation/archive audit branch tips retain both target directories, including all 49 assessment JSON paths.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Continued fresh-snapshot tree scan: positions 201–205 (2026-12-30)
+
+Using the same fresh branch-ref response (647 matching refs; 564 distinct matching tip SHAs), five additional distinct tip commits were resolved and their recursive Git trees inspected:
+
+- Positions 201–205: all five commit/tree lookups succeeded; 0/5 recursive trees were truncated.
+- All five contain 66 blobs under `laki/learner-drafts/` and 49 blobs under `laki/assessments/`.
+- Refs: `docs/laki-archive-full-recovery-inventory-2026-12-28`, `docs/laki-archive-live-schema-recovery-audit-2026-12-28`, `docs/laki-archive-live-smoke-verify-2026-12-28`, `docs/laki-archive-migration-content-reconciliation-2026-12-28`, and `docs/laki-archive-migration-content-reconciliation-addendum-2026-12-28`.
+
+Cumulative observations for this fresh snapshot: positions 121–205 checked (85 tip commits total). Positions 121–162 and 165, 179–180, 190–191 have neither exact target directory (47 trees); positions 163–164, 166–170, 181, 192, and 196–205 contain both target directories (19 trees); positions 171–178 and 182–189, 193–195 contain learner-draft files only (19 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. All five additional recovery/schema/smoke/migration reconciliation branch tips retain both target directories, including all 49 assessment JSON paths.
+
+No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
