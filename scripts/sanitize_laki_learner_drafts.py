@@ -15,19 +15,19 @@ import sys
 KEY_TERMS = (
     r"کلیلی[\s‌]*وەڵام|کلیلەوەڵام|"
     r"وەڵامی[\s‌]*(?:ڕاست|چاوەڕوانکراو|نموونەیی|نموونە|ڕاهێنان|شیکاری|تاقیکردنەوە)|"
-    r"وەڵامەکان|"
+    r"وەڵام(?:ەکان)?|"
     r"answer[\s_-]*(?:key|section)|correct[\s_-]*answers?|model[\s_-]*answers?"
 )
 HEADING_KEY = re.compile(KEY_TERMS, re.I)
 LINE_KEY = re.compile(
-    r"(?:" + KEY_TERMS + r")|correctOption|grading[\s_-]*explanation",
+    r"(?:" + KEY_TERMS + r")|(?:\\*{1,3}|_{1,3})?\\s*(?:وەڵام|پاسخ|الإجابة(?:\\s+الصحيحة)?|answer)\\s*[:：](?:\\*{1,3}|_{1,3})?|correctOption|grading[\\s_-]*explanation",
     re.I,
 )
 BOLD_KEY_HEADING = re.compile(
     r"^\s*\*\*(?:" + KEY_TERMS + r")[^*]*\*\*\s*$", re.I
 )
 SOURCE_KEY_MARKERS = re.compile(
-    r"(?:" + KEY_TERMS + r")|correctOption|correct[\s_-]*answer|answer[\s_-]*key|"
+    r"(?:" + KEY_TERMS + r")|(?:\\*{1,3}|_{1,3})?\\s*(?:وەڵام|پاسخ|الإجابة(?:\\s+الصحيحة)?|answer)\\s*[:：](?:\\*{1,3}|_{1,3})?|correctOption|correct[\\s_-]*answer|answer[\\s_-]*key|"
     r"grading[\s_-]*explanation",
     re.I,
 )
