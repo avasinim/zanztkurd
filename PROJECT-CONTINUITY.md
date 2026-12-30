@@ -732,3 +732,8 @@
 - Stage workflow path filters now include the sanitizer and its tests. The latest post-change head has not yet been verified for all CI checks; no new candidate artifact is claimed.
 - Source Git/history remains public and 66 source files still contain configured answer-key markers; semantic pattern audit is not proof of complete secrecy. Deployment remains HOLD. No main/Pages/DB/student data/history rewrite changes.
 - Appendix §66 commit: 6f213905dd1532c8a020caa24f07482cc81b116c.
+### 2026-12-30 — Latest Laki candidate verifies answer-table-aware sanitization (Appendix §67)
+- Head e46272527968462f3f4a1ec55160c1e0e77541e9: Stage 52699136281, pathway 52699136307, preview-adapter 52699136303, validate 52699136300 all success; Supabase Preview skipped.
+- Artifact 18218678717 independently inspected: 296 entries, 66 learner Markdown, 0 assessment JSON, 0 configured answer-key markers; blank learner answer tables preserved; Laki reader has no raw GitHub fetch. SHA-256 4f4d907f2eae6c34ae89bd7210c0056c958d6d61e12abe13e8d888759e98ec09.
+- Audit still reports 66 source files with answer-key markers and public publication gate blocked. Candidate not deployed. No main/Pages/DB/student data/history rewrite/merge changes.
+- Appendix §67 commit: b44a9aa5a5a487af30e488a1dd3c7fa7f31e16b4.
