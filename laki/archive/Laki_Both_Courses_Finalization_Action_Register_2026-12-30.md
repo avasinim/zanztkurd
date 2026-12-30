@@ -571,3 +571,17 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ learner draft لە `main` نەگۆڕدرا؛ هیچ گۆڕانکارییەک لە Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٣٥. پشکنینی inventoryی بزوێن و Table 5ی وانەی ٢ — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- پاشکۆ: `Course1_Lesson02_Vowel_Inventory_Table5_and_Minimal_Pairs_Source_Audit_2026-12-30.md`.
+- بەراورد بە Belelli (2021)، §2.2، Table 5، pp.54–58؛ §2.2.2، pp.58–59؛ §2.3، p.59.
+- پشتڕاستکراوە: ٩ فۆنیمی core `/ī, ü, u, i, e, ö, o, a, ā/` و دوو دەنگی marginal `(e), (o)`.
+- دۆزینەوەی گرنگ: خشتەی ٣-أی learner draft شوێنی `/ü/`، `/ö/` و `/a/` بە هەڵە لە ناوەندی داناوە. بە پێی وەسفی فۆنێتیکی سەرچاوە، هەرسێکیان پێشەوەن؛ `/i/` ناوەندییە؛ `/u, o, ā/` دواوەن. خشتەی چاککراو لە پاشکۆدا پێشنیار کراوە.
+- پێنج بەراوردی وانەی فێرخواز `dir/dīr`, `si/sī`, `si/se`, `si/so`, `piř/pař` لە §2.2.2 پشتڕاست کرانەوە. glossی `sī` وەک ‘thirty’ (also ‘black’) دەبێت نیشانەکانی quotationی چاک بکرێن.
+- سنووری سەرچاوەیی زیاد کرا: `/ī/` و `/e/` لە realizationدا نزیک دەبنەوە؛ جیاکردنەوەی هەموو occurrence ـەکان دڵنیا نییە. بەشی diphthong-like sequencesی وانە لە §2.3دا بە گشتی گونجاوە.
+- پاشکۆ لە برانچی archive زیاد و دووبارە خوێندرایەوە؛ کۆمیت: `1bbf4731f884ad8a184011db882da64ab2e0231e`; SHAی فایل: `cc5789ec42edfa831ec654f5d5b60561d36ecdbe`.
+- هیچ learner draft لە `main` نەگۆڕدرا؛ هیچ گۆڕانکارییەک لە Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
