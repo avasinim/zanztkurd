@@ -773,3 +773,16 @@
 - PR #710 و #712 بە comment داخراون: same-origin/stageی #710 لە #715 جێگرەوە کرا؛ ٤٩ JSONی #712 هەرچەندە ٢٤٤ پرسیاری بێ‌نمرە و بێ answer-key fieldیان هەبوو، بەڵام بڵاوکردنەوەیان دەگەڕاندەوە بۆ ٤٩ public JSON endpoint و لەگەڵ zero-public-JSON policy ناکۆک بوو. ئەو بانکە JSON ـانە merge نەکران؛ branch/historyیان نەسڕدراوەتەوە.
 - دۆخی پڕۆژە: PR #711، #714 و #715 merge کراون؛ #708، #710، #712 و ٢١ PR ـی کۆنی assessment داخراون. PR #704 و #705 هێشتا کراوەن و لەم هەنگاوەدا نەmerge کراون.
 - هێشتا هیچ scored assessment ـێک چالاک نییە و server-side scoring پیادە نەکراوە. Git history، forks، caches و clones پاک نەکراون؛ هیچ Supabase، production database، student data، Pages settings، history rewrite یان force-push نەگۆڕدرا.
+
+
+## ٩٢. پاککردنەوەی ناوەڕۆکی learner preview و پاشکۆی ڕێڕەوی Course 2 (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- PR #713 یەکگرتەوە بە commit `240c7c3891bfcbe0b396e543cf625ce674176436`: sanitizer پێش renderکردنی HTMLی preview جێبەجێ دەکرێت؛ source-to-preview fidelity audit ئێستا سەرچاوەی پاککراو بەراورد دەکات؛ publication-security audit دەق و ساختاری HTMLی فێرخواز دەپشکنێت و هەر دۆزینەوەی answer-key text/structure ڕەت دەکاتەوە.
+- CI بۆ merge commitی #713 هەموو ٤ workflowی push سەرکەوتوون: noindex #2683، navigation #9285، runtime preview #747 و pathway #4779. Preview artifact #747 ID `18227608098`، قەبارە 307,257 bytes؛ ٤٩ preview، ٠ public assessment JSON، ٠ structural answer-key leak و `scoredQuizSafeToDeploy=false`. Git history exposure هێشتا `not_purged_or_verified` ـە.
+- PR #717 یەکگرتەوە بە commit `e042b00dc57fbe34fe497154d7a263cc7d436359`: ژمارەی `learnerHtmlAnswerKeyTextLeakCount` لە پوختەی چاپکراوی security audit بۆ CI log زیاد کرا، بۆ ئەوەی دۆخی پشکنینی دەقی HTMLیش لەگەڵ structural leak بە ڕوونی ڕاپۆرت بکرێت. هەموو سێ CIی PR پێش merge سەرکەوتوون: runtime preview، pathway و navigation.
+- PR #654 یەکگرتەوە بە commit `389f69a2e48a7ef9ecc7569165c040b09131df73`: پاشکۆی ڕێڕەوی ٤٠ ڕەشنووسی Course 2 و crosswalkی ٢٤ بابەتی پێشنیارکراو پارێزرا؛ بە ڕوونی جیاوازیی ڕەشنووس، بابەتی پێشنیارکراو و سیلابسی پەسەندکراو ڕوون دەکاتەوە. پێنج workflowی push سەرکەوتوون، لەوانە Live dashboard smoke #385.
+- PR #385ی live dashboard smoke لە دوای mergeی #654 سەرکەوتوو بوو؛ لەگەڵ CIی navigation، pathway، noindex و runtime preview.
+- PR #144 داخرا بەهۆی ٩ فایلەی teacher/research key لە diff ـەکەی؛ هیچ‌کامیان لە treeی `main` نەبوون. داخستنی PR دیفی گشتی و branch/historyی ئەو PR ناسڕێتەوە.
+- PR #148 داخرا چونکە وەشانی کۆنی دوو پەڕەی کۆرس بوو و دەیتوانی چاکسازییە نوێکانی main، بە تایبەتی disclosureی بێ‌نمرە، لەناوببات. PR #704، #705، #707 و #709یش بەهۆی جێگرەوەبوون بە #711/#715/#716 داخراون.
+- PR #151 هێشتا Draft ـە و بە کۆمێنتی پشکنین ڕاگیراوە: ٩٨ فایل لە `laki/research-drafts/` هەیە و پێویستی بە پۆلێنکردنی تەواوی ناوەڕۆک، جیاکردنەوەی teacher-preparation لە learner-safe و پشکنینی مافی سەرچاوە هەیە؛ هیچ‌کامیان merge نەکراون.
+- هیچ scored assessment ـێک چالاک نەکراوە؛ server-side scoring هێشتا پیادە نەکراوە. هیچ production DB/Supabase/student data، Pages settings، branch deletion، history rewrite یان force-push نەگۆڕدرا.
