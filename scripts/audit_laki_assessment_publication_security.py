@@ -23,8 +23,8 @@ def audit(root: Path, preview_path: Path) -> dict:
     if public_assessments:
         raise ValueError(f"Public assessment JSON remains in the repository: {len(public_assessments)} file(s).")
     source_key_pattern = re.compile(
-        r"(?i)\\b(?:correctOption|answer[\\s_-]*key|correct[\\s_-]*answer|right[\\s_-]*answer)\\b"
-        r"|کلیلی\\s*وەڵام|وەڵامی\\s*ڕاست|پاسخ\\s*صحیح|گزینه\\s*صحیح"
+        r"(?i)\b(?:correctOption|answer[\s_-]*key|correct[\s_-]*answer|right[\s_-]*answer)\b"
+        r"|کلیلی\s*وەڵام|وەڵامی\s*ڕاست|پاسخ\s*صحیح|گزینه\s*صحیح"
     )
     source_leaks = []
     for course in manifest.get("courses", []):
