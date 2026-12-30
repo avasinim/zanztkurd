@@ -440,3 +440,7 @@
 - Pages Source بۆ GitHub Actions پشتڕاست نەکراوەتەوە. تا ئەو کاتە main merge مەکە و بانگەشەی live update مەکە.
 - ئەم نوێکردنەوەیە تەنها تۆماری repository ـە؛ هیچ production DB، Supabase، migration یان student data نەگۆڕدرا.
 
+
+## نوێکردنەوەی بەردەوامی — CIی کۆمیتی پاشکۆی #773 (2026-12-30)
+- کۆمیتی `e7fd1b21f7400416268244e6fa720c0dacc399cc` چوار workflowی completed/success هەبوو (runs 99، 4559، 9067، 527)؛ وردەکاری لە بەشی ١٩ی پاشکۆی #773 تۆمار کرا.
+- PR #705 هێشتا open/Draft و merge نەکراوە. Pages Source و live routes هێشتا پشتڕاست نەکراونەتەوە؛ هیچ deployment یان production data change ئەنجام نەدرا.
