@@ -1082,3 +1082,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative positions 121–420:** prior totals through position 410 were 77 neither, 120 full-both, 37 learner-only, and 56 learner-plus-partial-assessment. This batch adds 8 neither and 2 full-both trees. Corrected totals: **85 neither, 122 full-both, 37 learner-only, 56 learner-plus-partial-assessment** = 300 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 421–430 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 421 | `fix/course2-sorani-spelling-2026-11-24` | 0 | 0 | neither target directory |
+| 422 | `fix/dashboard-course-isolation` | 66 | 0 | learner drafts only |
+| 423 | `fix/dashboard-course-summary-wording-2026-11-24` | 0 | 0 | neither target directory |
+| 424 | `fix/dashboard-kurmanji-course-progress-links-2026-11-23` | 0 | 0 | neither target directory |
+| 425 | `fix/dengnasi-remove-author-sources-course-page-2026-11-27` | 0 | 0 | neither target directory |
+| 426 | `fix/kelhuri-avasin-course-design-2026-12-26` | 0 | 0 | neither target directory |
+| 427 | `fix/kelhuri-course-avasin-brand-visual-2026-12-27` | 66 | 0 | learner drafts only |
+| 428 | `fix/kelhuri-course-index-avasin-spelling-2026-12-27` | 66 | 2 | learner drafts + partial assessment directory |
+| 429 | `fix/kelhuri-course-index-source-policy` | 66 | 49 | both full target directories |
+| 430 | `fix/kelhuri-course-index-source-policy-2026-12-28-b` | 66 | 49 | both full target directories |
+
+**Cumulative positions 121–430:** prior totals through position 420 were 85 neither, 122 full-both, 37 learner-only, and 56 learner-plus-partial-assessment. This batch adds 5 neither, 2 learner-only, 1 learner-plus-partial-assessment, and 2 full-both trees. Corrected totals: **90 neither, 124 full-both, 39 learner-only, 57 learner-plus-partial-assessment** = 310 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
