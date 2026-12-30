@@ -109,3 +109,23 @@ During this checkpoint:
 ## Integrity and change control
 
 This file is a checkpoint based on read-only GitHub API observations and the previously recorded artifact inspection. Re-run the inventory and artifact checks before relying on them for a later deployment decision. Do not treat this report as approval to rewrite history or activate production learner access.
+
+
+## Incremental tree scan of matching branch tips (2026-12-30)
+
+A fresh read-only ref listing returned 2,529 total branch refs, 584 name-matching Laki/course/assessment/answer refs, and 508 distinct tip commit SHAs among those matching refs.
+
+Recursive Git tree inspection was completed for the first 40 of those 508 distinct matching tip commits:
+
+- 40/40 tree requests succeeded.
+- 0 trees were marked truncated.
+- 40/40 contained exactly 115 matching paths under `laki/learner-drafts/` and `laki/assessments/`.
+- Each inspected tree contained 66 learner-draft Markdown paths and 49 assessment JSON paths.
+
+Interpretation:
+- This confirms that these first 40 sampled branch-tip trees all carry the same 66+49 path inventory.
+- It does not yet prove that the file contents are identical, that all 508 matching tip trees have the same inventory, or that all 66 Markdown files contain answer material at every historical point.
+- It is a tip-tree scan only, not a complete scan of every ancestor commit, tag, fork, or external mirror.
+- Continue scanning the remaining 468 distinct matching tip commits in bounded batches; after that, inspect file blob SHAs/content signatures to determine whether there are distinct historical variants.
+
+No refs, branches, tags, files, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed during this scan.
