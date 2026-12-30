@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from sanitize_laki_learner_drafts import SOURCE_KEY_MARKERS, sanitize
+from sanitize_laki_learner_drafts import PUBLIC_KEY_MARKERS, SOURCE_KEY_MARKERS, sanitize
 
 
 class LakiLearnerDraftSanitizerTests(unittest.TestCase):
@@ -13,14 +13,14 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         cleaned = sanitize(source)
         self.assertIn("پرسیار:", cleaned)
         self.assertNotIn("وەڵام:", cleaned)
-        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
     def test_removes_bold_sorani_answer_label(self):
         source = "پرسیار: فۆنیم چییە؟\n**وەڵام:** یەکەی سیستەمی دەنگە.\n"
         cleaned = sanitize(source)
         self.assertIn("پرسیار:", cleaned)
         self.assertNotIn("یەکەی سیستەمی دەنگە", cleaned)
-        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
     def test_removes_answer_heading_and_following_section(self):
         source = "## ڕاهێنان\nپرسیار\n### وەڵام\nA. یەکەم\n## سەرچاوەکان\nکتێب\n"
@@ -44,7 +44,7 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertNotIn("A. یەکەی سیستەمی دەنگە.", cleaned)
         self.assertNotIn("B. پیتێکی نووسراوە.", cleaned)
         self.assertIn("## سەرچاوەکان", cleaned)
-        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
     def test_removes_assessment_key_headings_rubrics_and_option_answers(self):
         section = sanitize(
@@ -84,7 +84,7 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertNotIn("کلیلی هەڵسەنگاندن", evaluation)
         self.assertNotIn("وەڵامی دروست", evaluation)
         self.assertIn("## سەرچاوەکان", evaluation)
-        self.assertFalse(SOURCE_KEY_MARKERS.search(section + rubric + option + evaluation))
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(section + rubric + option + evaluation))
 
     def test_removes_inline_bold_guided_answer_section(self):
         source = (
@@ -103,7 +103,7 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertNotIn("وەڵامی دووەم", cleaned)
         self.assertIn("## تاقیکردنەوە", cleaned)
         self.assertIn("پرسیاری فێرخواز بمێنێتەوە.", cleaned)
-        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
     def test_inline_correct_answer_does_not_remove_following_questions(self):
         source = (
@@ -133,7 +133,30 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("- ب) نەخێر", cleaned)
         self.assertNotIn("وەڵامی ڕاست", cleaned)
         self.assertIn("## سەرچاوەکان", cleaned)
-        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
+
+    def test_preserves_mixed_question_and_answer_key_heading(self):
+        source = (
+            "## ١٠. پرسیارە شیکارییەکان و کلیلی وەڵام\\n"
+            "١. بۆچی دەنگ و فۆنیم جیاوازن؟\\n"
+            "- أ) چونکە یەکسانن\\n"
+            "- ب) چونکە ئەرکی جیاوازیان هەیە\\n"
+            "**وەڵامی ڕاست: ب)**\\n"
+            "## ١٣. وەڵامەکان\\n"
+            "١. ب — ئەرکی فۆنیم جیاوازی واتایە.\\n"
+            "## سەرچاوەکان\\n"
+            "کتێب.\\n"
+        )
+        cleaned = sanitize(source)
+        self.assertIn("## ١٠. پرسیارە شیکارییەکان و کلیلی وەڵام", cleaned)
+        self.assertIn("١. بۆچی دەنگ و فۆنیم جیاوازن؟", cleaned)
+        self.assertIn("- أ) چونکە یەکسانن", cleaned)
+        self.assertIn("- ب) چونکە ئەرکی جیاوازیان هەیە", cleaned)
+        self.assertNotIn("وەڵامی ڕاست", cleaned)
+        self.assertNotIn("## ١٣. وەڵامەکان", cleaned)
+        self.assertNotIn("ئەرکی فۆنیم جیاوازی واتایە", cleaned)
+        self.assertIn("## سەرچاوەکان", cleaned)
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
     def test_keeps_ordinary_discussion_of_the_word_answer(self):
         source = "## وانە\nوشەی وەڵام لە گفتوگۆدا بەکاردێت.\n"
@@ -154,7 +177,7 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertNotIn("| پرسیاری ١ | A |", cleaned)
         self.assertIn("## تێبینی", cleaned)
         self.assertIn("ئەم بەشە بمێنێتەوە.", cleaned)
-        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
     def test_preserves_blank_answer_table_as_learner_template(self):
         source = (
@@ -167,7 +190,7 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         cleaned = sanitize(source)
         self.assertIn("| خانە | وەڵام |", cleaned)
         self.assertIn("| ناوی نووسەر و ساڵ | |", cleaned)
-        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
 
     def test_removes_plain_answer_lines_and_structured_key_fields(self):
@@ -176,7 +199,7 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("پرسیار:", cleaned)
         self.assertNotIn("یەکەی سیستەمی دەنگە", cleaned)
         self.assertNotIn("private rationale", cleaned)
-        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
 
 if __name__ == "__main__":
