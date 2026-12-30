@@ -113,3 +113,9 @@
 - PR #161ی پاشکۆی کەڵهوڕ: GitHub دۆخی closed/merged و merge commitی `aa1cb62d61e284bc7f440f4c9db9ad4000da0804` لە 2026-12-26 14:23 UTC پشتڕاست کردەوە. پێنج workflowی merge commit completed/success بوون: Check Kelhuri student release، Avasin Laki pathway integration، lesson navigation، public lesson SEO، و Kelhuri research package validation (5/5).
 - لە پشکنینی PR #151، دۆخ open/Draft و mergeable=false بوو. تەنها corpus access auditی پێشوو بەردەوامە؛ هەبوونی ٧ فایل بەڵگەی acoustic alignment یان timestamp نییە و تەواوی PR پشکنراو نەبوو.
 - هیچ mergeی نوێ، deployment، production DB، migration، student data، secret یان Pages setting لەم پشکنینەدا دەستکاری نەکرا.
+
+
+## ١٩. پشتڕاستکردنەوەی CI بۆ کۆمیتی پاشکۆی #773 — 2026-12-30
+- کۆمیتی تەواو: `e7fd1b21f7400416268244e6fa720c0dacc399cc`؛ چوار workflowی `completed/success` پشتڕاست کرانەوە: `Stage curated GitHub Pages without Laki assessment keys` (run 99)، `Validate Avasin Laki pathway integration` (run 4559)، `Validate lesson navigation` (run 9067)، و `Validate Laki test-only runtime preview` (run 527).
+- PR #705 لە کاتی پشکنین open، Draft، `mergeable=true` و `merged=false` بوو. ئەنجامی CI تەنها بۆ ئەم head ـەیە.
+- ئەم CI success ـە deploymentی Pages، گۆڕینی Pages Source، یان live route پشتڕاست ناکاتەوە. هیچ merge، production DB، migration، student data، secret یان activationی scored assessment ئەنجام نەدرا.
