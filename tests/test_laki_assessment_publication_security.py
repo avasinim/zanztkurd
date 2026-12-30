@@ -56,6 +56,14 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'markers remain in public learner source'):
                 security.audit(root, preview)
 
+    def test_rejects_answer_key_marker_in_unlisted_public_draft(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, preview = self.make_fixture(temp)
+            orphan = root / 'laki/learner-drafts/supplement.md'
+            orphan.write_text('Correct answer: option B', encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'markers remain in public learner source'):
+                security.audit(root, preview)
+
     def test_rejects_answer_key_structure_in_learner_html(self):
         with tempfile.TemporaryDirectory() as temp:
             root, preview = self.make_fixture(temp)
