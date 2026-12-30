@@ -155,3 +155,29 @@ Interpretation:
 - The remaining 428 matching tip commits still need scanning. Ancestor commits, tags, forks, and external mirrors are not covered by this sample.
 
 No repository refs, branches, tags, files outside this archive, settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Continued matching-tip tree scan: positions 81–120 of 508 (2026-12-30)
+
+A further 40 distinct matching branch-tip commits were inspected in five batches. All 40 recursive tree requests succeeded and none were truncated.
+
+Results:
+- Positions 81–88: 8 trees contained 0 paths under `laki/learner-drafts/` or `laki/assessments/`.
+- Positions 89–96: 8 trees contained 0 such paths.
+- Positions 97–104: 8 trees contained 0 such paths.
+- Positions 105–112: 8 trees contained 0 such paths.
+- Positions 113–120: 8 trees contained 0 such paths.
+
+Cumulative matching-tip scan:
+- 120 of 508 distinct matching tip commits inspected.
+- 45 trees contain the current 115-path inventory (66 learner drafts + 49 assessment JSON files).
+- 75 trees contain neither target directory.
+- 0 request errors; 0 truncated trees.
+
+Interpretation:
+- This sample indicates many older matching backup/review refs predate the current Laki draft and assessment directories.
+- Absence of these two exact directories does not prove absence of answer-bearing content elsewhere under other names or formats.
+- The remaining 388 matching tip commits still need scanning. Ancestor commits, tags, forks, and external mirrors are not covered by this sample.
+- No file contents were compared in this batch.
+
+No repository refs, branches, tags, files outside this archive, settings, Git history, Pages settings, Supabase objects, or learner data were changed.
