@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "lessonFile": "Course2_Lesson06_Harsini_Demonstrative_Adjectives_and_Pronouns_Learner_Draft_2026-12-21.md",
   "title": "تاقیکردنەوەی هاوەڵناوی ئاماژە و جێناوی ئاماژە لە هارسین",
-  "instructions": "بۆ هەر ڕستەیەک ڕاست یان هەڵە هەڵبژێرە. دوای پشکنین، ئەنجام و ڕوونکردنەوە دەردەکەوێت.",
+  "instructions": "بۆ هەر پرسیارێک یەک هەڵبژاردە هەڵبژێرە؛ ئەم بانکە تەنیا بۆ ڕاهێنانی بێ‌نمرەیە.",
   "questions": [
     {
       "id": "q1",
@@ -16,9 +16,7 @@
           "id": "false",
           "text": "هەڵە"
         }
-      ],
-      "correctOption": "true",
-      "explanation": "خشتەی ١٠ی سەرچاوە فۆرمی نزیکی ī/e و فۆرمی دووری a تۆمار دەکات."
+      ]
     },
     {
       "id": "q2",
@@ -32,9 +30,7 @@
           "id": "false",
           "text": "هەڵە"
         }
-      ],
-      "correctOption": "false",
-      "explanation": "وانەکە دەڵێت هاوەڵناوی ئاماژە لە ڕووی ژمارەوە ناگۆڕێت؛ نیشانەی کۆ لە ناوەکەدا دەردەکەوێت."
+      ]
     },
     {
       "id": "q3",
@@ -48,9 +44,7 @@
           "id": "false",
           "text": "هەڵە"
         }
-      ],
-      "correctOption": "true",
-      "explanation": "خشتەی ١١ی سەرچاوە ava وەک جێناوی ئاماژەی دووری تاک تۆمار دەکات؛ awāna/awānala بۆ کۆن."
+      ]
     },
     {
       "id": "q4",
@@ -64,9 +58,7 @@
           "id": "false",
           "text": "هەڵە"
         }
-      ],
-      "correctOption": "false",
-      "explanation": "awāna لە ڕووی فۆرمەوە لەگەڵ جێناوی کەسیی سێیەمی کۆ یەکسانە؛ بۆ پۆلێنکردن پێویستە ئەرکی ڕستەیی و کۆنتێکستی ئاماژەیی بپشکنرێن."
+      ]
     },
     {
       "id": "q5",
@@ -80,9 +72,9 @@
           "id": "false",
           "text": "هەڵە"
         }
-      ],
-      "correctOption": "true",
-      "explanation": "وانەکە نموونەکانی `ī köwš-al=t=a`، `a damād=ī=a` و `e jawān=i veɫgard=īš=a` دەهێنێت؛ =a دوای کلیتیکەکانی تر دێت."
+      ]
     }
-  ]
+  ],
+  "status": "unscored_practice_only",
+  "scoringEnabled": false
 }
