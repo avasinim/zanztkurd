@@ -791,3 +791,10 @@
 - Latest head 30e449b380cad9029fad0e36db238ab12e29a459: Stage 52701621971, Laki runtime 52701621959, navigation 52701621998, pathway 52701622255 all completed/success. Stage log: 9 unit tests; 66 source drafts, 66 sanitized drafts, 0 remaining key markers.
 - Artifact 18220451538 independently inspected: 296 entries, 66 learner Markdown, 0 guided-answer/answer-label/correct-answer/teacher-key marker hits; 0 candidate assessment JSON; source still has 49 assessment JSON. SHA-256 07cd63f3c85690c57adc934a93a5864a7face1b233bd085ff4775025b5a33bf2.
 - Audit remains staged_not_deployed and public_draft_answer_key_gate=blocked. PR #705 open/Draft/unmerged. No source cleanup, Git-history rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student data changes.
+
+
+### 2026-12-30 — Expanded grading-key sanitizer; 10 tests and fresh artifact passed (Appendix §78)
+- Broader scan found additional key material: consolidated quiz key, grading rubric headings, and explicit option answer C. Expanded KEY_TERMS and added isolated regression cases for each.
+- Final code/test head 290349015bb2f5a8b186695ebd2edf9b036d4e82: Stage 52702244216, Laki runtime 52702244210, navigation 52702244212, pathway 52702244223 all success; 10 unit tests passed, 66 source/sanitized drafts, 0 remaining key markers.
+- Artifact 18220971480 independently inspected: 295 entries, 65 linked learner Markdown; 0 guided-answer headings, explicit answer-key labels, correctOption/grading explanations, teacher-key markers, «وەڵامی C», or «کلیلی» headings. SHA-256 2dfa9b073e4669ac5446cfac6f504eedd58302f7314d38a72e5395cb238be1ba.
+- One of 66 source drafts is intentionally excluded from the reader filename allowlist as an archived duplicate consolidated into Lesson 01; hence 65 linked learner drafts. Audit remains staged_not_deployed, source answer-key exposure 66, gate blocked; 49 public source assessment JSON remain. PR #705 open/Draft/unmerged. No source cleanup, history rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student data changes.
