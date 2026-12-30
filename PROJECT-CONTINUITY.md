@@ -608,3 +608,9 @@
 - API inventory: 40 open PR، لەوانە 33 Draft و 7 non-Draft؛ 32 PR پەیوەندییان بە Laki هەیە (28 Draft و 4 non-Draft). ئەمە قەبارەی کاری cleanup نیشان دەدات، نە ئەوەی هەموو PRەکان tainted بن.
 - پێش history rewrite دەبێت refs/PR/fork/clone دیاری بکرێن، dry-runی git-filter-repo و affected PR count تۆمار بکرێت، و پلانی rebase/re-clone و GitHub Support ئامادە بێت. هیچ branch، PR، history، force-push یان deployment نەگۆڕدرا.
 - وردەکاری لە بەشی ٤٦ی پاشکۆی #773.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (Stage run 167 artifact)
+- PR #705 لە head `10d35ea3d81737c75c17a7b8b9db96eebd9181d6` چوار CI checkی سەرکەوتووی هەبوو. Artifactی Stage run 167 پشکنرا: 230 entries، 0 assessment JSON، 20 Kelhuri lessons، 707,663 bytes؛ SHA-256 `4753d44de209e3ac51a4f91aa0210f1d50d2c278bab8de02114755b60061c60c`.
+- Audit دەڵێت `staged_not_deployed`. تەنها `laki/reader.html` لە artifactە؛ reader هێشتا raw.githubusercontent.comی learner-drafts دەخوێنێتەوە، بەڵام هیچ learner-drafts لە ZIPدا نییە. بۆیە artifact بۆ Laki live publication ئامادە نییە.
+- وردەکاری و چارەسەری پێشنیارکراو لە بەشی ٤٧ی پاشکۆی #773. هیچ deployment، Pages setting، source، branch، history یان DB نەگۆڕدرا.
