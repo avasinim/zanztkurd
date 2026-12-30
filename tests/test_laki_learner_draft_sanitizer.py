@@ -4,7 +4,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
-from sanitize_laki_learner_drafts import PUBLIC_KEY_MARKERS, SOURCE_KEY_MARKERS, sanitize
+from sanitize_laki_learner_drafts import PUBLIC_KEY_MARKERS, sanitize
 
 
 class LakiLearnerDraftSanitizerTests(unittest.TestCase):
@@ -69,7 +69,7 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("ناوەڕۆکی داهاتوو.", rubric)
 
         option = sanitize(
-            "تاقیکردنەوەی ٤، وەڵامی C.\n"
+            "وەڵامی C: هەڵبژاردەی دروست.\n"
             "ئەم ڕستەیە بمێنێتەوە.\n"
         )
         self.assertNotIn("وەڵامی C", option)
