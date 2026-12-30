@@ -68,3 +68,8 @@
 - PR #151: تەنها بەشی corpus access audit پشکنرا؛ بوونی حەوت دەقی WAV/PDF لە تۆمارەکەدا هەیە، بەڵام هیچ acoustic alignment یان timestamp پشتڕاست نەکرا. تەواوی PR پشکنراو نیە.
 - PR #161: patchی پاشکۆی کەڵهوڕی و پەنێڵ پشکنرا؛ تۆماری PR #155–#160 و ٢٠ وانە هەیە، بەڵام browser/network و enrollment end-to-end هێشتا پشتڕاست نەکراون. دۆخی mergeی #161 لەم پشکنینەدا پشتڕاست نەکرا.
 - هەموو ئەم تۆمارانە patch review ـن؛ هیچ live deployment، student data یان production DB دەستکاری نەکرا.
+
+## ١٢. پشکنینی CI و سنووری workflowی Pages — 2026-12-30
+- headی نوێی پاشکۆ `24abb6d431df2e83191e5391f7142269d6dec661`: چوار workflow هەڵخراون؛ pathway integration (`52683085522`) queued، runtime preview (`52683085599`)، curated staging (`52683085449`) و lesson navigation (`52683085366`) in_progress بوون لە کاتی پشکنین. هیچ successێک بۆ ئەم headە تا ئەو کاتە پشتڕاست نەکرا.
+- patchی #704 دووبارە خوێندرایەوە: `deploy` بە بنەڕەت false ـە؛ prepare/deploy تەنها بۆ workflow_dispatch بە deploy=true و refی main چالاک دەبن. artifactی candidate پێش deployment پشکنراو و upload دەکرێت.
+- ئەم پشکنینە static review ـە؛ Pages Source و live routes پشتڕاست نەکران و deployment داوا نەکرا.
