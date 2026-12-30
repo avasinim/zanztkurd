@@ -254,6 +254,7 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
             "**دۆخی دەق:** ڕەشنووسی فێرکاری و کلیلی وەڵام هەیە.\n"
             "ئەم مۆدیولە تاقیکردنەوە و کلیلی وەڵام لەخۆ دەگرێت.\n"
             "**سنووری شێوەزار:** تەنیا بەڵگەی هارسین.\n"
+            "**دۆخی بەڵگە:** لە پشکنینی ئامانجداردا وەڵامی C دیاریکراوە.\n"
         )
         cleaned_status = sanitize(status)
         self.assertIn("**دۆخی دەقی فێرخواز:** دەقی سۆرانی، ئامانجەکان ئامادەن.", cleaned_status)
@@ -262,6 +263,8 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertNotIn("کلیلەوەڵام", cleaned_status)
         self.assertNotIn("کلیلی وەڵام", cleaned_status)
         self.assertIn("**سنووری شێوەزار:**", cleaned_status)
+        self.assertIn("**دۆخی بەڵگە:** لە پشکنینی ئامانجداردا دیاریکراوە.", cleaned_status)
+        self.assertNotIn("وەڵامی C", cleaned_status)
 
     def test_keeps_ordinary_discussion_of_the_word_answer(self):
         source = "## وانە\nوشەی وەڵام لە گفتوگۆدا بەکاردێت.\n"
