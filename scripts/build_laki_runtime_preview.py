@@ -260,11 +260,24 @@ def validate_assessment(path: Path, source_name: str) -> tuple[dict, bytes]:
     data = json.loads(raw.decode("utf-8"))
     if data.get("schemaVersion") != 1 or data.get("lessonFile") != source_name:
         raise ValueError(f"{path}: schemaVersion/lessonFile does not match {source_name}")
+    if data.get("status") != "unscored_practice_only" or data.get("scoringEnabled") is not False:
+        raise ValueError(f"{path}: practice bank must be explicitly unscored")
     questions = data.get("questions")
     if not isinstance(questions, list) or not questions:
-        raise ValueError(f"{path}: expected a non-empty assessment question list")
+        raise ValueError(f"{path}: expected a non-empty practice question list")
+    forbidden = {"correctOption", "explanation", "answerKey", "correctAnswer", "gradingExplanation"}
+    def has_forbidden(value: object) -> bool:
+        if isinstance(value, dict):
+            return any(key in forbidden or has_forbidden(item) for key, item in value.items())
+        if isinstance(value, list):
+            return any(has_forbidden(item) for item in value)
+        return False
     seen_ids: set[str] = set()
     for question in questions:
+        if not isinstance(question, dict):
+            raise ValueError(f"{path}: every practice question must be an object")
+        if has_forbidden(question):
+            raise ValueError(f"{path}: practice bank contains retired answer-key or grading fields")
         qid = question.get("id")
         options = question.get("options")
         if not isinstance(qid, str) or qid in seen_ids:
@@ -272,15 +285,14 @@ def validate_assessment(path: Path, source_name: str) -> tuple[dict, bytes]:
         seen_ids.add(qid)
         if not isinstance(options, list) or len(options) < 2:
             raise ValueError(f"{path}: each question needs at least two options")
-        option_ids = [option.get("id") for option in options]
-        if len(option_ids) != len(set(option_ids)) or question.get("correctOption") not in option_ids:
-            raise ValueError(f"{path}: invalid option IDs or correctOption")
+        option_ids = [option.get("id") for option in options if isinstance(option, dict)]
+        if len(option_ids) != len(options) or len(option_ids) != len(set(option_ids)):
+            raise ValueError(f"{path}: invalid or duplicate option IDs")
         if not all(isinstance(option.get("text"), str) for option in options):
             raise ValueError(f"{path}: option text must be strings")
-        if not isinstance(question.get("prompt"), str) or not isinstance(question.get("explanation"), str):
-            raise ValueError(f"{path}: prompt and explanation must be strings")
+        if not isinstance(question.get("prompt"), str) or not question["prompt"].strip():
+            raise ValueError(f"{path}: prompt must be a non-empty string")
     return data, raw
-
 
 def build(output_dir: Path) -> dict:
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
@@ -320,11 +332,11 @@ def build(output_dir: Path) -> dict:
                 "provenance": {
                     "sourceFile": lesson["sourceFile"],
                     "sourceSha256": sha256(source_raw),
-                    "assessmentFile": lesson["assessmentFile"],
-                    "assessmentSha256": sha256(assessment_raw),
-                    "assessmentSchemaVersion": assessment["schemaVersion"],
-                    "assessmentQuestionCount": len(assessment["questions"]),
-                    "assessmentIncludedInContentHtml": False,
+                    "practiceFile": lesson["assessmentFile"],
+                    "practiceSha256": sha256(assessment_raw),
+                    "practiceSchemaVersion": assessment["schemaVersion"],
+                    "practiceQuestionCount": len(assessment["questions"]),
+                    "practiceIncludedInContentHtml": False,
                     "renderer": "scripts/build_laki_runtime_preview.py",
                     "rendererVersion": 1,
                     "sourceFormat": "Markdown",
@@ -337,7 +349,7 @@ def build(output_dir: Path) -> dict:
         raise ValueError(f"Unexpected pathway inventory: {counts}")
     payload = {
         "schemaVersion": 1,
-        "status": "test_only_preview_not_database_import",
+        "status": "test_only_preview_unscored_practice_not_database_import",
         "warning": "Candidate identifiers are not registered course IDs. Do not upload or deploy this file.",
         "counts": counts,
         "lessons": records,
@@ -348,8 +360,8 @@ def build(output_dir: Path) -> dict:
         "status": payload["status"],
         "courseCounts": counts,
         "lessonCount": len(records),
-        "assessmentCount": len(records),
-        "assessmentQuestionCount": sum(item["provenance"]["assessmentQuestionCount"] for item in records),
+        "practiceBankCount": len(records),
+        "practiceQuestionCount": sum(item["provenance"]["practiceQuestionCount"] for item in records),
         "output": str(output_path),
         "htmlBytes": sum(len(item["content_html"].encode("utf-8")) for item in records),
     }
