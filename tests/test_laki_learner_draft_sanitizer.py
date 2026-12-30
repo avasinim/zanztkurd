@@ -105,6 +105,36 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("پرسیاری فێرخواز بمێنێتەوە.", cleaned)
         self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
 
+    def test_inline_correct_answer_does_not_remove_following_questions(self):
+        source = (
+            "## ڕاهێنان\\n"
+            "١. فۆنیم چییە؟\\n"
+            "- أ) تەنیا شێوەی نووسین\\n"
+            "- ب) یەکەی سیستەمی دەنگ\\n"
+            "**وەڵامی ڕاست: ب) یەکەی سیستەمی دەنگ**\\n"
+            "٢. فۆنیم بە چی دیاری دەکرێت؟\\n"
+            "- أ) تەنیا بە شێوەی نووسین\\n"
+            "- ب) بە توانای جیاکردنەوەی واتا\\n"
+            "**وەڵامی ڕاست: ب)**\\n"
+            "٣. ئەلوفۆن هەمیشە واتا دەگۆڕێت؟\\n"
+            "- أ) بەڵێ\\n"
+            "- ب) نەخێر\\n"
+            "**وەڵامی ڕاست: ب) نەخێر**\\n"
+            "## سەرچاوەکان\\n"
+            "سەرچاوەی وانە.\\n"
+        )
+        cleaned = sanitize(source)
+        self.assertIn("١. فۆنیم چییە؟", cleaned)
+        self.assertIn("- أ) تەنیا شێوەی نووسین", cleaned)
+        self.assertIn("- ب) یەکەی سیستەمی دەنگ", cleaned)
+        self.assertIn("٢. فۆنیم بە چی دیاری دەکرێت؟", cleaned)
+        self.assertIn("- ب) بە توانای جیاکردنەوەی واتا", cleaned)
+        self.assertIn("٣. ئەلوفۆن هەمیشە واتا دەگۆڕێت؟", cleaned)
+        self.assertIn("- ب) نەخێر", cleaned)
+        self.assertNotIn("وەڵامی ڕاست", cleaned)
+        self.assertIn("## سەرچاوەکان", cleaned)
+        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+
     def test_keeps_ordinary_discussion_of_the_word_answer(self):
         source = "## وانە\nوشەی وەڵام لە گفتوگۆدا بەکاردێت.\n"
         cleaned = sanitize(source)
