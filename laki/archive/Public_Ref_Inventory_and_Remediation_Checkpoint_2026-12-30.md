@@ -1,0 +1,111 @@
+# Avasin Laki — Public Ref Inventory and Remediation Checkpoint
+
+**Date:** 2026-12-30  
+**Repository:** https://github.com/avasinim/zanztkurd  
+**Base branch:** `main`  
+**Base commit:** `25a4507de2a76855b5e7d618d8b3a1434a5800dd`  
+**Status:** read-only investigation record; no public-source remediation or deployment performed.
+
+## Purpose
+
+Preserve a durable checkpoint of the latest Laki assessment-answer exposure investigation, Git ref inventory, curated Pages staging verification, and the blockers that must be resolved before public deployment or learner-runtime activation.
+
+This report is an audit note, not a declaration that all Git refs have been scanned for answer-bearing content.
+
+## Latest public Git ref inventory
+
+Read-only GitHub REST inspection of `GET /repos/avasinim/zanztkurd/git/refs/heads` returned:
+
+- 2,528 branch refs.
+- 1,632 distinct commit SHAs referenced by those branch refs.
+- 583 branch names matching Laki/course/assessment/answer-related terms.
+- Matching branch-name categories included: 143 backup, 141 docs, 139 fix, 64 feat, 35 audit, 31 review, 9 archive, and a small number in other categories.
+
+Interpretation and limitations:
+
+- Matching a branch name is only a triage signal. It does not prove that the branch tree contains answer-bearing material.
+- The branch ref count is not the same as a count of unique trees or unique commits; 1,632 distinct commit SHAs were observed.
+- No complete per-ref tree/content scan has yet established which refs expose answer-bearing files.
+- This inventory did not establish a complete authoritative tag or fork inventory. Forks, mirrors, clones, caches, downloaded copies, and external archives remain outside its scope.
+- A remediation plan must inventory all relevant refs and open PR source branches, deduplicate commit/tree scans, and preserve a restricted backup before any history rewrite is considered.
+
+## Assessment material exposure
+
+Targeted file-by-file audit previously identified 66 files under `laki/learner-drafts/` that contain answer-bearing material. The repository is public; the original Markdown and Git history remain publicly accessible.
+
+The curated Pages staging artifact excludes all 49 Laki assessment JSON files and contains 66 sanitized learner-facing Markdown copies. That does not remediate the original public source or Git history.
+
+## Latest curated Pages staging verification
+
+- PR: https://github.com/avasinim/zanztkurd/pull/704
+- Latest staging run audited: `52693210130`
+- Stage job: `163074767434`, succeeded.
+- Prepare and deploy jobs: skipped.
+- 66 sanitized learner Markdown copies generated.
+- 49 source assessment JSON files identified; 0 included in the staged artifact.
+- 66 original learner-draft files still counted as answer-marker-bearing in the public repository.
+- `public_draft_answer_key_gate=blocked`.
+- `deployment=not_performed_staging_only`.
+
+Downloaded artifact:
+
+- Name: `curated-pages-candidate-52693210130`
+- Artifact ID: `18216059193`
+- Size: 1,046,866 bytes
+- SHA-256: `15a595e31a24446a77618ebcf108ee9d87589e43ae4070c97324913fea830242`
+- Created: `2026-12-30T06:16:21Z`
+- Expires: `2027-01-06T06:16:20Z`
+- Inspected archive: 294 entries, 66 non-empty learner-facing Markdown copies, 0 configured answer-key marker hits in those copies, and 0 Laki assessment JSON files.
+
+This proves only the contents of this staging artifact at audit time. It does not prove that the live Pages site has deployed it or that source/history exposure has been removed.
+
+## Laki course inventory and runtime boundary
+
+The current course-content manifest on main records:
+
+- Course 1: 9 numbered lesson drafts.
+- Course 2: 40 numbered lesson drafts.
+- Total: 49 numbered lesson drafts.
+- All entries are public Sorani drafts; runtime course IDs and lesson keys remain null.
+- Manifest status: `content_inventory_only_not_runtime_activation`.
+
+The runtime integration candidate remains proposal-only:
+
+- Candidate namespaces: `laki-course-1` and `laki-course-2`.
+- Status: `proposal_only_not_active`.
+- No Laki course registration or 49 lesson mappings have been written to Supabase.
+- No learner enrollment/progression activation is established by the static reader or Pages staging artifact.
+
+## Required safe sequence
+
+1. Produce a complete ref manifest for branches, tags, open PR source refs, and other relevant refs; record exact commit SHAs and scan scope.
+2. Scan all distinct reachable commits/trees for the 66 known answer-bearing learner drafts and other answer-bearing assets, recording file paths, blob SHAs, and affected refs.
+3. Identify forks and external copies where possible; explicitly document what cannot be inspected.
+4. Preserve a restricted full backup and verify its integrity before rewriting history.
+5. Prepare a deterministic history rewrite plan, including branch/tag mapping, protected refs, PR consequences, force-push coordination, and recovery instructions.
+6. Obtain explicit owner approval before changing repository visibility, rewriting Git history, force-pushing, deleting refs/files, or otherwise disrupting collaborators.
+7. Independently verify that public source URLs and public Git history no longer expose answer material.
+8. Only after verification, review the curated Pages workflow and its source-history remediation gate; never bypass the fail-closed answer-key gate.
+9. Separately complete safe Supabase migration reconciliation, then implement the two Laki course IDs and 49 lesson mappings with reviewed migrations and end-to-end learner tests.
+10. Keep scored assessments disabled until answer keys are private/server-side and authentication, grading, authorization, and rate-limit tests pass.
+
+## Explicit non-actions
+
+During this checkpoint:
+
+- No branch, tag, ref, file, repository visibility, or Git history was changed.
+- No Pages settings were changed and no Pages deployment was performed.
+- No Supabase migration repair, push, reset, replay, SQL write, schema/policy/function change, or learner-data change was performed.
+- No claim is made that the Laki courses are active in the protected learner runtime.
+
+## Related audit records
+
+- PR #704 staging artifact and current-head audit: https://github.com/avasinim/zanztkurd/pull/704
+- PR #707 live smoke test hardening: https://github.com/avasinim/zanztkurd/pull/707
+- Issue #565 migration/security reconciliation: https://github.com/avasinim/zanztkurd/issues/565
+- Public ref inventory comment: https://github.com/avasinim/zanztkurd/pull/704#issuecomment-8212225854
+- Current staging artifact audit comment: https://github.com/avasinim/zanztkurd/pull/704#issuecomment-8212186895
+
+## Integrity and change control
+
+This file is a checkpoint based on read-only GitHub API observations and the previously recorded artifact inspection. Re-run the inventory and artifact checks before relying on them for a later deployment decision. Do not treat this report as approval to rewrite history or activate production learner access.
