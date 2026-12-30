@@ -564,3 +564,10 @@
 - پشکنینی PR #707 دەریدەخات کە live smoke workflow تەنها لە push بۆ main trigger دەبێت؛ سێ CIی PR تەنها validation ـن و HTTP 404ی ماڵپەڕی زیندوو ناپشکنن.
 - گۆڕانکاریی workflow پێشنیار دەکات assessment JSON URL ـەکان 404 بن و reader learner copyی curated لە same-origin بخوێنێتەوە؛ ئەم دەرئەنجامە تەنها دوای deployment بە live smoke log پشتڕاست دەکرێتەوە.
 - سنووری بەڵگە و مەرجی پشکنینی دوای deployment لە بەشی ٤٠ی پاشکۆی #773 زیاد کرا. هیچ deployment/merge/Pages setting/production DB گۆڕانکاری نەکرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (reader raw-source gap)
+- Artifactی PR #705 run 158 پشکنرا: 230 entry، 0 assessment JSON، 20 وانەی کەڵهوڕی، deployment نەکراوە. بەڵام artifact تەنها `laki/reader.html` هەیە و هیچ learner draftی local تێدا نییە.
+- Reader و workflowی PR #704 هێشتا raw Markdown لە raw.githubusercontent.com دەخوێننەوە و workflow ئەو raw URL ـە پەسەند دەکات؛ DOMPurify پاراستنی نهێنیی answer key نییە. بۆیە public-safe بودنەکە پشتڕاست نەکراوە.
+- پێویستە Laki reader بگۆڕدرێت بۆ learner-only HTMLی پاککراو و same-origin، و هیچ assessment key/grading explanation لە client نەبێت. تا تێپەڕاندنی ئەم gate ـە deploymentی Laki ڕێگەپێدراو نییە.
+- وردەکاری لە بەشی ٤١ی پاشکۆی #773 زیاد کرا؛ هیچ source، workflow، deployment یان داتابەیسی بەرهەمهێنان نەگۆڕدرا.
