@@ -1,132 +1,81 @@
 #!/usr/bin/env python3
-"""Audit public Laki assessment answer-key exposure and learner-HTML separation.
+"""Verify public Laki assessment JSON retirement and source-only learner previews.
 
-The assessment JSON files live in a public GitHub repository. This audit makes
-that exposure explicit and verifies that the generated learner lesson HTML
-does not embed the assessment answer-key structure. It does not make the
-assessment keys private or authorize scored quiz deployment.
+This audit checks the current repository tree and generated learner HTML. It does
+not purge or prove the absence of answer keys in historical Git commits.
 """
 from __future__ import annotations
-
 import argparse
 import json
+import re
 from pathlib import Path
 
 
-def validate_assessment(data: dict, path: Path) -> dict:
-    questions = data.get("questions")
-    if not isinstance(questions, list) or not questions:
-        raise ValueError(f"{path}: questions must be a non-empty array.")
-    question_ids = set()
-    key_count = 0
-    explanation_count = 0
-    for index, question in enumerate(questions, start=1):
-        if not isinstance(question, dict):
-            raise ValueError(f"{path}: question {index} must be an object.")
-        question_id = question.get("id")
-        if not isinstance(question_id, str) or not question_id.strip():
-            raise ValueError(f"{path}: question {index} has no stable ID.")
-        if question_id in question_ids:
-            raise ValueError(f"{path}: duplicate question ID {question_id!r}.")
-        question_ids.add(question_id)
-        if not isinstance(question.get("prompt"), str) or not question["prompt"].strip():
-            raise ValueError(f"{path}: question {question_id} has no prompt.")
-        options = question.get("options")
-        if not isinstance(options, list) or len(options) < 2:
-            raise ValueError(f"{path}: question {question_id} must have at least two options.")
-        option_ids = set()
-        for option in options:
-            if not isinstance(option, dict):
-                raise ValueError(f"{path}: question {question_id} contains a malformed option.")
-            option_id = option.get("id")
-            if not isinstance(option_id, str) or not option_id.strip():
-                raise ValueError(f"{path}: question {question_id} has an option without an ID.")
-            if option_id in option_ids:
-                raise ValueError(f"{path}: question {question_id} has duplicate option ID {option_id!r}.")
-            option_ids.add(option_id)
-            if not isinstance(option.get("text"), str) or not option["text"].strip():
-                raise ValueError(f"{path}: question {question_id} has an option without text.")
-        correct_option = question.get("correctOption")
-        if not isinstance(correct_option, str) or correct_option not in option_ids:
-            raise ValueError(f"{path}: question {question_id} answer key does not match an option ID.")
-        key_count += 1
-        explanation = question.get("explanation")
-        if not isinstance(explanation, str) or not explanation.strip():
-            raise ValueError(f"{path}: question {question_id} has no grading explanation.")
-        explanation_count += 1
-    return {"questionCount": len(questions), "answerKeyCount": key_count,
-            "gradingExplanationCount": explanation_count}
-
-
 def audit(root: Path, preview_path: Path) -> dict:
-    manifest_path = root / "laki/course-content-manifest.json"
-    manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+    manifest = json.loads((root / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
     preview = json.loads(preview_path.read_text(encoding="utf-8"))
-
     if manifest.get("status") != "content_inventory_only_not_runtime_activation":
         raise ValueError("Unexpected manifest status; refusing security audit.")
     if preview.get("status") != "test_only_preview_not_database_import":
         raise ValueError("Preview is not explicitly test-only; refusing security audit.")
-
-    assessments = []
+    assessment_dir = root / "laki/assessments"
+    public_assessments = list(assessment_dir.rglob("*.json")) if assessment_dir.exists() else []
+    if public_assessments:
+        raise ValueError(f"Public assessment JSON remains in the repository: {len(public_assessments)} file(s).")
+    source_key_pattern = re.compile(
+        r"(?i)\b(?:correctOption|answer[\s_-]*key|correct[\s_-]*answer|right[\s_-]*answer)\b"
+        r"|کلیلی\s*وەڵام|وەڵامی\s*ڕاست|پاسخ\s*صحیح|گزینه\s*صحیح"
+    )
+    source_leaks = []
+    public_sources = set()
     for course in manifest.get("courses", []):
         for lesson in course.get("lessons", []):
-            path = (root / lesson["assessmentFile"]).resolve()
-            if root.resolve() not in path.parents:
-                raise ValueError("Assessment path escaped repository root.")
-            data = json.loads(path.read_text(encoding="utf-8"))
-            counts = validate_assessment(data, path)
-            assessments.append({
-                "path": lesson["assessmentFile"],
-                **counts,
-            })
-
-    preview_lessons = preview.get("lessons", [])
-    if len(assessments) != 49 or len(preview_lessons) != 49:
-        raise ValueError("Expected exactly 49 assessment sources and 49 learner previews.")
-
-    html_leaks = []
-    for lesson in preview_lessons:
+            if "assessmentFile" in lesson:
+                raise ValueError("Public manifest still links an assessment file.")
+            source_name = lesson.get("sourceFile")
+            if not isinstance(source_name, str) or not source_name:
+                raise ValueError("Every public lesson must identify its Markdown source file.")
+            source_path = (root / source_name).resolve()
+            if root.resolve() not in source_path.parents or not source_path.is_file():
+                raise ValueError(f"Public lesson source is missing or escapes repository root: {source_name}")
+            public_sources.add(source_path)
+    learner_draft_dir = root / "laki/learner-drafts"
+    if learner_draft_dir.is_dir():
+        public_sources.update(learner_draft_dir.glob("*.md"))
+    for source_path in sorted(public_sources):
+        if source_key_pattern.search(source_path.read_text(encoding="utf-8")):
+            source_leaks.append(str(source_path.relative_to(root)))
+    if source_leaks:
+        raise ValueError("Answer-key markers remain in public learner source: " + ", ".join(source_leaks))
+    lessons = preview.get("lessons", [])
+    if len(lessons) != 49:
+        raise ValueError(f"Expected 49 learner previews, found {len(lessons)}.")
+    leaks = []
+    for lesson in lessons:
         fragment = lesson.get("content_html", "")
         if not isinstance(fragment, str):
             raise ValueError("Preview content_html must be a string.")
-        if "correctOption" in fragment or '"questions"' in fragment or '"explanation"' in fragment:
-            html_leaks.append(lesson.get("candidateLessonKey", "unknown"))
-
-    key_total = sum(item["answerKeyCount"] for item in assessments)
-    question_total = sum(item["questionCount"] for item in assessments)
-    explanation_total = sum(item["gradingExplanationCount"] for item in assessments)
-    report = {
+        if any(token in fragment for token in ("correctOption", '"questions"', '"explanation"')):
+            leaks.append(lesson.get("candidateLessonKey", "unknown"))
+    if leaks:
+        raise ValueError("Answer-key structure leaked into learner HTML: " + ", ".join(leaks))
+    return {
         "schemaVersion": 1,
-        "status": "security_review_only_not_scored_quiz_ready",
-        "publicRepositoryAssessmentFiles": len(assessments),
-        "assessmentQuestionCount": question_total,
-        "answerKeyFieldsInPublicSource": key_total,
-        "publicSourceContainsAnswerKeys": key_total > 0,
-        "gradingExplanationFieldsInPublicSource": explanation_total,
-        "publicSourceContainsGradingMaterial": key_total > 0 or explanation_total > 0,
-        "learnerHtmlAnswerKeyStructureLeaks": html_leaks,
-        "learnerHtmlAnswerKeyStructureLeakCount": len(html_leaks),
+        "status": "public_assessment_sources_retired_historical_git_exposure_remains",
+        "publicRepositoryAssessmentFiles": 0,
+        "learnerPreviewCount": len(lessons),
+        "learnerHtmlAnswerKeyStructureLeakCount": 0,
+        "publicSourceContainsAnswerKeys": False,
+        "publicSourceAnswerKeyMarkerCount": 0,
+        "historicalGitExposure": "not_purged_or_verified",
         "scoredQuizSafeToDeploy": False,
-        "assessmentRuntime": "not_integrated",
-        "requiredBeforeScoredQuiz": [
-            "Move correctOption and grading explanations out of the public repository and purge them from reachable Git history before any scored quiz release.",
-            "Store answer keys in a server-only schema or equivalent private service.",
-            "Implement server-side answer validation and scoring with authenticated enrollment checks.",
-            "Return only learner-safe question prompts/options to the browser.",
-            "Add authorization, RLS, abuse/rate-limit, and synthetic end-to-end tests before activation."
-        ],
+        "assessmentRuntime": "disabled_public_keys_retired_server_scoring_not_implemented",
         "limitations": [
-            "This audit proves source-key presence and checks generated lesson HTML only.",
-            "It does not prove that every deployment artifact or historical Git commit is free of answer keys.",
-            "It does not change repository visibility, remove Git history, or make answer keys private."
+            "This audit checks the current repository tree, learner Markdown sources, and generated learner HTML only.",
+            "Previously committed answer keys may remain accessible in Git history, forks, caches, or clones.",
+            "This audit does not implement server-side scoring or authorize scored quiz activation."
         ]
     }
-    if html_leaks:
-        raise ValueError("Assessment answer-key structure leaked into learner HTML: " + ", ".join(html_leaks))
-    if key_total == 0:
-        raise ValueError("No answer keys found; expected the current public-source risk to be explicit.")
-    return report
 
 
 def main() -> int:
@@ -138,10 +87,9 @@ def main() -> int:
     report = audit(root, args.preview.resolve())
     args.output.parent.mkdir(parents=True, exist_ok=True)
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(json.dumps({k: report[k] for k in (
-        "status", "publicRepositoryAssessmentFiles", "assessmentQuestionCount",
-        "answerKeyFieldsInPublicSource", "gradingExplanationFieldsInPublicSource",
-        "learnerHtmlAnswerKeyStructureLeakCount",
+    print(json.dumps({key: report[key] for key in (
+        "status", "publicRepositoryAssessmentFiles", "learnerPreviewCount",
+        "learnerHtmlAnswerKeyStructureLeakCount", "historicalGitExposure",
         "scoredQuizSafeToDeploy"
     )}, ensure_ascii=False, indent=2))
     return 0

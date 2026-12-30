@@ -8,8 +8,7 @@
     "courseForeignKeyColumn": "course_id",
     "htmlColumn": "content_html",
     "sourceFormat": "Markdown",
-    "assessmentSourceFormat": "JSON",
-    "assessmentRuntime": "not_integrated_client_side_reader_only"
+    "assessmentRuntime": "disabled_public_keys_retired_server_scoring_not_implemented"
   },
   "courses": [
     {
@@ -18,7 +17,6 @@
       "lessonCount": 9,
       "lessonKeyPattern": "laki-course-1-lesson-{NN}.html",
       "sourceDirectory": "laki/learner-drafts",
-      "assessmentDirectory": "laki/assessments",
       "publicationGate": "course1_syllabus_incomplete_disclosure_required"
     },
     {
@@ -27,15 +25,15 @@
       "lessonCount": 40,
       "lessonKeyPattern": "laki-course-2-lesson-{NN}.html",
       "sourceDirectory": "laki/learner-drafts",
-      "assessmentDirectory": "laki/assessments",
       "publicationGate": "sorani_draft_and_source_provenance_review"
     }
   ],
   "invariants": [
     "Candidate IDs and keys are not active until a reviewed Supabase migration and runtime registry change are merged and deployed.",
     "All 49 source Markdown files remain canonical; generated HTML must retain source-file provenance and be reproducible.",
-    "Assessment JSON must be validated independently and must not be treated as persisted completion evidence.",
     "No learner enrollment, profile, quiz-result, or progress rows may be created or modified by this candidate mapping.",
-    "Course 1 must not be represented as a complete basic-orthography syllabus; its nine numbered drafts primarily cover Harsin phonology."
+    "Course 1 must not be represented as a complete basic-orthography syllabus; its nine numbered drafts primarily cover Harsin phonology.",
+    "Public assessment JSON and answer-key files are retired; no browser assessment or client-side scoring is permitted.",
+    "Any future scored assessment requires newly authored questions, private server-only answer keys, authenticated enrollment checks, and server-authoritative scoring."
   ]
 }

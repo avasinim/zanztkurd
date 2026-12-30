@@ -41,7 +41,9 @@ jobs:
               status="$(curl -sS -L --max-time 12 -D "${file}.headers" -o "$file" -w '%{http_code}' "$base/$path")" || status=000
               echo "$path HTTP $status"
               grep -iE '^(location|cache-control|age|etag|x-cache|via):' "${file}.headers" || true
-              if [ "$status" != 200 ]; then echo "Unexpected HTTP status for $path: $status"; path_ok=0; ok=0; fi
+              if [[ "$path" == laki/assessments/*.json ]]; then
+                if [ "$status" != 404 ]; then echo "Retired assessment URL must return HTTP 404: $path ($status)"; path_ok=0; ok=0; fi
+              elif [ "$status" != 200 ]; then echo "Unexpected HTTP status for $path: $status"; path_ok=0; ok=0; fi
               if [[ "$path" == kelhuri-orthography* ]]; then
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
                 grep -q "ئاڤاشین" "$file" || { path_ok=0; ok=0; }
@@ -110,15 +112,9 @@ jobs:
                 grep -q 'dompurify@3.2.4' "$file" || { path_ok=0; ok=0; }
                 grep -q 'DOMPurify.sanitize' "$file" || { path_ok=0; ok=0; }
                 grep -q 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$file" || { path_ok=0; ok=0; }
+                if grep -Eq 'correctOption|loadAssessment|laki/assessments/' "$file"; then echo "Reader must not contain public answer-key loading or client grading"; path_ok=0; ok=0; fi
               elif [[ "$path" == laki/assessments/*.json ]]; then
-                if python3 - "$file" <<'PY'
-          import json, sys
-          data = json.load(open(sys.argv[1], encoding="utf-8"))
-          assert data.get("schemaVersion") == 1
-          assert len(data.get("questions", [])) == 5
-          assert all(q.get("correctOption") in {o.get("id") for o in q.get("options", [])} for q in data["questions"])
-          PY
-                then :; else path_ok=0; ok=0; fi
+                echo "Retired public assessment URL returned 404 as required."
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
                 grep -Fq 'src="../../supabase-config.js?v=20261226-kelhuri-progress"' "$file" || {

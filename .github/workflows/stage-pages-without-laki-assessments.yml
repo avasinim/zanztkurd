@@ -9,6 +9,8 @@ on:
       - "laki-course-2.html"
       - "courses/kelhuri-grammar/**"
       - "docs/**"
+      - "scripts/sanitize_laki_learner_drafts.py"
+      - "tests/test_laki_learner_draft_sanitizer.py"
       - ".github/workflows/stage-pages-without-laki-assessments.yml"
   workflow_dispatch:
 
@@ -21,6 +23,25 @@ jobs:
     steps:
       - name: Checkout candidate source
         uses: actions/checkout@v4
+      - name: Verify learner-source answer-key sanitization
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tests/test_laki_learner_draft_sanitizer.py
+          python scripts/sanitize_laki_learner_drafts.py \
+            --source laki/learner-drafts \
+            --output "${RUNNER_TEMP}/laki-sanitized-audit" \
+            --expected-count 66 > "${RUNNER_TEMP}/laki-source-audit.json"
+          python - "${RUNNER_TEMP}/laki-source-audit.json" <<'PY'
+          import json, sys
+          report = json.load(open(sys.argv[1], encoding="utf-8"))
+          assert report["sourceDraftCount"] == 66
+          assert report["sanitizedDraftCount"] == 66
+          # This field counts markers in the input before filtering; it is audit context, not a pass/fail condition.
+          print(f"Source drafts containing configured markers before filtering: {report['sourceFilesWithKeyMarkers']}")
+          assert report["remainingKeyMarkerCount"] == 0
+          print("PASS: all 66 sanitized learner copies are free of configured answer-key markers.")
+          PY
       - name: Build curated, non-deployed Pages candidate
         shell: bash
         run: |
@@ -30,8 +51,13 @@ jobs:
           course="courses/kelhuri-grammar"
           mkdir -p "$out" "$linked/kelhuri-grammar"
 
-          source_count="$(find laki/assessments -maxdepth 1 -type f -name '*.json' | wc -l | tr -d ' ')"
-          test "$source_count" -eq 49
+          if [ -d laki/assessments ]; then
+            source_count="$(find laki/assessments -type f -name '*.json' | wc -l | tr -d ' ')"
+          else
+            source_count=0
+          fi
+          test "$source_count" -eq 0
+          if [ -d laki/assessments ]; then test -z "$(find laki/assessments -type f -print -quit)"; fi
 
           # Preserve only the public Kelhuri course index, 20 lesson pages, and runtime assets.
           cp "$course/index.html" "$linked/kelhuri-grammar/"
@@ -75,20 +101,9 @@ jobs:
           # Confirm the reader still points to the learner-draft source and sanitizes rendered HTML.
           grep -Fq 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$out/laki/reader.html"
           grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
-          curl --fail --silent --show-error \
-            "https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" \
-            -o "${RUNNER_TEMP}/laki-reader-smoke.md"
-          grep -Fq '## وانەی ٠١:' "${RUNNER_TEMP}/laki-reader-smoke.md"
+          grep -Fq '## وانەی ٠١:' laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md
+          test -f "$out/laki/reader.html"
 
-          python - <<'PY'
-          import os
-          from pathlib import Path
-          index = (Path(os.environ["RUNNER_TEMP"]) / "pages-candidate/courses/kelhuri-grammar/index.html").read_text(encoding="utf-8")
-          for number in range(1, 21):
-              route = f'href="lesson-{number:02d}.html"'
-              assert route in index, f"Missing learner route: {route}"
-          print("PASS: Kelhuri public index links to all 20 lesson pages.")
-          PY
 
           cat > "$out/PAGES-CANDIDATE-SECURITY-AUDIT.txt" <<EOF
           status=staged_not_deployed

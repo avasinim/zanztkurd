@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
-"""Audit the minimum publication/readiness structure of numbered Laki learner drafts.
-
-This checks document completeness markers and assessment linkage, not linguistic truth.
-"""
+"""Audit document completeness markers for numbered Laki learner drafts, not linguistic truth."""
 from __future__ import annotations
 
 import argparse
@@ -18,7 +15,6 @@ PLACEHOLDER = re.compile(r"\b(?:TODO|TBD|FIXME|PLACEHOLDER)\b", re.I)
 
 def inspect_lesson(course_key: str, lesson: dict) -> dict:
     source_path = ROOT / lesson["sourceFile"]
-    assessment_path = ROOT / lesson["assessmentFile"]
     errors: list[str] = []
     if not source_path.is_file():
         return {"course": course_key, "number": lesson["number"], "source": lesson["sourceFile"],
@@ -42,29 +38,13 @@ def inspect_lesson(course_key: str, lesson: dict) -> dict:
     placeholders = [m.group(0) for m in PLACEHOLDER.finditer(source)]
     if placeholders:
         errors.append("unresolved editorial placeholder token: " + ", ".join(sorted(set(placeholders))))
-    if not assessment_path.is_file():
-        errors.append("matching assessment JSON is missing")
-        question_count = 0
-    else:
-        try:
-            assessment = json.loads(assessment_path.read_text(encoding="utf-8"))
-            question_count = len(assessment.get("questions", [])) if isinstance(assessment.get("questions"), list) else 0
-            if assessment.get("schemaVersion") != 1:
-                errors.append("assessment schemaVersion must be 1")
-            if assessment.get("lessonFile") != source_path.name:
-                errors.append("assessment lessonFile does not match learner draft filename")
-            if question_count < 1:
-                errors.append("assessment must contain at least one question")
-        except (UnicodeDecodeError, json.JSONDecodeError):
-            question_count = 0
-            errors.append("assessment JSON is invalid")
     return {
         "course": course_key,
         "number": lesson["number"],
         "source": lesson["sourceFile"],
         "characters": len(source),
         "closingLine": ending,
-        "assessmentQuestionCount": question_count,
+        "assessmentStatus": "disabled_public_keys_retired",
         "status": "pass" if not errors else "fail",
         "errors": errors,
     }
@@ -80,7 +60,7 @@ def audit() -> dict:
     return {
         "schemaVersion": 1,
         "status": "pass" if len(results) == 49 and failed == 0 else "fail",
-        "scope": "document_structure_and_assessment_linkage_not_linguistic_review",
+        "scope": "document_structure_not_linguistic_review_or_assessment_readiness",
         "lessonCount": len(results),
         "passedLessons": len(results) - failed,
         "failedLessons": failed,
