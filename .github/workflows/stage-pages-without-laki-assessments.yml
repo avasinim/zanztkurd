@@ -115,20 +115,20 @@ jobs:
           answer_heading = re.compile(
               r"(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*(?:key|section))", re.I
           )
+          answer_label = re.compile(
+              r"(?:وەڵامەکان|وەڵام(?:ی\s*(?:ڕاست|چاوەڕوانکراو|ڕێنمایی|ڕاهێنان|نموونە(?:یی)?|شیکاری|تاقیکردنەوە))?|کلیلی\s*وەڵام|کلیلەوەڵام|correct\s*answer)\s*(?:[:：]|(?=\||$))", re.I
+          )
           bold_key_heading = re.compile(
               r"^\s*\*\*(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*\s*$", re.I
           )
-          inline_answer = re.compile(
-              r"(?:وەڵام(?:ەکان|ی(?:\s*(?:ڕاست|ڕاهێنان|نموونە(?:یی)?|شیکاری|تاقیکردنەوە))?)|کلیلی\s*وەڵام|کلیلەوەڵام|correct\s*answer)\s*[:：]", re.I
-          )
+          inline_answer = answer_label
           source_markers = [
-              re.compile(r"(?:وەڵامی\s*(?:ڕاست|ڕاهێنان|نموونە)|وەڵامەکان|کلیلی\s*وەڵام|کلیلەوەڵام)\s*[:：]?", re.I),
+              answer_label,
               re.compile(r"^\s*#{1,6}\s.*(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*(?:key|section))", re.I | re.M),
-              re.compile(r"^\s*\*\*(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*", re.I | re.M),
               re.compile(r"correctOption|answer\s*key|correct\s*answer", re.I),
           ]
           output_markers = [
-              re.compile(r"(?:وەڵامی\s*(?:ڕاست|ڕاهێنان|نموونە(?:یی)?|شیکاری|تاقیکردنەوە)|وەڵامەکان|کلیلی\s*وەڵام|کلیلەوەڵام)\s*[:：]?", re.I),
+              answer_label,
               re.compile(r"^\s*#{1,6}\s.*(?:وەڵامەکان|وەڵامی\s*(?:ڕاهێنان|نموونە(?:یی)?|شیکاری|تاقیکردنەوە)|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*(?:key|section))", re.I | re.M),
               re.compile(r"^\s*\*\*(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*", re.I | re.M),
               re.compile(r"correctOption|answer\s*key|correct\s*answer", re.I),
