@@ -40,7 +40,7 @@ jobs:
           # This field counts markers in the input before filtering; it is audit context, not a pass/fail condition.
           print(f"Source drafts containing configured markers before filtering: {report['sourceFilesWithKeyMarkers']}")
           assert report["remainingKeyMarkerCount"] == 0
-          print("PASS: all 66 source learner drafts are free of configured answer-key markers.")
+          print("PASS: all 66 sanitized learner copies are free of configured answer-key markers.")
           PY
       - name: Build curated, non-deployed Pages candidate
         shell: bash
