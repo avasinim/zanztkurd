@@ -835,3 +835,11 @@
 - Head `09099d11eed804f24243844cad1b35c475bda365`: Stage #252, runtime #682, navigation #9222, pathway #4714 all successful; 15 tests; 66 source drafts, 65 linked sanitized drafts, 0 candidate assessment JSON, 0 remaining key markers.
 - Artifact 18221033753 independently inspected: 295 entries, 65 learner Markdown, archive absent by design; SHA-256 `709f3ba4116f1495a6b28fd97af3a3433f83ad99035341c0af8ab0b5fcd21b2f`.
 - Source assessment JSON 49 and source answer-key exposure 66 remain, gate blocked; staged_not_deployed. PR #705 open/Draft/unmerged. No source cleanup, Git-history rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student data changes.
+
+
+## Laki source-remediation checkpoint — 2026-12-30
+
+- Appendix §82 records Stage #254: four triggered workflows succeeded; 66 source drafts, 66 sanitized copies, 1,171 classified removals, 65 linked learner Markdown files, one intentionally archived source draft, and zero active unlinked drafts.
+- The source exposure gate remains blocked: 49 public assessment JSON files and answer-key markers in all 66 source drafts remain in the public repository. The staged artifact is not a source cleanup or deployment.
+- Dependency scan found active expectations for 49 assessments in the course manifest, content-manifest validator, pathway validator, runtime preview builder, and live dashboard smoke workflow. These must be deliberately separated from lesson metadata and updated before retiring public JSON files; archive records should remain historical evidence.
+- PR #705 remains open, Draft, and unmerged. No main-branch change, source cleanup, history rewrite, force-push, merge, Pages setting, deployment, Supabase, production database, or student-data change was performed.
