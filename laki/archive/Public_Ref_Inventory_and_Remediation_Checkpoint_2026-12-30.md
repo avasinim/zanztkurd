@@ -398,3 +398,16 @@ Using the same fresh branch-ref response (647 matching refs; 564 distinct matchi
 Cumulative observations for this fresh snapshot: positions 121–195 checked (75 tip commits total). Positions 121–162 and 165, 179–180, 190–191 have neither exact target directory (47 trees); positions 163–164, 166–170, 181, and 192 contain both target directories (9 trees); positions 171–178, 182–189, and 193–195 contain learner-draft files only (19 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. Position 192 confirms another Course 2 audit branch retains both public target directories.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Continued fresh-snapshot tree scan: positions 196–200 (2026-12-30)
+
+Using the same fresh branch-ref response (647 matching refs; 564 distinct matching tip SHAs), five additional distinct tip commits were resolved and their recursive Git trees inspected:
+
+- Positions 196–200: all five commit/tree lookups succeeded; 0/5 recursive trees were truncated.
+- All five contain 66 blobs under `laki/learner-drafts/` and 49 blobs under `laki/assessments/`.
+- Refs: `docs/laki-activation-architecture-audit-2026-12-28`, `docs/laki-activation-audit-appendix-2026-12-29`, `docs/laki-archive-49-lesson-preview-audit-2026-12-28`, `docs/laki-archive-assessment-security-audit-2026-12-28`, and `docs/laki-archive-complete-migration-map-2026-12-28`.
+
+Cumulative observations for this fresh snapshot: positions 121–200 checked (80 tip commits total). Positions 121–162 and 165, 179–180, 190–191 have neither exact target directory (47 trees); positions 163–164, 166–170, 181, 192, and 196–200 contain both target directories (14 trees); positions 171–178 and 182–189, 193–195 contain learner-draft files only (19 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. All five additional Laki activation/archive audit branch tips retain both target directories, including all 49 assessment JSON paths.
+
+No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
