@@ -1104,3 +1104,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative positions 121–430:** prior totals through position 420 were 85 neither, 122 full-both, 37 learner-only, and 56 learner-plus-partial-assessment. This batch adds 5 neither, 2 learner-only, 1 learner-plus-partial-assessment, and 2 full-both trees. Corrected totals: **90 neither, 124 full-both, 39 learner-only, 57 learner-plus-partial-assessment** = 310 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 431–440 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 431 | `fix/kelhuri-course-requested-spelling-2026-12-28` | 66 | 49 | both full target directories |
+| 432 | `fix/kelhuri-course-sources-final-lessons-only` | 66 | 49 | both full target directories |
+| 433 | `fix/kelhuri-course-sources-final-lessons-only-v2` | 66 | 49 | both full target directories |
+| 434 | `fix/kurmanji-course-2-keyboard-accessibility-2026-11-21` | 0 | 0 | neither target directory |
+| 435 | `fix/kurmanji-course-overview-keyboard-accessibility-2026-11-21` | 0 | 0 | neither target directory |
+| 436 | `fix/kurmanji-course1-sync-test-content-2026-11-23` | 0 | 0 | neither target directory |
+| 437 | `fix/laki-course1-assessment-parity-lessons01-06-current-main-2026-12-29` | 66 | 49 | both full target directories |
+| 438 | `fix/laki-course1-assessment-parity-lessons03-05-current-main-2026-12-29` | 66 | 49 | both full target directories |
+| 439 | `fix/laki-course1-assessment-parity-lessons3-5-2026-12-29` | 66 | 49 | both full target directories |
+| 440 | `fix/laki-course1-assessment-parity-lessons7-8-2026-12-29` | 66 | 49 | both full target directories |
+
+**Cumulative positions 121–440:** prior totals through position 430 were 90 neither, 124 full-both, 39 learner-only, and 57 learner-plus-partial-assessment. This batch adds 3 neither and 7 full-both trees. Corrected totals: **93 neither, 131 full-both, 39 learner-only, 57 learner-plus-partial-assessment** = 320 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
