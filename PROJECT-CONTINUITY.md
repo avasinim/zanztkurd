@@ -806,3 +806,9 @@
 - Artifact 18221003098 independently inspected: 295 entries, 65 linked learner Markdown, 0 explicit answer labels/key headings/correctOption/grading explanation. SHA-256 `ecea4d277863b2bc3c66f67a354a010430590919ebe3f8c7cb1b2a95abc0571a`.
 - Content preservation checks: Lesson 01 questions 2–6 and answer choices remain while correct-answer lines are removed; mixed question/key heading remains because it contains learner prompts, but its separate key block is removed; nested `٧.١.` key section is removed while following summary remains; Proposed Topic 25 exercises and grading instructions remain.
 - Audit remains staged_not_deployed; source answer-key exposure 66 and public assessment JSON 49 remain, so gate stays blocked. PR #705 open/Draft/unmerged. No source cleanup, Git-history rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student data changes.
+
+
+### 2026-12-30 — Appendix §79 recorded; documentation head CI verified
+- Appendix §79 and this continuity record were committed; latest PR #705 head `a7a29076cc29a92d8b37ef1c1ce00f1a5d43ec3e` has all four workflows completed/success: Stage 52703815487 (#244), Laki runtime preview 52703815413 (#674), lesson navigation 52703815419 (#9214), Laki pathway 52703815501 (#4706).
+- Stage #244: 13 unit tests passed; 66 source and 66 sanitized drafts; 0 remaining key markers; 65 linked learner Markdown; 0 assessment JSON in candidate; source answer-key gate remains blocked; status staged_not_deployed.
+- Artifact 18221741025 was produced by the docs-head Stage run; the code-equivalent artifact from Stage #243 was independently inspected and its SHA-256 and content-preservation checks are recorded in Appendix §79. No deployment, merge, Pages setting, source cleanup, Git-history rewrite, force-push, Supabase, production DB, or student data changes.
