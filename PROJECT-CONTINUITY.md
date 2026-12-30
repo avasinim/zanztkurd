@@ -667,3 +667,11 @@
 - 10 PR heads are diverged/predate that commit: #151, #144, #148, #137, #111, #98, #89, #79, #3, #2. PR #144 still separately contains two teacher-key files in its branch diff.
 - Proposed staged cleanup plan documented in Appendix §56. No PR was closed/merged; no ref/tag/branch/history rewrite/force-push/deployment/Pages settings/Supabase/production DB/student data changed.
 - Appendix §56 commit: `6d8291b2562d50111b98724ddacd3b6c8f2a953f`.
+
+
+### 2026-12-30 — Git refs, tags, releases and fork inventory limits (Appendix §57)
+- Read branch listing pages 1–10 (100 each): at least the first 1,000 branch records were inspected; this is not yet a complete branch inventory.
+- Read Git refs pages 1–6 (100 each): the first 600 refs were all refs/heads/; no tag refs appeared in this inspected range. Releases endpoint returned an empty list.
+- The connector rejected repository tags and forks listing endpoints, so tag and fork inventories remain unverified. A failed endpoint request is not evidence that no tags/forks exist.
+- No ref/branch/tag/fork/PR/file/history rewrite, force-push, merge, deployment, Pages setting, Supabase, production DB, or student-data change was performed. Do not begin history rewrite until complete refs/tags/forks/artifacts coordination is available.
+- Appendix §57 commit: 33ebf9b28f4e8f5df341a1af378ebab62639bc5d.
