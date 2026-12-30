@@ -708,3 +708,25 @@ Fresh branch-ref snapshot: 2,529 public branch refs; 647 matching Laki/course/as
 **Cumulative positions 121–250:** 48 trees contain neither target directory; 54 contain the full 66 learner-draft + 49 assessment inventory; 23 contain learner drafts only; and 5 contain learner drafts plus a partial assessment directory (respectively 2, 3, 4, 5, and 5 JSON files). These categories total 130 inspected distinct tip trees. This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors.
 
 No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 251–260 (2026-12-30)
+
+Fresh branch-ref snapshot: 2,529 public branch refs; 647 matching Laki/course/assessment/answer branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees below fetched successfully and none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 251 | `docs/laki-course2-lesson04-source-boundary-labels-2026-12-28` | 66 | 49 | both full target directories |
+| 252 | `docs/laki-course2-lesson05-assessment-closeout-2026-12-27` | 66 | 6 | learner drafts + partial assessment directory |
+| 253 | `docs/laki-course2-lesson05-audit-backup-2026-12-28` | 66 | 49 | both full target directories |
+| 254 | `docs/laki-course2-lesson05-morphology-gloss-labels-2026-12-28` | 66 | 49 | both full target directories |
+| 255 | `docs/laki-course2-lesson05-pronouns-source-crosscheck-2026-12-28` | 66 | 49 | both full target directories |
+| 256 | `docs/laki-course2-lesson06-assessment-closeout-2026-12-27` | 66 | 7 | learner drafts + partial assessment directory |
+| 257 | `docs/laki-course2-lesson06-demonstratives-crosscheck-2026-12-28` | 66 | 49 | both full target directories |
+| 258 | `docs/laki-course2-lesson07-interrogatives-crosscheck-2026-12-28` | 66 | 49 | both full target directories |
+| 259 | `docs/laki-course2-lesson07-source-gloss-boundaries-2026-12-28` | 66 | 49 | both full target directories |
+| 260 | `docs/laki-course2-lesson09-source-gloss-boundaries-2026-12-28` | 66 | 49 | both full target directories |
+
+**Cumulative positions 121–260:** 48 trees contain neither target directory; 62 contain the full 66 learner-draft + 49 assessment inventory; 23 contain learner drafts only; and 7 contain learner drafts plus a partial assessment directory (2, 3, 4, 5, 5, 6, and 7 JSON files). These categories total 140 inspected distinct tip trees. This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors.
+
+No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
