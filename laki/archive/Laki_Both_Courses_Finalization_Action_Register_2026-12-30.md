@@ -495,3 +495,14 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - کۆمیتی زیادکردنی پاشکۆ: `7c3d9198e1c9d8dc12d4b9f6ed3e0df8caed40c7`.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٢٩. خشتەی یەکگرتووی وانەکانی ٣٢–٣٥ — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- فایل: `Course2_Lessons32-35_Clitics_Adpositions_Consolidated_Crosswalk_2026-12-30.md`.
+- خشتەی هاوتەریبکردنی `DRCT`، `IND`، `PART`، `POST` و `EU?` زیاد کرا؛ جیاوازیی فۆرم، گڵۆس و فەرمانی سەرچاوە ڕوون کراوەتەوە.
+- کێشە هاوبەشەکانی ژمارەکردنی بەش، دووبارەهاتنەوەی کۆتایی، بەڵگەی locator/PDF/دەنگ و گشتاندنی زیاتر لە بەڵگە دیاریکران.
+- کارە ماوەکان بە P0 (ڕێکخستنی دەق و کۆد)، P1 (پشکنینی سەرچاوە)، P2 (runtime/QA/deployment) دابەش کران.
+- ئەم پاشکۆیە تەنیا لە برانچی archive ـە؛ هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا. کۆرس چالاک نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
