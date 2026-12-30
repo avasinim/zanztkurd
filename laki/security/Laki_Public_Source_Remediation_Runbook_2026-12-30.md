@@ -79,3 +79,12 @@ Current residual limitations:
 - Forks, caches, and clones have not been inventoried or purged.
 - PR #151 is closed and unmerged; its 98-file public diff contains two confirmed word-formation answer-key drafts. The branch and historical commits remain public; closure is not erasure.
 - No scored assessment is active; server-side scoring has not been implemented.
+
+
+## 7. Compact-key remediation closeout — 2026-12-30
+
+- PR #718 merged as `04a442d80284ead98c0793ffcbce43eb85120451`. Ten Course 2 learner-draft files had compact answer summaries removed; ten public source-crosscheck archive files had explicit option/key values or answer verdicts redacted. Learner questions and options remain.
+- The sanitizer and publication audit now detect compact numbered option sequences, indexed answer values, and answer-verdict lines. The audit scans all top-level Markdown files in `laki/archive/` as well as manifest sources, learner drafts, and generated HTML.
+- All PR checks passed. Post-merge workflows passed: manifest, navigation, pathway, runtime preview, noindex, live dashboard smoke #52724720133, Laki reader smoke #52724720169, and Pages build/deployment #52724718239.
+- Live dashboard smoke verified all 49 retired assessment URLs return HTTP 404. Laki reader smoke verified same-origin source paths and sample learner documents. Pages deployment completed; this is not evidence of scored quiz activation.
+- Current-tree checks do not erase older Git commits, PR diffs, branches, forks, caches, or clones. Those remain unresolved and require a separate approved history/ref remediation plan.
