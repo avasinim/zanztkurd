@@ -124,7 +124,7 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
             root, preview = self.make_fixture(temp)
             archive = root / 'laki/archive'
             archive.mkdir(parents=True, exist_ok=True)
-            (archive / 'review.md').write_text('1. Claim — ڕاست.\\n2. Claim — هەڵە.', encoding='utf-8')
+            (archive / 'review.md').write_text('## Assessment audit\\n1. Claim — ڕاست.\\n2. Claim — هەڵە.', encoding='utf-8')
             with self.assertRaisesRegex(ValueError, 'Answer-key values remain'):
                 security.audit(root, preview)
 
