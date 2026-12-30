@@ -821,3 +821,9 @@
 - Per-file report: 66 source/sanitized drafts, 1,171 removed lines (69 answer headings, 477 heading-block lines, 156 answer lines, 64 explicit key headings, 398 bold answer-block lines, 7 answer-table lines); 0 remaining key markers.
 - Artifact 18221601540 independently inspected: 295 entries, 65 linked learner Markdown, 0 explicit answer labels/key headings/correctOption/grading explanation; SHA-256 `6168a10558e5c6399418e3ba14b6c74d953acb6a5bdc7bb6b392578df68c9129`. Rubrics and task prompts verified retained in Lesson 05, Lesson 06 and Text Composition.
 - Audit remains staged_not_deployed; source answer-key exposure 66 and public assessment JSON 49 remain, gate blocked. PR #705 open/Draft/unmerged. No source cleanup, Git-history rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student data changes.
+
+
+### 2026-12-30 — Appendix §80 documentation head CI verified
+- Latest docs head `a4b4018187a6622463eb338edf658a669214a2ce`: Stage run 52704680341 (#250), Laki runtime preview 52704680415 (#680), lesson navigation 52704680323 (#9220), Laki pathway 52704680411 (#4712) all completed/success.
+- Stage #250 reconfirmed 15 tests, 66 source/sanitized drafts, 1,171 classified removals, 0 remaining key markers, 65 linked learner Markdown, candidate assessment JSON=0, source assessment JSON=49, gate=blocked, status=staged_not_deployed.
+- PR #705 remains open/Draft/unmerged. No deployment, source cleanup, Git-history rewrite, force-push, merge, Pages setting, Supabase, production DB, or student data changes.
