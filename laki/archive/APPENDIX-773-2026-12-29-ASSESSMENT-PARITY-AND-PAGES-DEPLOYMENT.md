@@ -418,6 +418,37 @@
 ### دووبارەبوونەوەی پشتڕاستکراوە
 - فایلەکانی Course1 Lesson07، Lesson08 و Lesson09 لە PR #703 و #687 هەردووکیاندا هەن.
 - فایلەکانی Course2 Lesson20 لە PR #700 و #663 هەردووکیاندا هەن.
+### لیستی ناوی ٢٩ فایلە جیاوازەکان
+- `laki/assessments/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson03_Harsini_Adpositions_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson07_Harsini_Interrogatives_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson14_Harsini_Complex_Verbs_Light_Verbs_and_Particles_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson15_Harsini_Present_Clitic_Copula_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson16_Harsini_Discourse_Particles_and_Additive_Clitic_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson17_Harsini_Personal_Endings_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson18_Harsini_Infinitive_and_Past_Participle_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson19_Harsini_Preterite_and_Imperfect_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson20_Harsini_Perfect_and_Pluperfect_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson25_Harsini_Passive_Constructions_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson26_Harsini_Reflexive_and_Reciprocal_Forms_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson27_Harsini_Relative_and_Demonstrative_Particles_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson28_Harsini_Verb_Bin_Become_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson29_Harsini_Modal_and_Negative_Prefixes_Learner_Draft_2026-12-21.json`
+- `laki/assessments/Course2_Lesson30_Harsini_Adjectives_Used_Adverbially_Learner_Draft_2026-12-22.json`
+- `laki/assessments/Course2_Lesson31_Harsini_Negative_Indefinites_Learner_Draft_2026-12-22.json`
+- `laki/assessments/Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.json`
+- `laki/assessments/Course2_Lesson34_Harsini_Circumpositions_Postposed_Clitics_Learner_Draft_2026-12-22.json`
+- `laki/assessments/Course2_Lesson35_Harsini_Secondary_Prepositions_Arin_Varin_Learner_Draft_2026-12-22.json`
+- `laki/assessments/Course2_Lesson36_Harsini_Disjunctive_and_Negative_Paired_Conjunctions_Learner_Draft_2026-12-22.json`
+- `laki/assessments/Course2_Lesson37_Harsini_Postverbal_Particles_Functions_Learner_Draft_2026-12-22.json`
+- `laki/assessments/Course2_Lesson39_Harsini_Definite_Suffix_vs_Clitic_A_Learner_Draft_2026-12-22.json`
+- `laki/assessments/Course2_Lesson40_Harsini_Indefinite_Suffixes_E_I_IK_Learner_Draft_2026-12-22.json`
+
 ### بڕیاری پاراستن
 - هەموو ئەم assessment JSON ـانە بە دۆخی ئێستای client artifact نابێت بڵاو بکرێنەوە، چونکە کلیلی وەڵام و ڕوونکردنەوە لە هەمان JSON ـی خوێندکاردا دەردەکەون.
 - learner payload تەنها prompt و optionsی پێویست بۆ خوێندکار هەڵبگرێت؛ key و grading explanation تەنها لە serverی پشتڕاستکراو و پاش authorization بمێننەوە.
