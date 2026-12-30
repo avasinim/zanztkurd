@@ -623,3 +623,12 @@
 - لە headی `7a75e510da0785997938e99f1e55c91a76b74a51` هەموو ٣ workflowی triggerکراو completed/success بوون: validate `52700657318`، Stage `52700657355`، preview-adapter `52700657110`؛ Laki pathway لەم کۆمیتە docs-only ـەدا trigger نەبوو و Supabase Preview skipped بوو.
 - PR #705 هێشتا open/Draft و merge نەکراوە. ئەم CIیە تەنها دروستی فایلەکانی پاشکۆ و workflowی Stage پشتڕاست دەکاتەوە؛ هیچ deployment یان پاککردنەوەی source/Git history پشتڕاست ناکاتەوە.
 - هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+
+## ٧٦. دۆزینەوەی وەڵامی ڕێنمایی لە ٩ دەقی فێرخواز و چاکسازیی فلتەر (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە پشکنینی گشتیی ٦٦ فایلەی learner Markdown لە Stage artifactی پێشوو، نیشانەی «وەڵامی ڕێنمایی» لە ٩ فایلدا دۆزرایەوە؛ ئەم نیشانەیە لە KEY_TERMSی فلتەری پێشوودا نەبوو، بۆیە marker scanی پێشوو ئەم جۆرە وەڵامەی نەدۆزیبووەوە.
+- نموونەکان لە وانەکانی ٦–١٠ و ١٢، ٣٩ و ٤٠ی کۆرسی دووەم و فایلێکی پێشنیاری بنەماکانی مۆرفۆلۆژیدا بوون. لە چەند فایلێکدا وەڵامەکان بە شێوەی bullet لە ژێر ئەو سەردێڕەدا بەردەوام بوون؛ لە دوو فایلدا وەڵامی ڕێنمایی لە هەمان هێڵی سەردێڕدا نووسرابوو.
+- scripts/sanitize_laki_learner_drafts.py نوێکرایەوە: «ڕێنمایی» زیاد کرا بۆ وەشانەکانی KEY_TERMS و ناسینەوەی سەردێڕی bold کرا بە شێوەی prefix، بۆ ئەوەی هەموو بلوکی وەڵامی ڕێنمایی تا سەردێڕی Markdownی داهاتوو بسڕدرێتەوە، نەک تەنیا هێڵی سەردێڕ.
+- تاقیکردنەوەی regression زیاد کرا بۆ دڵنیابوون لە سڕینەوەی وەڵامەکان و پاراستنی وانە/سەردێڕی داهاتوو. کۆمیتەکانی script و test: be44f35c2472b234986ecaeab74ab37e7236e6ed و 212464f8db38535bb3b4bc6bf19d72c6836045db.
+- دۆخی پشتڕاستکردنەوە: لەم خاڵەدا تاقیکردنەوەی CI بۆ headی نوێ هێشتا نەگەیشتووە؛ بۆیە ئەم چاکسازییە بە «جێبەجێکراو، چاوەڕوانی CI» تۆمار دەکرێت. ئەرتیفاکتی پێشوو بەهۆی ئەم دۆزینەوەیەوە نابێت بە پاکیی تەواو وەربگیرێت و پێویستە دوای CIی سەرکەوتوو Stageی نوێ دروست و پشکنین بکرێت.
+- PR #705 هێشتا open/Draft و merge نەکراوە. هیچ source cleanup، history rewrite، force-push، merge، deployment، Pages setting، Supabase، production DB یان student data نەگۆڕدرا.
