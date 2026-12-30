@@ -487,3 +487,11 @@
 - PR #723 بە دوو گۆڕانکاریی docs یەکخرایەوە: `3b12214a66ff0af50f8f28efe4ffa141a051c0f4`. شەش workflow ـی pull_request ـی بەردەست success بوون؛ migration replay trigger نەبوو چونکە فایلە trigger ـەکانی نەگۆڕابوون.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-2026-12-30-COURSE-STATIC-VERIFICATION.md`.
 - هیچ production DB/Supabase، migration، داتای قوتابی، secret یان setting دەست‌کاری نەکرا.
+
+
+## پاشکۆی #775 — بڵاوکردنەوە و live smoke ـی کەڵهوڕ (2026-12-30)
+- دوای PR #724، Pages build/deploy run 52742043117 و live dashboard smoke run 52742049473 هەردووکیان success بوون؛ هەموو ٧ workflow ـی pushیش success بوون.
+- Live smoke، dashboard/student-dashboard/learning/catalog، index ـی کۆرسی کەڵهوڕ، ١٢ وانەی ڕێنووس و ٢٠ وانەی ڕێزمان بە HTTP 200 دەپشکنێت؛ ٤٩ assessment URL ـی کۆن بە HTTP 404.
+- Browser smoke ڕێڕەوی legacy dashboard → student-dashboard → auth و پاراستنی query/hash و next target تاقی دەکاتەوە؛ ئەمە تاقیکردنەوەی authenticated learner نییە.
+- وردەکاری لە `courses/kelhuri-grammar/APPENDIX-2026-12-30-COURSE-STATIC-VERIFICATION.md`.
+- هیچ production DB/Supabase، migration، داتای قوتابی، secret یان setting دەست‌کاری نەکرا.
