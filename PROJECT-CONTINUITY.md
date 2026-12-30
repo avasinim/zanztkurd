@@ -659,3 +659,11 @@
 - Representative current `main` JSON checks: Course 1 Lesson 01, Course 2 Lesson 20, and Course 2 Lesson 40 each contain 5 questions with `correctOption` and `explanation`. Their “Learner_Draft” filenames do not make them safe for client publication.
 - Public Git history cannot be made safe by only removing current files or excluding JSON from a Pages artifact. Requires coordinated history/ref/fork/PR cleanup plan and fresh server-only assessment keys; no rewrite, force-push, file deletion, merge, deployment, Supabase/production DB/student-data change was performed.
 - Appendix §55 commit: `ef085a1614b116e08efece8e91eac129c1fa06bf`.
+
+
+### 2026-12-30 — Open PR ancestry map for Laki history cleanup (Appendix §56)
+- Compared every one of the repository's 40 open PR head SHAs against the first public Laki assessment commit `b9de00ad1dd8a1cecbaddc6b8d82389842c7a72d`.
+- 30 PR heads contain that commit in ancestry: #707, #706, #705, #704, #703, #702, #701, #700, #699, #698, #697, #696, #695, #694, #693, #687, #668, #667, #666, #665, #664, #663, #661, #660, #659, #654, #653, #596, #469, #651. This is ancestry exposure, not a claim that all 30 introduced answer keys.
+- 10 PR heads are diverged/predate that commit: #151, #144, #148, #137, #111, #98, #89, #79, #3, #2. PR #144 still separately contains two teacher-key files in its branch diff.
+- Proposed staged cleanup plan documented in Appendix §56. No PR was closed/merged; no ref/tag/branch/history rewrite/force-push/deployment/Pages settings/Supabase/production DB/student data changed.
+- Appendix §56 commit: `6d8291b2562d50111b98724ddacd3b6c8f2a953f`.
