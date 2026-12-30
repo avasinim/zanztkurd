@@ -1591,3 +1591,39 @@ A new draft PR was created from the latest `main` to avoid the one-commit migrat
 - Security report: `publicRepositoryAssessmentFiles=0`, `publicSourceContainsAnswerKeys=false`, `historicalGitExposure=not_purged_or_verified`, `scoredQuizSafeToDeploy=false`, and `assessmentRuntime=disabled_public_keys_retired_server_scoring_not_implemented`.
 
 This is a test-only preview, not production import or course activation. Structural fidelity is not linguistic/academic approval. The PR remains Draft and unmerged. No database writes or Pages deployment occurred. Historical Git exposure, forks/caches/clones, server-side scoring, course registry IDs, and 49 production lesson mappings remain unresolved.
+
+
+## Refreshed Supabase registration and migration inventory — Laki activation gate (2026-12-30)
+
+Read-only checks were run against the active production project `zanztkurd` (`hjpmorabqdhuchpnowiw`) and test project `zanztkurd-kurmanji-test` (`juwsjljbdwyncicybwoq`). Both report `ACTIVE_HEALTHY`.
+
+### Live course registry / lesson-content join
+
+The same read-only query was run in both projects:
+
+```sql
+select c.id, c.title, c.total_lessons,
+       count(lc.lesson_key) as registered_lesson_content_rows
+from public.courses c
+left join public.lesson_content lc on lc.course_id = c.id
+group by c.id, c.title, c.total_lessons
+order by c.title;
+```
+
+- No Laki course row exists in either production or test.
+- No Laki lesson-content row exists in either project.
+- Production currently has six course rows. The Kelhuri course row has 20 expected lessons but 0 joined `lesson_content` rows; this is separate from Laki and is not counted as Laki activation.
+- Test currently has six course rows; its listed lesson-content rows belong to the existing Kurmanji courses. No Laki registry or lesson rows appear.
+- Therefore the 49 Laki lesson previews are not registered or available through the production learner progression system.
+
+### Remote migration inventory
+
+- Production: 65 applied migration records; latest `20261226124934 enable_kelhuri_grammar_progress`.
+- Test: 38 applied migration records; latest `20261226112821 grant_lesson_prefix_helper_to_authenticated`.
+- Shared migration names: 17; all 17 have different version IDs between production and test.
+- Production-only migration names: 48; test-only migration names: 21.
+- No migration name containing `laki` appears in either remote history.
+
+These are remote migration-history facts, not proof of SQL equivalence or an instruction to repair the histories. Given the existing history drift and unresolved source provenance, do not apply a Laki migration, run `db push`, use migration repair, or perform direct DDL until the original migration provenance and environment-specific schema differences are reconciled.
+
+No database objects, course rows, lesson-content rows, enrollments, or learner progress records were changed by this audit.
