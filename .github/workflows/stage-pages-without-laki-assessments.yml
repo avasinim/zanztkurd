@@ -107,8 +107,8 @@ jobs:
           output = root / os.environ["RUNNER_TEMP"] / "pages-candidate/laki/learner-drafts"
           linked = set()
           policies = {
-              "1": (20, re.compile(r"^Course1_(?!Letter_Grapheme_Sound_and_Phoneme_)[A-Za-z0-9_-]+\\.md$")),
-              "2": (45, re.compile(r"^Course2_(?:Lesson[0-9]{2}_[A-Za-z0-9_-]+|Proposed_[A-Za-z0-9_-]+|Supplementary_[A-Za-z0-9_-]+)\\.md$")),
+              "1": (20, re.compile(r"^Course1_(?!Letter_Grapheme_Sound_and_Phoneme_)[A-Za-z0-9_-]+\.md$")),
+              "2": (45, re.compile(r"^Course2_(?:Lesson[0-9]{2}_[A-Za-z0-9_-]+|Proposed_[A-Za-z0-9_-]+|Supplementary_[A-Za-z0-9_-]+)\.md$")),
           }
           for course, (expected_count, allowed) in policies.items():
               parser = CourseLinks()
