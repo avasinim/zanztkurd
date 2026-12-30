@@ -711,3 +711,11 @@
 - کۆمیتەکان: sanitizer `7e68011bebe01a6ce79d1740a0184dced3187139`؛ regression test `939892648299d80135ad26eb23cc89013e0e0da4`. Headی PR #708: `939892648299d80135ad26eb23cc89013e0e0da4`.
 - لە کاتی تۆمارکردنی ئەم بەشەدا پێنج workflowی نوێ trigger کراون و هێشتا هەموویان کۆتاییان نەهاتووە؛ بۆیە هیچ بانگەشەیەک لەسەر سەرکەوتنیان ناکرێت تا logی کۆتایی بپشکنرێت.
 - PR #708 هێشتا open/Draft/unmerged ـە. ٤٩ assessment JSONی گشتی هێشتا لە sourceدا ماونەتەوە؛ gate بەردەوام blocked ـە. هیچ deployment، Pages setting، Supabase، production DB، student data، Git history rewrite یان force-push نەکرا.
+
+
+## ٨٦. CIی دووبارەی sanitizer دوای چاکسازیی rubric (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە headی PR #708 `939892648299d80135ad26eb23cc89013e0e0da4` هەموو پێنج workflow completed/success بوون: Stage #277 (`52711449429`)، content manifest #164، runtime preview #707، lesson navigation #9247 و Laki pathway #4739.
+- Stage #277 تاقیکردنەوەی ١٧/١٧ سەرکەوتوو کرد؛ تاقیکردنەوەی نوێ bullet-prefixed rubric و teacher note بە شێوازی `-**...` پشتڕاست دەکاتەوە. پشکنینی Stage دەڵێت `Source drafts containing configured markers before filtering: 0` و هەموو ٦٦ کۆپیی پاککراو لە markerی ڕێکخراوی answer-key پاکن.
+- Candidate هێشتا ٠ assessment JSON هەیە، source هێشتا ٤٩ assessment JSONی گشتی هەیە؛ `status=staged_not_deployed`، `deployment=not_performed`، `pages_settings=unchanged`. Artifact ID `18223808279`، قەبارە 706,514 bytes.
+- PR #708 هێشتا open/Draft/unmerged ـە. ئەم سەرکەوتنە CI و stagingە، نەک بڵاوکردنەوە یان داخستنی هەموو مەترسییەکان؛ ٤٩ assessment JSON و raw-reader source path هێشتا پێویستیان بە remediationی جیاواز هەیە. هیچ production DB، Supabase، student data، deployment، Pages settings، history rewrite یان force-push نەگۆڕدرا.
