@@ -123,3 +123,20 @@ Before any future scored release, the generic browser-scoring/write path must ei
 Supabase's current guidance distinguishes a user JWT from a publishable API key and notes that privileged server clients bypass RLS; therefore the implementation must authenticate the user separately and scope any privileged operation to the verified user. The project's current JWT signing mode and actual deployed policies still require a test-environment verification before selecting the Edge Function auth wrapper. References: https://supabase.com/docs/guides/functions/auth and https://supabase.com/docs/guides/functions/auth-headers.
 
 This is a repository/code and recovered-schema review only. No browser runtime, SQL, migration, Edge Function, Supabase project, or student record was changed.
+
+
+## Edge Function feasibility review — existing project patterns and JWT compatibility
+
+Repository inspection found only two deployed-source Edge Function implementations: `translate-page` and `translate-text`. Both enforce origin/method/body-shape limits, but neither authenticates a signed-in user or authorizes course enrollment. Origin/CORS checks are not user authentication. No Laki scoring function or repository-pinned `supabase/config.toml` was found. Consequently, the existing translation functions are not a safe drop-in template for scoring.
+
+The current Laki candidate remains `proposal_only_not_active` and explicitly declares `assessmentRuntime=not_integrated_client_side_reader_only`. Keep that invariant until a separately reviewed scoring endpoint and its tests exist.
+
+Current Supabase documentation (checked 2026-12-30) recommends `@supabase/server` with `withSupabase({ auth: 'user' })` for signed-in user requests, leaving platform `verify_jwt` enabled by default and using the user-scoped `ctx.supabase` client for RLS-protected operations. The privileged `ctx.supabaseAdmin` bypasses RLS and must only be used for narrowly scoped server operations with identity derived from verified claims. Important compatibility gate: Supabase's current `auth: 'user'` wrapper expects asymmetric JWT signing keys; if this project still uses the legacy HS256 JWT secret, that wrapper rejects those tokens. Before choosing the implementation, verify the project's current JWT signing mode in the test project and choose either the supported user-auth wrapper or a carefully tested legacy-token `getUser(token)` flow. Never disable JWT verification merely to silence a 401 without adding equivalent in-handler authentication.
+
+Official references reviewed:
+- https://supabase.com/docs/guides/functions/auth
+- https://supabase.com/docs/guides/functions/auth-headers
+- https://supabase.com/docs/guides/functions/auth-legacy-jwt
+- https://supabase.com/docs/guides/database/postgres/row-level-security
+
+Implementation acceptance criteria remain: verify caller identity; derive user ID from verified claims, never request JSON; check active enrollment and lesson/assessment version; accept only assessment ID/version plus selected option IDs; grade with fresh private keys; persist through server-only least-privilege code; return only attempt summary; rate-limit and reject replay/retired versions; test unauthorized, unenrolled, cross-user, malformed, duplicate, retired-version, and key-leak cases. No Edge Function, config, migration, SQL, Supabase project, or student data was changed in this review.
