@@ -972,3 +972,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative positions 121–370:** prior totals through position 360 were 58 neither, 105 full-both, 30 learner-only, and 47 learner-plus-partial-assessment. This batch adds 1 neither tree and 9 learner-plus-partial-assessment trees (14–22 assessment JSON files). Corrected totals: **59 neither, 105 full-both, 30 learner-only, 56 learner-plus-partial-assessment** = 250 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 371–380 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 371 | `feat/laki-runtime-content-manifest-2026-12-28` | 66 | 49 | both full target directories |
+| 372 | `feat/laki-runtime-contract-candidate-2026-12-28` | 66 | 49 | both full target directories |
+| 373 | `feat/laki-test-only-markdown-adapter-2026-12-28` | 66 | 49 | both full target directories |
+| 374 | `feat/publish-laki-course-overviews-2026-12-16` | 0 | 0 | neither target directory |
+| 375 | `feat/publish-laki-course-previews-2026-12-16` | 0 | 0 | neither target directory |
+| 376 | `feature/kurmanji-dengnasi-course-package-2026-11-24` | 0 | 0 | neither target directory |
+| 377 | `fix/assessment-team-weblog-skip-navigation-2026-11-21` | 0 | 0 | neither target directory |
+| 378 | `fix/catalog-kalhuri-course-route` | 66 | 0 | learner drafts only |
+| 379 | `fix/catalog-kelhuri-course-discovery-2026-12-28` | 66 | 49 | both full target directories |
+| 380 | `fix/catalog-remove-duplicate-course-panels` | 66 | 49 | both full target directories |
+
+**Cumulative positions 121–380:** prior totals through position 370 were 59 neither, 105 full-both, 30 learner-only, and 56 learner-plus-partial-assessment. This batch adds 4 neither trees, 5 full-both trees, and 1 learner-only tree. Corrected totals: **63 neither, 110 full-both, 31 learner-only, 56 learner-plus-partial-assessment** = 260 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
