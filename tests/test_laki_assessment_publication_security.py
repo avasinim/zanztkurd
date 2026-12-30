@@ -1,67 +1,60 @@
 import json
-import sys
 import tempfile
 import unittest
 from pathlib import Path
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
-sys.path.insert(0, str(ROOT / "scripts"))
+sys.path.insert(0, str(ROOT / 'scripts'))
 import audit_laki_assessment_publication_security as security
 
-
 class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
-    def test_real_preview_is_explicitly_not_scored_quiz_ready(self):
-        manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
-        self.assertEqual(sum(len(c["lessons"]) for c in manifest["courses"]), 49)
+    def make_fixture(self, directory, assessment_files=()):
+        root = Path(directory)
+        (root / 'laki').mkdir(parents=True, exist_ok=True)
+        (root / 'laki/course-content-manifest.json').write_text(json.dumps({'status': 'content_inventory_only_not_runtime_activation', 'courses': [{'courseKey': 'laki-course-1', 'lessons': [{'sourceFile': 'laki/learner-drafts/lesson.md'}]}]}), encoding='utf-8')
+        for name in assessment_files:
+            path = root / 'laki/assessments' / name
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text('{}', encoding='utf-8')
+        preview = root / 'preview.json'
+        preview.write_text(json.dumps({'status': 'test_only_preview_not_database_import', 'lessons': [{'candidateLessonKey': f'lesson-{i:02d}', 'content_html': '<p>Lesson body</p>'} for i in range(1, 50)]}), encoding='utf-8')
+        return root, preview
+
+    def test_retired_public_assessments_and_clean_preview_pass(self):
         with tempfile.TemporaryDirectory() as temp:
-            preview_path = Path(temp) / "preview.json"
-            preview = {
-                "status": "test_only_preview_not_database_import",
-                "lessons": [
-                    {"candidateLessonKey": f"lesson-{i:02d}", "content_html": "<p>Lesson body</p>"}
-                    for i in range(1, 50)
-                ],
-            }
-            preview_path.write_text(json.dumps(preview), encoding="utf-8")
-            report = security.audit(ROOT, preview_path)
-        self.assertEqual(report["publicRepositoryAssessmentFiles"], 49)
-        self.assertEqual(report["learnerHtmlAnswerKeyStructureLeakCount"], 0)
-        self.assertGreater(report["answerKeyFieldsInPublicSource"], 0)
-        self.assertEqual(report["gradingExplanationFieldsInPublicSource"], report["assessmentQuestionCount"])
-        self.assertTrue(report["publicSourceContainsGradingMaterial"])
-        self.assertFalse(report["scoredQuizSafeToDeploy"])
+            root, preview = self.make_fixture(temp)
+            report = security.audit(root, preview)
+        self.assertEqual(report['publicRepositoryAssessmentFiles'], 0)
+        self.assertEqual(report['learnerPreviewCount'], 49)
+        self.assertEqual(report['learnerHtmlAnswerKeyStructureLeakCount'], 0)
+        self.assertEqual(report['historicalGitExposure'], 'not_purged_or_verified')
+        self.assertFalse(report['scoredQuizSafeToDeploy'])
 
-    def test_rejects_answer_key_that_does_not_match_an_option(self):
-        manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
-        assessment_path = ROOT / manifest["courses"][0]["lessons"][0]["assessmentFile"]
-        assessment = json.loads(assessment_path.read_text(encoding="utf-8"))
-        assessment["questions"][0]["correctOption"] = "not-an-option"
-        with self.assertRaisesRegex(ValueError, "does not match"):
-            security.validate_assessment(assessment, assessment_path)
+    def test_rejects_any_remaining_public_assessment_json(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, preview = self.make_fixture(temp, ('lesson-01.json',))
+            with self.assertRaisesRegex(ValueError, 'remains in the repository'):
+                security.audit(root, preview)
 
-    def test_rejects_duplicate_question_ids(self):
-        manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
-        assessment_path = ROOT / manifest["courses"][0]["lessons"][0]["assessmentFile"]
-        assessment = json.loads(assessment_path.read_text(encoding="utf-8"))
-        assessment["questions"][1]["id"] = assessment["questions"][0]["id"]
-        with self.assertRaisesRegex(ValueError, "duplicate question ID"):
-            security.validate_assessment(assessment, assessment_path)
+    def test_rejects_manifest_assessment_linkage(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, preview = self.make_fixture(temp)
+            path = root / 'laki/course-content-manifest.json'
+            data = json.loads(path.read_text(encoding='utf-8'))
+            data['courses'][0]['lessons'][0]['assessmentFile'] = 'laki/assessments/lesson.json'
+            path.write_text(json.dumps(data), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'still links'):
+                security.audit(root, preview)
 
     def test_rejects_answer_key_structure_in_learner_html(self):
         with tempfile.TemporaryDirectory() as temp:
-            preview_path = Path(temp) / "preview.json"
-            preview = {
-                "status": "test_only_preview_not_database_import",
-                "lessons": [
-                    {"candidateLessonKey": f"lesson-{i:02d}", "content_html": "<p>Lesson body</p>"}
-                    for i in range(1, 50)
-                ],
-            }
-            preview["lessons"][0]["content_html"] += "<p>correctOption</p>"
-            preview_path.write_text(json.dumps(preview), encoding="utf-8")
-            with self.assertRaisesRegex(ValueError, "leaked"):
-                security.audit(ROOT, preview_path)
+            root, preview = self.make_fixture(temp)
+            data = json.loads(preview.read_text(encoding='utf-8'))
+            data['lessons'][0]['content_html'] += '<p>correctOption</p>'
+            preview.write_text(json.dumps(data), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'leaked'):
+                security.audit(root, preview)
 
-
-if __name__ == "__main__":
+if __name__ == '__main__':
     unittest.main()
