@@ -180,3 +180,11 @@
 - شکستی ناوخۆیی smoke check تەنها لە دوو assessmentی لەکی دەرکەوت: `Course1_Lesson03_Harsin_Consonant_System...` لە JSON ـدا ٣ پرسیاری هەبوو و `Course1_Lesson05_Harsin_Short_I_Deletion...` شەش پرسیاری هەبوو؛ بەڵام assertionی workflow بە هەڵە/بە شێوەیەکی توند `len(questions)==5` داوا دەکات. schemaVersion=1 و correctOption ـەکان لە هەردوو فایلەکەدا هەبوون؛ کێشەکە ژمارەی پرسیارەکانە.
 - ئەم شکستیە بەڵگەی کێشەی کۆرسەکانی کەڵهوڕی نییە؛ هیچ assertion ـێکی کەڵهوڕی لە log ـەکەدا شکستی نەهێنا. assessment ـەکانی لەکی دەستکاری نەکران و ژمارەی پرسیار بە خەیاڵ زیاد/کەم نەکرا.
 - PR #705 هێشتا open، Draft، merged=false و mergeable=true بوو؛ head `eb990efd5f03482d0a6e51144303a8f4336a56f8` و چوار CIی ئەو head ـە completed/success بوون. هیچ merge، deployment، Pages setting، production DB، migration، student data یان secret دەستکاری نەکرا.
+
+
+## ٢٩. پشکنینی پاراستنی answer key لە candidateی Pages (#704) — 2026-12-30
+- PR #704 لە headی `b4103c4be96065dda44a9e1226c3b3f0a6f32852` چوار workflowی CIی completed/success هەبوو: curated Pages staging (run 127)، Laki test-only runtime preview (run 555)، lesson navigation (run 9095)، و Laki pathway integration (run 4587). PR هێشتا open/Draft و merged=false ـە.
+- run 127 candidateی stagingی 707,663 bytes دروست کرد؛ log دەڵێت ٤٩ assessmentی JSON لە candidate لابراون، تەنها reader.html لە بەشی Laki ماوەتەوە، و ٢٠ وانەی کەڵهوڕی لەگەڵ index ـەکە پارێزراون. deployment نەکرا؛ prepare/deploy skipped بوون.
+- بەڵام بانگەشەی log کە `Original public Markdown files with answer-key markers: 0` لەگەڵ ناوەڕۆکی فایلە سەرچاوەکان ناگونجێت. پشکنینی سەربەخۆی فایلەکانی Course1 Lesson 01، Course1 Lesson 03 و Course2 Lesson 01 لە هەمان شاخەی PR #704دا بە ڕوونی `وەڵامی ڕاست`، `کلیلی وەڵام` و کلیلی وەڵامی ناوەڕۆکی وانەکان دۆزییەوە.
+- بۆیە ئەنجامی صفر لە source-answer-key-exposure-count نابێت وەک بەڵگەی پاکبوونی سەرچاوە یان ئامادەبوونی deployment وەربگیرێت. هەروەها لە candidate ـی دروستکراودا دەبێت هەمان نموونەکان دووبارە پشکنین بکرێنەوە بۆ دڵنیایی لەوەی کلیلی وەڵام لە دەقی فێرخوازدا نەماوەتەوە؛ CI success بە تەنیا ئەو دڵنیاییە نادات.
+- بڕیاری پاراستن: PR #704 Draft دەمێنێتەوە؛ هیچ merge، deployment یان چالاککردنی assessment ڕێگەپێدراو نییە تا detector ـەکە لەسەر نموونەیەکی ناسراوی answer-key و فایلەکانی candidate بە تاقیکردنەوەی دڵنیایی پشتڕاست بکرێتەوە. هیچ فایلێک لە assessment یان source drafts لەم پشکنینەدا دەستکاری نەکرا.
