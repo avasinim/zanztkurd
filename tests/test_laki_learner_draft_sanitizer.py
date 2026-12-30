@@ -46,6 +46,25 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("## سەرچاوەکان", cleaned)
         self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
 
+    def test_removes_inline_bold_guided_answer_section(self):
+        source = (
+            "## ڕاهێنان\n"
+            "پرسیار: کامەیان دروستە؟\n"
+            "**وەڵامی ڕێنمایی ڕاهێنانی زیادە:**\n"
+            "- ١. وەڵامی یەکەم و هۆکاری ورد.\n"
+            "- ٢. وەڵامی دووەم و بەڵگەکەی.\n"
+            "## تاقیکردنەوە\n"
+            "پرسیاری فێرخواز بمێنێتەوە.\n"
+        )
+        cleaned = sanitize(source)
+        self.assertIn("پرسیار:", cleaned)
+        self.assertNotIn("وەڵامی ڕێنمایی", cleaned)
+        self.assertNotIn("وەڵامی یەکەم", cleaned)
+        self.assertNotIn("وەڵامی دووەم", cleaned)
+        self.assertIn("## تاقیکردنەوە", cleaned)
+        self.assertIn("پرسیاری فێرخواز بمێنێتەوە.", cleaned)
+        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+
     def test_keeps_ordinary_discussion_of_the_word_answer(self):
         source = "## وانە\nوشەی وەڵام لە گفتوگۆدا بەکاردێت.\n"
         cleaned = sanitize(source)
