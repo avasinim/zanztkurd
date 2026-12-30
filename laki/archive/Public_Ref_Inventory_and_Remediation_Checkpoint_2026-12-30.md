@@ -1060,3 +1060,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative positions 121–410:** prior totals through position 400 were 70 neither, 117 full-both, 37 learner-only, and 56 learner-plus-partial-assessment. This batch adds 7 neither and 3 full-both trees. Corrected totals: **77 neither, 120 full-both, 37 learner-only, 56 learner-plus-partial-assessment** = 290 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 411–420 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 411 | `fix/course2-lesson05-ezafe-clarity-2026-11-23` | 0 | 0 | neither target directory |
+| 412 | `fix/course2-lesson05-pronoun-alternation-direct-object-2026-12-28` | 66 | 49 | both full target directories |
+| 413 | `fix/course2-lesson06-scope-refresh-2026-11-23` | 0 | 0 | neither target directory |
+| 414 | `fix/course2-lesson07-pronouns-ergativity-2026-11-23` | 0 | 0 | neither target directory |
+| 415 | `fix/course2-lesson08-har-emphatic-function-precision-2026-12-28` | 66 | 49 | both full target directories |
+| 416 | `fix/course2-lesson09-aspect-gloss-2026-11-23` | 0 | 0 | neither target directory |
+| 417 | `fix/course2-lesson10-nonverbal-negation-2026-11-23` | 0 | 0 | neither target directory |
+| 418 | `fix/course2-lesson11-source-correction-2026-11-23` | 0 | 0 | neither target directory |
+| 419 | `fix/course2-lesson12-review-classification-2026-11-23` | 0 | 0 | neither target directory |
+| 420 | `fix/course2-lessons09-11-sorani-spelling-2026-11-23` | 0 | 0 | neither target directory |
+
+**Cumulative positions 121–420:** prior totals through position 410 were 77 neither, 120 full-both, 37 learner-only, and 56 learner-plus-partial-assessment. This batch adds 8 neither and 2 full-both trees. Corrected totals: **85 neither, 122 full-both, 37 learner-only, 56 learner-plus-partial-assessment** = 300 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
