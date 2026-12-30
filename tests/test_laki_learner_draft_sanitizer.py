@@ -192,6 +192,32 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("- ب) بە توانای جیاکردنەوەی واتا", cleaned)
         self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
+    def test_bold_answer_options_do_not_end_answer_key_blocks(self):
+        heading_block = sanitize(
+            "### کلیلی وەڵام\\n"
+            "**A) وەڵامی نهێنیی یەکەم**\\n"
+            "**B. وەڵامی نهێنیی دووەم**\\n"
+            "**ئەرکی فێرخواز**\\n"
+            "پرسیاری فێرکاری بمێنێتەوە.\\n"
+        )
+        self.assertNotIn("وەڵامی نهێنیی یەکەم", heading_block)
+        self.assertNotIn("وەڵامی نهێنیی دووەم", heading_block)
+        self.assertIn("**ئەرکی فێرخواز**", heading_block)
+        self.assertIn("پرسیاری فێرکاری بمێنێتەوە.", heading_block)
+
+        bold_block = sanitize(
+            "**کلیلی وەڵام**\\n"
+            "**١. وەڵامی نهێنیی سێیەم**\\n"
+            "**٢) وەڵامی نهێنیی چوارەم**\\n"
+            "**تێبینیی مامۆستا**\\n"
+            "ئەم تێبینییە بمێنێتەوە.\\n"
+        )
+        self.assertNotIn("وەڵامی نهێنیی سێیەم", bold_block)
+        self.assertNotIn("وەڵامی نهێنیی چوارەم", bold_block)
+        self.assertIn("**تێبینیی مامۆستا**", bold_block)
+        self.assertIn("ئەم تێبینییە بمێنێتەوە.", bold_block)
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(heading_block + bold_block))
+
     def test_preserves_task_rubric_and_teacher_note_after_answer_block(self):
         source = (
             "**کلیلی وەڵام**\n"
