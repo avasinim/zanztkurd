@@ -21,6 +21,8 @@ jobs:
     steps:
       - name: Checkout candidate source
         uses: actions/checkout@v4
+      - name: Run Laki learner sanitizer regression tests
+        run: python -m unittest discover -s tests -p 'test_laki_learner_draft_sanitizer.py' -v
       - name: Build curated, non-deployed Pages candidate
         shell: bash
         run: |
@@ -44,6 +46,22 @@ jobs:
           rm -rf "$out/.github" "$out/scripts" "$out/supabase" "$out/tests" "$out/docs" "$out/laki" "$out/courses"
           mkdir -p "$out/laki" "$out/courses/kelhuri-grammar"
           cp laki/reader.html "$out/laki/reader.html"
+
+          # Generate sanitized learner-facing copies with the shared regression-tested filter.
+          python scripts/sanitize_laki_learner_drafts.py \
+            --source laki/learner-drafts \
+            --output "$out/laki/learner-drafts" \
+            --expected-count 66 \
+            | tee "${RUNNER_TEMP}/laki-sanitizer-audit.json"
+          python - <<'PY'
+          import json, os
+          from pathlib import Path
+          report = json.loads((Path(os.environ["RUNNER_TEMP"]) / "laki-sanitizer-audit.json").read_text(encoding="utf-8"))
+          if report.get("sanitizedDraftCount") != 66 or report.get("remainingKeyMarkerCount") != 0:
+              raise SystemExit("FAIL: sanitizer did not clear all 66 learner copies")
+          (Path(os.environ["RUNNER_TEMP"]) / "laki-source-exposure-count.txt").write_text(str(report["sourceFilesWithKeyMarkers"]), encoding="utf-8")
+          print("PASS: 66 sanitized learner copies; zero configured key markers remain.")
+          PY
           cp -a "$linked/kelhuri-grammar/." "$out/courses/kelhuri-grammar/"
 
           # Keep only browser-delivered lesson pages and the public lesson catalogue.
@@ -72,13 +90,26 @@ jobs:
           test "$(find "$out" -type f -path '*/laki/assessments/*.json' | wc -l | tr -d ' ')" -eq 0
           test "$(find "$out" -type f \( -name '*.zip' -o -name '*.pdf' \) | wc -l | tr -d ' ')" -eq 0
 
-          # Confirm the reader still points to the learner-draft source and sanitizes rendered HTML.
-          grep -Fq 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$out/laki/reader.html"
+          # Reader must use only same-origin sanitized copies; never fetch raw GitHub drafts.
           grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
-          curl --fail --silent --show-error \
-            "https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" \
-            -o "${RUNNER_TEMP}/laki-reader-smoke.md"
-          grep -Fq '## وانەی ٠١:' "${RUNNER_TEMP}/laki-reader-smoke.md"
+          grep -Fq 'fetch("learner-drafts/"+encodeURIComponent(file)' "$out/laki/reader.html"
+          grep -Fq 'sourceLink").href="learner-drafts/"' "$out/laki/reader.html"
+          if grep -Fq 'raw.githubusercontent.com' "$out/laki/reader.html"; then
+            echo "FAIL: reader must not fetch raw GitHub learner drafts." >&2
+            exit 1
+          fi
+          test "$(find "$out/laki/learner-drafts" -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 66
+          python - <<'PY'
+          import re, os
+          from pathlib import Path
+          root=Path(os.environ["RUNNER_TEMP"])/"pages-candidate/laki/learner-drafts"
+          marker=re.compile(r"کلیلی[\\s‌]*وەڵام|کلیلەوەڵام|correctOption|answer[\\s_-]*key|correct[\\s_-]*answers?|model[\\s_-]*answers?|grading[\\s_-]*explanation",re.I)
+          files=sorted(root.glob("*.md"))
+          hits=[(p.name,n,line.strip()) for p in files for n,line in enumerate(p.read_text(encoding="utf-8").splitlines(),1) if marker.search(line)]
+          if len(files)!=66 or any(not p.read_text(encoding="utf-8").strip() for p in files) or hits:
+              raise SystemExit(f"FAIL: learner artifact count/empty/key marker check failed: {hits[:5]}")
+          print("PASS: Pages artifact contains 66 non-empty learner drafts with no configured answer-key markers.")
+          PY
 
           python - <<'PY'
           import os
@@ -94,7 +125,8 @@ jobs:
           status=staged_not_deployed
           source_assessment_json_count=$source_count
           candidate_assessment_json_count=0
-          public_laki_files=reader.html
+          public_laki_files=reader.html+66_sanitized_learner_drafts
+          source_answer_key_exposure_count=$(cat "${RUNNER_TEMP}/laki-source-exposure-count.txt")
           kelhuri_public_html_count=21
           kelhuri_lesson_count=20
           internal_docs=excluded
