@@ -26,6 +26,9 @@ LINE_KEY = re.compile(
 BOLD_KEY_HEADING = re.compile(
     r"^\s*\*\*(?:" + KEY_TERMS + r"|وەڵام)\s*[:：]?\*\*\s*$", re.I
 )
+PLAIN_KEY_HEADING = re.compile(
+    r"^\\s*(?:" + KEY_TERMS + r"|وەڵام)\\s*[:：]?\\s*$", re.I
+)
 SOURCE_KEY_MARKERS = re.compile(
     r"(?:" + KEY_TERMS + r")|(?:\*{1,3}|_{1,3})?\s*(?:وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：](?:\*{1,3}|_{1,3})?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|"
     r"grading[\s_-]*explanation",
@@ -97,7 +100,7 @@ def sanitize(text: str) -> str:
             index += 1
             continue
 
-        if BOLD_KEY_HEADING.match(line):
+        if BOLD_KEY_HEADING.match(line) or PLAIN_KEY_HEADING.match(line):
             bold_drop = True
             index += 1
             continue
