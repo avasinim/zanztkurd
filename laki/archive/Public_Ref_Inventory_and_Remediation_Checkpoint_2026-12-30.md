@@ -862,3 +862,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative count correction and reconciliation (positions 121–320):** the previously published cumulative category totals contained arithmetic errors, not an unknown/unclassified tree. Re-adding the recorded batch rows gives positions 121–280 = 50 neither, 78 full-both, 25 learner-only, 7 partial; positions 281–290 add 0 neither, 7 full-both, 2 learner-only, 1 partial; positions 291–300 add 0 neither, 8 full-both, 2 learner-only, 0 partial; positions 301–310 add 3 neither, 7 full-both, 0 learner-only, 0 partial; positions 311–320 add 5 neither, 4 full-both, 1 learner-only, 0 partial. Therefore corrected cumulative totals are **58 neither, 104 full-both, 30 learner-only, and 8 learner-plus-partial-assessment** = 200 distinct tip trees. The prior “one unclassified” statement is withdrawn; it arose from incorrect addition.
 
 This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors. It does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 321–330 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 321 | `feat/laki-reader-assessment-course1-lesson01-2026-12-27` | 66 | 42 | learner drafts + partial assessment |
+| 322 | `feat/laki-reader-assessment-course1-lesson03-2026-12-27` | 66 | 43 | learner drafts + partial assessment |
+| 323 | `feat/laki-reader-assessment-course1-lesson04-2026-12-27` | 66 | 44 | learner drafts + partial assessment |
+| 324 | `feat/laki-reader-assessment-course1-lesson05-2026-12-27` | 66 | 45 | learner drafts + partial assessment |
+| 325 | `feat/laki-reader-assessment-course1-lesson06-2026-12-27` | 66 | 46 | learner drafts + partial assessment |
+| 326 | `feat/laki-reader-assessment-course1-lesson07-2026-12-27` | 66 | 47 | learner drafts + partial assessment |
+| 327 | `feat/laki-reader-assessment-course1-lesson08-2026-12-27` | 66 | 48 | learner drafts + partial assessment |
+| 328 | `feat/laki-reader-assessment-course1-lesson09-2026-12-27` | 66 | 49 | both full target directories |
+| 329 | `feat/laki-reader-assessment-course2-lesson22-2026-12-27` | 66 | 23 | learner drafts + partial assessment |
+| 330 | `feat/laki-reader-assessment-course2-lesson23-2026-12-27` | 66 | 24 | learner drafts + partial assessment |
+
+**Cumulative positions 121–330:** prior reconciled totals were 58 neither, 104 full-both, 30 learner-only, 8 learner-plus-partial-assessment. This batch adds 1 full-both tree (49 JSON) and 9 learner-plus-partial-assessment trees (42, 43, 44, 45, 46, 47, 48, 23, and 24 JSON). Corrected totals: **58 neither, 105 full-both, 30 learner-only, 17 learner-plus-partial-assessment** = 210 distinct tip trees.
+
+This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors. It does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
