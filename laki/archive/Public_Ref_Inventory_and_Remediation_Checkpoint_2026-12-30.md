@@ -1302,3 +1302,25 @@ Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching bran
 **Cumulative positions 121–520:** prior totals through position 510 were 93 neither, 198 full-both, 42 learner-only, and 57 learner-plus-partial-assessment. This batch adds 9 full-both and 1 learner-only tree. Corrected totals: **93 neither, 207 full-both, 43 learner-only, 57 learner-plus-partial-assessment** = 400 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 521–530 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching branch names; 565 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 521 | `fix/laki-reader-smoke-pipefail-rebased-2026-12-27` | 66 | 0 | learner drafts only |
+| 522 | `fix/laki-reader-smoke-regex-2026-12-27` | 66 | 0 | learner drafts only |
+| 523 | `fix/laki-reader-smoke-regex-check-20261227` | 66 | 0 | learner drafts only |
+| 524 | `fix/laki-reader-smoke-regex-check-20261227b` | 66 | 0 | learner drafts only |
+| 525 | `fix/laki-reader-validator-archive-exclusion-2026-12-27` | 66 | 0 | learner drafts only |
+| 526 | `fix/laki-smoke-extended-regex-20261227` | 66 | 0 | learner drafts only |
+| 527 | `fix/laki-smoke-literal-allowlist-check-20261227` | 66 | 0 | learner drafts only |
+| 528 | `fix/laki-topic20-compound-linker-evidence-2026-12-29` | 66 | 49 | both full target directories |
+| 529 | `fix/learning-course-count-20261227` | 66 | 0 | learner drafts only |
+| 530 | `fix/learning-course-two-description-2026-12-27` | 66 | 48 | learner drafts + partial assessment |
+
+**Cumulative positions 121–530:** prior totals through position 520 were 93 neither, 207 full-both, 43 learner-only, and 57 learner-plus-partial-assessment. This batch adds 1 full-both, 8 learner-only, and 1 learner-plus-partial-assessment tree. Corrected totals: **93 neither, 208 full-both, 51 learner-only, 58 learner-plus-partial-assessment** = 410 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
