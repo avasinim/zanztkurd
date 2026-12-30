@@ -784,3 +784,14 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - ئەم audit ـە پشکنینی دەقی PDF ـە، نە پشکنینی وێنەی چاپ یان WAV. تەنیا archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+## ٥٣. پشکنینی سەرچاوەیی وانەی ٢٥ — نەکراوی کردار — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- ڕەشنووسی main: `laki/learner-drafts/Course2_Lesson25_Harsini_Passive_Constructions_Learner_Draft_2026-12-21.md`؛ SHA: `29973651f297321f2f9757e279cf60763fdb8dcd`.
+- پاشکۆی بەراوردی سەرچاوە: `laki/archive/Course2_Lesson25_Passive_Constructions_Source_Crosscheck_2026-12-30.md`؛ کۆمیت: `a8f1cfeebbb0765a87330f48abc03fe06fb80041`.
+- Belelli (2021), §3.13.1.4، pp.151–152: نەکراوی کردارە سادەکان بە PRS `-ir-` و PST `-yā-`؛ نموونەی `möwřī [1:102]` و `böwřire [1:90]`؛ فۆرمە ئەستێرەدارەکان بازسازی‌کراون.
+- `*niryā-` پێشنیارێکی نادڵنیاری Fattah ـە و بە داتای زیادەی سەرەکی پشتڕاست ناکرێتەوە؛ فراوانکردنی `-iryā-` بۆ کردارەکانی تر پشتڕاست نەکراوەتەوە.
+- passiveی complex verbs لە سەرچاوەدا بە تایبەتی بۆ causatives بە شێوەی lexical و هەڵبژاردنی light verb ڕوون کراوەتەوە؛ بۆ هەموو کردارە ئاڵۆزەکان گشت ناکرێت.
+- پێداچوونەوەی دەقی پێویست: پێناسەی چالاک/نەکراو و جیاکردنەوەی subject/agent/object/patient؛ ژمارەدانی ٨→١٠ و بەشی ٩ دیار نییە و پێش گۆڕین مێژووی Git بپشکنرێت.
+- auditی دەقی PDF ئەنجام درا؛ وێنەی چاپ و WAV نەبینراون. تەنیا archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
