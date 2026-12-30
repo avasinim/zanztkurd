@@ -587,3 +587,11 @@
 - دەقی دوو پەڕەی کۆرس ڕوون کراوەتەوە کە تاقیکردنەوەی نمرەدار و کلیلی وەڵام ناچالاک و نیشان نادرێن؛ workflowیش ئەم پێوەرانە لە CIدا دەپشکنێت.
 - هەرچەند candidate پاکە، 66 source Markdown لە GitHubی گشتی هێشتا markerیان هەیە و gateی deployment blocked ـە. هیچ merge/deployment/history rewrite/Pages setting/production DB نەکرا.
 - وردەکاری لە بەشی ٤٣ی پاشکۆی #773.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (CI و deployment gate)
+- PR #704 head `2aae8e41005bc88595aaef2a8d94f52e22143937`: هەموو ٤ CI سەرکەوتوو؛ stage run 163، 66 learner copyی sanitized، 0 assessment JSON، 20 وانەی کەڵهوڕ. بەڵام 66 source Markdown لە repositoryی گشتی markerی answer-keyیان هەیە؛ `public_draft_answer_key_gate=blocked` و deployment نەکرا.
+- PR #705 head `1880fd485bcad1be520131cd5e09d550490f913e`: هەموو ٤ CI سەرکەوتوو؛ run 164 candidateی جیاواز و کۆنترە، 0 assessment JSON، 20 وانە، deployment نەکرا.
+- PR #707 head `cb0da77e083d788abb3b8a1374a64af1153a60af`: ٣ CI سەرکەوتوو، بەڵام live smoke تەنها لە push بۆ main دەچێت و ئەم PR checkانە بەڵگەی live HTTP نین.
+- هەرسێ PR هێشتا Draft/open/unmerged ـن. هیچ Pages setting، merge، deployment، main، Git history، Supabase، production DB یان student data نەگۆڕدرا. Source/history remediation هێشتا blocker ـە؛ history rewrite/force-push بەبێ پلانی جیاواز و ڕەزامەندیی ڕوون ناکرێت.
+- وردەکاری لە بەشی ٤٤ی پاشکۆی #773.
