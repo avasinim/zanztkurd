@@ -512,3 +512,10 @@
 - artifactی واقعی run 135 داگیرا و پشکنرا: 230 فایل، 707,663 bytes، 0 assessment JSON، و 20 وانەی کەڵهوڕ لەگەڵ index. SHA-256: `78a2cdde7c62cb98d69be30e1ce5b4e8d2550914a09b92b01993876f5ee80fa1`.
 - reader لە ZIP ـەکەدا هێشتا Markdownی Laki لە raw.githubusercontent.comی شاخەی main دەخوێنێتەوە؛ بۆیە پاکیی ZIP بە تەنیا answer key لە پەڕەی reader ناپارێزێت. پێویستە reader بە دەقی فێرخوازێکی پاک ببەسترێتەوە یان sourceی کلیلی وەڵام لە گشتیبوون دەربهێنرێت.
 - وردەکاری لە بەشی ٣٢ی پاشکۆی #773 زیاد کرا. هیچ source draft، assessment، Pages setting، production DB، migration، student data یان secret نەگۆڕدرا؛ هیچ deploymentێک نەکرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (PR #704 staging/deploy gate)
+- لە PR #704، کۆمیتی `6a8512998721a95f106cfe81078aa7f9a27bced9` workflowی staging جیاکرایەوە لە مۆڵەتی deployment: candidateی sanitized و artifact بۆ پشکنین دروست دەبێت، بەڵام jobی `prepare` پێش configure-pages countی answer-key marker لە audit file دەخوێنێتەوە و تەنها count=0 و gate=passed ڕێگە بە deployment دەدات.
+- readerی candidate بە فایلە ناوخۆییە sanitized ـەکان دەبەسترێتەوە، نەک raw.githubusercontent.comی learner drafts. ئەمە کێشەی خوێندنەوەی سەرچاوە لە reader چارەسەر دەکات، بەڵام ٦٦ فایلە سەرچاوە گشتییەکان و مێژووی Git هێشتا گشتییە؛ کلیلەکان بە نهێنی ناژمێردرێن.
+- کۆمیتی PR #704 لە کاتی تۆمارکردن `6a8512998721a95f106cfe81078aa7f9a27bced9` بوو؛ CI بۆ ئەم head ـە هێشتا نەگەڕابووەوە. PR #704 Draft و merged=false ـە. هیچ merge/deploy، Pages setting، source draft، assessment، production DB، migration، student data یان secret نەگۆڕدرا.
+- وردەکاری لە بەشی ٣٣ی پاشکۆی #773 زیاد کرا.
