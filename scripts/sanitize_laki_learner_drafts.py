@@ -48,7 +48,8 @@ PUBLIC_KEY_MARKERS = re.compile(
 )
 
 
-MIXED_KEY_HEADING_END = re.compile(r"(?:و\s*)?کلیلەوەڵام\s*$", re.I)
+MIXED_KEY_HEADING_END = re.compile(r"\s*(?:و\s*)?(?:کلیلەوەڵام|کلیلی\s+وەڵام)\s*$", re.I)
+KEY_PHRASE_IN_TEXT = re.compile(r"\s*(?:،\s*)?(?:و\s*)?(?:کلیلەوەڵام|کلیلی\s+وەڵام)", re.I)
 LEARNER_STATUS_LINE = re.compile(r"^\s*\*\*دۆخی دەقی فێرخواز:\*\*")
 
 
@@ -135,9 +136,15 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
                 index += 1
                 continue
 
-        if heading and (HEADING_KEY.search(heading.group(2)) or MIXED_KEY_HEADING_END.search(heading.group(2))):
+        if heading and HEADING_KEY.search(heading.group(2)):
             mark_removed(index, "answer_heading")
             dropping_level = len(heading.group(1))
+            index += 1
+            continue
+        if heading and MIXED_KEY_HEADING_END.search(heading.group(2)):
+            cleaned_title = MIXED_KEY_HEADING_END.sub("", heading.group(2)).rstrip(" ،")
+            output.append(f"{heading.group(1)} {cleaned_title}".rstrip())
+            mark_removed(index, "answer_heading_reference_redacted")
             index += 1
             continue
 
@@ -147,12 +154,10 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
             index += 1
             continue
 
-        # Hide answer-key readiness from learner-facing status metadata without
-        # deleting the rest of the useful publication/status disclosure.
-        if LEARNER_STATUS_LINE.match(line) and re.search(r"کلیلەوەڵام|کلیلی\s+وەڵام", line):
-            cleaned_line = re.sub(r"\s*(?:،\s*)?(?:و\s*)?کلیلەوەڵام", "", line)
-            cleaned_line = re.sub(r"\s*(?:،\s*)?(?:و\s*)?کلیلی\s+وەڵام", "", cleaned_line)
-            mark_removed(index, "status_key_reference_redacted")
+        # Remove answer-key mentions embedded in otherwise useful learner metadata/prose.
+        if KEY_PHRASE_IN_TEXT.search(line):
+            cleaned_line = KEY_PHRASE_IN_TEXT.sub("", line)
+            mark_removed(index, "answer_key_reference_redacted")
             output.append(cleaned_line)
             index += 1
             continue
