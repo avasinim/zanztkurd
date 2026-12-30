@@ -246,6 +246,22 @@ jobs:
                   echo "Student dashboard is missing the Kelhuri lesson-key prefix."
                   path_ok=0; ok=0
                 }
+                grep -Fq 'id="kelhuriOrthographyStatus"' "$file" || {
+                  echo "Student dashboard is missing the Kelhuri orthography enrollment status."
+                  path_ok=0; ok=0
+                }
+                grep -Fq 'id="kelhuriOrthographyEnroll"' "$file" || {
+                  echo "Student dashboard is missing the Kelhuri orthography enrollment action."
+                  path_ok=0; ok=0
+                }
+                grep -Fq "kelhuriOrthography12:{id:'kelhuri-orthography-12',total:12" "$file" || {
+                  echo "Student dashboard is missing the 12-lesson Kelhuri orthography course mapping."
+                  path_ok=0; ok=0
+                }
+                grep -Fq "enrollmentReadFailed=cfg.id==='kelhuri-grammar-20'||cfg.id==='kelhuri-orthography-12'" "$file" || {
+                  echo "Student dashboard is missing the Kelhuri orthography enrollment-read fallback."
+                  path_ok=0; ok=0
+                }
                 if grep -q 'پاشکۆ و تۆماری سەرچاوەکان\|kelhuri-orthography-appendices.html' "$file"; then
                   echo "Unexpected Kelhuri appendix panel/link remains on student dashboard"
                   path_ok=0; ok=0
