@@ -741,3 +741,11 @@
 - Stage #302 artifact ID `18225873421`، قەبارە 706,511 bytes؛ ٠ assessment JSON لە source و candidate، ٠ marker لە ٦٦ کۆپیی پاککراو، deployment نەکرا و Pages settings نەگۆڕدرا.
 - تێبینیی گرنگ: `main` لە کاتی ئەم پشکنینەدا هێشتا ٤٩ assessment JSONی هەیە، چونکە PR #711 هێشتا Draft و unmerged ـە. ئەم ئەنجامانە تەنها branch/PR ـەکە دەگرنەوە، نەک main یان live site.
 - پشکنینی repository API پشتڕاستی کردەوە کە repository گشتییە. لە `main`، دایرێکتۆری `laki/research-drafts/` تەنها یەک فایل هەبوو؛ پشکنینی ئەو فایلە هیچ markerی answer-keyی تێدا نەدۆزییەوە. ئەمە هیچ شتێک لەسەر فایلە کۆنەکانی PR/branch ـەکان یان Git history پاک ناکاتەوە.
+
+
+## ٨٩. دۆخی ٢١ PR ـی کۆنی assessment و سنووری داخستنیان (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- دۆخی ٢١ PR ـی پێشتر ناسراو لە GitHub دووبارە پشکنرا: #703، #702، #701، #700، #699، #698، #697، #696، #695، #694، #693، #687، #668، #667، #666، #665، #664، #663، #661، #660، #659. هەموویان open و Draft و unmerged ـن.
+- ١٩ PR تەنها فایل/فایلەکانی `laki/assessments/*.json` دەگۆڕن؛ دوو PR (#703 و #687) جگە لە assessment JSON، workflow و validator/test filesیش دەگۆڕن. هەموو ئەو path ـانە لە PR #711 ـی ئێستادا هەن و لە چارچێوەی source-only remediation ـەکەدا جێگرەوەیان هەیە.
+- داخستنی ئەم PR ـانە کلیلی وەڵام لە branch، commit history، fork یان clone ناسڕێتەوە. بۆیە هیچ PR ـێک لەم قۆناغەدا بە مەبەستی پاککردنەوەی داتا داخراو نییە؛ پاش mergeی PR #711 دەتوانرێت تەنها وەک PRی کۆن و superseded بە پێداچوونەوەی دۆخیان داخراو بکرێن، بەڵام ئەوەش پاککردنەوەی history نییە.
+- تا کاتی ئەم پشکنینە، PR #711 هێشتا Draft ـە و `main` هێشتا ٤٩ assessment JSONی هەیە. هیچ یەک لە ٢١ PR ـە کۆنەکە merge نەکراوە یان داخراوە.
