@@ -255,33 +255,6 @@ def sanitize_html(fragment: str) -> str:
     return "".join(parser.parts)
 
 
-def validate_assessment(path: Path, source_name: str) -> tuple[dict, bytes]:
-    raw = path.read_bytes()
-    data = json.loads(raw.decode("utf-8"))
-    if data.get("schemaVersion") != 1 or data.get("lessonFile") != source_name:
-        raise ValueError(f"{path}: schemaVersion/lessonFile does not match {source_name}")
-    questions = data.get("questions")
-    if not isinstance(questions, list) or not questions:
-        raise ValueError(f"{path}: expected a non-empty assessment question list")
-    seen_ids: set[str] = set()
-    for question in questions:
-        qid = question.get("id")
-        options = question.get("options")
-        if not isinstance(qid, str) or qid in seen_ids:
-            raise ValueError(f"{path}: question IDs must be unique strings")
-        seen_ids.add(qid)
-        if not isinstance(options, list) or len(options) < 2:
-            raise ValueError(f"{path}: each question needs at least two options")
-        option_ids = [option.get("id") for option in options]
-        if len(option_ids) != len(set(option_ids)) or question.get("correctOption") not in option_ids:
-            raise ValueError(f"{path}: invalid option IDs or correctOption")
-        if not all(isinstance(option.get("text"), str) for option in options):
-            raise ValueError(f"{path}: option text must be strings")
-        if not isinstance(question.get("prompt"), str) or not isinstance(question.get("explanation"), str):
-            raise ValueError(f"{path}: prompt and explanation must be strings")
-    return data, raw
-
-
 def build(output_dir: Path) -> dict:
     manifest = json.loads(MANIFEST.read_text(encoding="utf-8"))
     if manifest.get("schemaVersion") != 1 or manifest.get("status") != "content_inventory_only_not_runtime_activation":
@@ -303,12 +276,10 @@ def build(output_dir: Path) -> dict:
             if lesson.get("runtimeCourseId") is not None or lesson.get("runtimeLessonKey") is not None:
                 raise ValueError(f"{course_key} lesson {lesson['number']}: runtime identifiers must remain unset")
             source_path = (ROOT / lesson["sourceFile"]).resolve()
-            assessment_path = (ROOT / lesson["assessmentFile"]).resolve()
-            if ROOT not in source_path.parents or ROOT not in assessment_path.parents:
-                raise ValueError("Manifest path escaped repository root")
+            if ROOT not in source_path.parents:
+                raise ValueError("Manifest source path escaped repository root")
             source_raw = source_path.read_bytes()
             source = source_raw.decode("utf-8")
-            assessment, assessment_raw = validate_assessment(assessment_path, source_path.name)
             content_html = render_markdown(source)
             if not content_html.strip():
                 raise ValueError(f"{source_path}: rendered HTML is empty")
@@ -320,10 +291,6 @@ def build(output_dir: Path) -> dict:
                 "provenance": {
                     "sourceFile": lesson["sourceFile"],
                     "sourceSha256": sha256(source_raw),
-                    "assessmentFile": lesson["assessmentFile"],
-                    "assessmentSha256": sha256(assessment_raw),
-                    "assessmentSchemaVersion": assessment["schemaVersion"],
-                    "assessmentQuestionCount": len(assessment["questions"]),
                     "assessmentIncludedInContentHtml": False,
                     "renderer": "scripts/build_laki_runtime_preview.py",
                     "rendererVersion": 1,
@@ -340,6 +307,7 @@ def build(output_dir: Path) -> dict:
         "status": "test_only_preview_not_database_import",
         "warning": "Candidate identifiers are not registered course IDs. Do not upload or deploy this file.",
         "counts": counts,
+        "assessmentRuntime": "disabled_public_keys_retired_server_scoring_not_implemented",
         "lessons": records,
     }
     output_path = output_dir / "candidate_lesson_content.preview.json"
@@ -348,8 +316,8 @@ def build(output_dir: Path) -> dict:
         "status": payload["status"],
         "courseCounts": counts,
         "lessonCount": len(records),
-        "assessmentCount": len(records),
-        "assessmentQuestionCount": sum(item["provenance"]["assessmentQuestionCount"] for item in records),
+        "publicAssessmentSourceCount": 0,
+        "assessmentRuntime": payload["assessmentRuntime"],
         "output": str(output_path),
         "htmlBytes": sum(len(item["content_html"].encode("utf-8")) for item in records),
     }
