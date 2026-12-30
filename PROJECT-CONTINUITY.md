@@ -445,3 +445,12 @@
 - Other teacher-preparation files mostly contain future-work checklist references to answer keys, not completed answer values. The source cross-check states CC BY 4.0 excludes quotations and figures; the draft source quotations/figures need separate rights review before public redistribution.
 - PR #151 is now closed and unmerged. Its public diff, branch and commits remain accessible; closure is not erasure. No branch deletion, history rewrite, force-push, or database/Pages change.
 - Appendix section 93 and the public-source remediation runbook record the findings.
+
+
+## Compact Laki answer-key source remediation — 2026-12-30
+
+- Identified compact quiz answer summaries in ten Course 2 learner-draft Markdown files (lessons 21–30), plus explicit option/key values and answer-verdict statements in ten public source-crosscheck archive files (lessons 8, 17–19, 23–25, 27–29).
+- PR #718 merged as `04a442d80284ead98c0793ffcbce43eb85120451`. It removes those public answer summaries/details while retaining learner questions and options, extends sanitizer/publication audit patterns for compact and indexed key formats, and adds regression tests. All five PR checks passed.
+- Post-merge all eight workflows passed: manifest, navigation, pathway, runtime preview, noindex, live dashboard smoke #52724720133, Laki reader smoke #52724720169, and Pages build/deployment #52724718239. Live dashboard smoke verified all 49 retired assessment URLs return HTTP 404. Reader smoke verified same-origin source paths and sample learner documents.
+- Appendix section 94 and `laki/security/Laki_Public_Source_Remediation_Runbook_2026-12-30.md` record the full closeout. The CI staging and preview artifacts were not deployed directly; Pages deployment was separately confirmed by its successful workflow.
+- No scored assessment activated; no server-side scoring implemented. Git history, closed PR diffs, old branches, forks, caches and clones remain unpurged/unverified. No force-push, history rewrite, branch deletion, production DB/Supabase, Pages settings, student-data or credential changes.
