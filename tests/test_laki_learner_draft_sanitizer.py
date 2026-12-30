@@ -234,6 +234,27 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("گردەکۆ و کۆکردنەوە: سابیر ژاکاو", cleaned)
         self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
+    def test_removes_mixed_trailing_key_heading_and_redacts_status_reference(self):
+        mixed = (
+            "## ١٢. ڕاهێنانی شیکاری و کلیلەوەڵام\\n"
+            "**کلیلی وەڵام:** وەڵامی نهێنی.\\n"
+            "## سەرچاوەکان\\n"
+            "کتێب.\\n"
+        )
+        cleaned = sanitize(mixed)
+        self.assertNotIn("١٢. ڕاهێنانی شیکاری و کلیلەوەڵام", cleaned)
+        self.assertNotIn("وەڵامی نهێنی", cleaned)
+        self.assertIn("## سەرچاوەکان", cleaned)
+
+        status = (
+            "**دۆخی دەقی فێرخواز:** دەقی سۆرانی، ئامانجەکان و کلیلەوەڵام ئامادەن.\\n"
+            "**سنووری شێوەزار:** تەنیا بەڵگەی هارسین.\\n"
+        )
+        cleaned_status = sanitize(status)
+        self.assertIn("**دۆخی دەقی فێرخواز:** دەقی سۆرانی، ئامانجەکان ئامادەن.", cleaned_status)
+        self.assertNotIn("کلیلەوەڵام", cleaned_status)
+        self.assertIn("**سنووری شێوەزار:**", cleaned_status)
+
     def test_keeps_ordinary_discussion_of_the_word_answer(self):
         source = "## وانە\nوشەی وەڵام لە گفتوگۆدا بەکاردێت.\n"
         cleaned = sanitize(source)
