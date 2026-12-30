@@ -73,3 +73,10 @@
 - headی نوێی پاشکۆ `24abb6d431df2e83191e5391f7142269d6dec661`: چوار workflow هەڵخراون؛ pathway integration (`52683085522`) queued، runtime preview (`52683085599`)، curated staging (`52683085449`) و lesson navigation (`52683085366`) in_progress بوون لە کاتی پشکنین. هیچ successێک بۆ ئەم headە تا ئەو کاتە پشتڕاست نەکرا.
 - patchی #704 دووبارە خوێندرایەوە: `deploy` بە بنەڕەت false ـە؛ prepare/deploy تەنها بۆ workflow_dispatch بە deploy=true و refی main چالاک دەبن. artifactی candidate پێش deployment پشکنراو و upload دەکرێت.
 - ئەم پشکنینە static review ـە؛ Pages Source و live routes پشتڕاست نەکران و deployment داوا نەکرا.
+
+## ١٣. دەرئەنجامی CI بۆ کۆمیتی 0192c1e5 — 2026-12-30
+- Validate Avasin Laki pathway integration: success (52683143060).
+- Stage curated GitHub Pages without Laki assessment keys: success (52683143113).
+- Validate Laki test-only runtime preview: success (52683143114).
+- Validate lesson navigation: success (52683143144).
+- هەموو چوار workflow بۆ headی `0192c1e57ef81a5a469f9f096810446d74db3144` سەرکەوتن. ئەمە بەڵگەی بڵاوکردنەوەی زیندوو نییە؛ Pages Source و live routes هەر پشتڕاست نەکراون.
