@@ -479,3 +479,11 @@
 - ئەم پشکنینە static ـە و بەڵگەی تاقیکردنەوەی هەژماری قوتابی نییە.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-2026-12-30-COURSE-STATIC-VERIFICATION.md`.
 - هیچ production DB/Supabase، migration، داتای قوتابی، secret یان setting دەست‌کاری نەکرا.
+
+
+## پاشکۆی #774 — بەڵگەی تاقیکردنەوەی پێشکەوتنی کۆرسی ٢٠ وانەیی (2026-12-30)
+- Workflow ـی ephemeral PostgreSQL run `52066650589` success بوو؛ هەموو ٧ step ـی job ـەکە success بوون، لەوانە replay ـی migration و verification ـی sequence/access/20-lesson completion.
+- تاقیکردنەوەکە بە synthetic learner و PostgreSQL ـی disposable ئەنجام دراوە؛ browser acceptance بە هەژماری ڕاستەقینە هێشتا جیاوازە.
+- PR #723 بە دوو گۆڕانکاریی docs یەکخرایەوە: `3b12214a66ff0af50f8f28efe4ffa141a051c0f4`. شەش workflow ـی pull_request ـی بەردەست success بوون؛ migration replay trigger نەبوو چونکە فایلە trigger ـەکانی نەگۆڕابوون.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-2026-12-30-COURSE-STATIC-VERIFICATION.md`.
+- هیچ production DB/Supabase، migration، داتای قوتابی، secret یان setting دەست‌کاری نەکرا.
