@@ -26,9 +26,9 @@ LINE_KEY = re.compile(
     re.I,
 )
 BOLD_KEY_HEADING = re.compile(
-    r"^\s*\*\*(?:کلیلی[\s‌]*[^*]*|کلیلەوەڵام|وەڵامەکان|وەڵامی[\s‌]*ڕێنمایی[^*]*|answer[\s_-]*(?:key|section)[^*]*)\*\*\s*$", re.I
+    r"^\s*(?:[-*+]\s*)?\*\*(?:کلیلی[\s‌]*[^*]*|کلیلەوەڵام|وەڵامەکان|وەڵامی[\s‌]*ڕێنمایی[^*]*|answer[\s_-]*(?:key|section)[^*]*)\*\*\s*$", re.I
 )
-BOLD_SECTION_BOUNDARY = re.compile(r"^\s*\*\*[^*]{2,}\*\*(?:\s+.*)?\s*$")
+BOLD_SECTION_BOUNDARY = re.compile(r"^\s*(?:[-*+]\s*)?\*\*[^*]{2,}\*\*(?:\s+.*)?\s*$")
 CLOSING_ATTRIBUTION = re.compile(r"^\s*گردەکۆ و کۆکردنەوە.*سابیر ژاکاو\s*$")
 KEY_REFERENCE = re.compile(
     r"کلیلی|کلیلەوەڵام|وەڵامی\s*(?:ڕاست|ڕێنمایی)|answer[\s_-]*(?:key|section)|correctOption|grading[\s_-]*explanation",
