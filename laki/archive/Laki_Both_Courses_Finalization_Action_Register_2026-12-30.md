@@ -878,3 +878,16 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - دەقی سەرچاوە و دەرئەنجامە گەڕان‌پذیرەکان بەراورد کران؛ WAV و وێنەی چاپی فیزیکی نەگوێگیران/نەبینراون. تەنیا پاشکۆی archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٦١. پشکنینی سەرچاوەیی وانەی ٣٣ — هاوەڵپێوەند و جێناوی بەستراو لە هارسین — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- دەقی فێرخواز لە main: `laki/learner-drafts/Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.md`؛ SHA: `47c9ad238a6115225c3a53682b5aceed85d963be`.
+- پاشکۆی پشکنین: `laki/archive/Course2_Lesson33_Prepositions_Bound_Pronouns_Morphophonology_Source_Crosscheck_2026-12-30.md`؛ کۆمیت: `9eb78e06d414c66ee079f906c707d641f2ebbb5e`.
+- Belelli (2021), §2.5.2، p.68 و §3.11.1، pp.135–136، نموونەکانی (248)–(252): `va-n=ī`، `=a-n=ī`، `ařā=y`، `ař=e` و فۆرمی 3PL `ařyān` بەراورد کران.
+- `EU?` لە Table 3 بە `EU` = euphonic و `?` = doubtful ڕوون دەکرێتەوە؛ بۆیە نادڵنیایی پارێزراوە و insertion/retentionی /n/ بە یاسایەکی دڵنیا گشتێنراو نییە.
+- لە نموونەی (250)دا دوو `=a` جیاوازن: یەکەم `DRCT` و کۆتایی `IND`. فۆرمە جیاوازەکانی `ařā=y` و `ař=e` normalize نەکران؛ فۆرمی بەڵگەدار 3PL `ařyān`ە.
+- ژمارەدانی ٩→١١ دەچێت؛ بەشی ١٠ دیار نییە و پێش ڕێکخستنەوە Git history پێویستە. WAV و چاپی فیزیکی نەگوێگیران/نەبینراون.
+- تەنیا پاشکۆی archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
