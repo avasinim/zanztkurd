@@ -760,3 +760,16 @@
 - ٢١ PR ـی کۆنی assessment (#703، #702، #701، #700، #699، #698، #697، #696، #695، #694، #693، #687، #668، #667، #666، #665، #664، #663، #661، #660، #659) هەموویان بە commentی ئاگادارکردنەوە داخراون و بە PR #711 جێگرەوە کران. داخستنیان branch/history پاک ناکاتەوە؛ branch و Git objects هێشتا پێویستیان بە remediationی جیاواز هەیە.
 - گەیتی security auditی نوێکراوە هەموو ٦٦ فایلە Markdown ـی `laki/learner-drafts/` دەگرێتەوە و لە CI سەرکەوتوو بوو. هیچ assessmentی نمرەدار چالاک نەکرا؛ scoringی سێرڤەری هێشتا پیادە نەکراوە.
 - هیچ Supabase، production database، student data، Pages settings، history rewrite، force-push یان پاککردنەوەی branch نەگۆڕدرا. Live 404 پشتڕاست کراوەتەوە، بەڵام Git history، forks، caches و clones هێشتا پاک نەکراون و پشتڕاستی پاکبوونیان نییە.
+
+
+## ٩١. ڕوونکردنەوەی پرسیاری بێ‌نمرە و خوێنەری same-origin (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- PR #714 یەکگرتەوە بە commit `bac0b9414d39dc01b134bf3c468a10b05279b879`: دوو پەڕەی کۆرسی Laki ئیتر بانگەشەی «تاقیکردنەوە و کلیلی وەڵام» ناکەن؛ بە ڕوونی دەڵێن ڕاهێنان/پرسیارەکان بێ‌نمرەن و نمرەدان چالاک نییە. pathway validator ئەم disclosure ـە دەپشکنێت و هەروەها بانگەشەی کۆنی کلیلی وەڵام ڕەت دەکاتەوە.
+- PR #715 یەکگرتەوە بە commit `387fc9e294ab43cb2269f7c7594d07540d8738e8`: Laki reader و source link ئیتر raw.githubusercontent.com بەکارناهێنن؛ ٦٦ دەقی Markdownی پاککراو لە هەمان originی Pages لە `laki/learner-drafts/` بار دەکرێن.
+- Stage #306 artifact ID `18227016233`، قەبارە 1,064,399 bytes: ٦٦ دەقی پاککراو + reader؛ source assessment JSON = ٠، candidate assessment JSON = ٠، configured key markers لە ٦٦ کۆپی = ٠. Stage deployment نەکرد و Pages settings نەگۆڕی.
+- دوای merge، هەموو ٦ workflowی push بۆ commitی #715 سەرکەوتوون: navigation #9281، pathway #4775، Laki reader live smoke #78، runtime preview #743، live dashboard smoke #382، noindex #2680.
+- Laki reader live smoke #78 پشتڕاستی کردەوە کە reader و sanitizer باربوون، ٢٠ + ٤٥ لینکی کۆرس هەبوون و چوار فایلە نموونەییەکەی learner draft لە same-origin بە سەرکەوتوویی خوێندرانەوە.
+- Live dashboard smoke #382 هەموو ٤٩ URLی assessment بە HTTP 404 پشتڕاست کردەوە؛ reader و dashboard/catalog، ١٢ پەڕەی ڕێنووسی کەڵهوڕی و ٢٠ پەڕەی ڕێزمان بە HTTP 200 بوون؛ «All live probes passed».
+- PR #710 و #712 بە comment داخراون: same-origin/stageی #710 لە #715 جێگرەوە کرا؛ ٤٩ JSONی #712 هەرچەندە ٢٤٤ پرسیاری بێ‌نمرە و بێ answer-key fieldیان هەبوو، بەڵام بڵاوکردنەوەیان دەگەڕاندەوە بۆ ٤٩ public JSON endpoint و لەگەڵ zero-public-JSON policy ناکۆک بوو. ئەو بانکە JSON ـانە merge نەکران؛ branch/historyیان نەسڕدراوەتەوە.
+- دۆخی پڕۆژە: PR #711، #714 و #715 merge کراون؛ #708، #710، #712 و ٢١ PR ـی کۆنی assessment داخراون. PR #704 و #705 هێشتا کراوەن و لەم هەنگاوەدا نەmerge کراون.
+- هێشتا هیچ scored assessment ـێک چالاک نییە و server-side scoring پیادە نەکراوە. Git history، forks، caches و clones پاک نەکراون؛ هیچ Supabase، production database، student data، Pages settings، history rewrite یان force-push نەگۆڕدرا.
