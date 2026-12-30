@@ -476,3 +476,13 @@ A fresh read of the archive and current pull-request metadata confirmed:
 - Therefore no Pages deployment, production course activation, or answer-key exposure remediation is established by these PR states. The known source-history exposure gate remains a blocker; staging a sanitized artifact alone does not remove public Git history exposure.
 
 This was a read-only status revalidation plus archive documentation. No PR was merged, no workflow dispatched, no Pages setting changed, and no repository refs, Git history, Supabase objects, or learner data were modified.
+
+
+## Follow-up check: PR #705 sanitizer/Pages audit (2026-12-30)
+
+- PR #705 remains open, Draft, and unmerged. Latest observed head: `2bb162c1e47a82a8e0f4e1d485ec23dcdcfec5a8`; base main at `25a4507de2a76855b5e7d618d8b3a1434a5800dd`.
+- Four workflows for this exact head were queued at the time of inspection: Laki pathway integration, lesson navigation, Laki test-only runtime preview, and curated Pages staging. No success conclusion was yet available for this head.
+- PR #705's changes include generating local learner-only copies with `scripts/sanitize_laki_learner_drafts.py`, checking for 66 output Markdown files, and switching the reader to same-origin learner-draft copies rather than raw GitHub learner-draft URLs. This is a staged code change only while the PR remains Draft/unmerged; it does not establish a deployed Pages artifact or erase public source/history exposure.
+- The PR's own appended audit text records the prior root-path Pages deployment behavior and states the Pages source setting still needs owner action. Scored assessments remain disabled pending remediation and runtime safeguards.
+
+No merge, workflow dispatch, Pages setting change, deployment, ref/history rewrite, Supabase write, or learner-data change was performed.
