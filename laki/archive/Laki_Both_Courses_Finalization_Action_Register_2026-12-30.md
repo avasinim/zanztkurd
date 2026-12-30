@@ -518,3 +518,18 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ گۆڕانکارییەک لە main، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا؛ چالاکسازی پشتڕاست نەکراوەتەوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٣١. پشکنینی سەرچاوە و ئامادەیی نۆ وانەی کۆرسی یەکەم — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- فایل: `Course1_Lessons01-09_Source_Integrity_and_Readiness_Audit_2026-12-30.md`.
+- هەموو ٩ فایل لە مانفێست و `main` خوێندرایەوە؛ SHAی blobی هەر فایلێک لە پاشکۆی audit تۆمار کرا. هیچ learner draft لەم هەنگاوەدا نەگۆڕدرا.
+- وانەی ١ پێشەکیی چەمکییە؛ inventoryی گرافیمی ڕێنووسی ئاڤاسین و نموونەی لەکیی بەڵگەدار هێشتا تەواو نییە.
+- وانەی ٢ و ٣ inventoryی تایبەت بە هەرسینن؛ نادڵنیایی /ŋ/، /ɫ/، /ř/ و marginal vowels دەبێت بپارێزرێت.
+- وانەی ٤ دوو ناکۆکیی چاپ/text-layerی هەیە: māl/silm بەرامبەر māɫ/siɫm لە p.60، و qwi.rān.xwan بەرامبەر gwi.rān.xwan لە p.63؛ پێویستیان بە پشکنینی وێنەی ڕاستەوخۆ هەیە.
+- وانەکانی ٥–٩ سنووری نموونە، gloss، locator و بەڵگەی دەنگی بە جیا ڕوون دەکەنەوە؛ WAV گوێی لێ نەگیراوە بۆ هەندێک بانگەشە و نابێت locator بە گوێگرتن بژمێردرێت.
+- P0: پشکنینی وێنەی چاپ و ڕێکخستنی locator؛ P1: inventoryی گرافیم و نموونەی خوێندنەوە/نووسینی بەڵگەدار و یەکسانکردنی شێوازی وانە؛ P2: سیلابس/IDs، migration reconciliation، staging QA و runtime.
+- پاشکۆ لە برانچی archive زیاد و دووبارە خوێندرایەوە؛ کۆمیت: `5130f53fd8b290c38ef2512d4188b14260399dc1`; SHAی فایل: `5bba8ad3303d35830276c92a5a11230b2f4ac38b`.
+- هیچ گۆڕانکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا؛ چالاکسازی ناسەلمێنرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
