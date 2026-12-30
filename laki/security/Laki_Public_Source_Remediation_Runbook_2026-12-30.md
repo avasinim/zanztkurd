@@ -88,3 +88,11 @@ Current residual limitations:
 - All PR checks passed. Post-merge workflows passed: manifest, navigation, pathway, runtime preview, noindex, live dashboard smoke #52724720133, Laki reader smoke #52724720169, and Pages build/deployment #52724718239.
 - Live dashboard smoke verified all 49 retired assessment URLs return HTTP 404. Laki reader smoke verified same-origin source paths and sample learner documents. Pages deployment completed; this is not evidence of scored quiz activation.
 - Current-tree checks do not erase older Git commits, PR diffs, branches, forks, caches, or clones. Those remain unresolved and require a separate approved history/ref remediation plan.
+
+
+## 8. Open-PR key-leak review — 2026-12-30
+
+- A follow-up open-PR inventory found PR #596. Its source-crosscheck archive diff disclosed five explicit assessment option keys/verdicts. PR #596 was commented and closed unmerged; its public diff/branch/commits remain accessible and are not erased by closure. No key material from that diff was merged to current main.
+- Reviewed open Laki PRs #98 and #111: their research appendix/page diffs had no answer-key markers. PR #706 (activation audit) and #653 (Course 1 pathway archive) also had no answer-key values in their reviewed diffs. They remain open in their existing states and unmerged; this is not approval to activate Laki runtime.
+- PR #719 was a duplicate compact-key-remediation proposal superseded by merged PR #718; it is closed and unmerged.
+- Remaining historical exposure includes closed PR diffs/branches and any forks, caches, clones, or historical Git refs. No ref deletion, history rewrite, or force-push was performed.
