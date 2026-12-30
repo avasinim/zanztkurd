@@ -506,3 +506,15 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - ئەم پاشکۆیە تەنیا لە برانچی archive ـە؛ هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا. کۆرس چالاک نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ٣٠. پشکنینی دووبارەی مانفێست و کۆتایی‌هێنانی کاری کۆرسی یەکەم — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- فایل: `Laki_Both_Courses_Manifest_Recheck_and_Course1_Closeout_2026-12-30.md`.
+- مانفێستی `main` بە SHAی `9e9945f49e5e050a13c2592e594904e29fab90ac` دووبارە پشتڕاست کرایەوە: کۆرسی ١، ٩ وانە؛ کۆرسی ٢، ٤٠ وانە. هەموو runtimeCourseId و runtimeLessonKey ـەکان null و دۆخی بڵاوکردنەوە public_sorani_draft ـە.
+- کۆرسی ١ لە ئاستی inventoryدا ٩ وانەی ژمارەدار، ٦ مۆدیولی پشتیوانی، ٥ بابەتی پێشنیارکراو و ١ پەڕگەی ئەرشیفی هەیە؛ ئەمە سیلابسی تەواوی ڕێنووسی سەرەتایی نییە.
+- بۆشاییەکان: inventoryی گرافیم، پەیوەندیی دەنگ و نووسین، درێژیی بزوێن و هەجا، کۆنسۆنانت‌کۆمەڵە، نموونەی خوێندنەوە/نووسینی بەڵگەدار، جیاکردنەوەی شێوەزارەکان و ڕێنمایی ڕێنووسی ئاڤاسین لە یاسای زمانەوانی.
+- کارەکان بە P0 (پەسەندی سیلابس و IDs)، P1 (دەق و بەڵگە)، P2 (runtime، staging و deployment) ڕیزبەندی کران.
+- پاشکۆ لە برانچی archive زیاد کرا؛ کۆمیت: `6a56ac3aa25a1e9e406af5c59849413288c82c87`; SHAی فایل: `2794df772421f145548c6f39272bbc1ab7b9e15a`.
+- هیچ گۆڕانکارییەک لە main، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا؛ چالاکسازی پشتڕاست نەکراوەتەوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
