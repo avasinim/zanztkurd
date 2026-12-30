@@ -818,3 +818,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative positions 121–300:** 50 trees contain neither target directory; 92 contain the full 66 learner-draft + 49 assessment inventory; 29 contain learner drafts only; and 8 contain learner drafts plus partial assessment directories (1, 2, 3, 4, 5, 5, 6, and 7 JSON files). These categories total 180 inspected distinct tip trees. This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors. It does not prove erasure.
 
 No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 301–310 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 301 | `docs/laki-runtime-gap-audit-pr136-2026-12-28` | 66 | 49 | both full target directories |
+| 302 | `docs/laki-runtime-schema-compatibility-audit-2026-12-28` | 66 | 49 | both full target directories |
+| 303 | `docs/laki-schema-drift-audit-2026-12-28` | 66 | 49 | both full target directories |
+| 304 | `docs/laki-server-side-assessment-security-design-2026-12-29` | 66 | 49 | both full target directories |
+| 305 | `docs/laki-supabase-production-test-audit-2026-12-28` | 66 | 49 | both full target directories |
+| 306 | `docs/laki-test-preview-adapter-archive-2026-12-28` | 66 | 49 | both full target directories |
+| 307 | `docs/reorder-laki-archive-sections-2026-12-27` | 66 | 49 | both full target directories |
+| 308 | `feat/activate-laki-course-pathways-2026-12-16` | 0 | 0 | neither target directory |
+| 309 | `feat/add-kelhuri-course-to-learning-dashboard-2026-12-08` | 0 | 0 | neither target directory |
+| 310 | `feat/avasin-laki-pathway-activation-2026-12-12` | 0 | 0 | neither target directory |
+
+**Cumulative positions 121–310:** this batch adds 7 full-both trees and 3 trees with neither target directory. The prior cumulative summary for positions 121–300 reported 50 neither, 92 full-both, 29 learner-only, and 8 partial-assessment trees; these categories sum to 179, not the stated 180. Accordingly, the cumulative category tally is explicitly marked unresolved by one tree pending row-by-row reconciliation; do not silently infer its classification. The arithmetic after this batch is 53 neither, 99 full-both, 29 learner-only, 8 partial-assessment, and 1 previously unclassified = 190 trees.
+
+This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors. It does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
