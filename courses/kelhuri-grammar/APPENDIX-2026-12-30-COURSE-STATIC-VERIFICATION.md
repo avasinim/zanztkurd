@@ -21,3 +21,12 @@
 - هیچ نموونە یان زانیاریی زمانەوانیی نوێ بە خەمڵاندن زیاد نەکرا.
 - چالاککردنی enrollment/progress بۆ کۆرسی ١٢ وانەیی پێویستی بە پشکنینی جیاوازیی schema، RPC، RLS و migration ـە؛ نابێت بە تەنها گۆڕینی frontend چالاک بکرێت.
 - بۆ کۆرسی ٢٠ وانەیی، قۆناغی داهاتوو تاقیکردنەوەی acceptance بە هەژمارێکی verified و test-controlled ـە؛ بەبێ دەستکاری داتای قوتابیی production.
+
+## بەڵگەی CI بۆ تاقیکردنەوەی منطقەکانی پێشکەوتن (2026-12-30)
+- Workflow ـی `.github/workflows/validate-kelhuri-migration-replay.yml` لە PostgreSQL ـی ephemeral و جیاوازدا scaffold ـی Supabase دروست دەکات، migration ـی کۆرس replay دەکات و assertions جێبەجێ دەکات.
+- Run `52066650589` بۆ کۆمیتی `bc836099f5dab91b1a3c03dfbbe97dfe9c9785aa` بە success کۆتایی هاتووە.
+- هەموو ٧ step ـی job ـی `replay` success بوون؛ بە تایبەتی `Replay reconstructed migration in disposable PostgreSQL` و `Verify access controls, lesson sequence, and 20-lesson completion`.
+- Assertions هەڵەی `PREVIOUS_LESSON_REQUIRED` بۆ وانەی ٠٢ لەبەر ئەوەی ٠١ تەواو نەکراوە دەوێت؛ پاشان تەواوکردنی ٢٠ وانە، ٢٠ progress row، و گۆڕینی enrollment بۆ completed دەسەلمێنێت. هەروەها ڕێگری لە EXECUTE ـی anon و ڕێگەدان بە authenticated دەپشکنێت.
+- ئەمە بەڵگەی تاقیکردنەوەی migration و RPC ـەکان لە PostgreSQL ـی تاقیکردنەوەییە؛ تاقیکردنەوەی browser ـی هەژماری قوتابی یان نوێکردنەوەی production DB نییە.
+- PR #723 تەنها دوو گۆڕانکاریی بەڵگەنامەیی بوو؛ شەش workflow ـی pull_request ـی بەردەست هەموویان success بوون. Workflow ـی migration replay بەهۆی ئەوەی PR #723 فایلە trigger ـەکانی migration/test نەگۆڕی، لەو PR ـەدا نەبوو.
+- هیچ production data، migration، هەژمار یان داتای قوتابی لەو run ـەدا بەکارنەهاتووە؛ ژینگەکە ephemeral و synthetic بوو.
