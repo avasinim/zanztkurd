@@ -585,3 +585,15 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ learner draft لە `main` نەگۆڕدرا؛ هیچ گۆڕانکارییەک لە Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٣٦. چاکسازیی دەقی فێرخواز بۆ وانەی ٢ — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- فایل: `laki/learner-drafts/Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.md`.
+- لەسەر برانچی archive چاککرا؛ کۆمیت: `4275d2d6ec3416eddfb252d44166c954dea13766`.
+- خشتەی بزوێنەکان چاککرا: `/ü/` و `/ö/` لە پێشەوە؛ `/a/` لە پێشەوە؛ `/i/` ناوەندی؛ `/u, o, ā/` دواوە. نیشانە marginalەکانی `(e)`, `(o)` لە core جیاکراونەتەوە.
+- پێنج بەراوردی نموونەکان پارێزراون؛ پێناسەی «minimal یان near-minimal» زیادکرا بۆ ئەوەی هەموو نموونەکان بە minimal pairی تەواو ناونەنرێن.
+- دووبارە خوێندنەوەی فایل: SHA `3edf6ad358b8e6fb6c47d08f43e9ea1b4b702e87`; خانەکانی خشتە و دەقی minimal/near-minimal هەموویان بە پشکنینی گەڕاندنەوە پشتڕاست کرانەوە.
+- گرنگ: ئەم چاکسازییە تەنیا لە برانچی archive ـە؛ `main` و ماڵپەڕی زیندوو نەگۆڕدراون. بۆ بڵاوکردنەوە پێویستی بە پشکنینی review، merge و QAی جیاواز هەیە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
