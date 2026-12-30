@@ -10,6 +10,8 @@ on:
       - "courses/kelhuri-grammar/**"
       - "docs/**"
       - ".github/workflows/stage-pages-without-laki-assessments.yml"
+      - "scripts/sanitize_laki_learner_drafts.py"
+      - "tests/test_laki_learner_draft_sanitizer.py"
   workflow_dispatch:
     inputs:
       deploy:
@@ -110,91 +112,22 @@ jobs:
           test "$(find "$out" -type f -path '*/laki/assessments/*.json' | wc -l | tr -d ' ')" -eq 0
           test "$(find "$out" -type f \( -name '*.zip' -o -name '*.pdf' \) | wc -l | tr -d ' ')" -eq 0
 
-          # Build learner-facing copies with answer sections removed. The original source
-          # files remain public in this repository; this improves the Pages reader only and
-          # does NOT make already-public answer keys confidential.
+          # Use the shared, regression-tested sanitizer from scripts/.
+          python scripts/sanitize_laki_learner_drafts.py \
+            --source laki/learner-drafts \
+            --output "$out/laki/learner-drafts" \
+            --expected-count 66 \
+            | tee "${RUNNER_TEMP}/laki-sanitizer-audit.json"
           python - <<'PY'
+          import json, os
           from pathlib import Path
-          import os, re
-
-          source = Path("laki/learner-drafts")
-          output = Path(os.environ["RUNNER_TEMP"]) / "pages-candidate/laki/learner-drafts"
-          output.mkdir(parents=True, exist_ok=True)
-          files = sorted(source.glob("*.md"))
-          if len(files) != 66:
-              raise SystemExit(f"FAIL: expected 66 source drafts, found {len(files)}")
-
-          answer_heading = re.compile(
-              r"(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*(?:key|section))", re.I
-          )
-          answer_label = re.compile(
-              r"(?:وەڵامەکان|وەڵام(?:ی\s*(?:ڕاست|چاوەڕوانکراو|ڕێنمایی|ڕاهێنان|نموونە(?:یی)?|شیکاری|تاقیکردنەوە))?|کلیلی\s*وەڵام|کلیلەوەڵام|correct\s*answer)\s*(?:[:：]|(?=\||$))", re.I
-          )
-          bold_key_heading = re.compile(
-              r"^\s*\*\*(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*\s*$", re.I
-          )
-          inline_answer = answer_label
-          source_markers = [
-              answer_label,
-              re.compile(r"^\s*#{1,6}\s.*(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*(?:key|section))", re.I | re.M),
-              re.compile(r"correctOption|answer\s*key|correct\s*answer", re.I),
-          ]
-          output_markers = [
-              answer_label,
-              re.compile(r"^\s*#{1,6}\s.*(?:وەڵامەکان|وەڵامی\s*(?:ڕاهێنان|نموونە(?:یی)?|شیکاری|تاقیکردنەوە)|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*(?:key|section))", re.I | re.M),
-              re.compile(r"^\s*\*\*(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*", re.I | re.M),
-              re.compile(r"کلیلی\s*وەڵام|کلیلەوەڵام|correctOption|answer\s*key|correct\s*answer", re.I),
-          ]
-
-          source_exposed = 0
-          sanitized_with_markers = []
-          for path in files:
-              original = path.read_text(encoding="utf-8")
-              if any(pattern.search(original) for pattern in source_markers):
-                  source_exposed += 1
-              result = []
-              dropping_level = None
-              current_heading_level = 0
-              for line in original.splitlines():
-                  heading = re.match(r"^(#{1,6})\s+(.+)$", line)
-                  if dropping_level is not None:
-                      if heading and len(heading.group(1)) <= dropping_level:
-                          dropping_level = None
-                      else:
-                          continue
-                  if heading:
-                      current_heading_level = len(heading.group(1))
-                      if answer_heading.search(heading.group(2)):
-                          dropping_level = current_heading_level
-                          continue
-                  if bold_key_heading.match(line):
-                      dropping_level = current_heading_level or 6
-                      continue
-                  if re.search(r"کلیلی\s*وەڵام|کلیلەوەڵام|correctOption|answer\s*key|correct\s*answer", line, re.I):
-                      continue
-                  match = inline_answer.search(line)
-                  if match:
-                      prefix = re.sub(r"[-*_\s]+$", "", line[:match.start()]).rstrip()
-                      if prefix:
-                          result.append(prefix)
-                      continue
-                  result.append(line)
-              cleaned = "\n".join(result).strip() + "\n"
-              leftover = []
-              for line in cleaned.splitlines():
-                  if any(pattern.search(line) for pattern in output_markers):
-                      leftover.append(line.strip())
-              if leftover:
-                  sanitized_with_markers.append(path.name + ": " + " || ".join(leftover[:4]))
-              (output / path.name).write_text(cleaned, encoding="utf-8")
-          if sanitized_with_markers:
-              raise SystemExit("FAIL: sanitizer left answer markers in: " + ", ".join(sanitized_with_markers))
-          if len(list(output.glob("*.md"))) != len(files):
-              raise SystemExit("FAIL: sanitized learner-draft count mismatch")
-          (Path(os.environ["RUNNER_TEMP"]) / "source-answer-key-exposure-count.txt").write_text(str(source_exposed), encoding="utf-8")
-          print(f"PASS: generated {len(files)} local learner-facing Markdown copies.")
-          print("PASS: configured answer-key markers absent from generated learner copies.")
-          print(f"WARNING: {source_exposed} original Markdown files still expose answer-key markers in the public GitHub repository.")
+          report = json.loads((Path(os.environ["RUNNER_TEMP"]) / "laki-sanitizer-audit.json").read_text(encoding="utf-8"))
+          if report.get("status") != "sanitized_learner_copy_only_not_source_remediation":
+              raise SystemExit("FAIL: unexpected sanitizer report status")
+          if report.get("sanitizedDraftCount") != 66 or report.get("remainingKeyMarkerCount") != 0:
+              raise SystemExit("FAIL: sanitizer report did not clear all 66 learner copies")
+          (Path(os.environ["RUNNER_TEMP"]) / "source-answer-key-exposure-count.txt").write_text(str(report["sourceFilesWithKeyMarkers"]), encoding="utf-8")
+          print("PASS: shared sanitizer report confirms 66 learner copies and zero remaining configured markers.")
           PY
 
           source_exposed="$(cat "${RUNNER_TEMP}/source-answer-key-exposure-count.txt")"
