@@ -714,3 +714,15 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ learner draftی main، Pages، Supabase، runtime یان داتای فێرخوازان نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٤٧. بەراوردی چاپی وانەی ٢٠ی کۆرسی دووەم — Perfect و Pluperfect — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- ڕەشنووسی main: `laki/learner-drafts/Course2_Lesson20_Harsini_Perfect_and_Pluperfect_Learner_Draft_2026-12-21.md`؛ SHA: `511753d7174cb23a5b7e1e3b2c170702f02da5ad`.
+- پاشکۆی بەراوردی چاپ: `laki/archive/Course2_Lesson20_Perfect_Pluperfect_Print_Source_Crosscheck_2026-12-30.md`؛ کۆمیت: e54ca9de45b212465cf742b146a9e67a7de33109؛ SHAی دووبارەخوێندراوە: 3d3fc27962c73dda0bb0c6a04e00c27336543853.
+- خشتەی Perfect (pp.173–174) و Pluperfect (pp.175–176) خانە بە خانە بەراورد کران؛ هەموو فۆرمەکان لەگەڵ چاپ هاوتان.
+- نموونەی (349) وەک Perfect، (351) وەک نموونەی Fattah، (352) وەک نموونەی کۆرپەسی هارسین، و (353) وەک Pluperfect بە واتای کۆنتێکستیی نزیک بە Past Subjunctive بەراورد کران.
+- کێشەی ماوەی ڕەشنووس: ژمارەدانی بەشەکان ٦→٨→٩ دەچێت و ٧ دیار نییە؛ پێش چاکسازی مێژووی Git بپشکنرێت.
+- ئەم audit ـە پشکنینی چاپە، نە گوێگرتنی WAV؛ هیچ learner draftی main، Pages، Supabase یان runtime نەگۆڕدرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
