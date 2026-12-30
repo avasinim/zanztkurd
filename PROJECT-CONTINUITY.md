@@ -492,3 +492,10 @@
 - log ـی run 127 ژمارەی exposureی answer key لە ٦٦ فایلدا صفر ڕاپۆرت کرد؛ پشکنینی سەربەخەی فایلەکانی Course1 L01، Course1 L03 و Course2 L01 لە هەمان شاخەدا هێشتا `وەڵامی ڕاست` و `کلیلی وەڵام`ی ڕوون دەبینێت. بۆیە detector ـەکە false-negative یان ناکافییە و ئەنجامی صفر بەڵگەی پاراستنی answer key نییە.
 - PR #704 و #705 هێشتا Draft/open و merged=false ـن. candidate ـەکە assessment JSON ـەکان لە output لادەبات و ٢٠ وانەی کەڵهوڕی هەڵدەگرێت، بەڵام پێش deployment پێویستە sanitization و detector لەسەر نموونەی واقعی و artifactی candidate پشتڕاست بکرێنەوە. هیچ merge/deployment، Pages setting، production DB، migration، student data یان secret دەستکاری نەکرا.
 - وردەکاری لە بەشی ٢٩ی پاشکۆی #773 تۆمار کرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (run 132: پشتڕاستکردنەوەی source answer-key exposure)
+- لە PR #704، headی `eccb645c896698020b16584f3dece0172b2784f8`، staging run 132 بەهۆی gateی answer-key exposure شکستی هێنا؛ log بە ڕوونی ٦٦ فایل لە ٦٦ source Markdown ـەکەدا نیشانەی کلیلی وەڵامی تۆمار کرد.
+- ٦٦ وەشانی خوێندکار لە candidate پاک کرانەوە، بەڵام source drafts هێشتا لە GitHub گشتییەکاندا کلیلی وەڵامیان هەیە. artifactی candidate هەڵگیرا، بەڵام deployment نەکرا و prepare/deploy skipped بوون.
+- PR #704 و #705 هێشتا open/Draft و merged=false ـن؛ تا چارەسەرکردنی source/historyی answer key و تاقیکردنەوەی detector بە نموونەی ناسراو، merge/deploy و چالاککردنی assessment قەدەغەیە. وردەکاری لە بەشی ٣٠ی پاشکۆی #773 زیاد کرا.
+- هیچ source draft، assessment، Pages setting، production DB، migration، student data یان secret دەستکاری نەکرا.
