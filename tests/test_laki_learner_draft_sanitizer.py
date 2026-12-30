@@ -313,10 +313,10 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
 
     def test_removes_compact_q_equals_answer_key(self):
         source = (
-            "## تاقیکردنەوە\\n"
-            "Q1=B, Q2=C, Q3=A, Q4=C, Q5=B\\n"
-            "## سەرچاوەکان\\n"
-            "کتێب.\\n"
+            "## تاقیکردنەوە\n"
+            "Q1=B, Q2=C, Q3=A, Q4=C, Q5=B\n"
+            "## سەرچاوەکان\n"
+            "کتێب.\n"
         )
         cleaned = sanitize(source)
         self.assertIn("## تاقیکردنەوە", cleaned)
