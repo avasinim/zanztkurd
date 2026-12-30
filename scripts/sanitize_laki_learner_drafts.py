@@ -66,7 +66,10 @@ PUBLIC_KEY_MARKERS = re.compile(
     + r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b"
     + r"|وەڵامی\s*[A-E]\s*(?:بوو|[:：،.(]|$)|وەڵامی\s*هەڵە\s*دروستە",
     re.I,
-)def _table_cells(line: str) -> list[str]:
+)
+
+
+def _table_cells(line: str) -> list[str]:
     value = line.strip()
     if value.startswith("|"):
         value = value[1:]
