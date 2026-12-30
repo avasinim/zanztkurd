@@ -104,8 +104,11 @@
 </article>
 <article class="card course-card" id="kelhuriOrthographyCard">
 <h2 class="course-title">کۆرسی ڕێنووسی باوی کەڵهوڕی</h2>
-<p>١٢ وانە · نوسینی عەرەبی/کوردی · بازنەی باشور. ئەم کۆرسە بە شێوەی پێشبینین و خوێندنەوەی سەربەخۆ بەردەستە.</p>
-<div class="course-actions"><a class="primary" href="kelhuri-orthography.html">بینینی کۆرس</a></div>
+<p>١٢ وانە · نوسینی عەرەبی/کوردی · بازنەی باشور.</p>
+<div id="kelhuriOrthographyStatus" aria-live="polite"><span class="course-status">پشکنین...</span></div>
+<div class="progress" role="progressbar" aria-label="پێشکەوتنی کۆرسی ڕێنووسی کەڵهوڕی" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="kelhuriOrthographyBar"></span></div>
+<p id="kelhuriOrthographyText">٠٪ · ٠ لە ١٢ وانە</p>
+<div class="course-actions"><button id="kelhuriOrthographyEnroll" type="button" hidden>خۆتۆمارکردن لە کۆرس</button><a class="primary" id="kelhuriOrthographyLearn" href="kelhuri-orthography.html">دەستپێکردنی ١٢ وانە</a></div>
 </article>
 <article class="card course-card" id="kelhuriGrammarCourseCard">
 <h2 class="course-title">کۆرسی ڕێزمان و مۆرفۆلۆجی کەڵهوڕی</h2>
@@ -152,7 +155,8 @@ else{
   kurmanji1:{id:'kurmanji-course-1',total:26,status:'kurmanji1Status',bar:'kurmanji1Bar',text:'kurmanji1Text',enroll:'kurmanji1Enroll',learn:'kurmanji1Learn',learnHref:'kurmanji-course-1.html',lessonKeyPrefix:'kurmanji-course-1-lesson-'},
   kurmanji2:{id:'kurmanji-course-2',total:12,status:'kurmanji2Status',bar:'kurmanji2Bar',text:'kurmanji2Text',enroll:'kurmanji2Enroll',learn:'kurmanji2Learn',learnHref:'kurmanji-course-2.html',lessonKeyPrefix:'kurmanji-course-2-lesson-'},
   dengnasi27:{id:'kurmanji-dengnasi-27',total:27,status:'dengnasiStatus',bar:'dengnasiBar',text:'dengnasiText',enroll:'dengnasiEnroll',learn:'dengnasiLearn',learnHref:'kurmanji-dengnasi-course.html',lessonKeyPrefix:'kurmanji-dengnasi-lesson-'},
-  kelhuriGrammar20:{id:'kelhuri-grammar-20',total:20,status:'kelhuriGrammarStatus',bar:'kelhuriGrammarBar',text:'kelhuriGrammarText',enroll:'kelhuriGrammarEnroll',learn:'kelhuriGrammarLearn',learnHref:'courses/kelhuri-grammar/index.html',lessonKeyPrefix:'lesson-'}
+  kelhuriGrammar20:{id:'kelhuri-grammar-20',total:20,status:'kelhuriGrammarStatus',bar:'kelhuriGrammarBar',text:'kelhuriGrammarText',enroll:'kelhuriGrammarEnroll',learn:'kelhuriGrammarLearn',learnHref:'courses/kelhuri-grammar/index.html',lessonKeyPrefix:'lesson-'},
+  kelhuriOrthography12:{id:'kelhuri-orthography-12',total:12,status:'kelhuriOrthographyStatus',bar:'kelhuriOrthographyBar',text:'kelhuriOrthographyText',enroll:'kelhuriOrthographyEnroll',learn:'kelhuriOrthographyLearn',learnHref:'kelhuri-orthography.html',lessonKeyPrefix:'kelhuri-orthography-lesson-'}
  };
  const $=id=>document.getElementById(id);
  async function load(){
@@ -273,7 +277,7 @@ else{
     }
   }));
   const requestedCourse=new URLSearchParams(location.search).get('course');
-  const requestedCard=requestedCourse==='kurmanji-course-1'?'kurmanji1Enroll':requestedCourse==='kurmanji-course-2'?'kurmanji2Enroll':requestedCourse==='kurmanji-dengnasi-27'?'dengnasiEnroll':requestedCourse==='kelhuri-grammar-20'?'kelhuriGrammarEnroll':null;
+  const requestedCard=requestedCourse==='kurmanji-course-1'?'kurmanji1Enroll':requestedCourse==='kurmanji-course-2'?'kurmanji2Enroll':requestedCourse==='kurmanji-dengnasi-27'?'dengnasiEnroll':requestedCourse==='kelhuri-grammar-20'?'kelhuriGrammarEnroll':requestedCourse==='kelhuri-orthography-12'?'kelhuriOrthographyEnroll':null;
   if(requestedCard){
     const card=$(requestedCard)?.closest('.course-card');
     if(card){
