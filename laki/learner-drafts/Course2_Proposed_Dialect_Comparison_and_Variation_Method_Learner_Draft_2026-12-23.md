@@ -43,7 +43,7 @@
 
 ## 6. نموونەی میتۆدی لە توێژینەوەکان
 - توێژینەوەی Belelli (2021) هەرسینی وەک شێوەزارێکی دیاریکراو لە Harsin دەناسێنێت؛ corpus ـەکەی دەقەکانی هەرسین و Pariveh لەخۆدەگرێت. ئەمە بەڵگەی تایبەت بەو کۆرپەسەیە، نە نموونەی هەموو لەکی.
-- Ahmadi et al. (2023) تۆمار دەکەن کە corpusی هارسین لە Harsin city تۆمار کراوە و چوار قسەکەر لە Harsin یان گوندی نزیکەوە بوون؛ ئەم دوو زانیارییە نابێت لە یەک خانەدا تێکەڵ بکرێن.
+- Ahmadi et al. (2023: 56) دەڵێن corpusی Harsini لە Harsin city تۆمار کراوە و حەوت چیرۆکی نەریتییەکەی لە چوار قسەکەرەوەیە (سێ ژن و یەک پیاو) کە خەڵکی Harsin یان گوندی نزیکەی Parive ـن. شوێنی تۆمارکردن و ڕەسەنی قسەکەر دوو metadataی جیاوازن و دەبێت هەر یەک بە جیا تۆمار بکرێت.
 - Rasekh-Mahand (2024) لە Češin داتای سروشتیی مەیدانی بەراورد دەکات لەگەڵ Kakavandi، Harsini و شێوەزارەکانی Southern Kurdish. ئەم کارە نموونەیە بۆ بەراوردی چەند سەرچاوەیە، نە بەڵگەی یەکسانیی هەموو شێوەزارەکان.
 - جیاوازییەکانی taxonomy و ناونان لە سەرچاوەکاندا دەکرێت هەبن؛ ناوی گرووپەکان دەبێت وەک هەمان سەرچاوە و بە مێتاداتای خۆیان بنووسرێن.
 
@@ -108,7 +108,7 @@
 ## 12. سەرچاوە و خوێندنەوە
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. DOI: 10.20378/irb-51703.
 2. Ahmadi, Sina, Zahra Azin, Sara Belelli & Antonios Anastasopoulos. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the Second Workshop on NLP Applications to Field Linguistics*, 52–63. DOI: 10.18653/v1/2023.fieldmatters-1.7.
-3. Rasekh-Mahand, Mohammad. 2024. “The Laki of the Ahl-e Haqq Community in Češin: Some Morphosyntactic Features.” In *Gorani in its Historical and Linguistic Context*, pp.235–247.
+3. Rasekh-Mahand, Mohammad. 2024. “The Laki of the Ahl-e Haqq Community in Češin: Some Morphosyntactic Features.” In Shuan Osman Karim & Saloumeh Gholami (eds.), *Gorani in its Historical and Linguistic Context*, pp. 231–248. De Gruyter Mouton. DOI: 10.1515/9783111168852-007.
 
 ## 13. تێبینیی پێش پەسەندکردن
 ئەم وانەیە ڕەشنووسی میتۆدییە بە زمانی سۆرانی و ڕێکاری بەراوردی داتا فێر دەکات؛ دەقی میتۆدی بۆ تەواوبوون پێویستی بە پەسەندی قسەکەرانی هەموو شێوەزارەکان نییە. بەڵام هەر بانگەشەیەکی تایبەتی بەراوردی دەبێت بە نموونە، سەرچاوە، metadata و لە شوێنی پێویست بەڵگەی قسەکەر پشتڕاست بکرێتەوە. هیچ لیستی فەرمیی شێوەزارەکان یان یاسای نووسینی گشتی لێرەدا پەسەند نەکراوە.
