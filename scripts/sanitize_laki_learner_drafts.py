@@ -36,7 +36,8 @@ ASSESSMENT_KEY_VALUE_MARKERS = re.compile(
     r"|کلیل(?:ی\s*وەڵام|ەوەڵام)?\s*[:：=]?\s*[A-E]\b" +
     r"|^\s*[0-9٠-٩]+[.)]\s*.+[—–-]\s*(?:ڕاست|هەڵە|true|false)\s*[.]?$",
     re.I,
-)HEADING_KEY = re.compile(
+)
+HEADING_KEY = re.compile(
     r"^\s*(?:(?:\d+|[٠-٩]+)(?:[.)](?:\d+|[٠-٩]+))*[.)]?\s*)?(?:" + KEY_TERMS + r"|وەڵام\s*[:：]?)", re.I
 )
 LINE_KEY = re.compile(
@@ -72,6 +73,8 @@ PUBLIC_KEY_MARKERS = re.compile(
     r"|^\s*[0-9٠-٩]+[.)]\s*.+[—–-]\s*(?:ڕاست|هەڵە|true|false)\s*[.]?$",
     re.I,
 )
+
+
 def _table_cells(line: str) -> list[str]:
     value = line.strip()
     if value.startswith("|"):
