@@ -27,6 +27,7 @@ def audit(root: Path, preview_path: Path) -> dict:
         r"|کلیلی\s*وەڵام|وەڵامی\s*ڕاست|پاسخ\s*صحیح|گزینه\s*صحیح"
     )
     source_leaks = []
+    public_sources = set()
     for course in manifest.get("courses", []):
         for lesson in course.get("lessons", []):
             if "assessmentFile" in lesson:
@@ -37,9 +38,13 @@ def audit(root: Path, preview_path: Path) -> dict:
             source_path = (root / source_name).resolve()
             if root.resolve() not in source_path.parents or not source_path.is_file():
                 raise ValueError(f"Public lesson source is missing or escapes repository root: {source_name}")
-            source_text = source_path.read_text(encoding="utf-8")
-            if source_key_pattern.search(source_text):
-                source_leaks.append(source_name)
+            public_sources.add(source_path)
+    learner_draft_dir = root / "laki/learner-drafts"
+    if learner_draft_dir.is_dir():
+        public_sources.update(learner_draft_dir.glob("*.md"))
+    for source_path in sorted(public_sources):
+        if source_key_pattern.search(source_path.read_text(encoding="utf-8")):
+            source_leaks.append(str(source_path.relative_to(root)))
     if source_leaks:
         raise ValueError("Answer-key markers remain in public learner source: " + ", ".join(source_leaks))
     lessons = preview.get("lessons", [])
