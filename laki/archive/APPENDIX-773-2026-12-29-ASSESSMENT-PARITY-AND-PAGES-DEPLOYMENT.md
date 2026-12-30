@@ -719,3 +719,15 @@
 - Stage #277 تاقیکردنەوەی ١٧/١٧ سەرکەوتوو کرد؛ تاقیکردنەوەی نوێ bullet-prefixed rubric و teacher note بە شێوازی `-**...` پشتڕاست دەکاتەوە. پشکنینی Stage دەڵێت `Source drafts containing configured markers before filtering: 0` و هەموو ٦٦ کۆپیی پاککراو لە markerی ڕێکخراوی answer-key پاکن.
 - Candidate هێشتا ٠ assessment JSON هەیە، source هێشتا ٤٩ assessment JSONی گشتی هەیە؛ `status=staged_not_deployed`، `deployment=not_performed`، `pages_settings=unchanged`. Artifact ID `18223808279`، قەبارە 706,514 bytes.
 - PR #708 هێشتا open/Draft/unmerged ـە. ئەم سەرکەوتنە CI و stagingە، نەک بڵاوکردنەوە یان داخستنی هەموو مەترسییەکان؛ ٤٩ assessment JSON و raw-reader source path هێشتا پێویستیان بە remediationی جیاواز هەیە. هیچ production DB، Supabase، student data، deployment، Pages settings، history rewrite یان force-push نەگۆڕدرا.
+
+
+## ٨٧. لابردنی assessment JSONی گشتی و پەیوەندییەکانی (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- PR #711: `security/laki-retire-public-assessments-2026-12-30`، headی پشکنراو `ff482dc2f8793718660361a6a514e07daf69f924`؛ open/Draft/unmerged. ئەم PR ـە گۆڕانکارییەکانی پاککردنەوەی ٦٦ learner draft ـی PR #708یش لەخۆ دەگرێت.
+- ٤٩ فایلە `laki/assessments/*.json` لە treeی branch سڕانەوە؛ manifestی کۆرسەکان لە `assessmentFile` پاککرایەوە. validatorی manifest و pathway، runtime preview builder، runtime contract validator، learner-draft readiness audit و security audit نوێکرانەوە تا بە assessment JSONی گشتی پەیوەست نەبن.
+- Reader هێشتا ئاگاداریی ناچالاکبوونی تاقیکردنەوەی نمرەدار پیشان دەدات؛ هیچ scoringی browser یان assessmentی نوێ دروست نەکرا. runtime contract بە ئاشکرا دەڵێت public keys retired ـن و server scoring هێشتا پیادە نەکراوە.
+- پێنج workflow لە headی پشکنراودا سەرکەوتوون: pathway #4757 (`52714440010`)، manifest #175 (`52714439960`)، navigation #9263 (`52714440064`)، runtime preview #725 (`52714440032`) و Pages staging #293 (`52714439923`).
+- Stage #293: ٦٦ کۆپیی learner draft پاککراو لە markerی ڕێکخراوی کلیلی وەڵام پاکن؛ ژمارەی marker لە source پێش filtering = ٠. Source assessment JSON = ٠؛ candidate assessment JSON = ٠. Previewی runtime ٤٩ وانەی source-only دروست دەکات. Artifact ID `18226035355`، قەبارە 706,511 bytes.
+- ئەم artifact ـە staging ـە، deployment نییە: `deployment=not_performed` و `pages_settings=unchanged`. Live smoke workflow لەسەر push بۆ main کار دەکات؛ لەم PR ـەدا نەچالاک کراوە، بۆیە HTTP 404ی URLە کۆنەکان هێشتا بە live پشتڕاست نەکراوەتەوە.
+- گرنگ: ئەم سڕینەوەیە تەنها treeی ئێستای branch/PR دەگرێتەوە. Git historyی پێشوو، forks، caches و clones پاک نەکراونەتەوە و پاکبوونیان پشتڕاست نەکراوە؛ کلیلی کۆنەکان بە compromised دەمێننەوە و نابێت بۆ scored quiz دووبارە بەکاربهێنرێن.
+- هیچ Supabase، production database، student data، Pages setting، deployment، history rewrite یان force-push نەگۆڕدرا.
