@@ -354,3 +354,18 @@ Using the same fresh branch-ref response (647 matching refs; 564 distinct matchi
 Cumulative observations for this fresh snapshot: positions 121–180 checked (60 tip commits total). Positions 121–162 and 165, 179–180 have neither exact target directory (45 trees); positions 163–164 and 166–170 contain both target directories (7 trees); positions 171–178 contain learner-draft files only (8 trees). This is a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. The three Course 2 review branches in positions 176–178 retain all 66 learner-draft paths, so the public Markdown answer-material concern remains unresolved.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Continued fresh-snapshot tree scan: positions 181–185 (2026-12-30)
+
+Using the same fresh branch-ref response (647 matching refs; 564 distinct matching tip SHAs), five additional distinct tip commits were resolved and their recursive Git trees inspected:
+
+- Positions 181–185: all five commit/tree lookups succeeded; 0/5 recursive trees were truncated.
+- All five contain 66 blobs under `laki/learner-drafts/`.
+- Position 181 (`docs/course2-learner-pathway-crosswalk-2026-12-29`) also contains 49 blobs under `laki/assessments/`.
+- Positions 182–185 contain 0 blobs under `laki/assessments/`.
+- Refs: `docs/course2-learner-pathway-crosswalk-2026-12-29`, `docs/course2-lesson04-sorani-first-readiness-2026-12-27`, `docs/course2-lessons06-10-bibliography-and-answerkeys-2026-12-27`, `docs/course2-lessons11-15-bibliography-closeout-2026-12-27`, and `docs/course2-lessons16-20-citations-closeout-2026-12-27`.
+
+Cumulative observations for this fresh snapshot: positions 121–185 checked (65 tip commits total). Positions 121–162 and 165, 179–180 have neither exact target directory (45 trees); positions 163–164, 166–170, and 181 contain both target directories (8 trees); positions 171–178 and 182–185 contain learner-draft files only (12 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. All five additional tips retain learner-draft paths; the pathway crosswalk branch retains both public target directories.
+
+No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
