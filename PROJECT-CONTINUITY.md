@@ -471,3 +471,11 @@
 - All seven post-merge workflows passed: pathway #4807, runtime preview #775, navigation #9313, manifest #198, noindex #2694, reader smoke #79, and live dashboard smoke #391. Runtime preview artifact 18230710140 (306,994 bytes): 49 previews, 0 public assessment JSON, 0 structural/text answer-key leaks, scoredQuizSafeToDeploy=false.
 - Live smoke #391 verified dashboard/student-dashboard/learning/catalog/Laki reader, 12 Kelhuri orthography pages, and 20 Kelhuri grammar pages return HTTP 200; all 49 retired assessment URLs return HTTP 404. Reader smoke #79 verified 20 Course 1 + 45 Course 2 links and four sample same-origin learner documents.
 - Redundant PR #719 closed as superseded by #718; its branch and Git history were not deleted. Historical Git exposure, forks, caches, and clones remain unpurged/unverified. No scored assessment activation, server scoring, Supabase, production DB, student data, Pages settings, branch deletion, force-push, or history rewrite.
+
+
+## پاشکۆی #773 — پشکنینی static ـی دوو کۆرسی کەڵهوڕ (2026-12-30)
+- ٢٠/٢٠ وانەی ڕێزمان main/h1 و هەردوو script ـی Supabase/progressیان هەیە؛ زاراوە کۆنە ڕەتکراوەکان لە هیچ‌کامدا نەدۆزرایەوە.
+- ١٢/١٢ وانەی ڕێنووس main/h1 و بەستەری کۆرسەکەیان هەیە؛ بەڵام script ـی enrollment/progressیان نییە و داشبۆردیش کۆرسەکە بە خوێندنەوەی سەربەخۆ پیشان دەدات.
+- ئەم پشکنینە static ـە و بەڵگەی تاقیکردنەوەی هەژماری قوتابی نییە.
+- وردەکاری: `courses/kelhuri-grammar/APPENDIX-2026-12-30-COURSE-STATIC-VERIFICATION.md`.
+- هیچ production DB/Supabase، migration، داتای قوتابی، secret یان setting دەست‌کاری نەکرا.
