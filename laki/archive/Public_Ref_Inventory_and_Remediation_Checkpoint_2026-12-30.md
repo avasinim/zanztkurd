@@ -774,3 +774,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative positions 121–280:** 50 trees contain neither target directory; 78 contain the full 66 learner-draft + 49 assessment inventory; 25 contain learner drafts only; and 7 contain learner drafts plus partial assessment directories (2, 3, 4, 5, 5, 6, and 7 JSON files). These categories total 160 inspected distinct tip trees. This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors. It does not prove erasure.
 
 No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 281–290 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 281 | `docs/laki-integrated-publication-readiness-2026-12-27` | 66 | 0 | learner drafts only |
+| 282 | `docs/laki-integrated-readiness-closeout-2026-12-27` | 66 | 0 | learner drafts only |
+| 283 | `docs/laki-interactive-assessment-pilot-closeout-2026-12-27` | 66 | 1 | learner drafts + partial assessment directory |
+| 284 | `docs/laki-latest-main-pages-smoke-closeout-2026-12-28` | 66 | 49 | both full target directories |
+| 285 | `docs/laki-learner-readiness-audit-2026-12-28` | 66 | 49 | both full target directories |
+| 286 | `docs/laki-live-smoke-and-current-pages-closeout-2026-12-28` | 66 | 49 | both full target directories |
+| 287 | `docs/laki-live-smoke-final-closeout-2026-12-27` | 66 | 49 | both full target directories |
+| 288 | `docs/laki-live-supabase-drift-audit-2026-12-28` | 66 | 49 | both full target directories |
+| 289 | `docs/laki-pr519-live-closeout-2026-12-28` | 66 | 49 | both full target directories |
+| 290 | `docs/laki-pr522-course1-orthography-evidence-closeout-2026-12-28` | 66 | 49 | both full target directories |
+
+**Cumulative positions 121–290:** 50 trees contain neither target directory; 84 contain the full 66 learner-draft + 49 assessment inventory; 27 contain learner drafts only; and 8 contain learner drafts plus partial assessment directories (1, 2, 3, 4, 5, 5, 6, and 7 JSON files). These categories total 170 inspected distinct tip trees. This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors. It does not prove erasure.
+
+No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
