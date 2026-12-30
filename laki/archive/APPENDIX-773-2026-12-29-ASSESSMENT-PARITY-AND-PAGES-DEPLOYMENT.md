@@ -814,3 +814,12 @@
 - پشکنینی PR #98 و #111 لە فایلەکانی research appendix ـدا هیچ نیشانەی کلیلی وەڵام/assessment key نەدۆزییەوە؛ هەردووکیان Draft و unmerged دەمێننەوە. PR #706 (activation audit)یش Draft ـە و پشکنینی دیفەکە هیچ answer-key value ـی تێدا نەبوو؛ PR #653 (Course 1 pathway archive)یش کلیلی وەڵامی تێدا نییە و unmerged دەمێنێتەوە.
 - PR #719 لە inventoryی کراوەکاندا وەک پێشنیاری هاوشێوەی #718 دەرکەوت؛ دوای mergeی #718 داخرا و merge نەکرا. PR #718 خۆی جێگرەوەی پاککراو و یەکگرتووە.
 - هیچ branch deletion، history rewrite، force-push، Pages setting، Supabase یان production DB گۆڕدراوە نییە؛ مەترسیی historical refs/forks/caches/clones هێشتا چارەسەر نەکراوە.
+
+
+## ٩٦. زیادکردنی regression test بۆ وەڵامی ڕاست/هەڵە لە پاشکۆی گشتی — PR #720 (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە دوای mergeی #718، تاقیکردنەوەیەکی زیادە زیاد کرا کە شێوازی ژمارەدار وەک 1. Claim — ڕاست و 2. Claim — هەڵە لە Markdown ـی پاشکۆی گشتی وەک نیشانەی کلیلی وەڵام بناسێتەوە و publication audit ڕەتیکاتەوە.
+- PR #719 بەهۆی ئەوەی branch ـە کۆنەکە مێژووی pre-squashی PR #718ی لەگەڵ خۆی هێنا و ٣١ فایل وەک diffی دووبارە پیشان دەدا، بەبێ merge داخرا. branch نەسڕایەوە و هیچ history rewrite نەکرا.
+- بۆ ئەوەی دیفەکە تەنیا تاقیکردنەوە بێت، branchێکی نوێ لە main دروست کرا؛ PR #720 تەنیا یەک فایل و یەک test زیاد کرد. سێ checkی CIی PR (validate، preview-adapter، validate-laki-pathway) سەرکەوتوون؛ Supabase Preview لە PR ـەکەدا skipped بوو.
+- PR #720 بە squash merge کرا: 7d90b74b4cbaa3860470fbba1457e129ee32e989. دوای merge، build، pathway، navigation، noindex و preview-adapter سەرکەوتوون؛ deployment job cancelled بوو و هیچ deploymentێکی نوێ لەم PR ـەوە ئەنجام نەدرا. Supabase Preview لە پشکنینی دوای mergeدا هێشتا pending بوو لە کاتی تۆمارکردنی ئەم پاشکۆیە.
+- ئەم گۆڕانکارییە تەنیا regression coverage ـە؛ هیچ وانە، learner source، scoring/runtime، Pages settings، Supabase/production DB، student data، credential یان Git history نەگۆڕدرا. Scored assessment هەروا ناچالاکە.
