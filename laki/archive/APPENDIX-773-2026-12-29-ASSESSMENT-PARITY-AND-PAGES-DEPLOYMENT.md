@@ -548,3 +548,11 @@
 - Audit: `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked`؛ `deployment=not_performed` و `pages_settings=unchanged`.
 - ئەم candidateیە هێشتا تەنها لە PR ـە و لە main/deployed Pagesدا نییە. main هێشتا `25a4507de2a76855b5e7d618d8b3a1434a5800dd` ـە؛ دوایین Pages deploymentی پشتڕاستکراو run 6344 ـە و artifactەکەی 49 assessment JSONی هەڵگری answer key لەخۆگرتووە (بەشی ٦٣).
 - هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+## ٦٥. زیادکردنی regression test بۆ sanitizer و پشتڕاستکردنەوەی artifact (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- فایل `scripts/test_sanitize_laki_learner_drafts.py` زیاد کرا و ٥ regression testی syntheticی تێدایە: لابردنی answer-key heading section، bold answer-key block، labelە کوردییەکان، فیلدەکانی `correctOption` و grading explanation، و CRLF normalization.
+- Workflowی `.github/workflows/stage-pages-without-laki-assessments.yml` نوێ کرایەوە تا ئەم ٥ تاقیکردنەوەیە پێش دروستکردنی artifact جێبەجێ بکات.
+- لە PR #705 headی `3d49a4f14c8e146d633308328829a603b971f8f7` هەموو ٤ check completed/success بوون: validate `52698416837`، Laki pathway `52698416583`، Stage `52698416525`، preview-adapter `52698416499`.
+- Stage artifact ID `18218903581` داگیرا و سەربەخۆ پشکنرا: 296 entries، 66 learner Markdown، 0 assessment JSON، 0 hit بۆ markerە دیاریکراوەکانی کلیلی وەڵام لە 66 کۆپییەکەدا. SHA-256ی ZIP: `e6cc4afbccc89f3fbdfa79d9bf130ce6b72c530b659eaa4dcbaa95d55767c470`. `laki/reader.html` لە artifactدا raw.githubusercontent.comی تێدا نییە؛ raw GitHub linkێکی دۆزراو لە فایلێکی تری ناو site (Kurmanji PDF source) بوو، نە Laki reader.
+- Audit: `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked`؛ `deployment=not_performed` و `pages_settings=unchanged`. ئەم testە تەنها correctnessی patternە دیاریکراوەکان دەپشکنێت؛ بەڵگەی دڵنیایی تەواوی مانایی/semantic لە هەموو 66 دەقەکەدا نییە.
+- هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
