@@ -560,3 +560,12 @@ No merge, deployment, Pages setting change, source/history rewrite, ref deletion
 - Staging report still records 49 assessment JSON files in source, 66 source learner drafts with answer-key markers, `public_draft_answer_key_gate=blocked`, and `deployment=not_performed`. This is a safe staging artifact check, not source/history remediation, not a live deployment, and not course activation.
 
 No merge, deployment, Pages setting change, public Git history rewrite, ref deletion, Supabase write, migration, or learner-data change was performed. The source/history exposure gate remains blocked; scored quizzes remain disabled.
+
+
+## Exact-head correction and latest artifact verification (2026-12-30)
+
+- A follow-up refresh found PR #705 advanced again to head `2a6dff81b69db3670bbe763f9f5f07e18f933139`. The immediately preceding four successful runs for `4bbf2514...` were not the final head; this correction records the exact current-head runs.
+- Four workflows for exact head `2a6dff81b69db3670bbe763f9f5f07e18f933139` completed successfully: pathway integration `52698564301`, lesson navigation `52698564308`, test-only runtime preview `52698564358`, curated Pages staging `52698564240`.
+- Latest-head artifact ID `18218003847` was downloaded and independently scanned: 296 ZIP entries, 66 learner Markdown files, 0 Laki assessment JSON files; 0 answer-label lines, 0 answer-key headings, and 0 `correctOption` / grading-explanation markers in the 66 learner copies.
+- The staging run's source-side gate remains blocked because 66 original learner-draft source files still contain answer material. No deployment was performed. The sanitized artifact is only a candidate, not source-history cleanup or learner-course activation.
+- PR #705 remains open/Draft/unmerged at this verification. Keep scored assessments disabled and do not attest that public source/history exposure has been remediated.
