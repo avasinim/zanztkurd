@@ -725,3 +725,10 @@
 - Artifact 18218903581 independently inspected: 296 entries, 66 learner Markdown, 0 assessment JSON, 0 configured key-marker hits; Laki reader contains no raw GitHub fetch. ZIP SHA-256 e6cc4afbccc89f3fbdfa79d9bf130ce6b72c530b659eaa4dcbaa95d55767c470.
 - Source exposure remains 66 and public publication gate remains blocked; no deployment/Pages setting/main/DB/student data/history rewrite.
 - Appendix §65 commit: 2aa14c228e910f0b9ceae331df442177410207b9.
+### 2026-12-30 — Laki sanitizer extended for explicit answer lines and filled answer tables (Appendix §66)
+- Content review identified direct Sorani `وەڵام:` lines that are not necessarily under a key heading. The sanitizer's existing line-label handling strips these and recognized English/Persian/Arabic labels.
+- Added table-aware filtering: remove a Markdown table only when its answer column has filled cells; preserve blank answer-column tables used as learner exercise templates.
+- Updated `scripts/sanitize_laki_learner_drafts.py` and expanded `tests/test_laki_learner_draft_sanitizer.py` to cover filled vs blank tables and explicit answer labels.
+- Stage workflow path filters now include the sanitizer and its tests. The latest post-change head has not yet been verified for all CI checks; no new candidate artifact is claimed.
+- Source Git/history remains public and 66 source files still contain configured answer-key markers; semantic pattern audit is not proof of complete secrecy. Deployment remains HOLD. No main/Pages/DB/student data/history rewrite changes.
+- Appendix §66 commit: 6f213905dd1532c8a020caa24f07482cc81b116c.
