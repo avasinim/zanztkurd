@@ -16,6 +16,10 @@ import re
 import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT / "scripts") not in sys.path:
+    sys.path.insert(0, str(ROOT / "scripts"))
+from sanitize_laki_learner_drafts import sanitize  # noqa: E402
+
 MANIFEST = ROOT / "laki" / "course-content-manifest.json"
 ALLOWED_TAGS = {
     "h1", "h2", "h3", "h4", "h5", "h6", "p", "ul", "ol", "li",
@@ -280,7 +284,8 @@ def build(output_dir: Path) -> dict:
                 raise ValueError("Manifest source path escaped repository root")
             source_raw = source_path.read_bytes()
             source = source_raw.decode("utf-8")
-            content_html = render_markdown(source)
+            learner_source = sanitize(source)
+            content_html = render_markdown(learner_source)
             if not content_html.strip():
                 raise ValueError(f"{source_path}: rendered HTML is empty")
             key = f"{course_key}-lesson-{lesson['number']:02d}.html"
@@ -291,6 +296,9 @@ def build(output_dir: Path) -> dict:
                 "provenance": {
                     "sourceFile": lesson["sourceFile"],
                     "sourceSha256": sha256(source_raw),
+                    "learnerSourceSha256": sha256(learner_source.encode("utf-8")),
+                    "learnerSanitizer": "scripts/sanitize_laki_learner_drafts.py",
+                    "learnerSanitizerVersion": 1,
                     "assessmentIncludedInContentHtml": False,
                     "renderer": "scripts/build_laki_runtime_preview.py",
                     "rendererVersion": 1,

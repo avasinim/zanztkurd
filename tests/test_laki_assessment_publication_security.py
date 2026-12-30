@@ -64,6 +64,15 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'markers remain in public learner source'):
                 security.audit(root, preview)
 
+    def test_rejects_inline_answer_key_text_in_learner_html(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, preview = self.make_fixture(temp)
+            data = json.loads(preview.read_text(encoding="utf-8"))
+            data["lessons"][0]["content_html"] = "<p><strong>وەڵامی ڕاست: ب) پیت</strong></p><h3>کلیلی وەڵام</h3>"
+            preview.write_text(json.dumps(data), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "structure/text leaked"):
+                security.audit(root, preview)
+
     def test_rejects_answer_key_structure_in_learner_html(self):
         with tempfile.TemporaryDirectory() as temp:
             root, preview = self.make_fixture(temp)

@@ -6,9 +6,16 @@ not purge or prove the absence of answer keys in historical Git commits.
 """
 from __future__ import annotations
 import argparse
+import html
 import json
 import re
 from pathlib import Path
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT / "scripts") not in sys.path:
+    sys.path.insert(0, str(ROOT / "scripts"))
+from sanitize_laki_learner_drafts import PUBLIC_KEY_MARKERS  # noqa: E402
 
 
 def audit(root: Path, preview_path: Path) -> dict:
@@ -51,20 +58,27 @@ def audit(root: Path, preview_path: Path) -> dict:
     if len(lessons) != 49:
         raise ValueError(f"Expected 49 learner previews, found {len(lessons)}.")
     leaks = []
+    text_leaks = []
     for lesson in lessons:
         fragment = lesson.get("content_html", "")
         if not isinstance(fragment, str):
             raise ValueError("Preview content_html must be a string.")
+        lesson_key = lesson.get("candidateLessonKey", "unknown")
         if any(token in fragment for token in ("correctOption", '"questions"', '"explanation"')):
-            leaks.append(lesson.get("candidateLessonKey", "unknown"))
-    if leaks:
-        raise ValueError("Answer-key structure leaked into learner HTML: " + ", ".join(leaks))
+            leaks.append(lesson_key)
+        visible_text = html.unescape(re.sub(r"<[^>]*>", "\\n", fragment))
+        marker_lines = [line.strip() for line in visible_text.splitlines() if PUBLIC_KEY_MARKERS.search(line)]
+        if marker_lines:
+            text_leaks.append(lesson_key)
+    if leaks or text_leaks:
+        raise ValueError("Answer-key structure/text leaked into learner HTML: " + ", ".join(leaks + text_leaks))
     return {
         "schemaVersion": 1,
         "status": "public_assessment_sources_retired_historical_git_exposure_remains",
         "publicRepositoryAssessmentFiles": 0,
         "learnerPreviewCount": len(lessons),
         "learnerHtmlAnswerKeyStructureLeakCount": 0,
+        "learnerHtmlAnswerKeyTextLeakCount": 0,
         "publicSourceContainsAnswerKeys": False,
         "publicSourceAnswerKeyMarkerCount": 0,
         "historicalGitExposure": "not_purged_or_verified",
