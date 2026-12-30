@@ -1573,3 +1573,21 @@ The PR remains open, Draft, unmerged, and based on `main`. At the latest check, 
 - The fix is pending until CI is actually triggered, all tests pass, and a fresh artifact is independently scanned for visible answer text.
 
 No deployment, merge, database import, or source/history remediation was performed.
+
+
+## Sanitized runtime preview revalidated on latest main — PR #713 (2026-12-30)
+
+A new draft PR was created from the latest `main` to avoid the one-commit migration drift that made the earlier PR #710 branch unmergeable. PR: https://github.com/avasinim/zanztkurd/pull/713
+
+- PR #713 head: `5e845a5beea7f8f4f3aea32c831520ac6f6a632c`; base `main` at `333984f73cf9fad31883d1b699dedff2fbec5931`.
+- Changes: shared sanitizer runs before Markdown-to-HTML preview rendering; provenance records raw-source and sanitized-source SHA-256 plus sanitizer version; fidelity audit compares sanitized source; security audit scans rendered text as well as structural markers; regression tests cover inline Sorani answer-key text and all 49 preview records.
+- GitHub Actions:
+  * Validate Laki test-only runtime preview — run `52716863766`, success.
+  * Validate Avasin Laki pathway integration — run `52716861308`, success.
+  * Validate lesson navigation — run `52716861316`, success.
+- Downloaded preview artifact: `laki-test-only-preview-52716863766`, artifact ID `18226577854`, size 307,254 bytes, SHA-256 `0c7d93cc691959d41f03aea0c0a97785e1b811ea084cec991ce1f8590b47c22b`, created `2026-12-30T09:00:53Z`, expires `2027-01-06T09:00:53Z`.
+- Independently inspected ZIP: 56 entries; 49 preview lesson records; course counts 9 + 40; 49/49 structural fidelity pass; zero answer-key marker hits in visible rendered HTML; zero answer-key structure leaks; zero answer-key text leaks.
+- Provenance comparison: all 49 lessons have `sourceSha256 == learnerSourceSha256`; sanitizer version 1 made zero edits to the already-cleaned Markdown sources in this latest `main` tree.
+- Security report: `publicRepositoryAssessmentFiles=0`, `publicSourceContainsAnswerKeys=false`, `historicalGitExposure=not_purged_or_verified`, `scoredQuizSafeToDeploy=false`, and `assessmentRuntime=disabled_public_keys_retired_server_scoring_not_implemented`.
+
+This is a test-only preview, not production import or course activation. Structural fidelity is not linguistic/academic approval. The PR remains Draft and unmerged. No database writes or Pages deployment occurred. Historical Git exposure, forks/caches/clones, server-side scoring, course registry IDs, and 49 production lesson mappings remain unresolved.
