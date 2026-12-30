@@ -282,7 +282,7 @@ jobs:
           path: ${{ runner.temp }}/pages-candidate
 
   deploy:
-    if: github.event_name == 'workflow_dispatch' && inputs.deploy == true && github.ref == 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy == true && inputs.public_source_history_remediated == true && github.ref == 'refs/heads/main'
     needs: prepare
     runs-on: ubuntu-latest
     permissions:
