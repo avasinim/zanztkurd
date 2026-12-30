@@ -17,6 +17,11 @@ on:
         required: true
         default: false
         type: boolean
+      public_source_history_remediated:
+        description: "Confirm the public Git history/source exposure has been remediated and independently verified; false blocks deployment."
+        required: true
+        default: false
+        type: boolean
 
 permissions:
   contents: read
@@ -33,18 +38,25 @@ jobs:
       - name: Require main ref for production deployment
         if: github.event_name == 'workflow_dispatch' && inputs.deploy == true
         shell: bash
+        env:
+          HISTORY_REMEDIATED: ${{ inputs.public_source_history_remediated }}
         run: |
           set -euo pipefail
           test "$GITHUB_REF" = "refs/heads/main" || {
             echo "Production Pages deployment is allowed only from refs/heads/main." >&2
             exit 1
           }
+          if [ "$HISTORY_REMEDIATED" != "true" ]; then
+            echo "Deployment blocked: public source/Git-history answer-key exposure has not been explicitly confirmed as remediated." >&2
+            exit 1
+          fi
       - name: Checkout candidate source
         uses: actions/checkout@v4
       - name: Build curated Pages candidate
         shell: bash
         env:
           INPUT_DEPLOY: ${{ inputs.deploy }}
+          INPUT_HISTORY_REMEDIATED: ${{ inputs.public_source_history_remediated }}
         run: |
           set -euo pipefail
           out="${RUNNER_TEMP}/pages-candidate"
@@ -202,6 +214,7 @@ jobs:
           PY
 
           deploy_requested="${INPUT_DEPLOY:-false}"
+          history_remediated="${INPUT_HISTORY_REMEDIATED:-false}"
           if [[ "$deploy_requested" == "true" ]]; then
             deployment_status="deployment_requested"
           else
@@ -220,6 +233,7 @@ jobs:
           public_draft_answer_key_gate=$(if [ "$source_exposed" -eq 0 ]; then echo passed; else echo blocked; fi)
           draft_course_index=excluded
           deployment_requested=$deploy_requested
+          public_source_history_remediated_attested=$history_remediated
           deployment=$deployment_status
           pages_source_requirement=GitHub_Actions
           pages_settings_modified_by_workflow=no
@@ -233,7 +247,7 @@ jobs:
           if-no-files-found: error
           retention-days: 7
   prepare:
-    if: github.event_name == 'workflow_dispatch' && inputs.deploy == true && github.ref == 'refs/heads/main'
+    if: github.event_name == 'workflow_dispatch' && inputs.deploy == true && inputs.public_source_history_remediated == true && github.ref == 'refs/heads/main'
     needs: stage
     runs-on: ubuntu-latest
     permissions:
@@ -254,8 +268,10 @@ jobs:
           gate="$(sed -n 's/^public_draft_answer_key_gate=//p' "$audit")"
           echo "Original public Markdown files with answer-key markers: ${count:-missing}"
           echo "Public draft answer-key gate: ${gate:-missing}"
-          if [ "$count" != "0" ] || [ "$gate" != "passed" ]; then
-            echo "Pages deployment blocked: public source drafts still expose answer-key markers." >&2
+          history_remediated="${{ inputs.public_source_history_remediated }}"
+          echo "Public source/Git-history remediation attested: $history_remediated"
+          if [ "$count" != "0" ] || [ "$gate" != "passed" ] || [ "$history_remediated" != "true" ]; then
+            echo "Pages deployment blocked: current public drafts or historical source exposure is not cleared." >&2
             exit 1
           fi
       - name: Configure GitHub Pages
