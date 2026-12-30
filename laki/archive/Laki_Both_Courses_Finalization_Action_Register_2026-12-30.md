@@ -668,3 +668,15 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ learner draftی main، Pages، Supabase، runtime یان داتای فێرخوازان نەگۆڕدرا؛ ئەم audit ـە پەسەندی ئەکادیمی یان چالاکسازی نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٤٣. پشکنینی ناوخۆیی وانەی ٠٧ — زیادبوون و مانەوەی /n/ — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- فایل لە main خوێندرایەوە: laki/learner-drafts/Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md؛ SHA: 1e9a2336ce719c6c324e65ddb6798abd49ea0532.
+- پاشکۆی audit: laki/archive/Course1_Lesson07_N_Insertion_Retention_Internal_Audit_2026-12-30.md؛ کۆمیت: 2a945b2844a476ae097abf4902e1018fb9f21cac؛ SHAی دووبارەخوێندراوە: 66ff890107eb1afce908c2b5ae1681496b329015.
+- دۆزینەوەی سەرەکی: نموونەکانی (17) و (93) هەمان locatorی [4:151]یان هەیە؛ جیاوازیی segmentation و gloss دوو شیکردنەوەی سەرچاوەییە، نەک دوو تۆماری دەنگیی سەربەخۆ.
+- EU? و نادڵنیاییی سەرچاوە پارێزراون؛ نموونەی (92) بەبێ segmentation/glossی داهێنراو هێڵدرایەوە.
+- ماوە: پشکنینی چاپی pp.67–68 و 93–94، و گوێگرتن لە WAV و alignment. هیچ یەکێک لەم audit ـەدا ئەنجام نەدراوە.
+- هیچ learner draftی main، Pages، Supabase، runtime یان داتای فێرخوازان نەگۆڕدرا؛ audit ـەکە پەسەندی ئەکادیمی یان چالاکسازی نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
