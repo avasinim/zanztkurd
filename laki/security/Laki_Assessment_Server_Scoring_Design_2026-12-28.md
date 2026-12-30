@@ -91,3 +91,18 @@ Never return correct option IDs or grading-only explanations in the response. Le
 ## Explicit non-actions in this change
 
 No SQL was executed. No database rows, RLS policies, migrations, Edge Functions, assessment JSON, Git history, enrollment, or progress records were changed. This document is a design artifact only.
+
+
+## Security addendum — previously published keys are compromised
+
+The 49 existing assessment JSON files contain 245 correct-option values and 245 grading explanations, and have been publicly reachable. Therefore, moving those same values into a private table does **not** restore the secrecy or assessment integrity of those existing questions. The previous answer-key values must be treated as compromised, not as reusable secrets.
+
+Before a scored release:
+
+1. Retire the existing 49 assessment versions for scored use. Do not copy their correct-option values or grading explanations into the new private store and call them secure.
+2. Author a fresh assessment version with new question wording and new option sets, grounded in the reviewed lesson content. The new answer keys and grading explanations must be generated and stored only in the server-only store; do not commit them to public Git, static JSON, HTML, JavaScript, source maps, or downloadable artifacts.
+3. Keep learner prompts and options separate from grading keys. The browser may receive the learner-safe prompts/options, but never correct-option IDs, answer-derived hints, or grading-only explanations.
+4. Add a versioned acceptance test proving that every active assessment version has a private key record, no key fields appear in any client response or build artifact, and retired versions cannot be submitted for a scored attempt.
+5. Treat Git-history cleanup as a separate exposure-reduction task, not as the mechanism that makes the old assessments safe again. GitHub documents that history rewrites change commit hashes, can affect open pull requests and clones, and do not automatically remove copies in forks or cached commit views. GitHub Support's sensitive-data removal process is not a guaranteed removal path for ordinary educational answer keys.
+
+Until fresh assessment items, server-side scoring, enrollment authorization, result-write restrictions, and staging acceptance tests are complete, scored quizzes remain disabled. This addendum is design-only: no database, migration, Edge Function, assessment file, or production setting was changed.
