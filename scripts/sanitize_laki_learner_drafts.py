@@ -26,18 +26,17 @@ QUIZ_KEY_LINE = re.compile(
 )
 QUESTION_KEY_LINE = re.compile(r"(?i)\bq[1-9]\s*[:=]\s*[A-E]\b")
 ASSESSMENT_KEY_VALUE_MARKERS = re.compile(
-    r"(?i)\bq[1-9]\s*[:=]\s*[A-E]\b"
-    r"|" + QUIZ_KEY_SEQUENCE
-    r"|وەڵامی\s*(?:ڕاست|هەڵە|ڕێنمایی|[A-E])\s*[:：]"
-    r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b"
-    r"|وەڵامی\s*[A-E]\s*(?:بوو|[:：،.(]|$)"
-    r"|وەڵامی\s*هەڵە\s*دروستە"
-    r"|(?:answer[\s_-]*key|correct[\s_-]*answer|right[\s_-]*answer|key)\s*(?:is\s*)?[:：=]?\s*[A-E]\b"
-    r"|کلیل(?:ی\s*وەڵام|ەوەڵام)?\s*[:：=]?\s*[A-E]\b"
+    r"(?i)\bq[1-9]\s*[:=]\s*[A-E]\b" +
+    r"|" + QUIZ_KEY_SEQUENCE +
+    r"|وەڵامی\s*(?:ڕاست|هەڵە|ڕێنمایی|[A-E])\s*[:：]" +
+    r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b" +
+    r"|وەڵامی\s*[A-E]\s*(?:بوو|[:：،.(]|$)" +
+    r"|وەڵامی\s*هەڵە\s*دروستە" +
+    r"|(?:answer[\s_-]*key|correct[\s_-]*answer|right[\s_-]*answer|key)\s*(?:is\s*)?[:：=]?\s*[A-E]\b" +
+    r"|کلیل(?:ی\s*وەڵام|ەوەڵام)?\s*[:：=]?\s*[A-E]\b" +
     r"|^\s*[0-9٠-٩]+[.)]\s*.+[—–-]\s*(?:ڕاست|هەڵە|true|false)\s*[.]?$",
     re.I,
-)
-HEADING_KEY = re.compile(
+)HEADING_KEY = re.compile(
     r"^\s*(?:(?:\d+|[٠-٩]+)(?:[.)](?:\d+|[٠-٩]+))*[.)]?\s*)?(?:" + KEY_TERMS + r"|وەڵام\s*[:：]?)", re.I
 )
 LINE_KEY = re.compile(
@@ -62,16 +61,17 @@ SOURCE_KEY_MARKERS = re.compile(
     re.I,
 )
 PUBLIC_KEY_MARKERS = re.compile(
-    r"^\s*(?:(?:[-*+]|\d+[.)])\s*)?(?:\*{1,3}|_{1,3})?\s*(?:" + KEY_TERMS + r"|وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：]?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|grading[\s_-]*explanation"
-    r"|" + QUIZ_KEY_SEQUENCE + r"|\bq[1-9]\s*[:=]\s*[A-E]\b"
-    r"|وەڵامی\s*(?:ڕاست|هەڵە|ڕێنمایی|[A-E])\s*[:：]"
-    r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b|وەڵامی\s*[A-E]\s*(?:بوو|[:：،.(]|$)|وەڵامی\s*هەڵە\s*دروستە"
-    r"|(?:answer[\s_-]*key|correct[\s_-]*answer|right[\s_-]*answer|key)\s*(?:is\s*)?[:：=]?\s*[A-E]\b"
-    r"|کلیل(?:ی\s*وەڵام|ەوەڵام)?\s*[:：=]?\s*[A-E]\b"
+    r"^\s*(?:(?:[-*+]|\d+[.)])\s*)?(?:\*{1,3}|_{1,3})?\s*(?:" + KEY_TERMS + r"|وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：]?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|grading[\s_-]*explanation" +
+    r"|" + QUIZ_KEY_SEQUENCE +
+    r"|\bq[1-9]\s*[:=]\s*[A-E]\b" +
+    r"|وەڵامی\s*(?:ڕاست|هەڵە|ڕێنمایی|[A-E])\s*[:：]" +
+    r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b" +
+    r"|وەڵامی\s*[A-E]\s*(?:بوو|[:：،.(]|$)|وەڵامی\s*هەڵە\s*دروستە" +
+    r"|(?:answer[\s_-]*key|correct[\s_-]*answer|right[\s_-]*answer|key)\s*(?:is\s*)?[:：=]?\s*[A-E]\b" +
+    r"|کلیل(?:ی\s*وەڵام|ەوەڵام)?\s*[:：=]?\s*[A-E]\b" +
     r"|^\s*[0-9٠-٩]+[.)]\s*.+[—–-]\s*(?:ڕاست|هەڵە|true|false)\s*[.]?$",
     re.I,
 )
-
 def _table_cells(line: str) -> list[str]:
     value = line.strip()
     if value.startswith("|"):
