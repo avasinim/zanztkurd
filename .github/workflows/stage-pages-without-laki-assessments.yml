@@ -85,7 +85,58 @@ jobs:
 
           source_exposed="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["sourceFilesWithKeyMarkers"])' "${RUNNER_TEMP}/laki-sanitizer-report.json")"
           [[ "$source_exposed" =~ ^[0-9]+$ ]]
-          test "$(find "$out/laki/learner-drafts" -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 66
+          # Publish only sanitized drafts actually linked from the two learner course pages.
+          python - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from urllib.parse import urlparse, parse_qs
+          import re
+
+          class CourseLinks(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.hrefs = []
+              def handle_starttag(self, tag, attrs):
+                  if tag.lower() == "a":
+                      href = dict(attrs).get("href")
+                      if href:
+                          self.hrefs.append(href)
+
+          root = Path(".")
+          output = root / os.environ["RUNNER_TEMP"] / "pages-candidate/laki/learner-drafts"
+          linked = set()
+          policies = {
+              "1": (20, re.compile(r"^Course1_(?!Letter_Grapheme_Sound_and_Phoneme_)[A-Za-z0-9_-]+\\.md$")),
+              "2": (45, re.compile(r"^Course2_(?:Lesson[0-9]{2}_[A-Za-z0-9_-]+|Proposed_[A-Za-z0-9_-]+|Supplementary_[A-Za-z0-9_-]+)\\.md$")),
+          }
+          for course, (expected_count, allowed) in policies.items():
+              parser = CourseLinks()
+              parser.feed((root / f"laki-course-{course}.html").read_text(encoding="utf-8"))
+              course_files = set()
+              for href in parser.hrefs:
+                  parsed = urlparse(href)
+                  query = parse_qs(parsed.query)
+                  if parsed.path.endswith("laki/reader.html") and query.get("course") == [course] and query.get("file"):
+                      name = query["file"][0]
+                      assert Path(name).name == name and name.endswith(".md"), f"Unsafe learner path: {name}"
+                      assert allowed.fullmatch(name), f"Reader would reject linked draft: {name}"
+                      course_files.add(name)
+              assert len(course_files) == expected_count, f"Course {course}: expected {expected_count} linked drafts, found {len(course_files)}"
+              linked.update(course_files)
+
+          available = {p.name for p in output.glob("*.md")}
+          missing = linked - available
+          unlinked = available - linked
+          expected_unlinked = {"Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md"}
+          assert not missing, f"Course pages link to missing learner drafts: {sorted(missing)}"
+          assert unlinked == expected_unlinked, f"Unexpected unlinked source drafts: {sorted(unlinked)}"
+          for name in unlinked:
+              (output / name).unlink()
+          assert len(list(output.glob("*.md"))) == 65
+          print("PASS: Course 1 links 20 drafts; Course 2 links 45; all 65 resolve and pass reader allowlists.")
+          print("PASS: excluded exactly one unlinked source draft; no linked learner content removed.")
+          PY
+          test "$(find "$out/laki/learner-drafts" -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 65
           grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
           grep -Fq 'fetch("learner-drafts/"+encodeURIComponent(file)' "$out/laki/reader.html"
           grep -Fq 'sourceLink").href="learner-drafts/"' "$out/laki/reader.html"
@@ -110,6 +161,9 @@ jobs:
           candidate_assessment_json_count=0
           source_answer_key_exposure_count=$source_exposed
           public_draft_answer_key_gate=$(if [ "$source_exposed" -eq 0 ]; then echo passed; else echo blocked; fi)
+          source_learner_markdown_count=66
+          linked_learner_markdown_count=65
+          unlinked_source_draft_count=1
           sanitized_learner_markdown_count=$(find "$out/laki/learner-drafts" -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')
           public_laki_files=reader.html plus sanitized learner drafts
           kelhuri_public_html_count=21
