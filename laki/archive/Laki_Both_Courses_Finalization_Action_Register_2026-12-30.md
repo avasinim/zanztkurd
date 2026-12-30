@@ -409,3 +409,14 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ فۆرمی لەکی، segmentation یان gloss نەگۆڕدرا؛ هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ٢٢. ڕێکخستنەوەی شوێنی نموونەی (453) لە ژێر بەشی دانپێدانان — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+فایل: `Course2_Supplementary_Candidate_Harsini_Clause_Types_and_Subordination_Learner_Draft_2026-12-22.md`
+- نموونەی (453) پێشتر لە سەرەتای بەشی ڕستە هاوەڵکاری هاتبوو، پێش بەشی 5.1ی کات؛ ئەمە ڕێڕەوی خوێندنەوەی بابەتەکە تێکدەدا.
+- نموونەکە گوازرایەوە بۆ دوای بەشی 5.2، لە ژێر بابەتی ئامانج، ئەنجام، هۆکار و دانپێدانان؛ فۆرمی سەرچاوە، segmentation، gloss و شیکردنەوەکە دەستکاری نەکران.
+- پشکنینی شوێن پشتڕاست دەکاتەوە: 5.2 پێش نموونەی 453 و بەشی 6ی مەرجی دوای ئەوەیە.
+- ئەم گۆڕانکارییە تەنیا ڕێکخستنی پێکهاتەییە؛ هیچ بەڵگەیەکی نوێ یان پەسەندی زانستی زیاد ناکات.
+- هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
