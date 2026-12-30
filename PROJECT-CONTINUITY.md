@@ -697,3 +697,8 @@
 - Stage artifact 18218662356 independently inspected: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 empty files, 0 configured key-marker hits; SHA-256 9924a4a4ee73c5702870de63b7e5a719e1bce8e82173092d6d8624156749919b.
 - Source answer-key exposure remains: 66 source Markdown files and public Git history still require remediation; artifact gate remains blocked and deployment was not performed. No Pages setting, main, Supabase, production DB, student data, merge, or history rewrite changed.
 - Appendix §60 commit: 146cd4ebb4f277cbd0dd9c653a99620dee9b0106.
+### 2026-12-30 — Repeat verification of sanitized Laki Pages candidate (Appendix §61)
+- PR #705 head 180706ada30fe373062d1a8845d88dbc168c9856: Stage 189, validate, pathway, and preview-adapter all success; Supabase Preview skipped.
+- Artifact 18218102438 independently inspected: 296 entries, 66 local sanitized learner Markdown, 0 assessment JSON, 0 empty files, 0 configured key-marker hits, no raw GitHub reader fetch; SHA-256 b6b45728a8d906e0f181b45f047cf9c7f35cbf7294a802ab9001a80d105f7723.
+- Source exposure remains 66; candidate audit gate blocked; deployment not performed and Pages settings unchanged. No merge, production data, or Git-history change.
+- Appendix §61 commit: 465be4969644d9003a54b2304c54d3cabcda765f.
