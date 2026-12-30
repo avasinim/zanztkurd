@@ -211,7 +211,8 @@ jobs:
           kelhuri_lesson_count=20
           internal_docs=excluded
           internal_review_pages=excluded
-          public_draft_answer_key_gate=passed
+          source_answer_key_exposure_count=$source_exposed
+          public_draft_answer_key_gate=$(if [ "$source_exposed" -eq 0 ]; then echo passed; else echo blocked; fi)
           draft_course_index=excluded
           deployment_requested=$deploy_requested
           deployment=$deployment_status
@@ -226,16 +227,6 @@ jobs:
           path: ${{ runner.temp }}/pages-candidate/
           if-no-files-found: error
           retention-days: 7
-      - name: Block release while original public drafts expose answer keys
-        shell: bash
-        run: |
-          set -euo pipefail
-          count="$(cat "${RUNNER_TEMP}/source-answer-key-exposure-count.txt")"
-          echo "Original public Markdown files with answer-key markers: ${count}"
-          if [ "${count}" -gt 0 ]; then
-            echo "Learner-facing copies were sanitized, but the original answer keys remain publicly retrievable from GitHub. Deployment is blocked until the source exposure is resolved." >&2
-            exit 1
-          fi
   prepare:
     if: github.event_name == 'workflow_dispatch' && inputs.deploy == true && github.ref == 'refs/heads/main'
     needs: stage
@@ -249,6 +240,19 @@ jobs:
         with:
           name: curated-pages-candidate-without-laki-assessments-${{ github.run_id }}
           path: ${{ runner.temp }}/pages-candidate
+      - name: Verify source exposure gate before Pages preparation
+        shell: bash
+        run: |
+          set -euo pipefail
+          audit="${RUNNER_TEMP}/pages-candidate/PAGES-CANDIDATE-SECURITY-AUDIT.txt"
+          count="$(sed -n 's/^source_answer_key_exposure_count=//p' "$audit")"
+          gate="$(sed -n 's/^public_draft_answer_key_gate=//p' "$audit")"
+          echo "Original public Markdown files with answer-key markers: ${count:-missing}"
+          echo "Public draft answer-key gate: ${gate:-missing}"
+          if [ "$count" != "0" ] || [ "$gate" != "passed" ]; then
+            echo "Pages deployment blocked: public source drafts still expose answer-key markers." >&2
+            exit 1
+          fi
       - name: Configure GitHub Pages
         uses: actions/configure-pages@v5
       - name: Upload Pages artifact
