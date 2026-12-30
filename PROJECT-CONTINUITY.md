@@ -764,3 +764,8 @@
 - Artifact 18219144716 independently inspected: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 configured answer-key markers; no hits for explicit Sorani answer labels; reader has no raw GitHub fetch. ZIP SHA-256 5960487f157862c46375b6c9ec221576f011e1b4be29ca95d12ac8e84a502167.
 - Source exposure remains 66 and publication gate blocked. Candidate not deployed. PR #705 remains open/Draft/unmerged. No main/Pages/DB/student data/history rewrite changes.
 - Appendix §72 commit: 57302c6faa2b38c93096aded3b2a8b88f47a60d1.
+### 2026-12-30 — Laki public-source remediation runbook added (Appendix §73)
+- Added `laki/security/Laki_Public_Source_Remediation_Runbook_2026-12-30.md` as a planning-only document. It separates safe current-tree content cleanup from high-impact history rewriting.
+- Code search found explicit `وەڵام:` answers in 21 learner-draft files. The plan requires per-file source/sanitized diff review, full ref/PR/fork inventory, mirror backup, disposable-clone rehearsal, collaborator coordination, and separate explicit approval before any mirror force-push.
+- Fork inventory remains unknown because the previous forks endpoint request failed. No source files, assessments, refs, PRs, Git history, Pages settings, deployment, Supabase, production DB, or student data were changed by this step.
+- Runbook commit: 2ae7031834c66448ee69d0e2a608db3b4668db24. Appendix §73 commit: 553d0a8c16f2bbc6a5a245227772759922b65404.
