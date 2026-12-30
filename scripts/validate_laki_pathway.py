@@ -16,6 +16,17 @@ def fail(errors: list[str], message: str) -> None:
     errors.append(message)
 
 
+FORBIDDEN_ASSESSMENT_FIELDS = {"correctOption", "explanation", "answerKey", "correctAnswer", "gradingExplanation"}
+
+
+def has_forbidden_assessment_fields(value) -> bool:
+    if isinstance(value, dict):
+        return any(key in FORBIDDEN_ASSESSMENT_FIELDS or has_forbidden_assessment_fields(item) for key, item in value.items())
+    if isinstance(value, list):
+        return any(has_forbidden_assessment_fields(item) for item in value)
+    return False
+
+
 def local_targets(page: Path, html: str):
     for match in re.finditer(r"""\b(?:href|src)\s*=\s*["']([^"'<>]+)["']""", html, re.I):
         raw = match.group(1).strip()
@@ -181,7 +192,9 @@ def main() -> int:
             if assessment.get("schemaVersion") != 1:
                 fail(errors, f"{assessment_name}: schemaVersion must be 1")
             if assessment.get("lessonFile") != expected_lesson:
-                fail(errors, f"{assessment_name}: assessment must bind to its exact learner draft filename")
+                fail(errors, f"{assessment_name}: practice bank must bind to its exact learner draft filename")
+            if assessment.get("status") != "unscored_practice_only" or assessment.get("scoringEnabled") is not False:
+                fail(errors, f"{assessment_name}: practice bank must be explicitly unscored")
             questions = assessment.get("questions")
             if not isinstance(questions, list) or not questions:
                 fail(errors, f"{assessment_name}: expected a non-empty source-aligned quiz question list")
@@ -200,10 +213,10 @@ def main() -> int:
                         seen_ids.add(question_id)
                     if len(option_ids) < 2 or len(option_ids) != len(set(option_ids)):
                         fail(errors, f"{assessment_name}: question {number} needs at least two uniquely identified options")
-                    if question.get("correctOption") not in option_ids:
-                        fail(errors, f"{assessment_name}: question {number} has no matching correctOption")
-                    if not question.get("prompt") or not question.get("explanation"):
-                        fail(errors, f"{assessment_name}: question {number} needs a prompt and evidence-based explanation")
+                    if has_forbidden_assessment_fields(question):
+                        fail(errors, f"{assessment_name}: question {number} exposes retired answer-key or grading fields")
+                    if not isinstance(question.get("prompt"), str) or not question["prompt"].strip():
+                        fail(errors, f"{assessment_name}: question {number} needs a non-empty prompt")
         except (UnicodeDecodeError, json.JSONDecodeError) as exc:
             fail(errors, f"{assessment_name}: invalid JSON: {exc}")
 
