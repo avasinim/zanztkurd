@@ -618,3 +618,8 @@
 - Artifactی نوێ ID `18219772721` سەربەخۆ داگیرا و پشکنرا: 296 entries، 1,068,101 bytes، SHA-256 `2fe24a54864ba99f1b2533dcd9d14a91f2c7c5a97cd84017ad283806677f0ebb`؛ 66 learner Markdown، 0 assessment JSON، 0 configured answer-key marker؛ Laki reader raw GitHub fetchی تێدا نییە.
 - Auditی artifact بە ڕوونی `status=staged_not_deployed`، `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked` نیشان دەدات. واتە candidate پاکە، بەڵام sourceی گشتی و Git history هێشتا چارەسەر نەکراون.
 - PR #705 هێشتا open/Draft و merge نەکراوە. هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+## ٧٥. پشکنینی CI بۆ کۆمیتی پاشکۆی ٧٤ (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە headی `7a75e510da0785997938e99f1e55c91a76b74a51` هەموو ٣ workflowی triggerکراو completed/success بوون: validate `52700657318`، Stage `52700657355`، preview-adapter `52700657110`؛ Laki pathway لەم کۆمیتە docs-only ـەدا trigger نەبوو و Supabase Preview skipped بوو.
+- PR #705 هێشتا open/Draft و merge نەکراوە. ئەم CIیە تەنها دروستی فایلەکانی پاشکۆ و workflowی Stage پشتڕاست دەکاتەوە؛ هیچ deployment یان پاککردنەوەی source/Git history پشتڕاست ناکاتەوە.
+- هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
