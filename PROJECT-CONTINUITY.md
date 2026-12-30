@@ -718,3 +718,10 @@
 - Latest stage artifact 18217868491 independently inspected: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 empty files, 0 configured key-marker hits, local reader/no raw GitHub fetch; SHA-256 e680f8ceec078d2d9fe3dbcee7c3836035ac867c33cf3ba340db63127fb9aa57.
 - Source exposure count 66 remains and gate blocked; candidate not deployed. Current main Pages artifact still has 49 assessment JSON keys (Appendix §63). No merge/deploy, Pages setting, main, Supabase, production DB, student data, or Git-history changes.
 - Appendix §64 commit: 69683149dfa57848426513db69ec938c816dd7c4.
+### 2026-12-30 — Laki sanitizer regression tests added (Appendix §65)
+- Added scripts/test_sanitize_laki_learner_drafts.py with five synthetic regression tests covering English/Kurdish answer-key labels, heading/bold sections, structured key fields, and CRLF.
+- Stage workflow executes the tests before sanitizing/publishing the learner-only candidate; all five passed in Stage run 52698416525.
+- PR #705 head 3d49a4f14c8e146d633308328829a603b971f8f7: validate, pathway, stage, preview-adapter all success.
+- Artifact 18218903581 independently inspected: 296 entries, 66 learner Markdown, 0 assessment JSON, 0 configured key-marker hits; Laki reader contains no raw GitHub fetch. ZIP SHA-256 e6cc4afbccc89f3fbdfa79d9bf130ce6b72c530b659eaa4dcbaa95d55767c470.
+- Source exposure remains 66 and public publication gate remains blocked; no deployment/Pages setting/main/DB/student data/history rewrite.
+- Appendix §65 commit: 2aa14c228e910f0b9ceae331df442177410207b9.
