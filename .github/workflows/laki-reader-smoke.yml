@@ -29,7 +29,13 @@ jobs:
           grep -Fq 'DOMPurify.sanitize' <<< "$reader"
           grep -Fq 'Proposed_[A-Za-z0-9_-]+' <<< "$reader"
           grep -Fq 'Supplementary_[A-Za-z0-9_-]+' <<< "$reader"
-          echo "Reader shell and sanitizer loaded."
+          grep -Fq 'fetch("learner-drafts/"+encodeURIComponent(file)' <<< "$reader"
+          grep -Fq 'sourceLink").href="learner-drafts/"' <<< "$reader"
+          if grep -Fq 'raw.githubusercontent.com' <<< "$reader"; then
+            echo "Reader must not depend on raw GitHub learner-source URLs." >&2
+            exit 1
+          fi
+          echo "Reader shell, sanitizer, and same-origin source paths loaded."
 
           c1="$(curl -fsSL --retry 3 --max-time 30 "$base/laki-course-1.html")"
           c2="$(curl -fsSL --retry 3 --max-time 30 "$base/laki-course-2.html")"
@@ -39,16 +45,16 @@ jobs:
           test "$c2_count" -eq 45
           echo "Course pages expose all 20 active Course 1 + 45 Course 2 reader links."
 
-          check_raw() {
+          check_published() {
             local file="$1"
             local expected="$2"
             local body
-            body="$(curl -fsSL --retry 3 --max-time 30 "https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/$file")"
+            body="$(curl -fsSL --retry 3 --max-time 30 "$base/laki/learner-drafts/$file")"
             grep -Fq "$expected" <<< "$body"
-            echo "Source document OK: $file"
+            echo "Same-origin learner document OK: $file"
           }
-          check_raw "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" "کۆرسی یەکەم"
-          check_raw "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md" "کۆرسی دووەم"
-          check_raw "Course2_Proposed_Foundations_of_Morphology_Morphemes_Stems_Affixes_Clitics_Learner_Draft_2026-12-23.md" "بنەما"
-          check_raw "Course2_Supplementary_Candidate_Harsini_Clause_Types_and_Subordination_Learner_Draft_2026-12-22.md" "ڕستە"
+          check_published "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" "کۆرسی یەکەم"
+          check_published "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md" "کۆرسی دووەم"
+          check_published "Course2_Proposed_Foundations_of_Morphology_Morphemes_Stems_Affixes_Clitics_Learner_Draft_2026-12-23.md" "بنەما"
+          check_published "Course2_Supplementary_Candidate_Harsini_Clause_Types_and_Subordination_Learner_Draft_2026-12-22.md" "ڕستە"
           echo "All Laki reader live smoke checks passed."
