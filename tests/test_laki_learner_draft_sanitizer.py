@@ -194,11 +194,11 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
 
     def test_bold_answer_options_do_not_end_answer_key_blocks(self):
         heading_block = sanitize(
-            "### کلیلی وەڵام\\n"
-            "**A) وەڵامی نهێنیی یەکەم**\\n"
-            "**B. وەڵامی نهێنیی دووەم**\\n"
-            "**ئەرکی فێرخواز**\\n"
-            "پرسیاری فێرکاری بمێنێتەوە.\\n"
+            "### کلیلی وەڵام\n"
+            "**A) وەڵامی نهێنیی یەکەم**\n"
+            "**B. وەڵامی نهێنیی دووەم**\n"
+            "**ئەرکی فێرخواز**\n"
+            "پرسیاری فێرکاری بمێنێتەوە.\n"
         )
         self.assertNotIn("وەڵامی نهێنیی یەکەم", heading_block)
         self.assertNotIn("وەڵامی نهێنیی دووەم", heading_block)
@@ -206,11 +206,11 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("پرسیاری فێرکاری بمێنێتەوە.", heading_block)
 
         bold_block = sanitize(
-            "**کلیلی وەڵام**\\n"
-            "**١. وەڵامی نهێنیی سێیەم**\\n"
-            "**٢) وەڵامی نهێنیی چوارەم**\\n"
-            "**تێبینیی مامۆستا**\\n"
-            "ئەم تێبینییە بمێنێتەوە.\\n"
+            "**کلیلی وەڵام**\n"
+            "**١. وەڵامی نهێنیی سێیەم**\n"
+            "**٢) وەڵامی نهێنیی چوارەم**\n"
+            "**تێبینیی مامۆستا**\n"
+            "ئەم تێبینییە بمێنێتەوە.\n"
         )
         self.assertNotIn("وەڵامی نهێنیی سێیەم", bold_block)
         self.assertNotIn("وەڵامی نهێنیی چوارەم", bold_block)
