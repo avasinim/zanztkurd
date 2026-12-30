@@ -840,3 +840,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative positions 121–310:** this batch adds 7 full-both trees and 3 trees with neither target directory. The prior cumulative summary for positions 121–300 reported 50 neither, 92 full-both, 29 learner-only, and 8 partial-assessment trees; these categories sum to 179, not the stated 180. Accordingly, the cumulative category tally is explicitly marked unresolved by one tree pending row-by-row reconciliation; do not silently infer its classification. The arithmetic after this batch is 53 neither, 99 full-both, 29 learner-only, 8 partial-assessment, and 1 previously unclassified = 190 trees.
 
 This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors. It does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 311–320 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 311 | `feat/deploy-curated-pages-without-laki-assessments-2026-12-29` | 66 | 49 | both full target directories |
+| 312 | `feat/kelhuri-orthography-course-preview-2026-12-08` | 0 | 0 | neither target directory |
+| 313 | `feat/kelhuri-orthography-course-preview-main-2026-12-08` | 0 | 0 | neither target directory |
+| 314 | `feat/kurmanji-course-nav-panels-2026-11-27` | 0 | 0 | neither target directory |
+| 315 | `feat/laki-appendices-397-400-test-2026-11-26` | 0 | 0 | neither target directory |
+| 316 | `feat/laki-courses-activation-2026-12-07` | 0 | 0 | neither target directory |
+| 317 | `feat/laki-preview-review-artifact-2026-12-28` | 66 | 49 | both full target directories |
+| 318 | `feat/laki-protected-route-resolution-2026-12-28` | 66 | 49 | both full target directories |
+| 319 | `feat/laki-protected-shell-preview-2026-12-28` | 66 | 49 | both full target directories |
+| 320 | `feat/laki-public-reader-activation-2026-12-27` | 66 | 0 | learner drafts only |
+
+**Cumulative count correction and reconciliation (positions 121–320):** the previously published cumulative category totals contained arithmetic errors, not an unknown/unclassified tree. Re-adding the recorded batch rows gives positions 121–280 = 50 neither, 78 full-both, 25 learner-only, 7 partial; positions 281–290 add 0 neither, 7 full-both, 2 learner-only, 1 partial; positions 291–300 add 0 neither, 8 full-both, 2 learner-only, 0 partial; positions 301–310 add 3 neither, 7 full-both, 0 learner-only, 0 partial; positions 311–320 add 5 neither, 4 full-both, 1 learner-only, 0 partial. Therefore corrected cumulative totals are **58 neither, 104 full-both, 30 learner-only, and 8 learner-plus-partial-assessment** = 200 distinct tip trees. The prior “one unclassified” statement is withdrawn; it arose from incorrect addition.
+
+This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors. It does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
