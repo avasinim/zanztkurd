@@ -30,6 +30,7 @@ ASSESSMENT_KEY_VALUE_MARKERS = re.compile(
     r"|" + QUIZ_KEY_SEQUENCE
     r"|وەڵامی\s*(?:ڕاست|هەڵە|ڕێنمایی|[A-E])\s*[:：]"
     r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b"
+    r"|وەڵامی\s*[A-E]\s*(?:بوو|[:：،.(]|$)"
     r"|وەڵامی\s*هەڵە\s*دروستە"
 )
 
@@ -61,7 +62,7 @@ PUBLIC_KEY_MARKERS = re.compile(
     r"^\s*(?:(?:[-*+]|\d+[.)])\s*)?(?:\*{1,3}|_{1,3})?\s*(?:" + KEY_TERMS + r"|وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：]?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|grading[\s_-]*explanation"
     r"|" + QUIZ_KEY_SEQUENCE + r"|\bq[1-9]\s*[:=]\s*[A-E]\b"
     r"|وەڵامی\s*(?:ڕاست|هەڵە|ڕێنمایی|[A-E])\s*[:：]"
-    r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b|وەڵامی\s*هەڵە\s*دروستە",
+    r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b|وەڵامی\s*[A-E]\s*(?:بوو|[:：،.(]|$)|وەڵامی\s*هەڵە\s*دروستە",
     re.I,
 )
 def _table_cells(line: str) -> list[str]:
