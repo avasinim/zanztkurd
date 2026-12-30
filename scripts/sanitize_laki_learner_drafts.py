@@ -35,7 +35,7 @@ ASSESSMENT_KEY_VALUE_MARKERS = re.compile(
     r"|(?:answer[\s_-]*key|correct[\s_-]*answer|right[\s_-]*answer|key)\s*(?:is\s*)?[:：=]?\s*[A-E]\b" +
     r"|کلیل(?:ی\s*وەڵام|ەوەڵام)?\s*[:：=]?\s*[A-E]\b" +
     r"|^\s*[0-9٠-٩]+[.)]\s*.+[—–-]\s*(?:ڕاست|هەڵە|true|false)\s*[.]?$",
-    re.I,
+    re.I | re.M,
 )
 HEADING_KEY = re.compile(
     r"^\s*(?:(?:\d+|[٠-٩]+)(?:[.)](?:\d+|[٠-٩]+))*[.)]?\s*)?(?:" + KEY_TERMS + r"|وەڵام\s*[:：]?)", re.I
@@ -71,7 +71,7 @@ PUBLIC_KEY_MARKERS = re.compile(
     r"|(?:answer[\s_-]*key|correct[\s_-]*answer|right[\s_-]*answer|key)\s*(?:is\s*)?[:：=]?\s*[A-E]\b" +
     r"|کلیل(?:ی\s*وەڵام|ەوەڵام)?\s*[:：=]?\s*[A-E]\b" +
     r"|^\s*[0-9٠-٩]+[.)]\s*.+[—–-]\s*(?:ڕاست|هەڵە|true|false)\s*[.]?$",
-    re.I,
+    re.I | re.M,
 )
 
 
