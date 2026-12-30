@@ -778,3 +778,9 @@
 - Head 7a75e510da0785997938e99f1e55c91a76b74a51: validate 52700657318, Stage 52700657355, preview-adapter 52700657110 all success. Laki pathway was not triggered for this docs-only commit; Supabase Preview skipped.
 - This validates docs/Stage workflow only, not a deployment or source/history cleanup. PR #705 remains open/Draft/unmerged. No main/Pages/DB/student data/history rewrite changes.
 - Appendix §75 commit: 53187fed50d87498955b528cb12f12e66155c450.
+
+### 2026-12-30 — Found and fixed residual guided-answer blocks (Appendix §76)
+- Audited all 66 learner Markdown files in the prior staged artifact. Nine files retained «وەڵامی ڕێنمایی» sections with answer bullets; prior key-marker scan missed this label.
+- Updated sanitizer KEY_TERMS to include «ڕێنمایی»; bold answer heading detection now starts at the heading prefix and drops the entire block through the next Markdown heading.
+- Added a regression test ensuring answer bullets are removed and the following lesson section remains. Script commit be44f35c2472b234986ecaeab74ab37e7236e6ed; test commit 212464f8db38535bb3b4bc6bf19d72c6836045db.
+- CI for the updated head was pending at record time. Prior artifact must not be treated as fully clean; a fresh successful Stage artifact and independent inspection are required. PR #705 remains open/Draft/unmerged. No source cleanup, history rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student data changes.
