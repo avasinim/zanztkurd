@@ -454,3 +454,11 @@
 - Post-merge all eight workflows passed: manifest, navigation, pathway, runtime preview, noindex, live dashboard smoke #52724720133, Laki reader smoke #52724720169, and Pages build/deployment #52724718239. Live dashboard smoke verified all 49 retired assessment URLs return HTTP 404. Reader smoke verified same-origin source paths and sample learner documents.
 - Appendix section 94 and `laki/security/Laki_Public_Source_Remediation_Runbook_2026-12-30.md` record the full closeout. The CI staging and preview artifacts were not deployed directly; Pages deployment was separately confirmed by its successful workflow.
 - No scored assessment activated; no server-side scoring implemented. Git history, closed PR diffs, old branches, forks, caches and clones remain unpurged/unverified. No force-push, history rewrite, branch deletion, production DB/Supabase, Pages settings, student-data or credential changes.
+
+
+## Follow-up open Laki PR security review — 2026-12-30
+
+- Open-PR inventory found PR #596, whose new public source-crosscheck archive disclosed five explicit assessment option keys/verdicts. Added a security comment and closed it unmerged; the public diff/branch/history remain accessible. No key material from it was merged to main.
+- Reviewed #98 and #111 research appendix/page diffs: no answer-key markers. Reviewed #706 activation audit and #653 Course 1 pathway archive: no answer-key values in their diffs. They remain open/unmerged in their existing states.
+- PR #719 was a duplicate compact-key-remediation PR and is closed/superseded by merged #718.
+- Appendix section 95 and runbook section 8 record this review. Historical refs, closed PR diffs, forks, caches, and clones remain unresolved; no branch deletion, history rewrite, or force-push.
