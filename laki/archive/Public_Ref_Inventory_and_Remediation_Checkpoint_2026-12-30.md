@@ -326,3 +326,17 @@ Using the same fresh branch-ref response (647 matching refs; 564 distinct matchi
 Cumulative observations for this fresh snapshot: positions 121–170 checked (50 trees total). Positions 121–162 and 165 have neither exact target directory (43 trees); positions 163–164 and 166–170 contain both target directories (7 trees). This is a bounded sample only, not a full scan of all 564 tips, ancestors, tags, forks, or alternate paths. Presence does not by itself prove every file's contents; earlier targeted checks directly confirmed answer material in representative Markdown and JSON files. No blob contents were inspected in this batch.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Continued fresh-snapshot tree scan: positions 171–175 (2026-12-30)
+
+Using the same fresh branch-ref response (647 matching refs; 564 distinct matching tip SHAs), five additional distinct tip commits were resolved and their recursive Git trees inspected:
+
+- Positions 171–175: all five commit/tree lookups succeeded; 0/5 recursive trees were truncated.
+- All five contain 66 blobs under `laki/learner-drafts/` and 0 blobs under `laki/assessments/`.
+- Refs: `docs/course1-lessons01-09-pedagogical-review-2026-12-27`, `docs/course1-lessons03-06-evidence-review-2026-12-27`, `docs/course1-lessons07-09-evidence-review-2026-12-27`, `docs/course1-pedagogy-archive-unicode-fix-2026-12-27`, and `docs/course1-support-and-proposed-modules-review-2026-12-27`.
+- Four distinct recursive tree SHAs were observed; positions 171 and 174 share the same tree SHA.
+
+Cumulative observations for this fresh snapshot: positions 121–175 checked (55 tip commits total). Positions 121–162 and 165 have neither exact target directory (43 trees); positions 163–164 and 166–170 contain both target directories (7 trees); positions 171–175 contain learner-draft files only (5 trees). These are path-presence results, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. The learner-draft paths remain present in these five additional branch tips, so they must not be treated as sanitized merely because the assessment directory is absent.
+
+No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
