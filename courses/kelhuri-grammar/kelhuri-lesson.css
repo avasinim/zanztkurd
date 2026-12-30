@@ -201,3 +201,37 @@
 .kelhuri-course .lesson-compiler-credit-name{color:#294b3b!important;font-weight:850;text-decoration:underline;text-decoration-color:rgba(180,125,73,.55);text-underline-offset:3px}
 .kelhuri-course .lesson-compiler-credit-name:hover{text-decoration-color:#b47d49}
 .kelhuri-course .lesson-compiler-credit-name:focus-visible{outline:2px solid #b47d49;outline-offset:3px;border-radius:3px}
+
+
+/* Academic comparison tables inside Kelhuri grammar lesson sections. */
+.kelhuri-course .av-wrap main table{
+  width:100%;
+  margin:16px 0 22px;
+  border:1px solid #e2ded4;
+  border-radius:12px;
+  border-spacing:0;
+  border-collapse:separate;
+  background:#fffefa;
+  color:#35443a;
+  box-shadow:0 6px 18px rgba(32,40,36,.035);
+}
+.kelhuri-course .av-wrap main table th,
+.kelhuri-course .av-wrap main table td{
+  padding:11px 14px;
+  border-bottom:1px solid #e8e7de;
+  text-align:right;
+  vertical-align:top;
+  line-height:1.9;
+}
+.kelhuri-course .av-wrap main table th{
+  background:#edf0e8;
+  color:#29473d;
+  font-weight:800;
+  white-space:nowrap;
+}
+.kelhuri-course .av-wrap main table tbody tr:nth-child(even) td{background:#f8f7f1}
+.kelhuri-course .av-wrap main table tbody tr:last-child td{border-bottom:0}
+@media(max-width:700px){
+  .kelhuri-course .av-wrap main table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .kelhuri-course .av-wrap main table th,.kelhuri-course .av-wrap main table td{min-width:112px}
+}
