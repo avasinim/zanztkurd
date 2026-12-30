@@ -468,3 +468,9 @@
 ## نوێکردنەوەی بەردەوامی — 2026-12-30 (CIی 8e6e3893 تەواو بوو)
 - هەموو ٤ workflow بۆ کۆمیتی `8e6e38932ef47acb4c5f4b5129e4cc3a19029229` completed/success بوون (runs 534، 4566، 106، 9074). هەموو ١٩ stepی Laki test-only runtime preview نیز سەرکەوتوو بوون. وردەکاری لە بەشی ٢٥ی پاشکۆی #773 تۆمار کرا.
 - CI success deploymentی Pages یان live route پشتڕاست ناکاتەوە؛ هیچ merge یان production change نەکرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (CIی 294092d9 تەواو بوو)
+- هەموو ٤ workflow بۆ کۆمیتی `294092d982bb6887883f08ca770a9544d1e71b53` completed/success بوون (runs 4568، 536، 9076، 108). وردەکاری لە بەشی ٢٦ی پاشکۆی #773 تۆمار کرا.
+- PR #705 هێشتا open/Draft و merged=false ـە؛ هیچ merge یان deployment نەکرا. CI success گۆڕینی Pages Source یان live route پشتڕاست ناکاتەوە.
+- هیچ production DB، migration، student data، secret یان چالاککردنی scored assessments نەکرا.
