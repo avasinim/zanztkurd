@@ -805,3 +805,12 @@
 - sanitizer نوێ کراوەتەوە بۆ ناسینەوەی زنجیرەی وەڵامی کورتکراو بە ژمارەی کوردی/لاتینی و شێوەی `Qn=letter`; publication audit ئێستا سەرچاوەی learner و هەموو Markdown ـەکانی `laki/archive/` پشکنین دەکات.
 - تاقیکردنەوەی regression زیاد کرا بۆ compact key، شێوازی ژمارە-پرسیار/هەڵبژاردە و دۆزینەوەی کلیلی وەڵام لە پاشکۆی گشتی. PR #718 یەکگرتەوە بە commit `04a442d80284ead98c0793ffcbce43eb85120451`؛ هەموو پێنج CIی PR و هەموو هەشت workflowی push سەرکەوتوون. Live dashboard smoke #52724720133 هەموو ٤٩ assessment URL ـی کۆن بە HTTP 404 پشتڕاست کردەوە؛ Laki reader smoke #52724720169 خوێندنەوەی reader و learner source ـی same-origin پشتڕاست کردەوە. Pages build/deployment #52724718239 سەرکەوتوو بوو. ئەمانە بەڵگەی deploymentی site ـن، نەک چالاکبوونی scoring.
 - هیچ scored assessment چالاک نەکرا؛ هیچ production DB/Supabase، Pages settings، student data، credential، branch deletion، history rewrite یان force-push نەگۆڕدرا.
+
+
+## ٩٥. پشکنینی PR ـە کراوەکانی Laki و داخستنی دیفی هەڵگری کلیلی وەڵام (#596) — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- دوای mergeی #718، inventoryی PR ـە کراوەکانی Laki پشکنرا. PR #596 دوو فایل دەگۆڕی؛ پاشکۆی source-crosscheck ـەکەی پێنج کلیلەوەڵامی assessment بە ژمارەی هەڵبژاردە و نیشانەی ڕاست/هەڵەی ئاشکرا تۆمار کردبوو. ئەو زانیارییانە بۆ ئەرشیفی گشتی گونجاو نین.
+- PR #596 بە کۆمێنتی security داخرا، merged نەکرا؛ دیفی گشتی و branch/commit ـەکانی هێشتا هەن و داخستنەکە ئەوان ناسڕێتەوە. دەقی وانەی learner لە main جیاوازە و هیچ‌کام لە answer key ـەکانی دیفەکە بۆ main نەچوون.
+- پشکنینی PR #98 و #111 لە فایلەکانی research appendix ـدا هیچ نیشانەی کلیلی وەڵام/assessment key نەدۆزییەوە؛ هەردووکیان Draft و unmerged دەمێننەوە. PR #706 (activation audit)یش Draft ـە و پشکنینی دیفەکە هیچ answer-key value ـی تێدا نەبوو؛ PR #653 (Course 1 pathway archive)یش کلیلی وەڵامی تێدا نییە و unmerged دەمێنێتەوە.
+- PR #719 لە inventoryی کراوەکاندا وەک پێشنیاری هاوشێوەی #718 دەرکەوت؛ دوای mergeی #718 داخرا و merge نەکرا. PR #718 خۆی جێگرەوەی پاککراو و یەکگرتووە.
+- هیچ branch deletion، history rewrite، force-push، Pages setting، Supabase یان production DB گۆڕدراوە نییە؛ مەترسیی historical refs/forks/caches/clones هێشتا چارەسەر نەکراوە.
