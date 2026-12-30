@@ -68,7 +68,7 @@ PDFی سایە و خانیان لە کتێبخانەی فایلەکان بەرد
 ## ٦. پاشکۆ و فایلەکانی بەڵگەیی لە لقەی کاردا
 ئەم پاشکۆیانە لە `courses/kelhuri-grammar/appendices/` تۆمار کراون:
 
-- `ORTHOGRAPHY_COMPARISON_K05_2026-12-25.md`
+- `ORTHOGRAPHY_COMPARISON_K12_2026-12-25.md` (ناونراوەوە دوای ڕاستکردنەوەی ناسنامەی K-12 لە PR #727).
 - `SOURCE_REVIEW_LESSON_02_2026-12-25.md`
 - `SOURCE_REVIEW_LESSON_02_KHANIAN_2026-12-25.md`
 - `SOURCE_REVIEW_LESSON_03_2026-12-25.md`
