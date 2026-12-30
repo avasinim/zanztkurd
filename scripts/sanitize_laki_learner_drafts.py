@@ -18,9 +18,11 @@ KEY_TERMS = (
     r"وەڵامەکان|"
     r"answer[\s_-]*(?:key|section)|correct[\s_-]*answers?|model[\s_-]*answers?"
 )
-HEADING_KEY = re.compile(KEY_TERMS + r"|^\s*وەڵام\s*[:：]?\s*$", re.I)
+HEADING_KEY = re.compile(
+    r"^\s*(?:(?:\d+|[٠-٩]+)[.)]?\s*)?(?:" + KEY_TERMS + r"|وەڵام\s*[:：]?)", re.I
+)
 LINE_KEY = re.compile(
-    r"(?:" + KEY_TERMS + r")|(?:\*{1,3}|_{1,3})?\s*(?:وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：](?:\*{1,3}|_{1,3})?|correctOption|grading[\s_-]*explanation",
+    r"^\s*(?:(?:[-*+]|\d+[.)])\s*)?(?:\*{1,3}|_{1,3})?\s*(?:" + KEY_TERMS + r"|وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：]?|correctOption|grading[\s_-]*explanation",
     re.I,
 )
 BOLD_KEY_HEADING = re.compile(
@@ -32,6 +34,10 @@ PLAIN_KEY_HEADING = re.compile(
 SOURCE_KEY_MARKERS = re.compile(
     r"(?:" + KEY_TERMS + r")|(?:\*{1,3}|_{1,3})?\s*(?:وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：](?:\*{1,3}|_{1,3})?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|"
     r"grading[\s_-]*explanation",
+    re.I,
+)
+PUBLIC_KEY_MARKERS = re.compile(
+    r"^\s*(?:(?:[-*+]|\d+[.)])\s*)?(?:\*{1,3}|_{1,3})?\s*(?:" + KEY_TERMS + r"|وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：]?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|grading[\s_-]*explanation",
     re.I,
 )
 
@@ -134,11 +140,11 @@ def build(source: Path, destination: Path, expected_count: int) -> dict:
         cleaned = sanitize(original)
         if not cleaned.strip():
             empty.append(path.name)
-        if SOURCE_KEY_MARKERS.search(cleaned):
+        if PUBLIC_KEY_MARKERS.search(cleaned):
             hits = [
                 f"{path.name}:{number}:{line.strip()}"
                 for number, line in enumerate(cleaned.splitlines(), 1)
-                if SOURCE_KEY_MARKERS.search(line)
+                if PUBLIC_KEY_MARKERS.search(line)
             ]
             leftovers.extend(hits[:5])
         (destination / path.name).write_text(cleaned, encoding="utf-8")
