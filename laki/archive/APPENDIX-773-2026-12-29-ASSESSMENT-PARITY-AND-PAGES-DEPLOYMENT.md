@@ -520,3 +520,10 @@
 - Auditی artifact: source_assessment_json_count=49، candidate_assessment_json_count=0، source_answer_key_exposure_count=66، public_draft_answer_key_gate=blocked، sanitized_learner_markdown_count=66، kelhuri_lesson_count=20، deployment=not_performed، pages_settings=unchanged.
 - سنووری گرنگ: ئەم پاککردنەوەیە تەنها کۆپییەکانی learner لە candidate ـدا پاک دەکاتەوە؛ ٦٦ source Markdown و ٤٩ assessment JSON و مێژووی گشتیی Git هێشتا مەترسیی ئاشکراکردنی وەڵامەکانن. Marker audit بە تەنیا سەلمێنەری پاراستنی نهێنیی تەواو نییە. بۆیە deployment و چالاککردنی scored assessments هێشتا HOLD ـە.
 - هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+## ٦١. دووبارە پشتڕاستکردنەوەی artifactی پاککراو لە کۆمیتی continuityی نوێ (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە headی `180706ada30fe373062d1a8845d88dbc168c9856` هەموو ٤ workflowی پەیوەندیدار completed/success بوون: Stage run 189 (`52697432453`)، validate (`52697432419`)، Laki pathway (`52697432426`)، preview-adapter (`52697432480`). Supabase Preview بە ئەنقەست skipped بوو.
+- Artifactی Stage run 189، ID `18218102438`، داگیرا و سەربەخۆ پشکنرا: 296 entries، 1,060,747 bytes، SHA-256 `b6b45728a8d906e0f181b45f047cf9c7f35cbf7294a802ab9001a80d105f7723`؛ 66 learner Markdown، 0 assessment JSON، 0 فایل بەتاڵ، 0 hit بۆ markerە دیاریکراوەکانی کلیلی وەڵام.
+- Reader لە artifactدا هیچ raw.githubusercontent.comی تێدا نییە و local same-origin learner copy دەخوێنێتەوە. Audit: `source_answer_key_exposure_count=66`، `public_draft_answer_key_gate=blocked`، `deployment=not_performed`، `pages_settings=unchanged`.
+- ئەم runە دووبارە پشتڕاستی کردەوە کە candidateی staging بە فۆرماتی نوێی پاککراو دروست دەبێت؛ بەڵام مەترسیی source/Git-history لەناو repositoryی گشتی هێشتا چارەسەر نەکراوە. بۆیە ئەم candidate ـە deployment HOLD ـە و scored assessment ناچالاک دەمێنێتەوە.
+- هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
