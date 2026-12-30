@@ -54,6 +54,8 @@ jobs:
           fi
       - name: Checkout candidate source
         uses: actions/checkout@v4
+      - name: Run Laki learner sanitizer regression tests
+        run: python -m unittest discover -s tests -p 'test_laki_learner_draft_sanitizer.py' -v
       - name: Build curated Pages candidate
         shell: bash
         env:
@@ -182,7 +184,7 @@ jobs:
           status=curated_candidate
           source_assessment_json_count=$source_count
           candidate_assessment_json_count=0
-          public_laki_files=reader.html
+          public_laki_files=reader.html+66_sanitized_learner_drafts
           kelhuri_public_html_count=21
           kelhuri_lesson_count=20
           internal_docs=excluded
