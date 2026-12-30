@@ -464,3 +464,7 @@
 ## نوێکردنەوەی بەردەوامی — 2026-12-30 (CIی 088f0965 تەواو بوو)
 - هەموو ٤ workflow بۆ کۆمیتی `088f09657d206fc375e43b53c04b7bf23bcd04ec` completed/success بوون (runs 9072، 104، 4564، 532). وردەکاری لە بەشی ٢٤ی پاشکۆی #773 تۆمار کرا.
 - ئەمە تەنها CI ـە؛ deployment یان live Pages پشتڕاست ناکاتەوە. PR #705 بە Draft مایەوە و merge نەکرا.
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (CIی 8e6e3893 تەواو بوو)
+- هەموو ٤ workflow بۆ کۆمیتی `8e6e38932ef47acb4c5f4b5129e4cc3a19029229` completed/success بوون (runs 534، 4566، 106، 9074). هەموو ١٩ stepی Laki test-only runtime preview نیز سەرکەوتوو بوون. وردەکاری لە بەشی ٢٥ی پاشکۆی #773 تۆمار کرا.
+- CI success deploymentی Pages یان live route پشتڕاست ناکاتەوە؛ هیچ merge یان production change نەکرا.
