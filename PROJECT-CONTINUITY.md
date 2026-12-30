@@ -595,3 +595,9 @@
 - PR #707 head `cb0da77e083d788abb3b8a1374a64af1153a60af`: ٣ CI سەرکەوتوو، بەڵام live smoke تەنها لە push بۆ main دەچێت و ئەم PR checkانە بەڵگەی live HTTP نین.
 - هەرسێ PR هێشتا Draft/open/unmerged ـن. هیچ Pages setting، merge، deployment، main، Git history، Supabase، production DB یان student data نەگۆڕدرا. Source/history remediation هێشتا blocker ـە؛ history rewrite/force-push بەبێ پلانی جیاواز و ڕەزامەندیی ڕوون ناکرێت.
 - وردەکاری لە بەشی ٤٤ی پاشکۆی #773.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (پشکنینی ناوخۆیی artifact)
+- ZIPی artifactی PR #704 run 163 بە شێوەی سەربەخۆ پشکنرا: 294 entry، 66 learner Markdown، 0 assessment JSON، 0 فایل بەتاڵ و 0 answer-key marker لە learner copy. Reader same-origin ـە و raw GitHub URLی تێدا نییە.
+- SHA-256ی artifact: `15a595e31a24446a77618ebcf108ee9d87589e43ae4070c97324913fea830242`. بەڵام auditی ناو artifact هێشتا `source_answer_key_exposure_count=66` و gateی deployment blocked نیشان دەدات.
+- بە پێی ڕێنمایی فەرمی GitHub، history rewrite کاریگەری لەسەر refs، fork، clone، cached view و PRە کراوەکان هەیە؛ هیچ history rewrite یان force-push نەکرا. وردەکاری لە بەشی ٤٥ی پاشکۆی #773.
