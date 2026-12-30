@@ -1,12 +1,16 @@
 """Unit tests for the isolated, source-only Laki Markdown preview adapter."""
 import importlib.util
+import html
 from pathlib import Path
+import re
+import sys
 import unittest
 
 SCRIPT = Path(__file__).resolve().parents[1] / "scripts" / "build_laki_runtime_preview.py"
 SPEC = importlib.util.spec_from_file_location("laki_preview", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)
+from sanitize_laki_learner_drafts import PUBLIC_KEY_MARKERS
 
 class MarkdownPreviewTests(unittest.TestCase):
     def test_renders_basic_blocks_and_table(self):
@@ -67,6 +71,11 @@ class MarkdownPreviewTests(unittest.TestCase):
         self.assertEqual(summary["assessmentRuntime"], "disabled_public_keys_retired_server_scoring_not_implemented")
         self.assertEqual(len(payload["lessons"]), 49)
         self.assertTrue(all("assessmentFile" not in item["provenance"] for item in payload["lessons"]))
+        for lesson in payload["lessons"]:
+            visible = html.unescape(re.sub(r"<[^>]*>", "\\n", lesson["content_html"]))
+            marker_lines = [line for line in visible.splitlines() if PUBLIC_KEY_MARKERS.search(line)]
+            self.assertEqual(marker_lines, [], lesson["candidateLessonKey"])
+            self.assertEqual(lesson["provenance"]["learnerSanitizerVersion"], 1)
 
 if __name__ == '__main__':
     unittest.main()
