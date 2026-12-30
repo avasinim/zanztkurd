@@ -843,3 +843,11 @@
 - The source exposure gate remains blocked: 49 public assessment JSON files and answer-key markers in all 66 source drafts remain in the public repository. The staged artifact is not a source cleanup or deployment.
 - Dependency scan found active expectations for 49 assessments in the course manifest, content-manifest validator, pathway validator, runtime preview builder, and live dashboard smoke workflow. These must be deliberately separated from lesson metadata and updated before retiring public JSON files; archive records should remain historical evidence.
 - PR #705 remains open, Draft, and unmerged. No main-branch change, source cleanup, history rewrite, force-push, merge, Pages setting, deployment, Supabase, production database, or student-data change was performed.
+
+
+## Laki source-sanitization checkpoint — PR #708 (2026-12-30)
+
+- PR #708 changes 66 learner-draft Markdown source files plus sanitizer, 16 regression tests, and the staging workflow; no assessment JSON files are deleted. Head `fe77e16be2ecfbb020484446c91f114e12300918` had five successful workflows, including Stage #270.
+- Stage #270 generated 66 sanitized learner copies with zero configured key markers; 16 tests passed. Its artifact contains zero assessment JSON while 49 remain in the source tree. No deployment or Pages setting change occurred.
+- Before merge, audit all 66 diffs for preservation of learner questions, options, rubrics, teacher notes and references; classify the one source file still matching a configured marker. Public assessment JSON retirement remains a separate required step.
+- PR #708 remains open/Draft/unmerged; no production data, deployment, history rewrite, or force-push occurred.
