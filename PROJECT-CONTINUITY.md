@@ -631,3 +631,8 @@
 - PR #151: 98 patch/file پشکنران؛ پلانی دروستکردنی key وەک keyی ئێستا جیاکرایەوە. PR #144: 297 patch؛ دوو TeacherKeyی confidential و pilot answer-key ـەکانی Lesson 1,3,5,6,7,8,9 دۆزرایەوە؛ 75 فایل keyword-hit ژمارەی فایلە keyدارە ڕاستەوخۆ نییە چونکە QA/planningیشی تێدایە.
 - PR #705 run170 چوار checkی سەرکەوتووی هەیە. Artifact ID 18216822772 بە SHA-256 94c6045e750f896a37add20c65e181aee641c56bd758303e8cc44b82bf408b16 پشکنرا: 230 entry، 0 assessment JSON، تەنها laki/reader.html. Reader هێشتا raw.githubusercontent.com/…/laki/learner-drafts/ دەخوێنێتەوە؛ هیچ learner-draftsی پاککراو لە artifactدا نییە. deployment HOLD.
 - وردەکاری لە بەشی ٥٠ی پاشکۆی #773. هیچ merge/deployment/history rewrite/force-push/DB change نەکرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (Stage run171)
+- PR #705 head `185b446aebcc5b4f65b12c2aa5d19228fc458276`; Stage run171 سەرکەوتوو و artifact ID 18217860756 پشکنرا: 230 entries، 0 assessment JSON، تەنها laki/reader.html؛ raw.githubusercontent.com/…/laki/learner-drafts/ هێشتا لە readerدا هەیە و local learner-drafts لە artifactدا نییە. deployment HOLD.
+- Laki preview run601 و pathway run4633 success؛ navigation run9141 لە کاتی پشکنین in_progress بوو. وردەکاری لە بەشی ٥١ی پاشکۆی #773.
