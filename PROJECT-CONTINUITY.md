@@ -873,3 +873,10 @@
 - Added regression coverage for marker leaks in both a manifest lesson source and an unlisted public supplementary draft. Fixed a regex escaping defect discovered by the first CI run.
 - PR #711 head `5c85296bd4eee7a52061be5e88fa785375d5ac79`: all five PR workflows passed. Stage #302 artifact `18225873421`, 706,511 bytes; 0 source and candidate assessment JSON; all 66 sanitized learner copies passed configured-marker audit; no deployment or Pages settings changes.
 - PR #711 remains Draft/unmerged. The current `main` branch still has 49 assessment JSON files until the security PR is merged. Historical Git exposure remains unresolved.
+
+
+## Legacy Laki assessment PR inventory — 2026-12-30
+
+- Rechecked the 21 previously identified PRs (#703, #702, #701, #700, #699, #698, #697, #696, #695, #694, #693, #687, #668, #667, #666, #665, #664, #663, #661, #660, #659): all remain open, Draft, and unmerged.
+- 19 change only public assessment JSON files; #703 and #687 also modify workflow/validator/test files. Their changed paths are superseded by the current remediation PR #711, but their public branch histories remain accessible.
+- Closing these PRs would not erase Git objects or branch histories. No legacy PR was closed in this checkpoint. At this time PR #711 is still Draft and main still contains 49 public assessment JSON files.
