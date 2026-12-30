@@ -680,3 +680,14 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ learner draftی main، Pages، Supabase، runtime یان داتای فێرخوازان نەگۆڕدرا؛ audit ـەکە پەسەندی ئەکادیمی یان چالاکسازی نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٤٤. پشکنینی ناوخۆیی وانەی ٠٨ — جەختی وشەیی — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- فایل لە main خوێندرایەوە: laki/learner-drafts/Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md؛ SHA: 4d000878841c670f4c5d0edde77fe43fd377a37a.
+- پاشکۆی audit: laki/archive/Course1_Lesson08_Stress_Internal_Audit_2026-12-30.md؛ کۆمیت: 7530096afdf56f50854717459ce388d1e2f34b72؛ SHAی دووبارەخوێندراوە: 84b24b7b18c58b90a9afa10c7b56b3edd720de61.
+- پشکنین جیاوازیی جەختی وشەیی/ئاوازی ڕستە، جەختی سەرەکی/لاوەکی، پاشگرە جەخت‌هێنەرەکان و سنووری هارسین پشتڕاستی ناوخۆیی کردەوە.
+- جیاوازیی فۆرمی چاپکراو و دیجیتاڵ (pp.69–70) پارێزراوە؛ هیچ فۆرمێک normalize نەکراوە. وێنەی چاپ و WAV لەم هەنگاوەدا دووبارە پشکنین نەکراون.
+- هیچ learner draftی main، Pages، Supabase، runtime یان داتای فێرخوازان نەگۆڕدرا؛ audit ـەکە پەسەندی ئەکادیمی یان چالاکسازی نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
