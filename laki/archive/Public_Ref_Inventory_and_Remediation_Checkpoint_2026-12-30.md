@@ -287,3 +287,17 @@ Using the same fresh branch-ref response (647 matching refs; 564 distinct matchi
 Cumulative observations for this fresh snapshot: positions 121–160 checked (40 trees total); all 40 contain neither exact target directory. This is a bounded sample only. It does not establish that the remaining tips, ancestor commits, tags, forks, or alternate paths are clean. No blob contents were compared in this batch.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Continued fresh-snapshot tree scan: positions 161–165 (2026-12-30)
+
+Using the same fresh branch-ref response (647 matching refs; 564 distinct matching tip SHAs), five additional distinct tip commits were resolved and their recursive Git trees inspected:
+
+- Positions 161–165: all five commit/tree lookups succeeded; 0/5 recursive trees were truncated.
+- Positions 161, 162, and 165: neither exact target directory was present.
+- Position 163 (`ci/laki-reader-live-smoke-2026-12-27`): 66 blobs under `laki/learner-drafts/`; 0 under `laki/assessments/`.
+- Position 164 (`clarify-laki-harsin-corpus-provenance-course1-2026-12-28`): 66 blobs under `laki/learner-drafts/`; 49 under `laki/assessments/`.
+
+Cumulative observations for this fresh snapshot: positions 121–165 checked (45 trees total). Of these, 42 contain neither exact target directory; one contains 66 learner-draft files; one contains 66 learner-draft and 49 assessment files; one further clean result is included in the 42. These findings confirm that some branch tips retain the sensitive-path files, so do not treat the repository history as remediated. This is path-presence inventory only; blob contents and alternate paths were not examined in this batch. The remaining tips, ancestor commits, tags, forks, and external mirrors are not yet fully checked.
+
+No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
