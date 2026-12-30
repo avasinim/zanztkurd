@@ -19,7 +19,7 @@ KEY_TERMS = (
     r"answer[\s_-]*(?:key|section)|correct[\s_-]*answers?|model[\s_-]*answers?"
 )
 HEADING_KEY = re.compile(
-    r"^\s*(?:(?:\d+|[٠-٩]+)[.)]?\s*)?(?:" + KEY_TERMS + r"|وەڵام\s*[:：]?)", re.I
+    r"^\s*(?:(?:\d+|[٠-٩]+)(?:[.)](?:\d+|[٠-٩]+))*[.)]?\s*)?(?:" + KEY_TERMS + r"|وەڵام\s*[:：]?)", re.I
 )
 LINE_KEY = re.compile(
     r"^\s*(?:(?:[-*+]|\d+[.)])\s*)?(?:\*{1,3}|_{1,3})?\s*(?:" + KEY_TERMS + r"|وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：]?|correctOption|grading[\s_-]*explanation",
