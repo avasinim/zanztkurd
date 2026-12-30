@@ -612,3 +612,9 @@
 - هیچ source fileی learner، assessment JSON، ref، branch، PR، Git history، Pages setting، deployment، Supabase یان production DB لەم هەنگاوەدا نەگۆڕدرا؛ تەنها runbook و پاشکۆ زیاد کران.
 - بەڵێنی پاکبوونەوەی تەواوی cache/PR/fork ناکرێت؛ ڕێنمایی فەرمی GitHub خۆی دەڵێت rewrite بە تەنیا بەس نییە بۆ پاککردنەوەی clone/fork/cached commit/PR و دەتوانێت SHA و PR diff بگۆڕێت. <https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository>
 - کۆمیتی runbook: `2ae7031834c66448ee69d0e2a608db3b4668db24`.
+## ٧٤. CI و artifactی دوای runbookی remediation (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە headی `137279e52800968c032adad157a91812060897ad` هەموو ٤ workflow completed/success بوون: pathway `52700519181`، Stage `52700519307`، validate/navigation `52700519200`، preview-adapter `52700519196`؛ Supabase Preview skipped بوو.
+- Artifactی نوێ ID `18219772721` سەربەخۆ داگیرا و پشکنرا: 296 entries، 1,068,101 bytes، SHA-256 `2fe24a54864ba99f1b2533dcd9d14a91f2c7c5a97cd84017ad283806677f0ebb`؛ 66 learner Markdown، 0 assessment JSON، 0 configured answer-key marker؛ Laki reader raw GitHub fetchی تێدا نییە.
+- Auditی artifact بە ڕوونی `status=staged_not_deployed`، `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked` نیشان دەدات. واتە candidate پاکە، بەڵام sourceی گشتی و Git history هێشتا چارەسەر نەکراون.
+- PR #705 هێشتا open/Draft و merge نەکراوە. هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
