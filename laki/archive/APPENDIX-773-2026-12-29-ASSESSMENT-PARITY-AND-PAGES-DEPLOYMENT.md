@@ -378,3 +378,9 @@
 - دووبارە پشکنینی reader پشتڕاستی کردەوە کە raw.githubusercontent.com/…/laki/learner-drafts/ دەخوێنێتەوە و هیچ `laki/learner-drafts/` ـێک لە artifactدا نییە. کەواتە گۆڕینی docs لە بەشی 50 gapی learner payload چارەسەر نەکردووە؛ deployment هێشتا HOLD ـە.
 - لە کۆمیتی نوێدا Stage run171، Laki preview run601 و pathway run4633 سەرکەوتوون؛ navigation run9141 لە کاتی پشکنین `in_progress` بوو. ئەمە دۆخی runەکانە، نە بەڵگەی deployment.
 - هیچ merge، deployment، Pages settings، history rewrite، force-push یان production DB/Supabase change نەکرا.
+
+
+## ٥٢. تەواوبوونی navigation CI لە کۆمیتی 185b446 — 2026-12-30
+- پشکنینی دووبارەی workflow runs بۆ کۆمیتی `185b446aebcc5b4f65b12c2aa5d19228fc458276` پشتڕاستی کردەوە کە هەموو چوار check تەواو بوون و successیان هەیە: Stage run171، Laki preview run601، pathway integration run4633 و lesson navigation run9141.
+- ئەم چوار success ـە تەنها CI evidence ـن. Artifactی run171 بەشی 51 هێشتا تەنها reader.html و raw source fetchی تێدایە؛ deployment readiness و live Pages verification لێیەوە دەرناچێت.
+- لە کۆمیتی نوێتری docs `ff5795600b249129d2b4d80c63f48e93e6b4e928`دا هیچ workflow runێک لە کاتی پشکنین نەگەڕایەوە؛ ئەمە نە success ـە و نە failure، تەنها no run returned بۆ ئەو کۆمیتە.
