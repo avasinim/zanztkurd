@@ -7,6 +7,7 @@ not purge or prove the absence of answer keys in historical Git commits.
 from __future__ import annotations
 import argparse
 import json
+import re
 from pathlib import Path
 
 
@@ -21,10 +22,26 @@ def audit(root: Path, preview_path: Path) -> dict:
     public_assessments = list(assessment_dir.rglob("*.json")) if assessment_dir.exists() else []
     if public_assessments:
         raise ValueError(f"Public assessment JSON remains in the repository: {len(public_assessments)} file(s).")
+    source_key_pattern = re.compile(
+        r"(?i)\\b(?:correctOption|answer[\\s_-]*key|correct[\\s_-]*answer|right[\\s_-]*answer)\\b"
+        r"|کلیلی\\s*وەڵام|وەڵامی\\s*ڕاست|پاسخ\\s*صحیح|گزینه\\s*صحیح"
+    )
+    source_leaks = []
     for course in manifest.get("courses", []):
         for lesson in course.get("lessons", []):
             if "assessmentFile" in lesson:
                 raise ValueError("Public manifest still links an assessment file.")
+            source_name = lesson.get("sourceFile")
+            if not isinstance(source_name, str) or not source_name:
+                raise ValueError("Every public lesson must identify its Markdown source file.")
+            source_path = (root / source_name).resolve()
+            if root.resolve() not in source_path.parents or not source_path.is_file():
+                raise ValueError(f"Public lesson source is missing or escapes repository root: {source_name}")
+            source_text = source_path.read_text(encoding="utf-8")
+            if source_key_pattern.search(source_text):
+                source_leaks.append(source_name)
+    if source_leaks:
+        raise ValueError("Answer-key markers remain in public learner source: " + ", ".join(source_leaks))
     lessons = preview.get("lessons", [])
     if len(lessons) != 49:
         raise ValueError(f"Expected 49 learner previews, found {len(lessons)}.")
@@ -44,11 +61,12 @@ def audit(root: Path, preview_path: Path) -> dict:
         "learnerPreviewCount": len(lessons),
         "learnerHtmlAnswerKeyStructureLeakCount": 0,
         "publicSourceContainsAnswerKeys": False,
+        "publicSourceAnswerKeyMarkerCount": 0,
         "historicalGitExposure": "not_purged_or_verified",
         "scoredQuizSafeToDeploy": False,
         "assessmentRuntime": "disabled_public_keys_retired_server_scoring_not_implemented",
         "limitations": [
-            "This audit checks the current repository tree and generated learner HTML only.",
+            "This audit checks the current repository tree, learner Markdown sources, and generated learner HTML only.",
             "Previously committed answer keys may remain accessible in Git history, forks, caches, or clones.",
             "This audit does not implement server-side scoring or authorize scored quiz activation."
         ]
