@@ -4,7 +4,7 @@ on:
   push:
     branches: ["main"]
   pull_request:
-    branches: ["main"]
+    branches: ["main", "security/laki-sanitize-public-learner-drafts-2026-12-30"]
 
 jobs:
   validate-laki-pathway:
