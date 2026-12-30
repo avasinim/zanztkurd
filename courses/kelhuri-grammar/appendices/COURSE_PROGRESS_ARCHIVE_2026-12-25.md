@@ -279,3 +279,12 @@ Project owner authorized publishing all 20 lessons with Central Kurdish (Sorani)
 - PR #746 بە squash merge کرا؛ کۆمیتی merge: a2136f836f64c2e91cbe2e8948b50d20b0105ede.
 - گۆڕانکارییەکە لە لقەی کاردا خوێندرایەوە؛ بۆ کۆمیتی merge workflow/push و deploy/live پشتڕاست نەکراوەتەوە.
 - هیچ نموونەی نوێ بە خەمڵاندن زیاد نەکرا؛ هیچ داتابەیس، migration یان داتای قوتابی دەستکاری نەکرا.
+
+
+## ٣٠-١٢-٢٠٢٦ — پشتڕاستکردنەوەی وانەی ١٩ و پەکیجی ٢٠ وانە
+
+- دوای mergeی PR #746 (چاکسازیی وانەی ١٩) و PR #747 (ئەرشیفی چاکسازی)، پەڕەی وانەی ١٩ لە `main` دووبارە خوێندرایەوە؛ فۆرمی «نەکەر کاربکین، دەولەمەن بوون.» لە پەڕەکەدا هەیە و خوێندنەوەی کۆنی «ئەگەر کاربکین...» نەماوە.
+- پەڕەی `courses/kelhuri-grammar/index.html` لە `main` پشکنرا؛ ٢٠ بەستەری جیاواز بۆ وانەکانی ٠١–٢٠ هەیە و وانەی ٢٠ لە لیستەکەدایە.
+- بۆ pushی کۆمیتی ئەرشیفی `d752dbe791f9ff36b19e96224ee9f88ae7a14edb`، workflow ـەکانی navigation (١–١٩)، research package (٢٠ وانە)، release parser/gate، Laki pathway و preview adapter سەرکەوتوون. workflowی noindex metadataیش سەرکەوتوو بوو.
+- public dashboard route probe بە Run ID `52748391414` لە کاتی ئەم تۆمارەدا هێشتا `in_progress` بوو؛ بۆیە ئەنجامی smoke test، deploy و نمایش لە ماڵپەڕی زیندوو بە دڵنیایی پشتڕاست نەکراونەتەوە.
+- دۆخی پێوەری release لە `STUDENT_RELEASE_GATE.md` بە `APPROVED_CKB_STATIC_RELEASE` ـە؛ ئەم بڕیارە تەنها پەکیجی HTMLی ٢٠ وانە بە ڕوونکردنەوەی سۆرانی دەگرێتەوە. پشکنینی تۆماربوون/پێشکەوتنی قوتابی بە هەژماری ڕاستەقینە جیاوازە و هیچ دەستکاریی Supabase، migration یان داتای قوتابی لێوە نەکراوە.
