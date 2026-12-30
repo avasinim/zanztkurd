@@ -203,6 +203,31 @@ jobs:
           # Confirm the reader still sanitizes rendered Markdown.
           grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
 
+          # Reader and its source link must use only the sanitized same-origin copies.
+          grep -Fq 'fetch("learner-drafts/"+encodeURIComponent(file)' "$out/laki/reader.html"
+          grep -Fq 'sourceLink").href="learner-drafts/"' "$out/laki/reader.html"
+          if grep -Fq 'raw.githubusercontent.com' "$out/laki/reader.html"; then
+            echo "FAIL: reader must not fetch raw GitHub learner drafts." >&2
+            exit 1
+          fi
+          test "$(find "$out/laki/learner-drafts" -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 66
+
+          python - <<'PY'
+          from pathlib import Path
+          import os, re
+          root = Path(os.environ["RUNNER_TEMP"]) / "pages-candidate"
+          learner = root / "laki" / "learner-drafts"
+          files = sorted(learner.glob("*.md"))
+          if len(files) != 66:
+              raise SystemExit(f"FAIL: expected 66 local learner drafts, found {len(files)}")
+          markers = re.compile(r"کلیلی\\s*وەڵام|کلیلەوەڵام|correctOption|answer\\s*key|correct\\s*answer|وەڵامی\\s*(?:ڕاست|چاوەڕوانکراو|ڕاهێنان|نموونە|شیکاری|تاقیکردنەوە)", re.I)
+          empty = [p.name for p in files if not p.read_text(encoding="utf-8").strip()]
+          hits = [(p.name, i, line.strip()) for p in files for i, line in enumerate(p.read_text(encoding="utf-8").splitlines(), 1) if markers.search(line)]
+          if empty or hits:
+              raise SystemExit(f"FAIL: empty learner files={empty[:5]}; answer-key marker hits={hits[:5]}")
+          print("PASS: all 66 local learner drafts are non-empty and contain no configured answer-key markers.")
+          PY
+
           python - <<'PY'
           import os
           from pathlib import Path
