@@ -433,3 +433,10 @@
 - PR #596: پشکنینی سەرچاوەییی Belelli (2021) و هاوتاییی ٥ پرسیاری assessment تەواو کرا؛ هەموو کلیلی وەڵامەکان گونجاون.
 - ٤ CI workflow success؛ PR بەهۆی `mergeable=false` merge نەکرا. پێویستە دوای چارەسەری Pages و نوێکردنەوەی base دووبارە پشکنین بکرێت.
 - وردەکاری: `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md`، بەشی ٩.
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30
+
+- PR #704 و #705 هێشتا open/Draftن. چوار workflow بۆ headەکانی `e601e7e6` و `901c5f23` هەموویان سەرکەوتوو بوون؛ تۆماری ورد لە پاشکۆی #773 هەیە.
+- Pages Source بۆ GitHub Actions پشتڕاست نەکراوەتەوە. تا ئەو کاتە main merge مەکە و بانگەشەی live update مەکە.
+- ئەم نوێکردنەوەیە تەنها تۆماری repository ـە؛ هیچ production DB، Supabase، migration یان student data نەگۆڕدرا.
+
