@@ -591,3 +591,22 @@ No PR was merged, no Pages deployment/settings changed, no repository visibility
 - This confirms the current staged learner copies are clean against the checked marker set. It does not remediate public source/history exposure, make old assessment items secure, deploy Pages, or activate learner progress/scored assessment. Keep the release gate blocked.
 
 No merge, deployment, Pages setting change, source/history rewrite, ref deletion, Supabase write, migration, or learner-data change was performed.
+
+
+## Runtime and assessment contract review (2026-12-30)
+
+Read-only review of the current main-branch integration proposal and implementation files:
+
+- `laki/runtime-integration-candidate.json` (blob `32d3749fdedcf3cac03efaa35e633da2d0bdebe2`) explicitly declares `status=proposal_only_not_active`. It proposes Course 1 = 9 lessons and Course 2 = 40 lessons, with candidate IDs `laki-course-1` and `laki-course-2`; it explicitly says this file does not register courses, publish `lesson_content`, or authorize enrollment. Its course publication gates preserve the known Course 1 syllabus limitation and Course 2 source-provenance review.
+- `laki/laki-runtime.js` (blob `f3fef99d424528685c14e74f442d83a81cc54953`) is a protected-lesson completion controller, not a standalone registration mechanism. It validates the course/lesson key pattern and calls `window.markLessonComplete(courseId, lessonKey)`; if that host function is absent it displays that lesson persistence is not ready. Therefore the script alone does not activate either course. Generated protected lesson shells, database course/lesson rows, content HTML, and the trusted completion RPC integration are all prerequisites.
+- The first public Course 1 assessment JSON inspected (`Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.json`, blob `1d75dd087d0756e0abdd583bc6f8a725d22a8810`) embeds `correctOption` and grading `explanation` in each question object. This confirms that the public assessment source is not a learner-safe payload. Do not fetch these files from the browser or ship them in a Pages artifact.
+- `laki/security/Laki_Assessment_Server_Scoring_Design_2026-12-28.md` (blob `5c8a2d80be3982ff48e8d4aff03c0af20624a227`) specifies the correct trust boundary: browser sends only lesson key and selected option IDs; server validates JWT and enrollment; keys remain server-only; server calculates score/pass; clients cannot write result rows; learners can read only their own results; rate limits and replay/idempotency tests required. It remains a design proposal, not deployed code.
+
+### Consequence / next safe implementation sequence
+
+1. Keep the 66 sanitized Markdown copies as the only candidate public learner-draft payload; keep all assessment JSON and keys out of browser fetches and Pages artifacts.
+2. Before any scored quiz release, implement a learner-safe assessment payload separately from a private server-side key store and a trusted scoring endpoint; enforce server-only result writes and learner-own-row reads.
+3. Keep course registration/progression on hold until original Supabase migration history is reconciled, then add reviewed course records, 49 lesson mappings, and deterministic Markdown-to-sanitized-HTML import in a controlled staging migration.
+4. Generate protected lesson shells only after the actual runtime course registry and completion RPC contract are verified; test sequential progression with synthetic users before production.
+
+No SQL, Edge Function, migration, database row, course registry, enrollment, learner progress, source file, Git history, or deployment was changed in this review.
