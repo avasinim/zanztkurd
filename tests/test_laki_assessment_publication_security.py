@@ -11,7 +11,8 @@ import audit_laki_assessment_publication_security as security
 class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
     def make_fixture(self, directory, assessment_files=()):
         root = Path(directory)
-        (root / 'laki').mkdir(parents=True, exist_ok=True)
+        (root / 'laki/learner-drafts').mkdir(parents=True, exist_ok=True)
+        (root / 'laki/learner-drafts/lesson.md').write_text('A learner lesson body.', encoding='utf-8')
         (root / 'laki/course-content-manifest.json').write_text(json.dumps({'status': 'content_inventory_only_not_runtime_activation', 'courses': [{'courseKey': 'laki-course-1', 'lessons': [{'sourceFile': 'laki/learner-drafts/lesson.md'}]}]}), encoding='utf-8')
         for name in assessment_files:
             path = root / 'laki/assessments' / name
@@ -45,6 +46,14 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
             data['courses'][0]['lessons'][0]['assessmentFile'] = 'laki/assessments/lesson.json'
             path.write_text(json.dumps(data), encoding='utf-8')
             with self.assertRaisesRegex(ValueError, 'still links'):
+                security.audit(root, preview)
+
+    def test_rejects_answer_key_marker_in_public_markdown_source(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, preview = self.make_fixture(temp)
+            source = root / 'laki/learner-drafts/lesson.md'
+            source.write_text('Teacher answer key: B', encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'markers remain in public learner source'):
                 security.audit(root, preview)
 
     def test_rejects_answer_key_structure_in_learner_html(self):
