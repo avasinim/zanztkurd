@@ -769,3 +769,8 @@
 - Code search found explicit `وەڵام:` answers in 21 learner-draft files. The plan requires per-file source/sanitized diff review, full ref/PR/fork inventory, mirror backup, disposable-clone rehearsal, collaborator coordination, and separate explicit approval before any mirror force-push.
 - Fork inventory remains unknown because the previous forks endpoint request failed. No source files, assessments, refs, PRs, Git history, Pages settings, deployment, Supabase, production DB, or student data were changed by this step.
 - Runbook commit: 2ae7031834c66448ee69d0e2a608db3b4668db24. Appendix §73 commit: 553d0a8c16f2bbc6a5a245227772759922b65404.
+### 2026-12-30 — Latest runbook head CI and Stage artifact verified (Appendix §74)
+- Head 137279e52800968c032adad157a91812060897ad: pathway 52700519181, Stage 52700519307, validate/navigation 52700519200, preview-adapter 52700519196 all success; Supabase Preview skipped.
+- Artifact 18219772721 independently inspected: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 configured answer-key markers; Laki reader has no raw GitHub fetch. SHA-256 2fe24a54864ba99f1b2533dcd9d14a91f2c7c5a97cd84017ad283806677f0ebb.
+- Candidate audit still states source exposure count 66 and publication gate blocked; artifact is staged, not deployed. PR #705 remains open/Draft/unmerged. No main/Pages/DB/student data/history rewrite changes.
+- Appendix §74 commit: 19e4105bb5ec452667e72a89cdd6a7a93067a4cc.
