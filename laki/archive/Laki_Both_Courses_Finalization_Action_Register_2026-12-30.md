@@ -967,3 +967,13 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - WAV و وێنەی چاپی فیزیکی پشکنین نەکراون. تەنیا پاشکۆی archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+## ٦٩. خاڵی وەستانی چالاکسازی و دۆخی پێشبینین — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- PR #713 merge کرا: 240c7c3891bfcbe0b396e543cf625ce674176436؛ چوار workflowی push سەرکەوتوون (52719245637، 52719245665، 52719245666، 52719245199).
+- PR #710 داخراوە و merge نەکرا؛ بۆ بڵاوکردنەوە بەکارنەهێنرێت.
+- پاشکۆی دۆخی چالاکسازی: laki/archive/Laki_Runtime_Activation_Status_Checkpoint_2026-12-30.md؛ کۆمیت 4ca2db7cee372f521b3bad7ab322784cb8e511a1؛ SHA 20fba47d6104f9613171127b89a0ad17513276cb.
+- مانیفێست هێشتا content_inventory_only_not_runtime_activation ـە؛ candidate هێشتا proposal_only_not_active ـە؛ ٤٩ runtimeCourseId/runtimeLessonKey هەموویان null ـن.
+- پشکنینی Supabaseی ٣٠ی کانوونی یەکەم: هیچ کۆرس/lesson_contentی Laki لە production یان test نییە؛ migration history 65/38 و جیاوازییەکانی هێشتا چارەسەر نەکراون.
+- هەنگاوی داهاتوو: recoveryی migrationی ڕەسەن، reconciliationی version/SQL digest/provenance، پاشان migrationی پەسەندکراو و تاقیکردنەوەی end-to-end. هیچ migration repair، db push، SQL write، import، Pages deploy یان learner-data write نەکراوە.
+- کۆرسی یەکەم هێشتا syllabusی تەواوی ڕێنووسی سەرەتایی نییە؛ ٩ وانەی ژمارەدار زۆربەیان دەنگناسیی هەرسینن.
+
