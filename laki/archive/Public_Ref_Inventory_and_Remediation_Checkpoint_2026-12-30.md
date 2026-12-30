@@ -610,3 +610,35 @@ Read-only review of the current main-branch integration proposal and implementat
 4. Generate protected lesson shells only after the actual runtime course registry and completion RPC contract are verified; test sequential progression with synthetic users before production.
 
 No SQL, Edge Function, migration, database row, course registry, enrollment, learner progress, source file, Git history, or deployment was changed in this review.
+
+
+## Course 2 gap review: word order and dialect-comparison supplements (2026-12-30)
+
+Read-only review of the current main-branch manifest, crosswalk, and two supplementary learner drafts. This narrows the interpretation of the earlier gap list: both priority themes have supporting Sorani materials, but neither is yet a completed, formally numbered, fully evidence-backed course unit.
+
+### 1. Word order and sentence structure
+
+- Current supplementary draft: `laki/learner-drafts/Course2_Supplementary_Candidate_Harsini_Word_Order_and_Sentence_Structure_Method_Learner_Draft_2026-12-26.md`, blob `837610868dd0b63ae01da8cfa51d506438097eb3`.
+- It is explicitly a proposed unnumbered Sorani methodology module, not a formal lesson and not a general Laki/Harsin word-order grammar.
+- Its comparative references are Rasekh-Mahand (2024:236), whose primary field data are from Češin, and Kazemi (2020:1062–1064), whose Laki examples require source/variety-level checking. The module expressly says these sources are not direct Harsin evidence and do not establish an unconditional rule for all Laki.
+- It also contains one direct Harsin relative-clause example cross-referenced to Course 2 Lesson 27 and Belelli (2021:86), example (67), locator [4:126]. That supports analysis of that particular relative-clause construction only; it does not fill the missing general word-order unit or prove simple-clause S/O/V order.
+- Safe next work: build a bounded evidence table of comparable Harsin simple, negative, interrogative, and embedded clauses from source-located examples, preserving original forms, segmentation, word-by-word gloss, translation, variety, and confidence. Do not write a generalized Harsin word-order rule unless the source corpus supports it.
+
+### 2. Dialect comparison
+
+- Current supplementary draft: `laki/learner-drafts/Course2_Proposed_Dialect_Comparison_and_Variation_Method_Learner_Draft_2026-12-23.md`, blob `7fb9aea229d3c1374f20156582219c6ea783b3bb`.
+- It is a methodology draft, not an empirical dialect-comparison dataset. It correctly distinguishes endonym/exonym, variety label, recording location, speaker origin, source type, sample size, source locator, and counterevidence.
+- Its stated research examples include Harsin, Češin, and corpus methodology. It does not provide a complete matched dataset across Harsin, Kuhdasht, Delfan, and Holeylan; therefore it cannot be advertised as a completed comparative Laki dialect lesson.
+- Safe next work: create an evidence inventory only for varieties with traceable sources and comparable data. For any variety without verified source material, mark the cell as unavailable rather than infer a form or fill it from Harsin.
+
+### 3. Course 2 closeout decision
+
+The existing 24-theme/40-draft crosswalk identifies word order (theme 14 in the current public-page ordering) as a high-priority coverage gap and dialect comparison (theme 23 in that same page ordering) as a methodological supplement without a full empirical comparison. The crosswalk also warns that these page-order numbers are not formal syllabus numbering and differ from earlier research theme clusters. The 40 numbered files remain draft identifiers, not a 40-lesson approved syllabus.
+
+**Accurate current classification:**
+- 40 numbered Sorani Course 2 learner drafts exist.
+- Word-order/sentence-structure methodology supplement exists, plus one source-located Harsin relative-clause example; full general Harsin word-order coverage remains unverified.
+- Dialect-comparison methodology supplement exists; a complete matched dialect dataset/lesson does not.
+- No formal approval of the 24-theme sequence or mapping of the historical 35–77 list is established by these files.
+
+No lesson text, syllabus numbering, source form, course manifest, runtime registry, database, assessment key, deployment, or learner record was changed in this review.
