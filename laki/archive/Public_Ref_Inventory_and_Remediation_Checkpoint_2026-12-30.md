@@ -1346,3 +1346,25 @@ Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching bran
 **Cumulative positions 121–540:** prior totals through position 530 were 93 neither, 208 full-both, 51 learner-only, and 58 learner-plus-partial-assessment. This batch adds 6 neither, 1 full-both, 2 learner-only, and 1 learner-plus-partial-assessment tree. Corrected totals: **99 neither, 209 full-both, 53 learner-only, 59 learner-plus-partial-assessment** = 420 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 541–550 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching branch names; 565 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 541 | `fix/supabase-bootstrap-schema-course-count-2026-12-27` | 66 | 49 | both full target directories |
+| 542 | `improve/laki-course1-corpus-source-and-audio-independent-review-2026-12-28` | 66 | 49 | both full target directories |
+| 543 | `improve/laki-course2-lesson06-gloss-segmentation-2026-12-28` | 66 | 49 | both full target directories |
+| 544 | `improve/laki-lesson28-reconstructed-paradigms-2026-12-28` | 66 | 49 | both full target directories |
+| 545 | `kurmanji-courses` | 0 | 0 | neither |
+| 546 | `publish/course2-progress-page-2026-11-23` | 0 | 0 | neither |
+| 547 | `qa/laki-manifest-assessment-validator-2026-12-28` | 66 | 49 | both full target directories |
+| 548 | `qa/laki-runtime-contract-consistency-2026-12-28` | 66 | 49 | both full target directories |
+| 549 | `release/laki-course1-lesson01-catalog-alignment-2026-12-27` | 66 | 0 | learner drafts only |
+| 550 | `release/laki-course2-learner-refinements-2026-12-27` | 66 | 0 | learner drafts only |
+
+**Cumulative positions 121–550:** prior totals through position 540 were 99 neither, 209 full-both, 53 learner-only, and 59 learner-plus-partial-assessment. This batch adds 2 neither, 6 full-both, and 2 learner-only trees. Corrected totals: **101 neither, 215 full-both, 55 learner-only, 59 learner-plus-partial-assessment** = 430 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
