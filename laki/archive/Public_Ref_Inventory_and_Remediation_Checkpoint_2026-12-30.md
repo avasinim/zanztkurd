@@ -301,3 +301,15 @@ Using the same fresh branch-ref response (647 matching refs; 564 distinct matchi
 Cumulative observations for this fresh snapshot: positions 121–165 checked (45 trees total). Of these, 42 contain neither exact target directory; one contains 66 learner-draft files; one contains 66 learner-draft and 49 assessment files; one further clean result is included in the 42. These findings confirm that some branch tips retain the sensitive-path files, so do not treat the repository history as remediated. This is path-presence inventory only; blob contents and alternate paths were not examined in this batch. The remaining tips, ancestor commits, tags, forks, and external mirrors are not yet fully checked.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Targeted content confirmation on a branch retaining both Laki paths (2026-12-30)
+
+Read-only file-content inspection on `clarify-laki-harsin-corpus-provenance-course1-2026-12-28` confirmed that the path-presence finding is materially security-relevant:
+
+1. Course 1 learner Markdown `laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md` (blob `312a73f35fa2dad030c0271d3311dc467666b78e`) contains an explicit answer-key heading at line 108, a key section at line 120, and a consolidated answer-key statement at line 153.
+2. Course 2 learner Markdown `laki/learner-drafts/Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md` (blob `58ee223e765e8dda27e5083a105052afdaf0284b`) contains worked answers at lines 183–195 and explicit correct options at lines 202, 208, 214, 220, and 226.
+3. Course 1 assessment JSON `laki/assessments/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.json` (blob `1d75dd087d0756e0abdd583bc6f8a725d22a8810`) contains five `correctOption` fields at lines 24, 44, 64, 84, and 104.
+4. Course 2 assessment JSON `laki/assessments/Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.json` (blob `70973f8769194429092ad2d81f6458ffb78c99a6`) contains five `correctOption` fields at lines 24, 44, 64, 84, and 104.
+
+This confirms answer material in representative learner Markdown and assessment JSON from both courses. It does not by itself establish the exact exposure status of every one of the 66 Markdown and 49 JSON files; the previous targeted 66-file audit and separate 49-path inventory remain distinct evidence. The safe conclusion remains: do not deploy public learner Markdown while answer material is present, and keep scored assessments disabled until keys are private/server-side and the runtime is verified. No source file, branch ref, Pages setting, Supabase object, or learner record was changed.
