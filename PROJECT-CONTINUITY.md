@@ -532,3 +532,9 @@
 - پشکنینی دووبارەی artifactی run 142 پشتڕاستی کردەوە: 66 learner Markdown بە 0 answer-key marker؛ audit هێشتا 66 sourceی گشتیی هەڵگری marker و 49 assessment JSONی سەرچاوە تۆمار دەکات، لە candidateدا 0 JSON هەیە.
 - readerی PR #704 تەنها فایلە ناوخۆییە sanitized ـەکان دەخوێنێتەوە. بەڵام پاککردنەوەی HEAD مێژووی Git، SHAی کۆن، fork و clone لانا‌بات. بەپێی ڕێنمایی GitHub، history rewrite کاریگەرییەکی گەورەی لەسەر commit SHA، PR، clone و force-push هەیە؛ بۆیە هیچ history rewrite یان force-push نەکرا و پێویستی بە ڕەزامەندیی ڕوونی خاوەن repo هەیە.
 - assessment ـە نمرەدارەکان تا دووبارە دانانی وەڵامەکان و scoringی server-side ناچالاک دەمێننەوە. وردەکاری لە بەشی ٣٥ی پاشکۆی #773 زیاد کرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (assessmentی پێشتر بڵاوکراوە)
+- دیزاینی server-side scoring پێشتر هەبوو، بەڵام پشکنینی نوێ پشتڕاستی کردەوە ٤٩ assessmentی گشتی ٢٤٥ correctOption و ٢٤٥ grading explanationیان هەیە. گواستنەوەی هەمان کلیلی کۆن بۆ private store ئاسایشی پرسیارەکان ناگەڕێنێتەوە.
+- دیزاینی `laki/security/Laki_Assessment_Server_Scoring_Design_2026-12-28.md` زیادکرا: وەشانی کۆن بۆ scored use خانەنشین، پرسیار/هەڵبژاردەی نوێ دروست، کلیلی نوێ server-only، و acceptance test بۆ version retirement و no-key-in-client-response/build. scored quizzes هێشتا ناچالاکن.
+- هیچ SQL، migration، Edge Function، assessment source، Supabase project یان production setting نەگۆڕدرا. هیچ Git history rewrite/force-push نەکرا. وردەکاری لە بەشی ٣٦ی پاشکۆی #773 زیاد کرا.
