@@ -194,3 +194,18 @@ A fresh read of the archive file and pull-request metadata was performed before 
 - No new claim is made here that the remaining 388 tips were scanned. The next safe step is to preserve a complete ref-to-tip manifest, deduplicate tip SHAs, then inspect recursive trees in bounded batches and compare blob SHAs for the 66 learner-draft and 49 assessment paths.
 
 Safety boundary remains unchanged: no force-push, ref deletion, history rewrite, repository visibility change, Pages setting change, Supabase write, or learner-data change is authorized by the user's request to continue and archive work.
+
+
+## Fresh ref snapshot and bounded tree checks (2026-12-30)
+
+A fresh read-only request to the GitHub heads-ref endpoint returned 2,529 branch refs. Filtering branch names with the terms `laki`, `course`, `assessment`, or `answer` returned 647 matching refs and 564 distinct tip commit SHAs in this snapshot. This differs from the earlier 584/508 snapshot; the earlier counts must not be mixed with this fresh inventory.
+
+For this fresh snapshot, positions 121–130 in the connector-returned matching-ref order were checked by resolving each commit tree and fetching its recursive tree:
+
+- 10/10 commit and tree requests succeeded.
+- 0/10 recursive trees were truncated.
+- All 10 sampled trees contained 0 files under the exact paths `laki/learner-drafts/` and `laki/assessments/`.
+
+These are ten sampled branch-tip trees only. They do not establish that the remaining tips or ancestor commits are clean, and absence of those exact paths does not prove absence of answer-bearing material elsewhere. No file contents, refs, branches, tags, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+Next step: save a reproducible full ref-to-SHA manifest for this fresh 2,529-ref response, then scan the 564 distinct matching tips in bounded batches and compare all relevant blob SHAs/content signatures. Do not treat the previous 120/508 checkpoint as the same snapshot.
