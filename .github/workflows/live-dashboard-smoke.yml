@@ -65,12 +65,8 @@ jobs:
                   then :; else path_ok=0; ok=0; fi
                 fi
                 if [[ "$path" == kelhuri-orthography-lesson-*.html ]]; then
-                  if [[ "$path" == kelhuri-orthography-lesson-12.html ]]; then
-                    grep -Fq 'گردەکۆ و داڕژتن: سابیر ژاکاو' "$file" || { path_ok=0; ok=0; }
-                  elif grep -Fq 'گردەکۆ و داڕژتن: سابیر ژاکاو' "$file"; then
-                    echo "Compiler/source credit must appear only in orthography lesson 12: $path"
-                    path_ok=0; ok=0
-                  fi
+                  grep -Fq 'داڕژتن و گردەکۆ' "$file" || { echo "Missing compiler credit: $path"; path_ok=0; ok=0; }
+                  grep -Fq 'سابیر ژاکاو' "$file" || { echo "Missing compiler name: $path"; path_ok=0; ok=0; }
                   if python3 - "$file" "$path" <<'PY'
           import sys
           html = open(sys.argv[1], encoding="utf-8").read()
@@ -121,8 +117,13 @@ jobs:
                 if grep -Eq 'correctOption|loadAssessment|laki/assessments/' "$file"; then echo "Reader must not contain public answer-key loading or client grading"; path_ok=0; ok=0; fi
               elif [[ "$path" == laki/assessments/*.json ]]; then
                 echo "Retired public assessment URL returned 404 as required."
+              elif [[ "$path" == kurmanji-course-1-lesson-*.html || "$path" == kurmanji-course-2-lesson-*.html || "$path" == lessons/kurmanji-dengnasi-lesson-*.html ]]; then
+                grep -Fq 'داڕژتن و گردەکۆ' "$file" || { echo "Missing compiler credit: $path"; path_ok=0; ok=0; }
+                grep -Fq 'سابیر ژاکاو' "$file" || { echo "Missing compiler name: $path"; path_ok=0; ok=0; }
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'داڕژتن و گردەکۆ' "$file" || { echo "Missing compiler credit: $path"; path_ok=0; ok=0; }
+                grep -Fq 'سابیر ژاکاو' "$file" || { echo "Missing compiler name: $path"; path_ok=0; ok=0; }
                 grep -Fq 'src="../../supabase-config.js?v=20261226-kelhuri-progress"' "$file" || {
                   echo "Kelhuri lesson is missing the Supabase client configuration include: $path"
                   path_ok=0; ok=0
