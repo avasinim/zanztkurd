@@ -498,3 +498,14 @@
 - Fork inventory هێشتا تەواو نییە: endpointی `/forks` لە connector ـەکەدا بە 400 ڕەتکرایەوە. بەڵگەی نەبوونی fork نییە و ژمارەی fork دیاری نەکراوە. Tag listingی جیاوازیش لە connector بەردەست نەبوو، بەڵام Git refs inventoryی تەواو هیچ tag refی تێدا نەبوو.
 - هەنگاوی پارێزراو: پێش هەر history rewrite، inventoryی fork و artifact و PRی کاریگەر بە ڕێگای GitHub token/APIی پێویست تەواو بکرێت؛ پاشان پلانی پاککردنەوە بە dry-run و changed-ref report پشکنرێت. هیچ write ـێک بۆ ref یان مێژووی Git نەکرا.
 - هیچ branch/ref/tag/fork/PR/file/history rewrite/force-push/merge/deployment/Pages setting/Supabase/production DB/student data نەگۆڕدرا.
+
+
+## ٥٩. پشکنینی artifactی نوێی Stage run 182 و چوار CIی PR #705 (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- PR #705 لە headی `d19c0063033e934318318a34448ed0350474e24c` هەموو ٤ workflowی pull_requestی completed/successی هەبوو: Stage run 182 (ID `52696890400`)، Laki test-only preview run 612، Laki pathway integration run 4644، lesson navigation run 9152.
+- Artifactی Stage run 182 داگیرا و ZIPەکە لە containerدا بە شێوەی سەربەخۆ پشکنرا: artifact ID `18219040535`، 707,663 bytes، 230 entries، SHA-256 `c4b12c280d4af7aae328c555efcc9ac77123cc26d8f7ad7741b5d499a07ab765`.
+- Auditی ZIP: `status=staged_not_deployed`، `source_assessment_json_count=49`، `candidate_assessment_json_count=0`، `public_laki_files=reader.html`، `kelhuri_lesson_count=20`، `deployment=not_performed`، `pages_settings=unchanged`.
+- لە ZIPدا تەنها `laki/reader.html` هەیە؛ `laki/learner-drafts/` نییە و assessment JSON صفرە. بەڵام readerی Laki هێشتا `raw.githubusercontent.com` بانگ دەکات؛ بۆیە artifact بۆ Laki learner-content publication ئامادە نییە. پاکبوونی candidate لە assessment JSON بە مانای پاراستنی answer key لە source/history نییە.
+- هەمان ZIPدا `kurmanji-dengnasi-reader.html`یش raw.githubusercontent.comی تێدایە؛ ئەم دۆزینەوەیە تەنها تۆمار کرا و لەم قۆناغەدا scopeی چاکسازییەکی جیاواز دیاری نەکرا.
+- بڕیار: PR #705 بەهۆی readerی raw-source و نەبوونی learner payload هێشتا deployment HOLD ـە. چوار CI success بە تەنها Pages Source، deployment یان live route پشتڕاست ناکاتەوە.
+- هیچ source assessment، branch/ref، PR، Git history، Pages setting، deployment، Supabase، production DB یان student data نەگۆڕدرا؛ هیچ merge، force-push یان history rewrite نەکرا.
