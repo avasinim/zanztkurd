@@ -689,3 +689,11 @@
 - Artifact 18219040535 independently inspected: 230 entries, 707,663 bytes, SHA-256 `c4b12c280d4af7aae328c555efcc9ac77123cc26d8f7ad7741b5d499a07ab765`; 0 assessment JSON, 0 local `laki/learner-drafts/`, only `laki/reader.html`; audit says staged_not_deployed and deployment not_performed.
 - `laki/reader.html` still fetches raw.githubusercontent.com; therefore candidate is not ready for Laki publication despite CI success. No merge/deploy, Pages setting, source/history, Supabase, production DB, or student-data changes.
 - Appendix §59 commit: 4883440947072cd9558e81a34f7f3b306db770f3.
+
+### 2026-12-30 — Laki reader switched to sanitized same-origin learner copies (Appendix §60)
+- Added scripts/sanitize_laki_learner_drafts.py; Stage workflow now builds 66 local learner-only Markdown copies and fails if configured answer-key markers remain.
+- laki/reader.html fetches local learner-drafts/ only; no raw GitHub source fetch or source link. validate_laki_pathway.py updated to enforce this.
+- Head 7096a8faa76a9c863102f6962a4842818c288aca: all four checks success (validate 52697308301, preview 52697308267, pathway 52697308280, stage 52697308292).
+- Stage artifact 18218662356 independently inspected: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 empty files, 0 configured key-marker hits; SHA-256 9924a4a4ee73c5702870de63b7e5a719e1bce8e82173092d6d8624156749919b.
+- Source answer-key exposure remains: 66 source Markdown files and public Git history still require remediation; artifact gate remains blocked and deployment was not performed. No Pages setting, main, Supabase, production DB, student data, merge, or history rewrite changed.
+- Appendix §60 commit: 146cd4ebb4f277cbd0dd9c653a99620dee9b0106.
