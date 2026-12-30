@@ -747,3 +747,8 @@
 - Artifact 18218354079 independently inspected: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 configured answer-key markers; blank learner answer tables preserved and Laki reader has no raw GitHub fetch. SHA-256 0a176ae927670ab8c1ae3cf053fef93f20970b47b5ee8b5e881182042adeff05.
 - Source exposure count remains 66 and publication gate blocked; deployment not performed. PR #705 remains open/Draft/unmerged. No main/Pages/DB/student data/history rewrite changes.
 - Appendix §69 commit: 4c21480e11c70e45a6c03e2fd1550fbe25109d8e.
+### 2026-12-30 — Latest post-appendix PR #705 artifact verified (Appendix §70)
+- Head f2b84efe02eae03bb199eef759880916a61f1078: Stage 52699611752, pathway 52699611786, preview-adapter 52699611718, validate 52699611785 all success; Supabase Preview skipped.
+- Artifact 18220090617: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 configured answer-key markers; blank learner answer tables preserved and Laki reader has no raw GitHub fetch. SHA-256 fa6603338ef81d98df8b488f199c3b675238889dd2184a0d4f1c15f11d63623e.
+- Source exposure count remains 66 and publication gate blocked; deployment not performed. PR #705 remains open/Draft/unmerged. No main/Pages/DB/student data/history rewrite changes.
+- Appendix §70 commit: 86411f5058a8ede0d00fe5e280357c0129c39db9.
