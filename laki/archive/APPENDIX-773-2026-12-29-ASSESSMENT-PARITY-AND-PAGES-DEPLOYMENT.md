@@ -595,3 +595,11 @@
 - لە headی `1b0c0a699ef814ed516a1586533991ffcc6b320f` هەموو ٤ workflow completed/success بوون: validate `52699724581`، Laki pathway `52699724524`، Stage `52699724503`، preview-adapter `52699724385`؛ Supabase Preview skipped بوو.
 - Stage artifact ID `18217999674` دروست کرا، ناوی `curated-pages-candidate-without-laki-assessments-52699724503` و قەبارەی 1,068,101 bytes ـە. ئەم runە بە سەرکەوتوویی candidateی no-deploy دروست کرد؛ ناوەڕۆکی artifact لەم بەشەدا دووبارە داگیران و پشکنین نەکرا، بۆ ناوەڕۆکی سەربەخۆ پشکنراو بگەڕێوە بۆ بەشی ٧٠ و artifactی `18220090617`.
 - PR #705 هێشتا open/Draft و merge نەکراوە. هیچ deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+## ٧٢. لادانی plain answer-heading و پشکنینی artifactی نوێ (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە GitHub code searchی `main`، ٢١ فایل لە `laki/learner-drafts/` بە `وەڵام:`ی ڕاستەوخۆ دەرکەوتن؛ نموونەکان پرسیار و وەڵامی فێرکاریی تەواویان لە هەمان source Markdownدا هەیە. ئەمە نیشان دەدات مەترسیی source تەنها ٤٩ JSONی assessment نییە.
+- بۆ ئەوەی headingی کلیلی وەڵام بەبێ `#` یان boldیش لەگەڵ هەموو بەشی دواتریدا لاببرێت، `PLAIN_KEY_HEADING` زیاد کرا و بەشەکە تا headingی داهاتووی Markdown لادەبات. تاقیکردنەوەی نوێ بۆ `کلیلی وەڵام:`ی سادە و پاراستنی بەشی سەرچاوە زیاد کرا.
+- لە headی `334e5a65a4cf13c5843b937879b652c521a01c97` هەموو ٤ workflow completed/success بوون: Stage `52700247551`، pathway `52700247579`، preview-adapter `52700247469`، validate/navigation `52700247515`؛ Supabase Preview skipped بوو.
+- Artifactی Stage ID `18219144716` سەربەخۆ داگیرا و پشکنرا: 296 entries، 1,068,101 bytes، SHA-256 `5960487f157862c46375b6c9ec221576f011e1b4be29ca95d12ac8e84a502167`؛ 66 learner Markdown، 0 assessment JSON، 0 configured answer-key marker، 0 match بۆ `وەڵام:`، `کلیلی وەڵام:`، `وەڵامی ڕاست` یان `نموونەی وەڵام` لە learner copies؛ Laki reader raw GitHub fetchی تێدا نییە.
+- Audit هێشتا `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked` نیشان دەدات. پاککردنەوەی candidate بە مانای پاککردنەوەی source یان Git history نییە؛ deployment `not_performed` و Pages settings `unchanged` ـە.
+- PR #705 هێشتا open/Draft و merge نەکراوە. هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
