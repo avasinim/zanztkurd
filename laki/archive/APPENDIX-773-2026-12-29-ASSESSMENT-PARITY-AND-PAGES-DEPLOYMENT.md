@@ -509,3 +509,14 @@
 - هەمان ZIPدا `kurmanji-dengnasi-reader.html`یش raw.githubusercontent.comی تێدایە؛ ئەم دۆزینەوەیە تەنها تۆمار کرا و لەم قۆناغەدا scopeی چاکسازییەکی جیاواز دیاری نەکرا.
 - بڕیار: PR #705 بەهۆی readerی raw-source و نەبوونی learner payload هێشتا deployment HOLD ـە. چوار CI success بە تەنها Pages Source، deployment یان live route پشتڕاست ناکاتەوە.
 - هیچ source assessment، branch/ref، PR، Git history، Pages setting، deployment، Supabase، production DB یان student data نەگۆڕدرا؛ هیچ merge، force-push یان history rewrite نەکرا.
+
+## ٦٠. دروستکردنی learner-copyی ناوخۆی artifact و گۆڕینی Laki reader بۆ same-origin (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە PR #705، scriptی نوێی scripts/sanitize_laki_learner_drafts.py زیاد کرا. ئەم script ـە ٦٦ دەقی سەرچاوە دەخوێنێتەوە، بە شێوەی fail-closed بەش/هێڵە دیاریکراوەکانی کلیلی وەڵام و grading explanation لادەبات، و ئەگەر نیشانەی دیاریکراو هێشتا بمێنێتەوە build دەشکێنێت.
+- laki/reader.html گۆڕدرا بۆ ئەوەی دەقی فێرخواز لە laki/learner-drafts/ی same-origin بخوێنێتەوە و لینکی دەقەکەش هەمان کۆپیی پاککراوە بکاتەوە؛ هیچ raw.githubusercontent.com یان لینکێکی ڕاستەوخۆ بۆ source Markdown لە readerدا نەما.
+- scripts/validate_laki_pathway.py نوێ کرایەوە تا بەکارهێنانی same-origin sanitized copies پشکنین بکات. یەکەم runی validator لە کۆمیتی پێشوو شکستی هێنا چونکە بە هەڵە raw GitHub URLی پێشوو داوا دەکرد؛ ئەو پشکنینە نوێ کرایەوە و لە headی 7096a8faa76a9c863102f6962a4842818c288aca سەرکەوت.
+- لە headی 7096a8faa76a9c863102f6962a4842818c288aca هەموو ٤ checkی سەرەکی completed/success بوون: validate run 52697308301، preview-adapter 52697308267، Laki pathway 52697308280، Stage 52697308292.
+- Artifactی Stage run 52697308292، ID 18218662356، داگیرا و سەربەخۆ پشکنرا: 296 entries، 1,060,747 bytes، SHA-256 9924a4a4ee73c5702870de63b7e5a719e1bce8e82173092d6d8624156749919b؛ 66 learner Markdown، 0 assessment JSON، 0 فایل بەتاڵ، 0 hit بۆ markerە دیاریکراوەکانی کلیلی وەڵام لە 66 کۆپیی پاککراوەدا. Reader raw GitHub URLی تێدا نییە و local fetch بەکاردێنێت.
+- Auditی artifact: source_assessment_json_count=49، candidate_assessment_json_count=0، source_answer_key_exposure_count=66، public_draft_answer_key_gate=blocked، sanitized_learner_markdown_count=66، kelhuri_lesson_count=20، deployment=not_performed، pages_settings=unchanged.
+- سنووری گرنگ: ئەم پاککردنەوەیە تەنها کۆپییەکانی learner لە candidate ـدا پاک دەکاتەوە؛ ٦٦ source Markdown و ٤٩ assessment JSON و مێژووی گشتیی Git هێشتا مەترسیی ئاشکراکردنی وەڵامەکانن. Marker audit بە تەنیا سەلمێنەری پاراستنی نهێنیی تەواو نییە. بۆیە deployment و چالاککردنی scored assessments هێشتا HOLD ـە.
+- هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
