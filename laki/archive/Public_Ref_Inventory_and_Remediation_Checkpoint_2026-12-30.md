@@ -1280,3 +1280,25 @@ Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching bran
 **Cumulative positions 121–510:** prior totals through position 500 were 93 neither, 188 full-both, 42 learner-only, and 57 learner-plus-partial-assessment. This batch adds 10 full-both trees. Corrected totals: **93 neither, 198 full-both, 42 learner-only, 57 learner-plus-partial-assessment** = 390 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 511–520 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching branch names; 565 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 511 | `fix/laki-lesson29-prohibitive-paradigm-2026-12-28` | 66 | 49 | both full target directories |
+| 512 | `fix/laki-lesson37-evidence-review-boundary-2026-12-28` | 66 | 49 | both full target directories |
+| 513 | `fix/laki-lesson37-example301-form-2026-12-28` | 66 | 49 | both full target directories |
+| 514 | `fix/laki-lesson37-example301-segmentation-2026-12-28` | 66 | 49 | both full target directories |
+| 515 | `fix/laki-lesson37-review-boundary-current-main-2026-12-28` | 66 | 49 | both full target directories |
+| 516 | `fix/laki-lesson37-review-boundary-v2-2026-12-28` | 66 | 49 | both full target directories |
+| 517 | `fix/laki-lesson37-source-form-or` | 66 | 49 | both full target directories |
+| 518 | `fix/laki-page-gate-recognition-2026-12-28` | 66 | 49 | both full target directories |
+| 519 | `fix/laki-preview-markdown-tables-tasklists-2026-12-28` | 66 | 49 | both full target directories |
+| 520 | `fix/laki-reader-smoke-pipefail-2026-12-27` | 66 | 0 | learner drafts only |
+
+**Cumulative positions 121–520:** prior totals through position 510 were 93 neither, 198 full-both, 42 learner-only, and 57 learner-plus-partial-assessment. This batch adds 9 full-both and 1 learner-only tree. Corrected totals: **93 neither, 207 full-both, 43 learner-only, 57 learner-plus-partial-assessment** = 400 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
