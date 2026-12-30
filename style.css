@@ -3601,3 +3601,37 @@ footer .v2-footer-social .v2-social-link-copy,footer .v2-footer-social .v2-socia
 .academic-source-list a{color:#315b43;text-decoration:underline;text-underline-offset:2px}
 .academic-source-list code{font-family:inherit;font-size:.95em}
 .academic-source-note{margin-top:1.2rem;padding-top:.8rem;border-top:1px solid #d5dbd5;font-size:.92rem;color:#4b594f}
+
+
+/* Academic comparison tables used inside Kurmanji lesson subsections. */
+.klesson-card table{
+  width:100%;
+  margin:16px 0 22px;
+  border:1px solid #e2ded4;
+  border-radius:12px;
+  border-spacing:0;
+  border-collapse:separate;
+  background:#fffefa;
+  color:#35443a;
+  box-shadow:0 6px 18px rgba(32,40,36,.035);
+}
+.klesson-card table th,
+.klesson-card table td{
+  padding:11px 14px;
+  border-bottom:1px solid #e8e7de;
+  text-align:right;
+  vertical-align:top;
+  line-height:1.9;
+}
+.klesson-card table th{
+  background:#edf0e8;
+  color:#29473d;
+  font-weight:800;
+  white-space:nowrap;
+}
+.klesson-card table tbody tr:nth-child(even) td{background:#f8f7f1}
+.klesson-card table tbody tr:last-child td{border-bottom:0}
+@media(max-width:700px){
+  .klesson-card table{display:block;max-width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .klesson-card table th,.klesson-card table td{min-width:112px}
+}
