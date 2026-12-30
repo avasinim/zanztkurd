@@ -795,3 +795,14 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - auditی دەقی PDF ئەنجام درا؛ وێنەی چاپ و WAV نەبینراون. تەنیا archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+## ٥٤. پشکنینی سەرچاوەیی وانەی ٢٦ — فۆرمە خۆگەڕ و یەکترییەکان — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- ڕەشنووسی main: `laki/learner-drafts/Course2_Lesson26_Harsini_Reflexive_and_Reciprocal_Forms_Learner_Draft_2026-12-21.md`؛ SHA: `4210b805baef89bc91b5df166c27cf6b49d8d951`.
+- پاشکۆی بەراوردی سەرچاوە: `laki/archive/Course2_Lesson26_Reflexive_Reciprocal_Source_Crosscheck_2026-12-30.md`؛ کۆمیت: `72fd770b966d7aaf2636bb91efc8ab0e3b85996a`.
+- Belelli (2021), §3.3.3، pp.100–103، Table 9 و نموونەکانی (121)–(129): `wiž` و کۆتاییە پەیوەستەکانی؛ ئەرکەکانی direct object/adpositional complement/possessor؛ coreference و topic؛ جیاوازیی `yak` لە `yaktir(ik)ī`.
+- `yaktir(ik)ī` لە Fattah (2000:292) ڕاپۆرت کراوە، بەڵام لە کۆرپەسی Harsin نەدۆزراوەتەوە؛ `yak` بە واتای یەکتری بەڵگەی کۆرپەسی هەیە؛ `yaktirī`ی [7:54] بە واتای ‘another one’ ـە.
+- چاکسازیی دەقی پێویست: `yaktirī` لە [7:54] بە `yak-tir-ī` دابەش بکرێت؛ گڵۆسی `=e=a` لە (129) ڕوونتر بکرێتەوە؛ بەشی ١٢ لە ژمارەداندا دیار نییە و پێش گۆڕین مێژووی Git بپشکنرێت.
+- نموونەی (128) locatorی `laki_conv_1, 14:57–15:01` پێویستی بە گوێگرتن لە WAV هەیە؛ ئەمە سنووری پشکنینی دەنگە، نە ڕێگر بۆ دەقی سۆرانی.
+- تەنیا archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
