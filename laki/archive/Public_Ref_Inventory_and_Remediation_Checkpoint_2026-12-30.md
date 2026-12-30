@@ -1016,3 +1016,25 @@ Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching bran
 **Cumulative positions 121–390:** prior totals through position 380 were 63 neither, 110 full-both, 31 learner-only, and 56 learner-plus-partial-assessment. This batch adds 2 neither, 5 full-both, and 3 learner-only trees. Corrected totals: **65 neither, 115 full-both, 34 learner-only, 56 learner-plus-partial-assessment** = 270 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 391–400 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,529 public branch refs; 647 matching branch names; 564 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 391 | `fix/course1-lesson05-quiz-inline-code-2026-12-27` | 66 | 0 | learner drafts only |
+| 392 | `fix/course1-lesson06-heading-sequence-2026-12-27` | 66 | 0 | learner drafts only |
+| 393 | `fix/course1-lesson08-heading-sequence-2026-12-27` | 66 | 0 | learner drafts only |
+| 394 | `fix/course1-lesson08-sorani-editorial-typo-2026-12-28` | 66 | 49 | both full target directories |
+| 395 | `fix/course1-lesson09-kwiš-source-vowel-2026-12-28` | 66 | 49 | both full target directories |
+| 396 | `fix/course1-lesson14-spi-gloss-2026-11-24` | 0 | 0 | neither target directory |
+| 397 | `fix/course1-lesson19-question-gloss-2026-11-23` | 0 | 0 | neither target directory |
+| 398 | `fix/course1-lessons12-26-sorani-spelling-2026-11-23` | 0 | 0 | neither target directory |
+| 399 | `fix/course1-sorani-spelling-2026-11-23` | 0 | 0 | neither target directory |
+| 400 | `fix/course1-spi-color-gloss-2026-11-23` | 0 | 0 | neither target directory |
+
+**Cumulative positions 121–400:** prior totals through position 390 were 65 neither, 115 full-both, 34 learner-only, and 56 learner-plus-partial-assessment. This batch adds 5 neither, 2 full-both, and 3 learner-only trees. Corrected totals: **70 neither, 117 full-both, 37 learner-only, 56 learner-plus-partial-assessment** = 280 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
