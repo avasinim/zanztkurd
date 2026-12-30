@@ -1446,3 +1446,22 @@ A prior independent inspection found an inline answer-option disclosure (`وەڵ
 This is a finite marker-based artifact audit, not a proof against every possible semantic disclosure. The source audit still reports 66 answer-bearing originals in public repository/history and 49 assessment JSON files in public source. The artifact is `deployment=not_performed`; `pages_settings=unchanged`. No PR merge, Pages deployment/settings change, repository visibility change, Git history rewrite, Supabase write, or learner-record change was performed.
 
 The expanded audit finding and artifact hash were logged in PR #710 comment 8215111568. This checkpoint is archival evidence only and does not change the remaining source/history exposure or production course activation blockers.
+
+
+## Course-page to sanitized-reader route reconciliation — PR #710 (2026-12-30)
+
+Read-only route audit at PR #710 head `990ba70614cd5d53ce9b54f7b1f6a3bd8a3861a7` compared both course landing pages, the 66-file learner-draft directory, and the reader's filename allowlist.
+
+- Course 1 page: 20 reader links.
+- Course 2 page: 45 reader links.
+- Total: 65 unique learner-facing routes; every linked filename exists in the source draft directory, with no missing or duplicate links.
+- All 65 linked filenames pass the reader's course-specific allowlist.
+- The 66th Markdown file is `Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md`. It is explicitly marked `[ئەرشیڤ]` and says its shared content was merged into Course 1 Lesson 01; the reader allowlist intentionally excludes this archived duplicate. Therefore the 65-route/66-file difference is explained, not a missing learner lesson.
+- Reader fetches only same-origin `learner-drafts/` copies and contains no `raw.githubusercontent.com` fetch.
+
+File blob SHAs at the audited head:
+- `laki-course-1.html`: `791eb4ed222c0168e1237660fb36f83796a9b24b`
+- `laki-course-2.html`: `ade3f4a88bfd52d1ff417f9a4670d0cafcb61ccf`
+- `laki/reader.html`: `833ca381da427cbdf699f02ce475784945e34db4`
+
+This resolves the reader-route count discrepancy only. It does not establish linguistic approval, public-source/history remediation, Pages deployment, database registration, enrollment/progression activation, or scored-assessment safety. PR #710 remains Draft/unmerged; no deployment or database write was performed.
