@@ -103,8 +103,8 @@ def main() -> int:
     args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(json.dumps({key: report[key] for key in (
         "status", "publicRepositoryAssessmentFiles", "learnerPreviewCount",
-        "learnerHtmlAnswerKeyStructureLeakCount", "historicalGitExposure",
-        "scoredQuizSafeToDeploy"
+        "learnerHtmlAnswerKeyStructureLeakCount", "learnerHtmlAnswerKeyTextLeakCount",
+        "historicalGitExposure", "scoredQuizSafeToDeploy"
     )}, ensure_ascii=False, indent=2))
     return 0
 
