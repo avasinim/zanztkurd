@@ -657,3 +657,14 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - ئەم audit ـە پەسەندی ئەکادیمی یان گوێگرتنی دەنگ نییە؛ هیچ learner draftی main، Pages، Supabase، runtime یان داتای فێرخوازان نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٤٢. پشکنینی ناوخۆیی وانەی ٠٦ — گۆڕانەکانی بزوێن — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- فایل لە main خوێندرایەوە: `laki/learner-drafts/Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md`; SHA: `8de80337754492c07c41febbac546ac85c803bec`.
+- پاشکۆی audit: `laki/archive/Course1_Lesson06_Vowel_Alternations_and_Coalescence_Internal_Audit_2026-12-30.md`; کۆمیت: `dd9d0992caaf8b44255f0dd1976ac319f4636f7b`; SHAی دووبارەخوێندراوە: `47f434c0431f9595690cc5f05cbf455b2aa784e5`.
+- پشکنین جیاوازیی پرۆسەکان، فۆرمی چاپکراو لە فۆرمی ئەستێرەدار/بازسازی‌کراو، و ناکۆکیی گڵۆس و وەرگێڕانی نموونەی (12)ی تۆمار کرد.
+- خاڵە ماوەکان: بەراوردی چاپی pp.63–66 و گڵۆسەکان؛ وردکردنەوەی یاسای /a/ + /y/؛ پاراستنی ئەستێرە لە نموونەکانی (8)–(13). WAV گوێی لێ نەگیراوە و alignment پشتڕاست نەکراوەتەوە.
+- هیچ learner draftی main، Pages، Supabase، runtime یان داتای فێرخوازان نەگۆڕدرا؛ ئەم audit ـە پەسەندی ئەکادیمی یان چالاکسازی نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
