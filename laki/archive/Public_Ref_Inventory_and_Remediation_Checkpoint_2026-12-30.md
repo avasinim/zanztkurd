@@ -538,3 +538,25 @@ This was read-only status verification and archive documentation only. No PR mer
 - PR #704 and #707 remain open/Draft/unmerged at their latest checked heads.
 
 No merge, deployment, Pages setting change, source/history rewrite, ref deletion, Supabase write, migration, or learner-data change was performed.
+
+
+## Corrective audit: sanitizer leaked explicit answer labels; fixed and reverified (2026-12-30)
+
+### Finding
+- A manual scan of the earlier staged artifact `18217868491` found 56 residual answer-labelled lines across learner Markdown copies. The sanitizer's configured patterns recognized headings such as `کلیلی وەڵام` but missed ordinary/bold labels `وەڵام:` and `**وەڵام:**`.
+- This invalidated the earlier broad conclusion that zero answer material remained in learner copies. The old artifact must not be used for publication.
+
+### Remediation on PR #705 branch
+- Updated `scripts/sanitize_laki_learner_drafts.py` to remove plain and Markdown-bold answer labels, recognize standalone answer headings, and include those labels in the fail-closed residual scan.
+- Added regression tests in `tests/test_laki_learner_draft_sanitizer.py` for plain labels, bold labels, standalone answer sections, and ordinary prose mentioning the word “answer”.
+- Retained and ran the existing five sanitizer regression tests in `scripts/test_sanitize_laki_learner_drafts.py`.
+- Updated the curated Pages staging workflow to run both test suites before building the candidate.
+- A first intermediate CI attempt failed because the initial pattern was too broad and removed ordinary prose; the sanitizer was refined so the ordinary-prose regression passes without dropping general discussion of the word “وەڵام”.
+
+### Latest exact-head verification
+- PR #705 current recorded head at this check: `2a6dff81b69db3670bbe763f9f5f07e18f933139`; state: open; draft: true; merged: false.
+- Four workflows for head `2a6dff81b69db3670bbe763f9f5f07e18f933139` all completed successfully: pathway integration `52698525248`, lesson navigation `52698525367`, test-only runtime preview `52698525247`, curated Pages staging `52698525267`.
+- Latest staged artifact `18219242361`, size 1,068,218 bytes. Independent ZIP inspection found 66 learner Markdown copies, 0 Laki assessment JSON files, 0 residual answer-label matches, 0 answer-key heading matches, and 0 `correctOption` / grading-explanation markers in the learner copies.
+- Staging report still records 49 assessment JSON files in source, 66 source learner drafts with answer-key markers, `public_draft_answer_key_gate=blocked`, and `deployment=not_performed`. This is a safe staging artifact check, not source/history remediation, not a live deployment, and not course activation.
+
+No merge, deployment, Pages setting change, public Git history rewrite, ref deletion, Supabase write, migration, or learner-data change was performed. The source/history exposure gate remains blocked; scored quizzes remain disabled.
