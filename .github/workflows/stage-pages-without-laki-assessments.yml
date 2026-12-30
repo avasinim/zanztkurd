@@ -72,13 +72,22 @@ jobs:
           test "$(find "$out" -type f -path '*/laki/assessments/*.json' | wc -l | tr -d ' ')" -eq 0
           test "$(find "$out" -type f \( -name '*.zip' -o -name '*.pdf' \) | wc -l | tr -d ' ')" -eq 0
 
-          # Confirm the reader still points to the learner-draft source and sanitizes rendered HTML.
-          grep -Fq 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$out/laki/reader.html"
+          # Generate local learner-only copies; source Git history remains exposed.
+          python scripts/sanitize_laki_learner_drafts.py \
+            --source laki/learner-drafts \
+            --output "$out/laki/learner-drafts" \
+            --expected-count 66 | tee "${RUNNER_TEMP}/laki-sanitizer-report.json"
+
+          source_exposed="$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["sourceFilesWithKeyMarkers"])' "${RUNNER_TEMP}/laki-sanitizer-report.json")"
+          [[ "$source_exposed" =~ ^[0-9]+$ ]]
+          test "$(find "$out/laki/learner-drafts" -maxdepth 1 -type f -name '*.md' | wc -l | tr -d ' ')" -eq 66
           grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
-          curl --fail --silent --show-error \
-            "https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" \
-            -o "${RUNNER_TEMP}/laki-reader-smoke.md"
-          grep -Fq '## وانەی ٠١:' "${RUNNER_TEMP}/laki-reader-smoke.md"
+          grep -Fq 'fetch("learner-drafts/"+encodeURIComponent(file)' "$out/laki/reader.html"
+          grep -Fq 'sourceLink").href="learner-drafts/"' "$out/laki/reader.html"
+          if grep -Fq 'raw.githubusercontent.com' "$out/laki/reader.html"; then
+            echo "FAIL: reader must not fetch raw GitHub learner drafts." >&2
+            exit 1
+          fi
 
           python - <<'PY'
           import os
