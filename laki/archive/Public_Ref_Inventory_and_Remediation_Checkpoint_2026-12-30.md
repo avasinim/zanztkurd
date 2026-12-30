@@ -222,3 +222,16 @@ Using the same fresh branch-ref response recorded above (647 matching refs; 564 
 Cumulative observations for this fresh snapshot: positions 121–135 checked (15 trees total); all 15 contain neither exact target directory. This is still a small bounded sample, not a scan of all 564 tips, ancestor commits, tags, forks, or alternate paths. No blob contents were compared in this batch.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Continued fresh-snapshot tree scan: positions 136–140 (2026-12-30)
+
+Using the same fresh branch-ref response recorded above (647 matching refs; 564 distinct matching tip SHAs), five additional distinct tip commits were resolved and their recursive Git trees inspected:
+
+- Positions 136–140: all five commit/tree lookups succeeded.
+- 0/5 recursive trees were truncated.
+- 0/5 contained files under the exact `laki/learner-drafts/` or `laki/assessments/` directories.
+
+Cumulative observations for this fresh snapshot: positions 121–140 checked (20 trees total); all 20 contain neither exact target directory. This is a bounded sample only; it does not establish that the remaining tips, ancestor commits, tags, forks, or alternate paths are clean. No blob contents were compared in this batch.
+
+No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
