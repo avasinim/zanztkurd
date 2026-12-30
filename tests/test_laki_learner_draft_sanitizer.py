@@ -191,6 +191,33 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("- ب) بە توانای جیاکردنەوەی واتا", cleaned)
         self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
+    def test_preserves_task_rubric_and_teacher_note_after_answer_block(self):
+        source = (
+            "**کلیلی وەڵام**\n"
+            "- ١. وەڵامی یەکەم.\n"
+            "- ٢. وەڵامی دووەم.\n"
+            "**ئەرکی C — سنووری بەڵگە**\n"
+            "بۆچی locator بەڵگەی گوێگرتن نییە؟\n"
+            "**Rubric ـی ١٠ خاڵی**\n"
+            "| پێوەر | خاڵ |\n"
+            "|---|---:|\n"
+            "| پاراستنی بەڵگە | ٥ |\n"
+            "**تێبینیی مامۆستا**\n"
+            "ئەم ئەرکە فێرکارییە.\n"
+            "## سەرچاوەکان\n"
+            "کتێب.\n"
+        )
+        cleaned = sanitize(source)
+        self.assertNotIn("وەڵامی یەکەم", cleaned)
+        self.assertNotIn("وەڵامی دووەم", cleaned)
+        self.assertIn("**ئەرکی C — سنووری بەڵگە**", cleaned)
+        self.assertIn("بۆچی locator بەڵگەی گوێگرتن نییە؟", cleaned)
+        self.assertIn("**Rubric ـی ١٠ خاڵی**", cleaned)
+        self.assertIn("| پاراستنی بەڵگە | ٥ |", cleaned)
+        self.assertIn("**تێبینیی مامۆستا**", cleaned)
+        self.assertIn("ئەم ئەرکە فێرکارییە.", cleaned)
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
+
     def test_keeps_ordinary_discussion_of_the_word_answer(self):
         source = "## وانە\nوشەی وەڵام لە گفتوگۆدا بەکاردێت.\n"
         cleaned = sanitize(source)
