@@ -113,7 +113,7 @@ jobs:
               raise SystemExit(f"FAIL: expected 66 source drafts, found {len(files)}")
 
           answer_heading = re.compile(
-              r"(?:وەڵامەکان|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*key|answer\s*section)", re.I
+              r"(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*(?:key|section))", re.I
           )
           bold_key_heading = re.compile(
               r"^\s*\*\*(?:کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*\s*$", re.I
@@ -129,7 +129,7 @@ jobs:
           ]
           output_markers = [
               re.compile(r"وەڵامی\s*ڕاست\s*[:：]", re.I),
-              re.compile(r"^\s*#{1,6}\s.*(?:وەڵامەکان|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*key)", re.I | re.M),
+              re.compile(r"^\s*#{1,6}\s.*(?:وەڵام|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*(?:key|section))", re.I | re.M),
               re.compile(r"^\s*\*\*(?:کلیلەوەڵام|کلیلی\s*وەڵام)[^*]*\*\*", re.I | re.M),
               re.compile(r"correctOption|answer\s*key|correct\s*answer", re.I),
           ]
