@@ -65,3 +65,22 @@
 **کاریگەری:** remediationی sanitizerی PR #713 ئێستا لە main ـە و CIی پەیوەندیدار سەرکەوتووە. بەڵام ئەمە مێژووی Gitی کۆن پاک ناکاتەوە، assessment runtimeی نمرەدار چالاک ناکات، Laki course/lesson rows لە Supabase دروست ناکات و بە مانای deploymentی Pages یان چالاکبوونی learner platform نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ٧. پشکنینی سەربەخۆی artifactی نوێی main — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `main` (`6c27fcc4f1d34f60f04ce121df67121174b9ceb9`) داگیرا و ZIPەکە بە سەربەخۆیی پشکنرا:
+- ناو: `laki-test-only-preview-52721150349`
+- Artifact ID: `18228626005`
+- Run ID: `52721150349`
+- قەبارەی ZIP: 307,135 bytes
+- SHA-256ی ZIP: `5d6df02c975bca82d05d0c2f51b0f198ca07293a0852b16e3e9d17914ca659a4`
+- ٥٦ فایل لە ZIPدا؛ ٤٩ فایل HTMLی وانە.
+- `preview-summary.json`: ٩ وانەی کۆرسی یەکەم + ٤٠ وانەی کۆرسی دووەم = ٤٩؛ `publicAssessmentSourceCount=0`.
+- `preview-fidelity-audit.json`: `pass`، ٤٩/٤٩ وانە، ٠ شکست؛ تەنیا پێوانەی پێکهاتەی دەق بۆ HTML ـە، نە پشکنینی زمانەوانی.
+- `learner-draft-readiness.json`: `pass`، ٤٩/٤٩؛ پێوانەی پێکهاتەی بەڵگەنامەیە، نە ئامادەیی زمانەوانی/ئەکادیمی.
+- `assessment-security-audit.json`: ٠ public assessment source، ٠ ساختاری دزەکردنی کلیل لە HTML، ٠ دزەکردنی دەقی کلیل لە HTML، ٠ نیشانەی کلیل لە سەرچاوەی ئێستا.
+- پشکنینی زیادەی HTMLی ٤٩ وانەش هیچ لە نیشانەکانی `ANSWER_KEY`، `correct_answer`، `answerKey`، `وەڵامی دروست`، `پاسخی ڕاست` یان `کلیل` نەدۆزییەوە.
+
+**هۆشیاریی پابەند:** `historicalGitExposure=not_purged_or_verified` و `scoredQuizSafeToDeploy=false`؛ assessment runtime هێشتا `disabled_public_keys_retired_server_scoring_not_implemented` ـە. ئەم artifactە تەنیا previewی تاقیکردنەوەیە، نە importی داتابەیس، نە بڵاوکردنەوەی Pages، نە چالاککردنی learner platform. پشکنینی ٤٩/٤٩ی structure هیچ پەسەندی زمانەوانی یان ئەکادیمی بۆ وانەکان نادات.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
