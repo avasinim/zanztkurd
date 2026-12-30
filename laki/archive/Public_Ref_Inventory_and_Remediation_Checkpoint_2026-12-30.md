@@ -1677,3 +1677,15 @@ The Supabase Preview check is `skipped`; no Supabase deployment or migration was
 - Protected shell preview: 49 files, `runtimeRegistration=false`, `databaseWrites=false`, `test_only_protected_shell_preview_not_deployed`.
 
 This independently confirms the preview sanitation fix remains effective after rebasing onto latest main. It does NOT mean production course registration, learner enrollment/progression, or scored assessment runtime is active. No database write, Pages deployment, PR merge, repository visibility change, or history rewrite was performed.
+
+
+## PR #713 moved from Draft to Ready for Review — 2026-12-30
+
+After the latest-main rebase, all three required CI workflows passed and the fresh preview artifact was independently inspected. PR #713 was then marked Ready for Review (not merged).
+
+- PR: https://github.com/avasinim/zanztkurd/pull/713
+- Head remains `8b0d9f5fc3e0a7323a68de8ed0afc91e905ee573`
+- Base remains `main` at `bac0b9414d39dc01b134bf3c468a10b05279b879`
+- State: open; Draft: false; merged: false; mergeable: true.
+
+This transition requests review only. It does not merge code, deploy Pages, import course content, or change Supabase.
