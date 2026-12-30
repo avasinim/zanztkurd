@@ -731,3 +731,13 @@
 - ئەم artifact ـە staging ـە، deployment نییە: `deployment=not_performed` و `pages_settings=unchanged`. Live smoke workflow لەسەر push بۆ main کار دەکات؛ لەم PR ـەدا نەچالاک کراوە، بۆیە HTTP 404ی URLە کۆنەکان هێشتا بە live پشتڕاست نەکراوەتەوە.
 - گرنگ: ئەم سڕینەوەیە تەنها treeی ئێستای branch/PR دەگرێتەوە. Git historyی پێشوو، forks، caches و clones پاک نەکراونەتەوە و پاکبوونیان پشتڕاست نەکراوە؛ کلیلی کۆنەکان بە compromised دەمێننەوە و نابێت بۆ scored quiz دووبارە بەکاربهێنرێن.
 - هیچ Supabase، production database، student data، Pages setting، deployment، history rewrite یان force-push نەگۆڕدرا.
+
+
+## ٨٨. پشکنینی گشتیی دەقی فێرخواز و گەیتەکانی کلیلی وەڵام (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە PR #711، هەموو ٦٦ فایلە Markdown ـی `laki/learner-drafts/` بە پشکنینی وشە و نیشانە گشتییەکانی answer key پشکنران؛ هیچ دۆزینەوەیەک لەو پشکنینەدا نەبوو.
+- گەیتی security audit فراوان کرایەوە: ئێستا نەک تەنها ٤٩ سەرچاوەی manifest، بەڵکو هەموو فایلە Markdown ـەکانی دایرێکتۆری گشتیی `laki/learner-drafts/` پشکنین دەکات. دوو تاقیکردنەوەی regression زیاد کرا: marker لە دەقی وانەی manifest و marker لە دەقی زیادەی public کە لە manifest نییە، هەردووکیان دەبێت audit بشکێنن.
+- یەکەم جێبەجێکردنی تاقیکردنەوە هەڵەی escape لە regex ـەکەی دۆزییەوە؛ چاک کرا. لە headی `5c85296bd4eee7a52061be5e88fa785375d5ac79`، پێنج workflow سەرکەوتوون: pathway #4766، stage #302، navigation #9272، runtime preview #734، manifest #180.
+- Stage #302 artifact ID `18225873421`، قەبارە 706,511 bytes؛ ٠ assessment JSON لە source و candidate، ٠ marker لە ٦٦ کۆپیی پاککراو، deployment نەکرا و Pages settings نەگۆڕدرا.
+- تێبینیی گرنگ: `main` لە کاتی ئەم پشکنینەدا هێشتا ٤٩ assessment JSONی هەیە، چونکە PR #711 هێشتا Draft و unmerged ـە. ئەم ئەنجامانە تەنها branch/PR ـەکە دەگرنەوە، نەک main یان live site.
+- پشکنینی repository API پشتڕاستی کردەوە کە repository گشتییە. لە `main`، دایرێکتۆری `laki/research-drafts/` تەنها یەک فایل هەبوو؛ پشکنینی ئەو فایلە هیچ markerی answer-keyی تێدا نەدۆزییەوە. ئەمە هیچ شتێک لەسەر فایلە کۆنەکانی PR/branch ـەکان یان Git history پاک ناکاتەوە.
