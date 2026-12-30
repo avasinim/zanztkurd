@@ -433,3 +433,14 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ٢٤. چاککردنی زانیاریی کتێبناسی و locatorی سەرچاوە لە مۆدیولی بەراوردی شێوەزار — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+فایل: `Course2_Proposed_Dialect_Comparison_and_Variation_Method_Learner_Draft_2026-12-23.md`
+- کتێبناسیی Rasekh-Mahand (2024) لە pp. 235–247 بۆ pp. 231–248 ڕاستکرایەوە؛ ناوی دەستکاران Shuan Osman Karim و Saloumeh Gholami و DOIی `10.1515/9783111168852-007` زیاد کرا. پەڕەی فەرمیی De Gruyter ژمارەی پەڕەکان 231–248 پشتڕاست دەکاتەوە.
+- بانگەشەی Ahmadi et al. (2023) بۆ corpusی Harsini بە locatorی لاپەڕەی 56 وردتر کرا: حەوت چیرۆکی نەریتی، چوار قسەکەر (سێ ژن و یەک پیاو)، خەڵکی Harsin یان گوندی نزیکەی Parive. جیاوازیی شوێنی تۆمار و ڕەسەنی قسەکەر لە دەقەکەدا پارێزراوە.
+- DOI، ناونیشان، نووسەران و پەڕەکانی توێژینەوەی Ahmadi et al. لە ACL Anthology پشتڕاست کران؛ وردەکاریی چوار قسەکەر لە PDFی توێژینەوە، لاپەڕەی 56، پشتڕاست کرا.
+- هیچ فۆرم یان شیکردنەوەی لەکی نەگۆڕدرا؛ چاکسازییەکان کتێبناسی و وردکردنەوەی بەڵگە بوون.
+- هیچ دەستکارییەک لە `main`، Supabase، migration، enrollment، learner progress، Pages یان deployment نەکرا.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
