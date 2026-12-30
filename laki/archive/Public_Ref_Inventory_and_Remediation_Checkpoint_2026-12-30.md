@@ -642,3 +642,25 @@ The existing 24-theme/40-draft crosswalk identifies word order (theme 14 in the 
 - No formal approval of the 24-theme sequence or mapping of the historical 35–77 list is established by these files.
 
 No lesson text, syllabus numbering, source form, course manifest, runtime registry, database, assessment key, deployment, or learner record was changed in this review.
+
+
+## Incremental public-ref tree scan — positions 221–230 (2026-12-30)
+
+Fresh read-only snapshot of public branch refs returned 2,529 refs; 647 branch names matched the Laki/course/assessment/answer triage expression; deduplication by tip SHA yielded 564 distinct matching tip trees. Positions below continue the same deduplicated ordered tip list used in the preceding 121–220 scan. All 10 recursive Git tree requests succeeded and none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 221 | `docs/laki-consolidated-archive-dec28-course1-closeout` | 66 | 49 | both full target directories |
+| 222 | `docs/laki-consolidated-progress-archive-2026-12-28` | 66 | 49 | both full target directories |
+| 223 | `docs/laki-corpus-access-audit-2026-12-19` | 0 | 0 | neither target directory |
+| 224 | `docs/laki-course1-21-file-inventory-closeout-2026-12-27` | 66 | 0 | learner drafts only |
+| 225 | `docs/laki-course1-assessment-pilot-closeout-2026-12-27` | 66 | 2 | learner drafts + partial assessment directory (not the 49-file current inventory) |
+| 226 | `docs/laki-course1-closeout-lessons07-09-and-pr621-2026-12-28` | 66 | 49 | both full target directories |
+| 227 | `docs/laki-course1-diphthong-coverage-clarification-2026-12-29` | 66 | 49 | both full target directories |
+| 228 | `docs/laki-course1-direct-source-evidence-addendum-2026-12-28` | 66 | 49 | both full target directories |
+| 229 | `docs/laki-course1-lessons01-03-audit-backup-2026-12-28` | 66 | 49 | both full target directories |
+| 230 | `docs/laki-course1-lessons04-07-audit-backup-2026-12-28` | 66 | 49 | both full target directories |
+
+**Cumulative positions 121–230:** 48 trees contain neither target directory; 40 contain the full 66 learner-draft + 49 assessment inventory; 21 contain learner drafts only; and 1 contains learner drafts plus only 2 assessment JSON files. These categories total 110 inspected distinct tip trees. This remains a branch-tip tree scan, not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors. It does not prove erasure or exhaustively locate every historical copy.
+
+No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
