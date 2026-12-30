@@ -236,10 +236,10 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
 
     def test_removes_mixed_trailing_key_heading_and_redacts_status_reference(self):
         mixed = (
-            "## ١٢. ڕاهێنانی شیکاری و کلیلەوەڵام\\n"
-            "**کلیلی وەڵام:** وەڵامی نهێنی.\\n"
-            "## سەرچاوەکان\\n"
-            "کتێب.\\n"
+            "## ١٢. ڕاهێنانی شیکاری و کلیلەوەڵام\n"
+            "**کلیلی وەڵام:** وەڵامی نهێنی.\n"
+            "## سەرچاوەکان\n"
+            "کتێب.\n"
         )
         cleaned = sanitize(mixed)
         self.assertNotIn("١٢. ڕاهێنانی شیکاری و کلیلەوەڵام", cleaned)
@@ -247,8 +247,8 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("## سەرچاوەکان", cleaned)
 
         status = (
-            "**دۆخی دەقی فێرخواز:** دەقی سۆرانی، ئامانجەکان و کلیلەوەڵام ئامادەن.\\n"
-            "**سنووری شێوەزار:** تەنیا بەڵگەی هارسین.\\n"
+            "**دۆخی دەقی فێرخواز:** دەقی سۆرانی، ئامانجەکان و کلیلەوەڵام ئامادەن.\n"
+            "**سنووری شێوەزار:** تەنیا بەڵگەی هارسین.\n"
         )
         cleaned_status = sanitize(status)
         self.assertIn("**دۆخی دەقی فێرخواز:** دەقی سۆرانی، ئامانجەکان ئامادەن.", cleaned_status)
