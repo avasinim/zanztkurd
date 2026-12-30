@@ -64,7 +64,7 @@ def inspect_lesson(course_key: str, lesson: dict) -> dict:
         "source": lesson["sourceFile"],
         "characters": len(source),
         "closingLine": ending,
-        "assessmentQuestionCount": question_count,
+        "practiceQuestionCount": question_count,
         "status": "pass" if not errors else "fail",
         "errors": errors,
     }
