@@ -113,10 +113,13 @@ jobs:
               raise SystemExit(f"FAIL: expected 66 source drafts, found {len(files)}")
 
           answer_heading = re.compile(
-              r"(?:وەڵامەکان|کلیلەوەڵام|کلیلی\s*وەڵام|answer\s*key|answer\s*section)", re.I
+              r"(?:وەڵامەکان|کلیلەوەڵام|کلیلی\\s*وەڵام|answer\\s*key|answer\\s*section)", re.I
+          )
+          bold_key_heading = re.compile(
+              r"^\\s*\\*\\*(?:کلیلەوەڵام|کلیلی\\s*وەڵام)[^*]*\\*\\*\\s*$", re.I
           )
           inline_answer = re.compile(
-              r"(?:وەڵامی\s*ڕاست|کلیلی\s*وەڵام|کلیلەوەڵام|correct\s*answer)\s*[:：]", re.I
+              r"(?:وەڵامی\\s*ڕاست|کلیلی\\s*وەڵام|کلیلەوەڵام|correct\\s*answer)\\s*[:：]", re.I
           )
           source_markers = [
               re.compile(r"وەڵامی\s*ڕاست\s*[:：]", re.I),
@@ -139,6 +142,7 @@ jobs:
                   source_exposed += 1
               result = []
               dropping_level = None
+              current_heading_level = 0
               for line in original.splitlines():
                   heading = re.match(r"^(#{1,6})\s+(.+)$", line)
                   if dropping_level is not None:
@@ -146,12 +150,17 @@ jobs:
                           dropping_level = None
                       else:
                           continue
-                  if heading and answer_heading.search(heading.group(2)):
-                      dropping_level = len(heading.group(1))
+                  if heading:
+                      current_heading_level = len(heading.group(1))
+                      if answer_heading.search(heading.group(2)):
+                          dropping_level = current_heading_level
+                          continue
+                  if bold_key_heading.match(line):
+                      dropping_level = current_heading_level or 6
                       continue
                   match = inline_answer.search(line)
                   if match:
-                      prefix = line[:match.start()].rstrip()
+                      prefix = re.sub(r"[-*_\s]+$", "", line[:match.start()]).rstrip()
                       if prefix:
                           result.append(prefix)
                       continue
