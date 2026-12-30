@@ -26,6 +26,7 @@ LINE_KEY = re.compile(
 BOLD_KEY_HEADING = re.compile(
     r"^\s*\*\*(?:" + KEY_TERMS + r"|وەڵام)\s*[:：]?\*\*\s*$", re.I
 )
+ANSWER_TABLE_HEADER = re.compile(r"^\s*\|.*(?:وەڵام|answer).*\|\s*$", re.I)
 SOURCE_KEY_MARKERS = re.compile(
     r"(?:" + KEY_TERMS + r")|(?:\*{1,3}|_{1,3})?\s*(?:وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：](?:\*{1,3}|_{1,3})?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|"
     r"grading[\s_-]*explanation",
@@ -38,9 +39,17 @@ def sanitize(text: str) -> str:
     output: list[str] = []
     dropping_level: int | None = None
     bold_drop = False
+    dropping_answer_table = False
     current_heading_level = 0
 
     for line in lines:
+        if dropping_answer_table:
+            if line.strip().startswith('|'):
+                continue
+            dropping_answer_table = False
+        if ANSWER_TABLE_HEADER.match(line):
+            dropping_answer_table = True
+            continue
         heading = re.match(r"^(#{1,6})\s+(.+?)\s*#*\s*$", line)
         if dropping_level is not None:
             if heading and len(heading.group(1)) <= dropping_level:
