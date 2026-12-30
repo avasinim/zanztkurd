@@ -1534,3 +1534,29 @@ Assessment security audit in the same artifact:
 - Required before scored quizzes: remove answer keys from public source and reachable history, store them in a server-only service/schema, implement server-side scoring with authenticated enrollment checks, and test authorization/RLS/abuse limits and synthetic end-to-end flows.
 
 This confirms successful test-only rendering and structural preservation, not correctness of Laki linguistic analysis, human academic approval, production registration, enrollment/progression activation, or safe scored assessment release. No database import/write or production deployment occurred.
+
+
+## Critical correction: inline answer keys in test-only runtime preview — PR #710 (2026-12-30)
+
+A deeper inspection of the downloaded test-only preview artifact `laki-test-only-preview-52714885317` (artifact ID `18226525058`, SHA-256 `492875e0d81da0041cb67524f14407afa9b7b72346ca91ecc4a702e0564179d7`) found that the previous security audit was incomplete.
+
+- The preview contains 49 `content_html` records.
+- 39/49 records contain learner-visible answer-key text or answer explanations in the rendered HTML.
+- Breakdown: all 9 Course 1 lessons and 30 of 40 Course 2 lessons.
+- Marker scan found 71 answer-key heading markers, 43 explicit “correct answer” markers, and 56 inline answer-label markers across the generated HTML.
+- The previous audit only searched for JSON-like structure tokens (`correctOption`, `"questions"`, `"explanation"`) and therefore reported zero despite the visible text. That zero finding is withdrawn and superseded by this correction.
+
+This artifact is test-only, carries `test_only_preview_not_database_import`, and was not deployed or imported. Nevertheless, its `content_html` is not safe for learner delivery or database import.
+
+### Remediation pushed, validation pending
+
+A fail-closed fix was pushed to the existing draft PR #710 branch:
+- Head: `18d4ed59ecd4d23787e34958836b8d2c26aac58a`
+- Runtime preview builder now applies the shared learner-draft sanitizer before Markdown-to-HTML rendering and records the sanitized-source hash.
+- Structural fidelity audit now compares the sanitized learner source with rendered HTML.
+- Assessment security audit now checks rendered learner-visible text markers as well as JSON-like structure markers.
+- Regression tests now reject inline answer text and scan all 49 built preview lessons.
+
+At the time of this archive entry, GitHub Actions had not yet reported a workflow run for the new head; validation remains pending. Do not treat the fix as passed until CI runs and a fresh artifact is independently inspected.
+
+No production database import, deployment, merge, repository visibility change, Git-history rewrite, or source-key remediation was performed. The 66 public learner-draft originals and 49 public assessment JSON files remain a separate source/history exposure issue.
