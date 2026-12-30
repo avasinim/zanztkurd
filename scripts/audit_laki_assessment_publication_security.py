@@ -15,7 +15,10 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 if str(ROOT / "scripts") not in sys.path:
     sys.path.insert(0, str(ROOT / "scripts"))
-from sanitize_laki_learner_drafts import PUBLIC_KEY_MARKERS  # noqa: E402
+from sanitize_laki_learner_drafts import (  # noqa: E402
+    PUBLIC_KEY_MARKERS,
+    ASSESSMENT_KEY_VALUE_MARKERS,
+)
 
 
 def audit(root: Path, preview_path: Path) -> dict:
@@ -34,6 +37,7 @@ def audit(root: Path, preview_path: Path) -> dict:
         r"|کلیلی\s*وەڵام|وەڵامی\s*ڕاست|پاسخ\s*صحیح|گزینه\s*صحیح"
     )
     source_leaks = []
+    archive_key_leaks = []
     public_sources = set()
     for course in manifest.get("courses", []):
         for lesson in course.get("lessons", []):
@@ -50,10 +54,18 @@ def audit(root: Path, preview_path: Path) -> dict:
     if learner_draft_dir.is_dir():
         public_sources.update(learner_draft_dir.glob("*.md"))
     for source_path in sorted(public_sources):
-        if source_key_pattern.search(source_path.read_text(encoding="utf-8")):
+        source_text = source_path.read_text(encoding="utf-8")
+        if source_key_pattern.search(source_text) or ASSESSMENT_KEY_VALUE_MARKERS.search(source_text):
             source_leaks.append(str(source_path.relative_to(root)))
-    if source_leaks:
-        raise ValueError("Answer-key markers remain in public learner source: " + ", ".join(source_leaks))
+    archive_dir = root / "laki/archive"
+    if archive_dir.is_dir():
+        for archive_path in sorted(archive_dir.glob("*.md")):
+            archive_text = archive_path.read_text(encoding="utf-8")
+            if ASSESSMENT_KEY_VALUE_MARKERS.search(archive_text):
+                archive_key_leaks.append(str(archive_path.relative_to(root)))
+    if source_leaks or archive_key_leaks:
+        details = source_leaks + archive_key_leaks
+        raise ValueError("Answer-key values remain in public learner/archive Markdown: " + ", ".join(details))
     lessons = preview.get("lessons", [])
     if len(lessons) != 49:
         raise ValueError(f"Expected 49 learner previews, found {len(lessons)}.")
@@ -85,7 +97,7 @@ def audit(root: Path, preview_path: Path) -> dict:
         "scoredQuizSafeToDeploy": False,
         "assessmentRuntime": "disabled_public_keys_retired_server_scoring_not_implemented",
         "limitations": [
-            "This audit checks the current repository tree, learner Markdown sources, and generated learner HTML only.",
+            "This audit checks the current repository tree, learner Markdown sources, public archive Markdown, and generated learner HTML only.",
             "Previously committed answer keys may remain accessible in Git history, forks, caches, or clones.",
             "This audit does not implement server-side scoring or authorize scored quiz activation."
         ]

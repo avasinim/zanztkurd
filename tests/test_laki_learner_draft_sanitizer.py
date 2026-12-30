@@ -296,5 +296,35 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
 
 
+    def test_removes_compact_sorani_quiz_answer_summary(self):
+        source = (
+            "## تاقیکردنەوە\n"
+            "١. پرسیاری یەکەم\n"
+            "**تاقیکردنەوە:** ١-B، ٢-C، ٣-A، ٤-ڕاست، ٥-هەڵە.\n"
+            "## سەرچاوەکان\n"
+            "کتێب.\n"
+        )
+        cleaned = sanitize(source)
+        self.assertIn("١. پرسیاری یەکەم", cleaned)
+        self.assertNotIn("١-B، ٢-C", cleaned)
+        self.assertIn("## سەرچاوەکان", cleaned)
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
+
+
+    def test_removes_compact_q_equals_answer_key(self):
+        source = (
+            "## تاقیکردنەوە\n"
+            "Q1=B, Q2=C, Q3=A, Q4=C, Q5=B\n"
+            "## سەرچاوەکان\n"
+            "کتێب.\n"
+        )
+        cleaned = sanitize(source)
+        self.assertIn("## تاقیکردنەوە", cleaned)
+        self.assertNotIn("Q1=B", cleaned)
+        self.assertNotIn("Q2=C", cleaned)
+        self.assertIn("## سەرچاوەکان", cleaned)
+        self.assertFalse(PUBLIC_KEY_MARKERS.search(cleaned))
+
+
 if __name__ == "__main__":
     unittest.main()

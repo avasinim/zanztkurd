@@ -18,6 +18,25 @@ KEY_TERMS = (
     r"وەڵامەکان|"
     r"answer[\s_-]*(?:key|section)|correct[\s_-]*answers?|model[\s_-]*answers?"
 )
+QUIZ_KEY_SEQUENCE = r"(?:[٠-٩0-9]+\s*[-.)]\s*(?:[A-Ea-e]|ڕاست|هەڵە)\s*(?:[،,;؛]\s*)?){2,}"
+QUIZ_KEY_LINE = re.compile(
+    r"^\s*(?:(?:\*{1,3}|_{1,3})\s*)?(?:تاقیکردنەوە|quiz(?:\s+answers?)?|assessment(?:\s+answers?)?)"
+    r"\s*(?:(?:\*{1,3}|_{1,3})\s*)?[:：]\s*" + QUIZ_KEY_SEQUENCE,
+    re.I,
+)
+QUESTION_KEY_LINE = re.compile(r"(?i)\bq[1-9]\s*[:=]\s*[A-E]\b")
+ASSESSMENT_KEY_VALUE_MARKERS = re.compile(
+    r"(?i)\bq[1-9]\s*[:=]\s*[A-E]\b" +
+    r"|" + QUIZ_KEY_SEQUENCE +
+    r"|وەڵامی\s*(?:ڕاست|هەڵە|ڕێنمایی|[A-E])\s*[:：]" +
+    r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b" +
+    r"|وەڵامی\s*[A-E]\s*(?:بوو|[:：،.(]|$)" +
+    r"|وەڵامی\s*هەڵە\s*دروستە" +
+    r"|(?:answer[\s_-]*key|correct[\s_-]*answer|right[\s_-]*answer|key)\s*(?:is\s*)?[:：=]?\s*[A-E]\b" +
+    r"|کلیل(?:ی\s*وەڵام|ەوەڵام)?\s*[:：=]?\s*[A-E]\b" +
+    r"|^\s*[0-9٠-٩]+[.)]\s*.+[—–-]\s*(?:ڕاست|هەڵە|true|false)\s*[.]?$",
+    re.I,
+)
 HEADING_KEY = re.compile(
     r"^\s*(?:(?:\d+|[٠-٩]+)(?:[.)](?:\d+|[٠-٩]+))*[.)]?\s*)?(?:" + KEY_TERMS + r"|وەڵام\s*[:：]?)", re.I
 )
@@ -43,7 +62,15 @@ SOURCE_KEY_MARKERS = re.compile(
     re.I,
 )
 PUBLIC_KEY_MARKERS = re.compile(
-    r"^\s*(?:(?:[-*+]|\d+[.)])\s*)?(?:\*{1,3}|_{1,3})?\s*(?:" + KEY_TERMS + r"|وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：]?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|grading[\s_-]*explanation",
+    r"^\s*(?:(?:[-*+]|\d+[.)])\s*)?(?:\*{1,3}|_{1,3})?\s*(?:" + KEY_TERMS + r"|وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：]?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|grading[\s_-]*explanation" +
+    r"|" + QUIZ_KEY_SEQUENCE +
+    r"|\bq[1-9]\s*[:=]\s*[A-E]\b" +
+    r"|وەڵامی\s*(?:ڕاست|هەڵە|ڕێنمایی|[A-E])\s*[:：]" +
+    r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b" +
+    r"|وەڵامی\s*[A-E]\s*(?:بوو|[:：،.(]|$)|وەڵامی\s*هەڵە\s*دروستە" +
+    r"|(?:answer[\s_-]*key|correct[\s_-]*answer|right[\s_-]*answer|key)\s*(?:is\s*)?[:：=]?\s*[A-E]\b" +
+    r"|کلیل(?:ی\s*وەڵام|ەوەڵام)?\s*[:：=]?\s*[A-E]\b" +
+    r"|^\s*[0-9٠-٩]+[.)]\s*.+[—–-]\s*(?:ڕاست|هەڵە|true|false)\s*[.]?$",
     re.I,
 )
 
@@ -144,7 +171,7 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
             continue
 
         # Remove only a line explicitly labelled as an answer/key/explanation.
-        if LINE_KEY.search(line):
+        if LINE_KEY.search(line) or QUIZ_KEY_LINE.search(line) or QUESTION_KEY_LINE.search(line) or ASSESSMENT_KEY_VALUE_MARKERS.search(line):
             mark_removed(index, "answer_line")
             index += 1
             continue

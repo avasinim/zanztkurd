@@ -53,7 +53,7 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
             root, preview = self.make_fixture(temp)
             source = root / 'laki/learner-drafts/lesson.md'
             source.write_text('Teacher answer key: B', encoding='utf-8')
-            with self.assertRaisesRegex(ValueError, 'markers remain in public learner source'):
+            with self.assertRaisesRegex(ValueError, 'Answer-key values remain'):
                 security.audit(root, preview)
 
     def test_rejects_answer_key_marker_in_unlisted_public_draft(self):
@@ -61,7 +61,7 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
             root, preview = self.make_fixture(temp)
             orphan = root / 'laki/learner-drafts/supplement.md'
             orphan.write_text('Correct answer: option B', encoding='utf-8')
-            with self.assertRaisesRegex(ValueError, 'markers remain in public learner source'):
+            with self.assertRaisesRegex(ValueError, 'Answer-key values remain'):
                 security.audit(root, preview)
 
     def test_rejects_inline_answer_key_text_in_learner_html(self):
@@ -71,6 +71,42 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
             data["lessons"][0]["content_html"] = "<p><strong>وەڵامی ڕاست: ب) پیت</strong></p><h3>کلیلی وەڵام</h3>"
             preview.write_text(json.dumps(data), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "structure/text leaked"):
+                security.audit(root, preview)
+
+
+    def test_rejects_compact_quiz_key_in_learner_source(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, preview = self.make_fixture(temp)
+            source = root / 'laki/learner-drafts/lesson.md'
+            source.write_text('**تاقیکردنەوە:** ١-B، ٢-C، ٣-A، ٤-ڕاست، ٥-هەڵە.', encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'Answer-key values remain'):
+                security.audit(root, preview)
+
+    def test_rejects_numbered_key_in_public_archive(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, preview = self.make_fixture(temp)
+            archive = root / 'laki/archive'
+            archive.mkdir(parents=True, exist_ok=True)
+            (archive / 'review.md').write_text('پێنج کلیلەوەڵامی assessment پشکنران: q1=B، q2=C، q3=A.', encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'Answer-key values remain'):
+                security.audit(root, preview)
+
+    def test_rejects_answer_phrase_in_public_archive(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, preview = self.make_fixture(temp)
+            archive = root / 'laki/archive'
+            archive.mkdir(parents=True, exist_ok=True)
+            (archive / 'review.md').write_text('هەڵبژاردەی پێشوو — وەڵامی هەڵە دروستە.', encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'Answer-key values remain'):
+                security.audit(root, preview)
+
+    def test_rejects_compact_quiz_key_in_learner_html(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, preview = self.make_fixture(temp)
+            data = json.loads(preview.read_text(encoding='utf-8'))
+            data['lessons'][0]['content_html'] = '<p>تاقیکردنەوە: ١-B، ٢-C، ٣-A</p>'
+            preview.write_text(json.dumps(data), encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'structure/text leaked'):
                 security.audit(root, preview)
 
     def test_rejects_answer_key_structure_in_learner_html(self):
