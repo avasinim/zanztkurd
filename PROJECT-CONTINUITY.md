@@ -413,3 +413,13 @@
 - Pages deployment run `52316169336` و Live dashboard smoke run `52316171435` بۆ کۆمیتی `b354d87` هەردووکیان success.
 - وەرگرتنی دەقی وانەی ٩ هێشتا پوختەی کۆن پیشان دەدا؛ گۆڕانی سطرە نوێیەکە بە live text پشتڕاست نەکراوەتەوە.
 - وردەکاری: `courses/kelhuri-grammar/APPENDIX-772-2026-12-28-LIVE-SMOKE-FINAL-RESULT.md`.
+
+
+## Laki public-source remediation and live verification — 2026-12-30
+
+- PR #711 merged: all 49 public assessment JSON endpoints retired from current main; live smoke #381 confirmed HTTP 404 for each, while the Laki reader and all 32 Kelhuri course lesson pages returned HTTP 200.
+- PR #714 merged: Course 1/2 pages explicitly state practice is unscored and scored assessment is disabled; validator rejects stale answer-key/scored-test claims.
+- PR #715 merged: reader loads 66 sanitized learner Markdown files from same-origin Pages paths; no raw.githubusercontent.com dependency. Stage artifact contained 66 sanitized learner copies, 0 assessment JSON, 0 configured key markers. Live reader smoke #78 and live dashboard smoke #382 passed.
+- PR #712 was closed without merge after all 49 proposed JSON files were checked: 244 unscored practice prompts/options, no answer-key fields, but publishing them as 49 public JSON endpoints would violate the zero-public-assessment-JSON policy. Their content was not re-published.
+- PR #704 is superseded by #715. PR #705's stage/reader changes are superseded by #711/#715; its design doc and appendix evidence are already in main. A separate public-source remediation runbook is now being added without reintroducing its obsolete staging workflow changes.
+- Scored assessments remain disabled; no server scoring implementation. Git history, old branches, forks, caches, and clones remain unpurged. No history rewrite, force-push, Supabase, production database, student data, or Pages settings changes.
