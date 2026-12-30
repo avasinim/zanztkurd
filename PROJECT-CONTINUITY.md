@@ -519,3 +519,10 @@
 - readerی candidate بە فایلە ناوخۆییە sanitized ـەکان دەبەسترێتەوە، نەک raw.githubusercontent.comی learner drafts. ئەمە کێشەی خوێندنەوەی سەرچاوە لە reader چارەسەر دەکات، بەڵام ٦٦ فایلە سەرچاوە گشتییەکان و مێژووی Git هێشتا گشتییە؛ کلیلەکان بە نهێنی ناژمێردرێن.
 - کۆمیتی PR #704 لە کاتی تۆمارکردن `6a8512998721a95f106cfe81078aa7f9a27bced9` بوو؛ CI بۆ ئەم head ـە هێشتا نەگەڕابووەوە. PR #704 Draft و merged=false ـە. هیچ merge/deploy، Pages setting، source draft، assessment، production DB، migration، student data یان secret نەگۆڕدرا.
 - وردەکاری لە بەشی ٣٣ی پاشکۆی #773 زیاد کرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (PR #704 artifactی sanitized پشتڕاستکراو)
+- لە headی PR #704 `721c15eaf96262ab9b70afa67a49f922f0fdac88` هەموو ٤ CI سەرکەوتوون (run 4602، 9110، 570، 142). PR #704 هێشتا Draft و merged=false ـە.
+- artifactی run 142 پشکنرا: 294 entries، 1,046,773 bytes، 66 Markdownی sanitized، 0 assessment JSON، 20 وانەی کەڵهوڕ. لە 66 فایلە sanitized ـەکەدا 0 نیشانەی answer-key دۆزرایەوە؛ reader بە فایلە ناوخۆییەکان دەخوێنێتەوە و raw.githubusercontent.comی learner drafts لە reader لابراوە.
+- source exposure count هێشتا 66 ـە و gate بە ئاشکرا blocked ـە؛ staging success بە مانای deployment-ready نییە. deployment نەکرا و هیچ Pages setting، source draft، assessment، production DB، migration، student data یان secret نەگۆڕدرا.
+- وردەکاری لە بەشی ٣٤ی پاشکۆی #773 زیاد کرا.
