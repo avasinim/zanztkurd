@@ -1390,3 +1390,22 @@ Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching bran
 **Cumulative positions 121–560:** prior totals through position 550 were 101 neither, 215 full-both, 55 learner-only, and 59 learner-plus-partial-assessment. This batch adds 2 neither, 7 full-both, and 1 learner-only tree. Corrected totals: **103 neither, 222 full-both, 56 learner-only, 59 learner-plus-partial-assessment** = 440 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Final public-ref tree scan — positions 561–565 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching branch names; 565 distinct matching tip SHAs after deduplication. All 5 remaining recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 561 | test/laki-inline-markup-fidelity-2026-12-28 | 66 | 49 | both full target directories |
+| 562 | test/laki-learner-draft-readiness-2026-12-28 | 66 | 49 | both full target directories |
+| 563 | test/laki-preview-structural-fidelity-2026-12-28 | 66 | 49 | both full target directories |
+| 564 | test/laki-shell-runtime-contract-2026-12-28 | 66 | 49 | both full target directories |
+| 565 | work/laki-course-completion-2026-12-21 | 68 | 0 | learner drafts only |
+
+**Final cumulative positions 121–565:** prior totals through position 560 were 103 neither, 222 full-both, 56 learner-only, and 59 learner-plus-partial-assessment. This batch adds 4 full-both and 1 learner-only tree. Final totals: **103 neither, 226 full-both, 57 learner-only, 59 learner-plus-partial-assessment** = 445 inspected distinct tip trees.
+
+Position 565 is a notable outlier: it contains 68 Markdown files in laki/learner-drafts/ and no laki/assessments/*.json; the other four contain 66 learner drafts and 49 assessment JSON files each. These counts describe branch-tip tree contents only, not whether all files are current, safe, deployed, or historically reachable.
+
+This completes the 565-entry deduplicated branch-tip list generated from the current API response. It is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors; the refs endpoint's pagination behavior was previously observed to be unreliable, so it is not an authoritative exhaustive ref manifest. No erasure claim. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
