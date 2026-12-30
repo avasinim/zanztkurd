@@ -370,3 +370,11 @@
 - بۆیە artifactی run170 لە ڕووی assessment JSONی بڵاوکراوەدا پاکە، بەڵام هێشتا کاندیدی تەواوی Laki نییە: payloadی learnerی پاککراو لە artifactدا نییە و reader بە raw public Markdownی سەرچاوە دەبەسترێتەوە. تا ئەم gapە چارەسەر نەکرێت deployment HOLD دەمێنێتەوە.
 ### سنووری گۆڕانکاری
 - هیچ PR داخراو/merge نەکرا، هیچ branch/history rewrite، force-push، Pages setting، deployment، Supabase، migration یان production DB نەگۆڕدرا.
+
+
+## ٥١. پشتڕاستکردنەوەی artifactی Stage run 171 لەسەر کۆمیتی نوێ — 2026-12-30
+- دوای تۆمارکردنی بەشی 50، کۆمیتی نوێی PR #705 `185b446aebcc5b4f65b12c2aa5d19228fc458276` دروست بوو. Stage run #171 (run ID `52694935954`) سەرکەوتوو بوو؛ artifact ID `18217860756` داگیرا و بە سەربەخۆیی پشکنرا.
+- Artifactی نوێ 230 entry و 707,663 bytes هەیە؛ SHA-256 `e957b18a22b346f1ada5cc278343a4b8e1b9490c9b1d3a4a51ed8834e6e293cf`. Audit report هەمان دەرئەنجامەکانی run170ی هەیە: source JSON=49، candidate JSON=0، public Laki file تەنها `reader.html`، deployment نەکراوە، Pages settings نەگۆڕدراوە.
+- دووبارە پشکنینی reader پشتڕاستی کردەوە کە raw.githubusercontent.com/…/laki/learner-drafts/ دەخوێنێتەوە و هیچ `laki/learner-drafts/` ـێک لە artifactدا نییە. کەواتە گۆڕینی docs لە بەشی 50 gapی learner payload چارەسەر نەکردووە؛ deployment هێشتا HOLD ـە.
+- لە کۆمیتی نوێدا Stage run171، Laki preview run601 و pathway run4633 سەرکەوتوون؛ navigation run9141 لە کاتی پشکنین `in_progress` بوو. ئەمە دۆخی runەکانە، نە بەڵگەی deployment.
+- هیچ merge، deployment، Pages settings، history rewrite، force-push یان production DB/Supabase change نەکرا.
