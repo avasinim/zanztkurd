@@ -527,3 +527,14 @@ No production Supabase, migration, Pages setting, Git ref, Git history, or learn
 - Passing CI does not equal deployment. The current PR state confirms no merge; the known public source/history answer-material exposure gate and learner-platform registration/progression work remain unresolved. Keep scored assessments disabled until keys are private/server-side and authorization/grading controls are validated.
 
 This was read-only status verification and archive documentation only. No PR merge, deployment, Pages settings change, Git history/ref rewrite, Supabase write, or learner-data change was performed.
+
+
+## PR #705 newest-head CI and security gate recheck (2026-12-30)
+
+- Refreshed PR #705: still open, Draft, unmerged; latest head `9bb011f8c07e740b724e2fbbc400a938ea9f03bc`.
+- Four workflows for this exact head completed successfully: pathway integration `52697925616`, lesson navigation `52697925576`, test-only runtime preview `52697925686`, curated Pages staging `52697925640`.
+- The staging job `163090084035` succeeded and uploaded artifact `18217868491`, SHA-256 `e680f8ceec078d2d9fe3dbcee7c3836035ac867c33cf3ba340db63127fb9aa57`, size 1,060,747 bytes. Its own report states: 49 source assessment JSON files; 0 assessment JSON files in candidate; 66 sanitized learner Markdown copies; 66 source learner drafts still contain answer-key markers; `public_draft_answer_key_gate=blocked`; `deployment=not_performed`.
+- Interpretation: the curated candidate removes assessment JSON and generates learner copies, but the original public source/history exposure remains unresolved. The successful workflow is a staging validation, not a release authorization or deployment. Do not bypass the blocked gate or set the manual public-history-remediated attestation while the 66 source files remain exposed.
+- PR #704 and #707 remain open/Draft/unmerged at their latest checked heads.
+
+No merge, deployment, Pages setting change, source/history rewrite, ref deletion, Supabase write, migration, or learner-data change was performed.
