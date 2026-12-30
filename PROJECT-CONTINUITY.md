@@ -544,3 +544,10 @@
 - پشکنینی `main:lesson.html` دەرخستی generic quiz لە browser score هەژمار دەکات و بە client لە `lesson_quiz_results` دەینووسێت؛ recovery SQL ـی production مێژووی policyی student INSERT/UPDATE/DELETE پیشان دەدات. ئەم runtime ـە نابێت بۆ Laki بەکاربهێنرێت.
 - `laki/reader.html` تەنها Markdownی learner بار دەکات و scored quiz ناچالاک دەکات؛ runtime integration candidate دەڵێت assessment runtime هێشتا integrated نییە. Laki دەبێت لە generic `lesson.html` quiz field و client scoring جیا بمێنێتەوە.
 - دیزاینی server-side scoring و بەشی ٣٧ی پاشکۆی #773 نوێ کرانەوە. هیچ runtime، SQL، migration، Edge Function، Supabase project یان داتای قوتابی نەگۆڕدرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (Edge Function/JWT feasibility)
+- لە source ـی repository تەنها `translate-page` و `translate-text` دۆزرانەوە؛ هیچ scoring endpoint ـی Laki نییە و ئەو دوو فەنکشنەش user identity/enrollment authorize ناکەن. CORS/Origin بەڵگەی authentication نییە.
+- `supabase/config.toml` لە repository نییە؛ deployment ـی `verify_jwt` لە source ناتوانرێت پشتڕاست بکرێتەوە. Laki candidate هێشتا proposal-only و reader-only ـە.
+- Supabase docs ـی 2026-12-30 دەڵێت `withSupabase({auth:'user'})` پێویستی بە asymmetric JWT ـە؛ لە legacy HS256 ـدا دەبێت ڕێگای گونجاوی `getUser(token)` بە وردی هەڵسەنگێندرێت. signing mode ـی test project هێشتا نەپشکنراوە.
+- دیزاینی server scoring و پاشکۆی #773 بە بەشی ٣٨ نوێ کرانەوە؛ هیچ function، config، migration، SQL، production Supabase یان داتای قوتابی نەگۆڕدرا.
