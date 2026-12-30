@@ -1481,3 +1481,35 @@ At PR #710 head `94518e87d5a013a4fbe3edc4daa35869e00385fa`:
 - Source exposure audit still counts 66 answer-bearing source drafts; 49 assessment JSON remain in public source/history. The staging artifact excludes assessment JSON and is not deployed.
 
 PR #710 remains Draft/open/unmerged. `deployment=not_performed`; `pages_settings=unchanged`. This regression fix and staging success do not remediate public source/history exposure, do not make scored assessments safe, and do not activate Laki course enrollment/progression in Supabase. No production database write, Pages deployment/settings change, repository visibility change, or history rewrite was performed.
+
+
+## Refreshed PR #710 CI and curated artifact audit — head 94518e8 (2026-12-30)
+
+PR #710 was refreshed after the earlier route reconciliation. Latest read-only PR metadata: open, Draft, unmerged, base `main`, head `94518e87d5a013a4fbe3edc4daa35869e00385fa`, mergeable at time of check.
+
+All four pull-request workflows completed successfully at this head:
+- Validate lesson navigation — run 52714885312
+- Validate Avasin Laki pathway integration — run 52714885346
+- Stage curated GitHub Pages without Laki assessment keys — run 52714885347
+- Validate Laki test-only runtime preview — run 52714885317
+
+Downloaded and independently inspected the newest curated Pages staging artifact:
+- Artifact: `curated-pages-candidate-without-laki-assessments-52714885347`
+- Artifact ID: `18224474218`
+- Size: 1,064,681 bytes
+- SHA-256: `9152ed202da13ddf687b8aa72e2018407f892f9b0d2ec3d5e934682b4e830ead`
+- ZIP entries: 296
+- Sanitized learner Markdown copies: 66
+- Laki assessment JSON files in candidate: 0
+- Expanded answer-key marker hits in the 66 copies: 0
+- Reader uses same-origin `learner-drafts/` fetch; no raw GitHub URL in reader.
+- Embedded security audit reports `source_assessment_json_count=49`, `source_answer_key_exposure_count=66`, `deployment=not_performed`, and `pages_settings=unchanged`.
+
+The artifact's zero-marker result is limited to the configured/expanded marker patterns and is not a guarantee against every semantic disclosure. It is staging-only. The 66 source drafts and 49 assessment JSON files remain exposed in the public source/history; no Pages deployment or settings change was performed.
+
+The landing-page and reader blob SHAs remain unchanged from the earlier route audit:
+- Course 1 page: `791eb4ed222c0168e1237660fb36f83796a9b24b`
+- Course 2 page: `ade3f4a88bfd52d1ff417f9a4670d0cafcb61ccf`
+- Reader: `833ca381da427cbdf699f02ce475784945e34db4`
+
+No merge, source-history rewrite, repository visibility change, Supabase write, learner registration, or production activation was performed.
