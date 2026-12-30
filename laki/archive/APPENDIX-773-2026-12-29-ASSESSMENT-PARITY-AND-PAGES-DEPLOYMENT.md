@@ -527,3 +527,9 @@
 - Reader لە artifactدا هیچ raw.githubusercontent.comی تێدا نییە و local same-origin learner copy دەخوێنێتەوە. Audit: `source_answer_key_exposure_count=66`، `public_draft_answer_key_gate=blocked`، `deployment=not_performed`، `pages_settings=unchanged`.
 - ئەم runە دووبارە پشتڕاستی کردەوە کە candidateی staging بە فۆرماتی نوێی پاککراو دروست دەبێت؛ بەڵام مەترسیی source/Git-history لەناو repositoryی گشتی هێشتا چارەسەر نەکراوە. بۆیە ئەم candidate ـە deployment HOLD ـە و scored assessment ناچالاک دەمێنێتەوە.
 - هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+## ٦٢. پشکنینی artifactی Stage run 190 لە headی نوێی بەردەوامی (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە headی `ab469cff906e28e7e90d2cf07fa88ae632cea41c` هەموو ٤ workflowی پەیوەندیدار completed/success بوون: validate run `52697549193`، preview-adapter `52697549178`، Stage run 190 (`52697549134`)، Laki pathway `52697549148`.
+- Artifactی Stage run 190، ID `18218463923`، داگیرا و سەربەخۆ پشکنرا: 296 entries، 1,060,747 bytes، SHA-256 `404f14834da699c4ebccbd527ae4bbfe47b2bc1cc36512282aaa197e9312c5df`؛ 66 learner Markdown، 0 assessment JSON، 0 فایل بەتاڵ، 0 hit بۆ markerە دیاریکراوەکانی کلیلی وەڵام.
+- Reader لە artifactدا raw.githubusercontent.comی تێدا نییە و local same-origin learner copy دەخوێنێتەوە. Audit هێشتا `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked` نیشان دەدات؛ deployment `not_performed` و Pages settings `unchanged` ـە.
+- ئەمە دووبارە پشکنینی candidate ـە، نە deployment. هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
