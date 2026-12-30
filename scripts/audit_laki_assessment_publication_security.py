@@ -102,7 +102,7 @@ def audit(root: Path, preview_path: Path) -> dict:
         lesson_key = lesson.get("candidateLessonKey", "unknown")
         if "correctOption" in fragment or '"questions"' in fragment or '"explanation"' in fragment:
             html_leaks.append(lesson_key)
-        visible_text = html.unescape(re.sub(r"<[^>]*>", "\\n", fragment))
+        visible_text = html.unescape(re.sub(r"<[^>]*>", " ", fragment))
         marker_lines = [line.strip() for line in visible_text.splitlines() if PUBLIC_KEY_MARKERS.search(line)]
         if marker_lines:
             text_leaks.append({"lesson": lesson_key, "markerCount": len(marker_lines), "samples": marker_lines[:3]})

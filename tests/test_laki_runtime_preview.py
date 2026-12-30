@@ -121,7 +121,7 @@ class MarkdownPreviewTests(unittest.TestCase):
         preview = json.loads((Path(folder) / "candidate_lesson_content.preview.json").read_text(encoding="utf-8"))
         self.assertEqual(len(preview["lessons"]), 49)
         for lesson in preview["lessons"]:
-            visible = html.unescape(re.sub(r"<[^>]*>", "\\n", lesson["content_html"]))
+            visible = html.unescape(re.sub(r"<[^>]*>", " ", lesson["content_html"]))
             marker_lines = [line for line in visible.splitlines() if PUBLIC_KEY_MARKERS.search(line)]
             self.assertEqual(marker_lines, [], lesson["candidateLessonKey"])
             self.assertIn("learnerSanitizer", lesson["provenance"])
