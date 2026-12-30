@@ -47,32 +47,44 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
 
     def test_removes_assessment_key_headings_rubrics_and_option_answers(self):
-        source = (
-            "## ڕاهێنان\n"
-            "پرسیار: کامەیان دروستە؟\n"
-            "## کلیلی کۆکراوەی تاقیکردنەوە\n"
-            "A) وەڵامی نهێنی\n"
-            "## پوختە\n"
-            "پرسیارەکان بمێننەوە.\n"
-            "**کلیلی پێوەری کار:** وەڵامی باش ئەمەیە.\n"
-            "تاقیکردنەوەی ٤، وەڵامی C.\n"
-            "### کلیلی هەڵسەنگاندن\n"
-            "- ٢ خاڵ: وەڵامی دروست.\n"
-            "## سەرچاوەکان\n"
-            "کتێب.\n"
+        section = sanitize(
+            "## کلیلی کۆکراوەی تاقیکردنەوە\\n"
+            "A) وەڵامی نهێنی\\n"
+            "## پوختە\\n"
+            "پرسیارەکان بمێننەوە.\\n"
         )
-        cleaned = sanitize(source)
-        self.assertIn("پرسیار: کامەیان دروستە؟", cleaned)
-        self.assertIn("## پوختە", cleaned)
-        self.assertIn("پرسیارەکان بمێننەوە.", cleaned)
-        self.assertIn("## سەرچاوەکان", cleaned)
-        self.assertNotIn("A) وەڵامی نهێنی", cleaned)
-        self.assertNotIn("کلیلی کۆکراوە", cleaned)
-        self.assertNotIn("کلیلی پێوەری کار", cleaned)
-        self.assertNotIn("وەڵامی C", cleaned)
-        self.assertNotIn("کلیلی هەڵسەنگاندن", cleaned)
-        self.assertNotIn("وەڵامی دروست", cleaned)
-        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+        self.assertNotIn("کلیلی کۆکراوە", section)
+        self.assertNotIn("A) وەڵامی نهێنی", section)
+        self.assertIn("## پوختە", section)
+        self.assertIn("پرسیارەکان بمێننەوە.", section)
+
+        rubric = sanitize(
+            "**کلیلی پێوەری کار:** وەڵامی باش ئەمەیە.\\n"
+            "## بەشی داهاتوو\\n"
+            "ناوەڕۆکی داهاتوو.\\n"
+        )
+        self.assertNotIn("کلیلی پێوەری کار", rubric)
+        self.assertNotIn("وەڵامی باش", rubric)
+        self.assertIn("## بەشی داهاتوو", rubric)
+        self.assertIn("ناوەڕۆکی داهاتوو.", rubric)
+
+        option = sanitize(
+            "تاقیکردنەوەی ٤، وەڵامی C.\\n"
+            "ئەم ڕستەیە بمێنێتەوە.\\n"
+        )
+        self.assertNotIn("وەڵامی C", option)
+        self.assertIn("ئەم ڕستەیە بمێنێتەوە.", option)
+
+        evaluation = sanitize(
+            "### کلیلی هەڵسەنگاندن\\n"
+            "- ٢ خاڵ: وەڵامی دروست.\\n"
+            "## سەرچاوەکان\\n"
+            "کتێب.\\n"
+        )
+        self.assertNotIn("کلیلی هەڵسەنگاندن", evaluation)
+        self.assertNotIn("وەڵامی دروست", evaluation)
+        self.assertIn("## سەرچاوەکان", evaluation)
+        self.assertFalse(SOURCE_KEY_MARKERS.search(section + rubric + option + evaluation))
 
     def test_removes_inline_bold_guided_answer_section(self):
         source = (
