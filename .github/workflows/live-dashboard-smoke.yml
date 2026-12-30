@@ -41,7 +41,17 @@ jobs:
               status="$(curl -sS -L --max-time 12 -D "${file}.headers" -o "$file" -w '%{http_code}' "$base/$path")" || status=000
               echo "$path HTTP $status"
               grep -iE '^(location|cache-control|age|etag|x-cache|via):' "${file}.headers" || true
-              if [ "$status" != 200 ]; then echo "Unexpected HTTP status for $path: $status"; path_ok=0; ok=0; fi
+              if [[ "$path" == laki/assessments/*.json ]]; then
+                if [ "$status" != 404 ]; then
+                  echo "Assessment answer-key path must be blocked (HTTP 404), got $status: $path"
+                  path_ok=0; ok=0
+                fi
+              else
+                if [ "$status" != 200 ]; then
+                  echo "Unexpected HTTP status for public route $path: $status"
+                  path_ok=0; ok=0
+                fi
+              fi
               if [[ "$path" == kelhuri-orthography* ]]; then
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
                 grep -q "ئاڤاشین" "$file" || { path_ok=0; ok=0; }
@@ -111,14 +121,7 @@ jobs:
                 grep -q 'DOMPurify.sanitize' "$file" || { path_ok=0; ok=0; }
                 grep -q 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$file" || { path_ok=0; ok=0; }
               elif [[ "$path" == laki/assessments/*.json ]]; then
-                if python3 - "$file" <<'PY'
-          import json, sys
-          data = json.load(open(sys.argv[1], encoding="utf-8"))
-          assert data.get("schemaVersion") == 1
-          assert len(data.get("questions", [])) == 5
-          assert all(q.get("correctOption") in {o.get("id") for o in q.get("options", [])} for q in data["questions"])
-          PY
-                then :; else path_ok=0; ok=0; fi
+                echo "Assessment path correctly blocked; answer-key content is not fetched or validated publicly."
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
                 grep -Fq 'src="../../supabase-config.js?v=20261226-kelhuri-progress"' "$file" || {
