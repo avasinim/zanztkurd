@@ -713,3 +713,8 @@
 - Complete Actions artifact inventory: 791 active artifacts (574 Laki test previews, 124 curated candidates, 53 legacy candidates, 9 github-pages, 31 other); 9 Pages artifacts correspond to successful deployment runs. Only latest run 6344 site artifact was content-inspected in this pass.
 - Fork listing remains inaccessible via connector; do not infer zero forks. No artifacts deleted; no main/Pages/deployment/history/DB/student data changes. PR #705 remains unmerged; deployment HOLD.
 - Appendix §63 commit: fad849517370ea3f5332fcad9cee42c2101cfed8.
+### 2026-12-30 — Latest PR #705 sanitized candidate verified (Appendix §64)
+- Head 9bb011f8c07e740b724e2fbbc400a938ea9f03bc: validate, preview-adapter, stage, and Laki pathway all success; PR remains open/Draft/unmerged.
+- Latest stage artifact 18217868491 independently inspected: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 empty files, 0 configured key-marker hits, local reader/no raw GitHub fetch; SHA-256 e680f8ceec078d2d9fe3dbcee7c3836035ac867c33cf3ba340db63127fb9aa57.
+- Source exposure count 66 remains and gate blocked; candidate not deployed. Current main Pages artifact still has 49 assessment JSON keys (Appendix §63). No merge/deploy, Pages setting, main, Supabase, production DB, student data, or Git-history changes.
+- Appendix §64 commit: 69683149dfa57848426513db69ec938c816dd7c4.
