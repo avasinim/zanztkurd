@@ -91,3 +91,11 @@
 - چوار workflowی headی `5ef5a52292bedf640ce98871d4fddb10deb91cfb` success بوون (4/4).
 - patchی #703 پشکنرا: workflowی preview ژمارەی گشتی لە 244 بۆ مەرجی زیاتر لە سفر گۆڕیوە، بەڵام unit test ژمارەی 241 بە وردی دەخوازێت. ئەمە ناهەماهنگی نییە ئەگەر 241 snapshotی ئێستا بێت، بەڵام سنووری دوو test جیاوازە: workflow بۆ inventoryی نەتەوە و unit test بۆ snapshotی دیاریکراو.
 - testی پرسیاری بەتاڵ و ژمارە جیاوازەکان (3،5،6،7) زیاد کراون. بۆ ڕێگرتن لە تێپەڕینی کەمبوونەوەی پرسیارەکان، پێویستە snapshot یان minimum count بە ئاشکرا بەڕێوە ببرێت؛ ئەمە تەنها تێبینی پشکنینە و گۆڕانکاریی کۆد نەکرا.
+
+## ١٦. وردکردنەوەی هەڵسەنگاندنی #703 و پشکنینی سەری PR — 2026-12-30
+- دۆخی ڕاستەقینەی #703 دووبارە وەرگیرا: open، draft=true، merged=false، mergeable=true؛ headی تەواو `16d4da1802ef42523c0e3beb3c5ff28db807724c`.
+- بۆ ئەم headە پێنج workflow سەرکەوتوون: curated Pages staging، Laki content manifest، lesson navigation، Laki test-only runtime preview، و Laki pathway integration (5/5).
+- پشکنینی patch ـەکان ژمارەی پرسیاری وانە پێنجەکەی پشتڕاست کردەوە: L01=6، L06=3، L07=3، L08=7، L09=3. ئەمە هاوتاییی ژمارەییە و بە تەنیا سەرچاوە-پشکنینی نوێی بانگەشە زمانەوانییەکان نییە.
+- `assessmentQuestionCount > 0` لە workflowی preview بۆ دڵنیایی لە inventoryی بەتاڵ‌نەبوونە؛ unit test بە جیاوازی snapshotی ئێستای 241 دەپشکنێت. نابێت ئەم دوو مەرجە بە خۆیان وەک ناهەماهنگی یان هەڵەی پشتڕاستکراو ناوبنرێن.
+- تاقیکردنەوەی empty assessment لە readiness test زیاد کراوە؛ ژمارەکانی 3،5،6،7 قبوڵ دەکرێن، بەڵام inventoryی بەتاڵ ڕەت دەکرێتەوە.
+- ئەم وردکردنەوەیە پشکنینی دۆکیومێنتە؛ هیچ کۆدێک لە #703 نەگۆڕدرا، هیچ assessment چالاک نەکرا، و هیچ merge/deployment یان گۆڕانکاریی DB ئەنجام نەدرا.
