@@ -102,6 +102,10 @@ def main() -> int:
             fail(errors, f"{path.name} must disclose that Sorani learner lesson drafts are published")
         if 'lang="ckb"' not in html or 'dir="rtl"' not in html:
             fail(errors, f"{path.name} must declare the Kurdish RTL interface metadata")
+        if "کلیلی وەڵام" in html or "تاقیکردنەوە" in html:
+            fail(errors, f"{path.name} must not advertise retired answer keys or scored assessments")
+        if "بێ‌نمرە" not in html or "نمرەدان" not in html:
+            fail(errors, f"{path.name} must disclose that available practice is unscored")
     if not re.search(r'٢٤ بابەتی پێشنیارکراو', landing) or not re.search(r'ژمارەی کۆرسی فەرمی نین', landing):
         fail(errors, "The Course 2 outline and supplementary 671–695 strand must be distinguished from canonical lesson numbering")
 
