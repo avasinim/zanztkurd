@@ -24,7 +24,7 @@ LINE_KEY = re.compile(
     re.I,
 )
 BOLD_KEY_HEADING = re.compile(
-    r"^\s*\*\*(?:" + KEY_TERMS + r"|وەڵام)\s*[:：]?\*\*", re.I
+    r"^\s*\*\*(?:" + KEY_TERMS + r"|وەڵام)[^*]*\*\*", re.I
 )
 PLAIN_KEY_HEADING = re.compile(
     r"^\s*(?:" + KEY_TERMS + r"|وەڵام)\s*[:：]?\s*$", re.I
