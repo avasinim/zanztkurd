@@ -18,6 +18,14 @@ KEY_TERMS = (
     r"وەڵامەکان|"
     r"answer[\s_-]*(?:key|section)|correct[\s_-]*answers?|model[\s_-]*answers?"
 )
+QUIZ_KEY_SEQUENCE = r"(?:[٠-٩0-9]+\s*[-.)]\s*(?:[A-Ea-e]|ڕاست|هەڵە)\s*(?:[،,;؛]\s*)?){2,}"
+QUIZ_KEY_LINE = re.compile(
+    r"^\s*(?:(?:\*{1,3}|_{1,3})\s*)?(?:تاقیکردنەوە|quiz(?:\s+answers?)?|assessment(?:\s+answers?)?)"
+    r"\s*(?:(?:\*{1,3}|_{1,3})\s*)?[:：]\s*" + QUIZ_KEY_SEQUENCE,
+    re.I,
+)
+QUESTION_KEY_LINE = re.compile(r"(?i)\bq[1-9]\s*[:=]\s*[A-E]\b")
+
 HEADING_KEY = re.compile(
     r"^\s*(?:(?:\d+|[٠-٩]+)(?:[.)](?:\d+|[٠-٩]+))*[.)]?\s*)?(?:" + KEY_TERMS + r"|وەڵام\s*[:：]?)", re.I
 )
@@ -43,10 +51,10 @@ SOURCE_KEY_MARKERS = re.compile(
     re.I,
 )
 PUBLIC_KEY_MARKERS = re.compile(
-    r"^\s*(?:(?:[-*+]|\d+[.)])\s*)?(?:\*{1,3}|_{1,3})?\s*(?:" + KEY_TERMS + r"|وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：]?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|grading[\s_-]*explanation",
+    r"^\s*(?:(?:[-*+]|\d+[.)])\s*)?(?:\*{1,3}|_{1,3})?\s*(?:" + KEY_TERMS + r"|وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：]?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|grading[\s_-]*explanation"
+    r"|" + QUIZ_KEY_SEQUENCE + r"|\bq[1-9]\s*[:=]\s*[A-E]\b",
     re.I,
 )
-
 
 def _table_cells(line: str) -> list[str]:
     value = line.strip()
@@ -144,7 +152,7 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
             continue
 
         # Remove only a line explicitly labelled as an answer/key/explanation.
-        if LINE_KEY.search(line):
+        if LINE_KEY.search(line) or QUIZ_KEY_LINE.search(line) or QUESTION_KEY_LINE.search(line):
             mark_removed(index, "answer_line")
             index += 1
             continue
