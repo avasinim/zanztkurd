@@ -80,3 +80,9 @@
 - Validate Laki test-only runtime preview: success (52683143114).
 - Validate lesson navigation: success (52683143144).
 - هەموو چوار workflow بۆ headی `0192c1e57ef81a5a469f9f096810446d74db3144` سەرکەوتن. ئەمە بەڵگەی بڵاوکردنەوەی زیندوو نییە؛ Pages Source و live routes هەر پشتڕاست نەکراون.
+
+## ١٤. دووبارە پشکنینی gate ـی بڵاوکردنەوە (#704)
+- head: e601e7e66bc973292c508266f49e3f931ee2c07d؛ PR کراوە و Draft، mergeable=true، merged=false.
+- deploy=false بنەڕەتە. prepare/deploy تەنها بۆ workflow_dispatch + deploy=true + refs/heads/main ڕێگەپێدراون؛ deploy پێویستی بە pages:write و id-token:write هەیە.
+- configure-pages@v5 و deploy-pages@v5 پشکنینی سەرکەوتنی ڕاستەوخۆی Pages Source لەم patch ـەدا ناکەن؛ merge gate ـی خاوەن repository هەر پێویستە. workflow خۆی Settings ناگۆڕێت.
+- پاش گۆڕینی Source: پشتڕاستکردنەوەی Settings، پاشان merge و manual dispatch لە main، دواتر پشکنینی live URL و artifact. هیچ کام لەم هەنگاوانە لێرەدا ئەنجام نەدرا.
