@@ -103,7 +103,7 @@ jobs:
           python - <<'PY'
           import os
           from pathlib import Path
-          index = (Path(os.environ["RUNNER_TEMP"]) / "pages-candidate/courses/kelhuri-grammar/index.html").read_text(encoding="utf-8")
+          index = Path("courses/kelhuri-grammar/index.html").read_text(encoding="utf-8")
           for number in range(1, 21):
               route = f'href="lesson-{number:02d}.html"'
               assert route in index, f"Missing learner route: {route}"
