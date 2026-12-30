@@ -889,3 +889,13 @@
 - Laki reader live smoke #76 passed: reader/sanitizer loaded, course pages exposed 20 + 45 reader links, and four raw learner source probes succeeded. Other push checks also passed: navigation #9275, manifest #181, runtime preview #737, pathway #4769, and noindex #2678.
 - Closed the 21 superseded draft assessment PRs (#703, #702, #701, #700, #699, #698, #697, #696, #695, #694, #693, #687, #668, #667, #666, #665, #664, #663, #661, #660, #659) with explicit comments that closure does not purge branch/history/fork/cache/clone copies.
 - No scored assessment activation, server scoring implementation, Supabase, production DB, student data, Pages settings, branch deletion, history rewrite, or force-push. Historical Git exposure remains unresolved.
+
+
+## Laki course disclosure and same-origin reader — 2026-12-30
+
+- PR #714 merged as `bac0b9414d39dc01b134bf3c468a10b05279b879`: Course 1/2 pages no longer claim public tests or answer keys; they explicitly disclose unscored practice and disabled scoring. Pathway validation enforces this.
+- PR #715 merged as `387fc9e294ab43cb2269f7c7594d07540d8738e8`: Laki reader fetches learner Markdown from same-origin `laki/learner-drafts/`; curated Pages staging includes 66 sanitized Markdown files plus reader, 0 assessment JSON, 0 configured markers.
+- PR #715 stage #306 artifact `18227016233`, 1,064,399 bytes; no deployment or Pages settings changes. Push workflows all passed: navigation #9281, pathway #4775, reader live smoke #78, runtime preview #743, live dashboard smoke #382, noindex #2680.
+- Live smoke #382: all 49 retired assessment URLs HTTP 404; Laki reader, dashboard/catalog, all 12 Kelhuri orthography pages, and all 20 Kelhuri grammar pages HTTP 200. Laki reader smoke #78 verified same-origin loading of four sample learner documents and 20 + 45 course links.
+- Closed PR #710 as superseded by #715 and PR #712 because it would restore 49 public JSON endpoints. #712's 49 files were audited: 244 questions, status `unscored_practice_only`, `scoringEnabled=false`, question fields limited to id/prompt/options, no answer-key fields. They were not merged. PR #704 and #705 remain open and unmerged.
+- Scored assessments remain disabled; server scoring not implemented. Git history/forks/caches/clones remain unpurged. No Supabase, production DB, student data, Pages settings, history rewrite, or force-push.
