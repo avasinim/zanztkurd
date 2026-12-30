@@ -462,3 +462,12 @@
 - Reviewed #98 and #111 research appendix/page diffs: no answer-key markers. Reviewed #706 activation audit and #653 Course 1 pathway archive: no answer-key values in their diffs. They remain open/unmerged in their existing states.
 - PR #719 was a duplicate compact-key-remediation PR and is closed/superseded by merged #718.
 - Appendix section 95 and runbook section 8 record this review. Historical refs, closed PR diffs, forks, caches, and clones remain unresolved; no branch deletion, history rewrite, or force-push.
+
+ 
+## Compact answer-key remediation merged and live-smoke-verified — 2026-12-30
+
+- Follow-up review found compact answer summaries in 10 public Course 2 learner drafts (lessons 21–30) and answer values/verdicts in 12 course source-crosscheck archive notes (lessons 8–10, 17–19, 23–25, 27–29) plus four supporting public audit/closeout records. This was a detection gap in the previous marker-only audit.
+- PR #718 merged as 04a442d80284ead98c0793ffcbce43eb85120451. The 10 compact learner key lines and the archive answer values were removed while keeping questions and teaching content. Sanitizer and publication audit now detect compact numbered answer sequences, qN=letter, answer-letter labels, and true/false verdict lines; the audit scans 66 learner drafts, manifest-linked sources, all 49 Laki archive Markdown records, and preview HTML.
+- All seven post-merge workflows passed: pathway #4807, runtime preview #775, navigation #9313, manifest #198, noindex #2694, reader smoke #79, and live dashboard smoke #391. Runtime preview artifact 18230710140 (306,994 bytes): 49 previews, 0 public assessment JSON, 0 structural/text answer-key leaks, scoredQuizSafeToDeploy=false.
+- Live smoke #391 verified dashboard/student-dashboard/learning/catalog/Laki reader, 12 Kelhuri orthography pages, and 20 Kelhuri grammar pages return HTTP 200; all 49 retired assessment URLs return HTTP 404. Reader smoke #79 verified 20 Course 1 + 45 Course 2 links and four sample same-origin learner documents.
+- Redundant PR #719 closed as superseded by #718; its branch and Git history were not deleted. Historical Git exposure, forks, caches, and clones remain unpurged/unverified. No scored assessment activation, server scoring, Supabase, production DB, student data, Pages settings, branch deletion, force-push, or history rewrite.
