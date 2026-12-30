@@ -752,3 +752,14 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - ئەم پاشکۆیە تەنیا لە برانچی archive ـە؛ main، Pages، Supabase، runtime، enrollment و learner progress نەگۆڕدراون. چالاکسازی پشتڕاست نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## ٥٠. چاککردنەوەی بڕیاری پشکنینی نموونەی (46)ی وانەی ٢٢ — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- زیادەی چاککردنەوەی audit: `laki/archive/Course2_Lesson22_Possessive_Verb_Dastin_Dir_Source_Crosscheck_2026-12-30.md`؛ کۆمیتی نوێ: `cc110e596d6d6922f9983e9415fa4546e1c3f01a`.
+- پشکنینی نوێی دەقی Belelli (2021), §3.1.3.2, pp.78–79 پیشانی دا نموونەی (46) بە فۆرمی `dit-īk=a māɫ dir-in`، glossی `daughter-INDF1=DRCT house have.PRS-3PL` و locatorی [1:20] لەگەڵ ڕەشنووسی وانەی ٢٢ هاوتایە.
+- بۆیە HOLDی پێشووی نموونەی (46) هەڵە بوو و هەڵدەوەشێندرێتەوە. پێویستیی ماوە تەنیا ڕوونکردنەوەی segmentation/gloss ـە؛ نە گۆڕینی فۆرم یان ژمارەی نموونە.
+- نموونەی (49) `pišī gwijīn-e dir-ī` و glossی سەرچاوە `cat little-INDF2 have.PRS-3SG` پشتڕاست کرانەوە؛ ڕەشنووس دەبێت پێکهاتەی صفت و نیشانەی نەناسراوی دووەم بە ڕوونی دابەش بکات.
+- HOLDی نموونەکانی (383)–(386) و بانگەشەی progressive بەجێیە؛ پشکنینی نموونەکانی 45–49ی §3.1.3.2 بەڵگەی ئەو بەشە نییە.
+- ئەم چاککردنەوەیە تەنیا لە برانچی archive ـە؛ main، Pages، Supabase، runtime و داتای فێرخوازان نەگۆڕدراون. چالاکسازی نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
