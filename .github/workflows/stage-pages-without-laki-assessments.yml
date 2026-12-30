@@ -64,6 +64,8 @@ jobs:
 
           # Remove repository engineering, research, assessment, and internal documentation.
           rm -rf "$out/.github" "$out/scripts" "$out/supabase" "$out/tests" "$out/docs" "$out/laki" "$out/courses"
+          # These review/research pages link to internal Markdown or draft indexes deliberately excluded below.
+          rm -f "$out/course-2-review.html" "$out/kelhuri-grammar-research.html"
           mkdir -p "$out/laki" "$out/courses/kelhuri-grammar"
           cp laki/reader.html "$out/laki/reader.html"
           cp -a "$linked/kelhuri-grammar/." "$out/courses/kelhuri-grammar/"
@@ -80,6 +82,8 @@ jobs:
           test -f "$out/laki/reader.html"
           test -f "$out/laki-course-1.html"
           test -f "$out/laki-course-2.html"
+          test ! -e "$out/course-2-review.html"
+          test ! -e "$out/kelhuri-grammar-research.html"
           test -f "$out/courses/kelhuri-grammar/index.html"
           test ! -e "$out/courses/kelhuri-grammar/draft-index.html"
           test "$(find "$out/courses/kelhuri-grammar" -maxdepth 1 -type f -name 'lesson-[0-9][0-9].html' | wc -l | tr -d ' ')" -eq 20
@@ -126,6 +130,7 @@ jobs:
           kelhuri_public_html_count=21
           kelhuri_lesson_count=20
           internal_docs=excluded
+          internal_review_pages=excluded
           draft_course_index=excluded
           deployment_requested=$deploy_requested
           deployment=$deployment_status
