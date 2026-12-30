@@ -526,3 +526,9 @@
 - artifactی run 142 پشکنرا: 294 entries، 1,046,773 bytes، 66 Markdownی sanitized، 0 assessment JSON، 20 وانەی کەڵهوڕ. لە 66 فایلە sanitized ـەکەدا 0 نیشانەی answer-key دۆزرایەوە؛ reader بە فایلە ناوخۆییەکان دەخوێنێتەوە و raw.githubusercontent.comی learner drafts لە reader لابراوە.
 - source exposure count هێشتا 66 ـە و gate بە ئاشکرا blocked ـە؛ staging success بە مانای deployment-ready نییە. deployment نەکرا و هیچ Pages setting، source draft، assessment، production DB، migration، student data یان secret نەگۆڕدرا.
 - وردەکاری لە بەشی ٣٤ی پاشکۆی #773 زیاد کرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (هەڵسەنگاندنی Git history)
+- پشکنینی دووبارەی artifactی run 142 پشتڕاستی کردەوە: 66 learner Markdown بە 0 answer-key marker؛ audit هێشتا 66 sourceی گشتیی هەڵگری marker و 49 assessment JSONی سەرچاوە تۆمار دەکات، لە candidateدا 0 JSON هەیە.
+- readerی PR #704 تەنها فایلە ناوخۆییە sanitized ـەکان دەخوێنێتەوە. بەڵام پاککردنەوەی HEAD مێژووی Git، SHAی کۆن، fork و clone لانا‌بات. بەپێی ڕێنمایی GitHub، history rewrite کاریگەرییەکی گەورەی لەسەر commit SHA، PR، clone و force-push هەیە؛ بۆیە هیچ history rewrite یان force-push نەکرا و پێویستی بە ڕەزامەندیی ڕوونی خاوەن repo هەیە.
+- assessment ـە نمرەدارەکان تا دووبارە دانانی وەڵامەکان و scoringی server-side ناچالاک دەمێننەوە. وردەکاری لە بەشی ٣٥ی پاشکۆی #773 زیاد کرا.
