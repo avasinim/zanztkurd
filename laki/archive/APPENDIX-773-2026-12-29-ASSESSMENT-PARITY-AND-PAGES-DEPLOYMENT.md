@@ -584,3 +584,9 @@
 - Artifactی Stage ID `18218354079` سەربەخۆ داگیرا و پشکنرا: 296 entries، 1,068,101 bytes، SHA-256 `0a176ae927670ab8c1ae3cf053fef93f20970b47b5ee8b5e881182042adeff05`؛ 66 learner Markdown، 0 assessment JSON، 0 configured answer-key markers، blank answer-table templateەکان پارێزراون، Laki reader raw GitHub fetchی تێدا نییە.
 - Audit هێشتا `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked` نیشان دەدات؛ deployment `not_performed` و Pages settings `unchanged` ـە.
 - PR #705 هێشتا open/Draft و merge نەکراوە. ئەم artifact ـە تەنها candidateی staging ـە. هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+## ٧٠. artifactی دوایین پاش کۆمیتی پاشکۆی ٦٩ (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە headی `f2b84efe02eae03bb199eef759880916a61f1078` هەموو ٤ workflow completed/success بوون: Stage `52699611752`، Laki pathway `52699611786`، preview-adapter `52699611718`، validate `52699611785`؛ Supabase Preview skipped بوو.
+- Artifactی Stage ID `18220090617` داگیرا و سەربەخۆ پشکنرا: 296 entries، 1,068,101 bytes، SHA-256 `fa6603338ef81d98df8b488f199c3b675238889dd2184a0d4f1c15f11d63623e`؛ 66 learner Markdown، 0 assessment JSON، 0 configured answer-key markers، blank answer-table templateەکان پارێزراون و Laki reader raw GitHub fetchی تێدا نییە.
+- Audit: `source_answer_key_exposure_count=66`، `public_draft_answer_key_gate=blocked`، `deployment=not_performed`، `pages_settings=unchanged`.
+- PR #705 هێشتا open/Draft و merge نەکراوە؛ candidateی staging بە deployment ناژمێردرێت. هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
