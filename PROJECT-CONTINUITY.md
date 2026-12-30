@@ -812,3 +812,12 @@
 - Appendix §79 and this continuity record were committed; latest PR #705 head `a7a29076cc29a92d8b37ef1c1ce00f1a5d43ec3e` has all four workflows completed/success: Stage 52703815487 (#244), Laki runtime preview 52703815413 (#674), lesson navigation 52703815419 (#9214), Laki pathway 52703815501 (#4706).
 - Stage #244: 13 unit tests passed; 66 source and 66 sanitized drafts; 0 remaining key markers; 65 linked learner Markdown; 0 assessment JSON in candidate; source answer-key gate remains blocked; status staged_not_deployed.
 - Artifact 18221741025 was produced by the docs-head Stage run; the code-equivalent artifact from Stage #243 was independently inspected and its SHA-256 and content-preservation checks are recorded in Appendix §79. No deployment, merge, Pages setting, source cleanup, Git-history rewrite, force-push, Supabase, production DB, or student data changes.
+
+
+### 2026-12-30 — Per-file deletion audit and rubric preservation (Appendix §80)
+- Added `sanitize_with_audit()` and per-file provenance to the Stage report: source/sanitized line counts, removed-line counts, reasons and line ranges for all 66 drafts, without printing removed answer content.
+- Found and fixed a second block-boundary issue: rubrics, assessment criteria, later tasks and teacher notes following a bold answer-key section were being dropped. `BOLD_SECTION_BOUNDARY` now ends the answer block at a new standalone bold non-key heading.
+- Final code/test head `3c99a4febba19935a31350bbbfea8e2d9ee0528d`: 15 tests passed; all four workflows successful (Stage 52704495617, runtime 52704495589, navigation 52704495611, pathway 52704495606).
+- Per-file report: 66 source/sanitized drafts, 1,171 removed lines (69 answer headings, 477 heading-block lines, 156 answer lines, 64 explicit key headings, 398 bold answer-block lines, 7 answer-table lines); 0 remaining key markers.
+- Artifact 18221601540 independently inspected: 295 entries, 65 linked learner Markdown, 0 explicit answer labels/key headings/correctOption/grading explanation; SHA-256 `6168a10558e5c6399418e3ba14b6c74d953acb6a5bdc7bb6b392578df68c9129`. Rubrics and task prompts verified retained in Lesson 05, Lesson 06 and Text Composition.
+- Audit remains staged_not_deployed; source answer-key exposure 66 and public assessment JSON 49 remain, gate blocked. PR #705 open/Draft/unmerged. No source cleanup, Git-history rewrite, force-push, merge, deployment, Pages settings, Supabase, production DB, or student data changes.
