@@ -774,3 +774,7 @@
 - Artifact 18219772721 independently inspected: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 configured answer-key markers; Laki reader has no raw GitHub fetch. SHA-256 2fe24a54864ba99f1b2533dcd9d14a91f2c7c5a97cd84017ad283806677f0ebb.
 - Candidate audit still states source exposure count 66 and publication gate blocked; artifact is staged, not deployed. PR #705 remains open/Draft/unmerged. No main/Pages/DB/student data/history rewrite changes.
 - Appendix §74 commit: 19e4105bb5ec452667e72a89cdd6a7a93067a4cc.
+### 2026-12-30 — CI rechecked after Appendix §74 (Appendix §75)
+- Head 7a75e510da0785997938e99f1e55c91a76b74a51: validate 52700657318, Stage 52700657355, preview-adapter 52700657110 all success. Laki pathway was not triggered for this docs-only commit; Supabase Preview skipped.
+- This validates docs/Stage workflow only, not a deployment or source/history cleanup. PR #705 remains open/Draft/unmerged. No main/Pages/DB/student data/history rewrite changes.
+- Appendix §75 commit: 53187fed50d87498955b528cb12f12e66155c450.
