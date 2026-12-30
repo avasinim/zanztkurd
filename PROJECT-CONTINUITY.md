@@ -636,3 +636,7 @@
 ## نوێکردنەوەی بەردەوامی — 2026-12-30 (Stage run171)
 - PR #705 head `185b446aebcc5b4f65b12c2aa5d19228fc458276`; Stage run171 سەرکەوتوو و artifact ID 18217860756 پشکنرا: 230 entries، 0 assessment JSON، تەنها laki/reader.html؛ raw.githubusercontent.com/…/laki/learner-drafts/ هێشتا لە readerدا هەیە و local learner-drafts لە artifactدا نییە. deployment HOLD.
 - Laki preview run601 و pathway run4633 success؛ navigation run9141 لە کاتی پشکنین in_progress بوو. وردەکاری لە بەشی ٥١ی پاشکۆی #773.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (navigation CI complete)
+- چوار CI checkی کۆمیتی `185b446aebcc5b4f65b12c2aa5d19228fc458276` هەموویان success بوون، لەوانە navigation run9141. ئەمە deployment نییە؛ gapی reader raw-source و نەبوونی local learner payload هێشتا ماوە. بەشی ٥٢ی پاشکۆی #773.
