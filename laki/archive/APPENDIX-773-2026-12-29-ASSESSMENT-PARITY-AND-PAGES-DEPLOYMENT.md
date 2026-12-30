@@ -541,3 +541,10 @@
 - Inventoryی API بە تەواوی 791 Actions artifactی نەسڕاوە/نەexpired نیشان دا لە 8 پەڕەدا؛ قەبارەی کۆیی 864,841,382 bytes. ناوی artifactەکان: 574 `laki-test-only-preview`، 124 `curated-pages-candidate-without-laki-assessments`، 53 candidateی کۆن، 9 `github-pages` و 31 artifactی تر. ژمارەکان snapshotی ئەم پشکنینەن؛ ناوی artifact بە تەنیا ناوەڕۆکی فایلەکە پشتڕاست ناکاتەوە.
 - Fork inventory هێشتا ناتەواوە: GitHub connector بۆ `/forks` وەڵامی 400/endpoint-not-allowed دەدات؛ ئەمە بەڵگەی نەبوونی fork نییە. هیچ artifactێک نەسڕایەوە؛ هیچ fork/branch/ref/history/PR، main، Pages setting، deployment، Supabase، production DB یان student data دەستکاری نەکرا.
 - دەرئەنجام: Pages deploymentی دوایین پشتڕاستکراو هێشتا 49 answer-key JSON و readerی raw-source لە artifactی خۆیدا هەیە. PR #705ی candidateی sanitized هێشتا Draft/open و merge نەکراوە؛ تا چاکسازیی source/history و Pages source/owner gate، deploymentی نوێ ناکرێت.
+## ٦٤. artifactی دوایین PR #705 دووبارە پشکنرا و CIی کۆتایی (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- PR #705 لە headی `9bb011f8c07e740b724e2fbbc400a938ea9f03bc` هێشتا open/Draft و merged=false ـە. هەموو ٤ workflowی پەیوەندیدار completed/success بوون: Stage `52697925640`، validate `52697925576`، preview-adapter `52697925686`، Laki pathway `52697925616`.
+- Artifactی Stage run، ID `18217868491`، داگیرا و سەربەخۆ پشکنرا: 296 entries، 1,060,747 bytes، SHA-256 `e680f8ceec078d2d9fe3dbcee7c3836035ac867c33cf3ba340db63127fb9aa57`؛ 66 learner Markdown، 0 assessment JSON، 0 فایل بەتاڵ، 0 hit بۆ markerە دیاریکراوەکانی کلیلی وەڵام؛ reader raw GitHub URLی تێدا نییە و local same-origin fetch بەکاردێنێت.
+- Audit: `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked`؛ `deployment=not_performed` و `pages_settings=unchanged`.
+- ئەم candidateیە هێشتا تەنها لە PR ـە و لە main/deployed Pagesدا نییە. main هێشتا `25a4507de2a76855b5e7d618d8b3a1434a5800dd` ـە؛ دوایین Pages deploymentی پشتڕاستکراو run 6344 ـە و artifactەکەی 49 assessment JSONی هەڵگری answer key لەخۆگرتووە (بەشی ٦٣).
+- هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
