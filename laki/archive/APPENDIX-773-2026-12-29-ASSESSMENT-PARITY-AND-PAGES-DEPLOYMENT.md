@@ -572,3 +572,9 @@
 - Audit: `source_assessment_json_count=49`، `candidate_assessment_json_count=0`، `source_answer_key_exposure_count=66`، `public_draft_answer_key_gate=blocked`، `deployment=not_performed`، `pages_settings=unchanged`.
 - ئەم artifact ـە candidateی staging ـە و deployment نییە. 66 source Markdown و 49 assessment JSON هێشتا لە repositoryی گشتی و Git historyدا دەرکەوتوون؛ بۆیە scored assessments و deploymentی نوێ هێشتا HOLD ـن.
 - هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+## ٦٨. دووبارە پشتڕاستکردنەوەی headی PR #705 و artifactی Stage (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە headی `3f79c5156c33925d7ca3931a14758d72ef63cc95` هەموو ٤ check completed/success بوون: Stage `52699289167`، Laki pathway `52699289213`، preview-adapter `52699289215`، validate `52699289161`؛ Supabase Preview skipped بوو.
+- Artifactی Stage ID `18218984594` سەربەخۆ داگیرا و پشکنرا: 296 entries، 1,068,101 bytes، SHA-256 `eccc6bd748a669f45f3ccba0da7edf65236b49dea82734dd17032f0d44de1264`؛ 66 learner Markdown، 0 assessment JSON، 0 configured answer-key markers، دوو blank answer-tableی ڕاهێنان پارێزراون، و Laki reader raw GitHub fetchی تێدا نییە.
+- Audit هێشتا `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked` نیشان دەدات؛ deployment `not_performed` و Pages settings `unchanged` ـە.
+- PR #705 هێشتا open/Draft و merge نەکراوە. ئەم artifact ـە candidateی staging ـە، نە Pages deployment. هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
