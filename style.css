@@ -3588,6 +3588,7 @@ footer .v2-footer-social .v2-social-link-copy,footer .v2-footer-social .v2-socia
 /* Academic source register and restrained editorial credit for Kelhuri orthography lessons */
 .lesson-compiler-credit{display:flex;flex-wrap:wrap;align-items:center;gap:.45rem .7rem;margin:1.45rem 0 0;padding:.9rem 1rem;border:1px solid rgba(41,75,59,.16);border-inline-start:4px solid var(--av-copper,#b47d49);border-radius:12px;background:linear-gradient(110deg,#fffefa,#f1eee5);color:#354b3d;font-size:.9rem;font-weight:600;text-align:right;line-height:1.8;box-shadow:0 5px 16px rgba(36,41,35,.035)}
 .lesson-compiler-credit-label{color:#7b6546;font-size:.78rem;font-weight:750;letter-spacing:.015em}
+.lesson-compiler-credit-label::after{content:":";margin-inline-start:.12em}
 .lesson-compiler-credit-name{color:#294b3b!important;font-weight:850;text-decoration:underline;text-decoration-color:rgba(180,125,73,.55);text-underline-offset:3px}
 .lesson-compiler-credit-name:hover{text-decoration-color:#b47d49}
 .lesson-compiler-credit-name:focus-visible{outline:2px solid #b47d49;outline-offset:3px;border-radius:3px}
