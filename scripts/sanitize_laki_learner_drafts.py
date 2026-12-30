@@ -24,10 +24,10 @@ LINE_KEY = re.compile(
     re.I,
 )
 BOLD_KEY_HEADING = re.compile(
-    r"^\s*\*\*(?:" + KEY_TERMS + r"|وەڵام)[^*]*\*\*", re.I
+    r"^\\s*\\*\\*(?:کلیلی[\\s‌]*[^*]*|کلیلەوەڵام|وەڵامی[\\s‌]*ڕێنمایی[^*]*|answer[\\s_-]*(?:key|section)[^*]*)\\*\\*\\s*$", re.I
 )
 PLAIN_KEY_HEADING = re.compile(
-    r"^\s*(?:" + KEY_TERMS + r"|وەڵام)\s*[:：]?\s*$", re.I
+    r"^\\s*(?:کلیلی[\\s‌]*[^*]*|کلیلەوەڵام|answer[\\s_-]*(?:key|section))\\s*[:：]?\\s*$", re.I
 )
 SOURCE_KEY_MARKERS = re.compile(
     r"(?:" + KEY_TERMS + r")|(?:\*{1,3}|_{1,3})?\s*(?:وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：](?:\*{1,3}|_{1,3})?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|"
