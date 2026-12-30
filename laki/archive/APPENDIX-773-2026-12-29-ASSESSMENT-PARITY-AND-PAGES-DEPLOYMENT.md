@@ -55,3 +55,9 @@
 - ٤ workflowی CI لە headی `b7b4353e383502fa42d7543012471ed39923a1a1` سەرکەوتوون. کۆمێنتی پشکنینی سەرچاوە لە PR #596 تۆمار کرا.
 - PR #596 هێشتا open و non-draft ـە، بەڵام GitHub `mergeable=false` نیشان دەدات؛ merge نەکراوە. پێویستە دوای چارەسەری Pages و نوێکردنەوەی base، diff و CI دووبارە بپشکنرێن.
 - هیچ production DB، student data، Supabase، migration یان deployment setting دەست‌کاری نەکرا.
+
+## ١٠. پشتڕاستکردنەوەی CI — 2026-12-30
+- PR #705، head `901c5f23d7044887f0cc5bbe5cdc98db86e7d507`: چوار workflowی `Validate Avasin Laki pathway integration`، `Validate lesson navigation`، `Validate Laki test-only runtime preview` و `Stage curated GitHub Pages without Laki assessment keys` هەموویان `completed/success` بوون.
+- PR #704، head `e601e7e66bc973292c508266f49e3f931ee2c07d`: هەمان چوار workflow `completed/success` بوون.
+- هەردوو PR کراوە و Draftن؛ هیچ یەکێک merge نەکراوە. ئەم ئەنجامە تەنها بۆ کۆمیتە دیاریکراوەکانە، نەک بۆ کۆمیتی دوای ئەم پاشکۆیە.
+- Pages Source بۆ GitHub Actions پشتڕاست نەکراوەتەوە؛ هیچ deploymentێکی نوێ یان routeی زیندوو پشتڕاست نەکراوە. هیچ production DB، student data، Supabase یان migration دەست‌کاری نەکرا.
