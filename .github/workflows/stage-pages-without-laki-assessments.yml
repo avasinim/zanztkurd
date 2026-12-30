@@ -9,6 +9,8 @@ on:
       - "laki-course-2.html"
       - "courses/kelhuri-grammar/**"
       - "docs/**"
+      - "scripts/sanitize_laki_learner_drafts.py"
+      - "tests/test_laki_learner_draft_sanitizer.py"
       - ".github/workflows/stage-pages-without-laki-assessments.yml"
   workflow_dispatch:
 
@@ -21,6 +23,24 @@ jobs:
     steps:
       - name: Checkout candidate source
         uses: actions/checkout@v4
+      - name: Verify learner-source answer-key sanitization
+        shell: bash
+        run: |
+          set -euo pipefail
+          python tests/test_laki_learner_draft_sanitizer.py
+          python scripts/sanitize_laki_learner_drafts.py \\
+            --source laki/learner-drafts \\
+            --output "${RUNNER_TEMP}/laki-sanitized-audit" \\
+            --expected-count 66 > "${RUNNER_TEMP}/laki-source-audit.json"
+          python - "${RUNNER_TEMP}/laki-source-audit.json" <<'PY'
+          import json, sys
+          report = json.load(open(sys.argv[1], encoding="utf-8"))
+          assert report["sourceDraftCount"] == 66
+          assert report["sanitizedDraftCount"] == 66
+          assert report["sourceFilesWithKeyMarkers"] == 0, report["sourceFilesWithKeyMarkers"]
+          assert report["remainingKeyMarkerCount"] == 0
+          print("PASS: all 66 source learner drafts are free of configured answer-key markers.")
+          PY
       - name: Build curated, non-deployed Pages candidate
         shell: bash
         run: |

@@ -98,13 +98,6 @@
 أ) بەڵێ  
 ب) نەخێر
 
-## 11. کلیلەوەڵام
-١) أ  
-٢) ب  
-٣) ب  
-٤) أ  
-٥) ب
-
 ## 12. سەرچاوە و خوێندنەوە
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. DOI: 10.20378/irb-51703.
 2. Ahmadi, Sina, Zahra Azin, Sara Belelli & Antonios Anastasopoulos. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the Second Workshop on NLP Applications to Field Linguistics*, 52–63. DOI: 10.18653/v1/2023.fieldmatters-1.7.
