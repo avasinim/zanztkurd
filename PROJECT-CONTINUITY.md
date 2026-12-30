@@ -448,3 +448,7 @@
 ## نوێکردنەوەی بەردەوامی — 2026-12-30 (CIی کۆمیتی 81088075)
 - چوار workflowی کۆمیتی `81088075e7b79ea72524eca04592dfeb9988f4d1` completed/success بوون (runs 100، 528، 9068، 4560)؛ وردەکاری لە بەشی ٢٠ی پاشکۆی #773 تۆمار کرا.
 - PR #705 هێشتا Draft/open و merge نەکراوە؛ Pages Source و live routes پشتڕاست نەکراونەتەوە. هیچ deployment یان production data change ئەنجام نەدرا.
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (CIی کۆمیتی b946431e)
+- چوار workflowی کۆمیتی `b946431e8e44d874f64e21b77186cbae8b39d624` completed/success بوون (runs 9069، 4561، 101، 529)؛ وردەکاری لە بەشی ٢١ی پاشکۆی #773 تۆمار کرا.
+- ئەمە بەڵگەی CI ـە، نەک deploymentی Pages یان گۆڕینی Pages Source. هیچ production DB، migration، student data یان scored assessment activation نەکرا.
