@@ -46,6 +46,34 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertIn("## سەرچاوەکان", cleaned)
         self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
 
+    def test_removes_assessment_key_headings_rubrics_and_option_answers(self):
+        source = (
+            "## ڕاهێنان\\n"
+            "پرسیار: کامەیان دروستە؟\\n"
+            "## کلیلی کۆکراوەی تاقیکردنەوە\\n"
+            "A) وەڵامی نهێنی\\n"
+            "## پوختە\\n"
+            "پرسیارەکان بمێننەوە.\\n"
+            "**کلیلی پێوەری کار:** وەڵامی باش ئەمەیە.\\n"
+            "تاقیکردنەوەی ٤، وەڵامی C.\\n"
+            "### کلیلی هەڵسەنگاندن\\n"
+            "- ٢ خاڵ: وەڵامی دروست.\\n"
+            "## سەرچاوەکان\\n"
+            "کتێب.\\n"
+        )
+        cleaned = sanitize(source)
+        self.assertIn("پرسیار: کامەیان دروستە؟", cleaned)
+        self.assertIn("## پوختە", cleaned)
+        self.assertIn("پرسیارەکان بمێننەوە.", cleaned)
+        self.assertIn("## سەرچاوەکان", cleaned)
+        self.assertNotIn("A) وەڵامی نهێنی", cleaned)
+        self.assertNotIn("کلیلی کۆکراوە", cleaned)
+        self.assertNotIn("کلیلی پێوەری کار", cleaned)
+        self.assertNotIn("وەڵامی C", cleaned)
+        self.assertNotIn("کلیلی هەڵسەنگاندن", cleaned)
+        self.assertNotIn("وەڵامی دروست", cleaned)
+        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+
     def test_removes_inline_bold_guided_answer_section(self):
         source = (
             "## ڕاهێنان\n"
