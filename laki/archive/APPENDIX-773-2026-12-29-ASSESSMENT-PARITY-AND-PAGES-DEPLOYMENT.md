@@ -125,3 +125,10 @@
 - کۆمیتی `81088075e7b79ea72524eca04592dfeb9988f4d1` چوار workflowی `completed/success` هەبوو: curated Pages staging (run 100)، Laki test-only runtime preview (run 528)، lesson navigation (run 9068)، و Laki pathway integration (run 4560).
 - ئەم ئەنجامە بۆ هەمان head پشتڕاستە؛ هیچ deploymentی Pages یان گۆڕینی Pages Source لێوە ناسەلمێنرێت.
 - PR #705 هێشتا open/Draft و merged=false ـە. هیچ production DB، migration، student data، secret یان scored assessment activation نەکرا.
+
+
+## ٢١. CIی سەرکەوتوو بۆ کۆمیتی نوێی بەردەوامی — 2026-12-30
+- کۆمیتی `b946431e8e44d874f64e21b77186cbae8b39d624` چوار workflowی `completed/success` هەبوو: lesson navigation (run 9069)، Laki pathway integration (run 4561)، curated Pages staging (run 101)، و Laki test-only runtime preview (run 529).
+- ئەم ئەنجامە تەنها بۆ headی دیاریکراوە؛ deploymentی Pages، گۆڕینی Pages Source یان live route لێوە پشتڕاست ناکرێنەوە.
+- PR #705 لە پشکنینی پێشوو open/Draft و merged=false بوو؛ دۆخی نوێی PR لە دوای ئەم CI ـەدا دەبێت جیاواز پشتڕاست بکرێتەوە.
+- هیچ production DB، migration، student data، secret یان scored assessment activation نەکرا.
