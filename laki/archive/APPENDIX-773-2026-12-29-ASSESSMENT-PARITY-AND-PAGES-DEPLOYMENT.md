@@ -564,3 +564,11 @@
 - Workflowی Stage بۆ گۆڕانکاریی sanitizer و test فایلەکان trigger دەبێت. تا ئەم head ـە نوێیە workflow ـی نوێ هێشتا لە پشکنینی ئەم پاشکۆیەدا completed/successی وەرنەگرتووە؛ پێویستە CIی دواتر پشتڕاستی بکات.
 - سنووری بەڵگە: ئەم فلتەرە pattern-based ـە و دەتوانێت ناوەڕۆکی نیشانەنەکراوی وەڵام نەناسێتەوە. پشکنینی 66 فایلەکە و تاقیکردنەوە syntheticەکان بە تەنیا سەلمێنەری پاراستنی ماناییی تەواو نین. تا پشکنینی artifactی نوێ و remediationی source/Git history، deployment HOLD ـە.
 - هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+## ٦٧. پشکنینی artifactی نوێ دوای پاراستنی خشتەی ڕاهێنان (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە headی `e46272527968462f3f4a1ec55160c1e0e77541e9` هەموو ٤ workflow completed/success بوون: Stage `52699136281`، Laki pathway `52699136307`، preview-adapter `52699136303`، validate `52699136300`؛ Supabase Preview بە ئەنقەست skipped بوو.
+- Stage artifact ID `18218678717` داگیرا و سەربەخۆ پشکنرا: 296 entries، 1,068,101 bytes، SHA-256 `4f4d907f2eae6c34ae89bd7210c0056c958d6d61e12abe13e8d888759e98ec09`؛ 66 learner Markdown، 0 assessment JSON، 0 configured answer-key markers لە کۆپییە پاککراوەکاندا.
+- دوو خشتەی ڕاهێنانی blank لە Course 1 لە artifactدا پارێزراون؛ ئەمە پشتڕاست دەکاتەوە کە فلتەر تەنها answer-columnی پڕکراو لادەبات. `laki/reader.html` raw.githubusercontent.comی تێدا نییە و same-origin fetch بەکاردێنێت.
+- Audit: `source_assessment_json_count=49`، `candidate_assessment_json_count=0`، `source_answer_key_exposure_count=66`، `public_draft_answer_key_gate=blocked`، `deployment=not_performed`، `pages_settings=unchanged`.
+- ئەم artifact ـە candidateی staging ـە و deployment نییە. 66 source Markdown و 49 assessment JSON هێشتا لە repositoryی گشتی و Git historyدا دەرکەوتوون؛ بۆیە scored assessments و deploymentی نوێ هێشتا HOLD ـن.
+- هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
