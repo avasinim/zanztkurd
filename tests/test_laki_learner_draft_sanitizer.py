@@ -29,6 +29,23 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
         self.assertNotIn("A. یەکەم", cleaned)
         self.assertIn("## سەرچاوەکان", cleaned)
 
+    def test_removes_plain_unformatted_answer_key_section(self):
+        source = (
+            "## ڕاهێنان\n"
+            "پرسیار: فۆنیم چییە؟\n"
+            "کلیلی وەڵام:\n"
+            "A. یەکەی سیستەمی دەنگە.\n"
+            "B. پیتێکی نووسراوە.\n"
+            "## سەرچاوەکان\n"
+            "کتێب\n"
+        )
+        cleaned = sanitize(source)
+        self.assertIn("پرسیار:", cleaned)
+        self.assertNotIn("A. یەکەی سیستەمی دەنگە.", cleaned)
+        self.assertNotIn("B. پیتێکی نووسراوە.", cleaned)
+        self.assertIn("## سەرچاوەکان", cleaned)
+        self.assertFalse(SOURCE_KEY_MARKERS.search(cleaned))
+
     def test_keeps_ordinary_discussion_of_the_word_answer(self):
         source = "## وانە\nوشەی وەڵام لە گفتوگۆدا بەکاردێت.\n"
         cleaned = sanitize(source)
