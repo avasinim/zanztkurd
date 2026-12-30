@@ -147,7 +147,7 @@
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. DOI: 10.20378/irb-51703. بۆ پێکهاتەی وشە و مۆرفۆلۆژیی شێوەزاری هەرسین؛ نابێت بەبێ بەڵگە بۆ هەموو لەکی گشتێندرێت.
 - Ahmadi, Sina; Azin, Zahra; Belelli, Sara; Anastasopoulos, Antonios. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the Second Workshop on NLP Applications to Field Linguistics*, pp. 52–63. https://aclanthology.org/2023.fieldmatters-1.7/.
 
-**دۆخی دەقی فێرخواز:** ڕێکاری پۆلێنکردن، نموونە سەرچاوەدارەکان، ڕاهێنان، کلیلی وەڵام و rubric بە سۆرانی ئامادەن. هیچ وشەی لەکی، پێکهاتەی نوێ یان یاسای بۆشایی لێرەدا پەسەند ناکرێت. پێداچوونەوەی مامۆستا/قسەکەر تەنیا بۆ بانگەشەی تایبەتی زمانەوانی کە بەڵگەی زیاتر پێویست بێت دەمێنێتەوە؛ ئەمە مەرجی گشتیی تەواوکردنی دەقی سۆرانی نییە.
+**دۆخی دەقی فێرخواز:** ڕێکاری پۆلێنکردن، نموونە سەرچاوەدارەکان، ڕاهێنان و rubric بە سۆرانی ئامادەن. هیچ وشەی لەکی، پێکهاتەی نوێ یان یاسای بۆشایی لێرەدا پەسەند ناکرێت. پێداچوونەوەی مامۆستا/قسەکەر تەنیا بۆ بانگەشەی تایبەتی زمانەوانی کە بەڵگەی زیاتر پێویست بێت دەمێنێتەوە؛ ئەمە مەرجی گشتیی تەواوکردنی دەقی سۆرانی نییە.
 
 ## ١٣. پێوەری هەڵسەنگاندنی کاری بەڵگەیی — ١٠ خاڵ
 
