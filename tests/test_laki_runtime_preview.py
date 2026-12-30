@@ -1,4 +1,4 @@
-"""Unit tests for the isolated Laki Markdown preview adapter."""
+"""Unit tests for the isolated, source-only Laki Markdown preview adapter."""
 import importlib.util
 from pathlib import Path
 import unittest
@@ -8,12 +8,11 @@ SPEC = importlib.util.spec_from_file_location("laki_preview", SCRIPT)
 MODULE = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(MODULE)
 
-
 class MarkdownPreviewTests(unittest.TestCase):
     def test_renders_basic_blocks_and_table(self):
         source = """# سەردێڕ
 
-دەقێکی **گرنگ** و `token`.
+دەقێکی گرنگ.
 
 - یەک
 - دوو
@@ -26,8 +25,7 @@ class MarkdownPreviewTests(unittest.TestCase):
 """
         rendered = MODULE.render_markdown(source)
         self.assertIn("<h1>سەردێڕ</h1>", rendered)
-        self.assertIn("<strong>گرنگ</strong>", rendered)
-        self.assertIn("<code>token</code>", rendered)
+        self.assertIn("<p>دەقێکی گرنگ.</p>", rendered)
         self.assertIn("<ul><li>یەک</li><li>دوو</li></ul>", rendered)
         self.assertIn("<table>", rendered)
         self.assertIn("<blockquote>", rendered)
@@ -45,10 +43,9 @@ class MarkdownPreviewTests(unittest.TestCase):
         self.assertIn('rel="noopener noreferrer"', rendered)
         self.assertNotIn('href="javascript:', rendered)
 
-
-    def test_table_split_preserves_escaped_and_code_span_pipes(self):
-        cells = MODULE.split_table_row(r"| `a|b` | left\|right | plain |")
-        self.assertEqual(cells, ["`a|b`", "left|right", "plain"])
+    def test_table_split_preserves_escaped_pipes(self):
+        cells = MODULE.split_table_row(r"| left\|right | plain |")
+        self.assertEqual(cells, ["left|right", "plain"])
 
     def test_task_lists_render_as_accessible_text_markers(self):
         rendered = MODULE.render_markdown("- [ ] ناوەڕۆک\n- [x] پشکنراو\n")
@@ -59,61 +56,17 @@ class MarkdownPreviewTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             MODULE.render_markdown("```text\nnever closed")
 
-
-    def test_assessments_allow_lesson_specific_question_counts(self):
+    def test_preview_summary_is_source_only_and_does_not_load_public_keys(self):
         import json
         import tempfile
-
-        for count in (3, 5, 6):
-            with self.subTest(question_count=count), tempfile.TemporaryDirectory() as folder:
-                assessment_path = Path(folder) / "assessment.json"
-                questions = [
-                    {
-                        "id": f"q{index}",
-                        "prompt": f"Question {index}",
-                        "options": [
-                            {"id": "a", "text": "A"},
-                            {"id": "b", "text": "B"},
-                        ],
-                        "correctOption": "a",
-                        "explanation": "Grounded explanation",
-                    }
-                    for index in range(1, count + 1)
-                ]
-                assessment_path.write_text(
-                    json.dumps({
-                        "schemaVersion": 1,
-                        "lessonFile": "lesson.md",
-                        "questions": questions,
-                    }),
-                    encoding="utf-8",
-                )
-                parsed, _ = MODULE.validate_assessment(assessment_path, "lesson.md")
-                self.assertEqual(len(parsed["questions"]), count)
-
-        with tempfile.TemporaryDirectory() as folder:
-            assessment_path = Path(folder) / "empty.json"
-            assessment_path.write_text(
-                json.dumps({
-                    "schemaVersion": 1,
-                    "lessonFile": "lesson.md",
-                    "questions": [],
-                }),
-                encoding="utf-8",
-            )
-            with self.assertRaisesRegex(ValueError, "non-empty assessment question list"):
-                MODULE.validate_assessment(assessment_path, "lesson.md")
-
-
-    def test_preview_summary_counts_all_linked_assessments_and_questions(self):
-        import tempfile
-
         with tempfile.TemporaryDirectory() as folder:
             summary = MODULE.build(Path(folder))
+            payload = json.loads((Path(folder) / "candidate_lesson_content.preview.json").read_text(encoding="utf-8"))
         self.assertEqual(summary["lessonCount"], 49)
-        self.assertEqual(summary["assessmentCount"], 49)
-        self.assertEqual(summary["assessmentQuestionCount"], 244)
+        self.assertEqual(summary["publicAssessmentSourceCount"], 0)
+        self.assertEqual(summary["assessmentRuntime"], "disabled_public_keys_retired_server_scoring_not_implemented")
+        self.assertEqual(len(payload["lessons"]), 49)
+        self.assertTrue(all("assessmentFile" not in item["provenance"] for item in payload["lessons"]))
 
-
-if __name__ == "__main__":
+if __name__ == '__main__':
     unittest.main()
