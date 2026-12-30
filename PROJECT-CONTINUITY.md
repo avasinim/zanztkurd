@@ -640,3 +640,9 @@
 
 ## نوێکردنەوەی بەردەوامی — 2026-12-30 (navigation CI complete)
 - چوار CI checkی کۆمیتی `185b446aebcc5b4f65b12c2aa5d19228fc458276` هەموویان success بوون، لەوانە navigation run9141. ئەمە deployment نییە؛ gapی reader raw-source و نەبوونی local learner payload هێشتا ماوە. بەشی ٥٢ی پاشکۆی #773.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (فایلە ڕاستەقینە هەڵگری answer key)
+- لە PR #144دا 9 فایل بە ناوەڕۆکی تەواو پشتڕاستکرانەوە: 6 pilotی وانەکانی 3،5،6،7،8،9؛ Harsini Word Formation Assessment Bank؛ و دوو TeacherKeyی Laki کە confidential/internal draftن. PR #144 هیچ assessment JSONێکی لە patchدا نەگۆڕیوە.
+- PR #151: لە 98 patchدا هیچ زیادکردنی ڕاستەوخۆی Teacher key/correctOption/correct answer نەدۆزرایەوە؛ باسەکان پلانی داهاتوو بوون. سنووری ئەم دەرئەنجامە diffی ئەم PRەیە، نەک هەموو refs/history.
+- وردەکاری و لیستی 9 فایل لە بەشی ٥٣ی پاشکۆی #773. هیچ فایلێک نەسڕایەوە و هیچ history rewrite/force-push/deployment/DB change نەکرا.
