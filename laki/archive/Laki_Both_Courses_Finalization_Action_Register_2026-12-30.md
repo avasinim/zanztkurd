@@ -739,3 +739,16 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - تەنیا پاشکۆی ئەرشیف زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون؛ چالاکسازی نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٤٩. پشکنینی سەرچاوەیی وانەی ٢٢ — کرداری خاوەندارێتی dāštin / dir- — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- ڕەشنووسی main: `laki/learner-drafts/Course2_Lesson22_Harsini_Possessive_Verb_Dastin_Dir_Learner_Draft_2026-12-21.md`؛ SHA: `52fccd3c49b79aa8f1d2ec4d8b77c2b252cc5f51`.
+- پاشکۆی بەراوردی سەرچاوە: `laki/archive/Course2_Lesson22_Possessive_Verb_Dastin_Dir_Source_Crosscheck_2026-12-30.md`؛ کۆمیت: `575626ff2e3ef9853e75011ac9574bbcaebd5c27`.
+- پشتڕاستکراوە: بنەڕەتی ڕابردوو `dāšt-` و بنەڕەتی ئێستا `dir-`؛ خشتەی ئێستای ئاماژەیی، نەفیی ئێستا، ڕابردووی سادە و Present Subjunctive لەگەڵ Belelli (2021) هاوتان. 2SG و 3SGی ئێستا هاوشێوەن؛ Present Subjunctive لە ڕووی فۆرمەوە لە Pluperfect جیا ناکرێتەوە.
+- کێشەی citation: §3.1.3.2 pp.77–79 بەشی indefinite marker ـە، نەک بەشی گەردانی کردار؛ citationی خشتەکانی کردار دەبێت بۆ §3.13.1.2، §3.13.6.1، §3.13.6.2 و §3.13.7.1 بگوازرێتەوە.
+- نموونەی (46)ی ڕەشنووس `dit-īk=a māɫ dir-in` لەگەڵ نموونەکانی پشکنراوی پەڕەی 79 یەک ناگرێتەوە؛ بە HOLD دانرا. نموونەی (49)ی `pišī gwijīn-e dir-ī` لە سەرچاوەدا هەیە، بەڵام segmentation/glossی ڕەشنووس پێویستی بە ڕێکخستنەوە هەیە.
+- بانگەشەی progressive و نموونەکانی (383)–(386) تا پشکنینی تەواوی pp.189–190 و Fattah (2000:505) بە HOLD ماونەتەوە.
+- ئەم پاشکۆیە تەنیا لە برانچی archive ـە؛ main، Pages، Supabase، runtime، enrollment و learner progress نەگۆڕدراون. چالاکسازی پشتڕاست نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
