@@ -843,3 +843,12 @@
 - سێ path ـی دیاریکراوی سەرەوە بە جیا لە main هەڵپشکنران و هەموویان 404 بوون؛ بۆیە ئەو فایلانە لەو path ـانەدا لە main نیین. ئەمە بەڵگەی پاکبوونەوەی تەواوی مێژووی Git، branch، fork، cache یان clone نییە.
 - تێبینیی پاراستن لە گفتوگۆی PR #144 زیاد کرا؛ PR هەروا closed/unmerged دەمێنێتەوە. هیچ فایلێک لە branch ـە کۆنەکە نەسڕدرایەوە و هیچ history rewrite، force-push یان branch deletion نەکرا.
 - PR #596یش بەهۆی archiveی هەڵگری کلیلی وەڵامی assessment داخرا؛ تێبینیی ئاسایش لە گفتوگۆی ئەو PR ـە تۆمار کرا. ئەم داخستنەکانە تەنیا ڕێگری لە mergeی هەڵە دەکەن، نەک لە دەستگەیشتنی مێژوویی.
+
+
+## ٩٨. چاککردنی detector بۆ کلیلی ڕاست/هەڵە لە دەقی چەند‌هێڵی — PR #721 (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- پشکنینی کۆد دەرخستی کە regexی هێڵی ژمارەدار/ڕاست-هەڵە لە پشکنینی دەقی تەواوی پاشکۆدا بە multiline mode نەبوو؛ بۆیە هێڵی کلیلی وەڵام کە لە دوای heading دەهات، لە auditی سەرچاوەدا دەیتوانی لە پشکنین دەربچێت.
+- detectorی sanitizer و public marker audit بە multiline matching نوێ کرانەوە؛ تاقیکردنەوەی sanitizer زیاد کرا بۆ لابردنی هێڵەکانی ڕاست/هەڵە لە ناو دەقی چەند‌هێڵی، و تاقیکردنەوەی publication audit گۆڕدرا بۆ ئەوەی heading پێش هێڵەکانی کلیلی وەڵام دابنرێت.
+- PR #721 تەنیا سێ فایل گۆڕی: sanitizer و دوو فایلەکەی regression tests. چوار checkی پەیوەندیداری PR (validate، preview-adapter، validate-laki-pathway، stage) سەرکەوتوون؛ Supabase Preview لە PR ـەکەدا skipped بوو.
+- PR #721 بە squash merge کرا: 0d0f663273a60cb73d17f15539b5aaa173775251. دوای merge، build، validate، pathway و preview-adapter سەرکەوتوون؛ noindex هێشتا queued، deploy لە waiting و Supabase Preview لە in-progress بوو لە کاتی ئەم تۆمارە.
+- ئەم چاکسازییە تەنیا detector و تاقیکردنەوەکانی ئاسایش بەهێز دەکات؛ هیچ learner content، scoring/runtime، Pages settings، Supabase/production DB، student data، credential یان Git history نەگۆڕدرا. تا کۆتایی پشکنینی workflowەکانی دوای merge، هیچ بانگەشەیەک لە deploymentی نوێ ناکرێت.
