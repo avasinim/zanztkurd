@@ -166,8 +166,12 @@ jobs:
                       continue
                   result.append(line)
               cleaned = "\n".join(result).strip() + "\n"
-              if any(pattern.search(cleaned) for pattern in output_markers):
-                  sanitized_with_markers.append(path.name)
+              leftover = []
+              for line in cleaned.splitlines():
+                  if any(pattern.search(line) for pattern in output_markers):
+                      leftover.append(line.strip())
+              if leftover:
+                  sanitized_with_markers.append(path.name + ": " + " || ".join(leftover[:4]))
               (output / path.name).write_text(cleaned, encoding="utf-8")
           if sanitized_with_markers:
               raise SystemExit("FAIL: sanitizer left answer markers in: " + ", ".join(sanitized_with_markers))
