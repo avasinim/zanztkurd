@@ -119,7 +119,14 @@ jobs:
                 grep -q 'marked@15.0.7' "$file" || { path_ok=0; ok=0; }
                 grep -q 'dompurify@3.2.4' "$file" || { path_ok=0; ok=0; }
                 grep -q 'DOMPurify.sanitize' "$file" || { path_ok=0; ok=0; }
-                grep -q 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'fetch("learner-drafts/"+encodeURIComponent(file),{cache:"no-store"})' "$file" || {
+                  echo "Laki reader must fetch the curated same-origin learner copy."
+                  path_ok=0; ok=0
+                }
+                if grep -Fq 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$file"; then
+                  echo "Laki reader must not expose or fetch the original public GitHub draft source."
+                  path_ok=0; ok=0
+                fi
               elif [[ "$path" == laki/assessments/*.json ]]; then
                 echo "Assessment path correctly blocked; answer-key content is not fetched or validated publicly."
               elif [[ "$path" == courses/kelhuri-grammar/lesson-*.html ]]; then
