@@ -707,3 +707,9 @@
 - Artifact 18218463923: 296 entries, 66 sanitized learner Markdown, 0 assessment JSON, 0 empty files, 0 configured key-marker hits, no raw GitHub reader fetch; SHA-256 404f14834da699c4ebccbd527ae4bbfe47b2bc1cc36512282aaa197e9312c5df.
 - Source exposure count remains 66 and publication gate blocked; no deployment or Pages setting change. No merge, production data, or Git-history rewrite.
 - Appendix §62 commit: 88fe12eaacd94756688b97642bae663643d3181a.
+### 2026-12-30 — Latest deployed Pages artifact contains Laki answer keys (Appendix §63)
+- Current main remains 25a4507de2a76855b5e7d618d8b3a1434a5800dd. Latest confirmed Pages deployment run 6344 / 52531563993 succeeded; its github-pages artifact 18147793487 was independently inspected.
+- The deployed artifact contains 672 site files, 49 Laki assessment JSON files, and all 49 contain correctOption plus explanation. Its Laki reader still fetches raw.githubusercontent.com. ZIP SHA-256 9286bbeca840b04125aa81f693153541c382e0e82f7298ec40f58d2658856e40.
+- Complete Actions artifact inventory: 791 active artifacts (574 Laki test previews, 124 curated candidates, 53 legacy candidates, 9 github-pages, 31 other); 9 Pages artifacts correspond to successful deployment runs. Only latest run 6344 site artifact was content-inspected in this pass.
+- Fork listing remains inaccessible via connector; do not infer zero forks. No artifacts deleted; no main/Pages/deployment/history/DB/student data changes. PR #705 remains unmerged; deployment HOLD.
+- Appendix §63 commit: fad849517370ea3f5332fcad9cee42c2101cfed8.
