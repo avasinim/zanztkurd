@@ -27,5 +27,5 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Validate manifest and linked assessments
+      - name: Validate source-only Laki lesson manifest and retired public assessment files
         run: python3 scripts/validate_laki_content_manifest.py
