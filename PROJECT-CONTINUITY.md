@@ -499,3 +499,10 @@
 - ٦٦ وەشانی خوێندکار لە candidate پاک کرانەوە، بەڵام source drafts هێشتا لە GitHub گشتییەکاندا کلیلی وەڵامیان هەیە. artifactی candidate هەڵگیرا، بەڵام deployment نەکرا و prepare/deploy skipped بوون.
 - PR #704 و #705 هێشتا open/Draft و merged=false ـن؛ تا چارەسەرکردنی source/historyی answer key و تاقیکردنەوەی detector بە نموونەی ناسراو، merge/deploy و چالاککردنی assessment قەدەغەیە. وردەکاری لە بەشی ٣٠ی پاشکۆی #773 زیاد کرا.
 - هیچ source draft، assessment، Pages setting، production DB، migration، student data یان secret دەستکاری نەکرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (PR #705 run 133 و readerی Laki)
+- لە headی پێش نوێکردنەوەی پاشکۆ `19e3b4cb1ba27e67f3410b34b120cc8626c8d720` هەموو ٤ CI سەرکەوتوون؛ run 133 candidateی stagingی 707,663 bytesی non-deployed دروست کرد. PR #705 هێشتا open/Draft و merged=false بوو.
+- پشکنینی کۆدی reader دەرخستی کە Markdownی Laki لە raw.githubusercontent.comی شاخەی main دەخوێنێتەوە و DOMPurify تەنها HTML پاک دەکاتەوە، نەک answer key. run 132ی PR #704 پێشتر ٦٦ source Markdownی هەڵگری نیشانەی answer key دۆزیبووەوە؛ بۆیە run 133ی staging چارەسەری ئەم مەترسییە نییە.
+- candidate ـەکە deployment نەکرا؛ PR #704 و #705 Draft دەمێننەوە. تا پاککردنەوەی source drafts/reader و پشکنینی دووبارە، merge/deploy و چالاککردنی assessment قەدەغەیە. هیچ production DB، migration، student data، secret یان Pages setting نەگۆڕدرا.
+- وردەکاری لە بەشی ٣١ی `laki/archive/APPENDIX-773-2026-12-29-ASSESSMENT-PARITY-AND-PAGES-DEPLOYMENT.md` زیاد کرا.
