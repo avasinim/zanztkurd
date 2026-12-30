@@ -313,3 +313,16 @@ Read-only file-content inspection on `clarify-laki-harsin-corpus-provenance-cour
 4. Course 2 assessment JSON `laki/assessments/Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.json` (blob `70973f8769194429092ad2d81f6458ffb78c99a6`) contains five `correctOption` fields at lines 24, 44, 64, 84, and 104.
 
 This confirms answer material in representative learner Markdown and assessment JSON from both courses. It does not by itself establish the exact exposure status of every one of the 66 Markdown and 49 JSON files; the previous targeted 66-file audit and separate 49-path inventory remain distinct evidence. The safe conclusion remains: do not deploy public learner Markdown while answer material is present, and keep scored assessments disabled until keys are private/server-side and the runtime is verified. No source file, branch ref, Pages setting, Supabase object, or learner record was changed.
+
+
+## Continued fresh-snapshot tree scan: positions 166–170 (2026-12-30)
+
+Using the same fresh branch-ref response (647 matching refs; 564 distinct matching tip SHAs), five additional distinct tip commits were resolved and their recursive Git trees inspected:
+
+- Positions 166–170: all five commit/tree lookups succeeded; 0/5 recursive trees were truncated.
+- All five contain 66 blobs under `laki/learner-drafts/` and 49 blobs under `laki/assessments/`.
+- Refs: `docs/appendix-770-live-kelhuri-course-verification`, `docs/appendix-laki-assessment-and-pages-2026-12-29`, `docs/clarify-laki-publication-vs-course-activation-2026-12-28`, `docs/correct-laki-archive-smoke-status-2026-12-27`, and `docs/course1-learner-pathway-crosswalk-2026-12-29`.
+
+Cumulative observations for this fresh snapshot: positions 121–170 checked (50 trees total). Positions 121–162 and 165 have neither exact target directory (43 trees); positions 163–164 and 166–170 contain both target directories (7 trees). This is a bounded sample only, not a full scan of all 564 tips, ancestors, tags, forks, or alternate paths. Presence does not by itself prove every file's contents; earlier targeted checks directly confirmed answer material in representative Markdown and JSON files. No blob contents were inspected in this batch.
+
+No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
