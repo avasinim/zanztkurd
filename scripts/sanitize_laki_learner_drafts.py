@@ -25,6 +25,13 @@ QUIZ_KEY_LINE = re.compile(
     re.I,
 )
 QUESTION_KEY_LINE = re.compile(r"(?i)\bq[1-9]\s*[:=]\s*[A-E]\b")
+ASSESSMENT_KEY_VALUE_MARKERS = re.compile(
+    r"(?i)\bq[1-9]\s*[:=]\s*[A-E]\b"
+    r"|" + QUIZ_KEY_SEQUENCE
+    r"|وەڵامی\s*(?:ڕاست|هەڵە|ڕێنمایی|[A-E])\s*[:：]"
+    r"|وەڵامی\s*ڕاست\s*(?:هەر\s*)?[A-E]\b"
+    r"|وەڵامی\s*هەڵە\s*دروستە"
+)
 
 HEADING_KEY = re.compile(
     r"^\s*(?:(?:\d+|[٠-٩]+)(?:[.)](?:\d+|[٠-٩]+))*[.)]?\s*)?(?:" + KEY_TERMS + r"|وەڵام\s*[:：]?)", re.I
@@ -152,7 +159,7 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
             continue
 
         # Remove only a line explicitly labelled as an answer/key/explanation.
-        if LINE_KEY.search(line) or QUIZ_KEY_LINE.search(line) or QUESTION_KEY_LINE.search(line):
+        if LINE_KEY.search(line) or QUIZ_KEY_LINE.search(line) or QUESTION_KEY_LINE.search(line) or ASSESSMENT_KEY_VALUE_MARKERS.search(line):
             mark_removed(index, "answer_line")
             index += 1
             continue
