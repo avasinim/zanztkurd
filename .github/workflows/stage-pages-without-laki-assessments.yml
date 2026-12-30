@@ -89,6 +89,7 @@ jobs:
           python - <<'PY'
           from html.parser import HTMLParser
           from pathlib import Path
+          import os
           from urllib.parse import urlparse, parse_qs
           import re
 
