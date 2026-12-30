@@ -159,3 +159,10 @@
 - لە پشکنینی وردی run 534، هەموو ١٩ stepی job سەرکەوتوو بوون؛ دۆخی کۆتایی workflow دواتر completed/success پشتڕاست کرا.
 - ئەنجامەکان CIی سەرکەوتوو بۆ ئەم SHA پشتڕاست دەکەنەوە؛ deploymentی Pages، گۆڕینی Pages Source یان live route پشتڕاست ناکەنەوە.
 - هیچ merge، production DB، migration، student data، secret یان scored assessment activation نەکرا.
+
+
+## ٢٦. تەواوبوونی CI بۆ کۆمیتی بەردەوامی — 2026-12-30
+- بۆ کۆمیتی `294092d982bb6887883f08ca770a9544d1e71b53` هەموو ٤ workflow تەواو بوون و `success` ـن: Avasin Laki pathway integration (run 4568)، Laki test-only runtime preview (run 536)، lesson navigation (run 9076)، و curated GitHub Pages staging without Laki assessment keys (run 108).
+- ئەم ئەنجامانە CIی سەرکەوتوو بۆ ئەم SHA پشتڕاست دەکەنەوە؛ deploymentی Pages، گۆڕینی Pages Source یان live route پشتڕاست ناکەنەوە.
+- PR #705 لە پشکنینی ئێستادا open/Draft و merged=false و mergeable=true بوو؛ بە Draft دەمێنێتەوە و merge نەکرا.
+- هیچ production DB، migration، student data، secret یان scored assessment activation نەکرا.
