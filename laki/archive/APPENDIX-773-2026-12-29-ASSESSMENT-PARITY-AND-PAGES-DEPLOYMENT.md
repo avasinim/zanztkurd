@@ -304,3 +304,12 @@
 - دەقی پەڕەکانی کۆرس چاک کرا بۆ ئەوەی بە هەڵە وانەکان بە تاقیکردنەوە و کلیلی وەڵامی نیشاندراو ناسێنێت؛ ئێستا ڕوون دەکاتەوە تاقیکردنەوەی نمرەدار و کلیلی وەڵام ناچالاک و نیشان نادرێن.
 - Workflow زیادکراوە کە لە CIدا same-origin fetch/source-link، نەبوونی raw GitHub URL، ژمارەی 66 فایل، بەتاڵ نەبوونیان و marker scan بپشکنێت. Logی run 163 ئەم gateانە بە success تێپەڕاند.
 - هێشتا source_answer_key_exposure_count=66 و public_draft_answer_key_gate=blocked ـە؛ 66 source Markdown لە repositoryی گشتی markerیان هەیە. deployment=not_performed_staging_only و Pages settings unchanged. هیچ merge، deployment، history rewrite، production DB، Supabase یان داتای قوتابی نەگۆڕدرا.
+
+
+## ٤٤. دۆخی نوێی CI و gateی بڵاوکردنەوە — 2026-12-30، 09:49
+- PR #704 لە headی `2aae8e41005bc88595aaef2a8d94f52e22143937` هەموو ٤ workflowی پەیوەندیدار بە سەرکەوتوویی تەواو کرد: stage run 163، Laki test-only preview run 593، pathway integration run 4625 و lesson navigation run 9133.
+- Logی stage run 163 پشتڕاست دەکاتەوە: 66 learner copyی ناوخۆیی دروست کرا؛ 66 فایل بەتاڵ نەبوون و scanی marker لەو copyیانەدا پاک بوو؛ 0 assessment JSON لە candidateدا بوو؛ 20 وانەی کەڵهوڕ لە candidateدا پارێزراون. بەڵام هەمان log بە ڕوونی دەڵێت `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked`. deployment تەنها staging بوو؛ prepare و deploy job ـەکان skipped بوون.
+- PR #705 لە headی `1880fd485bcad1be520131cd5e09d550490f913e` هەموو ٤ workflowی خۆی سەرکەوتوو بوو؛ stage run 164 artifactی کۆنتر و جیاواز دروست کرد، بە `candidate_assessment_json_count=0`، `kelhuri_lesson_count=20` و `deployment=not_performed`. ئەم runە candidateی sanitizedی PR #704 نییە؛ artifactەکان نابێت تێکەڵ بکرێن.
+- PR #707 لە headی `cb0da77e083d788abb3b8a1374a64af1153a60af` هەموو ٣ CIی pull-requestی پەیوەندیدار سەرکەوتوون. بەڵام workflowی live-dashboard-smoke تەنها لە push بۆ main کار دەکات؛ ئەم successانە بەڵگەی HTTPی live نیین و بڵاوکردنەوەش نەکراوە.
+- هەرسێ PR (#704، #705، #707) هێشتا open، Draft و unmerged ـن. هیچ Pages setting، main، deployment، Git history، source draft، assessment، Supabase، migration، production DB یان داتای قوتابی نەگۆڕدرا.
+- بڕیاری پاراستن: candidateی فێرخواز لە PR #704 لە ڕووی sanitized output و runtime fetch باشە، بەڵام هۆکاری ڕەتکردنەوەی deployment هێشتا 66 source fileی گشتی و exposureی Git history ـە. هەنگاوی داهاتوو پێویستی بە پلانێکی جیاواز بۆ چارەسەری source/history و پشکنینی سەربەخۆی ئەوەیە؛ تەنها attestation یان successی CI بەڵگەی چارەسەرکردنی مێژووی گشتی نییە. هیچ force-push/history rewrite ناکرێت بەبێ ڕەزامەندیی ڕوون و پلانی کاریگەری.
