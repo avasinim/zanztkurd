@@ -47,6 +47,21 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, "duplicate question ID"):
             security.validate_assessment(assessment, assessment_path)
 
+    def test_rejects_inline_answer_key_text_in_learner_html(self):
+        with tempfile.TemporaryDirectory() as temp:
+            preview_path = Path(temp) / "preview.json"
+            preview = {
+                "status": "test_only_preview_not_database_import",
+                "lessons": [
+                    {"candidateLessonKey": f"lesson-{i:02d}", "content_html": "<p>Lesson body</p>"}
+                    for i in range(1, 50)
+                ],
+            }
+            preview["lessons"][0]["content_html"] = "<p><strong>وەڵامی ڕاست: ب) پیت</strong></p><h3>کلیلی وەڵام</h3>"
+            preview_path.write_text(json.dumps(preview), encoding="utf-8")
+            with self.assertRaisesRegex(ValueError, "structure/text leaked"):
+                security.audit(ROOT, preview_path)
+
     def test_rejects_answer_key_structure_in_learner_html(self):
         with tempfile.TemporaryDirectory() as temp:
             preview_path = Path(temp) / "preview.json"

@@ -16,6 +16,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
 from build_laki_runtime_preview import MANIFEST, is_table_row, split_table_row  # noqa: E402
+from sanitize_laki_learner_drafts import sanitize  # noqa: E402
 
 HEADING = re.compile(r"^\s{0,3}(#{1,6})\s+(.+?)\s*#*\s*$")
 LIST_ITEM = re.compile(r"^\s{0,3}([-+*]|\d+[.)])\s+(.+)$")
@@ -193,7 +194,7 @@ def audit(preview_path: Path) -> dict:
                 results.append({"lesson": key, "status": "fail", "errors": ["missing preview record"]})
                 continue
             source_path = ROOT / lesson["sourceFile"]
-            source = source_path.read_text(encoding="utf-8")
+            source = sanitize(source_path.read_text(encoding="utf-8"))
             expected = source_metrics(source)
             expected.update(source_inline_metrics(source))
             actual, html_errors = html_metrics(record["content_html"])
@@ -214,7 +215,7 @@ def audit(preview_path: Path) -> dict:
     return {
         "schemaVersion": 1,
         "status": "pass" if failed == 0 and len(results) == 49 else "fail",
-        "scope": "structural_source_to_html_comparison_not_linguistic_review",
+        "scope": "structural_sanitized_learner_source_to_html_comparison_not_linguistic_review",
         "lessonCount": len(results),
         "passedLessons": len(results) - failed,
         "failedLessons": failed,

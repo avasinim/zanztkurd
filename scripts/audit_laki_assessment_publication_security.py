@@ -9,8 +9,16 @@ assessment keys private or authorize scored quiz deployment.
 from __future__ import annotations
 
 import argparse
+import html
 import json
 from pathlib import Path
+import re
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+if str(ROOT / "scripts") not in sys.path:
+    sys.path.insert(0, str(ROOT / "scripts"))
+from sanitize_laki_learner_drafts import PUBLIC_KEY_MARKERS  # noqa: E402
 
 
 def validate_assessment(data: dict, path: Path) -> dict:
@@ -86,12 +94,18 @@ def audit(root: Path, preview_path: Path) -> dict:
         raise ValueError("Expected exactly 49 assessment sources and 49 learner previews.")
 
     html_leaks = []
+    text_leaks = []
     for lesson in preview_lessons:
         fragment = lesson.get("content_html", "")
         if not isinstance(fragment, str):
             raise ValueError("Preview content_html must be a string.")
+        lesson_key = lesson.get("candidateLessonKey", "unknown")
         if "correctOption" in fragment or '"questions"' in fragment or '"explanation"' in fragment:
-            html_leaks.append(lesson.get("candidateLessonKey", "unknown"))
+            html_leaks.append(lesson_key)
+        visible_text = html.unescape(re.sub(r"<[^>]*>", "\\n", fragment))
+        marker_lines = [line.strip() for line in visible_text.splitlines() if PUBLIC_KEY_MARKERS.search(line)]
+        if marker_lines:
+            text_leaks.append({"lesson": lesson_key, "markerCount": len(marker_lines), "samples": marker_lines[:3]})
 
     key_total = sum(item["answerKeyCount"] for item in assessments)
     question_total = sum(item["questionCount"] for item in assessments)
@@ -107,6 +121,8 @@ def audit(root: Path, preview_path: Path) -> dict:
         "publicSourceContainsGradingMaterial": key_total > 0 or explanation_total > 0,
         "learnerHtmlAnswerKeyStructureLeaks": html_leaks,
         "learnerHtmlAnswerKeyStructureLeakCount": len(html_leaks),
+        "learnerHtmlAnswerKeyTextLeaks": text_leaks,
+        "learnerHtmlAnswerKeyTextLeakLessonCount": len(text_leaks),
         "scoredQuizSafeToDeploy": False,
         "assessmentRuntime": "not_integrated",
         "requiredBeforeScoredQuiz": [
@@ -122,8 +138,9 @@ def audit(root: Path, preview_path: Path) -> dict:
             "It does not change repository visibility, remove Git history, or make answer keys private."
         ]
     }
-    if html_leaks:
-        raise ValueError("Assessment answer-key structure leaked into learner HTML: " + ", ".join(html_leaks))
+    if html_leaks or text_leaks:
+        leaked = html_leaks + [item["lesson"] for item in text_leaks]
+        raise ValueError("Assessment answer-key structure/text leaked into learner HTML: " + ", ".join(leaked))
     if key_total == 0:
         raise ValueError("No answer keys found; expected the current public-source risk to be explicit.")
     return report
