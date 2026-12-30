@@ -1324,3 +1324,25 @@ Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching bran
 **Cumulative positions 121–530:** prior totals through position 520 were 93 neither, 207 full-both, 43 learner-only, and 57 learner-plus-partial-assessment. This batch adds 1 full-both, 8 learner-only, and 1 learner-plus-partial-assessment tree. Corrected totals: **93 neither, 208 full-both, 51 learner-only, 58 learner-plus-partial-assessment** = 410 inspected distinct tip trees.
 
 This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
+
+
+## Incremental public-ref tree scan — positions 531–540 (2026-12-30)
+
+Fresh read-only branch-ref snapshot: 2,530 public branch refs; 648 matching branch names; 565 distinct matching tip SHAs after deduplication. All 10 recursive trees fetched successfully; none was truncated.
+
+| Position | Branch ref | Learner drafts | Assessment JSON | Classification |
+|---:|---|---:|---:|---|
+| 531 | `fix/learning-page-kurmanji-course-links-2026-11-23` | 0 | 0 | neither |
+| 532 | `fix/live-smoke-block-public-laki-assessments-2026-12-30` | 66 | 49 | both full target directories |
+| 533 | `fix/live-smoke-learning-course-count-20261227` | 66 | 0 | learner drafts only |
+| 534 | `fix/live-smoke-learning-course-count-v2` | 66 | 1 | learner drafts + partial assessment |
+| 535 | `fix/live-smoke-probe-laki-reader-20261227` | 66 | 0 | learner drafts only |
+| 536 | `fix/pause-dengnasi-course-redesign-2026-11-24` | 0 | 0 | neither |
+| 537 | `fix/remove-course2-progress-link-homepage-2026-11-24` | 0 | 0 | neither |
+| 538 | `fix/remove-duplicate-course2-progress-home-link-2026-11-24` | 0 | 0 | neither |
+| 539 | `fix/revert-course1-seed-scope-2026-11-23` | 0 | 0 | neither |
+| 540 | `fix/show-dengnasi-course-dashboard-card-2026-11-27` | 0 | 0 | neither |
+
+**Cumulative positions 121–540:** prior totals through position 530 were 93 neither, 208 full-both, 51 learner-only, and 58 learner-plus-partial-assessment. This batch adds 6 neither, 1 full-both, 2 learner-only, and 1 learner-plus-partial-assessment tree. Corrected totals: **99 neither, 209 full-both, 53 learner-only, 59 learner-plus-partial-assessment** = 420 inspected distinct tip trees.
+
+This is a branch-tip tree scan only; it is not a complete scan of every commit reachable from all refs, forks, tags, caches, or external mirrors, and does not prove erasure. No refs, branches, tags, source files, repository visibility, Git history, Pages settings, Supabase objects, or learner data were changed by this scan.
