@@ -118,5 +118,16 @@ class LakiAssessmentPublicationSecurityTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, 'leaked'):
                 security.audit(root, preview)
 
+
+    def test_rejects_true_false_answer_values_in_public_archive(self):
+        with tempfile.TemporaryDirectory() as temp:
+            root, preview = self.make_fixture(temp)
+            archive = root / 'laki/archive'
+            archive.mkdir(parents=True, exist_ok=True)
+            (archive / 'review.md').write_text('1. Claim — ڕاست.\\n2. Claim — هەڵە.', encoding='utf-8')
+            with self.assertRaisesRegex(ValueError, 'Answer-key values remain'):
+                security.audit(root, preview)
+
+
 if __name__ == '__main__':
     unittest.main()
