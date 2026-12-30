@@ -619,3 +619,9 @@
 ## نوێکردنەوەی بەردەوامی — 2026-12-30 (بەراوردی candidate)
 - بەراوردی Stage artifacts: PR #704 run163، 294 entries و 66 learner Markdownی پاککراوەی ناوخۆی artifact، 0 assessment JSON؛ بەڵام source/history exposure count=66 و publication gate blocked. PR #705 run167، 230 entries، 0 assessment JSON، بەڵام reader تەنها raw GitHub learner-drafts دەخوێنێتەوە و local learner payload نییە.
 - هیچ کام بۆ Laki deploymentی پارێزراو ئامادە نییە. PR #704 packagingی reader باشترە؛ بەڵام source/history gate پێویستە چارەسەر بکرێت. وردەکاری لە بەشی ٤٨ی پاشکۆی #773.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (open PR assessment diff audit)
+- لە 32 PRی Laki-relatedی کراوە، 21 Draft PR فایلەکانی `laki/assessments/*.json` دەگۆڕن؛ نموونەی JSONی #702 بە ڕوونی `correctOption` و `explanation` لە client-readable fileدا هەیە.
+- PR #144ی Draft 297 فایل دەگۆڕێت و دوو TeacherKey و دوو StudentDraft و scoring/rubric/QAی assessmentی تێدایە؛ TeacherKey بە confidential internal draft ناونراوە. PR #596 learner draft دەگۆڕێت؛ PR #151 98 research drafts دەگۆڕێت و ناوەڕۆکی تەواویان لەم پاسەدا نەخوێندرایەوە.
+- ئەم PR diff/ref ـانە دەبێت لە planی cleanupدا هەژمار بکرێن؛ 21 PR ژمارەی PRە، نە 21 assessmentی جیاواز. هیچ PR داخراو/merge نەکرا، هیچ history/branch نەگۆڕدرا. وردەکاری لە بەشی ٤٩ی پاشکۆی #773.
