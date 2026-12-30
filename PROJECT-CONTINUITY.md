@@ -865,3 +865,11 @@
 - Draft PR #711 (`security/laki-retire-public-assessments-2026-12-30`) removes all 49 public assessment JSON files and manifest links; carries forward the 66 sanitized learner-draft files from PR #708.
 - Source-only manifest validation, pathway validation, runtime preview, navigation and Pages staging all passed at head `ff482dc2f8793718660361a6a514e07daf69f924`. Stage #293 reports 0 public source assessment JSON, 0 candidate assessment JSON, 0 configured markers in source before filtering, and 0 markers in all 66 sanitized learner copies.
 - Runtime remains disabled; no client scoring, fresh assessment content, server-side scoring, Supabase, production DB, student data, Pages settings, or deployment changes. Git history/forks/caches/clones remain unpurged and unverified. Live 404 probes await merge/deployment and the main-branch smoke workflow.
+
+
+## Laki learner-source security audit — 2026-12-30
+
+- Extended `audit_laki_assessment_publication_security.py` to scan every Markdown file in the public `laki/learner-drafts/` directory, not only manifest-linked lessons, for answer-key markers.
+- Added regression coverage for marker leaks in both a manifest lesson source and an unlisted public supplementary draft. Fixed a regex escaping defect discovered by the first CI run.
+- PR #711 head `5c85296bd4eee7a52061be5e88fa785375d5ac79`: all five PR workflows passed. Stage #302 artifact `18225873421`, 706,511 bytes; 0 source and candidate assessment JSON; all 66 sanitized learner copies passed configured-marker audit; no deployment or Pages settings changes.
+- PR #711 remains Draft/unmerged. The current `main` branch still has 49 assessment JSON files until the security PR is merged. Historical Git exposure remains unresolved.
