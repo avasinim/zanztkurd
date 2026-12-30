@@ -295,3 +295,12 @@
 - بۆیە دۆخی دروست ئەمەیە: PR #704 candidateی sanitized و same-origin ـی پێشکەش کردووە، بەڵام gateی source/history exposure بەردەوام deploymentی خۆکار ڕادەگرێت؛ PR #705 تەنها بەڵگەنامەکان نوێ دەکاتەوە. هیچ artifactێک deployment نەکرا.
 - پاککردنەوەی Git history گۆڕانکارییەکی گەورە و پڕکاریگەرییە: GitHub ئاگاداری دەداتەوە لە گۆڕانی commit SHA، کاریگەری لەسەر PR ـە کراوەکان، fork، clone و cached views. بۆیە هیچ force-push، history rewrite، deleteی source یان گۆڕینی branch لەم پشکنینەدا نەکرا؛ پێویستی بە پلان و ڕەزامەندیی جیاواز هەیە. ڕێنمایی فەرمی: https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/removing-sensitive-data-from-a-repository.
 - هیچ source draft، assessment، workflow، Pages setting، deployment، main branch، Supabase یان داتای قوتابی نەگۆڕدرا؛ ئەم بەشە تەنها بەڵگەی artifact و جیاوازیی دوو PR تۆمار دەکات.
+
+
+## ٤٣. پشکنینی دووبارەی candidateی sanitized و ڕوونیی دەقی learner — 2026-12-30
+- لە PR #704، کۆمیتی 2aae8e41005bc88595aaef2a8d94f52e22143937، هەموو ٤ CI سەرکەوتوون؛ stage run 163 (ID 52693210130) artifactی 294 فایل دروست کرد، بە SHA-256ی 15a595e31a24446a77618ebcf108ee9d87589e43ae4070c97324913fea830242.
+- ZIPی run 163 دووبارە پشکنرا: 66 learner Markdown، 0 فایل assessment JSON، 0 فایل learnerی بەتاڵ، 0 markerی answer-key لە 66 فایلەکەدا. Reader هەم fetch و هەم source link بە same-origin learner-drafts دەبەستێت؛ هیچ raw.githubusercontent.com لە readerدا نییە.
+- لینکەکانی index لە candidateدا پشکنران: Course 1، 20 لینک (9 وانەی ژمارەدار + 11 پاشکۆ) و Course 2، 45 لینک (40 وانەی ژمارەدار + 5 پاشکۆ)؛ هیچ لینکێک learner fileی نەبوو.
+- دەقی پەڕەکانی کۆرس چاک کرا بۆ ئەوەی بە هەڵە وانەکان بە تاقیکردنەوە و کلیلی وەڵامی نیشاندراو ناسێنێت؛ ئێستا ڕوون دەکاتەوە تاقیکردنەوەی نمرەدار و کلیلی وەڵام ناچالاک و نیشان نادرێن.
+- Workflow زیادکراوە کە لە CIدا same-origin fetch/source-link، نەبوونی raw GitHub URL، ژمارەی 66 فایل، بەتاڵ نەبوونیان و marker scan بپشکنێت. Logی run 163 ئەم gateانە بە success تێپەڕاند.
+- هێشتا source_answer_key_exposure_count=66 و public_draft_answer_key_gate=blocked ـە؛ 66 source Markdown لە repositoryی گشتی markerیان هەیە. deployment=not_performed_staging_only و Pages settings unchanged. هیچ merge، deployment، history rewrite، production DB، Supabase یان داتای قوتابی نەگۆڕدرا.
