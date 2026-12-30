@@ -691,3 +691,15 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - هیچ learner draftی main، Pages، Supabase، runtime یان داتای فێرخوازان نەگۆڕدرا؛ audit ـەکە پەسەندی ئەکادیمی یان چالاکسازی نییە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٤٥. پشکنینی ناوخۆیی وانەی ٠٩ — فەرمان و کلیتیک /t/ و /a/ — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- فایل لە main خوێندرایەوە: laki/learner-drafts/Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md؛ SHA: 1283ee1a35716a18b282b43fc2b5f782ec5efcd4.
+- پاشکۆی audit: laki/archive/Course1_Lesson09_Imperative_Clitic_T_A_Internal_Audit_2026-12-30.md؛ کۆمیت: ec9451069652d47f9d3d94c086f58c37a2fe97c6؛ SHAی دووبارەخوێندراوە: fd88a77814904ccda5389b5a02a14b563682dcaf.
+- دۆزینەوە: دوو ژینگەی /t/ جیاوازن؛ (340) و (14) لە Fattah وەرگیراون، (341) locatorی [2:16]ی هەیە؛ نموونەکانی بەراوردی (15) و (16) فەرمان نین.
+- EU? و نادڵنیاییی سەرچاوە پارێزراون؛ /t/ و /a/ بە پاشگری فەرمان ناونەنراون.
+- خاڵی دەقی ماوە: ژمارەی بەشەکان لە ١٢ بۆ ١٤ دەچێت و بەشی ١٣ دیار نییە. هەروەها پشکنینی دووبارەی چاپ و گوێگرتن لە WAV ماوە.
+- هیچ learner draftی main، Pages، Supabase، runtime یان داتای فێرخوازان نەگۆڕدرا؛ audit ـەکە پەسەندی ئەکادیمی یان چالاکسازی نییە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
