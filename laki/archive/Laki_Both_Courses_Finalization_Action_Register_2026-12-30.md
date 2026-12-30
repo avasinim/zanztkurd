@@ -622,3 +622,16 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - ئەم گۆڕانکارییە تەنیا لە برانچی ئەرشیفە؛ وەشانی `main`، Pages، Supabase، runtime و داتای فێرخوازان نەگۆڕدراون. چالاکسازی پشتڕاست نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٣٩. پشکنینی ناکۆکیی فۆرمی سەرچاوەی وانەی ٠٤ — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- پەڕگەی learner draft: `laki/learner-drafts/Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md`.
+- SHAی main: `7fe3c368bc06f414525cb711b47f58d58a21f443`.
+- پاشکۆی audit: `Course1_Lesson04_Syllable_Examples_Source_Form_Conflict_Audit_2026-12-30.md`.
+- کۆمیتی پاشکۆ: `deb4ed47bb7bf57cc289df763e3c8cbf9c2a02f4`.
+- دۆزینەوەی سەرەکی: Table 6 p.60 لە نێوان فۆرمەکانی `māl/silm` و `māɫ/siɫm` ناکۆکی هەیە؛ نموونەی p.63یش `qwi.rān.xwan` و `gwi.rān.xwan`ی هەیە. چونکە وێنەی ڕاستەوخۆی چاپکراو پشتڕاست نەکراوەتەوە، هیچ فۆرمێک بە کۆتایی پەسەند نەکرا.
+- بڕیار: دوو شوێنی فۆرم provisional بمێننەوە؛ پێویستە وێنەی لاپەڕەی 60 و 63 پشکنرێت. ئەم audit ـە هیچ گۆڕانکارییەکی learner draftی main ناکات.
+- هیچ migration، DB، Pages، runtime یان داتای فێرخوازان نەگۆڕدرا؛ چالاکسازی پشتڕاست نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
