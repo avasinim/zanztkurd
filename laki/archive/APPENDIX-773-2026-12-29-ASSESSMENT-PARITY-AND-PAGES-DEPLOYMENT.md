@@ -556,3 +556,11 @@
 - Stage artifact ID `18218903581` داگیرا و سەربەخۆ پشکنرا: 296 entries، 66 learner Markdown، 0 assessment JSON، 0 hit بۆ markerە دیاریکراوەکانی کلیلی وەڵام لە 66 کۆپییەکەدا. SHA-256ی ZIP: `e6cc4afbccc89f3fbdfa79d9bf130ce6b72c530b659eaa4dcbaa95d55767c470`. `laki/reader.html` لە artifactدا raw.githubusercontent.comی تێدا نییە؛ raw GitHub linkێکی دۆزراو لە فایلێکی تری ناو site (Kurmanji PDF source) بوو، نە Laki reader.
 - Audit: `source_answer_key_exposure_count=66` و `public_draft_answer_key_gate=blocked`؛ `deployment=not_performed` و `pages_settings=unchanged`. ئەم testە تەنها correctnessی patternە دیاریکراوەکان دەپشکنێت؛ بەڵگەی دڵنیایی تەواوی مانایی/semantic لە هەموو 66 دەقەکەدا نییە.
 - هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
+## ٦٦. پشکنینی semanticی ٦٦ دەقی فێرخواز و پاراستنی خشتەی ڕاهێنان (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- لە پشکنینی sourceی 66 فایلەکانی `laki/learner-drafts/`، دەرکەوت هەندێک ناوەڕۆکی وەڵام بە شێوەی `وەڵام: ...` هاتووە، نەک تەنها لە headingی `کلیلی وەڵام`. فلتەری ئێستا ئەم labelانە، فۆرمە boldەکان، labelە فارسی/عەرەبییە دیاریکراوەکان، و fieldەکانی `correctOption`/grading explanation لادەبات.
+- دوو خشتەی `وەڵام` لە وانەکانی Course 1 پشکنران؛ خانەکانی وەڵام بەتاڵ بوون و تەنها قالبی ڕاهێنانی فێرخواز بوون. بۆیە فلتەر نوێکراوە تا تەنها خشتەی answer-column کە خانەی وەڵامی پڕکراوی تێدایە لاببات؛ خشتەی بەتاڵی ڕاهێنان دەمێنێتەوە.
+- `scripts/sanitize_laki_learner_drafts.py` بۆ دیاریکردنی columnی وەڵام و پشکنینی خانە پڕکراوەکان نوێ کراوەتەوە. `tests/test_laki_learner_draft_sanitizer.py` ئێستا تاقیکردنەوەی خشتەی پڕکراو، پاراستنی خشتەی بەتاڵ، هێڵی وەڵامی سادە/تۆمارکراو و labelی کوردی لەخۆدەگرێت.
+- Workflowی Stage بۆ گۆڕانکاریی sanitizer و test فایلەکان trigger دەبێت. تا ئەم head ـە نوێیە workflow ـی نوێ هێشتا لە پشکنینی ئەم پاشکۆیەدا completed/successی وەرنەگرتووە؛ پێویستە CIی دواتر پشتڕاستی بکات.
+- سنووری بەڵگە: ئەم فلتەرە pattern-based ـە و دەتوانێت ناوەڕۆکی نیشانەنەکراوی وەڵام نەناسێتەوە. پشکنینی 66 فایلەکە و تاقیکردنەوە syntheticەکان بە تەنیا سەلمێنەری پاراستنی ماناییی تەواو نین. تا پشکنینی artifactی نوێ و remediationی source/Git history، deployment HOLD ـە.
+- هیچ merge، deployment، Pages setting، main، Git history، force-push، Supabase، production DB یان student data نەگۆڕدرا.
