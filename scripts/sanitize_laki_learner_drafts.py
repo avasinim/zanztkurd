@@ -48,6 +48,10 @@ PUBLIC_KEY_MARKERS = re.compile(
 )
 
 
+MIXED_KEY_HEADING_END = re.compile(r"(?:و\\s*)?(?:کلیلەوەڵام|کلیلی\\s+وەڵام)\\s*$", re.I)
+LEARNER_STATUS_LINE = re.compile(r"^\\s*\\*\\*دۆخی دەقی فێرخواز:\\*\\*")
+
+
 def _table_cells(line: str) -> list[str]:
     value = line.strip()
     if value.startswith("|"):
@@ -131,7 +135,7 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
                 index += 1
                 continue
 
-        if heading and HEADING_KEY.search(heading.group(2)):
+        if heading and (HEADING_KEY.search(heading.group(2)) or MIXED_KEY_HEADING_END.search(heading.group(2))):
             mark_removed(index, "answer_heading")
             dropping_level = len(heading.group(1))
             index += 1
@@ -140,6 +144,16 @@ def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
         if BOLD_KEY_HEADING.match(line) or PLAIN_KEY_HEADING.match(line):
             mark_removed(index, "explicit_key_heading")
             bold_drop = True
+            index += 1
+            continue
+
+        # Hide answer-key readiness from learner-facing status metadata without
+        # deleting the rest of the useful publication/status disclosure.
+        if LEARNER_STATUS_LINE.match(line) and re.search(r"کلیلەوەڵام|کلیلی\\s+وەڵام", line):
+            cleaned_line = re.sub(r"\\s*(?:،\\s*)?(?:و\\s*)?کلیلەوەڵام", "", line)
+            cleaned_line = re.sub(r"\\s*(?:،\\s*)?(?:و\\s*)?کلیلی\\s+وەڵام", "", cleaned_line)
+            mark_removed(index, "status_key_reference_redacted")
+            output.append(cleaned_line)
             index += 1
             continue
 
