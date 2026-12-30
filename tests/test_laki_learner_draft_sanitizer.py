@@ -160,11 +160,11 @@ class LakiLearnerDraftSanitizerTests(unittest.TestCase):
 
     def test_removes_nested_numbered_key_heading_but_keeps_later_lesson(self):
         source = (
-            "## ٧.١. کلیلی کۆکراوەی تاقیکردنەوە\\n"
-            "A) وەڵامی تاقیکردنەوە\\n"
-            "**تێبینی:** کلیلی سەرەوە بۆ ئەم پرسیارانەیە.\\n"
-            "## 8. پوختە\\n"
-            "ئەم بەشە فێرکارییە بمێنێتەوە.\\n"
+            "## ٧.١. کلیلی کۆکراوەی تاقیکردنەوە\n"
+            "A) وەڵامی تاقیکردنەوە\n"
+            "**تێبینی:** کلیلی سەرەوە بۆ ئەم پرسیارانەیە.\n"
+            "## 8. پوختە\n"
+            "ئەم بەشە فێرکارییە بمێنێتەوە.\n"
         )
         cleaned = sanitize(source)
         self.assertNotIn("کلیلی کۆکراوە", cleaned)
