@@ -538,3 +538,9 @@
 - دیزاینی server-side scoring پێشتر هەبوو، بەڵام پشکنینی نوێ پشتڕاستی کردەوە ٤٩ assessmentی گشتی ٢٤٥ correctOption و ٢٤٥ grading explanationیان هەیە. گواستنەوەی هەمان کلیلی کۆن بۆ private store ئاسایشی پرسیارەکان ناگەڕێنێتەوە.
 - دیزاینی `laki/security/Laki_Assessment_Server_Scoring_Design_2026-12-28.md` زیادکرا: وەشانی کۆن بۆ scored use خانەنشین، پرسیار/هەڵبژاردەی نوێ دروست، کلیلی نوێ server-only، و acceptance test بۆ version retirement و no-key-in-client-response/build. scored quizzes هێشتا ناچالاکن.
 - هیچ SQL، migration، Edge Function، assessment source، Supabase project یان production setting نەگۆڕدرا. هیچ Git history rewrite/force-push نەکرا. وردەکاری لە بەشی ٣٦ی پاشکۆی #773 زیاد کرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (browser-scoring boundary)
+- پشکنینی `main:lesson.html` دەرخستی generic quiz لە browser score هەژمار دەکات و بە client لە `lesson_quiz_results` دەینووسێت؛ recovery SQL ـی production مێژووی policyی student INSERT/UPDATE/DELETE پیشان دەدات. ئەم runtime ـە نابێت بۆ Laki بەکاربهێنرێت.
+- `laki/reader.html` تەنها Markdownی learner بار دەکات و scored quiz ناچالاک دەکات؛ runtime integration candidate دەڵێت assessment runtime هێشتا integrated نییە. Laki دەبێت لە generic `lesson.html` quiz field و client scoring جیا بمێنێتەوە.
+- دیزاینی server-side scoring و بەشی ٣٧ی پاشکۆی #773 نوێ کرانەوە. هیچ runtime، SQL، migration، Edge Function، Supabase project یان داتای قوتابی نەگۆڕدرا.
