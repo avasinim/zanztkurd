@@ -488,3 +488,13 @@
 - GitHub connector ڕێگەی خوێندنەوەی endpoint ـەکانی repos/{owner}/{repo}/tags و /forksی نەدا (400 allowlist error). بۆیە ژمارە و ناوی fork ـەکان و لیستی تەواوی tag ـەکان لەم پشکنینەدا پشتڕاست نەکرانەوە. هەوڵی git/ref/tags بەبێ ناوی tag 404ی گەڕاندەوە؛ ئەمە بە تەنها tag inventory نییە.
 - بڕیاری پاراستن: تا کاتی وەرگرتنی لیستی تەواوی refs و tags و forks و artifacts، هیچ history rewrite، force-push، سڕینەوەی branch/tag، داخستنی PR یان گۆڕینی ref ئەنجام نەدرێت. بوونی answer key لە main و commit history هێشتا مەترسیی گشتییە؛ پاککردنەوەی candidateی Pages بە تەنها چارەسەر نییە.
 - سنووری بەڵگە: ١,٠٠٠ branchی یەکەم و ٦٠٠ Git refی یەکەم خوێندرایەوە؛ releases list بەتاڵ بوو؛ tags و forks بەهۆی سنووری endpoint ـی connector تەواو پشکنین نەکران. هیچ ref، branch، tag، fork، PR، فایل، مێژووی Git، Pages setting، deployment، Supabase، production DB یان داتای قوتابیان نەگۆڕدرا.
+
+
+## ٥٨. تەواوکردنی paginationی branch و Git refs (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- Branch listing لە pageی ١ تا ٢٦ بە `per_page=100` تەواو خوێندرایەوە: pageی ١ تا ٢٥ هەر یەکەیان ١٠٠ branch و pageی ٢٦، ٢٩ branchی هەبوو؛ کۆی گشتی ٢,٥٢٩ branchی سەرکەوتوو لەم snapshotەدا.
+- Git refs listing لە pageی ١ تا ٣٣ تەواو خوێندرایەوە: pageی ١ تا ٣٢ هەر یەکەیان ١٠٠ ref و pageی ٣٣، ٧٢ refی هەبوو؛ کۆی گشتی ٣,٢٧٢ ref. هەموو refەکان لە دوو جۆری `refs/heads/` و `refs/pull/` بوون؛ هیچ `refs/tags/` لە هیچ page ـێکدا نەبینرا.
+- بەمەوە پشکنینی refی سەرڤەری repository بۆ branch و PR ref تەواو بوو لە کاتی snapshotەکەدا. ئەم ژمارانە دەتوانن بەهۆی گۆڕانی دواتری GitHub بگۆڕێن.
+- Fork inventory هێشتا تەواو نییە: endpointی `/forks` لە connector ـەکەدا بە 400 ڕەتکرایەوە. بەڵگەی نەبوونی fork نییە و ژمارەی fork دیاری نەکراوە. Tag listingی جیاوازیش لە connector بەردەست نەبوو، بەڵام Git refs inventoryی تەواو هیچ tag refی تێدا نەبوو.
+- هەنگاوی پارێزراو: پێش هەر history rewrite، inventoryی fork و artifact و PRی کاریگەر بە ڕێگای GitHub token/APIی پێویست تەواو بکرێت؛ پاشان پلانی پاککردنەوە بە dry-run و changed-ref report پشکنرێت. هیچ write ـێک بۆ ref یان مێژووی Git نەکرا.
+- هیچ branch/ref/tag/fork/PR/file/history rewrite/force-push/merge/deployment/Pages setting/Supabase/production DB/student data نەگۆڕدرا.
