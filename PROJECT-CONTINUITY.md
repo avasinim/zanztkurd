@@ -579,3 +579,11 @@
 - Artifactی PR #705 run 159 جیاوازە و کۆنترە: 230 فایل، 0 learner-draftی ناوخۆیی و readerی raw GitHub. ئەمە نابێت بە candidateی نوێی PR #704 تێکەڵ بکرێت.
 - پاشکۆی #773، بەشی ٤٢، ئەم جیاوازییە و هەڵسەنگاندنی artifact تۆمار دەکات. History rewrite/force-push نەکرا، چونکە کاریگەری لەسەر commit SHA، PR، fork، clone و cached views هەیە و پێویستی بە پلان و ڕەزامەندیی جیاوازە.
 - هیچ deployment، Pages setting، main، production DB، migration یان student data نەگۆڕدرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (PR #704: پشکنینی دووبارەی candidate)
+- PR #704 لە کۆمیتی 2aae8e41005bc88595aaef2a8d94f52e22143937 هەموو ٤ CIی سەرکەوتوو هەبوو. Run 163 artifactی 294 فایل، 66 learner Markdown، 0 assessment JSON، 20 وانەی کەڵهوڕ دروست کرد.
+- 66 learner file بەتاڵ نەبوون و marker scanی answer-key هیچ hitێکی نەدۆزییەوە؛ reader و source link هەردووکیان same-origin ـن و هیچ raw GitHub fetch نییە. 20 لینک لە Course 1 و 45 لینک لە Course 2 هەموویان بە فایلێکی هەبوو دەگەن.
+- دەقی دوو پەڕەی کۆرس ڕوون کراوەتەوە کە تاقیکردنەوەی نمرەدار و کلیلی وەڵام ناچالاک و نیشان نادرێن؛ workflowیش ئەم پێوەرانە لە CIدا دەپشکنێت.
+- هەرچەند candidate پاکە، 66 source Markdown لە GitHubی گشتی هێشتا markerیان هەیە و gateی deployment blocked ـە. هیچ merge/deployment/history rewrite/Pages setting/production DB نەکرا.
+- وردەکاری لە بەشی ٤٣ی پاشکۆی #773.
