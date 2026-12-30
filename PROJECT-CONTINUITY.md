@@ -858,3 +858,10 @@
 - Fixed bullet-prefixed bold boundary handling in PR #708 so `-**Rubric...**` and `-**Teacher note...**` survive answer-key block filtering; added a regression test.
 - Head `939892648299d80135ad26eb23cc89013e0e0da4`: all five workflows passed. Stage #277 ran 17 tests, source marker pre-filter count 0, and all 66 sanitized copies had zero configured answer-key markers.
 - Candidate contains zero assessment JSON; source tree still contains 49 public assessment JSON files. Staging only; no deployment. PR #708 remains Draft/unmerged.
+
+
+## Laki public assessment retirement — 2026-12-30
+
+- Draft PR #711 (`security/laki-retire-public-assessments-2026-12-30`) removes all 49 public assessment JSON files and manifest links; carries forward the 66 sanitized learner-draft files from PR #708.
+- Source-only manifest validation, pathway validation, runtime preview, navigation and Pages staging all passed at head `ff482dc2f8793718660361a6a514e07daf69f924`. Stage #293 reports 0 public source assessment JSON, 0 candidate assessment JSON, 0 configured markers in source before filtering, and 0 markers in all 66 sanitized learner copies.
+- Runtime remains disabled; no client scoring, fresh assessment content, server-side scoring, Supabase, production DB, student data, Pages settings, or deployment changes. Git history/forks/caches/clones remain unpurged and unverified. Live 404 probes await merge/deployment and the main-branch smoke workflow.
