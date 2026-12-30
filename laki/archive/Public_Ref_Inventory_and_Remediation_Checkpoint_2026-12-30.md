@@ -486,3 +486,16 @@ This was a read-only status revalidation plus archive documentation. No PR was m
 - The PR's own appended audit text records the prior root-path Pages deployment behavior and states the Pages source setting still needs owner action. Scored assessments remain disabled pending remediation and runtime safeguards.
 
 No merge, workflow dispatch, Pages setting change, deployment, ref/history rewrite, Supabase write, or learner-data change was performed.
+
+
+## PR #705 CI result and blocking validator mismatch (2026-12-30)
+
+For PR #705 merge candidate containing head `2bb162c1e47a82a8e0f4e1d485ec23dcdcfec5a8`:
+
+- Curated Pages staging run `52697235338`: success.
+- Lesson navigation run `52697235348`: success.
+- Laki test-only runtime preview run `52697235466`: success.
+- Laki pathway integration run `52697235366`: failure in `scripts/validate_laki_pathway.py`. Exact log: validator still requires the old raw GitHub learner-draft URL `raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/`, which PR #705 intentionally removes from the reader in favor of same-origin sanitized copies. This is a stale validator expectation, not evidence that the sanitizer itself failed. It must be updated to validate the new same-origin fetch and source-link behavior, then rerun the integration workflow.
+- PR #705 remains open, Draft, and unmerged; a subsequent head update was observed, so the four run outcomes above apply to the prior candidate head, not automatically to the newest PR head.
+
+No code fix, rerun, merge, Pages deployment, setting change, history rewrite, Supabase write, or learner-data change was performed in this check.
