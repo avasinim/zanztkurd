@@ -726,3 +726,16 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - ئەم audit ـە پشکنینی چاپە، نە گوێگرتنی WAV؛ هیچ learner draftی main، Pages، Supabase یان runtime نەگۆڕدرا.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## ٤٨. پشکنینی سەرچاوەیی وانەی ٢١ — فۆرمە بوونییەکانی hā- و ha- — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- ڕەشنووسی main: `laki/learner-drafts/Course2_Lesson21_Harsini_Existential_Forms_Learner_Draft_2026-12-21.md`؛ SHA: `af940ed8a90cccaf253d3e2a770d9f0a3d9d02ab`.
+- سەرچاوە: Belelli (2021), §3.13.11.3, pp.187–189، نموونەکانی (378)–(382).
+- پاشکۆ: `laki/archive/Course2_Lesson21_Existential_Forms_Source_Crosscheck_2026-12-30.md`؛ کۆمیت: ec33c3cb2bb29e008b4d164a83033102177cc358؛ SHAی دووبارەخوێندراوە: 6c8d24e9752c86832b5ab0c883f7136b6c475d38.
+- پارادایمەکانی hā-/ha-، یاسای شوێن و سنووری hasim هاوتای سەرچاوەن؛ نموونەکانی (378)–(381) لە ڕووی فۆرم و locatorەوە هاوتان.
+- نموونەی (382) لە ڕەشنووسدا لەگەڵ دەقی دەستپێکی چاپ هاوتا نییە؛ بە HOLD دانرا تا دەقی تەواو و سنووری نموونەکە ڕوون بکرێتەوە.
+- ژمارەدانی بەشەکان ٩→١١ دەچێت و ١٠ دیار نییە؛ پێویستی بە ڕێکخستنەوە هەیە.
+- تەنیا پاشکۆی ئەرشیف زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون؛ چالاکسازی نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
