@@ -474,3 +474,8 @@
 - هەموو ٤ workflow بۆ کۆمیتی `294092d982bb6887883f08ca770a9544d1e71b53` completed/success بوون (runs 4568، 536، 9076، 108). وردەکاری لە بەشی ٢٦ی پاشکۆی #773 تۆمار کرا.
 - PR #705 هێشتا open/Draft و merged=false ـە؛ هیچ merge یان deployment نەکرا. CI success گۆڕینی Pages Source یان live route پشتڕاست ناکاتەوە.
 - هیچ production DB، migration، student data، secret یان چالاککردنی scored assessments نەکرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (CIی 695c3696 تەواو بوو)
+- هەموو ٤ workflow بۆ کۆمیتی `695c3696855034ad178c5bdf44646661bb03b5a0` completed/success بوون (runs 538، 9078، 4570، 110). وردەکاری لە بەشی ٢٧ی پاشکۆی #773 تۆمار کرا.
+- CI success بەڵگەی deployment یان live Pages نییە؛ PR #705 بە Draft مایەوە و merge نەکرا. هیچ production DB/migration، student data، secret یان چالاککردنی scored assessments نەکرا.
