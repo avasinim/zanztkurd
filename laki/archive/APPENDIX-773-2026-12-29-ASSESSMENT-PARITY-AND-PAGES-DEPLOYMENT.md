@@ -691,3 +691,14 @@
 - پشکنینی dependency بە GitHub code search دەرخستی کە لابردنی ٤٩ JSON بە تەنیا کارێکی سادەی file deletion نییە: `laki/course-content-manifest.json`، `scripts/validate_laki_content_manifest.py`، `scripts/validate_laki_pathway.py`، `scripts/build_laki_runtime_preview.py` و `.github/workflows/live-dashboard-smoke.yml` هێشتا پەیوەندی و ژمارەی ٤٩ assessmentیان چاوەڕوانە. هەروەها فایلەکانی archive بە شێوەی بەڵگەی مێژوویی ناوی assessmentەکان دەهێنن؛ ئەوانە نابێت بە هەڵە وەک پەیوەندیی runtime بگۆڕدرێن.
 - بۆیە قۆناغی داهاتوو پێش سڕینەوەی JSONەکان بریتییە لە جیاکردنەوەی manifestی وانەکان لە manifestی assessment، نوێکردنەوەی validator و smoke test بۆ دۆخی «assessment ناچالاک»، و پاشان سڕینەوەی فایلە گشتییەکان لە برانچێکی remediationی جیاواز. هیچ یەکێک لەم گۆڕانکارییانە لەم هەنگاوەدا جێبەجێ نەکرا.
 - هیچ source learner draft، assessment JSON، Git history، branchی سەرەکی، force-push، merge، deployment، Pages setting، Supabase، production DB یان student data نەگۆڕدرا. PR #705 هێشتا open/Draft/unmerged ـە.
+
+
+## ٨٤. پشکنینی PR #708 — پاککردنەوەی سەرچاوەی دەقی فێرخواز (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- PR #708 `security/laki-sanitize-public-learner-drafts-2026-12-30` لەسەر `main` کراوە و Draft ـە؛ headی پشکنراو `fe77e16be2ecfbb020484446c91f114e12300918`، ٦٩ فایل گۆڕدراون: ٦٦ فایل لە `laki/learner-drafts/`، سکریپتی sanitizer، ١٦ regression test، و workflowی Stage. هیچ assessment JSONێک لەم PRەدا نەسڕاوەتەوە.
+- پێنج workflowی headی PR #708 completed/success بوون: Stage #270 (run `52710675890`)، Validate Laki content manifest #162، Laki test-only runtime preview #700، lesson navigation #9240، و Laki pathway #4732.
+- Logی Stage #270: ١٦ تاقیکردنەوە سەرکەوتوون؛ ٦٦/٦٦ کۆپیی پاککراوی فێرخواز دروست کراون و ٠ answer-key marker لە کۆپییە پاککراوەکان ماوەتەوە. پشکنینی پێش پاککردنەوە ١ فایل بە markerی ڕێکخراوی sanitizer نیشان دا؛ ئەمە بە تەنیا بەڵگەی answer-keyی ماوە نییە و دەبێت لەگەڵ auditی هێڵ بە هێڵ هەڵسەنگێندرێت.
+- Artifactی Stage #270: ID `18224221294`، قەبارە 706,514 bytes؛ `source_assessment_json_count=49`، `candidate_assessment_json_count=0`، `deployment=not_performed`، `pages_settings=unchanged`. ئەمە stagingە، نە deployment.
+- سنووری گرنگ: ئەم PRە دەقی learner draftەکان لە sourceی branchی خۆیدا پاک دەکاتەوە، بەڵام ٤٩ assessment JSONی گشتی لە کۆگادا هێشتا هەن. بۆیە PR #708 بە تەنیا مەترسیی answer key لە assessment JSONەکان چارەسەر ناکات و scored assessment نابێت چالاک بکرێت.
+- پێش merge، پێویستە diffی ٦٦ دەق لە ڕووی پاراستنی پرسیار، هەڵبژاردە، rubric، تێبینیی مامۆستا و سەرچاوەکان بە شێوەی نموونەیی و بە auditی هەموو فایلەکان پشکنرێت؛ هەروەها markerی تاکە فایلەکە لە سەرچاوەدا دەبێت بە پێی هۆکارەکەی class بندی بکرێت. PR #708 هێشتا open/Draft/unmerged ـە.
+- هیچ merge، deployment، Pages setting، Supabase، production DB، student data، Git history rewrite یان force-push نەکرا.
