@@ -823,3 +823,14 @@
 - بۆ ئەوەی دیفەکە تەنیا تاقیکردنەوە بێت، branchێکی نوێ لە main دروست کرا؛ PR #720 تەنیا یەک فایل و یەک test زیاد کرد. سێ checkی CIی PR (validate، preview-adapter، validate-laki-pathway) سەرکەوتوون؛ Supabase Preview لە PR ـەکەدا skipped بوو.
 - PR #720 بە squash merge کرا: 7d90b74b4cbaa3860470fbba1457e129ee32e989. دوای merge، build، pathway، navigation، noindex و preview-adapter سەرکەوتوون؛ deployment job cancelled بوو و هیچ deploymentێکی نوێ لەم PR ـەوە ئەنجام نەدرا. Supabase Preview لە پشکنینی دوای mergeدا هێشتا pending بوو لە کاتی تۆمارکردنی ئەم پاشکۆیە.
 - ئەم گۆڕانکارییە تەنیا regression coverage ـە؛ هیچ وانە، learner source، scoring/runtime، Pages settings، Supabase/production DB، student data، credential یان Git history نەگۆڕدرا. Scored assessment هەروا ناچالاکە.
+
+## ٩٤. چاککردنی کەلێنی پشکنینی compact answer key و بەڵگەی live — PR #718 (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- پشکنینی ورد دەرخستی کە هەندێک کلیلی وەڵام بە شێوەی compact لە دەقی گشتی ماونەتەوە: ١٠ ڕەشنووسی فێرخواز لە Course 2، وانەکانی ٢١–٣٠، کۆتایی هەر وانەیەکدا پوختەی پێنج وەڵامی تاقیکردنەوەیان هەبوو. ئەم شێوازە لە پشکنینی پێشووی marker-based نەدۆزرابووەوە.
+- ١٢ پاشکۆی source-crosscheck (وانەکانی ٨–١٠، ١٧–١٩، ٢٣–٢٥ و ٢٧–٢٩) و ٤ تۆماری پەیوەندیداری inventory/closeout/consolidated/appendixیش هەندێک ژمارەی هەڵبژاردە یان دۆخی ڕاست/هەڵەیان تۆمار کردبوو. PR #718 ئەم بەهایانەی لابرد، بەڵام پرسیار، هەڵبژاردە و ناوەڕۆکی فێرکاریی پەیوەندیداری پاراست.
+- Sanitizer ئێستا پوختەی ژمارەدار بە ژمارەی کوردی/لاتینی، qN=letter و دۆخی ڕاست/هەڵە دەناسێتەوە و لە learner copy دەیسڕێتەوە. Publication audit هەموو ٦٦ learner draft، سەرچاوە بە manifest ـەوە بەستراوەکان، هەموو ٤٩ فایلە Markdown ـی laki/archive/ و HTMLی preview پشکنین دەکات.
+- PR #718 یەکگرتەوە بە commit 04a442d80284ead98c0793ffcbce43eb85120451. هەموو ٧ workflowی دوای merge سەرکەوتوون: pathway #4807، runtime preview #775، navigation #9313، manifest #198، noindex #2694، Laki reader smoke #79 و live dashboard smoke #391.
+- Runtime preview artifact 18230710140، قەبارە 306,994 bytes: ٤٩ preview، ٠ public assessment JSON، ٠ structural/text answer-key leak و scoredQuizSafeToDeploy=false. Artifact ـەکە تەنیا بۆ پشکنینی CI ـە؛ چالاککردن یان deploymentی scored assessment نییە.
+- Live dashboard smoke #391: dashboard، student-dashboard، learning، lesson catalog، Laki reader، هەموو ١٢ پەڕەی ڕێنووسی کەڵهوڕی و هەموو ٢٠ پەڕەی ڕێزمانی کەڵهوڕی HTTP 200 بوون؛ هەموو ٤٩ URLی assessmentی کۆن HTTP 404 بوون. Reader smoke #79، ٢٠ بەستەری Course 1 و ٤٥ بەستەری Course 2 و چوار نموونەی learner document لە same-origin پشتڕاست کردەوە.
+- PR #719 داخرا چونکە هەمان کار لە #718 پێشتر یەکگرتبوو و branch ـەکەی لە بنەمایەکی کۆن و جیاوازەوە هاتبوو؛ branch و مێژووی هیچ‌کام نەسڕدرایەوە.
+- مێژووی Git، fork، cache و clone هێشتا پاک نەکراونەتەوە و پشتڕاست نەکراون؛ هیچ force-push/history rewrite، scored assessment activation، Supabase، production DB یان داتای قوتابی نەگۆڕدرا.
