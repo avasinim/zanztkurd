@@ -1639,3 +1639,41 @@ Recursive Git tree checks were performed for both current PR head commits; both 
 | PR #713 head `5e845a5beea7f8f4f3aea32c831520ac6f6a632c` | 66 | 0 |
 
 PR #713 is based on the latest `main` tree after public assessment JSON retirement. PR #710 still has the old public assessment JSON in its branch-tip tree. PR #713's clean current tree does not mean historical Git exposure has been removed: its parent history still descends from earlier commits where the answer keys existed. The old PR #710 branch is not merged and should not be used as a deployment source.
+
+
+## Latest-main PR #713 rebase, CI, and fresh artifact inspection — 2026-12-30
+
+PR #713 was updated with a merge commit that includes the latest `main` change `bac0b9414d39dc01b134bf3c468a10b05279b879` while retaining the five preview-sanitization files. The PR branch is now based on the latest `main` with no commits behind it.
+
+- PR #713 head: `8b0d9f5fc3e0a7323a68de8ed0afc91e905ee573`
+- Branch: `fix/laki-preview-sanitize-main-2026-12-30`
+- Base: `main` at `bac0b9414d39dc01b134bf3c468a10b05279b879`
+- Compare: ahead 6, behind 0.
+- PR remains Draft, open, and unmerged. GitHub REST API reports `mergeable=true`, `mergeable_state=clean`.
+
+### CI at the rebased head
+
+All three required workflows completed successfully:
+- Runtime preview: run `52717882720`
+- Laki pathway integration: run `52717882734`
+- Lesson navigation: run `52717882644`
+
+The Supabase Preview check is `skipped`; no Supabase deployment or migration was attempted.
+
+### Fresh runtime artifact
+
+- Artifact: `laki-test-only-preview-52717882720`
+- Artifact ID: `18226452648`
+- Size: 307,246 bytes
+- SHA-256: `0cd328bb014c64133ccd771d4e4d4c25bcefc119e282fe722487f9a560f3cfaa`
+- Created: `2026-12-30T09:07:18Z`; expires: `2027-01-06T09:07:17Z`.
+- ZIP independently inspected: 56 entries.
+- Preview: 49 lesson records (9 Course 1 + 40 Course 2).
+- Structural fidelity: 49/49 pass, 0 fail; scope explicitly excludes linguistic review.
+- Rendered learner HTML: zero configured answer-key text markers and zero answer-key structure markers across all 49 lessons.
+- Sanitizer provenance: all 49 records carry sanitizer version 1; all 49 raw-source hashes equal sanitized-source hashes, meaning no edits were required to the already-clean current-main Markdown sources.
+- Public assessment JSON source count: 0.
+- Security report: current public source answer-key marker count 0; historical Git exposure remains `not_purged_or_verified`; `scoredQuizSafeToDeploy=false`; assessment runtime remains disabled and server-side scoring is not implemented.
+- Protected shell preview: 49 files, `runtimeRegistration=false`, `databaseWrites=false`, `test_only_protected_shell_preview_not_deployed`.
+
+This independently confirms the preview sanitation fix remains effective after rebasing onto latest main. It does NOT mean production course registration, learner enrollment/progression, or scored assessment runtime is active. No database write, Pages deployment, PR merge, repository visibility change, or history rewrite was performed.
