@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "lessonFile": "Course2_Lesson35_Harsini_Secondary_Prepositions_Arin_Varin_Learner_Draft_2026-12-22.md",
   "title": "تاقیکردنەوەی هاوەڵپێوەندە لاوەکییەکانی arin/varin لە هارسین",
-  "instructions": "بۆ هەر پرسیارێک یەک وەڵامی دروست هەڵبژێرە.",
+  "instructions": "بۆ هەر پرسیارێک یەک هەڵبژاردە هەڵبژێرە؛ ئەم بانکە تەنیا بۆ ڕاهێنانی بێ‌نمرەیە.",
   "questions": [
     {
       "id": "q1",
@@ -20,9 +20,7 @@
           "id": "c",
           "text": "ئاراستە/وەرگر"
         }
-      ],
-      "correctOption": "c",
-      "explanation": "arin=e لە گڵۆسی سەرچاوەدا to=BP.3SG ـە و پەیوەندیی ئاراستە/وەرگر دەردەبڕێت."
+      ]
     },
     {
       "id": "q2",
@@ -40,9 +38,7 @@
           "id": "c",
           "text": "ئاراستە/وەرگر"
         }
-      ],
-      "correctOption": "a",
-      "explanation": "arin=ī بە from=BP.3SG گڵۆس کراوە و پەیوەندیی سەرچاوە/بنەڕەت دەردەبڕێت."
+      ]
     },
     {
       "id": "q3",
@@ -60,9 +56,7 @@
           "id": "c",
           "text": "to=BP.3SG=POST"
         }
-      ],
-      "correctOption": "a",
-      "explanation": "varin=ī بە with=BP.3SG گڵۆس کراوە؛ =aی کۆتایی INDە و بەشێک نییە لە هاوەڵپێوەندەکە."
+      ]
     },
     {
       "id": "q4",
@@ -80,9 +74,7 @@
           "id": "c",
           "text": "لە هەموو کۆنتێکستێکدا"
         }
-      ],
-      "correctOption": "a",
-      "explanation": "سەرچاوە دەڵێت فۆرمە کۆتایی‌هاتووە بە /n/ تەنیا لەگەڵ جێناوی بەستراو دەردەکەون؛ ئەمە وەسفی داتای هارسینە و نابێت بۆ هەموو لەکی گشتێندرێت."
+      ]
     },
     {
       "id": "q5",
@@ -100,9 +92,9 @@
           "id": "c",
           "text": "چونکە va-n هەمان واتای ئامراز هەیە"
         }
-      ],
-      "correctOption": "a",
-      "explanation": "arin/varin لە سەرچاوەدا هاوەڵپێوەندی لاوەکین؛ va-n=ī پێکهاتەیەکی جیاوازە. هاوبەشیی دەنگی بەڵگەی یەکسانیی مۆرفۆلۆژی نییە."
+      ]
     }
-  ]
+  ],
+  "status": "unscored_practice_only",
+  "scoringEnabled": false
 }

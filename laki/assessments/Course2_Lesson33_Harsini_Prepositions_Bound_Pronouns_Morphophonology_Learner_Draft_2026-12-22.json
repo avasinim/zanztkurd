@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "lessonFile": "Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.md",
   "title": "تاقیکردنەوەی هاوتەریببوونی هاوەڵپێوەندە سەرەکییەکان لەگەڵ جێناوی بەستراو لە هارسین",
-  "instructions": "بۆ هەر پرسیارێک یەک وەڵامی دروست هەڵبژێرە.",
+  "instructions": "بۆ هەر پرسیارێک یەک هەڵبژاردە هەڵبژێرە؛ ئەم بانکە تەنیا بۆ ڕاهێنانی بێ‌نمرەیە.",
   "questions": [
     {
       "id": "q1",
@@ -20,9 +20,7 @@
           "id": "c",
           "text": "va-yān"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "فۆرمی سەرچاوە `va-n=ī` ـە؛ /n/ لە نێوان va و جێناوی بەستراوی =īدا دەردەکەوێت."
+      ]
     },
     {
       "id": "q2",
@@ -40,9 +38,7 @@
           "id": "c",
           "text": "گومان لە شیکردنەوە"
         }
-      ],
-      "correctOption": "c",
-      "explanation": "EU واتە euphonic؛ نیشانەی ? واتە شیکردنەوەکە گومان‌لێکراوە. سەرچاوە insertion و retention بە تەواوی یەکلاکەرەوە ناکات."
+      ]
     },
     {
       "id": "q3",
@@ -60,9 +56,7 @@
           "id": "c",
           "text": "یەکەمیان IND و کۆتاییەکە BP.3SGە"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "گڵۆسی سەرچاوە یەکەمیان DRCT و کۆتاییەکەی سەر کردار IND دەناسێنێت؛ شوێن و ئەرکیان جیاوازن."
+      ]
     },
     {
       "id": "q4",
@@ -80,9 +74,7 @@
           "id": "c",
           "text": "ař=e و ařyān"
         }
-      ],
-      "correctOption": "a",
-      "explanation": "نموونەی (251) `ařā=y` و نموونەی (252) `ař=e=a`ی تۆمار کردووە؛ =aی کۆتایی (252) INDە و بەشێک نییە لە هاوەڵپێوەند + جێناو."
+      ]
     },
     {
       "id": "q5",
@@ -100,9 +92,9 @@
           "id": "c",
           "text": "ařān"
         }
-      ],
-      "correctOption": "b",
-      "explanation": "سەرچاوە `ařyān` تۆمار دەکات و دەنگی کۆتایی ařā لادەبرێت؛ *ařāyān لە نموونە پەیوەندیدارەکاندا تۆمار نەکراوە."
+      ]
     }
-  ]
+  ],
+  "status": "unscored_practice_only",
+  "scoringEnabled": false
 }
