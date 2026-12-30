@@ -172,3 +172,11 @@
 - بۆ کۆمیتی `695c3696855034ad178c5bdf44646661bb03b5a0` هەموو ٤ workflow تەواو بوون و `success` ـن: Laki test-only runtime preview (run 538)، lesson navigation (run 9078)، Avasin Laki pathway integration (run 4570)، و curated GitHub Pages staging without Laki assessment keys (run 110).
 - لە پشکنینی job ـەکاندا هەموو step ـەکانی navigation و staging سەرکەوتوون؛ preview ـیش دواتر completed/success بوو.
 - ئەم CI ـە deploymentی Pages، گۆڕینی Pages Source یان live route پشتڕاست ناکاتەوە. PR #705 بە Draft دەمێنێتەوە؛ هیچ merge/deploy، production DB، migration، student data، secret یان scored assessment activation نەکرا.
+
+
+## ٢٨. پشکنینی liveی کۆرسەکانی کەڵهوڕی و دیاریکردنی هۆکاری شکستی smoke check — 2026-12-30
+- شاخەی `main` لە کاتی پشکنیندا لە کۆمیتی `25a4507de2a76855b5e7d618d8b3a1434a5800dd` بوو. workflowی `Live dashboard smoke check` (run 380، commitی main) completed/failure بوو؛ هۆکارەکە HTTP 404 نەبوو.
+- log ـی run 380 ڕاستەوخۆ HTTP 200 بۆ dashboard، learning، catalog، کۆرسی ڕێنووسی کەڵهوڕی، هەموو ١٢ پەڕەی وانەی ڕێنووس، indexی ڕێزمان، هەموو ٢٠ پەڕەی وانەی ڕێزمان و فایلە پێویستەکانی CSS/JS تۆمار کرد. ئەمە بەڵگەی وەڵامی 200ی ئەو ڕێڕەوانە لە کاتی run ـە؛ نابێت بە تەنیا وەک پشکنینی ئەم ساتەی ئێستا وەربگیرێت.
+- شکستی ناوخۆیی smoke check تەنها لە دوو assessmentی لەکی دەرکەوت: `Course1_Lesson03_Harsin_Consonant_System...` لە JSON ـدا ٣ پرسیاری هەبوو و `Course1_Lesson05_Harsin_Short_I_Deletion...` شەش پرسیاری هەبوو؛ بەڵام assertionی workflow بە هەڵە/بە شێوەیەکی توند `len(questions)==5` داوا دەکات. schemaVersion=1 و correctOption ـەکان لە هەردوو فایلەکەدا هەبوون؛ کێشەکە ژمارەی پرسیارەکانە.
+- ئەم شکستیە بەڵگەی کێشەی کۆرسەکانی کەڵهوڕی نییە؛ هیچ assertion ـێکی کەڵهوڕی لە log ـەکەدا شکستی نەهێنا. assessment ـەکانی لەکی دەستکاری نەکران و ژمارەی پرسیار بە خەیاڵ زیاد/کەم نەکرا.
+- PR #705 هێشتا open، Draft، merged=false و mergeable=true بوو؛ head `eb990efd5f03482d0a6e51144303a8f4336a56f8` و چوار CIی ئەو head ـە completed/success بوون. هیچ merge، deployment، Pages setting، production DB، migration، student data یان secret دەستکاری نەکرا.
