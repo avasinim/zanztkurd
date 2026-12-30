@@ -183,6 +183,9 @@ jobs:
           print(f"WARNING: {source_exposed} original Markdown files still expose answer-key markers in the public GitHub repository.")
           PY
 
+          source_exposed="$(cat "${RUNNER_TEMP}/source-answer-key-exposure-count.txt")"
+          [[ "$source_exposed" =~ ^[0-9]+$ ]]
+
           # Confirm the reader still sanitizes rendered Markdown.
           grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
 
