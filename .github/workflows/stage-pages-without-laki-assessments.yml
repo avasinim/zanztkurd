@@ -105,7 +105,7 @@ jobs:
           import re, os
           from pathlib import Path
           root=Path(os.environ["RUNNER_TEMP"])/"pages-candidate/laki/learner-drafts"
-          marker=re.compile(r"کلیلی[\\s‌]*وەڵام|کلیلەوەڵام|وەڵامی[\\s‌]*(?:ڕاست|ڕێنمایی)|correctOption|answer[\\s_-]*key|correct[\\s_-]*answers?|model[\\s_-]*answers?|grading[\\s_-]*explanation",re.I)
+          marker=re.compile(r"کلیلی[\s‌]*وەڵام|کلیلەوەڵام|وەڵامی[\s‌]*(?:ڕاست|ڕێنمایی)|correctOption|answer[\s_-]*key|correct[\s_-]*answers?|model[\s_-]*answers?|grading[\s_-]*explanation",re.I)
           files=sorted(root.glob("*.md"))
           hits=[(p.name,n,line.strip()) for p in files for n,line in enumerate(p.read_text(encoding="utf-8").splitlines(),1) if marker.search(line)]
           if len(files)!=66 or any(not p.read_text(encoding="utf-8").strip() for p in files) or hits:
