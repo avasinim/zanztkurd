@@ -1513,3 +1513,24 @@ The landing-page and reader blob SHAs remain unchanged from the earlier route au
 - Reader: `833ca381da427cbdf699f02ce475784945e34db4`
 
 No merge, source-history rewrite, repository visibility change, Supabase write, learner registration, or production activation was performed.
+
+
+## Refreshed test-only Laki runtime preview and assessment security audit — PR #710 (2026-12-30)
+
+At PR #710 head `94518e87d5a013a4fbe3edc4daa35869e00385fa`, the test-only runtime preview workflow completed successfully (run 52714885317). Its artifact was downloaded and independently inspected:
+- Artifact: `laki-test-only-preview-52714885317`
+- Artifact ID: `18226525058`
+- SHA-256: `492875e0d81da0041cb67524f14407afa9b7b72346ca91ecc4a702e0564179d7`
+- 9 Course 1 lessons + 40 Course 2 lessons = 49 preview records.
+- 49 assessment files linked; 244 assessment questions.
+- Structural source-to-HTML fidelity audit: 49/49 passed, 0 failed. The audit explicitly scopes itself to structural fidelity, not linguistic review.
+- The preview reports `test_only_preview_not_database_import`.
+- Protected-shell preview: 49/49 shells generated, but `runtimeRegistration=false` and `databaseWrites=false`.
+
+Assessment security audit in the same artifact:
+- 49 public assessment JSON files contain 244 answer-key fields and 244 grading-explanation fields.
+- Generated learner HTML structural answer-key leaks: 0 detected by the audit.
+- `scoredQuizSafeToDeploy=false`; `assessmentRuntime=not_integrated`.
+- Required before scored quizzes: remove answer keys from public source and reachable history, store them in a server-only service/schema, implement server-side scoring with authenticated enrollment checks, and test authorization/RLS/abuse limits and synthetic end-to-end flows.
+
+This confirms successful test-only rendering and structural preservation, not correctness of Laki linguistic analysis, human academic approval, production registration, enrollment/progression activation, or safe scored assessment release. No database import/write or production deployment occurred.
