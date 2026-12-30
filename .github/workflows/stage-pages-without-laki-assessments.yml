@@ -98,13 +98,44 @@ jobs:
           test "$(find "$out" -type f -path '*/laki/assessments/*.json' | wc -l | tr -d ' ')" -eq 0
           test "$(find "$out" -type f \( -name '*.zip' -o -name '*.pdf' \) | wc -l | tr -d ' ')" -eq 0
 
-          # Confirm the reader still points to the learner-draft source and sanitizes rendered HTML.
-          grep -Fq 'raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/' "$out/laki/reader.html"
+          # The reader fetches learner drafts from public raw GitHub. Refuse deployment if
+          # those drafts still contain answer keys; excluding the separate JSON files is insufficient.
+          python - <<'PY'
+          import json
+          import re
+          import urllib.request
+
+          api = "https://api.github.com/repos/avasinim/zanztkurd/contents/laki/learner-drafts?ref=main"
+          request = urllib.request.Request(api, headers={"Accept": "application/vnd.github+json", "User-Agent": "Avasin-Pages-Security-Gate"})
+          with urllib.request.urlopen(request, timeout=30) as response:
+              entries = json.load(response)
+          files = [entry for entry in entries if entry.get("type") == "file" and entry.get("name", "").endswith(".md")]
+          if not files:
+              raise SystemExit("FAIL: no public Laki learner drafts were found to audit.")
+          patterns = [
+              re.compile(r"وەڵامی\s*ڕاست", re.I),
+              re.compile(r"کلیلی\s*وەڵام", re.I),
+              re.compile(r"کلیلەوەڵام", re.I),
+              re.compile(r"correctOption|answer\s*key|correct\s*answer", re.I),
+          ]
+          exposed = []
+          for entry in files:
+              req = urllib.request.Request(entry["download_url"], headers={"User-Agent": "Avasin-Pages-Security-Gate"})
+              with urllib.request.urlopen(req, timeout=30) as response:
+                  body = response.read().decode("utf-8", "replace")
+              found = [pattern.pattern for pattern in patterns if pattern.search(body)]
+              if found:
+                  exposed.append((entry["name"], found))
+          print(f"Audited {len(files)} public learner-draft Markdown files.")
+          if exposed:
+              for name, found in exposed:
+                  print(f"ANSWER KEY EXPOSURE: {name}: {', '.join(found)}")
+              raise SystemExit(f"FAIL: {len(exposed)} public learner drafts contain answer-key markers.")
+          print("PASS: no answer-key markers found in public learner drafts.")
+          PY
+
+          # Confirm the reader still sanitizes rendered Markdown.
           grep -Fq 'DOMPurify.sanitize' "$out/laki/reader.html"
-          curl --fail --silent --show-error \
-            "https://raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md" \
-            -o "${RUNNER_TEMP}/laki-reader-smoke.md"
-          grep -Fq '## وانەی ٠١:' "${RUNNER_TEMP}/laki-reader-smoke.md"
 
           python - <<'PY'
           import os
@@ -131,6 +162,7 @@ jobs:
           kelhuri_lesson_count=20
           internal_docs=excluded
           internal_review_pages=excluded
+          public_draft_answer_key_gate=passed
           draft_course_index=excluded
           deployment_requested=$deploy_requested
           deployment=$deployment_status
