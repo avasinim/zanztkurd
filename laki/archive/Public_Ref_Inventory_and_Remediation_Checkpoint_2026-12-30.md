@@ -181,3 +181,16 @@ Interpretation:
 - No file contents were compared in this batch.
 
 No repository refs, branches, tags, files outside this archive, settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Integrity revalidation and next-scan gate
+
+A fresh read of the archive file and pull-request metadata was performed before extending this checkpoint.
+
+- The archive file exists on `audit/laki-public-ref-inventory-archive-2026-12-30`; current blob SHA at revalidation: `b0db1021ef3c123da340379bf971263a2d40d9e7`.
+- PR #704 remains open and in Draft state; it is not merged. Its curated Pages workflow remains a proposed, opt-in path, not proof of a live deployment.
+- PR #707 remains open and in Draft state; it is not merged. Its live-smoke guard is not evidence that the public assessment URLs currently return 404.
+- The prior recorded matching-tip tree-scan totals (120/508) are retained as checkpoint observations, but this file does not yet include a complete ref-to-SHA manifest or per-tree response evidence. Treat those aggregate counts as provisional until a reproducible manifest and content/blob comparison are archived.
+- No new claim is made here that the remaining 388 tips were scanned. The next safe step is to preserve a complete ref-to-tip manifest, deduplicate tip SHAs, then inspect recursive trees in bounded batches and compare blob SHAs for the 66 learner-draft and 49 assessment paths.
+
+Safety boundary remains unchanged: no force-push, ref deletion, history rewrite, repository visibility change, Pages setting change, Supabase write, or learner-data change is authorized by the user's request to continue and archive work.
