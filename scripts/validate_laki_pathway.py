@@ -239,9 +239,9 @@ def main() -> int:
             "courseForeignKeyColumn": "course_id",
             "htmlColumn": "content_html",
             "sourceFormat": "Markdown",
-                "assessmentRuntime": "disabled_public_keys_retired_server_scoring_not_implemented",
+            "assessmentRuntime": "disabled_public_keys_retired_server_scoring_not_implemented",
         }:
-            fail(errors, "Laki candidate runtime content/assessment contract changed unexpectedly")
+            fail(errors, "Laki candidate runtime content/assessment-disable contract changed unexpectedly")
         candidate_courses = candidate.get("courses", [])
         candidate_by_key = {item.get("courseKey"): item for item in candidate_courses if isinstance(item, dict)}
         if len(candidate_courses) != 2 or set(candidate_by_key) != {"laki-course-1", "laki-course-2"}:
