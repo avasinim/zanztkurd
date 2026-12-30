@@ -571,3 +571,11 @@
 - Reader و workflowی PR #704 هێشتا raw Markdown لە raw.githubusercontent.com دەخوێننەوە و workflow ئەو raw URL ـە پەسەند دەکات؛ DOMPurify پاراستنی نهێنیی answer key نییە. بۆیە public-safe بودنەکە پشتڕاست نەکراوە.
 - پێویستە Laki reader بگۆڕدرێت بۆ learner-only HTMLی پاککراو و same-origin، و هیچ assessment key/grading explanation لە client نەبێت. تا تێپەڕاندنی ئەم gate ـە deploymentی Laki ڕێگەپێدراو نییە.
 - وردەکاری لە بەشی ٤١ی پاشکۆی #773 زیاد کرا؛ هیچ source، workflow، deployment یان داتابەیسی بەرهەمهێنان نەگۆڕدرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (بەڵگەی نوێی candidateی پاککراوی Laki)
+- Artifactی PR #704 run 157 پشکنرا: 294 فایل، 66 learner Markdownی پاککراو لە candidate، 0 assessment JSON، 20 وانەی کەڵهوڕ. Reader لە same-origin learner copy دەخوێنێتەوە و scanی marker لە 66 فایلدا 0 hit بوو.
+- بەڵام 66 source Markdownی گشتی لە repository هێشتا answer-key markerیان هەیە؛ audit gate بە دروستی blocked ـە. ئەم candidate پاکە، بەڵام source/historyی گشتی پاک نییە و deployment نەکرا.
+- Artifactی PR #705 run 159 جیاوازە و کۆنترە: 230 فایل، 0 learner-draftی ناوخۆیی و readerی raw GitHub. ئەمە نابێت بە candidateی نوێی PR #704 تێکەڵ بکرێت.
+- پاشکۆی #773، بەشی ٤٢، ئەم جیاوازییە و هەڵسەنگاندنی artifact تۆمار دەکات. History rewrite/force-push نەکرا، چونکە کاریگەری لەسەر commit SHA، PR، fork، clone و cached views هەیە و پێویستی بە پلان و ڕەزامەندیی جیاوازە.
+- هیچ deployment، Pages setting، main، production DB، migration یان student data نەگۆڕدرا.
