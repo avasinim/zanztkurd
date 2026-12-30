@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build a deterministic, test-only Markdown-to-HTML preview for Avasin Laki lessons.
+"""Build a deterministic, test-only sanitized learner Markdown-to-HTML preview for Avasin Laki lessons.
 
 This tool never writes to the repository, Supabase, or the live lesson platform.
 The output is a review artifact, not a database import or activation package.
