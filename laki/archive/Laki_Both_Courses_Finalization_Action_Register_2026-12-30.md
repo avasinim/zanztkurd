@@ -914,3 +914,13 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - ناسنامەی کتێب و کۆرپەسی دەنگی لە تۆڕی زانکۆی بامبێر/UNIOR پشتڕاست کران؛ WAVی locatorەکانی (282)–(284) نەگوێگیران. تەنیا پاشکۆی archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+## ٦٤. پشکنینی سەرچاوەیی وانەی ٣٦ — هاوەڵبەندیی هەڵبژاردن و na … na — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- دەقی فێرخواز لە main: laki/learner-drafts/Course2_Lesson36_Harsini_Disjunctive_and_Negative_Paired_Conjunctions_Learner_Draft_2026-12-22.md.
+- پاشکۆی پشکنین: laki/archive/Course2_Lesson36_Disjunctive_Negative_Conjunctions_Source_Crosscheck_2026-12-30.md؛ کۆمیتی ئەرشیف: 3f0a723e5a41b43720b6203f5d5d390a5e70ff97؛ SHAی فایل: ba21ebb0853ffcc24b1152160784732253f7af62.
+- Belelli (2021), §3.12، p.144: نموونەکانی (299) و (300) بەراورد کران؛ یەکەم yāی تاک و دووەم yā … yāی دووبارەکراوە. =ö لە فۆرمی ڕاستەقینەی (300)دا نییە.
+- نموونەی (412) na jin=am na āyimīzā-yk=am بەڵگەی ڕاستەوخۆی na … na ـە، بەڵام locatorی دروستی §3.14.1، p.196 ـە، نەک §3.12. =a لە نموونەکانی (299) و (300) بە IND گڵۆس کراوە و لە yā جیا کراوەتەوە.
+- ڕێکخستن: بەشی ١٠ دیار نییە (٩→١١)، دووبارەبوونی دەقی کۆتایی هەیە؛ پێش ڕێکخستنەوەی ژمارەکان مێژووی Git بپشکنرێت.
+- WAVەکانی locatorەکانی (299) و (300) نەگوێگیران؛ وێنەی چاپی فیزیکی پشکنین نەکراوە. تەنیا پاشکۆی archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
