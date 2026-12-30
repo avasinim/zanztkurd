@@ -580,3 +580,14 @@ No merge, deployment, Pages setting change, public Git history rewrite, ref dele
 - Read-only GitHub repository metadata confirms the repository remains public. Main currently contains 66 learner-draft Markdown files and 49 assessment JSON files; an example public assessment JSON includes `correctOption` and grading explanation fields. The public source/history exposure is therefore still real and is not cured by the clean staged artifact.
 
 No PR was merged, no Pages deployment/settings changed, no repository visibility or Git history changed, no refs deleted, and no Supabase/database action performed. Keep scored assessments disabled and the source-remediation gate blocked.
+
+
+## Exact-head PR #705 staging artifact recheck (2026-12-30)
+
+- Refreshed PR #705 is open/Draft/unmerged at head `f3149f3eef92f68dc070a4cb391223cbe2909328`.
+- All four workflows for this exact head completed successfully: lesson navigation `52699830465`, curated Pages staging `52699830466`, test-only runtime preview `52699830468`, and pathway integration `52699830599`.
+- Staging run `52699830466` uploaded artifact `18219222535`, size 1,068,101 bytes; ZIP SHA-256 `0dadd5baf4e4be7a50e84bf57726e506decd3739c3670befeeda6a8e2676baaf`. Independent inspection found 296 entries, 66 learner Markdown copies, 0 Laki assessment JSON files, and 0 matches for plain/bold answer labels, answer-key headings, `correctOption`, grading-explanation, or correct-answer markers in the learner copies.
+- The staging log reports 7 sanitizer tests passed, 66 source learner drafts still containing answer-key markers, 49 source assessment JSON files, `public_draft_answer_key_gate=blocked`, and `deployment=not_performed`; Pages settings unchanged.
+- This confirms the current staged learner copies are clean against the checked marker set. It does not remediate public source/history exposure, make old assessment items secure, deploy Pages, or activate learner progress/scored assessment. Keep the release gate blocked.
+
+No merge, deployment, Pages setting change, source/history rewrite, ref deletion, Supabase write, migration, or learner-data change was performed.
