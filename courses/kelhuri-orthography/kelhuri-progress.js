@@ -69,6 +69,13 @@
   }
 
   async function start(){
+    if(typeof window.ZANSTI_WAIT_FOR_SUPABASE==="function"){
+      const ready=await window.ZANSTI_WAIT_FOR_SUPABASE();
+      if(!ready){
+        status.textContent="خزمەتگوزاری هەژمار لەم کاتەدا بەردەست نییە.";
+        return;
+      }
+    }
     const sb=getClient();
     if(!sb){
       status.textContent="خزمەتگوزاری هەژمار لەم کاتەدا بەردەست نییە.";
