@@ -834,3 +834,12 @@
 - Live dashboard smoke #391: dashboard، student-dashboard، learning، lesson catalog، Laki reader، هەموو ١٢ پەڕەی ڕێنووسی کەڵهوڕی و هەموو ٢٠ پەڕەی ڕێزمانی کەڵهوڕی HTTP 200 بوون؛ هەموو ٤٩ URLی assessmentی کۆن HTTP 404 بوون. Reader smoke #79، ٢٠ بەستەری Course 1 و ٤٥ بەستەری Course 2 و چوار نموونەی learner document لە same-origin پشتڕاست کردەوە.
 - PR #719 داخرا چونکە هەمان کار لە #718 پێشتر یەکگرتبوو و branch ـەکەی لە بنەمایەکی کۆن و جیاوازەوە هاتبوو؛ branch و مێژووی هیچ‌کام نەسڕدرایەوە.
 - مێژووی Git، fork، cache و clone هێشتا پاک نەکراونەتەوە و پشتڕاست نەکراون؛ هیچ force-push/history rewrite، scored assessment activation، Supabase، production DB یان داتای قوتابی نەگۆڕدرا.
+
+
+## ٩٧. تۆماری exposureی مێژوویی لە PR #144 و پاراستنی branch ـی کۆن (٣٠ی کانوونی یەکمی ٢٠٢٦)
+
+- PR #144 «Activate the Avasin Laki academic pathway» داخراو و merge نەکراوە؛ پشکنینی diffی ئەم PR ـە دەرخستی کە branch ـەکە هێشتا هەندێک بەڵگەی teacher/research assessment و کلیلی وەڵامی تێدایە.
+- نموونەی پشتڕاستکراو لە headی PR: Harsini_Word_Formation_Assessment_Bank_v1_0_2026-12-09.md، کە هێڵەکانی «وەڵامی ڕاست» و کلیلی Q13–Q18ی تێدایە؛ هەروەها دوو فایلی Course2_Laki_PronominalClitics_Assessment_TeacherKey بە ناونیشانی TeacherKey لە هەمان branch هەن.
+- سێ path ـی دیاریکراوی سەرەوە بە جیا لە main هەڵپشکنران و هەموویان 404 بوون؛ بۆیە ئەو فایلانە لەو path ـانەدا لە main نیین. ئەمە بەڵگەی پاکبوونەوەی تەواوی مێژووی Git، branch، fork، cache یان clone نییە.
+- تێبینیی پاراستن لە گفتوگۆی PR #144 زیاد کرا؛ PR هەروا closed/unmerged دەمێنێتەوە. هیچ فایلێک لە branch ـە کۆنەکە نەسڕدرایەوە و هیچ history rewrite، force-push یان branch deletion نەکرا.
+- PR #596یش بەهۆی archiveی هەڵگری کلیلی وەڵامی assessment داخرا؛ تێبینیی ئاسایش لە گفتوگۆی ئەو PR ـە تۆمار کرا. ئەم داخستنەکانە تەنیا ڕێگری لە mergeی هەڵە دەکەن، نەک لە دەستگەیشتنی مێژوویی.
