@@ -829,3 +829,14 @@ Artifactی workflowی `Validate Laki test-only runtime preview` بۆ commitی `m
 - دەقی PDFی فەرمی UNIOR پشکنرا؛ WAV و وێنەی چاپکراو بە جیا نەبینراون/نەگوێگیران. تەنیا archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+## ٥٧. پشکنینی سەرچاوەیی وانەی ٢٩ — پێشگرە مۆدالییەکان و نەرێنی — ٣٠ی کانوونی یەکەمی ٢٠٢٦
+
+- ڕەشنووسی main: `laki/learner-drafts/Course2_Lesson29_Harsini_Modal_and_Negative_Prefixes_Learner_Draft_2026-12-21.md`؛ SHA: `a65180dc241bea5ba619ba65d3d06f8e32e6d31a`.
+- پاشکۆی بەراوردی سەرچاوە: `laki/archive/Course2_Lesson29_Modal_Negative_Prefixes_Source_Crosscheck_2026-12-30.md`؛ کۆمیت: `6ff8498a3cec86e6f95c23a0a7297c10bf350f08`.
+- Belelli (2021), §§3.13.3–3.13.4، pp.157–159؛ §3.13.6.3، pp.167–169؛ §2.5.1، pp.63–66: `ma-` بۆ Present Indicative/Imperfect؛ `bi-` بۆ Subjunctive/Imperative؛ `ni-ma-` بۆ نەرێنیی Present Indicative/Imperfect؛ `na-` بۆ کات و مەیلەکانی دیکە و جێگرتنەوەی `bi-` لە Prohibitive.
+- نموونەکانی (311)–(318) و خشتەکانی فەرمان/قەدەغە بەراورد کران؛ `=a`ی `=IND` لە نموونەی (311)/(312) لە `=DRCT`ی نموونەی (314) جیا کراوەتەوە. `dāštin` لەگەڵ `(=a)ma-` ناگونجێت.
+- نموونەی (341) `na-kwiš-a=m!` بەڵگەی کۆرپەسییە؛ `-a` بە `EU?` گڵۆس کراوە و سەرچاوە ئەرکەکەی بە دڵنیایی چارەسەر ناکات. نموونەی (340) لە Fattah ـە، نە کۆرپەسی هارسین.
+- پێداچوونەوە: ژمارەدانی بەشەکان ٩→١١ بەشی ١٠ی دیارنییە؛ مێژووی Git پێش ڕێکخستن بپشکنرێت. نموونەی مۆرفۆفۆنۆلۆجیی /b,d,h,w,y/ لە §2.5.1 لە پاشکۆدا بە نموونە و locator زیاد بکرێت.
+- PDFی فەرمی UNIOR پشکنرا؛ WAV/وێنەی چاپی فیزیکی بە جیا نەبینراون/نەگوێگیران. تەنیا archive زیاد کرا؛ main، Pages، Supabase و runtime نەگۆڕدراون و چالاکسازی نەکراوە.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
