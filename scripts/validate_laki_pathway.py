@@ -120,92 +120,9 @@ def main() -> int:
     if "loadAssessment()" in reader or "correctOption" in reader or "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/assessments/" in reader:
         fail(errors, "The public Laki reader must not fetch answer keys or grade assessments in the browser")
     assessment_dir = ROOT / "laki" / "assessments"
-    expected_assessments = {
-        "Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.json": "Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.md",
-        "Course1_Lesson03_Harsin_Consonant_System_Learner_Draft_2026-12-21.json": "Course1_Lesson03_Harsin_Consonant_System_Learner_Draft_2026-12-21.md",
-        "Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.json": "Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md",
-        "Course1_Lesson05_Harsin_Short_I_Deletion_Learner_Draft_2026-12-21.json": "Course1_Lesson05_Harsin_Short_I_Deletion_Learner_Draft_2026-12-21.md",
-        "Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.json": "Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md",
-        "Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.json": "Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md",
-        "Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.json": "Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md",
-        "Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.json": "Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md",
-        "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.json": "Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.json": "Course2_Lesson01_Word_Formation_Intro_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson02_Harsini_Nouns_Noun_Phrase_Ezafe_Learner_Draft_2026-12-21.json": "Course2_Lesson02_Harsini_Nouns_Noun_Phrase_Ezafe_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson03_Harsini_Adpositions_Learner_Draft_2026-12-21.json": "Course2_Lesson03_Harsini_Adpositions_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson04_Harsini_Conjunctions_Learner_Draft_2026-12-21.json": "Course2_Lesson04_Harsini_Conjunctions_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson05_Harsini_Independent_and_Bound_Personal_Pronouns_Learner_Draft_2026-12-21.json": "Course2_Lesson05_Harsini_Independent_and_Bound_Personal_Pronouns_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson06_Harsini_Demonstrative_Adjectives_and_Pronouns_Learner_Draft_2026-12-21.json": "Course2_Lesson06_Harsini_Demonstrative_Adjectives_and_Pronouns_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson07_Harsini_Interrogatives_Learner_Draft_2026-12-21.json": "Course2_Lesson07_Harsini_Interrogatives_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson08_Harsini_Adverbs_Learner_Draft_2026-12-21.json": "Course2_Lesson08_Harsini_Adverbs_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson09_Harsini_Adjectives_Comparison_Learner_Draft_2026-12-21.json": "Course2_Lesson09_Harsini_Adjectives_Comparison_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson10_Harsini_Cardinal_Ordinal_Numerals_Learner_Draft_2026-12-21.json": "Course2_Lesson10_Harsini_Cardinal_Ordinal_Numerals_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson11_Harsini_Classifiers_and_Measure_Words_Learner_Draft_2026-12-21.json": "Course2_Lesson11_Harsini_Classifiers_and_Measure_Words_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson12_Harsini_Indefinite_Pronouns_and_Adjectives_Learner_Draft_2026-12-21.json": "Course2_Lesson12_Harsini_Indefinite_Pronouns_and_Adjectives_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson13_Harsini_Causative_and_Transitivizing_Verbs_Learner_Draft_2026-12-21.json": "Course2_Lesson13_Harsini_Causative_and_Transitivizing_Verbs_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson14_Harsini_Complex_Verbs_Light_Verbs_and_Particles_Learner_Draft_2026-12-21.json": "Course2_Lesson14_Harsini_Complex_Verbs_Light_Verbs_and_Particles_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson15_Harsini_Present_Clitic_Copula_Learner_Draft_2026-12-21.json": "Course2_Lesson15_Harsini_Present_Clitic_Copula_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson16_Harsini_Discourse_Particles_and_Additive_Clitic_Learner_Draft_2026-12-21.json": "Course2_Lesson16_Harsini_Discourse_Particles_and_Additive_Clitic_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson17_Harsini_Personal_Endings_Learner_Draft_2026-12-21.json": "Course2_Lesson17_Harsini_Personal_Endings_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson18_Harsini_Infinitive_and_Past_Participle_Learner_Draft_2026-12-21.json": "Course2_Lesson18_Harsini_Infinitive_and_Past_Participle_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson19_Harsini_Preterite_and_Imperfect_Learner_Draft_2026-12-21.json": "Course2_Lesson19_Harsini_Preterite_and_Imperfect_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson20_Harsini_Perfect_and_Pluperfect_Learner_Draft_2026-12-21.json": "Course2_Lesson20_Harsini_Perfect_and_Pluperfect_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson21_Harsini_Existential_Forms_Learner_Draft_2026-12-21.json": "Course2_Lesson21_Harsini_Existential_Forms_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson22_Harsini_Possessive_Verb_Dastin_Dir_Learner_Draft_2026-12-21.json": "Course2_Lesson22_Harsini_Possessive_Verb_Dastin_Dir_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson23_Harsini_Present_Indicative_Subjunctive_Imperative_Learner_Draft_2026-12-21.json": "Course2_Lesson23_Harsini_Present_Indicative_Subjunctive_Imperative_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson24_Harsini_Verbal_System_and_Stem_Alternations_Learner_Draft_2026-12-21.json": "Course2_Lesson24_Harsini_Verbal_System_and_Stem_Alternations_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson25_Harsini_Passive_Constructions_Learner_Draft_2026-12-21.json": "Course2_Lesson25_Harsini_Passive_Constructions_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson26_Harsini_Reflexive_and_Reciprocal_Forms_Learner_Draft_2026-12-21.json": "Course2_Lesson26_Harsini_Reflexive_and_Reciprocal_Forms_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson27_Harsini_Relative_and_Demonstrative_Particles_Learner_Draft_2026-12-21.json": "Course2_Lesson27_Harsini_Relative_and_Demonstrative_Particles_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson28_Harsini_Verb_Bin_Become_Learner_Draft_2026-12-21.json": "Course2_Lesson28_Harsini_Verb_Bin_Become_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson29_Harsini_Modal_and_Negative_Prefixes_Learner_Draft_2026-12-21.json": "Course2_Lesson29_Harsini_Modal_and_Negative_Prefixes_Learner_Draft_2026-12-21.md",
-        "Course2_Lesson30_Harsini_Adjectives_Used_Adverbially_Learner_Draft_2026-12-22.json": "Course2_Lesson30_Harsini_Adjectives_Used_Adverbially_Learner_Draft_2026-12-22.md",
-        "Course2_Lesson31_Harsini_Negative_Indefinites_Learner_Draft_2026-12-22.json": "Course2_Lesson31_Harsini_Negative_Indefinites_Learner_Draft_2026-12-22.md",
-        "Course2_Lesson32_Harsini_Adpositional_Clitics_and_Verbal_Particles_Learner_Draft_2026-12-22.json": "Course2_Lesson32_Harsini_Adpositional_Clitics_and_Verbal_Particles_Learner_Draft_2026-12-22.md",
-        "Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.json": "Course2_Lesson33_Harsini_Prepositions_Bound_Pronouns_Morphophonology_Learner_Draft_2026-12-22.md",
-        "Course2_Lesson34_Harsini_Circumpositions_Postposed_Clitics_Learner_Draft_2026-12-22.json": "Course2_Lesson34_Harsini_Circumpositions_Postposed_Clitics_Learner_Draft_2026-12-22.md",
-        "Course2_Lesson35_Harsini_Secondary_Prepositions_Arin_Varin_Learner_Draft_2026-12-22.json": "Course2_Lesson35_Harsini_Secondary_Prepositions_Arin_Varin_Learner_Draft_2026-12-22.md",
-        "Course2_Lesson36_Harsini_Disjunctive_and_Negative_Paired_Conjunctions_Learner_Draft_2026-12-22.json": "Course2_Lesson36_Harsini_Disjunctive_and_Negative_Paired_Conjunctions_Learner_Draft_2026-12-22.md",
-        "Course2_Lesson37_Harsini_Postverbal_Particles_Functions_Learner_Draft_2026-12-22.json": "Course2_Lesson37_Harsini_Postverbal_Particles_Functions_Learner_Draft_2026-12-22.md",
-        "Course2_Lesson38_Harsini_Complex_Verbs_Light_Verb_Lexical_Alternation_Learner_Draft_2026-12-22.json": "Course2_Lesson38_Harsini_Complex_Verbs_Light_Verb_Lexical_Alternation_Learner_Draft_2026-12-22.md",
-        "Course2_Lesson39_Harsini_Definite_Suffix_vs_Clitic_A_Learner_Draft_2026-12-22.json": "Course2_Lesson39_Harsini_Definite_Suffix_vs_Clitic_A_Learner_Draft_2026-12-22.md",
-        "Course2_Lesson40_Harsini_Indefinite_Suffixes_E_I_IK_Learner_Draft_2026-12-22.json": "Course2_Lesson40_Harsini_Indefinite_Suffixes_E_I_IK_Learner_Draft_2026-12-22.md",
-    }
-    for assessment_name, expected_lesson in expected_assessments.items():
-        assessment_path = assessment_dir / assessment_name
-        if not assessment_path.is_file():
-            fail(errors, f"Structured Laki assessment is missing: {assessment_name}")
-            continue
-        try:
-            assessment = json.loads(assessment_path.read_text(encoding="utf-8"))
-            if assessment.get("schemaVersion") != 1:
-                fail(errors, f"{assessment_name}: schemaVersion must be 1")
-            if assessment.get("lessonFile") != expected_lesson:
-                fail(errors, f"{assessment_name}: assessment must bind to its exact learner draft filename")
-            questions = assessment.get("questions")
-            if not isinstance(questions, list) or not questions:
-                fail(errors, f"{assessment_name}: expected a non-empty source-aligned quiz question list")
-            else:
-                seen_ids: set[str] = set()
-                for number, question in enumerate(questions, start=1):
-                    if not isinstance(question, dict):
-                        fail(errors, f"{assessment_name}: question {number} must be an object")
-                        continue
-                    question_id = question.get("id")
-                    options = question.get("options")
-                    option_ids = [option.get("id") for option in options if isinstance(option, dict)] if isinstance(options, list) else []
-                    if not question_id or question_id in seen_ids:
-                        fail(errors, f"{assessment_name}: question {number} has a missing or duplicate id")
-                    if question_id:
-                        seen_ids.add(question_id)
-                    if len(option_ids) < 2 or len(option_ids) != len(set(option_ids)):
-                        fail(errors, f"{assessment_name}: question {number} needs at least two uniquely identified options")
-                    if question.get("correctOption") not in option_ids:
-                        fail(errors, f"{assessment_name}: question {number} has no matching correctOption")
-                    if not question.get("prompt") or not question.get("explanation"):
-                        fail(errors, f"{assessment_name}: question {number} needs a prompt and evidence-based explanation")
-        except (UnicodeDecodeError, json.JSONDecodeError) as exc:
-            fail(errors, f"{assessment_name}: invalid JSON: {exc}")
+    public_assessments = list(assessment_dir.rglob("*.json")) if assessment_dir.exists() else []
+    if public_assessments:
+        fail(errors, f"Public Laki assessment JSON must be retired; found {len(public_assessments)} file(s).")
 
     # Verify the explicit pre-activation inventory without registering it in the live platform.
     manifest_path = ROOT / "laki" / "course-content-manifest.json"
@@ -230,16 +147,13 @@ def main() -> int:
             if numbers != list(range(1, len(lessons) + 1)):
                 fail(errors, f"{key}: lesson numbering must be contiguous and ordered")
             for item in lessons:
-                for field in ("sourceFile", "assessmentFile"):
-                    rel = item.get(field)
-                    if rel is not None and not (ROOT / rel).is_file():
-                        fail(errors, f"{key} lesson {item.get('number')}: missing {field} {rel}")
+                if "assessmentFile" in item:
+                    fail(errors, f"{key} lesson {item.get('number')}: public assessment linkage is forbidden")
+                rel = item.get("sourceFile")
+                if rel is not None and not (ROOT / rel).is_file():
+                    fail(errors, f"{key} lesson {item.get('number')}: missing sourceFile {rel}")
                 if item.get("runtimeCourseId") is not None or item.get("runtimeLessonKey") is not None:
                     fail(errors, f"{key} lesson {item.get('number')}: runtime IDs must remain unset before integration")
-                source_name = Path(item.get("sourceFile", "")).name
-                expected_assessment = f"laki/assessments/{source_name[:-3]}.json"
-                if item.get("assessmentFile") not in (expected_assessment, None):
-                    fail(errors, f"{key} lesson {item.get('number')}: assessment filename does not match source draft")
     except (UnicodeDecodeError, json.JSONDecodeError) as exc:
         fail(errors, f"The Laki content manifest is invalid: {exc}")
 
@@ -325,8 +239,7 @@ def main() -> int:
             "courseForeignKeyColumn": "course_id",
             "htmlColumn": "content_html",
             "sourceFormat": "Markdown",
-            "assessmentSourceFormat": "JSON",
-            "assessmentRuntime": "not_integrated_client_side_reader_only",
+                "assessmentRuntime": "disabled_public_keys_retired_server_scoring_not_implemented",
         }:
             fail(errors, "Laki candidate runtime content/assessment contract changed unexpectedly")
         candidate_courses = candidate.get("courses", [])
