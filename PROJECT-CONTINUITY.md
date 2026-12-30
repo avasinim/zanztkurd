@@ -646,3 +646,9 @@
 - لە PR #144دا 9 فایل بە ناوەڕۆکی تەواو پشتڕاستکرانەوە: 6 pilotی وانەکانی 3،5،6،7،8،9؛ Harsini Word Formation Assessment Bank؛ و دوو TeacherKeyی Laki کە confidential/internal draftن. PR #144 هیچ assessment JSONێکی لە patchدا نەگۆڕیوە.
 - PR #151: لە 98 patchدا هیچ زیادکردنی ڕاستەوخۆی Teacher key/correctOption/correct answer نەدۆزرایەوە؛ باسەکان پلانی داهاتوو بوون. سنووری ئەم دەرئەنجامە diffی ئەم PRەیە، نەک هەموو refs/history.
 - وردەکاری و لیستی 9 فایل لە بەشی ٥٣ی پاشکۆی #773. هیچ فایلێک نەسڕایەوە و هیچ history rewrite/force-push/deployment/DB change نەکرا.
+
+
+## نوێکردنەوەی بەردەوامی — 2026-12-30 (21 assessment PR audit)
+- پشکنینی 21 PRی Draft/open: 33 file-change لە assessment JSON، 29 ناوی فایل جیاواز. JSON ـەکان `correctOption` و `explanation` لەخۆدەگرن؛ بۆیە نابێت وەک learner/client artifact بڵاو بکرێنەوە.
+- فایلە دووبارەکان: Course1 Lesson07/08/09 لە PR #703 و #687؛ Course2 Lesson20 لە PR #700 و #663.
+- وردەکاری لە بەشی ٥٤ی پاشکۆی #773. هیچ فایل/PR/branch/history/deployment/DB نەگۆڕدرا.
