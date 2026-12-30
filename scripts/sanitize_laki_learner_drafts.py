@@ -73,17 +73,23 @@ def _answer_table_span(lines: list[str], start: int) -> tuple[int, bool] | None:
     return end, has_filled_answer
 
 
-def sanitize(text: str) -> str:
+def sanitize_with_audit(text: str) -> tuple[str, list[dict[str, int | str]]]:
     lines = text.replace("\r\n", "\n").replace("\r", "\n").split("\n")
     output: list[str] = []
+    removed: list[dict[str, int | str]] = []
     dropping_level: int | None = None
     bold_drop = False
     index = 0
+
+    def mark_removed(line_index: int, reason: str) -> None:
+        removed.append({"line": line_index + 1, "reason": reason})
 
     while index < len(lines):
         line = lines[index]
         table_span = _answer_table_span(lines, index)
         if table_span and table_span[1]:
+            for line_index in range(index, table_span[0]):
+                mark_removed(line_index, "answer_table")
             index = table_span[0]
             continue
 
@@ -92,28 +98,32 @@ def sanitize(text: str) -> str:
             if heading and len(heading.group(1)) <= dropping_level:
                 dropping_level = None
             else:
+                mark_removed(index, "inside_heading_block")
                 index += 1
                 continue
         if bold_drop:
             if heading:
                 bold_drop = False
             else:
+                mark_removed(index, "inside_bold_answer_block")
                 index += 1
                 continue
 
         if heading and HEADING_KEY.search(heading.group(2)):
+            mark_removed(index, "answer_heading")
             dropping_level = len(heading.group(1))
             index += 1
             continue
 
         if BOLD_KEY_HEADING.match(line) or PLAIN_KEY_HEADING.match(line):
+            mark_removed(index, "explicit_key_heading")
             bold_drop = True
             index += 1
             continue
 
-        # Remove any line explicitly labelled as an answer/key/explanation.
-        # This deliberately prefers omission over accidentally publishing a key.
+        # Remove only a line explicitly labelled as an answer/key/explanation.
         if LINE_KEY.search(line):
+            mark_removed(index, "answer_line")
             index += 1
             continue
 
@@ -121,7 +131,12 @@ def sanitize(text: str) -> str:
         index += 1
 
     cleaned = "\n".join(output).strip() + "\n"
-    return cleaned
+    return cleaned, removed
+
+
+def sanitize(text: str) -> str:
+    """Return a learner-safe copy; use sanitize_with_audit for deletion provenance."""
+    return sanitize_with_audit(text)[0]
 
 
 def build(source: Path, destination: Path, expected_count: int) -> dict:
@@ -133,11 +148,14 @@ def build(source: Path, destination: Path, expected_count: int) -> dict:
     source_exposed = 0
     leftovers: list[str] = []
     empty: list[str] = []
+    file_audit: list[dict] = []
+    total_removed = 0
+    total_removed_by_reason: dict[str, int] = {}
     for path in files:
         original = path.read_text(encoding="utf-8")
         if SOURCE_KEY_MARKERS.search(original):
             source_exposed += 1
-        cleaned = sanitize(original)
+        cleaned, removed = sanitize_with_audit(original)
         if not cleaned.strip():
             empty.append(path.name)
         if PUBLIC_KEY_MARKERS.search(cleaned):
@@ -147,6 +165,28 @@ def build(source: Path, destination: Path, expected_count: int) -> dict:
                 if PUBLIC_KEY_MARKERS.search(line)
             ]
             leftovers.extend(hits[:5])
+
+        reason_counts: dict[str, int] = {}
+        ranges: list[dict[str, int | str]] = []
+        for item in removed:
+            reason = str(item["reason"])
+            line_number = int(item["line"])
+            reason_counts[reason] = reason_counts.get(reason, 0) + 1
+            if ranges and ranges[-1]["reason"] == reason and int(ranges[-1]["end"]) + 1 == line_number:
+                ranges[-1]["end"] = line_number
+            else:
+                ranges.append({"start": line_number, "end": line_number, "reason": reason})
+        file_audit.append({
+            "file": path.name,
+            "sourceLineCount": len(original.splitlines()),
+            "sanitizedLineCount": len(cleaned.splitlines()),
+            "removedLineCount": len(removed),
+            "removedReasonCounts": reason_counts,
+            "removedLineRanges": ranges,
+        })
+        total_removed += len(removed)
+        for reason, count in reason_counts.items():
+            total_removed_by_reason[reason] = total_removed_by_reason.get(reason, 0) + count
         (destination / path.name).write_text(cleaned, encoding="utf-8")
 
     output_files = sorted(destination.glob("*.md"))
@@ -162,6 +202,9 @@ def build(source: Path, destination: Path, expected_count: int) -> dict:
         "sanitizedDraftCount": len(output_files),
         "sourceFilesWithKeyMarkers": source_exposed,
         "remainingKeyMarkerCount": 0,
+        "totalRemovedLineCount": total_removed,
+        "removedLineReasonTotals": total_removed_by_reason,
+        "perFileDiffAudit": file_audit,
     }
 
 
