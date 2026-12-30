@@ -108,7 +108,7 @@ def main() -> int:
     for required_reader_feature in (
         "lang=\"ckb\"", "dir=\"rtl\"", "marked@15.0.7", "dompurify@3.2.4",
         "DOMPurify.sanitize",
-        "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/",
+        'fetch("learner-drafts/encodeURIComponent(file)",{cache:"no-store"})',
         "reader.html?course=",
         "Proposed_[A-Za-z0-9_-]+",
     ):
@@ -117,7 +117,7 @@ def main() -> int:
 
     if "function showAssessmentNotice()" not in reader or "تاقیکردنەوەی نمرەدار" not in reader:
         fail(errors, "The Laki reader must disclose that scored assessment is temporarily disabled pending trusted server-side scoring")
-    if "loadAssessment()" in reader or "correctOption" in reader or "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/assessments/" in reader:
+    if "loadAssessment()" in reader or "correctOption" in reader or "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/assessments/" in reader or "raw.githubusercontent.com/avasinim/zanztkurd/main/laki/learner-drafts/" in reader:
         fail(errors, "The public Laki reader must not fetch answer keys or grade assessments in the browser")
     assessment_dir = ROOT / "laki" / "assessments"
     expected_assessments = {
