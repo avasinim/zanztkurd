@@ -652,3 +652,10 @@
 - پشکنینی 21 PRی Draft/open: 33 file-change لە assessment JSON، 29 ناوی فایل جیاواز. JSON ـەکان `correctOption` و `explanation` لەخۆدەگرن؛ بۆیە نابێت وەک learner/client artifact بڵاو بکرێنەوە.
 - فایلە دووبارەکان: Course1 Lesson07/08/09 لە PR #703 و #687؛ Course2 Lesson20 لە PR #700 و #663.
 - وردەکاری لە بەشی ٥٤ی پاشکۆی #773. هیچ فایل/PR/branch/history/deployment/DB نەگۆڕدرا.
+
+
+### 2026-12-30 — Laki public Git-history exposure audit (Appendix §55)
+- Audited the commit history of all 29 distinct `laki/assessments/*.json` paths from the earlier 21 open Draft PR inventory, using GitHub's path-filtered commit listing against the public `main` branch. All 29 paths have commit history on `main`; therefore the key-exposure issue is not confined to open PR branches.
+- Representative current `main` JSON checks: Course 1 Lesson 01, Course 2 Lesson 20, and Course 2 Lesson 40 each contain 5 questions with `correctOption` and `explanation`. Their “Learner_Draft” filenames do not make them safe for client publication.
+- Public Git history cannot be made safe by only removing current files or excluding JSON from a Pages artifact. Requires coordinated history/ref/fork/PR cleanup plan and fresh server-only assessment keys; no rewrite, force-push, file deletion, merge, deployment, Supabase/production DB/student-data change was performed.
+- Appendix §55 commit: `ef085a1614b116e08efece8e91eac129c1fa06bf`.
