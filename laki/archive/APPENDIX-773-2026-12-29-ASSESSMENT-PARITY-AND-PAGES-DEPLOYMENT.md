@@ -404,3 +404,24 @@
 - PR #151 لە 98 patchی پشکنراودا هیچ lineی زیادکراوی ڕاستەوخۆی `Teacher key:`، `correctOption` یان `correct answer:` نەبوو؛ هەندێک فایل تەنها پلانی داهاتووی دروستکردنی keyیان باس کردووە. ئەمە تەنها دەربارەی diffی PR #151 ـە، نەک هەموو مێژوو و ref ـەکانی repository.
 - ئەم فایلە research-draft ـانە بەڵگەی بوونی key لە branch/PR ـدان، نە بەڵگەی ئەوەی لە Pagesی live بڵاوکراونەتەوە. بەڵام نابێت بە learner artifact یان static public payload بخرێن.
 - هیچ فایلێک لە branchی سەرچاوە نەسڕایەوە و هیچ PR، branch، tag، Git history، force-push، Pages setting، deployment، Supabase یان production DB نەگۆڕدرا.
+
+
+## ٥٤. پشکنینی سەرتاسەری ٢١ PR ـی assessment JSON و جیاکردنەوەی کلیلی وەڵام — 2026-12-30
+### کورتەی ژمارەیی
+- 21 PR ـی Draft/open پشکنران؛ هەموویان لە کاتی پشکنین merge نەکرابوون.
+- 33 گۆڕانکاریی فایل-لە-PR لە ژێر `laki/assessments/*.json` هەژمار کران؛ بەهۆی دووبارەبوونەوەی هەندێک فایل لە PR ـە جیاوازەکاندا، کۆی ناوی فایلە جیاوازەکان 29 دانەیە.
+- فیلدەکانی `correctOption` و `explanation` لە patch ـەکاندا بەردەوام دەرکەوتن. ئەو فایلانەی لە patchدا ئەم نیشانانەیان دەرنەخست، لە ناوەڕۆکی تەواوی فایلەکاندا پشکنران؛ نموونە: PR #701 (Lesson30–31)، #668 (Lesson29)، #666 (Lesson27)، #665 (Lesson26)، #664 (Lesson25). هەموویان فیلدی `correctOption` و `explanation`یان هەبوو.
+### ژمارەی فایل بە پێی PR
+- PR #703: 5 فایل؛ #702: 1؛ #701: 2؛ #700: 2؛ #699: 1؛ #698: 2؛ #697: 2.
+- PR #696: 2؛ #695: 1؛ #694: 2؛ #693: 1؛ #687: 3؛ #668: 1؛ #667: 1.
+- PR #666: 1؛ #665: 1؛ #664: 1؛ #663: 1؛ #661: 1؛ #660: 1؛ #659: 1.
+### دووبارەبوونەوەی پشتڕاستکراوە
+- فایلەکانی Course1 Lesson07، Lesson08 و Lesson09 لە PR #703 و #687 هەردووکیاندا هەن.
+- فایلەکانی Course2 Lesson20 لە PR #700 و #663 هەردووکیاندا هەن.
+### بڕیاری پاراستن
+- هەموو ئەم assessment JSON ـانە بە دۆخی ئێستای client artifact نابێت بڵاو بکرێنەوە، چونکە کلیلی وەڵام و ڕوونکردنەوە لە هەمان JSON ـی خوێندکاردا دەردەکەون.
+- learner payload تەنها prompt و optionsی پێویست بۆ خوێندکار هەڵبگرێت؛ key و grading explanation تەنها لە serverی پشتڕاستکراو و پاش authorization بمێننەوە.
+- ئەم پشکنینە بەڵگەی بوونی key لە PR branch/diff ـە؛ بەڵگەی بڵاوکردنەوەی هەموو ئەم فایلانە لە Pagesی live نییە. Artifactی Stageی #705 لە بەشی ٥١دا assessment JSONی گشتیی تێدا نەبوو، بەڵام کێشەی raw-source reader هێشتا چارەسەر نەکراوە.
+- لە کاتی ئەم پشکنینەدا هیچ PR ـێک merge/close نەکرا، هیچ assessment file نەسڕایەوە، هیچ branch/ref/history rewrite، force-push، Pages setting، deployment، Supabase یان production DB نەگۆڕدرا.
+### ڕێنمایی بۆ پاککردنەوەی داهاتوو
+- پاککردنەوەی Git history بە force-pushی سادە تەواو نابێت؛ GitHub ئاگاداری دەداتەوە کە refsی PR، fork/clone و cached commit SHA دەتوانن هێشتا دەستگەیشتن بە ناوەڕۆکی پێشوو بپارێزن. پێویستە پێش هەر history rewriteێک، refsی گۆڕدراو، PR ـە کاریگەرەکان و هاوبەشەکان بە وردی لیست و ڕێکبخرێن.
