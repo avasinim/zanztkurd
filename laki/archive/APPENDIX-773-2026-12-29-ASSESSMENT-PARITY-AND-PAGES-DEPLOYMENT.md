@@ -632,3 +632,13 @@
 - تاقیکردنەوەی regression زیاد کرا بۆ دڵنیابوون لە سڕینەوەی وەڵامەکان و پاراستنی وانە/سەردێڕی داهاتوو. کۆمیتەکانی script و test: be44f35c2472b234986ecaeab74ab37e7236e6ed و 212464f8db38535bb3b4bc6bf19d72c6836045db.
 - دۆخی پشتڕاستکردنەوە: لەم خاڵەدا تاقیکردنەوەی CI بۆ headی نوێ هێشتا نەگەیشتووە؛ بۆیە ئەم چاکسازییە بە «جێبەجێکراو، چاوەڕوانی CI» تۆمار دەکرێت. ئەرتیفاکتی پێشوو بەهۆی ئەم دۆزینەوەیەوە نابێت بە پاکیی تەواو وەربگیرێت و پێویستە دوای CIی سەرکەوتوو Stageی نوێ دروست و پشکنین بکرێت.
 - PR #705 هێشتا open/Draft و merge نەکراوە. هیچ source cleanup، history rewrite، force-push، merge، deployment، Pages setting، Supabase، production DB یان student data نەگۆڕدرا.
+
+
+## ٧٧. چاککردنەوەی تاقیکردنەوە، CIی سەرکەوتوو و پشکنینی Stageی نوێ (٣٠ی کانوونی یەکەمی ٢٠٢٦)
+
+- Stageی یەکەم لە headی 6de1afb63bf8ee9ce2ec125b5e1e2214041b5c59 بەهۆی تاقیکردنەوەی نوێوە شکستی هێنا؛ هۆکارەکە ئەوە بوو کە regex تەنیا سەردێڕی boldی تەواوی دەگرتەوە و ناونیشانی درێژتری «وەڵامی ڕێنمایی ڕاهێنانی زیادە» بە تەواوی ناسینەوە نەدەکرد. ئەمە بە شکستێکی ڕوون تۆمار کرا، نەک بە سەرکەوتوو.
+- regex چاککرایەوە بۆ ئەوەی هەموو ناونیشانی boldی وەڵام لە سەرەتای هێڵەوە تا کۆتایی ناونیشان بگرێتەوە و بلوکی وەڵام تا سەردێڕی Markdownی داهاتوو بسڕێتەوە. کۆمیتی چاکسازی: 30e449b380cad9029fad0e36db238ab12e29a459.
+- لە headی 30e449b380cad9029fad0e36db238ab12e29a459 هەموو ٤ workflow completed/success بوون: Stage run 52701621971 (#225)، Laki runtime preview 52701621959 (#655)، lesson navigation 52701621998 (#9195)، Laki pathway 52701622255 (#4687). Stage log ـەکە ٩ unit testی سەرکەوتوو نیشان دەدات؛ sanitizer ٦٦ source draft و ٦٦ sanitized draft هەژمار کرد و remainingKeyMarkerCount=0 بوو.
+- Artifactی Stage: ID 18220451538، 1,054,615 bytes، 296 entries، SHA-256 07cd63f3c85690c57adc934a93a5864a7face1b233bd085ff4775025b5a33bf2. پشکنینی سەربەخۆی ٦٦ learner Markdown: ٠ guided-answer، ٠ answer-label، ٠ correct-answer field، ٠ teacher-key marker. Candidate assessment JSON=0 و source assessment JSON=49؛ audit status=staged_not_deployed و public_draft_answer_key_gate=blocked.
+- لە ٩ فایلەکەدا کە پێشتر وەڵامی ڕێنمایییان هەبوو، بلوکی وەڵام لابرا و بەشی دواتری وانە/سەرچاوە پارێزرا؛ پشکنینی candidate لەوانەدا هیچ markerێکی وەڵام نەدۆزییەوە. ئەمە پاککردنەوەی کۆپیی Stage ـە، نەک سڕینەوەی sourceی گشتی یان Git history.
+- PR #705 هێشتا open/Draft و merge نەکراوە. ئەرتیفاکت تەنیا Stage ـە و deploy نەکراوە؛ Pages settings unchanged. هیچ source cleanup، history rewrite، force-push، merge، deployment، Supabase، production DB یان student data نەگۆڕدرا.
