@@ -20,14 +20,14 @@ KEY_TERMS = (
 )
 HEADING_KEY = re.compile(KEY_TERMS, re.I)
 LINE_KEY = re.compile(
-    r"(?:\" + KEY_TERMS + r\")|(?:\*{1,3}|_{1,3})?\s*(?:وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：](?:\*{1,3}|_{1,3})?|correctOption|grading[\s_-]*explanation",
+    r"(?:" + KEY_TERMS + r")|(?:\*{1,3}|_{1,3})?\s*(?:وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：](?:\*{1,3}|_{1,3})?|correctOption|grading[\s_-]*explanation",
     re.I,
 )
 BOLD_KEY_HEADING = re.compile(
     r"^\s*\*\*(?:" + KEY_TERMS + r")[^*]*\*\*\s*$", re.I
 )
 SOURCE_KEY_MARKERS = re.compile(
-    r"(?:\" + KEY_TERMS + r\")|(?:\*{1,3}|_{1,3})?\s*(?:وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：](?:\*{1,3}|_{1,3})?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|"
+    r"(?:" + KEY_TERMS + r")|(?:\*{1,3}|_{1,3})?\s*(?:وەڵام|پاسخ|الإجابة(?:\s+الصحيحة)?|answer)\s*[:：](?:\*{1,3}|_{1,3})?|correctOption|correct[\s_-]*answer|answer[\s_-]*key|"
     r"grading[\s_-]*explanation",
     re.I,
 )
