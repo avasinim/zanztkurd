@@ -369,3 +369,17 @@ Using the same fresh branch-ref response (647 matching refs; 564 distinct matchi
 Cumulative observations for this fresh snapshot: positions 121–185 checked (65 tip commits total). Positions 121–162 and 165, 179–180 have neither exact target directory (45 trees); positions 163–164, 166–170, and 181 contain both target directories (8 trees); positions 171–178 and 182–185 contain learner-draft files only (12 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. All five additional tips retain learner-draft paths; the pathway crosswalk branch retains both public target directories.
 
 No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
+
+
+## Continued fresh-snapshot tree scan: positions 186–190 (2026-12-30)
+
+Using the same fresh branch-ref response (647 matching refs; 564 distinct matching tip SHAs), five additional distinct tip commits were resolved and their recursive Git trees inspected:
+
+- Positions 186–190: all five commit/tree lookups succeeded; 0/5 recursive trees were truncated.
+- Positions 186–189 each contain 66 blobs under `laki/learner-drafts/` and 0 under `laki/assessments/`.
+- Position 190 (`docs/course2-live-status-refresh-2026-11-23`) contains neither exact target directory; its tree has 259 entries.
+- Refs: `docs/course2-lessons21-25-citations-closeout-2026-12-27`, `docs/course2-lessons26-30-citations-closeout-2026-12-27`, `docs/course2-lessons31-35-pedagogical-review-2026-12-27`, `docs/course2-lessons36-40-closeout-2026-12-27`, and `docs/course2-live-status-refresh-2026-11-23`.
+
+Cumulative observations for this fresh snapshot: positions 121–190 checked (70 tip commits total). Positions 121–162 and 165, 179–180, 190 have neither exact target directory (46 trees); positions 163–164, 166–170, and 181 contain both target directories (8 trees); positions 171–178 and 182–189 contain learner-draft files only (16 trees). This remains a bounded path-presence scan, not a full scan of all 564 tips, ancestors, tags, forks, alternate paths, or blob contents. The four Course 2 closeout/review branches in positions 186–189 retain all 66 learner-draft paths.
+
+No refs, branches, tags, files outside this archive, repository settings, Git history, Pages settings, Supabase objects, or learner data were changed.
