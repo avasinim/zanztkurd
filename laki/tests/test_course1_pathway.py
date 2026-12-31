@@ -27,7 +27,7 @@ print("Course 1 pathway: five phases, 20 unique reader links, all targets exist;
 # Course 2: all public links must resolve to one of the 40 numbered Sorani drafts
 # or five explicitly supplementary/proposed drafts.
 course2_page = (ROOT / "laki-course-2.html").read_text(encoding="utf-8")
-course2_files = re.findall(r'laki/reader\\.html\\?course=2&file=([^"&]+)', course2_page)
+course2_files = re.findall(r'laki/reader\.html\?course=2&file=([^"&]+)', course2_page)
 assert len(course2_files) == 45, f"Expected 45 Course 2 reader links, got {len(course2_files)}"
 assert len(set(course2_files)) == 45, "Course 2 reader links must be unique"
 for name in course2_files:
