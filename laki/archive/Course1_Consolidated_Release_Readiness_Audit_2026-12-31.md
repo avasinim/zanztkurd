@@ -65,3 +65,24 @@ A read-only SQL check was run against both linked Supabase projects after the co
 The query also confirmed the three existing public core functions (`can_read_lesson_content`, `complete_lesson`, `enroll_in_course`) are present in each environment. This is not evidence that either Laki course is registered or that the reader/completion gates recognize Laki keys. No rows, functions, policies, grants, migrations, or project settings were changed.
 
 The current migration ledgers remain divergent (Test: 39 entries; Production: 66 entries), so a Test migration must not be copied/replayed into Production. Before applying any DDL, recover/reconcile authoritative schema-only snapshots and migration provenance for each environment. Data API exposed-schema settings remain unverified. No runtime activation is claimed.
+
+
+## Security Advisor read-only check (2026-12-31)
+Supabase Security checks were run in both linked environments after the runtime recheck. These are existing project-level findings; this audit did not change Auth settings, function privileges, function security modes, grants, or exposed-schema configuration.
+
+| Finding | Test | Production |
+|---|---:|---:|
+| Leaked password protection disabled | 1 | 1 |
+| SECURITY DEFINER functions executable by authenticated role | 7 | 11 |
+
+The Test warning list includes several existing administrative functions and `public.enroll_in_course(text)`. The Production warning list additionally includes `public.can_read_lesson_content(text,text)` and `public.complete_lesson(text,text)`, both currently SECURITY DEFINER and callable by authenticated users. The exact intended access model and function-body authorization checks must be reviewed before any new Laki runtime branch is deployed. The linter finding alone does not prove an exploitable vulnerability, but it is a release-security review item and must not be dismissed without inspection.
+
+The shared leaked-password-protection warning is an Auth hardening recommendation, separate from Laki runtime wiring. No account-security setting was changed.
+
+### Required security gate before runtime migration
+1. Review the complete bodies and ACLs of each flagged function, especially Production `can_read_lesson_content` and `complete_lesson`, and document the authorization checks and intended caller roles.
+2. Preserve the existing Test/Production differences: Test completion uses a SECURITY INVOKER public wrapper delegating to a private SECURITY DEFINER helper; Production completion is a public SECURITY DEFINER implementation. Do not replace either with the other environment's function definition.
+3. Keep Laki access behind the existing enrollment, account-verification, sequential lesson, owner-bypass and invalid-key checks. Do not grant new direct table writes or anonymous function execution as a shortcut.
+4. Re-run Security checks and the synthetic learner acceptance matrix after any proposed Test-only change. Production remains untouched until a separate reviewed migration and explicit approval.
+
+This check does not change the runtime status: both environments still have zero Laki course/content/enrollment/progress rows, and neither course is activated.
