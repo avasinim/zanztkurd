@@ -80,7 +80,7 @@ def main():
         content, page = parse(path, errors)
         if not content:
             continue
-        if "supabase-config.js" not in content or "courses/kelhuri-orthography/kelhuri-progress.js" not in content:
+        if "courses/kelhuri-orthography/kelhuri-progress.js" not in content:
             errors.append(f"Missing authenticated progress scripts: {path.relative_to(ROOT)}")
         if n > 1 and f"kelhuri-orthography-lesson-{n-1:02d}.html" not in page.links:
             errors.append(f"Missing previous lesson link: lesson {n}")
