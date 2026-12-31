@@ -86,3 +86,20 @@ The shared leaked-password-protection warning is an Auth hardening recommendatio
 4. Re-run Security checks and the synthetic learner acceptance matrix after any proposed Test-only change. Production remains untouched until a separate reviewed migration and explicit approval.
 
 This check does not change the runtime status: both environments still have zero Laki course/content/enrollment/progress rows, and neither course is activated.
+
+
+### Function ACL and caller-role verification (read-only)
+A second SQL pass checked effective EXECUTE privileges for `anon`, `authenticated`, and `PUBLIC` on the core runtime functions and the shared lesson-prefix helper in both projects.
+
+| Function | Test: anon / authenticated / PUBLIC | Production: anon / authenticated / PUBLIC |
+|---|---|---|
+| `public.can_read_lesson_content(text,text)` | no / yes / no | no / yes / no |
+| `public.complete_lesson(text,text)` | no / yes / no | no / yes / no |
+| `public.enroll_in_course(text)` | no / yes / no | no / yes / no |
+| `public.is_site_owner()` | no / yes / no | no / yes / no |
+| `public.has_completed_lesson_prefix(text[],text[],integer)` | no / yes / no | no / yes / no |
+| `private.complete_lesson_impl(text,text)` | no / yes / no | not present |
+
+The explicit ACLs therefore do not show anonymous or PUBLIC EXECUTE on these inspected functions; the Security Advisor warnings are specifically about authenticated-role EXECUTE on SECURITY DEFINER functions, not anonymous access. This reduces the immediate concern but does not replace reviewing the authorization logic and the role/ownership assumptions of the privileged functions. The shared helper is SECURITY INVOKER; the private Test completion implementation is SECURITY DEFINER. No ACL or function was changed.
+
+The core functions' visible authorization flow checks `auth.uid()`, verified email/phone for non-owner completion/enrollment, active/completed enrollment for completion, valid lesson keys, and sequential completion before progress writes. The reader gate checks authenticated identity, owner bypass, enrollment and sequential prefix. These checks were observed in the current function bodies; they have not yet been exercised with synthetic accounts against Laki keys because the Laki courses are not registered. The body of `is_site_owner()` is intentionally not reproduced in this audit.
