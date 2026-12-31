@@ -25,6 +25,7 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
       - name: Probe public dashboard routes
         shell: bash
@@ -133,7 +134,7 @@ jobs:
                   echo "Kelhuri lesson is missing the Supabase client configuration include: $path"
                   path_ok=0; ok=0
                 }
-                grep -Fq 'src="kelhuri-progress.js?v=20261226-1"' "$file" || {
+                grep -Fq 'src="kelhuri-progress.js?v=20261231-dashboard"' "$file" || {
                   echo "Kelhuri lesson is missing the authenticated progress controller include: $path"
                   path_ok=0; ok=0
                 }
@@ -271,6 +272,7 @@ jobs:
                 grep -Fq 'const TOTAL=20;' "$file" || { path_ok=0; ok=0; }
                 grep -Fq 'sb.rpc("complete_lesson"' "$file" || { path_ok=0; ok=0; }
                 grep -Fq 'p_lesson_key:lessonKey' "$file" || { path_ok=0; ok=0; }
+                grep -Fq '../../student-dashboard.html?course=' "$file" || { echo "Missing direct student dashboard link"; path_ok=0; ok=0; }
               else
                 grep -q 'student-dashboard.html' "$file" || { path_ok=0; ok=0; }
                 grep -q 'location.replace' "$file" || { path_ok=0; ok=0; }
