@@ -28,11 +28,23 @@ print("Course 1 pathway: five phases, 20 unique reader links, all targets exist;
 # or five explicitly supplementary/proposed drafts.
 course2_page = (ROOT / "laki-course-2.html").read_text(encoding="utf-8")
 course2_files = re.findall(r'laki/reader\.html\?course=2&file=([^"&]+)', course2_page)
-assert len(course2_files) == 45, f"Expected 45 Course 2 reader links, got {len(course2_files)}"
-assert len(set(course2_files)) == 45, "Course 2 reader links must be unique"
+assert len(course2_files) == 50, f"Expected 50 Course 2 reader links including five pathway entry links, got {len(course2_files)}"
+assert len(set(course2_files)) == 45, "Course 2 reader links must resolve to 45 unique files (40 numbered drafts plus five supplements)"
 for name in course2_files:
     target = ROOT / "laki" / "learner-drafts" / name
     assert target.is_file(), f"Missing Course 2 learner draft: {name}"
+
+
+assert 'id="course2-learning-path"' in course2_page
+for phase in (
+    "قۆناغی ١ — بنەمای وشە و جۆرە وشەکان",
+    "قۆناغی ٢ — وەسف، ژمارە و کردارە بنەڕەتییەکان",
+    "قۆناغی ٣ — مۆرفۆلۆژیی کردار",
+    "قۆناغی ٤ — دەنگدان، ڕۆڵی کردار و ڕێکخستنی واتا",
+    "قۆناغی ٥ — کلیتیک، ئامراز و پێکهاتە ئاڵۆزەکان",
+):
+    assert phase in course2_page, f"Missing Course 2 pathway phase: {phase}"
+assert "ڕێنماییی خوێندنەوەیە" in course2_page
 
 manifest = __import__("json").loads((ROOT / "laki" / "course-content-manifest.json").read_text(encoding="utf-8"))
 course2 = next(item for item in manifest["courses"] if item["courseKey"] == "laki-course-2")
