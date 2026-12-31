@@ -228,8 +228,8 @@ jobs:
           PY
                 then :; else path_ok=0; ok=0; fi
               elif [ "$path" = courses/kurdish-orthography/index.html ]; then
-                grep -Fq "رسم الخط زبان کوردی" "$file" || { echo "Missing Kurdish orthography course title"; path_ok=0; ok=0; }
-                grep -Fq "ناوەڕۆکی وانەکان دواتر زیاد دەکرێت" "$file" || { echo "Course should remain an empty source-pending shell"; path_ok=0; ok=0; }
+                grep -Fq "رسم‌الخط زبان کردی" "$file" || { echo "Missing Kurdish orthography course title"; path_ok=0; ok=0; }
+                grep -Fq "تألیف و نوشتن: سابیر ژاکاو" "$file" || { echo "Missing Persian orthography author credit"; path_ok=0; ok=0; }
               elif [ "$path" = courses/kurdish-grammar/index.html ]; then
                 grep -Fq "دستور زبان کوردی" "$file" || { echo "Missing Kurdish grammar course title"; path_ok=0; ok=0; }
                 grep -Fq "ناوەڕۆکی وانەکان دواتر زیاد دەکرێت" "$file" || { echo "Course should remain an empty source-pending shell"; path_ok=0; ok=0; }
