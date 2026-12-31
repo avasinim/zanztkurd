@@ -116,3 +116,16 @@ A further catalog-only pass compared row-level security policies and triggers on
 The Test profile-policy difference is a specific signup/profile-bootstrap compatibility check: inspect the current client signup path and any Auth-side hooks before synthetic account creation. Do not add an INSERT policy or trigger merely to make a test pass; first determine whether profiles are created by a trusted server-side path and whether the Test environment is intentionally narrower. This is an environment parity question, not yet a confirmed learner-facing failure.
 
 No DDL, DML, policy, trigger, grant, Auth setting, or project setting was changed. Synthetic account tests have not yet been run. Laki remains unregistered in both environments and runtime activation remains incomplete.
+
+
+### Auth signup trigger verification and clarification (read-only, 2026-12-31)
+The previous RLS/profile comparison queried triggers attached to the selected `public` tables only. A separate query of `auth.users` confirms that both environments do have an AFTER INSERT signup trigger:
+
+| Environment | Trigger on `auth.users` | Function |
+|---|---|---|
+| Test | `on_auth_user_created_profile` | `create_profile_for_new_user()` |
+| Production | `on_auth_user_created` | `handle_new_user()` |
+
+This is an important environment difference: profile bootstrap is implemented by different Auth trigger/function names in Test and Production. Therefore, the absence of a Test `profiles` INSERT RLS policy does not by itself imply signup cannot create profiles; the Test Auth trigger may perform the insert through its function's execution context. Before synthetic signup tests, inspect both trigger function definitions and their SECURITY DEFINER/search_path/owner behavior, then test a disposable verified and unverified account in Test. Do not change either trigger or policy based on names alone.
+
+Clarification: the earlier statement “no profile trigger” refers only to triggers attached directly to `public.profiles`; it does not mean that no Auth signup trigger exists. No signup was attempted and no Auth user/profile data was created or modified.
