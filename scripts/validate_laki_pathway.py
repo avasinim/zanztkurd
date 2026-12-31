@@ -93,7 +93,7 @@ def main() -> int:
         ("lakiCourse2PreviewCard", "laki-course-2.html", "٤٠ وانەی سەرەکی + ٥ پاشکۆ"),
     )
     for card_id, href, inventory_label in dashboard_cards:
-        match = re.search(rf'<article\\b[^>]*\\bid=["\\']{re.escape(card_id)}["\\'][^>]*>(.*?)</article>', dashboard, re.S)
+        match = re.search(rf'<article\b[^>]*\bid=["\']{re.escape(card_id)}["\'][^>]*>(.*?)</article>', dashboard, re.S)
         if not match:
             fail(errors, f"Student dashboard is missing the Laki preview card: {card_id}")
             continue
@@ -102,9 +102,9 @@ def main() -> int:
             fail(errors, f"{card_id} must link to its public course page and show the correct learner-resource inventory")
         if "runtime چالاک نەکراوە" not in card:
             fail(errors, f"{card_id} must clearly disclose that enrollment/progress runtime is not active")
-        if re.search(r'<button\\b|Enroll|خۆتۆمارکردن', card, re.I):
+        if re.search(r'<button\b|Enroll|خۆتۆمارکردن', card, re.I):
             fail(errors, f"{card_id} must not offer enrollment before the protected Laki runtime is active")
-    courses_match = re.search(r'const\\s+COURSES\\s*=\\s*\\{(.*?)\\n\\s*\\};', dashboard, re.S)
+    courses_match = re.search(r'const\s+COURSES\s*=\s*\{(.*?)\n\s*\};', dashboard, re.S)
     if not courses_match:
         fail(errors, "Student dashboard course registry could not be inspected")
     elif re.search(r"laki-course-[12]", courses_match.group(1)):
