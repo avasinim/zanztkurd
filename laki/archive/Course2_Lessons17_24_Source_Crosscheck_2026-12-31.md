@@ -72,3 +72,17 @@ Read the eight learner-draft files for Lessons 17–24 from the current `main` b
 
 ## Release interpretation
 These eight files contain substantive Sorani learner text and source-aware analysis. This audit does not certify every printed glyph or audio realization, does not establish a pan-Laki norm, and does not activate Supabase runtime. No learner content, database, main branch, or deployment was changed by this audit.
+
+
+## Follow-up verification — Lesson 19 (source checked)
+The primary book PDF was located at the repository record and opened as a searchable PDF. The printed contents list §3.13.4 “Negative prefixes” on p. 159 and §§3.13.7.1–3.13.7.2 “Preterite” and “Imperfect” on pp. 169–170. On printed p. 159, §3.13.4 explicitly presents example (318) `ni-ma-kird-im`, glossed `NEG-IND-do.PST-1SG`, with the translation “I wasn’t doing/I didn’t do”. This confirms that Lesson 19's in-text §3.13.4 / p. 159 / example (318) citation is valid and that the bibliography had omitted a source section it actually used.
+
+Correction applied on this audit branch only:
+- Updated the Lesson 19 bibliography to include §3.13.4, printed p. 159, examples (317)–(318), while retaining the existing §3.13.7.1–§3.13.7.2, pp. 169–172, Table 14 and examples (342)–(347).
+- Fetched the updated learner draft back from the branch and verified the exact bibliography line and blob SHA.
+
+Source verification:
+- Belelli (2021), searchable PDF, printed p. 159 / PDF p. 180, lines corresponding to §3.13.4 and examples (317)–(318).
+- The source contents page separately confirms §3.13.4 p. 159 and §3.13.7.1–§3.13.7.2 pp. 169–172.
+
+This is a bibliography-completeness correction only. It does not change the linguistic forms, glosses, translations, or learner exercises. The change is not merged to main and has not been deployed.
