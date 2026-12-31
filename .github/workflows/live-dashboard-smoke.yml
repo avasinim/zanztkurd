@@ -242,6 +242,8 @@ jobs:
                 grep -Fq 'تألیف و نوشتن: سابیر ژاکاو' "$file" || { echo "Missing Persian orthography author credit: $path"; path_ok=0; ok=0; }
                 grep -Fq 'dir="rtl"' "$file" || { echo "Missing RTL script markup: $path"; path_ok=0; ok=0; }
                 grep -Fq 'dir="ltr"' "$file" || { echo "Missing LTR Latin example markup: $path"; path_ok=0; ok=0; }
+                grep -Fq '<a href="index.html">رسم‌الخط سورانی</a>' "$file" || { echo "Missing consistent Persian course breadcrumb: $path"; path_ok=0; ok=0; }
+                if grep -Fq '<a href="index.html">ڕێنووسی سۆرانی</a>' "$file"; then echo "Unexpected Sorani-language breadcrumb in Persian course UI: $path"; path_ok=0; ok=0; fi
                 grep -Fq 'sorani-orthography.css' "$file" || { echo "Missing shared orthography stylesheet: $path"; path_ok=0; ok=0; }
                 if [[ "$path" != *lesson-12.html ]]; then
                   if grep -Eq 'منابع|منبع اصلی|کتاب «|ویرایش چهارم' "$file"; then echo "References must remain in the final lesson only: $path"; path_ok=0; ok=0; fi
