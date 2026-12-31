@@ -122,3 +122,14 @@
 - `style.css?v=20261230-compiler-credit` و `courses/kelhuri-grammar/kelhuri-lesson.css?v=20261230-academic-tables` هەردووکیان HTTP 200 بوون.
 - Deployی پێشووتر [52768715235](https://github.com/avasinim/zanztkurd/actions/runs/52768715235) success بوو.
 - ئەم بەڵگەیە پشکنینی HTTP و assertion ـەکانی workflow پشتڕاست دەکاتەوە؛ نەک visual regression یان sessionی تۆماربوونی خوێندکار. ئەو دوو پشکنینە هێشتا ماون.
+
+---
+
+## نوێکردنەوەی بەستەری داشبۆردی کەڵهوڕی — 2026-12-31
+
+- PR #772 (`e2af593ee35912ce776878b552a778668a2c629b`): بەستەری پێشکەوتنی کەڵهوڕی ڕاستەوخۆ بۆ `student-dashboard.html` گۆڕدرا؛ بەستەری پێشوو بە compatibility redirect کار دەکرد.
+- [Live smoke run 52905359846](https://github.com/avasinim/zanztkurd/actions/runs/52905359846) بۆ commit ی #772 بە success تەواو بوو.
+- PR #773 (`43a6cf54660b7a3d142901804995ea0871b56875`): وەشانی cache ی `kelhuri-progress.js` لە هەموو ٢٠ وانە گۆڕدرا بۆ `20261231-dashboard`.
+- پشکنینەکانی Validate lesson navigation، Check Kelhuri student release، Validate Kelhuri research package، Enforce protected lesson noindex، Validate Laki test-only runtime preview و Validate Avasin Laki pathway integration بۆ #773 سەرکەوتوو بوون.
+- [Live smoke run 52905607093](https://github.com/avasinim/zanztkurd/actions/runs/52905607093) بۆ #773 لە کاتی تۆمارکردندا هێشتا in_progress بوو؛ Deployی ئەم commit ـە و پشکنینی sessionی ڕاستەقینەی خوێندکار لەم تۆمارەدا پشتڕاست نەکراون.
+- هیچ داتای خوێندکار یان داتابەیس نەگۆڕدرا.
