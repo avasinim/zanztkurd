@@ -129,3 +129,14 @@ The previous RLS/profile comparison queried triggers attached to the selected `p
 This is an important environment difference: profile bootstrap is implemented by different Auth trigger/function names in Test and Production. Therefore, the absence of a Test `profiles` INSERT RLS policy does not by itself imply signup cannot create profiles; the Test Auth trigger may perform the insert through its function's execution context. Before synthetic signup tests, inspect both trigger function definitions and their SECURITY DEFINER/search_path/owner behavior, then test a disposable verified and unverified account in Test. Do not change either trigger or policy based on names alone.
 
 Clarification: the earlier statement “no profile trigger” refers only to triggers attached directly to `public.profiles`; it does not mean that no Auth signup trigger exists. No signup was attempted and no Auth user/profile data was created or modified.
+
+
+### Auth profile-trigger function body comparison (read-only, 2026-12-31)
+Both Auth signup triggers call a `SECURITY DEFINER` trigger function owned by `postgres`, with an explicitly empty `search_path` and schema-qualified writes to `public.profiles`. The inspected bodies use `ON CONFLICT (id) DO NOTHING`.
+
+- Test `create_profile_for_new_user()` inserts `id` and nullable `full_name`; it does not generate a `student_number`.
+- Production `handle_new_user()` generates an `AK-<year>-<six UUID hex chars>` student number and inserts `id`, `full_name`, and `student_number`.
+
+This confirms the Test/Production signup bootstrap is not behavior-identical. It may be intentional for a test environment, but the difference must be reflected in the synthetic acceptance criteria: Test signup should verify profile creation and required fields without assuming a production-format student number unless that field is part of the Laki learner flow. If the application requires a student number before enrollment or progress, the Test setup must be reconciled deliberately before release. Do not copy the Production trigger into Test without checking uniqueness, UI expectations, and the intended test-data contract.
+
+No function, trigger, profile row, or Auth user was changed. Both trigger function bodies were inspected read-only; no synthetic signup was executed.
