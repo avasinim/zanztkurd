@@ -92,3 +92,42 @@ The database setting query did not expose the Data API's configured exposed-sche
 
 ## Supabase changelog review
 The current changelog includes an `http` extension installation-schema change dated 2026-12-21. It does not apply to the current Laki course runtime path, and no extension changes were made. Other recent changelog items reviewed were unrelated to this read-only database audit.
+
+
+## Fresh live schema/security recheck (2026-12-31, read-only)
+
+The core table shapes and primary keys remain as recorded above, but a more detailed cross-environment inspection found additional differences that must be included in the migration stop conditions:
+
+### Table and constraint differences
+- `public.profiles.full_name`: Test is nullable with no default; Production is NOT NULL with default `''::text`.
+- `public.enrollments.status` CHECK constraint: Test permits `active`, `completed`, `cancelled`; Production permits `active`, `completed`, `withdrawn`. Do not assume the same status vocabulary or generate shared SQL that writes an unsupported status.
+- Production has `public.lesson_quiz_results` and additional public feature tables (feedback, reactions, library, etc.) not present in the Test table listing. Test and Production are not whole-schema clones.
+- Existing Production `lesson_progress` has five rows, but the direct Laki-specific query returned zero rows for both Laki course IDs. No existing learner rows were modified.
+
+### Function modes and grants, confirmed live
+The current function metadata and definitions were re-read:
+- Test `public.can_read_lesson_content(text,text)`: SECURITY INVOKER; empty configured search_path.
+- Test `public.complete_lesson(text,text)`: SQL SECURITY INVOKER wrapper delegating to `private.complete_lesson_impl(text,text)`.
+- Test `private.complete_lesson_impl(text,text)`: SECURITY DEFINER; empty configured search_path.
+- Production `public.can_read_lesson_content(text,text)` and `public.complete_lesson(text,text)`: both SECURITY DEFINER; empty configured search_path.
+- `public.enroll_in_course(text)` is SECURITY DEFINER in both.
+- The inspected core function ACLs grant EXECUTE to `authenticated` and `service_role` (plus owner), not `anon`. Preserve each environment's current owner, ACL and security mode. Test completion changes belong in the private helper; Production completion changes belong in its public implementation.
+
+### Supabase security linter snapshot
+The current security issue check completed in both environments and reported:
+- Both projects: leaked-password protection disabled (Auth warning).
+- Test: 7 authenticated-callable SECURITY DEFINER function warnings.
+- Production: 11 such function warnings, including its SECURITY DEFINER reader and completion RPCs.
+These are existing environment findings, not introduced by this Laki work. They require separate owner/security review; do not opportunistically change their grants or modes as part of the Laki migration. Reference:
+- [Supabase leaked password protection](https://supabase.com/docs/guides/auth/password-security#password-strength-and-leaked-password-protection)
+- [Supabase database linter: authenticated SECURITY DEFINER functions](https://supabase.com/docs/guides/database/database-linter?lint=0029_authenticated_security_definer_function_executable)
+
+### Updated stop conditions
+Before any DDL:
+1. Reconcile the different enrollment status CHECK constraints and Production-only tables.
+2. Recover exact, authoritative schema snapshots and migration SQL provenance separately for Test and Production; the ledger versions alone do not reconstruct applied SQL.
+3. Verify Data API exposed schemas in project settings/Management API; the database setting query did not establish this configuration.
+4. Preserve Test's INVOKER wrapper/private DEFINER helper arrangement and Production's public DEFINER implementations exactly.
+5. Keep the existing security-linter findings as separately tracked issues; do not weaken or silently rewrite auth, grants, RLS or security modes to make Laki work.
+
+No SQL writes, DDL, migrations, grants/revokes, Auth settings, course/content rows, enrollments, progress, or project settings were changed in this recheck.
