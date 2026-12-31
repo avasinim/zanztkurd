@@ -133,3 +133,13 @@
 - پشکنینەکانی Validate lesson navigation، Check Kelhuri student release، Validate Kelhuri research package، Enforce protected lesson noindex، Validate Laki test-only runtime preview و Validate Avasin Laki pathway integration بۆ #773 سەرکەوتوو بوون.
 - [Live smoke run 52905607093](https://github.com/avasinim/zanztkurd/actions/runs/52905607093) بۆ #773 لە کاتی تۆمارکردندا هێشتا in_progress بوو؛ Deployی ئەم commit ـە و پشکنینی sessionی ڕاستەقینەی خوێندکار لەم تۆمارەدا پشتڕاست نەکراون.
 - هیچ داتای خوێندکار یان داتابەیس نەگۆڕدرا.
+
+---
+
+## بەڵگەی کۆتایی live — 2026-12-31
+
+- [Pages deployment 52905967694](https://github.com/avasinim/zanztkurd/actions/runs/52905967694): success.
+- [Live dashboard smoke 52905969552](https://github.com/avasinim/zanztkurd/actions/runs/52905969552): completed / success، commit `d02a1ad2b96cafcda305c25faa7c08bf64da3d2a`.
+- Job `probe` (163791732427): success؛ لۆگی کۆتایی `All live probes passed`.
+- وانەکانی 01 و 20ی ڕێزمانی کەڵهوڕی HTTP 200 بوون. Workflowی ئێستا cache queryی `20261231-dashboard` پشکنین دەکات؛ ئەنجامی شکستی پێشوو بۆ commitی کۆنە، نەک ئەم runە.
+- پشکنینی sessionی ڕاستەقینەی قوتابی و visual regression هێشتا نەکراون. هیچ داتابەیس یان داتای خوێندکار نەگۆڕدرا.
