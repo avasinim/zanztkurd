@@ -226,14 +226,25 @@ else{
           console.error('enroll_in_course returned no enrollment row', created);
           return;
         }
-        await loadCourse(cfg,created);
-        const {data:updatedEnrollments,error:countError}=await sb.from('enrollments').select('course_id,status').eq('user_id',user.id);
-        const visibleActive=(updatedEnrollments||[]).filter(e=>e.status==='active'||e.status==='completed');
-        const alreadyCounted=visibleActive.some(e=>e.course_id===cfg.id);
-        const activeCount=visibleActive.length+(alreadyCounted?0:1);
-        $('courseCount').textContent=String(activeCount);
-        $('enrollSummary').textContent=activeCount===1?'١ کۆرس بە ناوی تۆ تۆمار کراوە.':activeCount+' کۆرس بە ناوی تۆ تۆمار کراون.';
-        if(countError) $('enrollSummary').textContent+='';
+        $(cfg.status).textContent='تۆمارکردن سەرکەوتوو بوو؛ ئێستا دەتوانیت دەست بە خوێندن بکەیت.';
+        try{
+          await loadCourse(cfg,created);
+        }catch(refreshError){
+          console.error('enrollment succeeded but course panel refresh failed',{course:cfg.id,error:refreshError});
+          $(cfg.status).textContent='تۆمارکردنت سەرکەوتوو بوو؛ بەڵام نوێکردنەوەی پەنێڵ دوا کەوت. تکایە پەڕەکە نوێ بکەرەوە.';
+        }
+        try{
+          const {data:updatedEnrollments,error:countError}=await sb.from('enrollments').select('course_id,status').eq('user_id',user.id);
+          if(countError) throw countError;
+          const visibleActive=(updatedEnrollments||[]).filter(e=>e.status==='active'||e.status==='completed');
+          const alreadyCounted=visibleActive.some(e=>e.course_id===cfg.id);
+          const activeCount=visibleActive.length+(alreadyCounted?0:1);
+          $('courseCount').textContent=String(activeCount);
+          $('enrollSummary').textContent=activeCount===1?'١ کۆرس بە ناوی تۆ تۆمار کراوە.':activeCount+' کۆرس بە ناوی تۆ تۆمار کراون.';
+        }catch(summaryError){
+          console.error('enrollment succeeded but summary refresh failed',{course:cfg.id,error:summaryError});
+          $('enrollSummary').textContent='تۆمارکردنت سەرکەوتوو بوو؛ ژمارەی کۆرسەکان لە نوێکردنەوەی داهاتوودا پیشان دەدرێت.';
+        }
       }catch(error){
         $(cfg.status).textContent='پەیوەندی بۆ تۆمارکردن سەرکەوتوو نەبوو؛ تکایە دووبارە هەوڵ بدە.';
         console.error('enrollment request failed',{course:cfg.id,error});
