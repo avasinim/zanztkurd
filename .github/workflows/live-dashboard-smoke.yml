@@ -40,7 +40,7 @@ jobs:
           base="https://avasinim.github.io/zanztkurd"
           orthography=(kelhuri-orthography.html)
           sorani=()
-          for n in $(seq -w 1 12); do sorani+=("courses/kurdish-orthography/lesson-${n}.html"); done
+          for n in $(seq -w 1 17); do sorani+=("courses/kurdish-orthography/lesson-${n}.html"); done
           for n in $(seq -w 1 12); do orthography+=("kelhuri-orthography-lesson-${n}.html"); done
           grammar=()
           for n in $(seq -w 1 20); do grammar+=("courses/kelhuri-grammar/lesson-${n}.html"); done
@@ -231,11 +231,11 @@ jobs:
                 then :; else path_ok=0; ok=0; fi
               elif [ "$path" = courses/kurdish-orthography/index.html ]; then
                 grep -Fq "رسم‌الخط سورانی" "$file" || { echo "Missing Persian Sorani orthography course title"; path_ok=0; ok=0; }
-                grep -Fq '<span>۱۲ درس</span>' "$file" || { echo "Persian orthography hero must declare twelve lessons"; path_ok=0; ok=0; }
+                grep -Fq '<span>۱۷ درس</span>' "$file" || { echo "Persian orthography hero must declare twelve lessons"; path_ok=0; ok=0; }
                 lesson_link_count=$(grep -Eo 'href="lesson-[0-9]{2}\.html"' "$file" | wc -l || true)
-                [ "$lesson_link_count" -eq 12 ] || { echo "Expected twelve standalone Persian lesson links, got $lesson_link_count"; path_ok=0; ok=0; }
+                [ "$lesson_link_count" -eq 17 ] || { echo "Expected seventeen standalone Persian lesson links, got $lesson_link_count"; path_ok=0; ok=0; }
                 if grep -Fq 'id="lesson1"' "$file"; then echo "Course overview must link to standalone lesson pages, not embed lessons"; path_ok=0; ok=0; fi
-                for n in $(seq -w 1 12); do
+                for n in $(seq -w 1 17); do
                   grep -Fq "href=\"lesson-$n.html\"" "$file" || { echo "Missing Persian lesson $n link"; path_ok=0; ok=0; }
                 done
               elif [[ "$path" == courses/kurdish-orthography/lesson-*.html ]]; then
@@ -245,7 +245,7 @@ jobs:
                 grep -Fq '<a href="index.html">رسم‌الخط سورانی</a>' "$file" || { echo "Missing consistent Persian course breadcrumb: $path"; path_ok=0; ok=0; }
                 if grep -Fq '<a href="index.html">ڕێنووسی سۆرانی</a>' "$file"; then echo "Unexpected Sorani-language breadcrumb in Persian course UI: $path"; path_ok=0; ok=0; fi
                 grep -Fq 'sorani-orthography.css' "$file" || { echo "Missing shared orthography stylesheet: $path"; path_ok=0; ok=0; }
-                if [[ "$path" != *lesson-12.html ]]; then
+                if [[ "$path" != *lesson-17.html ]]; then
                   if grep -Eq 'منابع|منبع اصلی|کتاب «|ویرایش چهارم' "$file"; then echo "References must remain in the final lesson only: $path"; path_ok=0; ok=0; fi
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-05.html ]; then
@@ -268,6 +268,23 @@ jobs:
                   for term in 'چاوداگرتن' 'پارەوەرگرتن' 'دەستپێڕاگەیشتن' 'خۆتێهەڵقورتاندن' 'دەستپێکردن' 'کارتێکردن' 'دەستلێدان'; do
                     grep -Fq "$term" "$file" || { echo "Missing source-backed compound infinitive example ($term)"; path_ok=0; ok=0; }
                   done
+                fi
+                if [ "$path" = courses/kurdish-orthography/lesson-13.html ]; then
+                  grep -Fq 'خانوو' "$file" || { path_ok=0; ok=0; }
+                fi
+                if [ "$path" = courses/kurdish-orthography/lesson-14.html ]; then
+                  grep -Fq 'شێر' "$file" || { path_ok=0; ok=0; }
+                fi
+                if [ "$path" = courses/kurdish-orthography/lesson-15.html ]; then
+                  for term in 'ڤیکتۆر هۆگۆ' 'ڤیدیۆ' 'ڤۆڵڤۆ'; do grep -Fq "$term" "$file" || { path_ok=0; ok=0; }; done
+                fi
+                if [ "$path" = courses/kurdish-orthography/lesson-16.html ]; then
+                  grep -Fq 'گوڵ' "$file" || { path_ok=0; ok=0; }
+                  grep -Fq 'لێو' "$file" || { path_ok=0; ok=0; }
+                fi
+                if [ "$path" = courses/kurdish-orthography/lesson-17.html ]; then
+                  for term in 'ض' 'ظ' 'ذ' 'ط' 'ث' 'ص' 'هاوار'; do grep -Fq "$term" "$file" || { path_ok=0; ok=0; }; done
+                  grep -Fq 'مبنای اصلی این دوره کتاب' "$file" || { path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-12.html ]; then
                   for term in 'بیست و یەک' 'یەکەم' 'یەک بە یەک' 'یەک لەسەر دە' 'هەزار' 'میلیۆن'; do
