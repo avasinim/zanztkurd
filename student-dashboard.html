@@ -234,6 +234,9 @@ else{
         $('courseCount').textContent=String(activeCount);
         $('enrollSummary').textContent=activeCount===1?'١ کۆرس بە ناوی تۆ تۆمار کراوە.':activeCount+' کۆرس بە ناوی تۆ تۆمار کراون.';
         if(countError) $('enrollSummary').textContent+='';
+      }catch(error){
+        $(cfg.status).textContent='پەیوەندی بۆ تۆمارکردن سەرکەوتوو نەبوو؛ تکایە دووبارە هەوڵ بدە.';
+        console.error('enrollment request failed',{course:cfg.id,error});
       }finally{
         elEnroll.disabled=false;
       }
