@@ -1,0 +1,37 @@
+name: Laki reader branch regression
+
+on:
+  push:
+    branches:
+      - "audit/**"
+    paths:
+      - "laki/reader.html"
+      - "laki-course-1.html"
+      - "laki-course-2.html"
+      - "laki/course-content-manifest.json"
+      - "laki/learner-drafts/**"
+      - "laki/tests/**"
+      - ".github/workflows/laki-reader-branch-check.yml"
+  pull_request:
+    paths:
+      - "laki/reader.html"
+      - "laki-course-1.html"
+      - "laki-course-2.html"
+      - "laki/course-content-manifest.json"
+      - "laki/learner-drafts/**"
+      - "laki/tests/**"
+      - ".github/workflows/laki-reader-branch-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  static-reader-regression:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Check catalog counts, manifest parity, source files, and reader boundaries
+        run: python laki/tests/test_catalog_reader_boundaries.py
