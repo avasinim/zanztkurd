@@ -62,3 +62,19 @@ Candidate runtime contract remains:
 
 ## Conclusion
 The pathway branch now passes all seven GitHub Actions workflows and has a unique local migration-version sequence. Runtime activation remains blocked by the missing authoritative per-environment schema/migration provenance and unexecuted Test acceptance matrix. The two courses are not yet live in Supabase.
+
+## Follow-up after upstream main advanced
+After the initial synchronization commit, `main` received one additional commit changing a single orthography-page wording line. The branch was synchronized again without force-push:
+- New upstream `main` head: `27f071d78b46995be3b3e62b07599a611e5ce5d2`.
+- Follow-up merge commit: `bc05b2fed6e5188eef356f0f5ad887ba95a8c59d`.
+- Compare after the merge: 38 commits ahead, 0 behind; GitHub subsequently reported mergeable.
+- The latest merge commit has its own PR checks. At the time of this note, several were successful and the remaining validation jobs were still running; Supabase Preview was skipped because there is no linked Supabase Branch. Do not treat the earlier seven-workflow success on `a9b84c09` as a result for this newer head.
+
+## Latest live Laki row/function recheck
+A read-only query against both Test and Production reconfirmed:
+- Laki course rows: 0.
+- Laki lesson-content rows: 0.
+- Laki enrollments: 0.
+- Laki progress rows: 0.
+- The current reader and completion function definitions do not contain the candidate `laki-course-` IDs.
+This confirms that the two Laki courses are still not registered in either live database.
