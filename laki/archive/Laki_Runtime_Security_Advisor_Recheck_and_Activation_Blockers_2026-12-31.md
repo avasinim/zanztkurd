@@ -78,3 +78,14 @@ A read-only query against both Test and Production reconfirmed:
 - Laki progress rows: 0.
 - The current reader and completion function definitions do not contain the candidate `laki-course-` IDs.
 This confirms that the two Laki courses are still not registered in either live database.
+
+## Latest upstream migration collision recheck
+A later read-only tree comparison found that the current `main` branch again contains two migration files with version `20261123230000`:
+- `20261123230000_enforce_lesson_completion_prefix.sql`
+- `20261123230000_fix_course2_lesson03_ezafe_table_headings.sql`
+
+The PR branch retains the repaired, unique sequence:
+- `20261123230000_enforce_lesson_completion_prefix.sql`
+- `20261123230100_fix_course2_lesson03_ezafe_table_headings.sql`
+
+Both trees contain 37 migration files. Main has 36 unique versions; the PR branch has 37. The renamed file content is preserved on the PR branch. Because blindly synchronizing the current main tree would reintroduce the duplicate version, the branch has deliberately not been advanced to that latest main commit. Current GitHub compare shows the PR branch one commit behind, while GitHub reports the PR as mergeable. Resolve this migration-path collision deliberately during PR review; do not accept a merge result that restores duplicate versions.
