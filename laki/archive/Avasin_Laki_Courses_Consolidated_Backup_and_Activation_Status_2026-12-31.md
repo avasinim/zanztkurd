@@ -89,6 +89,7 @@ The user has asked to activate the courses. However, applying a migration while 
 - [Test runtime proposal PR #900](https://github.com/avasinim/zanztkurd/pull/900)
 - [Migration provenance audit](Supabase_Migration_Provenance_Audit_2026-12-31.md)
 - [Migration name reconciliation](Supabase_Migration_Name_Reconciliation_2026-12-31.md)
+- [Migration live-effect reconciliation](../proposals/test-only/Supabase_Migration_Live_Effect_Reconciliation_2026-12-31.md) — eight named migrations found in both remote histories, 31 selected lesson rows with matching Test/Production hashes, and separate runtime-function security modes.
 - [Test function source comparison](Test_Laki_Runtime_Function_Source_Comparison_2026-12-31.md)
 - [Test acceptance matrix](Laki_Test_Runtime_Acceptance_Matrix_2026-12-31.md)
 
