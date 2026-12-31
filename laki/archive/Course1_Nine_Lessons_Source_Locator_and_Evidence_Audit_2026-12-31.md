@@ -47,7 +47,7 @@ These nine drafts are present and contain source references and explicit evidenc
 - `Course1_Lesson03_Harsin_Consonant_System_Learner_Draft_2026-12-21.md` — `54e417cbe41cb5a2bad46834e416da40f443bdb9`
 - `Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md` — `d4f5af7bf43a75705eac4554bcfcd43671a0407a`
 - `Course1_Lesson05_Harsin_Short_I_Deletion_Learner_Draft_2026-12-21.md` — `7f3ac3e5b5ee99dc9b1e4e2919e6f7f05f1ef1a1`
-- `Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md` — `8de80337754492c07c41febbac546ac85c803bec`
+- `Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md` — `1e708a9d97082565965aa388b0653c81add49d2b`
 - `Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md` — `1e9a2336ce719c6c324e65ddb6798abd49ea0532`
-- `Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md` — `4d000878841c670f4c5d0edde77fe43fd377a37a`
+- `Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md` — `06ecf17856a427564fcebf6c52ad5997d1039847`
 - `Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md` — `53dd23b21472439409de7bb42c7ae921f2a2109f`
