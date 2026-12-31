@@ -130,7 +130,7 @@ def check_course1_evidence_audit():
     ]
     for phrase in required:
         assert phrase in audit, f"course 1 evidence audit missing boundary or lesson: {phrase}"
-    print("Course 1 evidence audit: nine lesson scopes, unresolved source-form discrepancy, and release limits recorded.")
+    print("Course 1 evidence audit: nine lesson scopes, reconciled printed source forms, and release limits recorded.")
 
 def check_course1_lesson04_printed_example():
     lesson = ROOT / "laki/learner-drafts/Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md"
@@ -141,7 +141,7 @@ def check_course1_lesson04_printed_example():
     archive = ROOT / "laki/archive/Course1_Lesson04_Syllable_Source_TextLayer_Crosscheck_2026-12-29.md"
     evidence = archive.read_text(encoding="utf-8")
     assert "فۆرمی چاپکراو بە ڕوونی `qwi.rān.xwan`" in evidence
-    assert "text layer کە `qwi.rān.xwan` دەردەخات" in evidence
+    assert "دەقی text layer کە `qwi.rān.xwan` دەردەخات" in evidence
     assert "`māl` و `siɫm` پارێزراون" in evidence
     print("Course 1 lesson 04: printed p.63 example qwi.rān.xwan and Table 6 forms are source-checked and guarded.")
 
