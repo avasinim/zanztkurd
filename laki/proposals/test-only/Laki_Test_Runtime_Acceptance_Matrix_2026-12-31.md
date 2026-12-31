@@ -42,8 +42,8 @@ The current proposal changes functions only. It deliberately does not create cou
 | 13 | Course 2 learner completes all 40 valid keys | Completion result reports 40/40 and marks only that enrollment completed. |
 | 14 | Progress rows for another course exist for the same user | They do not contribute to Laki completion totals or prefix checks. |
 | 15 | Progress rows belong to a different user | They do not unlock lessons or contribute to completion totals. |
-| 16 | Site owner requests a valid Laki lesson without enrollment | Owner bypass works as currently designed; no learner progress is fabricated. |
-| 17 | Site owner requests an invalid Laki lesson key | Denied; owner bypass does not bypass key validation. |
+| 16 | Site owner reads a valid Laki lesson without enrollment | Owner read bypass works as currently designed; this read-only test creates no learner progress. |
+| 17 | Site owner requests an invalid Laki lesson key for which no `lesson_content` row exists | No lesson row is returned because there is no matching content row. Note: the current owner bypass in `can_read_lesson_content` returns true before validating the key; this test must not claim the gate itself rejects the key. |
 | 18 | Existing non-Laki course sequential access and completion | Regression behavior unchanged. |
 | 19 | Inspect function definitions, ACLs, SECURITY mode, `search_path` after migration | Match the audited Test contract; public completion wrapper remains SECURITY INVOKER and delegates to private SECURITY DEFINER helper. |
 | 20 | Scan generated learner HTML and public assets for answer-key material | No answer keys or scoring secrets exposed; assessment runtime remains disabled. |
@@ -57,6 +57,7 @@ The current proposal changes functions only. It deliberately does not create cou
 - Verify rollback on any failed import; no partial course activation.
 - Verify enrollment status vocabulary is the Test vocabulary: `active`, `completed`, `cancelled`. Do not copy Production's `withdrawn` status constraint into Test.
 - Verify RLS remains enabled and no new direct learner write policy is introduced.
+- Record the existing owner-bypass semantics: `can_read_lesson_content` returns true for site owners before validating course/key order. Do not silently change this global behavior in the Laki-only delta; separately decide whether owner access should be tightened.
 - Verify no `anon` execute permission is added to runtime functions.
 - Verify unrelated `kelhuri-orthography-12` reader/completion discrepancy remains untouched and is tracked separately.
 
