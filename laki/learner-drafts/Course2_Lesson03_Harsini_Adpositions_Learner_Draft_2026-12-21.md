@@ -142,7 +142,7 @@
 - أ) هەمیشە بەبێ کلیتیکی جێناو.
 - ب) لەگەڵ کلیتیکی جێناو و بۆ چەند ڕۆڵی واتایی، وەک سەرچاوە، ئاراستە یان ئامراز.
 
-## ١٢. سەرچاوەکان
+## ١١. سەرچاوەکان
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg: University of Bamberg Press. §§3.11–3.11.3, pp. 131–142. DOI: 10.20378/irb-51703.
 2. Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
 3. Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. سەرچاوەی بەراوردییە کە Belelli ئاماژەی پێداوە؛ پێش هەر گشتاندنێک دەبێت لاپەڕە ڕەسەنەکان بپشکنرێن.
