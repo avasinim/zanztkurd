@@ -113,7 +113,7 @@
 
 ٥. فۆرمە کورتەکانی کلیتیکی جێناوی `=m` و `=t` گۆڕاوی کورتن و دوای دەنگدار دێن. (ڕاست / هەڵە)
 
-## ١٢. سەرچاوەکان
+## ١١. سەرچاوەکان
 1. Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.3، §§3.3.1–3.3.2، لاپەڕە چاپکراوەکانی ٩٣–١٠٠؛ Table 7 پ.93، Table 8 پ.96 و نموونەکانی (89)–(103). DOI: 10.20378/irb-51703.
 2. Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. University of Bamberg. DOI: 10.48564/unibafd-53x0k-zxv69.
 
