@@ -1,0 +1,83 @@
+name: Laki source PDF page-image inspection
+
+on:
+  push:
+    branches:
+      - "audit/**"
+    paths:
+      - "Dengnasiya_Zimane_Kurdi_27_Wane.pdf"
+      - "Dengnasiya_Zimane_Kurdi_27_Wane_corrected.pdf"
+      - ".github/workflows/laki-source-pdf-page-images.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  render-reference-pages:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install PDF utilities
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y poppler-utils
+          python -m pip install pypdf
+      - name: Locate and render relevant source pages
+        shell: bash
+        run: |
+          mkdir -p pdf-review
+          python - <<'PY'
+          from pathlib import Path
+          from pypdf import PdfReader
+          import json, re
+          targets = [
+              "Dengnasiya_Zimane_Kurdi_27_Wane.pdf",
+              "Dengnasiya_Zimane_Kurdi_27_Wane_corrected.pdf",
+          ]
+          report = []
+          for name in targets:
+              path = Path(name)
+              if not path.exists():
+                  continue
+              reader = PdfReader(str(path))
+              pages = []
+              for index, page in enumerate(reader.pages):
+                  text = page.extract_text() or ""
+                  normalized = re.sub(r"\\s+", " ", text)
+                  hits = []
+                  for term in ("Table 4", "Table 6", "māɫ", "siɫm", "māl", "silm"):
+                      if term.casefold() in normalized.casefold():
+                          hits.append(term)
+                  if hits:
+                      pages.append({"pdf_page": index + 1, "hits": hits, "text_excerpt": normalized[:1800]})
+              report.append({"file": name, "pages": len(reader.pages), "matches": pages})
+          Path("pdf-review/page-index.json").write_text(
+              json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
+          )
+          print(json.dumps(report, ensure_ascii=False, indent=2))
+          PY
+          python - <<'PY'
+          from pathlib import Path
+          import json, subprocess
+          data = json.loads(Path("pdf-review/page-index.json").read_text(encoding="utf-8"))
+          for entry in data:
+              pdf = entry["file"]
+              stem = Path(pdf).stem
+              page_numbers = set()
+              for match in entry["matches"]:
+                  n = match["pdf_page"]
+                  page_numbers.update(range(max(1, n - 1), min(entry["pages"], n + 1) + 1))
+              for n in sorted(page_numbers):
+                  prefix = f"pdf-review/{stem}-page"
+                  subprocess.run(
+                      ["pdftoppm", "-f", str(n), "-l", str(n), "-png", "-r", "150", pdf, prefix],
+                      check=True,
+                  )
+          PY
+      - name: Upload source page images and index
+        uses: actions/upload-artifact@v4
+        with:
+          name: laki-source-pdf-page-review
+          path: pdf-review/
+          if-no-files-found: error
+          retention-days: 7
