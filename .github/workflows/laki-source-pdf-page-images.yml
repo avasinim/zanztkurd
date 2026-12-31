@@ -61,17 +61,15 @@ jobs:
           from pathlib import Path
           import json, subprocess
           data = json.loads(Path("pdf-review/page-index.json").read_text(encoding="utf-8"))
+          # Printed pp.48 and 60 correspond to PDF pages 59 and 71 in this edition.
+          target_pdf_pages = [58, 59, 60, 70, 71, 72]
           for entry in data:
               pdf = entry["file"]
               stem = Path(pdf).stem
-              page_numbers = set()
-              for match in entry["matches"]:
-                  n = match["pdf_page"]
-                  page_numbers.update(range(max(1, n - 1), min(entry["pages"], n + 1) + 1))
-              for n in sorted(page_numbers):
+              for n in target_pdf_pages:
                   prefix = f"pdf-review/{stem}-page"
                   subprocess.run(
-                      ["pdftoppm", "-f", str(n), "-l", str(n), "-png", "-r", "150", pdf, prefix],
+                      ["pdftoppm", "-f", str(n), "-l", str(n), "-png", "-r", "180", pdf, prefix],
                       check=True,
                   )
           PY
