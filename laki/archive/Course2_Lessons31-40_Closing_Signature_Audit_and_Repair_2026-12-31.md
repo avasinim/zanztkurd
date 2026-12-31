@@ -27,7 +27,7 @@
 - بوونی یەک کۆتایی لە کۆتاییی هەر یەک لە ٤٠ وانە؛
 - پاراستنی ڕوونکردنەوەی ٢٤ بابەتی پێشنیارکراو، ٤٠ ڕەشنووس و پێڕستی مێژوویی ٣٥–٧٧.
 
-**CI:** بۆ merge commitی `7680d39da871d1cef70bb2ad0ab9e997b201598e` شەش workflow سەرکەوتوون: content manifest، pathway integration، lesson navigation، Course 1–2 pathway regression، Test-only runtime preview و stagingی GitHub Pages. Workflowی Supabase bootstrap schema (`52968469633`) لە دوا پشکنینەوەدا هێشتا `in_progress` بوو؛ بۆیە ئەنجامی کۆتاییی ئەو یەکە هێشتا پشتڕاست نەکراوەتەوە.
+**CI:** بۆ merge commitی `7680d39da871d1cef70bb2ad0ab9e997b201598e` هەموو ٧ workflow سەرکەوتوون: content manifest (`52968469667`)، pathway integration (`52968469813`)، lesson navigation (`52968469628`)، Course 1–2 pathway regression (`52968469680`)، Test-only runtime preview (`52968469638`)، stagingی GitHub Pages (`52968469627`) و Supabase bootstrap schema (`52968469633`). هەموویان `completed/success` ـن. کۆمیتەکانی دواتر تەنها بەڵگەنامەی پاشکەوتیان گۆڕیوە، نەک فایلەکانی وانە.
 
 ## سنوور و نەبانگەشەکان
 - ئەم چاکسازییە بەڵگەی تەواوبوونی ناوەڕۆکی هەموو ٤٠ وانە نییە.
@@ -38,5 +38,5 @@
 ## Read-back verification after branch synchronization
 - هەموو وانەکانی ٣١–٤٠ دووبارە لە برانچی PR خوێندرایەوە: هەر فایلێک یەک کۆتایی هەیە و بەو کۆتاییە تەواو دەبێت.
 - وانەی ٤٠ ئێستا بە کۆتاییی ئاسایی (نە bold) تەواو دەبێت.
-- PR #847 دوای یەکخستنەوەی `main` دۆخی `mergeable: true` و `behind: 0`ی هەیە؛ هێشتا Draft ـە و merge نەکراوە.
+- PR #847 دوای یەکخستنەوەی `main` دۆخی `mergeable: true` و `behind: 0`ی هەیە؛ هێشتا Draft ـە و merge نەکراوە. کۆمیتی دواهەمی پاشکەوتی ئەم بەڵگەنامەیە `9ebd9a9f139c6a251f795772fd489133bcfdceb7` بوو.
 - هیچ مایگرەیشن، Supabase row، فێرخواز، پێشکەوتن، یان Pages deployment نەگۆڕدرا.
