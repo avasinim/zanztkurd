@@ -13,6 +13,7 @@ on:
   pull_request:
     paths:
       - "laki-course-1.html"
+      - "laki-course-2.html"
       - "laki/learner-drafts/**"
       - "laki/tests/test_course1_pathway.py"
       - ".github/workflows/laki-course1-pathway-check.yml"
