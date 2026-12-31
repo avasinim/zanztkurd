@@ -52,6 +52,32 @@ def check_course(course, expected_sections, manifest):
     assert set(manifest_names).issubset(set(sections[0])), f"course {course}: manifest lesson missing from first catalog section"
     print(f"course {course}: section counts {counts}; {len(listed)} linked files exist")
 
+def check_runtime_inventory(manifest):
+    candidate = json.loads((ROOT / "laki/runtime-integration-candidate.json").read_text(encoding="utf-8"))
+    assert manifest["status"] == "content_inventory_only_not_runtime_activation"
+    assert candidate["status"] == "proposal_only_not_active"
+    assert candidate["runtimeContract"]["assessmentRuntime"] == "disabled_public_keys_retired_server_scoring_not_implemented"
+    expected = {1: 9, 2: 40}
+    for number, count in expected.items():
+        key = f"laki-course-{number}"
+        entry = next(c for c in manifest["courses"] if c["courseKey"] == key)
+        proposal = next(c for c in candidate["courses"] if c["courseKey"] == key)
+        assert entry["runtimeCourseId"] is None, f"{key}: runtime course ID must remain unset before activation"
+        assert entry["numberedLessonCount"] == count
+        assert len(entry["lessons"]) == count
+        assert proposal["candidateCourseId"] == key
+        assert proposal["lessonCount"] == count
+        assert proposal["publicationGate"], f"{key}: publication gate missing"
+        for index, lesson in enumerate(entry["lessons"], 1):
+            assert lesson["number"] == index, f"{key}: numbered lesson sequence has a gap"
+            assert lesson["runtimeCourseId"] is None and lesson["runtimeLessonKey"] is None, f"{key}: runtime key unexpectedly populated"
+            assert lesson["publicationState"] == "public_sorani_draft", f"{key}: unexpected publication state"
+            source = ROOT / lesson["sourceFile"]
+            assert source.is_file(), f"{key}: manifest source missing: {source}"
+        for relative in entry.get("supplementaryResources", []):
+            assert (ROOT / relative).is_file(), f"{key}: supplementary source missing: {relative}"
+    print("Laki runtime inventory: 49 numbered sources, proposal-only IDs, all source files present; assessments disabled.")
+
 def main():
     manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
     reader = (ROOT / "laki/reader.html").read_text(encoding="utf-8")
@@ -61,6 +87,7 @@ def main():
     assert "تاقیکردنەوەی نمرەدار" in reader, "assessment retirement notice missing"
     check_course(1, [9, 11], manifest)
     check_course(2, [40, 5], manifest)
+    check_runtime_inventory(manifest)
     print("Laki reader/catalog static regression checks passed.")
 
 if __name__ == "__main__":
