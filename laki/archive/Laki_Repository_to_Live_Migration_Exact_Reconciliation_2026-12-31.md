@@ -16,11 +16,11 @@ No SQL writes, DDL, migrations, grants/revokes, settings, course rows, content i
 | Match category | Test | Production |
 |---|---:|---:|
 | Exact version + exact name | 0 | 9 |
-| Same name, different version | 8 | 13 |
-| Same version, different name | 0 | 1 |
-| Neither version nor name matches | 29 | 14 |
+| Same name, different version (exclusive category) | 8 | 13 |
+| Same version, different name only | 0 | 0 |
+| Neither version nor name matches | 29 | 15 |
 
-The categories above are mutually exclusive when assigned by priority: exact pair, then same-name/different-version, then same-version/different-name, then no match. The one Production same-version/different-name case is a collision, not a valid exact match.
+The categories above are mutually exclusive when assigned by priority: exact pair, then same-name/different-version, then same-version/different-name only, then no match. The Production same-version/different-name collision below overlaps with the same-name/different-version category for one local file; it is separately flagged and is not a valid exact match.
 
 ### Production exact version/name matches (9)
 - `20261007152000_admin_dashboard.sql`
