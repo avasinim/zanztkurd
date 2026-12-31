@@ -108,9 +108,14 @@ async function load(){
   if(!page.ok)throw new Error("course page");
   const html=await page.text();
   const doc=new DOMParser().parseFromString(html,"text/html");
-  const files=[...doc.querySelectorAll('a[href]')].map(a=>{try{const u=new URL(a.href);return u.pathname.endsWith("/laki/reader.html")&&u.searchParams.get("course")===course?u.searchParams.get("file"):null;}catch(_){return null;}}).filter(Boolean);
+  const courseLinks=[...doc.querySelectorAll('a[href]')].map(a=>{try{const u=new URL(a.href);return u.pathname.endsWith("/laki/reader.html")&&u.searchParams.get("course")===course?{anchor:a,file:u.searchParams.get("file")}:null;}catch(_){return null;}}).filter(Boolean);
+  const current=courseLinks.find(item=>item.file===file);
+  if(!current)throw new Error("file not listed for course");
+  const currentList=current.anchor.closest("ol,ul");
+  if(!currentList)throw new Error("course list unavailable");
+  const files=[...currentList.querySelectorAll('a[href]')].map(a=>{try{const u=new URL(a.href);return u.pathname.endsWith("/laki/reader.html")&&u.searchParams.get("course")===course?u.searchParams.get("file"):null;}catch(_){return null;}}).filter(Boolean);
   const index=files.indexOf(file);
-  if(index<0)throw new Error("file not listed for course");
+  if(index<0)throw new Error("file not listed in its section");
   const prev=files[index-1],next=files[index+1];
   setNav("previousLesson",prev,"← پێشوو");
   setNav("nextLesson",next,"دواتر →");
