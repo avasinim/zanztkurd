@@ -24,7 +24,7 @@ class CourseLinks(HTMLParser):
             self.sections.append(self.current)
         elif tag == "a" and self.current is not None:
             href = attrs.get("href", "")
-            match = re.search(r"laki/reader\\.html\\?course=(\\d)&file=([^&\"]+)", href)
+            match = re.search(r"laki/reader\.html\?course=(\d)&file=([^&\"]+)", href)
             if match and match.group(1) == self.course:
                 from urllib.parse import unquote
                 self.current.append(unquote(match.group(2)))
