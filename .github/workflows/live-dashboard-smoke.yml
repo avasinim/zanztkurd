@@ -248,6 +248,16 @@ jobs:
                 if [[ "$path" != *lesson-12.html ]]; then
                   if grep -Eq 'منابع|منبع اصلی|کتاب «|ویرایش چهارم' "$file"; then echo "References must remain in the final lesson only: $path"; path_ok=0; ok=0; fi
                 fi
+                if [ "$path" = courses/kurdish-orthography/lesson-11.html ]; then
+                  for term in 'چاوداگرتن' 'پارەوەرگرتن' 'دەستپێڕاگەیشتن' 'خۆتێهەڵقورتاندن' 'دەستپێکردن' 'کارتێکردن' 'دەستلێدان'; do
+                    grep -Fq "$term" "$file" || { echo "Missing source-backed compound infinitive example ($term)"; path_ok=0; ok=0; }
+                  done
+                fi
+                if [ "$path" = courses/kurdish-orthography/lesson-12.html ]; then
+                  for term in 'بیست و یەک' 'یەکەم' 'یەک بە یەک' 'یەک لەسەر دە' 'هەزار' 'میلیۆن'; do
+                    grep -Fq "$term" "$file" || { echo "Missing number-writing rule or example ($term)"; path_ok=0; ok=0; }
+                  done
+                fi
               elif [ "$path" = courses/kurdish-orthography/sorani-orthography.css ]; then
                 grep -Fq '[dir="rtl"]' "$file" || { path_ok=0; ok=0; }
                 grep -Fq '[dir="ltr"]' "$file" || { path_ok=0; ok=0; }
