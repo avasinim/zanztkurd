@@ -1,0 +1,55 @@
+# Course 1 — Consolidated Curriculum and Release Readiness Audit
+Date: 2026-12-31
+Base: current `main` when branch `audit/course1-complete-review-current-main-2026-12-31` was created.
+
+## Executive finding
+Course 1's Sorani learner materials are already published through the Avasin course page and reader routes. The repository inventory currently records 9 numbered learner drafts, 11 supplementary resources, and one excluded archival duplicate. The course page contains 20 active reader links (9 numbered + 11 supplementary). This is not equivalent to a complete, approved Laki orthography curriculum or to protected-course runtime activation.
+
+The central academic gap remains curriculum alignment: Lesson 1 is a conceptual introduction; Lessons 2–9 primarily describe Harsin phonetics and phonology. The title currently recorded in the main-branch manifest and page is `ڕێنووسی سەرەتایی لەکی`. The earlier planning label `ڕێنووسی سەرەتایی و لەکی` should not be silently substituted; the project owner must approve any title or syllabus change.
+
+## Verified current-main inventory
+- Manifest: `laki/course-content-manifest.json`, 9 numbered lessons.
+- Supplementary inventory: 11 active resources:
+  - 6 support/method modules.
+  - 5 proposed topics (including proposed topics 06, 15, 20, 24, 25).
+- Excluded archival duplicate: `Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md`; its material was incorporated into Lesson 01 and it is not a current active resource.
+- Course page: `laki-course-1.html`; 20 reader links verified in current main source (9 numbered + 11 supplementary).
+- All 9 numbered manifest entries currently have `publicationState: public_sorani_draft`, while `runtimeCourseId` and `runtimeLessonKey` remain null.
+- Manifest status remains `content_inventory_only_not_runtime_activation`.
+
+## Consolidated audit sources
+1. `Course1_Nine_Lessons_Source_Locator_and_Evidence_Audit_2026-12-31.md` — source sections, printed-page evidence, dialect scope, uncertainty and audio limitations for Lessons 1–9.
+2. `Course1_Nine_Lessons_Syllabus_Alignment_and_Release_Gaps_2026-12-31.md` — comparison between the current nine-lesson sequence and the advertised orthography learning goal.
+3. `Course1_Supplementary_11_Drafts_Content_and_Curriculum_Audit_2026-12-31.md` — classification and review of all 11 supplementary files.
+These three audits are included alongside this consolidated report in this branch.
+
+## Evidence and academic scope
+- Lessons 2–9 are primarily Harsin-specific phonetics/phonology, based on Belelli (2021). They must not be generalized to all Laki varieties.
+- Lesson 1 introduces sound/letter/phoneme/grapheme concepts but does not establish a complete, approved Laki grapheme inventory.
+- Printed-page checks are recorded for the Lesson 3 consonant chart, Lesson 4 syllable examples, Lesson 8 stress examples, and Lesson 9 imperative/clitic examples. Source forms and print-vs-digital discrepancies remain documented rather than automatically normalized.
+- Lesson 6 distinguishes directly attested examples from reconstructed/internal forms. Lesson 7 records that two examples share a corpus locator and are not independent audio records. Lesson 9 distinguishes Fattah-derived evidence from a corpus-located example and retains uncertainty.
+- WAV listening was not completed in the source audit. No Harsin speaker approval is claimed. These limits apply to the specific sound/speaker claims, not to publication of the Sorani learner text.
+
+## Supplementary material classification
+The 11 resources divide into six support/method modules and five proposed syllabus topics. Some are editorial/method guidance for the Avasin project rather than Laki-wide linguistic rules. In particular:
+- Avasin punctuation, composition, spacing/half-space and project orthography documents are project editorial guidance; they do not by themselves establish Laki-wide norms.
+- The grapheme-inventory and sound-writing correspondence proposals are methods/templates, not approved lists or correspondences.
+- Proposed topics retain proposal status; their numbers are not approved official lesson sequence numbers.
+- Harsin morphological hyphen/clitic notation is descriptive transcription practice and must remain distinct from Avasin learner-facing spacing policy.
+
+## Release blockers and recommended order
+1. **Curriculum decision:** approve whether the existing nine lessons should be presented as a Harsin phonetics/phonology module within Course 1, and decide the exact public course title. Do not silently rewrite the title or claim that the current nine lessons fully teach orthography.
+2. **Orthography learner content:** add Sorani learner instruction for evidence-based grapheme inventory, writing/sound correspondence, word boundaries and clitics, spacing/half-space, punctuation, loanwords/proper names, and reading/writing practice. Every Laki-specific example needs source form, segmentation, word-by-word gloss, meaning, dialect, locator, and confidence.
+3. **Avasin policy record:** separately approve project editorial rules (including spacing and punctuation) and label them as platform conventions, not pan-Laki linguistic facts.
+4. **Evidence QA:** perform only the remaining targeted page-image/audio checks that are necessary for claims made in the lessons; log exact locators and what was actually verified. No blanket audio-verified status from partial clips.
+5. **Protected runtime:** reconcile current Test/Production schemas and migration histories; use Test-only migration and synthetic-account acceptance tests first. Production changes, merge to main and Pages deployment require explicit approval and separate verified steps. Assessment scoring and public answer keys remain disabled.
+
+## What this PR changes
+- Adds three existing detailed Course 1 audits to the current-main branch.
+- Adds this consolidated release-readiness report.
+- No learner-facing lesson text, course title, course page, manifest, assessment, runtime function, database object, enrollment, progress row, main branch or deployment is changed.
+
+## Status statement
+Course 1's Sorani content inventory is published, and its 20 active reader links are present in the current main-branch course page. Course 1 is **not yet academically complete as a general Laki orthography course**, and protected runtime activation is not complete. Missing WAV listening or speaker approval does not block the existing Sorani text; it limits only the claims that depend on that evidence.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
