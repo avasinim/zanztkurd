@@ -141,7 +141,7 @@ Belelli دەڵێت شێوەکانی `=(i)rā`، `=(a)rā` و `=ā` لە پێکه
 ٤. بۆچی گۆڕاوی `=ava` نابێت وەک فۆرمێکی پشتڕاستکراوی هارسین فێر بکرێت؟
 
 ### سەرچاوەکان
-Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg: University of Bamberg Press. §3.11.3، لاپەڕەی چاپکراوی ١٤٢؛ §3.13.2.2، لاپەڕەی ١٥٥. DOI: https://doi.org/10.20378/irb-51703.
+Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg: University of Bamberg Press. §3.11.3، لاپەڕەی چاپکراوی ١٤٢؛ §3.13.2.2، لاپەڕەکانی چاپکراوی ١٥٥–١٥٧. DOI: https://doi.org/10.20378/irb-51703.
 
 Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
 
