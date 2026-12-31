@@ -90,6 +90,7 @@ The user has asked to activate the courses. However, applying a migration while 
 - [Migration provenance audit](Supabase_Migration_Provenance_Audit_2026-12-31.md)
 - [Migration name reconciliation](Supabase_Migration_Name_Reconciliation_2026-12-31.md)
 - [Migration live-effect reconciliation](../proposals/test-only/Supabase_Migration_Live_Effect_Reconciliation_2026-12-31.md) — eight named migrations found in both remote histories, 31 selected lesson rows with matching Test/Production hashes, and separate runtime-function security modes.
+- [Eight-migration reconciliation ledger](../proposals/test-only/Eight_Migration_Reconciliation_Ledger_2026-12-31.md) — local Git blob IDs, Test/Production recorded versions, current effect evidence, and the safe decision not to rename or repair historical migrations yet.
 - [Test function source comparison](Test_Laki_Runtime_Function_Source_Comparison_2026-12-31.md)
 - [Test acceptance matrix](Laki_Test_Runtime_Acceptance_Matrix_2026-12-31.md)
 
