@@ -107,6 +107,29 @@ def check_public_course_disclosures():
         assert phrase in course2, f"course 2 public scope disclosure missing: {phrase}"
     print("Public course pages: syllabus limits, dialect scope, draft/history distinction, and disabled scoring disclosures present.")
 
+
+def check_course1_evidence_audit():
+    audit_path = ROOT / "laki/archive/Course1_Nine_Lessons_Source_Locator_and_Evidence_Audit_2026-12-31.md"
+    assert audit_path.is_file(), "course 1 source/evidence audit archive missing"
+    audit = audit_path.read_text(encoding="utf-8")
+    required = [
+        "Lesson 1 — Sound, letter, phoneme, grapheme",
+        "Lesson 2 — Harsin vowel system",
+        "Lesson 3 — Harsin consonant system",
+        "Lesson 4 — Syllable structure",
+        "Lesson 5 — Short /i/ deletion",
+        "Lesson 6 — Vowel coalescence",
+        "Lesson 7 — /n/ insertion/retention",
+        "Lesson 8 — Stress",
+        "Lesson 9 — /t/ and /a/ in imperative/clitic contexts",
+        "māɫ/māl",
+        "does not constitute a complete introductory Laki orthography course",
+        "does not certify",
+    ]
+    for phrase in required:
+        assert phrase in audit, f"course 1 evidence audit missing boundary or lesson: {phrase}"
+    print("Course 1 evidence audit: nine lesson scopes, unresolved source-form discrepancy, and release limits recorded.")
+
 def main():
     manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
     reader = (ROOT / "laki/reader.html").read_text(encoding="utf-8")
@@ -118,6 +141,7 @@ def main():
     check_course(2, [40, 5], manifest)
     check_runtime_inventory(manifest)
     check_public_course_disclosures()
+    check_course1_evidence_audit()
     print("Laki reader/catalog static regression checks passed.")
 
 if __name__ == "__main__":
