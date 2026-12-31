@@ -1,0 +1,30 @@
+name: Laki Course 1 pathway regression
+
+on:
+  push:
+    branches:
+      - "docs/laki-course1-pathway-*"
+    paths:
+      - "laki-course-1.html"
+      - "laki/learner-drafts/**"
+      - "laki/tests/test_course1_pathway.py"
+      - ".github/workflows/laki-course1-pathway-check.yml"
+  pull_request:
+    paths:
+      - "laki-course-1.html"
+      - "laki/learner-drafts/**"
+      - "laki/tests/test_course1_pathway.py"
+      - ".github/workflows/laki-course1-pathway-check.yml"
+
+permissions:
+  contents: read
+
+jobs:
+  pathway:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - run: python laki/tests/test_course1_pathway.py
