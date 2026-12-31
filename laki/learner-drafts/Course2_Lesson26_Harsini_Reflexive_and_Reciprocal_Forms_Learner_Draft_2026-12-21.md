@@ -147,7 +147,7 @@ A) yak  B) -ir-  C) wiž=im  D) -yā-
 ٥. خۆگەڕ بۆ هەمان بەشداربوو دەگەڕێتەوە؛ یەکتری پەیوەندیی کردار لە نێوان دوو یان زیاتر بەشداربوودا دەردەخات.
 
 
-### ١٣. پرسیارە شیکارییە زیادەکان
+### ١٢. پرسیارە شیکارییە زیادەکان
 
 ١. لە خشتەی ٩دا بۆچی کۆتاییەکانی `wiž` بە نیشانەی `=` نووسراون؟ لە کەسی سێیەمی تاکدا ئایا `=ī` هەمیشە ناچارییە؟
 
@@ -157,7 +157,7 @@ A) yak  B) -ir-  C) wiž=im  D) -yā-
 
 ٤. لە نموونەکانی (123) و (124)دا، بۆچی `=a` لە هەموو شوێنێکدا هەمان ئەرک نییە؟ گڵۆسەکانی `CMPD`، `IND` و `DRCT` بەراورد بکە.
 
-### ١٤. سەرچاوەکان
+### ١٣. سەرچاوەکان
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.3.3، لاپەڕە چاپکراوەکانی ١٠٠–١٠٣. DOI: https://doi.org/10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە؛ لاپەڕەکانی ٢٩٢ و ٦١٧ (وەک لەلایەن بێلێلی ئاماژەی پێدراوە).
 - Belelli, Sara. 2021. *The Laki variety of Harsin: Corpus and sound files*. DOI: https://doi.org/10.48564/unibafd-53x0k-zxv69.
@@ -171,7 +171,7 @@ wiž لەم وانەیەدا فۆرمی خۆگەڕ/جەختییە و نابێت 
 
 
 
-### ١٥. کاری کۆتایی: خۆگەڕ، یەکتری و سنووری بەڵگە
+### ١٤. کاری کۆتایی: خۆگەڕ، یەکتری و سنووری بەڵگە
 
 **ئەرکی A ـ شیکردنەوەی wiž (٤ خاڵ)**
 
