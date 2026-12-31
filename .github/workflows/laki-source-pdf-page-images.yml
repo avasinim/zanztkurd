@@ -27,51 +27,36 @@ jobs:
         shell: bash
         run: |
           mkdir -p pdf-review
+          curl -fL "https://unora.unior.it/retrieve/handle/11574/204065/95689/fisba51703.pdf" -o pdf-review/Belelli_2021_Laki_Harsin.pdf
           python - <<'PY'
           from pathlib import Path
           from pypdf import PdfReader
-          import json, re
-          targets = [
-              "Dengnasiya_Zimane_Kurdi_27_Wane.pdf",
-              "Dengnasiya_Zimane_Kurdi_27_Wane_corrected.pdf",
-          ]
-          report = []
-          for name in targets:
-              path = Path(name)
-              if not path.exists():
-                  continue
-              reader = PdfReader(str(path))
-              pages = []
-              for index, page in enumerate(reader.pages):
-                  text = page.extract_text() or ""
-                  normalized = re.sub(r"\s+", " ", text)
-                  hits = []
-                  for term in ("Table 4", "Table 6", "māɫ", "siɫm", "māl", "silm"):
-                      if term.casefold() in normalized.casefold():
-                          hits.append(term)
-                  if hits:
-                      pages.append({"pdf_page": index + 1, "hits": hits, "text_excerpt": normalized[:1800]})
-              report.append({"file": name, "pages": len(reader.pages), "matches": pages})
+          import json, re, subprocess
+          path = Path("pdf-review/Belelli_2021_Laki_Harsin.pdf")
+          reader = PdfReader(str(path))
+          report = {"file": path.name, "pages": len(reader.pages), "matches": []}
+          terms = ("Table 4", "Table 6", "māɫ", "siɫm", "māl", "silm")
+          targets = set()
+          for index, page in enumerate(reader.pages):
+              raw = page.extract_text() or ""
+              normalized = re.sub(r"\\s+", " ", raw)
+              hits = [term for term in terms if term.casefold() in normalized.casefold()]
+              if hits:
+                  report["matches"].append({
+                      "pdf_page": index + 1, "printed_page_context": normalized[:300],
+                      "hits": hits
+                  })
+                  if "Table 4" in hits or "Table 6" in hits:
+                      targets.update(n for n in (index, index + 1, index + 2) if 0 <= n < len(reader.pages))
           Path("pdf-review/page-index.json").write_text(
               json.dumps(report, ensure_ascii=False, indent=2), encoding="utf-8"
           )
           print(json.dumps(report, ensure_ascii=False, indent=2))
-          PY
-          python - <<'PY'
-          from pathlib import Path
-          import json, subprocess
-          data = json.loads(Path("pdf-review/page-index.json").read_text(encoding="utf-8"))
-          # Printed pp.48 and 60 correspond to PDF pages 59 and 71 in this edition.
-          target_pdf_pages = [58, 59, 60, 70, 71, 72]
-          for entry in data:
-              pdf = entry["file"]
-              stem = Path(pdf).stem
-              for n in target_pdf_pages:
-                  prefix = f"pdf-review/{stem}-page"
-                  subprocess.run(
-                      ["pdftoppm", "-f", str(n), "-l", str(n), "-png", "-r", "180", pdf, prefix],
-                      check=True,
-                  )
+          for n in sorted(targets):
+              subprocess.run([
+                  "pdftoppm", "-f", str(n + 1), "-l", str(n + 1),
+                  "-png", "-r", "180", str(path), f"pdf-review/belelli-page"
+              ], check=True)
           PY
       - name: Upload source page images and index
         uses: actions/upload-artifact@v4
