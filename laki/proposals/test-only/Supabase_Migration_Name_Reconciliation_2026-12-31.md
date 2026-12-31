@@ -32,9 +32,8 @@ This supplements `Supabase_Migration_Provenance_Audit_2026-12-31.md`. It correct
 | `20261123230000_enforce_lesson_completion_prefix.sql` | `20261123091232 enforce_lesson_completion_prefix` |
 | `20261123230000_fix_course2_lesson03_ezafe_table_headings.sql` | `20261123092121 fix_course2_lesson03_ezafe_table_headings` |
 | `20261123234000_standardize_course1_sorani_spelling.sql` | `20261123092605 standardize_course1_sorani_spelling` |
-| `20261124130000_activate_kurmanji_dengnasi_course.sql` | `20261024121045 validate_kurmanji_release_course_data_and_progression` and `20261124112742 activate_kurmanji_dengnasi_course_production` are not the same normalized name; see note below. |
 
-**Correction:** The ninth apparent Test pair above is not a normalized-name match. The verified Test normalized-name match count is **8**, not 9. The activation migration has no same-name Test history row. The list above is retained to make the rejected candidate explicit.
+The activation migration has no same-name Test history row; it is intentionally excluded from this candidate-pair list.
 
 ### Production
 
