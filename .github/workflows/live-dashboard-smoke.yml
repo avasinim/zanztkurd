@@ -253,8 +253,9 @@ jobs:
                   grep -Fq 'ناو' "$file" || { echo "Lesson 5 must retain the source-attested final-position w example"; path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-07.html ]; then
-                  grep -Fq 'سلێمانی' "$file" || { echo "Lesson 7 must retain the source-attested base ending in y"; path_ok=0; ok=0; }
-                  grep -Fq 'بدون افزودن ی تازه' "$file" || { echo "Lesson 7 must state that no extra y is added after a y-final base"; path_ok=0; ok=0; }
+                  grep -Fq 'پاوەیی' "$file" || { echo "Lesson 7 must retain the source-backed Pawa nisbat example"; path_ok=0; ok=0; }
+                  grep -Fq 'سلێمانییش' "$file" || { echo "Lesson 7 must distinguish the yish suffix example from nisbat"; path_ok=0; ok=0; }
+                  grep -Fq 'این نمونه را نباید با ساخت ی نسبت یکی دانست' "$file" || { echo "Lesson 7 must distinguish suffix yish from nisbat y"; path_ok=0; ok=0; }
                   if grep -Fq '<td dir="rtl">نووسیی</td>' "$file"; then echo "Lesson 7 must not present a verb form in the nisbat-y example table"; path_ok=0; ok=0; fi
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-11.html ]; then
