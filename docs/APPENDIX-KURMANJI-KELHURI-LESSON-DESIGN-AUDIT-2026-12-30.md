@@ -143,3 +143,24 @@
 - Job `probe` (163791732427): success؛ لۆگی کۆتایی `All live probes passed`.
 - وانەکانی 01 و 20ی ڕێزمانی کەڵهوڕی HTTP 200 بوون. Workflowی ئێستا cache queryی `20261231-dashboard` پشکنین دەکات؛ ئەنجامی شکستی پێشوو بۆ commitی کۆنە، نەک ئەم runە.
 - پشکنینی sessionی ڕاستەقینەی قوتابی و visual regression هێشتا نەکراون. هیچ داتابەیس یان داتای خوێندکار نەگۆڕدرا.
+
+
+---
+
+## پاشکۆی زیادە — پشکنینی Live بۆ پەڕەکانی وانە و داشبۆرد
+
+**بەروار:** 2026-12-31  
+**Commit ـی بنەڕەت:** `62d2a1891c07e246478afe62ac24607dc9c5e011`  
+**PR ـی چاکسازیی تۆماربوون:** [#778](https://github.com/avasinim/zanztkurd/pull/778)  
+**Live smoke run:** [52907535582](https://github.com/avasinim/zanztkurd/actions/runs/52907535582)
+
+### ئەنجامی تاقیکردنەوە
+- هەموو ٦ workflow ـی push بۆ commit ـی سەرەوە تەواو بوون و `success` بوون: Dashboard browser redirect smoke، Live dashboard smoke check، Validate Laki test-only runtime preview، Enforce protected lesson noindex، Validate lesson navigation، و Validate Avasin Laki pathway integration.
+- لە Live smoke، پێش پشکنین ٩٠ چرکە چاوەڕێ کرا بۆ تەواوبوونی بڵاوکردنەوەی GitHub Pages؛ پاشان هەر ڕێڕەوێک تا سێ جار هەوڵی پشکنینی وەرگیرا.
+- ڕێڕەوە گشتییەکان: `dashboard.html`، `student-dashboard.html`، `learning.html`، `dashboard.html?smoke=1`، `lessons/catalog.html` و کاتەلۆگی کۆرسی ڕێزمانی کەڵهوڕی پشکنین کران.
+- ١٢ وانەی ڕێنووسی کەڵهوڕی و فایلەی progress، ٢٠ وانەی ڕێزمانی کەڵهوڕی، ٢٦ وانەی کورمانجی یەکەم، ١٢ وانەی کورمانجی دووەم و ٢٧ وانەی دەنگناسیی کورمانجی لە ڕێڕەوی Live پشکنین کران؛ هەروەها CSS و JavaScript ـی پەیوەندیدار.
+- URL ـە کۆنەکانی assessment ـی تاقیکردنەوەی لاکی بە مەبەستی پاراستن پشکنین کران؛ هەموویان `HTTP 404` یان دایەوە و workflow بە ڕوونی `Retired public assessment URL returned 404 as required.` تۆمار کرد.
+- کۆتایی لۆگی job: `All live probes passed`.
+
+### سنووری بەڵگە
+ئەمە پشکنینی HTTP و ڕێڕەوی گشتیی پەڕەکانە؛ بەڵگەی چوونەژوورەوەی هەژماری قوتابی، تۆماربوونی ڕاستەقینە لە کۆرس، یان خوێندنەوەی ناوەڕۆکی تایبەتی لە داتابەیسی production نییە. هیچ داتای قوتابی، migration یان گۆڕانکارییەکی داتابەیسی production لەم پشکنینەدا نەکرا.
