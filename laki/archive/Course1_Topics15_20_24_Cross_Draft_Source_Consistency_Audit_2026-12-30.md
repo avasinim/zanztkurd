@@ -24,7 +24,7 @@ The two cited forms are:
 
 Belelli (2021), §3.1.5.2, printed pp.85–86 distinguishes the open-compound marker `=a` from the morphological linker `-a-` in lexical compounds. The source explicitly gives `māŋašöw` and `pīražin` on p.86 and refers to §4.3.2. The draft correctly does not insert `-a-` into the analysis of `pīražin`, and correctly warns against treating `-a-` as the Avasin half-space U+200C or as a universal spelling rule.
 
-The source table of contents places §4.3.2, Determinative compounds, at printed p.222. The learner draft cites p.225 for the examples; the p.86 cross-reference and section locator are retained as the more direct citation pending a page-image check of the exact §4.3.2 example location. Do not silently change the locator without checking the printed page.
+The official University of Bamberg PDF confirms that §4.3.2, Determinative compounds, begins at printed p.222, while the direct statement listing both forms and explaining the morphological linker is on printed p.86 (§3.1.6), where it explicitly cross-references §4.3.2. The Topic 20 learner draft previously cited p.225 without direct page-image confirmation. This was corrected in commit `02d85fcc1b6453ebbb8344340f96de813251f1b0`: p.86 is now the direct locator, with §4.3.2 retained as the cross-reference. Exact page within §4.3.2 remains unverified; do not reintroduce p.225 without page-image evidence.
 
 ### Topic 24
 The two examples are accurately aligned with Belelli (2021), §2.5.3, printed p.68:
