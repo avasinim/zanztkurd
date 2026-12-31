@@ -17,8 +17,14 @@ The nine files form a Sorani learner-draft sequence focused mainly on Harsin pho
 | 5 — Short /i/ deletion | Belelli (2021), §2.5.2, pp.67–68; corpus DOI cited in the draft | Draft separates printed morphological /i/ from the corresponding audible realization and says WAV listening remains uncompleted. Preserve this distinction; a corpus locator is not proof of audio listening. |
 | 6 — Vowel coalescence | Belelli (2021), §2.5.1, pp.63–66, examples (1)–(13); corpus DOI | Draft distinguishes attested source examples (1)–(7) from starred reconstructed/internal forms (8)–(13). Do not present starred forms as directly observed speech. |
 | 7 — /n/ insertion/retention | Belelli (2021), §2.5.2, p.67, example (17); §3.3.1, pp.93–94, examples (92)–(93) | Important duplicate-evidence caution: examples (17) and (93) share locator `[4:151]` and the same utterance but have different source analyses. They are not two independent audio records. The draft appropriately preserves competing analyses and uncertainty. |
-| 8 — Stress | Belelli (2021), §2.6, pp.69–70; corpus locators [5:21] and [6:147] | Draft preserves differences between digital text and printed-page forms without automatic normalization. WAV remains unchecked for the specific stress claims. |
+| 8 — Stress | Belelli (2021), §2.6, pp.69–70; corpus locators [5:21] and [6:147] | Printed page images pp.69–70 were inspected. Printed forms include `bowú`, `yáʃní`, `dōwīm`, and `maxār-àl-ì-tír` on p.69, and `žīn-ī` on p.70; the draft preserves differences from the digital text without automatic normalization. The printed source image also confirms the stress-marked vocative locators [5:21] and [6:147], but no WAV clip was listened to or aligned. |
 | 9 — /t/ and /a/ in imperative/clitic contexts | Belelli (2021), §2.5.2, pp.67–68; §3.13.6.3, pp.167–169, examples (340)–(341); Fattah (2000) secondary examples | Correctly distinguishes the Fattah-derived example (340) from corpus-located example (341), preserves the uncertain `EU?` analysis, and does not call /t/ a general imperative suffix. WAV listening is explicitly not claimed. |
+
+## Lesson 8 printed-page image check (2026-12-31)
+
+The printed images of pp.69–70 were inspected directly. Page 69 visibly supports the printed forms `bowú`, `yáʃní`, `dōwīm`, and `maxār-àl-ì-tír`; p.70 includes `žīn-ī` as an example with the indefinite suffix. The page also presents primary/secondary stress and the stress-attracting suffix examples. These image checks support retaining the print-vs-digital variant table; they do not justify normalizing one version to the other. The lesson draft was updated with an image-check note.
+
+**Audio limit:** [5:21] and [6:147] are printed corpus locators, not evidence that the corresponding WAV clips have been retrieved, listened to, or aligned. No WAV listening or speaker approval is claimed.
 
 ## Cross-lesson consistency
 - Lesson 1 distinguishes transcription/phoneme evidence from an Avasin spelling decision.
