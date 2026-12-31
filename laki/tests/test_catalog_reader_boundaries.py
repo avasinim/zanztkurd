@@ -187,6 +187,23 @@ def check_course1_supplementary_draft_quality():
         assert "ڕەشنووسی" in content or "مۆدیولی" in content, f"{relative}: learner draft/module status is not explicit"
     print("Course 1 supplementary pathway: all 11 drafts exist, retain draft/module status, cite a source section, and end with exactly one closing signature.")
 
+
+def check_course1_learning_path():
+    page = (ROOT / "laki-course-1.html").read_text(encoding="utf-8")
+    assert 'id="course1-learning-path"' in page, "Course 1 learner pathway section missing"
+    for phase in ["قۆناغی ١", "قۆناغی ٢", "قۆناغی ٣", "قۆناغی ٤", "قۆناغی ٥"]:
+        assert phase in page, f"Course 1 pathway phase missing: {phase}"
+    linked_files = re.findall(r'laki/reader\.html\?course=1&amp;file=([^"&]+)', page)
+    if not linked_files:
+        linked_files = re.findall(r'laki/reader\.html\?course=1&file=([^"&]+)', page)
+    unique_files = set(linked_files)
+    assert len(unique_files) == 20, f"expected 20 unique course 1 reader links, got {len(unique_files)}"
+    for filename in unique_files:
+        source = ROOT / "laki/learner-drafts" / filename
+        assert source.is_file(), f"Course 1 pathway link target missing: {filename}"
+    assert "ژمارەی فەرمیی وانە دروست ناکات" in page, "pathway must not imply official lesson numbering"
+    print("Course 1 learner pathway: five phases, 20 unique reader links, all targets exist; proposal numbering is disclosed.")
+
 def main():
     manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
     reader = (ROOT / "laki/reader.html").read_text(encoding="utf-8")
@@ -202,6 +219,7 @@ def main():
     check_course1_lesson04_printed_example()
     check_course1_lesson08_09_printed_image_checks()
     check_course1_supplementary_draft_quality()
+    check_course1_learning_path()
     print("Laki reader/catalog static regression checks passed.")
 
 if __name__ == "__main__":
