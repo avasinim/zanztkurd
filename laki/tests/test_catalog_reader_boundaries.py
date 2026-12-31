@@ -123,7 +123,7 @@ def check_course1_evidence_audit():
         "8 — Stress",
         "9 — /t/ and /a/ in imperative/clitic contexts",
         "māɫ/māl",
-        "does not constitute a complete introductory Laki orthography course",
+        "They do **not** constitute a complete introductory Laki orthography course.",
         "does not certify",
     ]
     for phrase in required:
