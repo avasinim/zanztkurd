@@ -9,6 +9,7 @@ on:
       - "laki-course-1.html"
       - "laki-course-2.html"
       - "laki/course-content-manifest.json"
+      - "laki/runtime-integration-candidate.json"
       - "laki/learner-drafts/**"
       - "laki/tests/**"
       - ".github/workflows/laki-reader-branch-check.yml"
