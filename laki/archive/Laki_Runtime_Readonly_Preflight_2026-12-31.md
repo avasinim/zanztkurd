@@ -71,3 +71,7 @@
 ## ٦. نەکردنەکان
 
 هیچ migration، SQL write، course registration، lesson content import، enrollment، progress، profile، assessment، merge، یان production deployment لەم پشکنینەدا ئەنجام نەدرا. ئەم پاشکۆیە readiness audit ـە، نە activation approval.
+
+
+## ٧. جیاوازییەکی پێشووی gate بۆ کەڵهوڕی
+لە هەردوو پڕۆژەدا `complete_lesson` ناسنامەی `kelhuri-orthography-12` لە زنجیرەی وانەکاندا دەناسێت، بەڵام `can_read_lesson_content` ئەم ID ـە لە زنجیرەی خوێندنەوەدا نییە. ئەمە کێشەی Laki نییە و لەم پشکنینەدا چاک نەکرا؛ بەڵام پێش ئەوەی کۆرسێکی نوێ زیاد بکرێت، دەبێت ئەم جیاوازییە و دۆخی ناوەڕۆکی ئەو کۆرسە بە جیاوازی هەڵسەنگێندرێت.
