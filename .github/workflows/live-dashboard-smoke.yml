@@ -230,11 +230,17 @@ jobs:
               elif [ "$path" = courses/kurdish-orthography/index.html ]; then
                 grep -Fq "رسم‌الخط زبان کردی" "$file" || { echo "Missing Kurdish orthography course title"; path_ok=0; ok=0; }
                 grep -Fq "تألیف و نوشتن: سابیر ژاکاو" "$file" || { echo "Missing Persian orthography author credit"; path_ok=0; ok=0; }
-                for n in 1 2 3 4; do
+                lesson_count=$(grep -Eo 'id="lesson[0-9]+"' "$file" | wc -l || true)
+                unique_lesson_count=$(grep -Eo 'id="lesson[0-9]+"' "$file" | sort -u | wc -l || true)
+                [ "$lesson_count" -eq 12 ] && [ "$unique_lesson_count" -eq 12 ] || { echo "Expected twelve unique Persian lessons, got $lesson_count ids and $unique_lesson_count unique ids"; path_ok=0; ok=0; }
+                grep -Fq 'دوره دانشگاهی رسم‌الخط زبان کردی در دوازده درس' "$file" || { echo "Persian orthography course description must declare twelve lessons"; path_ok=0; ok=0; }
+                grep -Fq '<span>۱۲ درس آموزشی</span>' "$file" || { echo "Persian orthography hero must declare twelve lessons"; path_ok=0; ok=0; }
+                for n in $(seq 1 12); do
                   grep -Fq "id=\"lesson$n\"" "$file" || { echo "Missing Persian lesson $n"; path_ok=0; ok=0; }
+                  grep -Fq "href=\"#lesson$n\"" "$file" || { echo "Missing Persian lesson $n table-of-contents link"; path_ok=0; ok=0; }
                 done
                 credit_count=$(grep -Fo 'تألیف و نوشتن: سابیر ژاکاو' "$file" | wc -l || true)
-                [ "$credit_count" -eq 4 ] || { echo "Expected four Persian author credits, got $credit_count"; path_ok=0; ok=0; }
+                [ "$credit_count" -eq 12 ] || { echo "Expected twelve Persian author credits, got $credit_count"; path_ok=0; ok=0; }
               elif [ "$path" = courses/kurdish-grammar/index.html ]; then
                 grep -Fq "دستور زبان کوردی" "$file" || { echo "Missing Kurdish grammar course title"; path_ok=0; ok=0; }
                 grep -Fq "ناوەڕۆکی وانەکان دواتر زیاد دەکرێت" "$file" || { echo "Course should remain an empty source-pending shell"; path_ok=0; ok=0; }
