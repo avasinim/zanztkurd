@@ -419,8 +419,22 @@ window.ZANSTI_GET_SUPABASE_CLIENT = window.ZANSTI_GET_SUPABASE_CLIENT || functio
 })();
 
 const menuBtn=document.getElementById("menuBtn"),mobileMenu=document.getElementById("mobileMenu");
-menuBtn?.addEventListener("click",()=>mobileMenu?.classList.toggle("open"));
-mobileMenu?.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>mobileMenu.classList.remove("open")));
+if(menuBtn&&mobileMenu){
+  menuBtn.setAttribute("aria-controls","mobileMenu");
+  const setMobileMenuOpen=open=>{
+    mobileMenu.classList.toggle("open",open);
+    menuBtn.setAttribute("aria-expanded",String(open));
+  };
+  setMobileMenuOpen(mobileMenu.classList.contains("open"));
+  menuBtn.addEventListener("click",()=>setMobileMenuOpen(!mobileMenu.classList.contains("open")));
+  mobileMenu.querySelectorAll("a").forEach(a=>a.addEventListener("click",()=>setMobileMenuOpen(false)));
+  document.addEventListener("keydown",event=>{
+    if(event.key==="Escape"&&mobileMenu.classList.contains("open")){
+      setMobileMenuOpen(false);
+      menuBtn.focus();
+    }
+  });
+}
 
 const cards=[...document.querySelectorAll(".lesson-card")], searchInput=document.getElementById("searchInput"), level=document.getElementById("levelFilter"), topic=document.getElementById("topicFilter"), count=document.getElementById("resultCount"), empty=document.getElementById("empty");
 
