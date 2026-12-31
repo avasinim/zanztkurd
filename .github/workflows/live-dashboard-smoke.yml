@@ -252,6 +252,11 @@ jobs:
                   grep -Fq 'و همخوان در آغاز، میان و پایان واژه' "$file" || { echo "Lesson 5 must describe w in initial, medial, and final positions"; path_ok=0; ok=0; }
                   grep -Fq 'ناو' "$file" || { echo "Lesson 5 must retain the source-attested final-position w example"; path_ok=0; ok=0; }
                 fi
+                if [ "$path" = courses/kurdish-orthography/lesson-07.html ]; then
+                  grep -Fq 'سلێمانی' "$file" || { echo "Lesson 7 must retain the source-attested base ending in y"; path_ok=0; ok=0; }
+                  grep -Fq 'بدون افزودن ی تازه' "$file" || { echo "Lesson 7 must state that no extra y is added after a y-final base"; path_ok=0; ok=0; }
+                  if grep -Fq 'نووسیی' "$file"; then echo "Lesson 7 must not present a verb form as a nisbat-y example"; path_ok=0; ok=0; fi
+                fi
                 if [ "$path" = courses/kurdish-orthography/lesson-11.html ]; then
                   for term in 'چاوداگرتن' 'پارەوەرگرتن' 'دەستپێڕاگەیشتن' 'خۆتێهەڵقورتاندن' 'دەستپێکردن' 'کارتێکردن' 'دەستلێدان'; do
                     grep -Fq "$term" "$file" || { echo "Missing source-backed compound infinitive example ($term)"; path_ok=0; ok=0; }
