@@ -130,6 +130,18 @@ def check_course1_evidence_audit():
         assert phrase in audit, f"course 1 evidence audit missing boundary or lesson: {phrase}"
     print("Course 1 evidence audit: nine lesson scopes, unresolved source-form discrepancy, and release limits recorded.")
 
+def check_course1_lesson04_printed_example():
+    lesson = ROOT / "laki/learner-drafts/Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md"
+    source = lesson.read_text(encoding="utf-8")
+    assert "کام فۆرم لە وێنەی چاپکراوی لاپەڕەی 63" in source
+    assert "ب) `gwi.rān.xwan`" in source
+    assert "فۆرمی `qwi.rān.xwan` لە text layer دەردەکەوێت" not in source
+    archive = ROOT / "laki/archive/Course1_Lesson04_Syllable_Source_TextLayer_Crosscheck_2026-12-29.md"
+    evidence = archive.read_text(encoding="utf-8")
+    assert "فۆرمی چاپکراو بە ڕوونی `gwi.rān.xwan`" in evidence
+    assert "text layer کە `gwi.rān.xwan` دەردەخات" in evidence
+    print("Course 1 lesson 04: printed p.63 example gwi.rān.xwan is source-checked and guarded.")
+
 def main():
     manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
     reader = (ROOT / "laki/reader.html").read_text(encoding="utf-8")
@@ -142,6 +154,7 @@ def main():
     check_runtime_inventory(manifest)
     check_public_course_disclosures()
     check_course1_evidence_audit()
+    check_course1_lesson04_printed_example()
     print("Laki reader/catalog static regression checks passed.")
 
 if __name__ == "__main__":
