@@ -233,7 +233,7 @@ jobs:
                 for n in 1 2 3 4; do
                   grep -Fq "id=\"lesson$n\"" "$file" || { echo "Missing Persian lesson $n"; path_ok=0; ok=0; }
                 done
-                credit_count=$(grep -Fo 'تألیف و نوشتن: سابیر ژاکاو' "$file" | wc -l)
+                credit_count=$(grep -Fo 'تألیف و نوشتن: سابیر ژاکاو' "$file" | wc -l || true)
                 [ "$credit_count" -eq 4 ] || { echo "Expected four Persian author credits, got $credit_count"; path_ok=0; ok=0; }
               elif [ "$path" = courses/kurdish-grammar/index.html ]; then
                 grep -Fq "دستور زبان کوردی" "$file" || { echo "Missing Kurdish grammar course title"; path_ok=0; ok=0; }
