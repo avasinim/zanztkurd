@@ -22,13 +22,9 @@ This comparison checks filename identity only. It does not compare SQL bodies, p
 | Live rows with no same-version local filename | 39 | 56 |
 | Same version but different name | 0 | 1 |
 | Local filenames with no same-version live row | 37 | 27 |
-| Duplicate local version identifiers | 1 | 1 |
+| Duplicate local version identifiers on PR branch | 0 | 0 |
 
-The repository contains 37 SQL migration files but only 36 unique version identifiers because two different files use version `20261123230000`:
-- `20261123230000_enforce_lesson_completion_prefix.sql`
-- `20261123230000_fix_course2_lesson03_ezafe_table_headings.sql`
-
-That duplicate must be resolved before treating the repository migration directory as an unambiguous ordered history.
+The repository `main` tree contains 37 SQL migration files but only 36 unique version identifiers because two different files use version `20261123230000`. On the PR branch, this collision has now been resolved without rewriting history: `fix_course2_lesson03_ezafe_table_headings.sql` was moved to the unused version `20261123230100`. The original `enforce_lesson_completion_prefix` migration retains `20261123230000`. The new version is absent from both live Test and Production migration histories. The branch now has 37 unique local version identifiers; `main` remains unchanged until the PR is reviewed and merged.
 
 ## Test findings
 
@@ -59,7 +55,7 @@ In particular:
 
 ## Safe Laki activation path
 
-1. Resolve the duplicate local version `20261123230000` on a separate branch without changing already-applied production history.
+1. The duplicate local version has been resolved on the PR branch as `20261123230100`; after review/merge, verify the same unique-version inventory on `main`.
 2. Recover or reconstruct the Test migration provenance from its environment-specific baseline and migration artifacts.
 3. Recover the Production migration SQL for the 56 live versions absent locally and inspect the single name mismatch.
 4. Compare schema-only snapshots for both environments, especially RLS policies, function bodies/security modes, grants, triggers, defaults, and indexes.
