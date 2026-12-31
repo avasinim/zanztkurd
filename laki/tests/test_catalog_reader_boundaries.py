@@ -122,9 +122,11 @@ def check_course1_evidence_audit():
         "7 — /n/ insertion/retention",
         "8 — Stress",
         "9 — /t/ and /a/ in imperative/clitic contexts",
-        "māɫ/māl",
+        "`māl` and `siɫm`",
         "They do **not** constitute a complete introductory Laki orthography course.",
         "does not certify",
+        "printed Table 4 image was checked",
+        "printed p.63 image and text layer both support `qwi.rān.xwan`",
     ]
     for phrase in required:
         assert phrase in audit, f"course 1 evidence audit missing boundary or lesson: {phrase}"
@@ -138,9 +140,10 @@ def check_course1_lesson04_printed_example():
     assert "فۆرمی `qwi.rān.xwan` لە text layer دەردەکەوێت" not in source
     archive = ROOT / "laki/archive/Course1_Lesson04_Syllable_Source_TextLayer_Crosscheck_2026-12-29.md"
     evidence = archive.read_text(encoding="utf-8")
-    assert "فۆرمی چاپکراو بە ڕوونی `gwi.rān.xwan`" in evidence
-    assert "text layer کە `gwi.rān.xwan` دەردەخات" in evidence
-    print("Course 1 lesson 04: printed p.63 example gwi.rān.xwan is source-checked and guarded.")
+    assert "فۆرمی چاپکراو بە ڕوونی `qwi.rān.xwan`" in evidence
+    assert "text layer کە `qwi.rān.xwan` دەردەخات" in evidence
+    assert "`māl` و `siɫm` پارێزراون" in evidence
+    print("Course 1 lesson 04: printed p.63 example qwi.rān.xwan and Table 6 forms are source-checked and guarded.")
 
 def main():
     manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
