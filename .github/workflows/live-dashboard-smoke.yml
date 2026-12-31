@@ -269,6 +269,23 @@ jobs:
                     grep -Fq "$term" "$file" || { echo "Missing source-backed compound infinitive example ($term)"; path_ok=0; ok=0; }
                   done
                 fi
+                if [ "$path" = courses/kurdish-orthography/lesson-13.html ]; then
+                  grep -Fq 'خانووەکەم' "$file" || { path_ok=0; ok=0; }
+                fi
+                if [ "$path" = courses/kurdish-orthography/lesson-14.html ]; then
+                  grep -Fq 'شێر' "$file" || { path_ok=0; ok=0; }
+                fi
+                if [ "$path" = courses/kurdish-orthography/lesson-15.html ]; then
+                  for term in 'ڤیکتۆر هۆگۆ' 'ڤیدیۆ' 'ڤۆڵڤۆ'; do grep -Fq "$term" "$file" || { path_ok=0; ok=0; }; done
+                fi
+                if [ "$path" = courses/kurdish-orthography/lesson-16.html ]; then
+                  grep -Fq 'گوڵ' "$file" || { path_ok=0; ok=0; }
+                  grep -Fq 'لێو' "$file" || { path_ok=0; ok=0; }
+                fi
+                if [ "$path" = courses/kurdish-orthography/lesson-17.html ]; then
+                  for term in 'ض' 'ظ' 'ذ' 'ط' 'ث' 'ص' 'هاوار'; do grep -Fq "$term" "$file" || { path_ok=0; ok=0; }; done
+                  grep -Fq 'مبنای اصلی این دوره کتاب' "$file" || { path_ok=0; ok=0; }
+                fi
                 if [ "$path" = courses/kurdish-orthography/lesson-12.html ]; then
                   for term in 'بیست و یەک' 'یەکەم' 'یەک بە یەک' 'یەک لەسەر دە' 'هەزار' 'میلیۆن'; do
                     grep -Fq "$term" "$file" || { echo "Missing number-writing rule or example ($term)"; path_ok=0; ok=0; }
