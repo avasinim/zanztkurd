@@ -235,7 +235,7 @@ jobs:
                 lesson_link_count=$(grep -Eo 'href="lesson-[0-9]{2}\.html"' "$file" | wc -l || true)
                 [ "$lesson_link_count" -eq 17 ] || { echo "Expected seventeen standalone Persian lesson links, got $lesson_link_count"; path_ok=0; ok=0; }
                 if grep -Fq 'id="lesson1"' "$file"; then echo "Course overview must link to standalone lesson pages, not embed lessons"; path_ok=0; ok=0; fi
-                for n in $(seq -w 1 12); do
+                for n in $(seq -w 1 17); do
                   grep -Fq "href=\"lesson-$n.html\"" "$file" || { echo "Missing Persian lesson $n link"; path_ok=0; ok=0; }
                 done
               elif [[ "$path" == courses/kurdish-orthography/lesson-*.html ]]; then
