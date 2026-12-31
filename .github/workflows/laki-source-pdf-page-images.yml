@@ -1,6 +1,7 @@
 name: Laki source PDF page-image inspection
 
 on:
+  workflow_dispatch:
   push:
     branches:
       - "audit/**"
