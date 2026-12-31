@@ -3,7 +3,7 @@
 ## فایل و شوێنی کار
 - وانە: `laki/learner-drafts/Course1_Proposed_Topic15_Sound_Writing_Correspondence_Evidence_Learner_Draft_2026-12-23.md`
 - Branch: `audit/laki-course1-topic20-24-review-2026-12-30`
-- Blob SHAی وانە دوای چاکسازی: `108780a294f9e9fcb83b486a44d34934dd5245d5`
+- Blob SHAی وانە دوای چاکسازی: `a2b0664c7033e5c34f69798ac1102e0884be63bc`
 
 ## چاکسازیی ئەنجامدراو
 - ژمارەی بەشی «سەرچاوەکان و سنووری بەڵگە» لە ١٢ بۆ ١١ گۆڕدرا.
