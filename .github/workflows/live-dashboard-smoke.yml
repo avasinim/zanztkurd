@@ -258,6 +258,10 @@ jobs:
                   grep -Fq 'این نمونه را نباید با ساخت ی نسبت یکی دانست' "$file" || { echo "Lesson 7 must distinguish suffix yish from nisbat y"; path_ok=0; ok=0; }
                   if grep -Fq '<td dir="rtl">نووسیی</td>' "$file"; then echo "Lesson 7 must not present a verb form in the nisbat-y example table"; path_ok=0; ok=0; fi
                 fi
+                if [ "$path" = courses/kurdish-orthography/lesson-09.html ]; then
+                  grep -Fq 'واکهٔ ە پس از هـ در آغاز واژه' "$file" || { echo "Lesson 9 must place ە after initial هـ in هەور"; path_ok=0; ok=0; }
+                  grep -Fq 'هەور' "$file" || { echo "Lesson 9 must retain the source example هەور"; path_ok=0; ok=0; }
+                fi
                 if [ "$path" = courses/kurdish-orthography/lesson-11.html ]; then
                   for term in 'چاوداگرتن' 'پارەوەرگرتن' 'دەستپێڕاگەیشتن' 'خۆتێهەڵقورتاندن' 'دەستپێکردن' 'کارتێکردن' 'دەستلێدان'; do
                     grep -Fq "$term" "$file" || { echo "Missing source-backed compound infinitive example ($term)"; path_ok=0; ok=0; }
