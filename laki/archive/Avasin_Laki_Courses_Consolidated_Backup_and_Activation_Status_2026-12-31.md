@@ -12,12 +12,12 @@ The following work is preserved in committed Git branches and open pull requests
 
 | Workstream | PR | Current recorded state | Scope |
 |---|---:|---|---|
-| Course 1 evidence, syllabus and release-readiness audit | [#891](https://github.com/avasinim/zanztkurd/pull/891) | Open, Draft; branch diverged from current base in last check | Consolidated audit and archive; no content/runtime changes |
-| Course 2 all-40 source/bibliography audit | [#890](https://github.com/avasinim/zanztkurd/pull/890) | Open, Draft; not mergeable in last check | Four range reports and bibliography corrections; text-level audit |
-| Student dashboard Laki preview cards | [#898](https://github.com/avasinim/zanztkurd/pull/898) | Open, Draft; not mergeable in last check | Preview-only frontend; no runtime enrollment or progress |
-| Test-only runtime function delta | [#900](https://github.com/avasinim/zanztkurd/pull/900) | Open, Draft; mergeable in last check | Review-only SQL proposal and acceptance/provenance documents |
+| Course 1 evidence, syllabus and release-readiness audit | [#891](https://github.com/avasinim/zanztkurd/pull/891) | Open, Draft; GitHub currently reports mergeable | Consolidated audit and archive; no content/runtime changes |
+| Course 2 all-40 source/bibliography audit | [#890](https://github.com/avasinim/zanztkurd/pull/890) | Open, Draft; GitHub currently reports mergeable | Four range reports and bibliography corrections; text-level audit |
+| Student dashboard Laki preview cards | [#898](https://github.com/avasinim/zanztkurd/pull/898) | Open, Draft; GitHub currently reports mergeable | Preview-only frontend; no runtime enrollment or progress |
+| Test-only runtime function delta | [#900](https://github.com/avasinim/zanztkurd/pull/900) | Open, Draft; mergeability pending GitHub recalculation after latest archive commits | Review-only SQL proposal and acceptance/provenance documents |
 
-This checkpoint itself is committed on the runtime proposal branch. Git history and the PR branches preserve the authored changes; this document does not claim a separate downloadable database backup or a GitHub release/tag.
+This checkpoint itself is committed on the runtime proposal branch. On the latest status check, PRs #890, #891 and #898 are all open Draft PRs and GitHub reports them mergeable; PR #900 is open Draft and its mergeability is still pending recalculation. Git history and the PR branches preserve the authored changes; this document does not claim a separate downloadable database backup or a GitHub release/tag.
 
 ## Course 1 — preserved state
 
