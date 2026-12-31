@@ -271,7 +271,7 @@ D) فۆرمی ڕابردوو تەنیا واتای «بوونە»ی هەیە.
 ٤. بۆچی `=ā` لە نموونەکانی bī-/bu- نابێت وەک پاشگری گەردان یان نیشانەی کاتی کردار شیکرێتەوە؟ ئەرکی هەڵبژاردەیی و جەختکردنەوەیی ئەو پارتیکڵە ڕوون بکەرەوە.
 
 ### ١٤. سەرچاوەکان
-- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.13.11.2، لاپەڕەکانی ١٨١–١٨٦. DOI: https://doi.org/10.20378/irb-51703.
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.13.1.2، لاپەڕەکانی ١٤٩–١٥٠ (بنەڕەتە ناپێشبینی‌پذیرەکان)؛ §3.13.2.2، لاپەڕەکانی ١٥٥–١٥٧ (کردارە ئاڵۆزەکان و پارچەکردارە کردارەییەکان)؛ §3.13.11.2، لاپەڕەکانی ١٨١–١٨٦. DOI: https://doi.org/10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە. تەنیا وەک سەرچاوەی بەراورد و بازسازی، بە پێی ئاماژەکانی Belelli.
 
 **سنووری پشکنینی بەڵگە:** دەقی فێرخواز بە سۆرانی ئامادەیە؛ پەسەندی گشتیی قسەکەری هەرسین و پشکنینی گشتیی چاپ/WAV مەرجی تەواوکردنی وانە نین. پشکنینی ئامانجدار تەنیا بۆ هاوتایی نموونەکانی (369)–(373)، فۆرمە بازسازی‌کراوەکانی Imperfect و Past Subjunctive، گۆڕانی `/wī/` بە `/ü/`، و ئەرکی پارتیکڵی `=ā` لە (376)–(377) دەمێنێتەوە. نموونەی (369) هەروا ڕستەیەکی کۆپولاییە لە شیکردنەوەی ئەم وانەیەدا، نەک پێکهاتەیەکی نوێی Perfect؛ فۆرمە بازسازی‌کراوەکانیش وەک یاسای پشتڕاستکراوی هارسین ناناسێندرێن.
