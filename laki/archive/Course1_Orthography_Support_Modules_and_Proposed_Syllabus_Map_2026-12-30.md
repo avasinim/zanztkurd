@@ -27,7 +27,7 @@ No learner draft or manifest was edited in this review.
 | Proposed Topic 15 | Teaches separation of sound, phoneme, source writing, transcription, and candidate spelling. | Its Harsin corpus case study still needs a genuine word-level example with an exact source locator before it can support a case-study claim about correspondence. |
 | Proposed Topic 20 | Teaches evidence-based classification of compounds and nominal structures; includes two Harsin examples with source reference. | Does not decide Avasin spacing or establish a Laki-wide compound spelling rule. |
 | Proposed Topic 24 | Teaches source-form preservation, segmentation, gloss, meaning, translation, sound/print evidence limits; uses examples (20) and (21) from Lesson 5 with locators. | The sound excerpts cover only the clitic sequences, not the full sentences. It correctly discloses that limitation; print-image and WAV verification remain outstanding. |
-| Proposed Topic 25 | Provides a capstone rubric and hard evidence gates for source, consent, dialect scope, analysis and proposed writing. | Not yet an approved numbered lesson; heading sequence skips section 10 (jumps from 9 to 11). The missing section must be recovered/clarified rather than silently renumbering later sections. |
+| Proposed Topic 25 | Provides a capstone rubric and hard evidence gates for source, consent, dialect scope, analysis and proposed writing. | Not yet an approved numbered lesson. A heading-numbering defect was found: the checklist and following sections were numbered 11–16 after section 9. The headings have now been corrected to a continuous 10–15 sequence without adding, deleting, or changing lesson prose. |
 
 ## Proposed coherent sequence (editorial proposal only)
 This is a teaching sequence suggestion, not an approved historical lesson numbering:
@@ -56,4 +56,4 @@ The existing Lessons 2–9 (Harsin vowel/consonant inventory and phonological pr
 These nine files are supplementary/proposed drafts in the current manifest, not approved numbered course lessons. Their presence does not close Course 1 syllabus gaps. The 9 numbered Course 1 lessons remain mainly Harsin phonology; runtime IDs remain unset and the runtime candidate retains its incomplete-syllabus gate.
 
 ## Non-actions
-No numbered lesson, supplementary draft, manifest, runtime mapping, main branch, Supabase data/schema, learner records, Pages deployment, or activation was changed. This is a source-grounded editorial map only.
+No numbered Course 1 lesson, manifest, runtime mapping, main branch, Supabase data/schema, learner records, Pages deployment, or activation was changed. One proposed supplementary draft (Topic 25) received a heading-numbering-only correction; no lesson prose or assessment content changed. This is a source-grounded editorial map only.
