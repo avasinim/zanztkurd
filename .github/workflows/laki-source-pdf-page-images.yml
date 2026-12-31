@@ -44,7 +44,7 @@ jobs:
               pages = []
               for index, page in enumerate(reader.pages):
                   text = page.extract_text() or ""
-                  normalized = re.sub(r"\\s+", " ", text)
+                  normalized = re.sub(r"\s+", " ", text)
                   hits = []
                   for term in ("Table 4", "Table 6", "māɫ", "siɫm", "māl", "silm"):
                       if term.casefold() in normalized.casefold():
