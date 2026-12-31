@@ -23,7 +23,7 @@ Each of the four corrected files was fetched again from the PR branch after its 
 - the file ends with that closing signature;
 - no standalone `****` line remains.
 
-The existing pathway regression test checks all 40 numbered Course 2 draft files for exactly one final closing signature. It was triggered by the learner-draft commits and was observed in progress as GitHub Actions run `52967762336` at the time of this note. Its final conclusion had not yet been returned.
+The existing pathway regression test checks all 40 numbered Course 2 draft files for exactly one final closing signature. It was triggered by the learner-draft commits and completed successfully as GitHub Actions run `52967762336` (workflow run 63) on commit `ed78e2caca042deeb3d85c0537e629ca839eba72`. The subsequent branch commits only added archive documentation; no learner-draft files changed after the successful run.
 
 ## Scope and safety
 This was a formatting-only cleanup. No lesson examples, source forms, glosses, citations, dialect claims, or lesson numbering were changed. No WAV audio was listened to and no speaker approval is claimed.
