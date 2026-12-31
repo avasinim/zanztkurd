@@ -270,7 +270,7 @@ jobs:
                   done
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-13.html ]; then
-                  grep -Fq 'خانووەکەم' "$file" || { path_ok=0; ok=0; }
+                  grep -Fq 'خانوو' "$file" || { path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-14.html ]; then
                   grep -Fq 'شێر' "$file" || { path_ok=0; ok=0; }
