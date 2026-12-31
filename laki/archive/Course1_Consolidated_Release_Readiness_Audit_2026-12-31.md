@@ -140,3 +140,17 @@ Both Auth signup triggers call a `SECURITY DEFINER` trigger function owned by `p
 This confirms the Test/Production signup bootstrap is not behavior-identical. It may be intentional for a test environment, but the difference must be reflected in the synthetic acceptance criteria: Test signup should verify profile creation and required fields without assuming a production-format student number unless that field is part of the Laki learner flow. If the application requires a student number before enrollment or progress, the Test setup must be reconciled deliberately before release. Do not copy the Production trigger into Test without checking uniqueness, UI expectations, and the intended test-data contract.
 
 No function, trigger, profile row, or Auth user was changed. Both trigger function bodies were inspected read-only; no synthetic signup was executed.
+
+
+### Learner dashboard and signup-path source inspection (read-only, 2026-12-31)
+The current-main `auth.html` and `student-dashboard.html` source were inspected alongside the two live Auth trigger bodies.
+
+- Email signup calls `sb.auth.signUp()` and passes only `full_name` in `options.data`; phone signup calls `sb.auth.signInWithOtp()` with `shouldCreateUser: true` and the same `full_name` metadata. Neither client path supplies a student number.
+- The dashboard reads `profiles.full_name,student_number` and displays the student number as read-only. It does not create a profile or generate the number in the browser.
+- The dashboard's `COURSES` configuration currently contains exactly seven IDs: `orthography-kurdik`, `phonetics-phonology-kurdik`, `kurmanji-course-1`, `kurmanji-course-2`, `kurmanji-dengnasi-27`, `kelhuri-grammar-20`, and `kelhuri-orthography-12`. There are zero Laki references in `student-dashboard.html`; no Laki enrollment card, course count entry, requested-course highlight mapping, or learner progress-card mapping exists.
+- Enrollment UI calls `public.enroll_in_course(p_course_id)` for configured cards and displays `COURSE_NOT_FOUND` if the database has no matching course. Therefore, registering Laki rows/functions alone would still not make the Laki courses appear in the learner dashboard; a separate, coordinated frontend configuration/card update is required, including correct element IDs, 9/40 lesson totals, reader links, lesson-key prefixes, and requested-course routing.
+- The dashboard derives the course count from the configured `COURSES` map; it does not dynamically discover all database courses. This means an unconfigured Laki course remains invisible even if a database row is later added.
+
+The frontend source inspection confirms the earlier Test/Production profile-bootstrap difference is not caused by the signup form: both signup methods send the same `full_name` metadata, while the Auth trigger owns profile creation. The Test trigger currently creates no student number; the Production trigger does. Because the dashboard treats the number as display-only, this does not yet prove that the Laki enrollment path requires a number. Confirm the enrollment and downstream app requirements before deciding whether Test parity needs changing.
+
+No frontend file, dashboard configuration, Auth code, database object, or user data was changed. This is a source audit only. The Laki runtime and learner dashboard remain unactivated.
