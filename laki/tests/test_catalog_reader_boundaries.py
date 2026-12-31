@@ -161,6 +161,32 @@ def check_course1_lesson08_09_printed_image_checks():
     assert lesson9.count("گردەکۆ و کۆکردنەوە: سابیر ژاکاو") == 1
     print("Course 1 lessons 08–09: printed-image evidence notes and explicit audio limits are present.")
 
+
+def check_course1_supplementary_draft_quality():
+    relative_paths = [
+        "laki/learner-drafts/Course1_Intro_Language_Variety_and_Research_Method_Learner_Draft_2026-12-22.md",
+        "laki/learner-drafts/Course1_Writing_Systems_and_Avasin_Project_Orthography_Learner_Draft_2026-12-22.md",
+        "laki/learner-drafts/Course1_Proposed_Topic06_Grapheme_Evidence_and_Inventory_Method_Learner_Draft_2026-12-23.md",
+        "laki/learner-drafts/Course1_Proposed_Topic15_Sound_Writing_Correspondence_Evidence_Learner_Draft_2026-12-23.md",
+        "laki/learner-drafts/Course1_Morphological_Boundaries_Hyphen_Clitic_Equals_Harsini_Learner_Draft_2026-12-22.md",
+        "laki/learner-drafts/Course1_Word_Boundaries_Spacing_and_Half_Space_Avasin_Draft_2026-12-22.md",
+        "laki/learner-drafts/Course1_Punctuation_and_Editorial_Conventions_Avasin_Learner_Draft_2026-12-22.md",
+        "laki/learner-drafts/Course1_Proposed_Topic20_Compounds_and_Nominal_Structure_Evidence_Learner_Draft_2026-12-23.md",
+        "laki/learner-drafts/Course1_Text_Composition_Revision_and_Editorial_Checklist_Avasin_Learner_Draft_2026-12-22.md",
+        "laki/learner-drafts/Course1_Proposed_Topic24_Evidence_Based_Reading_and_Writing_Laki_Examples_Learner_Draft_2026-12-23.md",
+        "laki/learner-drafts/Course1_Proposed_Topic25_Final_Capstone_Evidence_Based_Laki_Writing_Learner_Draft_2026-12-23.md",
+    ]
+    signature = "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+    for relative in relative_paths:
+        path = ROOT / relative
+        assert path.is_file(), f"supplementary draft missing: {relative}"
+        content = path.read_text(encoding="utf-8")
+        assert content.count(signature) == 1, f"{relative}: closing signature must occur exactly once"
+        assert content.rstrip().endswith(signature), f"{relative}: closing signature must be the final line"
+        assert any(line.startswith("#") and "سەرچاوە" in line for line in content.splitlines()), f"{relative}: source section missing"
+        assert "ڕەشنووسی" in content or "مۆدیولی" in content, f"{relative}: learner draft/module status is not explicit"
+    print("Course 1 supplementary pathway: all 11 drafts exist, retain draft/module status, cite a source section, and end with exactly one closing signature.")
+
 def main():
     manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
     reader = (ROOT / "laki/reader.html").read_text(encoding="utf-8")
@@ -175,6 +201,7 @@ def main():
     check_course1_evidence_audit()
     check_course1_lesson04_printed_example()
     check_course1_lesson08_09_printed_image_checks()
+    check_course1_supplementary_draft_quality()
     print("Laki reader/catalog static regression checks passed.")
 
 if __name__ == "__main__":
