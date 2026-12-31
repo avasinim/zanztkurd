@@ -9,7 +9,7 @@
 1. `laki/learner-drafts/Course1_Proposed_Topic20_Compounds_and_Nominal_Structure_Evidence_Learner_Draft_2026-12-23.md`
    - Blob SHA: `e957db9678ed4c3e5bdd5bc49b904f35ca123a2e`
 2. `laki/learner-drafts/Course1_Proposed_Topic24_Evidence_Based_Reading_and_Writing_Laki_Examples_Learner_Draft_2026-12-23.md`
-   - Blob SHA: `f0998a3152632a61d8768829188eb75d385824d4`
+   - Blob SHA: `83dfa5946ddf5b5a85a8a819bd9cc6b4268a03e2`
 
 ## Topic 20 — وشەی لێکدراو و پێکهاتەی ناو
 
@@ -36,6 +36,9 @@
 - دەنگدراوی `[ˈxwaˑʃmaˌjɑːna]` تەنیا realizationی زنجیرەی کلیتیکەکانە؛ `m-āy` لە دەنگدراوی نیشاندراودا نییە.
 - ئەم نموونەیە و نموونەی (21) لە §5.3 بۆ سڕینەوەی /i/ی کورت لە شوێنی بێ‌تیشک هاتوون. ژمارەی لاپەڕە لە فهرستی ناوەڕۆکی کتێب و شوێنی نموونە لە PDFدا پشتڕاست کراوەتەوە: p.68.
 - سەرچاوەی دەنگ و تۆمار: Belelli (2021), *The Laki Variety of Harsin: Corpus and Sound Files*, [1:120]. پشکنینی گوێگرتن لە WAV هێشتا جیاوازە و ئەنجام نەدراوە.
+
+- نموونەی (20)یش لە §2.5.3, p.68 پشتڕاست کرا: “I like them!”, locator `[1:120]`; دەنگدراوی `[ˈxwaˑʃmaˌjɑːna]` تەنیا کلیتیکەکان دەگرێتەوە و `m-āy` ناگرێتەوە.
+- وەرگێڕانی سۆرانیی نموونەی (20) «حەزم لێیانە!» لە دەقی فێرخوازدا پشتڕاست و زیاد کرا.
 
 ## پشتڕاستکردنەوەی وەرگێڕانی نموونەی (21) — 2026-12-30
 
