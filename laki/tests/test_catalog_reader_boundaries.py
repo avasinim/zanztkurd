@@ -78,6 +78,29 @@ def check_runtime_inventory(manifest):
             assert (ROOT / relative).is_file(), f"{key}: supplementary source missing: {relative}"
     print("Laki runtime inventory: 49 numbered sources, proposal-only IDs, all source files present; assessments disabled.")
 
+def check_public_course_disclosures():
+    course1 = (ROOT / "laki-course-1.html").read_text(encoding="utf-8")
+    course2 = (ROOT / "laki-course-2.html").read_text(encoding="utf-8")
+    required_course1 = [
+        "٩ وانەی ژمارەدار",
+        "سیلابسی تەواوی",
+        "هەرسین",
+        "نمرەدان چالاک نییە",
+        "پێشنیار و ڕێنماییی پرۆژەیی",
+    ]
+    for phrase in required_course1:
+        assert phrase in course1, f"course 1 public scope disclosure missing: {phrase}"
+    required_course2 = [
+        "٢٤ بابەتی پێشنیارکراو",
+        "٤٠ ڕەشنووسی ئێستا",
+        "٣٥–٧٧",
+        "ژمارەی فەرمی",
+        "نمرەدان چالاک نییە",
+    ]
+    for phrase in required_course2:
+        assert phrase in course2, f"course 2 public scope disclosure missing: {phrase}"
+    print("Public course pages: syllabus limits, dialect scope, draft/history distinction, and disabled scoring disclosures present.")
+
 def main():
     manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
     reader = (ROOT / "laki/reader.html").read_text(encoding="utf-8")
@@ -88,6 +111,7 @@ def main():
     check_course(1, [9, 11], manifest)
     check_course(2, [40, 5], manifest)
     check_runtime_inventory(manifest)
+    check_public_course_disclosures()
     print("Laki reader/catalog static regression checks passed.")
 
 if __name__ == "__main__":
