@@ -145,6 +145,22 @@ def check_course1_lesson04_printed_example():
     assert "`māl` و `siɫm` پارێزراون" in evidence
     print("Course 1 lesson 04: printed p.63 example qwi.rān.xwan and Table 6 forms are source-checked and guarded.")
 
+
+def check_course1_lesson08_09_printed_image_checks():
+    audit = (ROOT / "laki/archive/Course1_Nine_Lessons_Source_Locator_and_Evidence_Audit_2026-12-31.md").read_text(encoding="utf-8")
+    lesson8 = (ROOT / "laki/learner-drafts/Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md").read_text(encoding="utf-8")
+    lesson9 = (ROOT / "laki/learner-drafts/Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md").read_text(encoding="utf-8")
+    assert "## Lesson 8 printed-page image check" in audit
+    assert "## Lesson 9 printed-page image check" in audit
+    assert "no WAV listening or speaker approval is claimed" in audit
+    assert "پشکنینی وێنەی چاپکراو" in lesson8
+    assert "[5:21]" in lesson8 and "[6:147]" in lesson8
+    assert "پشکنینی وێنەی چاپکراو" in lesson9
+    assert "[2:16]" in lesson9 and "`EU?`" in lesson9
+    assert lesson8.count("گردەکۆ و کۆکردنەوە: سابیر ژاکاو") == 1
+    assert lesson9.count("گردەکۆ و کۆکردنەوە: سابیر ژاکاو") == 1
+    print("Course 1 lessons 08–09: printed-image evidence notes and explicit audio limits are present.")
+
 def main():
     manifest = json.loads((ROOT / "laki/course-content-manifest.json").read_text(encoding="utf-8"))
     reader = (ROOT / "laki/reader.html").read_text(encoding="utf-8")
@@ -158,6 +174,7 @@ def main():
     check_public_course_disclosures()
     check_course1_evidence_audit()
     check_course1_lesson04_printed_example()
+    check_course1_lesson08_09_printed_image_checks()
     print("Laki reader/catalog static regression checks passed.")
 
 if __name__ == "__main__":
