@@ -145,7 +145,7 @@ D) هەمان کۆتایی کەسییە.
 ٤. بۆچی `-ā-` لە نموونەی (346) نابێت وەک ناوگری Imperfectی دڵنیا فێر بکرێت؟ ئەو شیکردنەوانە بنووسە کە سەرچاوە هێشتا کراوەیان هێشتووەتەوە.
 
 ### سەرچاوەکان
-- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §§3.13.7.1–3.13.7.2، لاپەڕەکانی 169–172؛ خشتەی 14؛ نموونەکانی (342)–(347). DOI: 10.20378/irb-51703.
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. Bamberg: University of Bamberg Press. §3.13.4، لاپەڕەی 159، نموونەکانی (317)–(318) بۆ نەفیی Present Indicative و Imperfect؛ §§3.13.7.1–3.13.7.2، لاپەڕەکانی 169–172؛ خشتەی 14؛ نموونەکانی (342)–(347). DOI: 10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە؛ لاپەڕەکانی 376 و 378، وەک لەلایەن Belelli ـەوە ئاماژەیان پێدراوە.
 
 **دۆخی بەڵگە:** دەقی فێرخواز بە سۆرانی ئامادەیە. شوێنی `=a` و جیاوازیی `IND` و `DEM` بەراورد کران؛ شیکردنەوەی نادڵنیای `-ā-` لە نموونەی (346) هەر بە نیشانەی `IMPF?` پارێزراوە. پەسەندی قسەکەر یان WAV مەرجی گشتیی تەواوکردنی دەقی سۆرانی نین.
