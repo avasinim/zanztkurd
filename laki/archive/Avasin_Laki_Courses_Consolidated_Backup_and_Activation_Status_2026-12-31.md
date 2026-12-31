@@ -95,3 +95,20 @@ The user has asked to activate the courses. However, applying a migration while 
 - [Test acceptance matrix](Laki_Test_Runtime_Acceptance_Matrix_2026-12-31.md)
 
 **Final note:** This is a committed repository checkpoint and audit trail. It is not evidence that the runtime has been activated or that a full database backup was exported.
+
+
+## CI verification addendum — 2026-12-31
+
+The latest PR head `defc5b292544fac78fa6727d6b4465cc1578e3fd` completed four GitHub Actions runs successfully:
+
+| Check | Run | Result |
+|---|---:|---|
+| Validate Avasin Laki pathway integration | [52980100044](https://github.com/avasinim/zanztkurd/actions/runs/52980100044) | Passed |
+| Validate Laki test-only runtime preview | [52980099819](https://github.com/avasinim/zanztkurd/actions/runs/52980099819) | Passed |
+| Stage curated GitHub Pages without Laki assessment keys | [52980099812](https://github.com/avasinim/zanztkurd/actions/runs/52980099812) | Passed |
+| Validate lesson navigation | [52980099897](https://github.com/avasinim/zanztkurd/actions/runs/52980099897) | Passed |
+
+The pathway validator checks the two course inventories (9 + 40 numbered drafts), the 20 + 45 reader resources, same-origin reader links, the non-activation manifest status, unset runtime IDs, absence of public assessment-key links, and public route/sitemap consistency. The runtime-preview workflow unit-tests the source-only contract and builds 49 protected HTML shells and a 49-lesson preview outside the repository; its own assertions explicitly require no runtime registration and no database writes.
+
+These are source-level, preview, staging, and navigation checks. They do **not** prove a live Supabase migration, real learner enrollment/progress, scoring, speaker/audio approval, or public activation. The migration-history and environment-specific function blockers above remain unchanged. The successful staging workflow is not treated as a live Pages deployment.
+
