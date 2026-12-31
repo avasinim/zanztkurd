@@ -40,7 +40,7 @@
   const bar=panel.querySelector(".kelhuri-progress-track");
   const fill=bar.querySelector("span");
   const actions=panel.querySelector(".kelhuri-progress-actions");
-  const dashboard="../../dashboard.html?course="+encodeURIComponent(COURSE_ID);
+  const dashboard="../../student-dashboard.html?course="+encodeURIComponent(COURSE_ID);
   const auth="../../auth.html?next="+encodeURIComponent(location.pathname+location.search);
 
   function actionLink(href,label,primary){
