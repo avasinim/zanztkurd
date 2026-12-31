@@ -112,3 +112,12 @@ The pathway validator checks the two course inventories (9 + 40 numbered drafts)
 
 These are source-level, preview, staging, and navigation checks. They do **not** prove a live Supabase migration, real learner enrollment/progress, scoring, speaker/audio approval, or public activation. The migration-history and environment-specific function blockers above remain unchanged. The successful staging workflow is not treated as a live Pages deployment.
 
+
+
+## Appendix — complete migration name map (2026-12-31)
+
+A full read-only mapping of all 37 local migration filenames against the current Test (39 rows) and Production (66 rows) histories has been added:
+
+- [Complete local migration-to-history name reconciliation](../proposals/test-only/Complete_Local_Migration_History_Name_Map_2026-12-31.md)
+
+This is a version/name mapping only; it does not establish remote SQL-body checksum equivalence. The duplicate local timestamp and environment-specific history differences remain unresolved. No database writes, history repairs, merge, or deployment were performed.
