@@ -39,7 +39,7 @@ jobs:
           sleep 90
           base="https://avasinim.github.io/zanztkurd"
           orthography=(kelhuri-orthography.html)
-          sorani=()
+          sorani=("courses/kurdish-orthography/appendix.html")
           for n in $(seq -w 1 17); do sorani+=("courses/kurdish-orthography/lesson-${n}.html"); done
           for n in $(seq -w 1 12); do orthography+=("kelhuri-orthography-lesson-${n}.html"); done
           grammar=()
@@ -232,11 +232,20 @@ jobs:
               elif [ "$path" = courses/kurdish-orthography/index.html ]; then
                 grep -Fq "رسم‌الخط سورانی" "$file" || { echo "Missing Persian Sorani orthography course title"; path_ok=0; ok=0; }
                 grep -Fq '<span>۱۷ درس</span>' "$file" || { echo "Persian orthography hero must declare twelve lessons"; path_ok=0; ok=0; }
+                grep -Fq 'appendix.html' "$file" || { echo "Course overview must link its appendix"; path_ok=0; ok=0; }
                 lesson_link_count=$(grep -Eo 'href="lesson-[0-9]{2}\.html"' "$file" | wc -l || true)
                 [ "$lesson_link_count" -eq 17 ] || { echo "Expected seventeen standalone Persian lesson links, got $lesson_link_count"; path_ok=0; ok=0; }
                 if grep -Fq 'id="lesson1"' "$file"; then echo "Course overview must link to standalone lesson pages, not embed lessons"; path_ok=0; ok=0; fi
                 for n in $(seq -w 1 17); do
                   grep -Fq "href=\"lesson-$n.html\"" "$file" || { echo "Missing Persian lesson $n link"; path_ok=0; ok=0; }
+                done
+              elif [ "$path" = lessons/catalog.html ]; then
+                grep -Fq 'COURSE 03 · ACTIVE' "$file" || { echo "Sorani orthography course is missing from the student catalog"; path_ok=0; ok=0; }
+                grep -Fq '../courses/kurdish-orthography/index.html' "$file" || { echo "Missing student-facing Sorani course link"; path_ok=0; ok=0; }
+                grep -Fq '٨ کۆرس · ١٧٢ وانە' "$file" || { echo "Catalog totals do not include the activated Sorani course"; path_ok=0; ok=0; }
+              elif [ "$path" = courses/kurdish-orthography/appendix.html ]; then
+                for term in 'پاشکۆی دورهٔ رسم‌الخط سورانی' 'ساختار نهایی دوره' 'ثبت کارهای انجام‌شده' 'منابع پایه'; do
+                  grep -Fq "$term" "$file" || { echo "Appendix missing archive section: $term"; path_ok=0; ok=0; }
                 done
               elif [[ "$path" == courses/kurdish-orthography/lesson-*.html ]]; then
                 grep -Fq 'تألیف و نوشتن: سابیر ژاکاو' "$file" || { echo "Missing Persian orthography author credit: $path"; path_ok=0; ok=0; }
