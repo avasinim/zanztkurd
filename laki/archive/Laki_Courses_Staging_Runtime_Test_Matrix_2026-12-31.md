@@ -98,3 +98,12 @@ Both projects' queried public functions had authenticated EXECUTE and no anon EX
 **Interpretation:** Test currently grants the authenticated role schema usage and execute privilege on a SECURITY DEFINER implementation in private. This is a concrete privilege-surface finding and must be resolved or explicitly justified before Laki staging. It does **not** establish that the function is reachable through PostgREST: the configured Data API exposed-schema list was not available from the database query, and must be checked in the Supabase Dashboard/API settings. Do not claim exploitability or safety based on schema naming alone.
 
 **No changes made:** this was read-only SQL catalog inspection only. No grants, function definitions, project settings, data, migrations, or deployments were changed. The Test/Production security-mode difference remains a release blocker; do not copy either mode without reviewing the function body, caller privileges, schema exposure, and RLS behavior together.
+
+## Lesson 32 content spot-check — examples (238) and (307)
+
+Direct readback of `laki/learner-drafts/Course2_Lesson32_Harsini_Adpositional_Clitics_and_Verbal_Particles_Learner_Draft_2026-12-22.md` confirms that example (238) is **not missing morphological segmentation**. Lines 33–43 include the source form, six segmented units (`kīš=a`, `m-ār-ī`, `b-e=ar`, `āyl`, `m-et=e=r`, `küza`), word-by-word gloss, idiomatic translation, and a linguistic explanation distinguishing `=ar` and `=r` as `PART` from directional `=ar` (`DRCT`).
+
+Example (307) is explicitly labelled as a secondary Fattah (2000:448) citation, not direct Harsin corpus evidence. The lesson warns against treating `=(i)rā/=(a)rā` as a verified productive Harsin particle. Its analytical question at line 138 reinforces that evidence limitation.
+
+**QA correction:** a prior handoff described example (238) as having a blank segmentation field. The current branch file does not support that description; the field is populated. No lesson edit was needed for either example. Cross-reference labels to lessons 3, 5, 33, and 34 are present in the lesson, but their target filenames were not independently verified in this spot-check.
+
