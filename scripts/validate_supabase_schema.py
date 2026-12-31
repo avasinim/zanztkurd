@@ -5,7 +5,25 @@ import re
 import sys
 
 SCHEMA = Path("supabase/schema.sql").read_text(encoding="utf-8")
+MIGRATIONS_DIR = Path("supabase/migrations")
 errors = []
+
+# Migration versions are primary keys in Supabase history; duplicate timestamps
+# make the repository migration sequence ambiguous even when filenames differ.
+migration_versions = {}
+for migration_path in sorted(MIGRATIONS_DIR.glob("*.sql")):
+    match = re.fullmatch(r"(\d{14})_(.+)\.sql", migration_path.name)
+    if not match:
+        errors.append(f"Migration filename does not use YYYYMMDDHHMMSS_name.sql: {migration_path.name}")
+        continue
+    version = match.group(1)
+    if version in migration_versions:
+        errors.append(
+            f"Duplicate Supabase migration version {version}: "
+            f"{migration_versions[version]} and {migration_path.name}"
+        )
+    else:
+        migration_versions[version] = migration_path.name
 
 functions = list(re.finditer(
     r"create\s+or\s+replace\s+function\b([\s\S]*?)\bas\s+(\$\$|\$[A-Za-z_][A-Za-z0-9_]*\$)",
@@ -144,3 +162,4 @@ print(f"- {len(functions)} function definitions use valid dollar-quote delimiter
 print(f"- {len(definers)} SECURITY DEFINER functions pin an empty search_path.")
 print("- student_has_enrollment uses valid $$ ... $$; quoting.")
 print("- phonetics-phonology-kurdik seed and completion sequence both contain 32 lessons.")
+print(f"- {len(migration_versions)} SQL migration files use unique 14-digit versions.")
