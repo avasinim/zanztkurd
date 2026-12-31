@@ -77,3 +77,24 @@ All tests below must run in an isolated Test/staging project with dedicated test
 `SPECIFIED_NOT_EXECUTED`. This matrix is a plan, not a test report. No RPCs were invoked, no synthetic enrollment/progress fixtures were created, no schema or ACL changes were made, and no migrations or deployments occurred during preparation of this document.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Read-only privilege recheck — 2026-12-31
+
+A subsequent catalog/ACL query against the connected Test and Production projects returned:
+
+| Check | Test | Production |
+|---|---|---|
+| private schema exists | Yes | Not present in queried schemas |
+| authenticated has USAGE on private | Yes | N/A |
+| anon has USAGE on private | No | N/A |
+| private.complete_lesson_impl(text,text) is SECURITY DEFINER | Yes | N/A |
+| authenticated has EXECUTE on that function | Yes | N/A |
+| anon has EXECUTE on that function | No | N/A |
+| public.can_read_lesson_content(text,text) | SECURITY INVOKER | SECURITY DEFINER |
+| public.complete_lesson(text,text) | SECURITY INVOKER | SECURITY DEFINER |
+
+Both projects' queried public functions had authenticated EXECUTE and no anon EXECUTE. The inspected functions have an empty configured search_path.
+
+**Interpretation:** Test currently grants the authenticated role schema usage and execute privilege on a SECURITY DEFINER implementation in private. This is a concrete privilege-surface finding and must be resolved or explicitly justified before Laki staging. It does **not** establish that the function is reachable through PostgREST: the configured Data API exposed-schema list was not available from the database query, and must be checked in the Supabase Dashboard/API settings. Do not claim exploitability or safety based on schema naming alone.
+
+**No changes made:** this was read-only SQL catalog inspection only. No grants, function definitions, project settings, data, migrations, or deployments were changed. The Test/Production security-mode difference remains a release blocker; do not copy either mode without reviewing the function body, caller privileges, schema exposure, and RLS behavior together.
