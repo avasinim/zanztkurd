@@ -57,7 +57,7 @@ td.latin,.latin{direction:ltr!important;text-align:left!important;unicode-bidi:i
 @media(max-width:700px){.course-shell{padding:25px 13px 60px}.hero{padding:26px 21px}.lesson-body{padding:19px}.lesson-head{padding:19px}.objectives,.toc-grid{grid-template-columns:1fr}.lesson-footer{align-items:flex-start;flex-direction:column}}
 @media print{body{background:#fff}.v2-header,.toc,.back{display:none!important}.course-shell{max-width:none;padding:0}.hero,.lesson{box-shadow:none;break-inside:avoid}.lesson{break-before:page}.lesson-body{padding:15px}.lesson-footer{margin-top:12px}}
 
-/* Sorani course: shared Avasin academic layout + requested left alignment */
+/* Persian-language Sorani orthography course: shared Avasin academic layout */
 .course-shell{max-width:1220px;padding-top:34px}
 .v2-header.site-unified-header{position:sticky;top:0;z-index:50;background:rgba(32,40,36,.97);backdrop-filter:blur(16px)}
 .hero{border-radius:24px;background:radial-gradient(circle at 8% 12%,rgba(211,171,117,.17),transparent 30%),linear-gradient(125deg,#202824 0%,#29473d 72%,#20372f 100%);border-color:rgba(211,171,117,.3)}
@@ -78,6 +78,10 @@ html[dir="rtl"],body{direction:rtl;text-align:right}
 .lesson-head,.lesson-head small,.lesson-head h2,.lesson-body,.lesson-page .lesson-nav,.lesson-page .lesson-nav a{direction:rtl;text-align:right}
 .lesson-page .lesson-nav a:last-child,.lesson-page .lesson-nav a:nth-child(2){text-align:right}
 
+
+/* Direction follows script: Arabic/Persian/Sorani/Aramaic RTL; Latin LTR */
+[dir="rtl"]{direction:rtl!important;text-align:right!important;unicode-bidi:plaintext}
+[dir="ltr"],.latin{direction:ltr!important;text-align:left!important;unicode-bidi:isolate}
 </style>
 </head>
 <body>
@@ -85,7 +89,7 @@ html[dir="rtl"],body{direction:rtl;text-align:right}
 <a class="v2-brand" href="../../index.html" aria-label="آکادمی ئاڤاشین"><span class="v2-brand-mark"></span><span>آکادمی ئاڤاشین</span></a>
 <nav class="v2-nav-links" aria-label="بخش‌های آکادمی"><a href="../../learning.html">مسیرهای آموزشی</a><a href="../../lessons/catalog.html">درس‌ها</a><a href="../../library.html">کتابخانه</a></nav>
 <button class="v2-menu" id="menuBtn" aria-label="منو">☰</button></div>
-<div class="v2-mobile-menu" id="mobileMenu"><a href="../../learning.html">فێربون</a><a href="../../lessons/catalog.html">وانەکان</a><a href="../../library.html">کتێب‌خانە</a></div></header>
+<div class="v2-mobile-menu" id="mobileMenu"><a href="../../learning.html">مسیرهای آموزشی</a><a href="../../lessons/catalog.html">درس‌ها</a><a href="../../library.html">کتابخانه</a></div></header>
 <main class="course-shell">
 <section class="hero">
 <span class="kicker">زبان کردی · دوره تخصصی نوشتار</span>
