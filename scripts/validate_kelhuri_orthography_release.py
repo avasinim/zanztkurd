@@ -22,6 +22,7 @@ class Page(HTMLParser):
         self.main_count = 0
         self.depth = 0
         self.main_text = False
+        self.main_content = []
         self.noindex = False
         self.links = set()
 
@@ -56,6 +57,7 @@ class Page(HTMLParser):
             self.title = True
         if self.depth and data.strip():
             self.main_text = True
+            self.main_content.append(data)
 
 def parse(path, errors):
     if not path.is_file():
@@ -84,9 +86,10 @@ def main():
             errors.append(f"Missing previous lesson link: lesson {n}")
         if n < 12 and f"kelhuri-orthography-lesson-{n+1:02d}.html" not in page.links:
             errors.append(f"Missing next lesson link: lesson {n}")
-        if n < 12 and re.search(r"سەرچاوە|کتێب|لاپەڕە", content):
+        learner_text = "".join(page.main_content)
+        if n < 12 and re.search(r"سەرچاوە|کتێب|لاپەڕە", learner_text):
             errors.append(f"Source references must remain in final lesson only: lesson {n}")
-        if n == 12 and "سەرچاوەکان" not in content:
+        if n == 12 and "سەرچاوەکان" not in learner_text:
             errors.append("Final lesson must retain the course source register")
 
     index_content, index_page = parse(INDEX, errors)
