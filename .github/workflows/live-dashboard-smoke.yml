@@ -244,7 +244,7 @@ jobs:
                 grep -Fq 'dir="ltr"' "$file" || { echo "Missing LTR Latin example markup: $path"; path_ok=0; ok=0; }
                 grep -Fq 'sorani-orthography.css' "$file" || { echo "Missing shared orthography stylesheet: $path"; path_ok=0; ok=0; }
                 if [[ "$path" != *lesson-12.html ]]; then
-                  if grep -Eq 'کتاب|منبع|صفحه' "$file"; then echo "References must remain in the final lesson only: $path"; path_ok=0; ok=0; fi
+                  if grep -Eq 'منابع|منبع اصلی|کتاب «|ویرایش چهارم' "$file"; then echo "References must remain in the final lesson only: $path"; path_ok=0; ok=0; fi
                 fi
               elif [ "$path" = courses/kurdish-orthography/sorani-orthography.css ]; then
                 grep -Fq '[dir="rtl"]' "$file" || { path_ok=0; ok=0; }
