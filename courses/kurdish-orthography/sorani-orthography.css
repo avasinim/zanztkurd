@@ -78,3 +78,7 @@ th,td,th[dir="rtl"],td[dir="rtl"]{direction:rtl!important;text-align:right!impor
 .lesson-page .lesson-nav a{direction:rtl}
 .lesson-page .lesson-nav a[aria-disabled="true"]{text-align:right}
 @media(max-width:700px){.lesson-page .lesson-nav a{text-align:right!important}}
+
+/* Script-aware text direction: Arabic, Persian, Sorani and Aramaic RTL; Latin LTR */
+[dir="rtl"]{direction:rtl!important;text-align:right!important;unicode-bidi:plaintext}
+[dir="ltr"],.latin{direction:ltr!important;text-align:left!important;unicode-bidi:isolate}
