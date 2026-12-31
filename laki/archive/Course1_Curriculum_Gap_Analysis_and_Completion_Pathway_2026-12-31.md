@@ -78,6 +78,15 @@ This is a proposed instructional ordering of existing files, not approval of the
 - Sorani learner text is acceptable when Laki audio or speaker review is unavailable.
 - End each learner lesson with exactly one: “گردەکۆ و کۆکردنەوە: سابیر ژاکاو”.
 
+
+## H. Supplementary draft editorial inventory check (2026-12-31)
+
+A read-only inventory pass fetched all eleven supplementary learner drafts listed in section B. Each file was present; each had a source/references heading; each ended with exactly one required closing signature; and each identified itself as a draft or module rather than an approved numbered course lesson. This is a structural inventory check only: it does not certify the accuracy of every paragraph, citation, exercise answer, or learner-facing cross-reference.
+
+A regression guard was added to `laki/tests/test_catalog_reader_boundaries.py` in commit `398c76c5158862596509918f90d3ea423e0ed142`. It checks existence, source heading, explicit draft/module status, and exactly one final closing signature for all eleven files. CI run status for this commit was not returned at the time of this archive update, so automated workflow success is not claimed.
+
+**Remaining implementation:** detailed editorial/source review of each supplementary draft; learner roadmap integration into the Course 1 page; review/approval of project orthography decisions; and only then runtime planning. The eleven drafts remain proposal resources, not published approved lessons.
+
 ## Final status
 
 The material inventory is substantially richer than the nine numbered lessons alone, but Course 1 is not yet a coherent approved course pathway. The next implementation step is the eleven-draft editorial pass and then the public learner roadmap, followed by a controlled runtime plan. This document itself does not activate or publish the course.
