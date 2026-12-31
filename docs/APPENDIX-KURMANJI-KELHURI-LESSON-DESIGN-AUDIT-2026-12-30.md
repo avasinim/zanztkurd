@@ -111,3 +111,14 @@
 - لە کاتی زیادکردنی ئەم پاشکۆیەدا ئەم run ـە هێشتا `in_progress` بوو؛ بۆیە هیچ بانگەشەیەک لەسەر `All live probes passed` یان تەواوبوونی پشکنینی live ناکرێت. ئەنجامی کۆتایی دەبێت لە تۆمارەکانی Actions بپشکنرێت و ئەگەر سەرکەوتوو بوو، لە پاشکۆیەکی دواتردا زیاد بکرێت.
 - پشکنینی screenshot/visual regression لە مۆبایل و دێسکتۆپ هێشتا ئەنجام نەدراوە؛ هەروەها session ـی ڕاستەقینەی خوێندکار بۆ تۆماربوون و پێشکەوتنی وانەکان تاقی نەکراوەتەوە.
 - هیچ داتای خوێندکار، enrollment، progress یان production database لەم قۆناغەدا نەگۆڕدرا.
+
+
+---
+
+## ئەنجامی کۆتایی پشکنینی live
+
+- [Live smoke run 52768718058](https://github.com/avasinim/zanztkurd/actions/runs/52768718058): `completed / success`، کاتی نوێکردنەوە `2026-12-30T14:22:36Z`.
+- Job `probe` (163327673635): success؛ کۆتایی log: `All live probes passed` لە `2026-12-30T14:22:33Z`.
+- `style.css?v=20261230-compiler-credit` و `courses/kelhuri-grammar/kelhuri-lesson.css?v=20261230-academic-tables` هەردووکیان HTTP 200 بوون.
+- Deployی پێشووتر [52768715235](https://github.com/avasinim/zanztkurd/actions/runs/52768715235) success بوو.
+- ئەم بەڵگەیە پشکنینی HTTP و assertion ـەکانی workflow پشتڕاست دەکاتەوە؛ نەک visual regression یان sessionی تۆماربوونی خوێندکار. ئەو دوو پشکنینە هێشتا ماون.
