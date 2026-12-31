@@ -152,7 +152,7 @@ def check_course1_lesson08_09_printed_image_checks():
     lesson9 = (ROOT / "laki/learner-drafts/Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md").read_text(encoding="utf-8")
     assert "## Lesson 8 printed-page image check" in audit
     assert "## Lesson 9 printed-page image check" in audit
-    assert "no WAV listening or speaker approval is claimed" in audit
+    assert "No WAV listening or speaker approval is claimed." in audit
     assert "پشکنینی وێنەی چاپکراو" in lesson8
     assert "[5:21]" in lesson8 and "[6:147]" in lesson8
     assert "پشکنینی وێنەی چاپکراو" in lesson9
