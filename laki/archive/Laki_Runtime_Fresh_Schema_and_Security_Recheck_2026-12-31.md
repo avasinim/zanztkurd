@@ -37,3 +37,11 @@ A safe runtime migration is not ready to apply until authoritative schema-only s
 
 ## Explicit non-actions
 No DDL, DML, grants/revokes, RLS changes, Auth setting changes, learner records, course registrations, or content imports. No migration was applied. No Production activation, merge to main, or Pages deployment occurred.
+
+
+## RLS and Auth-trigger cross-check
+- The four course-runtime tables retain the same learner/owner read and owner-write policy structure in both environments; lesson-content reads require an authenticated active/completed enrollment and `can_read_lesson_content(course_id, lesson_key)`.
+- Test `profiles` has self-SELECT and self-UPDATE policies, but no profile INSERT policy. Production has self/owner SELECT, INSERT, UPDATE and owner DELETE policies.
+- Test's `auth.users` AFTER INSERT trigger calls `public.create_profile_for_new_user()`; Production's calls `public.handle_new_user()`. These are different bootstrap functions and must not be normalized as part of Laki course activation.
+- Production has additional public-facing policy sets for feedback, reactions, library, and quiz results that are not present in Test's policy inventory. This is further evidence that full-schema parity must not be assumed.
+- These observations are read-only. No policies, triggers, or profile records were changed.
