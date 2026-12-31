@@ -33,13 +33,14 @@ def main() -> int:
     learning_path = ROOT / "learning.html"
     catalog_path = ROOT / "lessons" / "catalog.html"
     landing_path = ROOT / "laki.html"
+    dashboard_path = ROOT / "student-dashboard.html"
     course1_path = ROOT / "laki-course-1.html"
     course2_path = ROOT / "laki-course-2.html"
     reader_path = ROOT / "laki" / "reader.html"
     index_path = ROOT / "lessons" / "index.json"
     sitemap_path = ROOT / "sitemap.xml"
 
-    required = [learning_path, catalog_path, landing_path, course1_path, course2_path, reader_path, index_path, sitemap_path]
+    required = [learning_path, catalog_path, landing_path, dashboard_path, course1_path, course2_path, reader_path, index_path, sitemap_path]
     for path in required:
         if not path.is_file():
             fail(errors, f"Required integration file is missing: {path.relative_to(ROOT)}")
@@ -50,6 +51,7 @@ def main() -> int:
     learning = learning_path.read_text(encoding="utf-8")
     catalog = catalog_path.read_text(encoding="utf-8")
     landing = landing_path.read_text(encoding="utf-8")
+    dashboard = dashboard_path.read_text(encoding="utf-8")
     course1 = course1_path.read_text(encoding="utf-8")
     course2 = course2_path.read_text(encoding="utf-8")
     reader = reader_path.read_text(encoding="utf-8")
@@ -84,6 +86,30 @@ def main() -> int:
     )
     if any(fragment not in course1 for fragment in course1_scope_notice):
         fail(errors, "Course 1 must disclose that its nine numbered phonology drafts do not constitute a complete basic-orthography syllabus")
+    # The student dashboard may expose public Sorani previews before runtime activation,
+    # but must not imply enrollment/progress support or register Laki in COURSES yet.
+    dashboard_cards = (
+        ("lakiCourse1PreviewCard", "laki-course-1.html", "٩ وانەی سەرەکی + ١١ پاشکۆ"),
+        ("lakiCourse2PreviewCard", "laki-course-2.html", "٤٠ وانەی سەرەکی + ٥ پاشکۆ"),
+    )
+    for card_id, href, inventory_label in dashboard_cards:
+        match = re.search(rf'<article\\b[^>]*\\bid=["\\']{re.escape(card_id)}["\\'][^>]*>(.*?)</article>', dashboard, re.S)
+        if not match:
+            fail(errors, f"Student dashboard is missing the Laki preview card: {card_id}")
+            continue
+        card = match.group(1)
+        if f'href="{href}"' not in card or inventory_label not in card:
+            fail(errors, f"{card_id} must link to its public course page and show the correct learner-resource inventory")
+        if "runtime چالاک نەکراوە" not in card:
+            fail(errors, f"{card_id} must clearly disclose that enrollment/progress runtime is not active")
+        if re.search(r'<button\\b|Enroll|خۆتۆمارکردن', card, re.I):
+            fail(errors, f"{card_id} must not offer enrollment before the protected Laki runtime is active")
+    courses_match = re.search(r'const\\s+COURSES\\s*=\\s*\\{(.*?)\\n\\s*\\};', dashboard, re.S)
+    if not courses_match:
+        fail(errors, "Student dashboard course registry could not be inspected")
+    elif re.search(r"laki-course-[12]", courses_match.group(1)):
+        fail(errors, "Laki preview cards must not be registered as active runtime courses before backend integration")
+
     for title in ("ڕێنووسی سەرەتایی لەکی", "ڕێزمان و مۆرفۆلۆجی لەکی"):
         if title not in landing:
             fail(errors, f"Canonical Laki course title is missing: {title}")
