@@ -82,3 +82,8 @@ th,td,th[dir="rtl"],td[dir="rtl"]{direction:rtl!important;text-align:right!impor
 /* Script-aware text direction: Arabic, Persian, Sorani and Aramaic RTL; Latin LTR */
 [dir="rtl"]{direction:rtl!important;text-align:right!important;unicode-bidi:plaintext}
 [dir="ltr"],.latin{direction:ltr!important;text-align:left!important;unicode-bidi:isolate}
+
+
+/* Visible keyboard focus for lesson navigation and course links */
+a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 2px #fffefa}
+.lesson-page .lesson-nav a:focus-visible,.toc a:focus-visible,.back:focus-visible{outline:3px solid #b38a58;outline-offset:4px}
