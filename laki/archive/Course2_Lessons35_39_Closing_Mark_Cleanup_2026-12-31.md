@@ -29,3 +29,7 @@ The existing pathway regression test checks all 40 numbered Course 2 draft files
 This was a formatting-only cleanup. No lesson examples, source forms, glosses, citations, dialect claims, or lesson numbering were changed. No WAV audio was listened to and no speaker approval is claimed.
 
 No Supabase SQL, migrations, grants/revokes, course rows, content imports, learner records, merges to `main`, or Pages deployments were performed.
+
+
+## PR synchronization snapshot after cleanup
+PR #847 remains open and Draft. Its current head is `e75440e339101517bc4c31d36acf4bf0bc6180b2`. GitHub reports `mergeable: false` at the latest metadata read. A fresh compare against `main` reports the branch as diverged, 54 commits ahead and 3 behind, with merge base `27f071d78b46995be3b3e62b07599a611e5ce5d2`. The latest `main` comparison must be reconciled before merge; no merge, rebase, or deployment was performed.
