@@ -1,11 +1,12 @@
-name: Laki Course 1 pathway regression
+name: Laki Course 1 and 2 pathway regression
 
 on:
   push:
     branches:
-      - "docs/laki-course1-pathway-*"
+      - "docs/laki-course1-2-pathways-*"
     paths:
       - "laki-course-1.html"
+      - "laki-course-2.html"
       - "laki/learner-drafts/**"
       - "laki/tests/test_course1_pathway.py"
       - ".github/workflows/laki-course1-pathway-check.yml"
