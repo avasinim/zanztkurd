@@ -26,6 +26,12 @@ The printed images of pp.69–70 were inspected directly. Page 69 visibly suppor
 
 **Audio limit:** [5:21] and [6:147] are printed corpus locators, not evidence that the corresponding WAV clips have been retrieved, listened to, or aligned. No WAV listening or speaker approval is claimed.
 
+## Lesson 9 printed-page image check (2026-12-31)
+
+The printed images of p.67 and pp.168–169 were inspected directly. Page 67 confirms §2.5.2 example (14) `bi-ka-t=ā!`, its `EU?=PART` gloss, and attribution to Fattah (2000:460), along with the author's discussion of the ordinary `-ø` 2SG imperative ending and possible analogy. Page 168 confirms the imperative/clitic description and example (340) `bi-ka-t=e!`. Page 169 confirms example (341) `na-kwiš-a=m!`, corpus locator `[2:16]`, and the author's explicit statement that the status of these elements is unclear. The lesson draft's uncertainty and distinction between Fattah-derived and corpus-located evidence are retained.
+
+Page 68 begins §2.5.3 Deletion and is not the relevant source page for this lesson's imperative analysis. **Audio limit:** no WAV clip was retrieved/listened to/aligned, and no speaker approval is claimed.
+
 ## Cross-lesson consistency
 - Lesson 1 distinguishes transcription/phoneme evidence from an Avasin spelling decision.
 - Lesson 2's nine-core-vowel inventory is explicitly Harsin-specific and does not become a Laki-wide alphabet.
@@ -50,4 +56,4 @@ These nine drafts are present and contain source references and explicit evidenc
 - `Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md` — `1e708a9d97082565965aa388b0653c81add49d2b`
 - `Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md` — `1e9a2336ce719c6c324e65ddb6798abd49ea0532`
 - `Course1_Lesson08_Harsin_Stress_Learner_Draft_2026-12-21.md` — `06ecf17856a427564fcebf6c52ad5997d1039847`
-- `Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md` — `53dd23b21472439409de7bb42c7ae921f2a2109f`
+- `Course1_Lesson09_Harsin_T_in_Imperative_Learner_Draft_2026-12-21.md` — `e5c4cf111308689da404fa39ae07eecf76f17979`
