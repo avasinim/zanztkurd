@@ -126,12 +126,12 @@
 - ب) دۆخی ناڕوون تۆمار دەکەین و بڕیار دوا دەخەین.
 - ج) فۆرمی سەرچاوە دەگۆڕین.
 
-## ١٢. سەرچاوەکان و سنووری بەڵگە
+## ١١. سەرچاوەکان و سنووری بەڵگە
 - Ahmadi, Sina; Azin, Zahra; Belelli, Sara; Anastasopoulos, Antonios. 2023. “Approaches to Corpus Creation for Low-Resource Language Technology: the Case of Southern Kurdish and Laki.” *Proceedings of the Second Workshop on NLP Applications to Field Linguistics*, pp. 52–63. https://aclanthology.org/2023.fieldmatters-1.7/.
 - Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. University of Bamberg Press. DOI: 10.20378/irb-51703. بەڵگەی شێوەزاری هەرسین؛ نەک ستانداردی هەموو لەکی.
 
 
-## ١٣. ڕاهێنانی شیکاری و بەکارهێستنی بەڵگە
+## ١٢. ڕاهێنانی شیکاری و بەکارهێستنی بەڵگە
 
 **ڕاهێنانی ١ — جیاکردنەوەی ئاستەکان**
 
@@ -149,7 +149,7 @@
 
 کەسێک پێشنیار دەکات دوو شێوەی نووسراو بە یەک شێوە بگۆڕدرێن، چونکە لە OCRدا زۆر جار تێکەڵ بوون. سێ هۆکار بنووسە کە بۆچی ئەم پێشنیارە بە تەنیا بە OCR پشتڕاست ناکرێتەوە، و چ بەڵگەیەکی تر پێویستە.
 
-## ١٥. پێوەری هەڵسەنگاندنی ڕاهێنانەکان — ١٠ خاڵ
+## ١٣. پێوەری هەڵسەنگاندنی ڕاهێنانەکان — ١٠ خاڵ
 
 | پێوەر | خاڵ |
 |---|---:|
