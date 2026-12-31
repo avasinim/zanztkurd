@@ -12,7 +12,7 @@ section = page[start:end]
 for phase in ("قۆناغی ١", "قۆناغی ٢", "قۆناغی ٣", "قۆناغی ٤", "قۆناغی ٥"):
     assert phase in section, f"Missing learner pathway phase: {phase}"
 
-files = re.findall(r'laki/reader\\.html\\?course=1&file=([^"&]+)', section)
+files = re.findall(r'laki/reader\.html\?course=1&file=([^"&]+)', section)
 assert len(files) == 20, f"Expected 20 reader links, got {len(files)}"
 assert len(set(files)) == 20, "Reader links must be unique"
 
