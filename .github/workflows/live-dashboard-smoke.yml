@@ -239,6 +239,10 @@ jobs:
                 for n in $(seq -w 1 17); do
                   grep -Fq "href=\"lesson-$n.html\"" "$file" || { echo "Missing Persian lesson $n link"; path_ok=0; ok=0; }
                 done
+              elif [ "$path" = lessons/catalog.html ]; then
+                grep -Fq 'COURSE 03 · ACTIVE' "$file" || { echo "Sorani orthography course is missing from the student catalog"; path_ok=0; ok=0; }
+                grep -Fq '../courses/kurdish-orthography/index.html' "$file" || { echo "Missing student-facing Sorani course link"; path_ok=0; ok=0; }
+                grep -Fq '٨ کۆرس · ١٧٢ وانە' "$file" || { echo "Catalog totals do not include the activated Sorani course"; path_ok=0; ok=0; }
               elif [ "$path" = courses/kurdish-orthography/appendix.html ]; then
                 for term in 'پاشکۆی دورهٔ رسم‌الخط سورانی' 'ساختار نهایی دوره' 'ثبت کارهای انجام‌شده' 'منابع پایه'; do
                   grep -Fq "$term" "$file" || { echo "Appendix missing archive section: $term"; path_ok=0; ok=0; }
