@@ -47,10 +47,10 @@ body{margin:0;background:radial-gradient(700px 420px at 8% 12%,rgba(181,140,90,.
 .note{margin:16px 0;padding:14px 17px;border-right:3px solid var(--copper);border-radius:9px;background:#f2efe5;color:#5c6257;line-height:2}
 .table-wrap{overflow-x:auto;margin:13px 0}
 table{width:100%;border-collapse:collapse;min-width:520px;font-size:.91rem}
-th,td{padding:11px 12px;border:1px solid rgba(41,70,55,.14);text-align:right;vertical-align:top;line-height:1.9}
-th{background:#e9e8de;color:#294637;font-weight:800}
-td{background:#fffefa;color:#4d5a51}
-.latin{direction:ltr;text-align:left;font-family:Arial,sans-serif;letter-spacing:.03em}
+th,td{padding:11px 12px;border:1px solid rgba(41,70,55,.14);vertical-align:top;line-height:1.9}
+th{direction:rtl;text-align:right;background:#e9e8de;color:#294637;font-weight:800}
+td{direction:rtl;text-align:right;unicode-bidi:plaintext;background:#fffefa;color:#4d5a51}
+td.latin,.latin{direction:ltr!important;text-align:left!important;unicode-bidi:isolate;font-family:Arial,sans-serif;letter-spacing:.03em}
 .lesson-footer{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:23px;padding:15px 17px;border-top:1px solid var(--line);background:#f7f6f0;color:#765b39;font-weight:800}
 .lesson-footer span:last-child{font-size:.78rem;color:#788178;font-weight:600}
 .back{display:inline-flex;margin-top:24px;padding:11px 16px;border:1px solid var(--forest);border-radius:10px;background:var(--forest);color:white!important;text-decoration:none;font-weight:800}
