@@ -38,8 +38,8 @@ These nine drafts are present and contain source references and explicit evidenc
 ## Files reviewed
 - `Course1_Lesson01_Sound_Letter_Phoneme_Learner_Draft_2026-12-21.md` — `0a806d6af4d9f20909afb41eb4d59de59fe45591`
 - `Course1_Lesson02_Harsin_Vowel_System_Learner_Draft_2026-12-21.md` — `bd58308f532c6ad20ddf93eaa1b946f7f1bc28f4`
-- `Course1_Lesson03_Harsin_Consonant_System_Learner_Draft_2026-12-21.md` — `96714e1bb4014c2a4904bd8e84db2ec36867ad2b`
-- `Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md` — `7fe3c368bc06f414525cb711b47f58d58a21f443`
+- `Course1_Lesson03_Harsin_Consonant_System_Learner_Draft_2026-12-21.md` — `54e417cbe41cb5a2bad46834e416da40f443bdb9`
+- `Course1_Lesson04_Harsin_Syllable_Structure_Learner_Draft_2026-12-21.md` — `d4f5af7bf43a75705eac4554bcfcd43671a0407a`
 - `Course1_Lesson05_Harsin_Short_I_Deletion_Learner_Draft_2026-12-21.md` — `7f3ac3e5b5ee99dc9b1e4e2919e6f7f05f1ef1a1`
 - `Course1_Lesson06_Harsin_Vowel_Coalescence_Learner_Draft_2026-12-21.md` — `8de80337754492c07c41febbac546ac85c803bec`
 - `Course1_Lesson07_Harsin_N_Insertion_Retention_Learner_Draft_2026-12-21.md` — `1e9a2336ce719c6c324e65ddb6798abd49ea0532`
