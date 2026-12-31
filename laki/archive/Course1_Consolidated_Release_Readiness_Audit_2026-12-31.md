@@ -53,3 +53,15 @@ The 11 resources divide into six support/method modules and five proposed syllab
 Course 1's Sorani content inventory is published, and its 20 active reader links are present in the current main-branch course page. Course 1 is **not yet academically complete as a general Laki orthography course**, and protected runtime activation is not complete. Missing WAV listening or speaker approval does not block the existing Sorani text; it limits only the claims that depend on that evidence.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+## Live runtime read-only recheck (2026-12-31)
+A read-only SQL check was run against both linked Supabase projects after the content audits:
+
+| Environment | Laki course rows | Laki lesson-content rows | Laki enrollment rows | Laki progress rows |
+|---|---:|---:|---:|---:|
+| Test (`zanztkurd-kurmanji-test`) | 0 | 0 | 0 | 0 |
+| Production (`zanztkurd`) | 0 | 0 | 0 | 0 |
+
+The query also confirmed the three existing public core functions (`can_read_lesson_content`, `complete_lesson`, `enroll_in_course`) are present in each environment. This is not evidence that either Laki course is registered or that the reader/completion gates recognize Laki keys. No rows, functions, policies, grants, migrations, or project settings were changed.
+
+The current migration ledgers remain divergent (Test: 39 entries; Production: 66 entries), so a Test migration must not be copied/replayed into Production. Before applying any DDL, recover/reconcile authoritative schema-only snapshots and migration provenance for each environment. Data API exposed-schema settings remain unverified. No runtime activation is claimed.
