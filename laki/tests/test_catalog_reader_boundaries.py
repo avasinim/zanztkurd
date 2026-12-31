@@ -74,6 +74,12 @@ def check_runtime_inventory(manifest):
             assert lesson["publicationState"] == "public_sorani_draft", f"{key}: unexpected publication state"
             source = ROOT / lesson["sourceFile"]
             assert source.is_file(), f"{key}: manifest source missing: {source}"
+            learner_text = source.read_text(encoding="utf-8")
+            closing_signature = "گردەکۆ و کۆکردنەوە: سابیر ژاکاو"
+            assert learner_text.count(closing_signature) == 1, (
+                f"{key} lesson {index}: expected exactly one closing signature, "
+                f"got {learner_text.count(closing_signature)}"
+            )
         for relative in entry.get("supplementaryResources", []):
             assert (ROOT / relative).is_file(), f"{key}: supplementary source missing: {relative}"
     print("Laki runtime inventory: 49 numbered sources, proposal-only IDs, all source files present; assessments disabled.")
