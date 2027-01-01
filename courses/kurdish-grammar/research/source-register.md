@@ -102,3 +102,16 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - The study distinguishes compounds from syntactic noun-adjective phrases using word-level behavior, including stress, inflectional marking and limits on inserting additional modifiers (PDF p. 91).
 - Caution: this is a focused study of endocentric nominal compounds, not a complete account of every compound type in Sorani. Lesson wording preserves that scope and does not generalize the three patterns to all word formation.
 - Student-facing content is in Persian. Bibliographic details remain internal and will be consolidated in lesson 20 only.
+
+
+## Lesson 6 source inspection and claims audit
+- Source: *دستور زبان کردی [کردی میانی/سورانی]*, sections ۱-۲۷ تا ۱-۲۹, PDF pages 65–68 (printed pages 55–58), Library file ref turn95file0.
+- Direct evidence:
+  - The source defines the pronoun as an element replacing an explicit noun and preventing repetition; its example is «رووناک برایێکی ههیه لێی گهورە تره» (PDF p. 65).
+  - It classifies pronouns by referential type into personal, demonstrative and shared/reflexive groups (PDF p. 66).
+  - Separate personal pronouns are listed by person and number: من، تۆ، ئەو، ئێمە، ئێوە، ئەوان (PDF p. 66).
+  - Attached forms are distinguished by function, including subject, object and possessive; the lesson focuses on object and possessive forms and does not attempt to teach the full subject-pronoun system (PDF pp. 66–67).
+  - Object forms include singular variants and plural forms such as ـمان، ـتان، ـیان; possessive forms include ـم، ـت، ـی and plural ـمان، ـتان، ـیان (PDF p. 67).
+  - The shared/reflexive pronoun is «خۆ» and combines with personal suffixes: خۆم، خۆت، خۆی، خۆمان، خۆتان، خۆیان (PDF p. 68).
+- Caution: some attached object and possessive forms are formally identical; their grammatical function is determined by syntactic position and context. The lesson flags this ambiguity rather than assigning a function from suffix shape alone.
+- The source's examples and suffix forms are preserved as evidence; Persian explanations are pedagogical translations. Bibliographic details remain internal until lesson 20.
