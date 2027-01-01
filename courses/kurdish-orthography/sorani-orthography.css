@@ -92,3 +92,23 @@ th,td,th[dir="rtl"],td[dir="rtl"]{direction:rtl!important;text-align:right!impor
 /* Visible keyboard focus for lesson navigation and course links */
 a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 2px #fffefa}
 .lesson-page .lesson-nav a:focus-visible,.toc a:focus-visible,.back:focus-visible{outline:3px solid #b38a58;outline-offset:4px}
+
+
+/* Final script-alignment contract for all 17 Sorani orthography lessons.
+   Arabic-based scripts (Sorani, Arabic, Persian) remain RTL and right-aligned.
+   Latin reading aids remain LTR and left-aligned, including inside tables. */
+.lesson-page .lesson-body [dir="rtl"],
+.lesson-page .lesson-body td:not(.latin),
+.lesson-page .lesson-body th:not(.latin) {
+  direction: rtl !important;
+  text-align: right !important;
+  unicode-bidi: plaintext;
+}
+.lesson-page .lesson-body [dir="ltr"],
+.lesson-page .lesson-body .latin,
+.lesson-page .lesson-body td.latin,
+.lesson-page .lesson-body th.latin {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate;
+}
