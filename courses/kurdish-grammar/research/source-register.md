@@ -69,3 +69,25 @@ This register records the evidence used to draft the student-facing lessons. Kee
 | Concrete/abstract noun distinction | PDF p. 51 | Directly source-grounded |
 | Definite and indefinite noun marking | PDF p. 51–52 | Directly source-grounded; marker allomorphy noted |
 | Singular/plural marking | PDF p. 53 | Directly source-grounded; semantic plural noted |
+
+## Lesson 4 source inspection and claims audit
+- Source: *دستور زبان کردی [کردی میانی/سورانی]*, PDF pages 51–57 (printed pages 41–47), file ref turn28file0.
+- Direct evidence:
+  - Definite markers vary with the final sound of the noun: /aka/ for nouns ending in a vowel and /aka/ variant represented in the source as the marker for consonant or semivowel-final nouns; student lesson gives the attested forms نامەکە and پیاوەکە without overgeneralizing beyond these examples.
+  - Indefinite marker «ێ» attaches to a common noun; «ک» may follow it when singularity is emphasized: سێوێ، سێوێک.
+  - Cardinal numerals are divided into simple and compound forms; source examples include یهک، دوو، سێ، چوار، پێنج, and compound numerals یانزە، دوانزە، سێنزە، چواردە، پانزە، شانزە، حەڤدە، هەژدە، نۆزدە.
+  - Compound numbers can also be formed by placing tens before units with a conjunction, e.g. بیست و یەک، نەوەد و نۆ.
+  - Counted nouns follow numerals in singular form in the source's examples: یهک خانوو، ههزار خانوو.
+  - Measure/classifier words precede counted items in examples: چوار مەن گەنم؛ شەش سەر بزن؛ یەک دەست ماڵ.
+  - Ordinal/qualifying numeral marker is «ـەم»; examples include یەکەم، دەهەم، بیستەم، سەدەم، هەزارەم. It follows the counted noun in «شەقامی سێیەم».
+  - Fractional numeral uses «ـم»; examples: یەک چوارەم، شەش سەدەم، سێ هەزارەم.
+- Pedagogical note: lesson 4 revisits definite/indefinite marking to connect it to numeral phrases, while lesson 3 already introduced the noun classifications. The source's terminology is simplified in Sorani explanation.
+- The printed book distinguishes some spoken/orthographic variants; the lesson keeps the examples in the course's Sorani orthographic presentation and does not claim that one spelling is the only dialectal form.
+
+| Claim | Evidence | Treatment |
+|---|---|---|
+| Definite and indefinite marking | PDF pp. 42–43 | Direct source examples; explanatory simplification |
+| Simple and compound cardinal numbers | PDF pp. 44–46 | Directly source-grounded |
+| Singular counted noun after numeral | PDF p. 46 | Directly source-grounded |
+| Classifier/measure word examples | PDF p. 46 | Directly source-grounded |
+| Ordinal and fractional numeral morphology | PDF pp. 46–47 | Directly source-grounded |
