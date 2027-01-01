@@ -133,7 +133,7 @@
 <div class="region-column">
 <button class="language-choice" type="button" data-region="south" aria-pressed="false"><span class="language-code">REGION 03</span><span><strong>کوردی باشور</strong></span></button>
 <div class="language-hub-grid region-language-list" id="southChoices" role="group" aria-label="کوردی باشور" hidden>
-<a class="language-choice" href="../kelhuri-orthography.html"><span class="language-code">COURSE 01</span><span><strong>ڕێنووسی کوردی باشور (کەڵهوڕی)</strong><small>١٢ وانە</small></span></a><a class="language-choice" href="../courses/kelhuri-grammar/index.html"><span class="language-code">COURSE 02</span><span><strong>ڕێزمان و مۆرفۆلۆژی کوردی باشور (کەڵهوڕی)</strong><small>٢٠ وانە</small></span></a>
+<a class="language-choice" href="../kelhuri-orthography.html"><span class="language-code">COURSE 01</span><span><strong>ڕێنووسی باوی کەڵهوڕی (کوردی باشور)</strong><small>١٢ وانە</small></span></a><a class="language-choice" href="../courses/kelhuri-grammar/index.html"><span class="language-code">COURSE 02</span><span><strong>ڕێزمان و مۆرفۆلۆژی کەڵهوڕی (کوردی باشور)</strong><small>٢٠ وانە</small></span></a>
 <button class="language-choice" type="button" data-language="laki" aria-pressed="false"><span class="language-code">DIALECT 01</span><span><strong>لەکی</strong><small>ڕێڕەوی تایبەت بە زوانی لەکی</small></span></button>
 </div></div></div></section></section>
 <div class="language-coming" id="languageComing" role="status" hidden><h3 id="languageComingTitle"></h3><p id="languageComingText"></p><button type="button" class="language-back" id="languageBack">گەڕانەوە بۆ هەڵبژاردنی زوانەکان</button></div>
@@ -145,7 +145,7 @@
 const catalog=document.getElementById("catalog"),search=document.getElementById("catalogSearch"),courseFilter=document.getElementById("courseFilter"),filter=document.getElementById("sectionFilter"),overall=document.getElementById("overallProgress");
 let lessons=[],courses=[],progression={enabled:false,requirePreviousCompletion:true},activeLanguage=null,catalogReady=false,ownerCanOpenAll=false;
 const hub=document.getElementById("languageHub"),languageComing=document.getElementById("languageComing"),languageComingTitle=document.getElementById("languageComingTitle"),languageComingText=document.getElementById("languageComingText"),catalogTools=document.getElementById("catalogTools");
-const languageLabels={kalhuri:"ڕێزمان و مۆرفۆلۆژی کوردی باشور (کەڵهوڕی)","kalhuri-orthography":"ڕێنووسی کوردی باشور (کەڵهوڕی)",laki:"لەکی",hawrami:"هەورامی",kurmanji:"کوردی باکور","kurmanji-course-1":"ڕێنووسی سەرەتایی کوردی باکور","kurmanji-course-2":"مۆرفۆلۆجی و ڕێزمانی کوردی باکور",mukriani:"موکریانی",slemani:"سلێمانی"};
+const languageLabels={kalhuri:"ڕێزمان و مۆرفۆلۆژی کەڵهوڕی (کوردی باشور)","kalhuri-orthography":"ڕێنووسی باوی کەڵهوڕی (کوردی باشور)",laki:"لەکی",hawrami:"هەورامی",kurmanji:"کوردی باکور","kurmanji-course-1":"ڕێنووسی سەرەتایی کوردی باکور","kurmanji-course-2":"مۆرفۆلۆجی و ڕێزمانی کوردی باکور",mukriani:"موکریانی",slemani:"سلێمانی"};
 const northChoices=document.getElementById("northChoices");
 const centralChoices=document.getElementById("centralChoices");
 const southChoices=document.getElementById("southChoices");
