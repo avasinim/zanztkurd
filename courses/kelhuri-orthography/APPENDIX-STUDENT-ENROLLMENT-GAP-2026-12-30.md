@@ -64,3 +64,34 @@
 ### بەڵگەی migration
 
 فایلی migration ـی ئەم گۆڕانکارییە لە هەمان commit ـدا لە `supabase/migrations/20261230140400_activate_kelhuri_orthography_12_progress.sql` پاشکۆ کراوە. ئەم فایلە سەرچاوەی migration ـی جێبەجێکراوە، نەک هەوڵێکی دووبارە جێبەجێکردن.
+
+
+---
+
+## پاشکۆی پشکنینی runtime ـی production و Test — 2027-01-01
+
+**جۆری پشکنین:** خوێندنەوەی تۆماری migration، دۆخی function، مۆڵەتەکان و RLS؛ هیچ نووسینێک لە داتابەیس نەکرا.
+
+### ١. دڵنیایی لە تۆماری migration
+
+- لە production، migration ـی `20261230140400_activate_kelhuri_orthography_12_progress` لە لیستی migration ـە جێبەجێکراوەکاندا هەیە.
+- لە Test، هاوتای تاقیکردنەوەیی بە وەشانی `20261230135316_add_kelhuri_orthography_12_progress` تۆمار کراوە.
+- لە هەردوو ژینگەدا ڕیزی کۆرسی `kelhuri-orthography-12` بە ١٢ وانە و `kelhuri-grammar-20` بە ٢٠ وانە هەیە.
+- لە production، `public.complete_lesson(text,text)` بە `SECURITY DEFINER` و `search_path` ـی بەتاڵ کار دەکات؛ `anon` مۆڵەتی بانگکردنی نییە و `authenticated` مۆڵەتی هەیە.
+- لە Test، `public.complete_lesson` وەک wrapper ـێکی `SECURITY INVOKER` کار دەکات و implementation ـەکەی لە `private.complete_lesson_impl` ـدایە؛ implementation ـی ناوخۆیی `SECURITY DEFINER` ـە، `search_path` ـی بەتاڵی هەیە، `anon` ناتوانێت بانگی بکات و `authenticated` دەتوانێت.
+- لە هەردوو ژینگەدا RLS ـی `enrollments` و `lesson_progress` ڕێگە بە خوێندنەوەی تەنها داتای خۆی دەدات؛ policy ـی نووسینی ڕاستەوخۆ بۆ خوێندکار نییە. پاشەکەوتکردن دەبێت لە ڕێگەی RPC ـی پارێزراوەوە بێت.
+
+### ٢. بەڵگەی کۆد و تاقیکردنەوە
+
+- فایلەکانی ١٢ وانەی ڕێنووس هەموویان `courses/kelhuri-orthography/kelhuri-progress.js` بانگ دەکەن.
+- پەنێڵی خوێندکار ناسنامەی `kelhuri-orthography-12`، ژمارەی ١٢ وانە، enrollment، و خوێندنەوەی پێشکەوتن بەکار دەهێنێت.
+- workflow ـی `Check Kelhuri student release` لە commit ـی پشکنراودا بە سەرکەوتوویی تەواو بوو؛ هەموو ٥ گامی کاری پشکنین، لەوانە HTML regression، release gate و validator ـی کۆرسی ١٢ وانە، سەرکەوتوو بوون.
+- ئەم workflow ـە پشکنینی static ـە؛ session ـی ڕاستەقینەی خوێندکار و تەواوکردنی وانە بە هەژماری خوێندکار تاقی ناکاتەوە.
+- workflow ـی migration replay ـی PostgreSQL تەنها migration ـی ڕێزمانی ٢٠ وانەیی دەکاتەوە؛ نابێت سەرکەوتنی ئەوە بە تاقیکردنەوەی migration ـی ڕێنووسی ١٢ وانەیی لێک بدرێتەوە.
+
+### ٣. ئاگادارکردنەوەی security و سنووری بڕیار
+
+- Supabase Security Advisor لە هەردوو ژینگەدا ئاگادارکردنەوەی گشتیی هەیە لەسەر فەرمانە `SECURITY DEFINER` ـەکان کە بۆ `authenticated` کراونەتەوە؛ ژمارەی ئەو فەرمانانە لە production و Test یەکسان نییە. ئەم ئاگادارکردنەوەیە بە تەنها بەڵگەی هەڵەی مۆڵەتی `anon` نییە؛ پشکنینی مۆڵەتی `complete_lesson` نیشانی دا `anon` ناتوانێت بانگی بکات.
+- هەردوو ژینگە ئاگادارکردنەوەی «Leaked Password Protection Disabled» ـیان هەیە. ئەمە ڕێکخستنی گشتیی Auth ـە و لەم پشکنینەدا هیچ گۆڕانکارییەکی تێدا نەکرا.
+- هیچ هەژماری خوێندکار، enrollment، lesson progress، migration، policy یان ڕێکخستنی production نەگۆڕدرا.
+- ئەنجام: بەڵگەی کۆد و تۆماری migration پشتگیری لە ئامادەبوونی ڕێڕەوی enrollment/progress دەکەن؛ بەڵام تاقیکردنەوەی end-to-end بە هەژماری خوێندکار هێشتا ئەنجام نەدراوە. بۆیە نابێت بانگەشەی ئەوە بکرێت کە هەموو ڕەفتاری خوێندکار لە live ـدا بە تەواوی پشتڕاست کراوەتەوە.
