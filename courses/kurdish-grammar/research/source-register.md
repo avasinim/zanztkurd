@@ -362,3 +362,8 @@ These sources extend the descriptive base with formal morphology, clitic analysi
 
 
 - Walther, Géraldine. “Fitting into Morphological Structure: Accounting for Sorani Kurdish Endoclitics.” *Proceedings of the 8th Mediterranean Morphology Meeting*, vol. 8, 2012, pp. 299–321. DOI: 10.26220/mmm.2437. Used as a formal morphological account of mobile person markers, endoclitic/mesoclitic placement, verbal inflection and the morphology–syntax interface. The analysis is specific to the Sorani data and theoretical framework discussed in the paper.
+
+
+## Archived editorial and validation appendix (2027-01)
+- The course-development record, 20-lesson terminology inventory, Persian equivalents and definitions, lesson-by-lesson editorial decisions, repository-content validation, and latest revision identifiers are archived in [Appendix A — Course development, terminology, and validation record](appendices/appendix-a-course-development-and-validation.md).
+- Appendix A is an internal audit record. It does not add a lesson, replace the bibliography in lesson 20, or move source references into lessons 1–19.
