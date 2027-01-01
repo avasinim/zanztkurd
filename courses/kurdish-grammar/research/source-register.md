@@ -247,3 +247,19 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - Imperative forms of some verbs are irregular/listed lexically; no universal regularization is asserted.
   - The lesson does not expand into the complete inventory of optative/conditional constructions; these belong to later syntax/verb-form analysis.
   - Student-facing lesson contains no source title, page number or bibliography; bibliographic details remain in this internal register for lesson 20.
+
+## Lesson 16 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, chapter 4, sections ۴-۱ تا ۴-۱۹, PDF pp. 119–125 (printed pp. 109–115), Library evidence ref turn102file0; page text/images inspected in turn103file0 and subsequent read turn104file0.
+- Direct evidence:
+  - Definition and structural distinction: adjective is a word or combination describing an event/property associated with an indefinite noun; two structural groups are simple/frozen (خاوێن، جوان، گەرم، بەرز، ڕەش) and compound/derived (نووسەر، خەوتوو، ناوبراو، جەنگی، کوردی، خۆێنکار، جووتیار). The lesson uses representative forms and distinguishes derived adjectives with verbal roots.
+  - Past active participle: built from past base, with /ū/ after consonantal past markers /d,t/ (خوارد → خواردوو; خەوت → خەوتوو) and /w/ after vowel-final bases (گەڕا → گەڕاو; کڕی → کڕیو; چوو → چووو). For intransitive roots it can coincide with the active participle (هاتوو), while transitive roots have distinct constructions.
+  - Active participles: documented derivational suffixes include /ar/, /yār/, /ōk/, /āḷ/, /ā/, /nōk/, /ḷōk/, /awār/, /kār/; source also gives present-stem forms such as هەڵگر and رەقسێن and compounds such as ڕۆشنبیر. Lesson samples only a subset and states that formations are partly lexical/irregular.
+  - Passive past participle: add /w/ to passive past base, e.g. نووسرا → نووسراو. Object participle has the same form but a different semantic definition; source example کوژراو /kuž-rā-w/ “killed”.
+  - Comparative adjective: /tir/ for comparison between two (تفصیلی) and /tirīn/ for superlative among several (عالی), e.g. چاک → چاکتر → چاکترین, when the property is gradable.
+  - Intensive/abundant adjective (صفت مبالغه) expresses frequent/intense action and uses suffixes such as /ōk/, /āḷ/, /nōk/, /ḷōk/.
+  - Relative adjectives combine a noun with a relation suffix; examples include ئێرانی /ʼērān-ī/, زێڕین /zēṛ-īn/, بەردینە /bard-īna/, ڕۆژانە /ṛōž-āna/, چایچی /čāy-čī/.
+- Caution / scope:
+  - The source's taxonomy is kept distinct: past active participle, active participle, passive past participle and object participle are not treated as synonyms.
+  - The past participle and passive participle patterns are described as relatively productive; active participle formations are often lexical and are not generalized as a single productive suffix.
+  - Comparative suffixes are limited to gradable properties.
+  - Student-facing lesson contains no source title, page number or bibliography; bibliographic details remain in this internal register for lesson 20.
