@@ -115,3 +115,17 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - The shared/reflexive pronoun is «خۆ» and combines with personal suffixes: خۆم، خۆت، خۆی، خۆمان، خۆتان، خۆیان (PDF p. 68).
 - Caution: some attached object and possessive forms are formally identical; their grammatical function is determined by syntactic position and context. The lesson flags this ambiguity rather than assigning a function from suffix shape alone.
 - The source's examples and suffix forms are preserved as evidence; Persian explanations are pedagogical translations. Bibliographic details remain internal until lesson 20.
+
+
+## Lesson 7 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, section ۲-۲ through ۲-۱۱, PDF pages 60–64 (printed pages 50–54), Library file ref turn112file9 and turn112file3.
+- Direct evidence:
+  - Sources are classified by lexical status, structure (simple/compound), completeness of meaning (complete/incomplete), and regularity of verbal root (regular/irregular) (PDF p. 60).
+  - The described original infinitive contains three elements: verbal root, past marker, and infinitive marker. The book analyzes نووسین /nūsīn/ as نووس /nūs/ + ی /ī/ + ن /n/ (PDF p. 60).
+  - Compound infinitives can contain one to four non-infinitival elements; these may be nominal, adjectival, or prepositional/particle elements. Examples include دڵته‌زین, شین کردن, پێ هاتن, نووسینەوە, سەر هەڵدان, دەس لێ هەڵگرتن, and ماف له ژێر پێ نان (PDF pp. 61–62).
+  - The source distinguishes shortened infinitives from their full forms and describes two structural reduction patterns. Examples include بردن /birdin/ → برد /bird/, وتن /witin/ → وت /wit/, and هاتن /hātin/ → هات /hāt/ (PDF pp. 63–64).
+  - In the chapter on verb formation, the source states that the infinitival marker is removed and personal pronouns and tense/mood components are added in forming finite verb structures; it distinguishes simple and compound verbs (PDF pp. 66–67; search ref turn112file0).
+- Caution / scope:
+  - The source uses the terms ریشه فعلی, نشانه زمان ماضی, نشانه معنای مصدری, and ماده فعلی in a particular descriptive framework. The lesson avoids equating مصدر, ریشه فعلی, and every tense-specific base.
+  - The lesson does not claim a universal rule for deriving all present and past bases; those paradigms are reserved for the later lessons on tense and conjugation.
+  - The examples are taken from the Sorani/Middle Kurdish source. Persian explanations are pedagogical translation; no bibliography or page references appear in the student-facing lesson.
