@@ -208,6 +208,9 @@ jobs:
                 grep -Fq 'ڕێزمان و مۆرفۆلۆژی کەڵهوڕی' "$file" || { path_ok=0; ok=0; }
                 grep -Fq '١٢ وانە' "$file" || { path_ok=0; ok=0; }
                 grep -Fq '٢٠ وانە' "$file" || { path_ok=0; ok=0; }
+                grep -Fq 'COURSE 02 · ACTIVE' "$file" || { echo "Kurdish grammar course must be active in catalog"; path_ok=0; ok=0; }
+                grep -Fq '٢٠ وانە · تەواو و چالاک' "$file" || { echo "Kurdish grammar catalog must show completed 20-lesson status"; path_ok=0; ok=0; }
+                if grep -Fq 'COURSE 02 · IN PROGRESS' "$file"; then echo "Stale in-progress status remains for completed grammar course"; path_ok=0; ok=0; fi
               elif [ "$path" = courses/kelhuri-grammar/index.html ]; then
                 grep -q 'lesson-20.html' "$file" || { path_ok=0; ok=0; }
                 grep -q 'style.css' "$file" || { path_ok=0; ok=0; }
@@ -345,6 +348,7 @@ jobs:
                 grep -Fq "آموزش زبان کوردی" "$file" || { echo "Missing Kurdish language education panel"; path_ok=0; ok=0; }
                 grep -Fq "courses/kurdish-orthography/index.html" "$file" || { echo "Missing orthography course link"; path_ok=0; ok=0; }
                 grep -Fq "courses/kurdish-grammar/index.html" "$file" || { echo "Missing grammar course link"; path_ok=0; ok=0; }
+                grep -Fq "٢٠ وانە" "$file" || { echo "Learning panel must identify the completed 20-lesson grammar course"; path_ok=0; ok=0; }
                 grep -Fq "پێنج کۆرسی ڕێک‌خراوەوە" "$file" || { path_ok=0; ok=0; }
                 grep -Fq "courses/kelhuri-grammar/index.html" "$file" || { path_ok=0; ok=0; }
                 grep -Fq "kelhuri-orthography.html" "$file" || { path_ok=0; ok=0; }
