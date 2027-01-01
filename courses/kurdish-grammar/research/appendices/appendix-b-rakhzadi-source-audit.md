@@ -9,10 +9,10 @@
 
 The title is recorded as *آواشناسی و دستور زبان کردی* (Phonetics and Grammar of Kurdish), by Dr. Ali Rakhzadi.
 
-The bibliographic records found during this review are not fully consistent about publication details:
+The bibliographic records found during this review identify two distinct editions:
 
-- First-edition record: Tehran, Tرفند Publications, 1379; 320 pages.
-- Later citations record a Sanandaj edition from Kurdistan Publications, variously dated 1389 or 1390.
+- First edition: Tehran, Tرفند Publications, published 1379/11/23; 316 pages; ISBN 978-964-92684-9-1.
+- Later edition: Sanandaj, Kurdistan Publications, published 1390/06/19; 320 pages; ISBN 978-964-980-094-3. Some secondary citations give 1389, so the title-page/copyright-page date should prevail when a physical or licensed digital copy is inspected.
 - The book is described in a public Telegram post as written in Persian with Kurdish linguistic data/transcription. That post labels the variety “کرمانجی میانی” and notes that the book itself uses the term “کرمانجی جنوبی.” This terminology must be reported as the source's own historical naming, not adopted uncritically as a modern classification.
 
 Because these records may refer to different editions or inconsistent cataloguing, the course bibliography should not merge their publication details. The edition physically or digitally consulted must determine the final citation.
@@ -62,6 +62,7 @@ The title indicates two broad domains—phonetics and grammar—but, without the
 - Rakhzadi, Ali. *آواشناسی و دستور زبان کردی*. Tehran: Tرفند, 1379 (first-edition bibliographic record; 320 pages).
 - Later bibliographic citations: Rakhzadi, Ali. *آواشناسی و دستور زبان کردی*. Sanandaj: Kurdistan Publications, cited as 1389/1390. Edition details require confirmation against the title page.
 - Public Telegram listing for a 19.3 MB PDF with the same title and author attribution. This listing was used only to corroborate discoverability and the description of the work; the file was not treated as an authorized source text.
+- Mahdroo catalogue pages for the Tرفند and Kurdistan editions, including their ISBNs, page counts and publication dates. The Tرفند page also exposes a sample-PDF link, but the sample endpoint could not be retrieved in this environment. Its catalogue page states that the shop itself is inactive; it lists digital-format entries at other platforms, but this review did not verify a currently purchasable active listing.
 - Rakhzadi, Ali. “ضمایر و جایگاه نحوی ضمیرهای متصل و شناسه‌ها در زبان کردی سورانی و تطبیق آنها با زبان فارسی معیار.” Conference paper indexed by Elmnet; the indexed record identifies the topic and author but does not provide the full paper text in the page reviewed.
 - User's existing Library file: `فۆنێتیک و فۆنۆلۆجی کوردیک، سابیر ژاکاو.pdf`, which includes the 1379 Rakhzadi title in its bibliography. This is not the Rakhzadi book itself.
 
