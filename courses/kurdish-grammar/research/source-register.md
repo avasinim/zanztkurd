@@ -129,3 +129,18 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - The source uses the terms ریشه فعلی, نشانه زمان ماضی, نشانه معنای مصدری, and ماده فعلی in a particular descriptive framework. The lesson avoids equating مصدر, ریشه فعلی, and every tense-specific base.
   - The lesson does not claim a universal rule for deriving all present and past bases; those paradigms are reserved for the later lessons on tense and conjugation.
   - The examples are taken from the Sorani/Middle Kurdish source. Persian explanations are pedagogical translation; no bibliography or page references appear in the student-facing lesson.
+
+
+## Lesson 8 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, sections ۳-۳ تا ۳-۵, PDF page 77 (printed p. 67), and sections ۳-۱۶ تا ۳-۱۷, PDF pages 79–80 (printed pp. 69–70), Library file ref turn134file1, turn134file2, turn134file4.
+- Direct evidence:
+  - Finite verb structure is formed by removing the infinitival marker and adding personal pronouns and the components needed for tense and mood; the source divides verbs by structure into simple and compound (PDF p. 77).
+  - A simple verb is derived from a simple infinitive and has no additional non-infinitival lexical component (PDF p. 77).
+  - A compound verb is derived from a compound infinitive; its non-infinitival components may be nominal, adjectival or particle/prepositional elements, and the source allows one to four such components (PDF p. 77).
+  - The source defines the base in its note as the simple verb which combines with one or more nominal, particle or adjectival components to create the intended meaning and form a compound verb (PDF p. 80).
+  - For an intransitive compound whose base is itself intransitive, personal markers are added to the final component; for an intransitive compound with a transitive base, the transitive personal markers attach to the first component (PDF p. 80).
+  - Examples include simple هاتن /hātin/ with هاتووبووم /hātū-bū-m/ ‘I had come’; compound دەسپێکردن /das-pē-kirdin/ ‘to start’; کۆکردنەوە /kō-kirdin-awa/ ‘to collect’; and compound لازم ڕا کردن /ṛā-kirdin/ with forms ڕام کرد /ṛā-m-kird/، ڕات کرد /ṛā-t-kird/، ڕای کرد /ṛā-y-kird/، ڕامان کرد /ṛā-mān-kird/ (PDF pp. 77, 80; search refs turn134file2, turn134file4, turn134file8).
+- Caution / scope:
+  - The source's descriptions of where personal markers attach are conditioned by the transitivity and base type of the compound. The lesson explicitly avoids stating one universal position for all compound verbs.
+  - The examples and categories are from the Middle Kurdish/Sorani descriptive framework in the cited grammar. The lesson does not generalize them to all Kurdish varieties.
+  - No source names, page references, or bibliography are shown to students; references remain in this internal register for the final lesson 20 bibliography.
