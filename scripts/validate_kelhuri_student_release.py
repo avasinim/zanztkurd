@@ -125,7 +125,7 @@ def main():
             if args.mode == "pre-release":
                 if "تۆمارکردن و شوێنکەوتنی پێشکەوتنی ئەم کۆرسە" not in dashboard_content:
                     errors.append("Student dashboard must disclose inactive tracking")
-            elif not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "lessonKeyPrefix", "enroll_in_course", "lesson_progress", "kelhuri-grammar-20")):
+            if "سەرەتا ئیمەیڵ یان ژمارەی مۆبایلەکەت پشت‌ڕاست بکەوە." not in dashboard_content:\n                errors.append("Student dashboard must explain that email or phone verification is accepted")\n            elif not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "lessonKeyPrefix", "enroll_in_course", "lesson_progress", "kelhuri-grammar-20")):
                 errors.append("Student dashboard is missing the Kelhuri enrollment/progress integration")
         if not legacy_dashboard.is_file():
             errors.append("Missing legacy dashboard compatibility route")
