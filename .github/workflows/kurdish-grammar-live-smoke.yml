@@ -70,7 +70,7 @@ jobs:
                   if "COURSE 02 · ACTIVE" not in body or "٢٠ وانە · تەواو و چالاک" not in body:
                       failures.append(f"{path}: course is not marked active/completed")
               else:
-                  n = int(path[-8:-5])
+                  n = int(path.split("lesson-")[1][:2])
                   if '<html lang="fa" dir="rtl">' not in body: failures.append(f"{path}: Persian RTL document marker missing")
                   if "گردآوری: سابیر ژاکاو" not in body: failures.append(f"{path}: compiler credit missing")
                   if body.count("گردآوری: سابیر ژاکاو") != 1: failures.append(f"{path}: compiler credit count is not exactly one")
