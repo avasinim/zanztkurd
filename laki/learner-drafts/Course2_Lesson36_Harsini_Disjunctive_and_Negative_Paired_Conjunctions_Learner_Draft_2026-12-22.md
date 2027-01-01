@@ -135,4 +135,3 @@ Belelli, Sara. 2021. *The Laki Variety of Harsin: Corpus and Sound Files*. DOI: 
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
 
-گردەکۆ و کۆکردنەوە: سابیر ژاکاو
