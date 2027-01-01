@@ -279,7 +279,7 @@ jobs:
                   done
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-13.html ]; then
-                  grep -Fq 'خانوو' "$file" || { path_ok=0; ok=0; }
+                  grep -Fq 'خانو' "$file" || { echo "Lesson 13 must retain the current source-backed خانو example"; path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-14.html ]; then
                   grep -Fq 'لێوئاڵ' "$file" || { echo "Lesson 14 must retain the source-attested لێوئاڵ example"; path_ok=0; ok=0; }
@@ -287,7 +287,7 @@ jobs:
                   grep -Fq 'dir="ltr"' "$file" || { echo "Lesson 14 must preserve left-to-right Latin reading guidance"; path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-15.html ]; then
-                  for term in 'ڤیکتۆر هۆگۆ' 'ڤیدیۆ' 'ڤۆڵڤۆ'; do grep -Fq "$term" "$file" || { path_ok=0; ok=0; }; done
+                  for term in 'بڤە' 'مرۆڤ' 'تاڤگە' 'ئاڤان'; do grep -Fq "$term" "$file" || { echo "Lesson 15 must retain the current ڤ examples ($term)"; path_ok=0; ok=0; }; done
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-16.html ]; then
                   grep -Fq 'گوڵ' "$file" || { path_ok=0; ok=0; }
@@ -295,7 +295,7 @@ jobs:
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-17.html ]; then
                   for term in 'ض' 'ظ' 'ذ' 'ط' 'ث' 'ص' 'هاوار'; do grep -Fq "$term" "$file" || { path_ok=0; ok=0; }; done
-                  grep -Fq 'مبنای اصلی این دوره کتاب' "$file" || { path_ok=0; ok=0; }
+                  grep -Fq 'href="appendix.html"' "$file" || { echo "Lesson 17 must link to the course documentation appendix"; path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-12.html ]; then
                   for term in 'بیست و یەک' 'یەکەم' 'یەک بە یەک' 'یەک لەسەر دە' 'هەزار' 'میلیۆن'; do
