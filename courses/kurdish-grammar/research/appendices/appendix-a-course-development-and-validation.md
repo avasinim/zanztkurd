@@ -130,3 +130,7 @@ The 20 lesson blob SHAs at the subsequent repository-content audit are:
 | 18 | `b19c09cdaafa831b1b381ce3a44eddc920a5ed04` |
 | 19 | `b7771921ee26c093c3b2d2cfdf2337d39ccd60eb` |
 | 20 | `f73464515c1de2fcbeda84b722d9dd47d645990b` |
+
+### Follow-up terminology correction
+
+A final completeness scan found one placeholder entry for **Person** in lesson 10. It was replaced with **شخص دستوری** and a definition identifying speaker, addressee and third-person reference. This correction is recorded at commit `c5883464a3fce69d5346a295fb7ad430fa17d7da`. The 159-entry total is unchanged; the entry now has a complete Persian equivalent and definition.
