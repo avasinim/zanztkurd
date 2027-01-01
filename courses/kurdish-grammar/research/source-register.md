@@ -279,3 +279,22 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - A given lexical item is not assigned a fixed category solely by its spelling; sentence context and its relation to other constituents determine whether it functions as a conjunction or adverbial element.
   - Adverb is treated cautiously as a grammatical function in the author's framework rather than added uncritically as a sixth primary word class.
   - Student-facing lesson contains no source title, printed page numbers or bibliography; bibliography remains reserved for lesson 20.
+
+## Lesson 18 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, section 1 “اجزای تشکیل‌دهنده جمله”, PDF pp. 150–161 (printed pp. 140–151), Library evidence ref turn143file6; page text inspected in turn144file0 and follow-up read turn145file0.
+- Direct evidence:
+  - Sentence is a meaningful unit; constituents are classified into main and secondary elements.
+  - Main sentence roles in the author's framework: finite/full verb, agent/subject (فاعل), passive subject (نائب فاعل), direct object, copular/linking verb, subject of predication (مسندالیه), and predicate (مسند).
+  - Agent: noun/pronoun to which an active verb is attributed; may be represented by attached pronoun.
+  - Passive subject: noun/pronoun to which passive verb is attributed; often corresponds to direct object of active counterpart when agent is unspecified.
+  - Direct object: noun/pronoun affected by verb without an intervening preposition; clitic position varies by tense and verb construction, so lesson intentionally avoids presenting a single fixed placement rule.
+  - Copular structure: subject of predication plus predicate connected by general/linking verb; predicate may be a single word or phrase, including noun/adjective.
+  - Secondary roles discussed by source include indirect complement, adverb, genitive/possessive complement, adjective, vocative, apposition, and emphasis.
+  - Adverbial types documented include time, place, quantity, order, comparison/similarity, emphasis, negation, wish/hope, and descriptive manner. Source distinguishes adverbs that are always adverbial from words that acquire adverbial function in context.
+  - Genitive relation and adjective modifiers belong inside the noun phrase and should not automatically be treated as independent sentence constituents.
+- Caution / scope:
+  - The source is a descriptive grammar of Middle Kurdish/Sorani literary usage; the lesson does not claim its categories and examples exhaust all regional varieties.
+  - The author’s term “فاعل” is retained as the agent of active verbs; the subject of copular predication is separately called “مسندالیه”.
+  - Manner/temporal/place phrases can be prepositional or non-prepositional; the lesson emphasizes function and context rather than assuming every such phrase is an adverb or complement solely from form.
+  - Examples in the student lesson are illustrative and are not presented as a complete paradigm of clitic placement.
+  - Student-facing lesson contains no source title, printed page numbers or bibliography; references are reserved for lesson 20.
