@@ -298,3 +298,21 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - Manner/temporal/place phrases can be prepositional or non-prepositional; the lesson emphasizes function and context rather than assuming every such phrase is an adverb or complement solely from form.
   - Examples in the student lesson are illustrative and are not presented as a complete paradigm of clitic placement.
   - Student-facing lesson contains no source title, printed page numbers or bibliography; references are reserved for lesson 20.
+
+## Lesson 19 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, Part 3 “ساختمان جمله (نحو)”, Chapter 2 “اقسام جمله”, PDF pp. 173–178 (printed pp. 163–168), Library evidence ref turn165file0; page text inspected in the follow-up read for PDF pp. 173–178.
+- Direct evidence:
+  - The source classifies sentences according to meaning/content and the quality/position of their structural constituents as خبری، انشائی، سالم، ناسالم، منظم، نامنظم.
+  - Declarative sentence reports occurrence or non-occurrence of a predicative relation in one of three times; with a specific/full verb it is verbal, and with a general/linking verb it is predicative/copular.
+  - Inchoative/performative sentence types treated by the source include imperative, prohibitive, subjunctive, interrogative, and conditional.
+  - Conditional relation: the sentence beginning with a conditional marker is the condition clause; the other is the consequence/result clause (جمله جزا).
+  - Sound/complete sentence contains the main and secondary constituents required by its structure; incomplete/elliptical sentence omits one or more constituents where a contextual clue licenses the omission, including for brevity or poetic necessity.
+  - Regular sentence places constituents in their described order; irregular sentence moves one or more constituents for semantic/rhetorical emphasis, poetic meter, or brevity.
+  - Semantic relations among sentences include complementary dependence (e.g. condition-result, cause-effect) and subordinate dependence (detail, interpretation, definition, explanation, question-answer, reported speech). The dependent sentence is تابع and the governing sentence is متبوع.
+  - Verbal linkage may be established by particles between clauses, repetition of an element from the governing clause in the dependent clause, or repetition together with a particle; pronominal, demonstrative, or overt nominal reference can provide the repeated link.
+- Caution / scope:
+  - The source's classification is retained rather than imposing a different modern taxonomy such as a universal simple/compound sentence binary.
+  - Examples are pedagogical illustrations; the lesson does not claim the listed conjunctions exhaust all discourse relations.
+  - “ناسالم” is explained as licensed ellipsis in the source's terminology, not as a blanket label for every colloquial fragment or a normative judgment.
+  - The source is a description of Middle Kurdish/Sorani literary usage; no claim is made that every dialect follows every ordering pattern identically.
+  - Student-facing lesson contains no source title, printed page numbers, or bibliography; references remain reserved for lesson 20.
