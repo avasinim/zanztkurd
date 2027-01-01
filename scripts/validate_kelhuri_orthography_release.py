@@ -106,6 +106,8 @@ def main():
         "kelhuriOrthographyText", "kelhuriOrthographyLearn",
         "enroll_in_course", "lesson_progress", "kelhuri-orthography-lesson-"
     )
+    if dashboard and "سەرەتا ئیمەیڵ یان ژمارەی مۆبایلەکەت پشت‌ڕاست بکەوە." not in dashboard:
+        errors.append("Student dashboard must explain that email or phone verification is accepted")
     if dashboard and not all(x in dashboard for x in required_dashboard):
         errors.append("Dashboard is missing the 12-lesson course enrollment/progress integration")
 
@@ -117,6 +119,8 @@ def main():
         'sb.rpc("complete_lesson"', "lesson_progress",
         r"kelhuri-orthography-lesson-(0[1-9]|1[0-2])"
     )
+    if progress and "پێویستە ئیمەیڵ یان ژمارەی مۆبایلەکەت پشتڕاست بکەیتەوە." not in progress:
+        errors.append("Progress client must explain that email or phone verification is accepted")
     if progress and not all(x in progress for x in required_progress):
         errors.append("Progress client course ID, 12-lesson key pattern, RPC, or progress query is missing")
 

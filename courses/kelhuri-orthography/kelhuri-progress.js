@@ -130,7 +130,7 @@
         status.textContent=message.includes("PREVIOUS_LESSON_REQUIRED")
           ?"پێش ئەم وانەیە، وانە پێشووترەکان وەک تەواوکراو نیشان بدە."
           :message.includes("EMAIL_NOT_VERIFIED")
-            ?"پێویستە ئیمەیڵی هەژمارەکەت پشتڕاست بکەیتەوە."
+            ?"پێویستە ئیمەیڵ یان ژمارەی مۆبایلەکەت پشتڕاست بکەیتەوە."
             :"پاشەکەوتکردن سەرکەوتوو نەبوو؛ دۆخی هەژمار و تۆمارکردن بپشکنە.";
         console.error("[Avasin] Kelhuri lesson completion failed",{code:error.code,message:error.message});
         return;

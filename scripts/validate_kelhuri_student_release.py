@@ -125,7 +125,9 @@ def main():
             if args.mode == "pre-release":
                 if "تۆمارکردن و شوێنکەوتنی پێشکەوتنی ئەم کۆرسە" not in dashboard_content:
                     errors.append("Student dashboard must disclose inactive tracking")
-            elif not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "lessonKeyPrefix", "enroll_in_course", "lesson_progress", "kelhuri-grammar-20")):
+            if "سەرەتا ئیمەیڵ یان ژمارەی مۆبایلەکەت پشت‌ڕاست بکەوە." not in dashboard_content:
+                errors.append("Student dashboard must explain that email or phone verification is accepted")
+            if args.mode != "pre-release" and not all(marker in dashboard_content for marker in ("kelhuriGrammarEnroll", "kelhuriGrammarBar", "kelhuriGrammar20", "lessonKeyPrefix", "enroll_in_course", "lesson_progress", "kelhuri-grammar-20")):
                 errors.append("Student dashboard is missing the Kelhuri enrollment/progress integration")
         if not legacy_dashboard.is_file():
             errors.append("Missing legacy dashboard compatibility route")
@@ -146,6 +148,8 @@ def main():
                 'lesson-' + '(0[1-9]|1\\d|20)',
             )):
                 errors.append("Kelhuri progress client is missing its 20-lesson course ID, key pattern, completion RPC, or progress query")
+            if "پێویستە ئیمەیڵ یان ژمارەی مۆبایلەکەت پشتڕاست بکەیتەوە." not in progress_content:
+                errors.append("Kelhuri progress client must explain that email or phone verification is accepted")
             if not re.search(r'const\s+TOTAL\s*=\s*20\s*;', progress_content):
                 errors.append("Kelhuri progress client total must remain exactly 20")
         progress_migration = ROOT / "supabase/migrations/20261226124934_enable_kelhuri_grammar_progress.sql"

@@ -177,7 +177,7 @@ else{
   const user=session.user; currentUser=user; const verified=!!(user.email_confirmed_at||user.phone_confirmed_at);
   const ownerPanel=$('ownerPanel');
   const params=new URLSearchParams(location.search); const verifyRequired=params.get('verify')==='required'; const enrollRequired=params.get('enroll')==='required';
-  if(verifyRequired){$('verifyNotice').hidden=false; $('verifyNotice').querySelector('h2').textContent='پشت‌ڕاست‌کردنەوەی ئیمەیڵ پێویستە';}
+  if(verifyRequired){$('verifyNotice').hidden=false; $('verifyNotice').querySelector('h2').textContent='پشت‌ڕاست‌کردنەوەی هەژمار پێویستە';}
   if(enrollRequired){$('enrollSummary').textContent='بۆ دەستپێکردنی وانە، کۆرسێک لە خوارەوە هەڵ‌بژێرە و خۆت تۆمار بکە.';}
   $('email').textContent=user.email||'—';
   const {data:profile}=await sb.from('profiles').select('full_name,student_number').eq('id',user.id).maybeSingle();
@@ -186,7 +186,7 @@ else{
   $('welcome').textContent='بەخێر بەیت، '+(profile?.full_name||user.user_metadata?.full_name||'خوێندکار');
   let isOwner=false;
   try{const {data:ownerResult}=await sb.rpc('is_site_owner'); isOwner=ownerResult===true; if(isOwner) ownerPanel.style.display='block';}catch(e){}
-  $('status').textContent=verified?'هەژمارەکە چالاکە':'چاوەڕوانی پشت‌ڕاست‌کردنەوەی ئیمەیڵە';
+  $('status').textContent=verified?'هەژمارەکە چالاکە':'چاوەڕوانی پشت‌ڕاست‌کردنەوەی هەژمارە';
   $('verifyNotice').hidden=verified;
   async function loadCourse(course, knownEnrollment=null, owner=false){
     const cfg=course, elEnroll=$(cfg.enroll), elLearn=$(cfg.learn);
@@ -226,7 +226,7 @@ else{
         const {data:created,error}=await sb.rpc('enroll_in_course',{p_course_id:cfg.id});
         if(error){
           const msg=String(error.message||'');
-          if(msg==='EMAIL_NOT_VERIFIED') $(cfg.status).textContent='سەرەتا ئیمەیڵەکەت پشت‌ڕاست بکە.';
+          if(msg==='EMAIL_NOT_VERIFIED') $(cfg.status).textContent='سەرەتا ئیمەیڵ یان ژمارەی مۆبایلەکەت پشت‌ڕاست بکەوە.';
           else if(msg==='AUTH_REQUIRED') $(cfg.status).textContent='هەژمارەکەت دووبارە چوونەژورەوەی پێویستە.';
           else if(msg==='COURSE_NOT_FOUND') $(cfg.status).textContent='ئەم کۆرسە لە سیستەمدا نەدۆزرایەوە.';
           else $(cfg.status).textContent='خۆتۆمارکردن سەرکەوتوو نەبو. تکایە دووبارە هەوڵ بدە.';
