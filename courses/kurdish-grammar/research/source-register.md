@@ -202,3 +202,18 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - The lesson does not treat the transitive active paradigm as universal for passive verbs or compound predicates.
   - The identical second- and third-person plural intransitive forms are disambiguated by context or an expressed pronoun.
   - No source titles, page numbers or bibliography appear in the student-facing lesson; references remain reserved for lesson 20.
+
+## Lesson 13 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, sections ۳-۱۸ تا ۳-۲۲, PDF pp. 83–88 (printed pp. 73–78), Library evidence refs turn44file5, turn46file1, turn46file3, turn46file5; relevant page images inspected in turn45file0.
+- Direct evidence:
+  - The past participle/adjective-forming pattern adds /ū/ to a past base whose past marker is consonantal (هات → هاتوو /hātū/), and /w/ when the past marker is vocalic (ڕژا → ڕژاو /ṛižāw/).
+  - In intransitive, passive and copular predicates, the present-perfect construction combines the past participle with subject pronouns/markers that also function as linkers.
+  - In transitive active predicates, additional linker markers functioning as object pronouns are used; the subject markers attach to the first component of the construction. The lesson avoids giving a universal paradigm for all transitive constructions.
+  - The source examples include باسمان کردووە /bās-mān-kirduw-a/, باستان کردووە /bās-tān-kirduw-a/, باسیان کردووە /bās-yān-kirduw-a/.
+  - Pluperfect meaning refers to an event earlier than a past reference time. Its construction combines the past participle with the past material of بوون and suitable subject markers. Example: هاتوو بووم /hātū-bū-m/ “I had come”; the source notes shortened هاتبووم /hāt-bū-m/ in speech and writing.
+  - The source also provides a copular example: خهباتکار بووو بووم /xabātkār būw bū-m/ “I had become a fighter”.
+- Caution / scope:
+  - The lesson distinguishes the simple intransitive present-perfect pattern from transitive active patterns and does not extend one marker arrangement to all verbs.
+  - The shortened form is presented only as a documented variant of the cited participle marker, not a universal deletion rule.
+  - The lesson treats present perfect and pluperfect only; it does not conflate them with simple past, past progressive or subjunctive past.
+  - Student-facing lesson contains no source title, page number or bibliography; all bibliographic detail is retained here for lesson 20.
