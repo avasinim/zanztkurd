@@ -231,3 +231,19 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - The subjunctive is treated as a mood, not as a synonym for future tense. The lesson only notes its use in conditional contexts and defers full clause-level conditional syntax to the syntax lessons; it does not invent a full conditional paradigm or unsupported example sentence.
   - The unrelated Kurmanji grammar PDF in the Library was not used as evidence for this Sorani/Middle Kurdish lesson.
   - Student-facing lesson contains no source title, page number or bibliography; bibliographic details remain in this internal register for lesson 20.
+
+## Lesson 15 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, sections ۳-۳۹ تا ۳-۴۱, PDF pp. 108–109 (printed pp. 98–99), and sections ۵-۱۸ تا ۵-۲۱, PDF pp. 139–140 (printed pp. 129–130); Library evidence refs turn80file0, turn80file3, turn80file5; page images/text inspected in turn82file0.
+- Direct evidence:
+  - Present imperative directly requests an action. In unqualified/direct use it is restricted to second-person singular and plural; qualified requests involving possibility, necessity, wish or hope can use subjunctive forms in all six persons.
+  - Basic imperative structure is /bi/ + verbal root + /a/ for second singular and /in/ for second plural. Examples: بنووسە /bi-nūs-a/, بنووسن /bi-nūs-in/, بچۆ /bi-č-ō/, بچن /bi-č-in/. Some irregular roots do not show the final /a/, e.g. بخۆ /bi-x-ō/ and بڵێ /bi-ḷ-ē/.
+  - Compound imperative example: دەس هەڵبگرە /das-haḷ-bi-gir-a/, دەس هەڵبگرن /das-haḷ-bi-gir-in/. The source allows omission of /bi/ in many compound imperatives for shortening, but not as a universal rule for simple verbs.
+  - Negative markers are distinguished: /na/ for past indicative forms (نهچووم /na-čū-m/, نهبووم /na-bū-m/); /nā/ for special and general present indicative verbs, replacing the present marker (ناچم /nā-č-im/, نابم /nā-b-im/); /nī/ for the general copular present (نیم /nī-m/).
+  - Direct prohibitive /ma/ replaces imperative /bi/ at the beginning of second-person singular/plural present forms: مهچۆ /ma-č-ō/, مهچن /ma-č-in/, مهنووسه /ma-nūs-a/.
+  - /na/ also marks qualified requests to refrain, including possibility/necessity/wish/hope, across all six persons, yielding third-person prohibitive or subjunctive prohibitive forms, e.g. نهچم /na-č-im/, نهبم /na-b-im/.
+  - In negative/prohibitive transitive clauses, object clitics can follow the negative/prohibitive marker or occur at the end of the verb; in compounds they may attach to the first component. The lesson mentions this only as a variable placement principle.
+- Caution / scope:
+  - The lesson distinguishes direct imperative /ma/ from qualified /na/ prohibitive forms; they are not interchangeable.
+  - Imperative forms of some verbs are irregular/listed lexically; no universal regularization is asserted.
+  - The lesson does not expand into the complete inventory of optative/conditional constructions; these belong to later syntax/verb-form analysis.
+  - Student-facing lesson contains no source title, page number or bibliography; bibliographic details remain in this internal register for lesson 20.
