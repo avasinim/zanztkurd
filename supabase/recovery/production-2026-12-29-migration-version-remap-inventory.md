@@ -315,3 +315,59 @@ These counts are point-in-time observations, not a guarantee of future values. T
 ## Correction log — 2026-12-29
 
 A fresh direct read-only query of production migration version `20261123091305` retrieved the complete `statements` array. Comparing it with local `20261123230000_enforce_lesson_completion_prefix.sql` after removing SQL line comments and normalizing whitespace produced identical SQL bodies. The previous enrollment-guard divergence finding was incorrect and is superseded by the correction above. The raw texts are not byte-identical because comments and formatting differ. The duplicate local timestamp collision remains unresolved; no migration remapping, repair, replay, or database write was performed.
+
+
+---
+
+## Current production catalog reconciliation — 2027-01-01
+
+**Read-only verification against the production catalog.** This section classifies the current effects of the earlier production-only migration records. It does not reconstruct their original migration files or authorize history repair.
+
+### RPC and enrollment chain
+
+- The current `enroll_in_course(text)` preserves an already-completed enrollment rather than resetting it, checks that the account is email- or phone-verified (unless site owner), and uses a security-definer function with an empty `search_path`.
+- The current `complete_lesson(text,text)` likewise accepts email- or phone-verified accounts, checks active/completed enrollment, applies sequential lesson completion, and has an empty `search_path`.
+- `student_has_enrollment(text)` exists as a security-definer function with an empty `search_path`.
+- `can_read_lesson_content(text,text)` checks active/completed enrollment before lesson order. Its current function definition has an empty `search_path`.
+- The current admin account listing reports verification as email-confirmed **or** phone-confirmed; its function is security-definer with an empty `search_path`.
+- Current enrollment/progress policies are action-specific; student SELECT policies scope rows to `auth.uid()`, with separate owner policies. The broad historical owner policies are not present under their former names.
+
+These observations are consistent with the final behavior of several early enrollment, completion, search-path, and RLS migrations. They are current-state observations, not proof of every historical intermediate transition.
+
+### Indexes and policy optimization
+
+The current catalog contains the course foreign-key indexes on `enrollments(course_id)` and `lesson_progress(course_id)`, plus `lesson_content(course_id)`. The current RLS predicates use initplan-friendly scalar `(SELECT auth.uid())` forms in the inspected student-row policies. This is consistent with the corresponding optimization migrations.
+
+### Quiz-result table naming clarification
+
+The production table is `public.lesson_quiz_results`, not `public.quiz_results`. The table exists, has RLS enabled, and its SELECT/INSERT/UPDATE/DELETE policies scope student rows to `auth.uid()`, with a separate site-owner exception. The earlier query against the assumed name `quiz_results` returned no table; that was a naming mismatch, not evidence that quiz-result storage is absent.
+
+### Academic feedback, reactions, site feedback, and library
+
+- `academic_feedback` has RLS enabled and currently permits authenticated INSERT for the user's own row; public SELECT remains intentionally removed by the later privacy migration.
+- `academic_reaction_totals` is the public-readable aggregate table. Individual `academic_reactions` rows remain user-scoped.
+- `site_feedback_submissions` permits pending submissions subject to input constraints and allows public reads only for approved submissions; moderation remains owner-controlled.
+- `library_books` allows public reads of published books and owner reads/writes through separate policies.
+
+These catalog facts are consistent with the later privacy and access-control sequence already described above. They are not a blanket security certification.
+
+### Kelhuri course runtime boundary
+
+The production course registry contains `kelhuri-grammar-20` (20 lessons) and `kelhuri-orthography-12` (12 lessons). The current `complete_lesson` RPC explicitly recognizes both course IDs and their lesson-key patterns.
+
+The production `lesson_content` table currently contains 139 rows for the Kurmanji/other registered content paths, but no rows for either Kelhuri course. The Kelhuri lessons are delivered as static HTML pages; their progress scripts read the user's own `lesson_progress` rows and submit completion through `complete_lesson`. Therefore, the absence of Kelhuri rows in `lesson_content` is not, by itself, evidence that the static course pages are unavailable.
+
+One forward-compatibility note: `can_read_lesson_content(text,text)` currently has a lesson-order branch for `kelhuri-grammar-20`, but not `kelhuri-orthography-12`. Since the orthography course currently has no `lesson_content` rows and uses static HTML, this audit did not establish a current student-facing failure from that omission. If Kelhuri orthography content is ever moved into `lesson_content`, the read-gate branch must be added and tested before that move.
+
+### Remaining owner-authority dependency
+
+The current `is_site_owner()` predicate still has an email-based fallback in addition to the `site_owners` registry. The literal is intentionally omitted. The registry is therefore not the sole authority today. This remains a governance decision and must not be changed without a separately reviewed transition preserving authorized access.
+
+### Reconciliation outcome
+
+- The 33 records without direct local-file matches remain **unmapped as source files**; current catalog state provides evidence that several of their effects are present or superseded.
+- Current-state equivalence does not recover original migration bytes, prove historical ordering, or establish that a proposed version remap is safe.
+- The 22 byte-exact SQL candidates and one normalized SQL-equivalence candidate remain candidates only.
+- The duplicate local version prefix `20261123230000` remains unresolved.
+- Supabase Preview still fails with `Remote migration versions not found in local migrations directory.`; the latest Pages build/deploy and live route probe succeeded independently.
+- No production or test database objects, migration history, policies, grants, functions, data, settings, or secrets were changed. No student-row data was queried.
