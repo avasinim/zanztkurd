@@ -63,6 +63,16 @@ jobs:
               if path.endswith("/index.html"):
                   for term in ("دستور زبان کوردی", "٢٠ وانە"):
                       if term not in body: failures.append(f"{path}: missing {term}")
+                  expected_card_titles = (
+                      "مبانی دستور زبان و طبقه‌بندی واژه‌ها",
+                      "ساخت واژه و تکواژ",
+                      "اسم و ویژگی‌های دستوری آن",
+                      "عدد و معرفه و نکره",
+                  )
+                  for title in expected_card_titles:
+                      if title not in body: failures.append(f"{path}: missing Persian lesson-card title: {title}")
+                  if body.count('href="lesson-') != 20:
+                      failures.append(f"{path}: expected exactly 20 lesson cards")
                   for n in range(1, 21):
                       if f"lesson-{n:02}.html" not in body: failures.append(f"{path}: missing lesson {n:02}")
               elif path == "learning.html":
