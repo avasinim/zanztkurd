@@ -189,3 +189,16 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - The second- and third-person plural forms in the بیستن example are homophonous/identical in form and require the pronoun or context for disambiguation.
   - The vowel-contact note is limited to the cited pattern and is not stated as a universal phonological rule for every verb.
   - Student-facing lesson contains no bibliography, page references, or source names; bibliography remains reserved for lesson 20.
+
+## Lesson 12 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, sections ۳-۱۶ تا ۳-۱۷ on simple past indicative, PDF pp. 79–81 (printed pp. 69–71), Library evidence previously inspected for lesson 10 (source register entry above; refs turn161file0, turn161file1, turn161file4, turn161file6).
+- Direct evidence:
+  - Simple past paradigms distinguish intransitive simple verbs from transitive active simple verbs.
+  - Intransitive paradigm from کەوتن /kawtin/: کەوتم /kawt-im/, کەوتی /kawt-ī/, کەوت /kawt/, کەوتین /kawt-īn/, کەوتن /kawt-in/ for both second and third plural.
+  - Transitive active paradigm from خستن /xistin/: خستم /xist-im/, خستت /xist-it/, خستی /xist-ī/, خستمان /xist-mān/, خستتان /xist-tān/, خستیان /xist-yān/.
+  - The source therefore supports distinct person-marker patterns for these two verb classes in the simple past indicative.
+- Caution / scope:
+  - The lesson is limited to simple past indicative, simple intransitive and simple transitive active verbs. It does not describe all past tenses or all voices.
+  - The lesson does not treat the transitive active paradigm as universal for passive verbs or compound predicates.
+  - The identical second- and third-person plural intransitive forms are disambiguated by context or an expressed pronoun.
+  - No source titles, page numbers or bibliography appear in the student-facing lesson; references remain reserved for lesson 20.
