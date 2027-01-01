@@ -112,3 +112,25 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
   text-align: left !important;
   unicode-bidi: isolate;
 }
+
+/* Consistent script alignment across all lesson content:
+   Arabic-based writing (Sorani and Arabic) is RTL/right-aligned;
+   Latin reading aids are LTR/left-aligned. */
+.lesson-page .lesson-body p:not([dir="ltr"]),
+.lesson-page .lesson-body li:not([dir="ltr"]),
+.lesson-page .lesson-body h2:not([dir="ltr"]),
+.lesson-page .lesson-body h3:not([dir="ltr"]),
+.lesson-page .lesson-body h4:not([dir="ltr"]),
+.lesson-page .lesson-body th:not(.latin):not([dir="ltr"]),
+.lesson-page .lesson-body td:not(.latin):not([dir="ltr"]) {
+  direction: rtl !important;
+  text-align: right !important;
+}
+.lesson-page .lesson-body .latin,
+.lesson-page .lesson-body [dir="ltr"],
+.lesson-page .lesson-body td.latin,
+.lesson-page .lesson-body th.latin {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate;
+}
