@@ -174,3 +174,18 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - Source distinguishes 2sg and 3sg by different markers in transitive verbs; the lesson retains this distinction and notes zero marking for 3sg in the intransitive past pattern.
   - Orthographic and phonological forms are kept as in the cited source; identical 2pl and 3pl intransitive past forms are disambiguated by context.
   - No source names, page references or bibliography appear in the student-facing lesson; references remain internal for the bibliography at lesson 20.
+
+## Lesson 11 source inspection and claims audit
+- Main source: *آموزش زبان کردی*, lesson 7, “صرف زمان حال ساده”, PDF page 44 (uploaded Library file *آموزش زبان کردی.pdf*, ref turn3file0; page image inspected as turn4file0).
+- Direct evidence:
+  - The source defines حال ساده as a verb form for an event occurring in the present or expressing a fact.
+  - The stated construction rule is پیشوند «دە» + بن حال + شناسه.
+  - The source table gives the same present-tense person markers for لازم and متعدی verbs: first singular ـم, second singular ـی, third singular ـێ, first plural ـین, second plural ـن, third plural ـن.
+  - The source illustrates the paradigm with بیستن, whose present stem is بیس: من دەبیسم، تۆ دەبیسی، ئەو دەبیسێ، ئێمە دەبیسین، ئێوە دەبیسن، ئەوان دەبیسن.
+  - It notes that when a present stem ends in the vowel represented by «ە», adjacent vowels are not both pronounced; with بردن and present stem بە, the third-person singular appears as ئەو دەبە rather than retaining an additional ی.
+- Caution / scope:
+  - Lesson follows the exact present-simple pattern and examples in this source; it does not generalize the markers to other tenses or moods.
+  - The source presents the same marker set for لازم and متعدی in this tense; this must not be confused with the different marker sets in simple past (lesson 10).
+  - The second- and third-person plural forms in the بیستن example are homophonous/identical in form and require the pronoun or context for disambiguation.
+  - The vowel-contact note is limited to the cited pattern and is not stated as a universal phonological rule for every verb.
+  - Student-facing lesson contains no bibliography, page references, or source names; bibliography remains reserved for lesson 20.
