@@ -371,3 +371,52 @@ The current `is_site_owner()` predicate still has an email-based fallback in add
 - The duplicate local version prefix `20261123230000` remains unresolved.
 - Supabase Preview still fails with `Remote migration versions not found in local migrations directory.`; the latest Pages build/deploy and live route probe succeeded independently.
 - No production or test database objects, migration history, policies, grants, functions, data, settings, or secrets were changed. No student-row data was queried.
+
+
+---
+
+## Name-only migration alignment inventory — 2027-01-01
+
+A fresh read-only comparison of the Production migration ledger with the filenames currently present in `main` was performed using the migration basename only. This is a filename-indexing aid, not a SQL equivalence test and not a migration-history repair plan.
+
+- Production ledger entries inspected: **66**.
+- Local SQL migration files inspected: **37**.
+- Remote/local basename matches: **22**.
+- Production entries with no same-basename local file: **44**.
+- Local files with no same-basename Production entry: **15**.
+
+### Same-basename pairs
+
+| Production ledger version | Migration name | Local filename version |
+|---|---|---|
+| `20261007152000` | `admin_dashboard` | `20261007152000` |
+| `20261007160000` | `change_owner_email` | `20261007160000` |
+| `20261010052621` | `allow_site_owner_to_bypass_lesson_prerequisite` | `20261010070000` |
+| `20261010053512` | `remove_duplicate_lesson_navigation_from_content` | `20261010080000` |
+| `20261010053830` | `align_lesson_content_owner_rls` | `20261010090000` |
+| `20261010053905` | `enforce_sequential_lesson_content_access` | `20261010091000` |
+| `20261010073609` | `restrict_anon_lesson_access_rpc` | `20261010073609` |
+| `20261010073644` | `index_lesson_content_course_id` | `20261010073644` |
+| `20261010074016` | `count_phone_verified_accounts_in_admin` | `20261010074200` |
+| `20261011104927` | `align_course_2_to_source_lessons_25_27` | `20261011104927` |
+| `20261013085913` | `admin_progress_reporting_consistency` | `20261013085913` |
+| `20261024122051` | `add_kurmanji_courses_and_protected_lessons` | `20261024122051` |
+| `20261123085602` | `correct_course2_lesson05_ezafe_clarity` | `20261123190000` |
+| `20261123085718` | `enrich_course2_lesson07_pronouns_ergativity` | `20261123200000` |
+| `20261123085909` | `fix_course2_lessons09_11_sorani_spelling` | `20261123210000` |
+| `20261123090640` | `sync_kurmanji_course1_content` | `20261123220000` |
+| `20261123091305` | `enforce_lesson_completion_prefix` | `20261123230000` |
+| `20261123091515` | `fix_course2_lesson01_spelling` | `20261123233000` |
+| `20261123092131` | `fix_course2_lesson03_ezafe_table_headings` | `20261123230000` |
+| `20261123092625` | `standardize_course1_sorani_spelling` | `20261123234000` |
+| `20261226124934` | `enable_kelhuri_grammar_progress` | `20261226124934` |
+| `20261230140400` | `activate_kelhuri_orthography_12_progress` | `20261230140400` |
+
+### Interpretation and hard stops
+
+- The pairs above are matched by basename only. A matching name does **not** establish that the SQL bodies are identical, that the local file is the original source, or that replaying it would be safe.
+- Several pairs have different version prefixes. In particular, both `enforce_lesson_completion_prefix` and `fix_course2_lesson03_ezafe_table_headings` currently use local prefix `20261123230000`. This is a duplicate local version collision and makes a mechanical remap unsafe.
+- The 44 Production-only names and 15 local-only names are retained as separate unresolved sets. A local-only name may be a renamed or reconstructed source; a Production-only name may have an equivalent effect in a differently named local file or in later catalog state. Neither inference is established by names alone.
+- This inventory does not replace the earlier SQL-body comparison (22 byte-exact candidates plus one normalized SQL-equivalence candidate) or the current-catalog reconciliation. Those are separate evidence classes and must not be added together as if they were independent migration counts.
+- No migration was renamed, fabricated, replayed, repaired, applied, or deleted. No database object, setting, grant, policy, student record, or secret was changed or queried for this filename comparison.
+
