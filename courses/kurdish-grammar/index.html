@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>دستور زبان کوردی | ئەکادێمیای ئاڤاشین</title>
-<meta name="description" content="چوارچێوەی کۆرس بۆ فێربونی دستور و ڕێزمانی زمانی کوردی. لیستی وانەکان پاش وەرگرتنی کتێبەکان پڕ دەکرێتەوە.">
+<meta name="description" content="کۆرسی ئەکادێمیی دستور و ڕێزمانی کوردی ناوەندی/سۆرانی، لە ٢٠ وانەدا.">
 <link rel="canonical" href="https://avasinim.github.io/zanztkurd/courses/kurdish-grammar/index.html">
 <link rel="stylesheet" href="../../style.css?v=20261015-social-compact-final">
 <style>
@@ -15,14 +15,21 @@ body{margin:0;background:#f2f0e9;color:#202b25;font-family:"Noto Naskh Arabic",T
 .course-hero:after{content:"";position:absolute;width:280px;height:280px;left:-90px;bottom:-190px;border:1px solid rgba(215,196,155,.22);border-radius:50%;box-shadow:0 0 0 30px rgba(215,196,155,.04),0 0 0 65px rgba(215,196,155,.03)}
 .course-kicker{color:#d7c49b;font-size:.82rem;font-weight:800}
 .course-hero h1{position:relative;z-index:1;margin:12px 0;font-size:clamp(1.8rem,5vw,3.1rem);line-height:1.5}
-.course-hero p{position:relative;z-index:1;max-width:760px;margin:0;color:rgba(248,245,236,.78);line-height:2}
+.course-hero p{position:relative;z-index:1;max-width:760px;margin:0;color:rgba(248,245,236,.82);line-height:2}
 .course-body{margin-top:22px;padding:26px;border:1px solid rgba(49,83,68,.14);border-radius:18px;background:#fffefa}
 .course-body h2{margin:0 0 8px;color:#284333;font-size:1.35rem}
-.course-body p{margin:0;color:#647168;line-height:2}
-.course-empty{margin-top:18px;padding:22px;border:1px dashed rgba(49,83,68,.3);border-radius:14px;background:#f5f4ee}
-.course-empty strong{display:block;margin-bottom:7px;color:#315344}
+.course-intro{margin:0;color:#647168;line-height:2}
+.course-meta{display:flex;flex-wrap:wrap;gap:9px;margin:18px 0 22px}
+.course-meta span{padding:7px 12px;border:1px solid rgba(49,83,68,.18);border-radius:999px;background:#f5f4ee;color:#315344;font-size:.9rem;font-weight:700}
+.lesson-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:18px}
+.lesson-card{display:flex;gap:14px;align-items:flex-start;min-width:0;padding:16px;border:1px solid rgba(49,83,68,.14);border-radius:14px;background:#fff}
+.lesson-number{display:grid;place-items:center;flex:0 0 38px;width:38px;height:38px;border-radius:11px;background:#e9eee8;color:#284333;font-weight:800}
+.lesson-copy{min-width:0}
+.lesson-copy h3{margin:0 0 5px;color:#263d30;font-size:1.02rem;line-height:1.7}
+.lesson-copy p{margin:0;color:#68746b;font-size:.9rem;line-height:1.8}
+.course-note{margin-top:20px;padding:15px 17px;border-right:3px solid #a77a4d;border-radius:8px;background:#f7f4ed;color:#59645c;line-height:1.9;font-size:.92rem}
 .course-back{display:inline-flex;margin-top:20px;padding:11px 16px;border:1px solid #315344;border-radius:10px;background:#315344;color:#fff!important;text-decoration:none;font-weight:800}
-@media(max-width:600px){.course-shell{padding:28px 14px 56px}.course-hero{padding:25px 21px}.course-body{padding:20px}}
+@media(max-width:680px){.course-shell{padding:28px 14px 56px}.course-hero{padding:25px 21px}.course-body{padding:20px}.lesson-grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -32,8 +39,31 @@ body{margin:0;background:#f2f0e9;color:#202b25;font-family:"Noto Naskh Arabic",T
 <button class="v2-menu" id="menuBtn" aria-label="مینیۆ">☰</button></div>
 <div class="v2-mobile-menu" id="mobileMenu"><a href="../../learning.html">فێربون</a><a href="../../lessons/catalog.html">وانەکان</a><a href="../../library.html">کتێب‌خانە</a></div></header>
 <main class="course-shell">
-<section class="course-hero"><span class="course-kicker">آموزش زبان کوردی · کۆرسی ٢ · ڕێزمان</span><h1>دستور زبان کوردی</h1><p>ئەم کۆرسە بۆ ڕێک‌خستنی بابەتەکانی دەستور و ڕێزمانی زمانی کوردییە. پلانی وانەکان لەسەر بنەمای کتێب و سەرچاوەکان دادەڕێژرێت.</p></section>
-<section class="course-body" aria-labelledby="courseContentTitle"><h2 id="courseContentTitle">وانەکانی کۆرس</h2><p>چوارچێوەی کۆرس بۆ فێربونی دستور و ڕێزمانی زمانی کوردی. لیستی وانەکان پاش وەرگرتنی کتێبەکان پڕ دەکرێتەوە.</p>
-<div class="course-empty"><strong>ناوەڕۆکی وانەکان دواتر زیاد دەکرێت.</strong><p>پاش وەرگرتنی کتێب و سەرچاوەکان، وانەکان بە پشتبەستن بە ناوەڕۆکی ئەو کتێبانە و بە ڕێک‌خستنی قۆناغ‌بەقۆناغ ئامادە دەکرێن. لەم قۆناغەدا هیچ وانە یان نموونەیەکی بێ‌سەرچاوە دانەنراوە.</p></div>
+<section class="course-hero"><span class="course-kicker">آموزش زبان کوردی · کۆرسی ٢ · ڕێزمان</span><h1>دستور زبان کوردی</h1><p>کۆرسێکی زانستی بۆ ناسین و شیکردنەوەی پێکهاتەی وشە، صرفی کردار و ڕێکخستنی ڕستە لە کوردی ناوەندی/سۆرانیدا.</p></section>
+<section class="course-body" aria-labelledby="courseContentTitle"><h2 id="courseContentTitle">پلانی ٢٠ وانەی کۆرس</h2><p class="course-intro">وانەکان لە بنەماکانی ڕێزمانەوە دەست پێدەکەن و بەرەو مۆرفۆلۆژی، صرفی کردار و سینتاکس دەڕۆن. هەر وانەیەک بە پێناسە، ڕوونکردنەوەی زاراوە، نموونەی زمانەوانی و شیکردنەوەی پێکهاتەکان پەرەی پێدەدرێت.</p>
+<div class="course-meta"><span>٢٠ وانە</span><span>ئاستی ئەکادێمی</span><span>کوردی ناوەندی / سۆرانی</span></div>
+<div class="lesson-grid">
+<article class="lesson-card"><span class="lesson-number">١</span><div class="lesson-copy"><h3>بنەماکانی ڕێزمان و پۆلەکانی وشە</h3><p>ڕێزمان، مۆرفۆلۆژی و سینتاکس؛ یەکە زمانەوانییەکان و پۆلێنکردنی وشە.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">٢</span><div class="lesson-copy"><h3>پێکهاتەی وشە و مۆرفیم</h3><p>بنەڕەت، پاشگر و پێشگر؛ مۆرفیمی ئازاد و بەستراو و ڕۆڵیان لە دروستکردنی وشە.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">٣</span><div class="lesson-copy"><h3>ناو و تایبەتمەندییە ڕێزمانییەکانی</h3><p>پێناسەی ناو، پۆلە واتایی و ڕێزمانییەکان و شوێنی ناو لە پێکهاتەی ڕستەدا.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">٤</span><div class="lesson-copy"><h3>ژمارە و ناسراوی و نەناسراوی</h3><p>نیشانەکانی تاک و کۆ و شێوازی دیاریکردنی ناو لە دەربڕین و ڕستەدا.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">٥</span><div class="lesson-copy"><h3>وشەسازی و ناوی لێکدراو</h3><p>وشەی سادە و ئاڵۆز؛ پێکهاتەی ناوی لێکدراو، هەستە و پەیوەندیی واتایی نێوان پێکهێنەرەکان.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">٦</span><div class="lesson-copy"><h3>جێناو و جۆرەکانی</h3><p>جێناوی کەسی و ئاماژە و پرسیاری و خاوەندارێتی و بەکارهێنانیان لە ڕستەدا.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">٧</span><div class="lesson-copy"><h3>سەرچاوە و بنەڕەتی کردار</h3><p>پێکهاتەی سەرچاوە، بنەڕەتی کردار و پەیوەندییان بە دروستکردنی شێوەی صرفکراوەوە.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">٨</span><div class="lesson-copy"><h3>کرداری سادە و لێکدراو</h3><p>پێکهاتەی کردارەکان، کردارە هاوپێکەکان و ڕۆڵی بەشەکانیان لە واتا و ڕێزماندا.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">٩</span><div class="lesson-copy"><h3>کرداری تێپەڕ و ناتێپەڕ</h3><p>پەیوەندی کردار بە بەرکار و پێوەرەکانی جیاکردنەوەی کردارە تێپەڕ و ناتێپەڕەکان.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">١٠</span><div class="lesson-copy"><h3>کەس و ڕێککەوتنی کردار</h3><p>کەسی یەکەم، دووەم و سێیەم؛ ناسینەوەی نیشانەکانی کەس و ژمارە لە کرداردا.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">١١</span><div class="lesson-copy"><h3>کاتی ئێستا و شێوەکانی صرف</h3><p>بنەمای دروستکردنی کاتی ئێستا و گۆڕانی کردار بەپێی کەس و ژمارە.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">١٢</span><div class="lesson-copy"><h3>کاتی ڕابردوو و شێوەکانی</h3><p>پێکهاتە و صرفی ڕابردوو و جیاوازیی شێوەکانی بە پێی جۆری کردار.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">١٣</span><div class="lesson-copy"><h3>ڕابردووی نزیک و دوور</h3><p>شێوەکانی ڕابردوو، پەیوەندییان بە کات و ڕووداو و جیاوازییە ڕێزمانییەکان.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">١٤</span><div class="lesson-copy"><h3>داهاتوو و شێوەی مەرجی</h3><p>دروستکردنی داهاتوو و دەربڕینی مەرج و ئەگەری ڕوودان.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">١٥</span><div class="lesson-copy"><h3>فەرمان، نەفی و شێوەی داواکاری</h3><p>شێوەی فەرمان و نەفی‌کردنی کردار و شێوەکانی داوا و ئارەزوو.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">١٦</span><div class="lesson-copy"><h3>هاوەڵناو و پێکهاتەی وەسفی</h3><p>جۆر و تایبەتمەندیی هاوەڵناو و پەیوەندییەکەی بە ناوەوە.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">١٧</span><div class="lesson-copy"><h3>پیت و ئاوەڵکار و پەیوەندییە ڕێزمانییەکان</h3><p>ئەرکی پیت و ئاوەڵکار و کاریگەرییان لە واتا و پەیوەندیی نێوان پێکهاتەکاندا.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">١٨</span><div class="lesson-copy"><h3>پێکهاتە سەرەکی و لاوەکییەکانی ڕستە</h3><p>بکەر، بەرکار و تەواوکەر؛ دیاریکردنی ئەرکی هەر پێکهاتەیەک لە ڕستەدا.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">١٩</span><div class="lesson-copy"><h3>جۆرەکانی ڕستە و پەیوەندیی ڕستەکان</h3><p>ڕستەی سادە و ئاڵۆز؛ ڕستەی سەربەخۆ و پەیوەست و پێکهاتەی ناوەوەیان.</p></div></article>
+<article class="lesson-card"><span class="lesson-number">٢٠</span><div class="lesson-copy"><h3>شیکردنەوەی مۆرفۆلۆژی و سینتاکسی</h3><p>شیکردنەوەی هەنگاو بە هەنگاوی وشە و ڕستە و کۆکردنەوەی زاراوە و سەرچاوەکانی کۆرس.</p></div></article>
+</div>
+<div class="course-note">تێبینی: ئەم لیستە چوارچێوەی وانەکانە. ناوەڕۆکی هەر وانە پێش بڵاوکردنەوە بەراورد و پشکنینی سەرچاوەیی دەکرێت؛ بۆیە هیچ نموونەیەکی داهێنراو و هیچ یاسایەکی بێ بەڵگە وەک ڕاستیی سەرچاوەیی پیشان نادرێت.</div>
 <a class="course-back" href="../../learning.html#kurdishEducationTitle">گەڕانەوە بۆ آموزش زبان کوردی ←</a>
 </section></main><script src="../../script.js?v=20261017-translation-fix2"></script></body></html>
