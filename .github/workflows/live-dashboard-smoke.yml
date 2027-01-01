@@ -282,7 +282,9 @@ jobs:
                   grep -Fq 'خانوو' "$file" || { path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-14.html ]; then
-                  grep -Fq 'شێر' "$file" || { path_ok=0; ok=0; }
+                  grep -Fq 'لێوئاڵ' "$file" || { echo "Lesson 14 must retain the source-attested لێوئاڵ example"; path_ok=0; ok=0; }
+                  grep -Fq 'پێشەکی' "$file" || { echo "Lesson 14 must retain the source-attested پێشەکی example"; path_ok=0; ok=0; }
+                  grep -Fq 'dir="ltr"' "$file" || { echo "Lesson 14 must preserve left-to-right Latin reading guidance"; path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-15.html ]; then
                   for term in 'ڤیکتۆر هۆگۆ' 'ڤیدیۆ' 'ڤۆڵڤۆ'; do grep -Fq "$term" "$file" || { path_ok=0; ok=0; }; done
