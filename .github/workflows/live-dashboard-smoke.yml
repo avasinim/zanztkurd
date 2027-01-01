@@ -265,8 +265,8 @@ jobs:
                   grep -Fq 'پاوەیی' "$file" || { echo "Lesson 7 must retain the source-backed Pawa nisbat example"; path_ok=0; ok=0; }
                   grep -Fq '<td dir="rtl">سلێمانی</td>' "$file" || { echo "Lesson 7 must retain the source-backed y-final nisbat example"; path_ok=0; ok=0; }
                   grep -Fq 'بدون افزودن ی تازه' "$file" || { echo "Lesson 7 must state that nisbat adds no extra y to a y-final base"; path_ok=0; ok=0; }
-                  grep -Fq 'سلێمانییش' "$file" || { echo "Lesson 7 must distinguish the yish suffix example from nisbat"; path_ok=0; ok=0; }
-                  grep -Fq 'این نمونه را نباید با ساخت ی نسبت یکی دانست' "$file" || { echo "Lesson 7 must distinguish suffix yish from nisbat y"; path_ok=0; ok=0; }
+                  grep -Fq 'کوردی+ ش = کوردیش' "$file" || { echo "Lesson 7 must retain the exact yish suffix example"; path_ok=0; ok=0; }
+                  grep -Fq 'این نمونه را نباید با ساخت [ی] نسبت یکی دانست' "$file" || { echo "Lesson 7 must distinguish suffix yish from nisbat y"; path_ok=0; ok=0; }
                   if grep -Fq '<td dir="rtl">نووسیی</td>' "$file"; then echo "Lesson 7 must not present a verb form in the nisbat-y example table"; path_ok=0; ok=0; fi
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-09.html ]; then
