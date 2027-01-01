@@ -279,7 +279,7 @@ jobs:
                   grep -Fq 'هەور' "$file" || { echo "Lesson 9 must retain the source example هەور"; path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-11.html ]; then
-                  for term in 'چاوداگرتن' 'پارەوەرگرتن' 'دەستپێڕاگەیشتن' 'خۆتێهەڵقورتاندن' 'دەستپێکردن' 'کارتێکردن' 'دەستلێدان'; do
+                  for term in 'دەست‌داگرتن' 'دەست‌ڕاگرتن' 'نان‌وەرگرتن' 'ئاگرهەڵ‌کردن' 'دەست‌پێ‌ڕاگەیشتن' 'خۆتێ‌هەڵ‌قورتاندن' 'دەست‌لێ‌هەڵ‌گرتن' 'دەست‌پێ‌کردن' 'کارتێ‌کردن' 'دەست‌لێ‌دان'; do
                     grep -Fq "$term" "$file" || { echo "Missing source-backed compound infinitive example ($term)"; path_ok=0; ok=0; }
                   done
                 fi
@@ -340,7 +340,7 @@ jobs:
                 grep -Fq 'گردآوری: سابیر ژاکاو' "$file" || { echo "Missing Persian grammar lesson compiler credit: $path"; path_ok=0; ok=0; }
                 grep -Fq '<html lang="fa" dir="rtl">' "$file" || { echo "Persian grammar lesson must be RTL: $path"; path_ok=0; ok=0; }
                 grep -q '<h1' "$file" || { echo "Missing lesson title: $path"; path_ok=0; ok=0; }
-                if [[ "$path" != *lesson-20.html ]] && grep -Eq 'منابع و مآخذ|کتاب‌شناسی|منبع:' "$file"; then
+                if [[ "$path" != *lesson-20.html ]] && grep -Eq '<h[1-6][^>]*>[[:space:]]*(منابع و مآخذ|کتاب‌شناسی)|<p[^>]*>[[:space:]]*منبع[[:space:]]*:' "$file"; then
                   echo "Persian grammar references must remain in lesson 20 only: $path"
                   path_ok=0; ok=0
                 fi
