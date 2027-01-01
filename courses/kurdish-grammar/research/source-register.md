@@ -159,3 +159,18 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - Transitivity is independent of the simple/compound structural classification. A compound verb may have a base whose transitivity affects the placement of person markers; lesson wording notes this limited interaction without conflating the two classifications.
   - Evidence follows the cited Middle Kurdish/Sorani grammatical description and is not generalized to every Kurdish variety.
   - No sources, page references, or bibliography appear in the student-facing lesson; the bibliography remains reserved for lesson 20.
+
+
+## Lesson 10 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, section ۱-۲۹ on personal pronouns (PDF pp. 56–57; printed pp. 46–47), and sections ۳-۱۶ تا ۳-۱۷ on simple past indicative conjugation (PDF pp. 79–81; printed pp. 69–71), Library ref turn161file0 and search refs turn161file1, turn161file4, turn161file6.
+- Direct evidence:
+  - Personal pronouns distinguish speaker, addressee and third person, each singular/plural; the source lists من، تۆ، ئەو، ئێمە، ئێوە، ئەوان (PDF p. 57; turn161file0).
+  - Simple past indicative is formed by removing the infinitive marker and adding the corresponding personal pronoun/marker (PDF p. 79).
+  - Intransitive simple verbs in this tense use markers represented as -im, -ī, zero (3sg), -īn, -in, -in. Source examples from کەوتن /kawtin/: کەوتم /kawt-im/ ‘I fell’; کەوتی /kawt-ī/ ‘you fell’; کەوت /kawt/ ‘he/she fell’; کەوتین /kawt-īn/ ‘we fell’; کەوتن /kawt-in/ ‘you (pl.) fell’; کەوتن /kawt-in/ ‘they fell’ (PDF p. 79).
+  - Transitive active simple verbs use a different set: -im, -it, -ī, -mān, -tān, -yān. Examples from خستن /xistin/: خستم /xist-im/ ‘I threw’; خستت /xist-it/ ‘you threw’; خستی /xist-ī/ ‘he/she threw’; خستمان /xist-mān/ ‘we threw’; خستتان /xist-tān/ ‘you (pl.) threw’; خستیان /xist-yān/ ‘they threw’ (PDF pp. 80–81).
+  - Intransitive compounds with an intransitive base take intransitive subject markers on the final component; an intransitive compound with a transitive base takes the transitive pattern on the first component. Example ڕا کردن /ṛā-kirdin/: ڕام کرد /ṛā-m-kird/ ‘I ran’; ڕات کرد /ṛā-t-kird/ ‘you ran’; ڕای کرد /ṛā-y-kird/ ‘he/she ran’ (PDF p. 80).
+- Caution / scope:
+  - Tables in the lesson are explicitly limited to simple past indicative, intransitive simple verbs and transitive active simple verbs, respectively. They are not presented as universal person suffixes for every tense, mood, voice or verb class.
+  - Source distinguishes 2sg and 3sg by different markers in transitive verbs; the lesson retains this distinction and notes zero marking for 3sg in the intransitive past pattern.
+  - Orthographic and phonological forms are kept as in the cited source; identical 2pl and 3pl intransitive past forms are disambiguated by context.
+  - No source names, page references or bibliography appear in the student-facing lesson; references remain internal for the bibliography at lesson 20.
