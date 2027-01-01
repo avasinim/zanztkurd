@@ -73,6 +73,8 @@ html[dir="rtl"],body{direction:rtl;text-align:right}
 .note{border-left:0;border-right:3px solid var(--copper);direction:rtl;text-align:right}
 th,td,th[dir="rtl"],td[dir="rtl"]{direction:rtl!important;text-align:right!important;unicode-bidi:plaintext}
 .latin,[dir="ltr"],td.latin,th.latin{direction:ltr!important;text-align:left!important;unicode-bidi:isolate}
+/* Kurdish-script examples may be left-aligned without changing their RTL script direction. */
+.sorani-left{direction:rtl!important;text-align:left!important;unicode-bidi:plaintext;display:inline-block;min-width:100%;}
 .lesson-page .lesson-nav a:last-child,.lesson-page .lesson-nav a:nth-child(2){text-align:right}
 .lesson-page .lesson-nav{direction:rtl}
 .lesson-page .lesson-nav a{direction:rtl}
@@ -83,6 +85,9 @@ th,td,th[dir="rtl"],td[dir="rtl"]{direction:rtl!important;text-align:right!impor
 [dir="rtl"]{direction:rtl!important;text-align:right!important;unicode-bidi:plaintext}
 [dir="ltr"],.latin{direction:ltr!important;text-align:left!important;unicode-bidi:isolate}
 
+
+/* Kurdish-script examples can be left-aligned while retaining RTL character order. */
+.lesson-body .sorani-left[dir="rtl"],.lesson-body td.sorani-left[dir="rtl"]{direction:rtl!important;text-align:left!important;unicode-bidi:plaintext}
 
 /* Visible keyboard focus for lesson navigation and course links */
 a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 2px #fffefa}
