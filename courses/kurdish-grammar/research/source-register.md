@@ -217,3 +217,17 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - The shortened form is presented only as a documented variant of the cited participle marker, not a universal deletion rule.
   - The lesson treats present perfect and pluperfect only; it does not conflate them with simple past, past progressive or subjunctive past.
   - Student-facing lesson contains no source title, page number or bibliography; all bibliographic detail is retained here for lesson 20.
+
+## Lesson 14 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, sections ۳-۳۲ تا ۳-۳۸, PDF pp. 100–107 (printed pp. 90–97), Library evidence ref turn62file0; pages 100–106 inspected in turn63file0.
+- Direct evidence:
+  - The source defines the indicative present as /ʼa/ at the beginning of the verbal root plus the appropriate subject marker. It explicitly states that this form is shared by present and future and is assigned to either time by verbal or semantic context. Examples: ئێستا ئەچم بۆ قوتابخانە (“I am going now”) and سبەی ئەچم بۆ قوتابخانە (“I am going tomorrow”).
+  - The copular verb differs: the source gives distinct future forms with /ʼa-b/ and personal markers, including من مامۆستا ئەبم، تۆ مامۆستا ئەبی، ئەو مامۆستا ئەبێ، ئێمە مامۆستا ئەبین، ئێوە مامۆستا ئەبن، ئەوان مامۆستا ئەبن.
+  - The subjunctive present is formed with /bi/ before the verbal root and suitable subject markers. The source's paradigm for ڕوانین /ṛwānīn/ includes بڕوانم، بڕوانی، بڕوانێ، بڕوانین، بڕوانن. It also gives compound forms such as دابنیشم /dā-bi-nīš-im/.
+  - The source notes that /bi/ may be omitted in some compound verbs for phonetic/structural shortening; the lesson restricts this statement to some compounds rather than generalizing it.
+- Caution / scope:
+  - No separate future prefix is asserted for every lexical verb; the documented indicative form is shared between present and future and context distinguishes the reading.
+  - Future copular forms are presented separately from ordinary lexical-verb present/future forms.
+  - The subjunctive is treated as a mood, not as a synonym for future tense. The lesson only notes its use in conditional contexts and defers full clause-level conditional syntax to the syntax lessons; it does not invent a full conditional paradigm or unsupported example sentence.
+  - The unrelated Kurmanji grammar PDF in the Library was not used as evidence for this Sorani/Middle Kurdish lesson.
+  - Student-facing lesson contains no source title, page number or bibliography; bibliographic details remain in this internal register for lesson 20.
