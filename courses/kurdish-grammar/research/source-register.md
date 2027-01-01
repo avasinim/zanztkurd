@@ -48,3 +48,24 @@ This register records the evidence used to draft the student-facing lessons. Kee
 - Lessons 7–15: inspect source / verb chapters and the separate *آموزش زبان کردی* verb lessons.
 - Lessons 16–19: inspect adjective, particle, sentence components and sentence types.
 - Lesson 20: consolidate bibliography and source limitations.
+
+## Lesson 3 source inspection and claims audit
+- Source: *دستور زبان کردی [کردی میانی/سورانی]*, section “اسم”, PDF pages 50–53 (printed pages 40–43), file retrieved as turn28file0.
+- Directly supported classifications and examples:
+  - Common noun: پیاو، ژن، دار، ئەسپ.
+  - Proper noun: کوردستان، تاران، ئێران، شاخۆ.
+  - Concrete noun: پیاو، ژن، مەڕ.
+  - Abstract noun: ترس، هۆش، خەم.
+  - Definite forms: نامه‌کە، پیاوەکە; the source describes variant definite markers conditioned by the final sound.
+  - Indefinite forms: سێوێ، سێوێک; the source explains the indefinite marker and the additional unit marker.
+  - Singular: منداڵ، مەل، دار، بەرد.
+  - Plural: پیاوان، کوڕگەل; the source distinguishes suffixal plural and semantic plural without an overt plural suffix.
+- Lesson 3 simplifies the author's terminology into accessible Sorani explanations. It avoids presenting the author's full taxonomy as universally accepted and notes that noun classifications may cross-cut one another.
+- The lesson does not include the book title, author or page references in its student-facing content, consistent with the course rule that references appear only at the end of lesson 20.
+
+| Claim | Evidence | Treatment |
+|---|---|---|
+| Common/proper noun distinction | PDF p. 50–51 | Directly source-grounded |
+| Concrete/abstract noun distinction | PDF p. 51 | Directly source-grounded |
+| Definite and indefinite noun marking | PDF p. 51–52 | Directly source-grounded; marker allomorphy noted |
+| Singular/plural marking | PDF p. 53 | Directly source-grounded; semantic plural noted |
