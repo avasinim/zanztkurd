@@ -341,3 +341,11 @@ These sources extend the descriptive base with formal morphology, clitic analysi
 - The 2022 edited volume compares Kurdish varieties and includes Central and Southern Kurdish; every chapter's language variety and dataset must be respected.
 - The 2024 computational article concerns morphological generation and should not be treated as a comprehensive descriptive grammar.
 - The new sources are not used to silently rewrite the main descriptive framework of lessons 1–20. They provide a second analytical layer and identify topics requiring further evidence and examples.
+
+
+## Source-based example expansion in selected lessons
+- Lesson 2: examples `dexoyn` segmented as `de- + xo + -yn`, and the lexeme/word-form contrast `JIYAN / dejîm` and `XWARDIN / XWARDINEWE` are drawn from Ahmadi, *A Formal Description of Sorani Kurdish Morphology*, §4–§5. The manuscript uses Latin-based transcription; the lesson labels the script and does not present these as Arabic-script orthographic forms.
+- Lesson 6: `hat=îş=im`, `min=îş`, and `kitêb-êk=îş` illustrate the distribution of enclitic/endoclitic material in the same manuscript. The lesson uses them to discuss the affix/clitic diagnostic, not to claim a universally agreed analysis.
+- Lesson 12: `de-kew-în`, `de=yan-gir-în`, and `girt=man-in` illustrate different person-marker patterns across intransitive/transitive and present/past forms in Ahmadi's analysis. The lesson explicitly attributes the analysis to that source and warns against dialect-wide generalization.
+- Lesson 16: `gul î min`, `gul î ciwan`, `gul-êk î ciwan`, `gul-e ciwan-eke`, and `ew gul-e ciwan-ane` are used to add an Ezafe construction overview; `xas-e kew` and `kel-e pyaw` illustrate lexicalized adjective–noun patterns. These examples are presented as the source author's Latin-script data, not as a claim that all Sorani subvarieties use identical Ezafe allomorphy.
+- The above four lesson expansions are linked to Ahmadi's formal morphology manuscript and cross-checked against the general cautions in the clitic and dialect-variation literature. The manuscript's provisional status remains explicit in the lesson 20 bibliography and this register.
