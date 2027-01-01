@@ -27,7 +27,7 @@ body{margin:0;background:radial-gradient(700px 420px at 8% 12%,rgba(181,140,90,.
 .lesson-head{display:flex;align-items:flex-start;gap:16px;padding:23px 25px;background:linear-gradient(110deg,#20392e,#315344);color:#fff}
 .lesson-no{display:grid;place-items:center;flex:0 0 45px;height:45px;border:1px solid rgba(215,196,155,.45);border-radius:13px;background:rgba(215,196,155,.12);color:#e6d4b2;font-weight:800}
 .lesson-head small{display:block;color:#d7c49b;font-weight:750}
-.lesson-head h2{margin:3px 0 0;font:800 1.35rem/1.7 "Noto Kufi Arabic","Vazirmatn",sans-serif}
+.lesson-head h1{margin:3px 0 0;font:800 1.35rem/1.7 "Noto Kufi Arabic","Vazirmatn",sans-serif}
 .lesson-body{padding:25px}
 .lesson-body h3{margin:22px 0 8px;color:var(--forest);font:800 1.05rem "Noto Kufi Arabic",sans-serif}
 .lesson-body h3:first-child{margin-top:0}
@@ -67,7 +67,7 @@ td.latin,.latin{direction:ltr!important;text-align:left!important;unicode-bidi:i
 
 /* Script-aware alignment: Arabic-based scripts RTL; Latin LTR */
 html[dir="rtl"],body{direction:rtl;text-align:right}
-.hero,.hero h1,.hero p,.kicker,.hero-meta,.intro,.toc,.toc h2,.toc a,.lesson-head,.lesson-head small,.lesson-head h2,.lesson-body,.lesson-body h3,.lesson-body p,.lesson-body li,.lesson-footer,.lesson-page>p,.lesson-page .lesson-nav,.lesson-page .lesson-nav a,.av-foot{direction:rtl;text-align:right}
+.hero,.hero h1,.hero p,.kicker,.hero-meta,.intro,.toc,.toc h2,.toc a,.lesson-head,.lesson-head small,.lesson-head h1,.lesson-body,.lesson-body h3,.lesson-body p,.lesson-body li,.lesson-footer,.lesson-page>p,.lesson-page .lesson-nav,.lesson-page .lesson-nav a,.av-foot{direction:rtl;text-align:right}
 .lesson-body ul,.lesson-body ol{padding-right:22px;padding-left:0}
 .intro{border-left:0;border-right:4px solid var(--copper)}
 .note{border-left:0;border-right:3px solid var(--copper);direction:rtl;text-align:right}
@@ -90,6 +90,7 @@ th,td,th[dir="rtl"],td[dir="rtl"]{direction:rtl!important;text-align:right!impor
 .lesson-body .sorani-left[dir="rtl"],.lesson-body td.sorani-left[dir="rtl"]{direction:rtl!important;text-align:left!important;unicode-bidi:plaintext}
 
 /* Visible keyboard focus for lesson navigation and course links */
+.course-skip-link{position:absolute;top:8px;right:8px;z-index:10000;transform:translateY(-160%);padding:10px 16px;border:2px solid var(--forest);border-radius:8px;background:var(--white);color:var(--forest);font-weight:800;text-decoration:none}.course-skip-link:focus{transform:translateY(0);outline:3px solid var(--copper);outline-offset:3px}
 a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 2px #fffefa}
 .lesson-page .lesson-nav a:focus-visible,.toc a:focus-visible,.back:focus-visible{outline:3px solid #b38a58;outline-offset:4px}
 
