@@ -144,3 +144,18 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - The source's descriptions of where personal markers attach are conditioned by the transitivity and base type of the compound. The lesson explicitly avoids stating one universal position for all compound verbs.
   - The examples and categories are from the Middle Kurdish/Sorani descriptive framework in the cited grammar. The lesson does not generalize them to all Kurdish varieties.
   - No source names, page references, or bibliography are shown to students; references remain in this internal register for the final lesson 20 bibliography.
+
+
+## Lesson 9 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, sections ۳-۸ تا ۳-۱۰, PDF pages 77–78 (printed pp. 67–68), Library file ref turn134file1 and turn134file2; additional direct examples from the same grammar surfaced in search refs turn147file4 and turn147file6.
+- Direct evidence:
+  - The source divides the خاص/تام verb into لازم and متعدی (PDF p. 77).
+  - Intransitive verb: denotes the occurrence of an event in one of the three times without that event being performed upon a person or thing; examples: کهوتی /kawt-ī/ ‘you fell’, ئەکەوی /ʼa-kaw-ī/ ‘you fall’, بکەوە /bi-kaw-a/ ‘fall’ (PDF p. 78; turn134file2).
+  - Transitive verb: denotes an event issued by an agent and occurring upon a person or thing; examples: نووسیت /nūsīt/ ‘you wrote’, ئەنووسی /ʼa-nūs-ī/ ‘you write’, بنووسە /bi-nūs-a/ ‘write’ (PDF p. 78; turn134file2).
+  - Direct object is a noun or pronoun upon which the verb's action falls without an intervening preposition (section ۱-۶, PDF p. 143 / printed p. 133; turn147file6).
+  - Sentence example: کاوه کتێبێکی هێنا /kāwa kitēb-ē-k-ī hēnā/ ‘Kawa brought a book’ (PDF p. 78; turn134file2).
+- Caution / scope:
+  - The lesson distinguishes direct objects from prepositional complements and does not infer transitivity merely from the presence of a prepositional phrase.
+  - Transitivity is independent of the simple/compound structural classification. A compound verb may have a base whose transitivity affects the placement of person markers; lesson wording notes this limited interaction without conflating the two classifications.
+  - Evidence follows the cited Middle Kurdish/Sorani grammatical description and is not generalized to every Kurdish variety.
+  - No sources, page references, or bibliography appear in the student-facing lesson; the bibliography remains reserved for lesson 20.
