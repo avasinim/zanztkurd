@@ -13,9 +13,9 @@ A Laki-language translation is not required for this publication. Harsin speaker
 
 ## Published learner source files included in this release branch
 
-- Course 1: 9 numbered learner drafts plus 12 supplementary learner modules (21 files total).
-- Course 2: 40 numbered learner drafts plus 5 supplementary modules (45 files total).
-- Total: 66 Sorani learner-facing Markdown files.
+- Course 1: 9 numbered learner drafts, 11 active supplementary resources, and 1 excluded archival draft (21 files in the inventory; 20 active learner-facing links).
+- Course 2: 40 numbered learner drafts plus 5 supplementary modules (45 files and active learner-facing links).
+- Total: 66 Markdown files in the two course inventories; 65 are linked as learner-facing resources, and 1 Course 1 file is explicitly excluded as an inactive archive.
 - Each course page links directly to the public GitHub-rendered Markdown source. The pages distinguish numbered learner-draft IDs from formal syllabus numbering.
 
 The lesson drafts include learning material, examples, exercises, short tests, answer material, and source notes as recorded in the working branch's structural QA. The supplementary modules are explicitly identified as unnumbered support material.
@@ -29,7 +29,7 @@ The content is Sorani-language academic instruction about Laki, with the dialect
 ## Site integration
 
 - Updated `laki.html` to disclose Sorani learner content availability and remove the obsolete requirement that learner prose must be written in Laki.
-- Updated `laki-course-1.html` with links to 9 numbered lessons and 12 supplements.
+- Updated `laki-course-1.html` with links to 9 numbered lessons and 11 active supplementary resources; the separate archived duplicate is not linked.
 - Updated `laki-course-2.html` with links to 40 numbered drafts and 5 supplements.
 - Updated `scripts/validate_laki_pathway.py` to check the published Sorani content, expected lesson counts, all public source links, sitemap routes, and continued separation from `lessons/index.json`.
 - Existing Laki URLs are already present in `sitemap.xml`.
@@ -38,9 +38,9 @@ The content is Sorani-language academic instruction about Laki, with the dialect
 ## Static release checks performed
 
 Fetch-back from the release branch confirmed:
-- 66 learner files exist (Course 1: 21; Course 2: 45).
-- Course 1 page links all 21 Course 1 files, including its 9 numbered drafts.
-- Course 2 page links all 45 Course 2 files, including its 40 numbered drafts.
+- 66 files exist in the course inventories (Course 1: 21, comprising 9 numbered drafts, 11 active supplementary resources, and 1 excluded archive; Course 2: 45).
+- Course 1 page links 20 active resources (9 numbered drafts and 11 supplements); it does not link the excluded archive.
+- Course 2 page links all 45 resources (40 numbered drafts and 5 supplements).
 - Landing page and both course pages disclose Sorani learner content as published.
 - The two course URLs are present in the sitemap.
 - No Laki course entry was added to `lessons/index.json`.
@@ -70,5 +70,14 @@ Published routes:
 - `https://avasinim.github.io/zanztkurd/laki-course-2.html`
 
 The Pages deployment job reports success. A direct HTTP page read was not available through this assistant's web fetch, so this checkpoint records the successful deployment job and verified main-branch source, not a separate browser-level inspection of the rendered page.
+
+گردەکۆ و کۆکردنەوە: سابیر ژاکاو
+
+
+## Inventory count correction — 2026-12-31
+
+A later fetch-back audit of `laki/course-content-manifest.json`, `laki/archive/Course1_21_File_Inventory_and_Sorani_Content_Closeout_2026-12-27.md`, and the current `laki-course-1.html` found that the original Course 1 count grouped one inactive archival file as a supplementary learner module. The accurate inventory is 9 numbered lessons + 11 active supplementary resources + 1 excluded archival duplicate = 21 files. The public Course 1 page links 20 active resources, not 21. Course 2 remains 40 numbered drafts + 5 supplements = 45 links. Across both inventories there are 66 files, but only 65 are active learner-facing links. The excluded Course 1 file is `Course1_Letter_Grapheme_Sound_and_Phoneme_Learner_Draft_2026-12-22.md`; its content was incorporated into Lesson 01 and it must not be counted as a separate published module.
+
+This is a documentation/count correction only. It does not alter learner content, site pages, the manifest, database state, runtime activation, or deployment.
 
 گردەکۆ و کۆکردنەوە: سابیر ژاکاو
