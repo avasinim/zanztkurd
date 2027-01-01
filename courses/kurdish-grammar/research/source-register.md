@@ -263,3 +263,19 @@ This register records the evidence used to draft the student-facing lessons. Kee
   - The past participle and passive participle patterns are described as relatively productive; active participle formations are often lexical and are not generalized as a single productive suffix.
   - Comparative suffixes are limited to gradable properties.
   - Student-facing lesson contains no source title, page number or bibliography; bibliographic details remain in this internal register for lesson 20.
+
+## Lesson 17 source inspection and claims audit
+- Main source: *دستور زبان کردی [کردی میانی/سورانی]*, chapter 5, sections ۵-۱ تا ۵-۲۷, PDF pp. 126–139 (printed pp. 116–129), Library search/read ref turn120file0; page text inspected at turn121file1 and follow-up page reads turn122file0.
+- Syntax evidence for adverbial function: same source, section ۱-۳ and discussion of sentence constituents, PDF pp. 150–154 (printed pp. 140–144), Library read ref turn120file0.
+- Direct evidence:
+  - Letter is a major word class with dependent/non-independent meaning; phonologically independent vs dependent forms (prefixes/suffixes).
+  - The source groups independent letters by semantic function: prepositions, conjunctions, exception particles, interrogative, simile, conditional, negation, prohibitive, emphasis, attention, response, wish/preference and vocative.
+  - Prepositions: simple forms include بە /ba/, لە /la/, بۆ /bō/, تا /tā/; compound forms include لەگەڵ /la-gaḷ/, لەبەر /la-bar/, لەسەر /la-sar/, لەڕووی /la-ṛū-y/ and others. Their semantic relation depends on sentence context and may include direction, place, cause, accompaniment, assignment and other meanings.
+  - Conjunctions: simple forms include و /u/, وە /wa/, یە /yā/, تا /tā/, چ /č/, چون /čun/, کە /ka/, نە /na/, هەم /ham/, بەڵام /baḷām/ and others; compounds include بەڵکو /baḷku/, چونکە /čun-ka/, هەتا کە /hatā-ka/, کەچی /ka-čī/, وەکو /waku/.
+  - Source explicitly notes that words such as ئەوجا، ئەمجا، پاشان، پاش، پێش، ئەوسا، جارێ، دیکە، دیسان، ئەگینا، دەنا، ئیتر، ئیدی function as conjunctions when they establish a relation between two sentences, but have adverbial function when they indicate the modality/stance of a sentence.
+  - The syntax section also identifies قید as a role that may be played by a word or clause in sentence construction; therefore the lesson distinguishes word class (حرف) from syntactic function (قیدی).
+- Caution / scope:
+  - This chapter follows the author's Middle Kurdish/Sorani literary variety and its own classification; the lesson does not claim that every variety uses every listed form identically.
+  - A given lexical item is not assigned a fixed category solely by its spelling; sentence context and its relation to other constituents determine whether it functions as a conjunction or adverbial element.
+  - Adverb is treated cautiously as a grammatical function in the author's framework rather than added uncritically as a sixth primary word class.
+  - Student-facing lesson contains no source title, printed page numbers or bibliography; bibliography remains reserved for lesson 20.
