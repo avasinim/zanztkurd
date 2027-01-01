@@ -91,3 +91,14 @@ This register records the evidence used to draft the student-facing lessons. Kee
 | Singular counted noun after numeral | PDF p. 46 | Directly source-grounded |
 | Classifier/measure word examples | PDF p. 46 | Directly source-grounded |
 | Ordinal and fractional numeral morphology | PDF pp. 46–47 | Directly source-grounded |
+
+## Lesson 5 source inspection and claims audit
+- Source: کریمی و دیگران، «بازخوانی مفهوم ترکیب در ساختواژۀ کردی سورانی: بررسی اسم‌های مرکب درون‌مرکز با رویکرد صرف ساختی»، *مطالعات زبان‌ها و گویش‌های غرب ایران*، دورهٔ ۱۲، شمارهٔ ۱، ۱۴۰۳؛ Library file ref turn63file0.
+- Inspected PDF pages 9–19 (printed pages 81–91).
+- Direct evidence:
+  - The study groups the examined endocentric Sorani nominal compounds into N–N, N–Adj and Adj–N patterns (PDF p. 83 and discussion/conclusion).
+  - Compound structures may be head-initial, head-final, or balanced/coordinative; head position affects the lexical category and semantic interpretation of the whole (PDF pp. 83–90).
+  - The study reports a linking vowel /a/ between constituents in some compounds; examples include kar-a-kewī ‘zebra’ and guł-a-bākh ‘rose’ (PDF p. 91).
+  - The study distinguishes compounds from syntactic noun-adjective phrases using word-level behavior, including stress, inflectional marking and limits on inserting additional modifiers (PDF p. 91).
+- Caution: this is a focused study of endocentric nominal compounds, not a complete account of every compound type in Sorani. Lesson wording preserves that scope and does not generalize the three patterns to all word formation.
+- Student-facing content is in Persian. Bibliographic details remain internal and will be consolidated in lesson 20 only.
