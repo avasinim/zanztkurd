@@ -134,3 +134,21 @@ a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid 
   text-align: left !important;
   unicode-bidi: isolate;
 }
+
+
+/* Explicit language-based alignment for Sorani RTL and Latin reading aids. */
+.lesson-page .lesson-body :lang(ku-Latn),
+.lesson-page .lesson-body [lang^="en"],
+.lesson-page .lesson-body .latin {
+  direction: ltr !important;
+  text-align: left !important;
+  unicode-bidi: isolate;
+}
+.lesson-page .lesson-body [lang="ku-Arab"],
+.lesson-page .lesson-body [lang="ckb"],
+.lesson-page .lesson-body [lang="fa"],
+.lesson-page .lesson-body [lang="ar"] {
+  direction: rtl !important;
+  text-align: right !important;
+  unicode-bidi: plaintext;
+}
