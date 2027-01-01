@@ -316,7 +316,7 @@ jobs:
                 if python3 - "$file" <<'PY'
           import sys, re
           html = open(sys.argv[1], encoding="utf-8").read()
-          match = re.search(r"<main\\b[^>]*>", html, flags=re.IGNORECASE)
+          match = re.search(r"<main\b[^>]*>", html, flags=re.IGNORECASE)
           if not match:
               print("Course overview is missing its main landmark.")
               sys.exit(1)
