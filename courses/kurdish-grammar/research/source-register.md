@@ -370,8 +370,9 @@ These sources extend the descriptive base with formal morphology, clitic analysi
 
 ## Ali Rakhzadi source audit (2027-01)
 - The title *آواشناسی و دستور زبان کردی* and attribution to Dr. Ali Rakhzadi are corroborated by the existing user-library bibliography and independent bibliographic records.
-- The first-edition record identifies Tehran, Tرفند, 1379, 320 pages. Later citations identify a Sanandaj/Kurdistan edition dated 1389 or 1390; do not merge these edition records without checking the title page.
+- The first edition is listed as Tehran, Tرفند, 1379/11/23, 316 pages, ISBN 978-964-92684-9-1. The later Sanandaj/Kurdistan edition is listed as 1390/06/19, 320 pages, ISBN 978-964-980-094-3; some secondary citations say 1389. Keep edition records separate and confirm against the title page.
 - A public Telegram post advertises a 19.3 MB PDF, but the authorization status of that copy could not be established. The complete book text was not directly inspected in this review.
 - An academic index identifies a conference paper by Rakhzadi on attached pronouns and person markers in Sorani Kurdish and their comparison with Standard Persian. The index record confirms the topic and attribution, not the full argument or page-level details.
 - **Evidence status:** identified bibliographically; not yet directly consulted. Do not attribute specific phonetic or grammatical claims to the book, or claim that it has been fully used in lessons 1–20, until an authorized readable copy is inspected.
-- See [Appendix B — Bibliographic audit and evidence limits: Ali Rakhzadi](appendices/appendix-b-rakhzadi-source-audit.md) for the edition discrepancy, relevance map, safeguards and completion conditions.
+- A catalogue page exposes a sample-PDF endpoint, but it could not be retrieved in this environment; the seller catalogue also reports its own shop inactive. Other digital-format entries are listed at third-party platforms, but current purchase availability was not verified.
+- See [Appendix B — Bibliographic audit and evidence limits: Ali Rakhzadi](appendices/appendix-b-rakhzadi-source-audit.md) for edition details, ISBNs, relevance map, safeguards and completion conditions.
