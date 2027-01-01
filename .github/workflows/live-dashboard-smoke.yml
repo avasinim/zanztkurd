@@ -308,7 +308,8 @@ jobs:
                 grep -Fq '[dir="rtl"]' "$file" || { path_ok=0; ok=0; }
                 grep -Fq '[dir="ltr"]' "$file" || { path_ok=0; ok=0; }
               elif [ "$path" = courses/kurdish-grammar/index.html ]; then
-                grep -Fq 'درس اول:' "$file" || { echo "Missing Persian grammar course lesson catalog"; path_ok=0; ok=0; }
+                grep -Fq 'دستور زبان کوردی' "$file" || { echo "Missing Kurdish grammar course title"; path_ok=0; ok=0; }
+                grep -Fq '٢٠ وانە' "$file" || { echo "Course overview must declare 20 lessons"; path_ok=0; ok=0; }
                 for n in $(seq -w 1 20); do
                   grep -Fq "lesson-$n.html" "$file" || { echo "Missing Persian grammar lesson $n link"; path_ok=0; ok=0; }
                 done
