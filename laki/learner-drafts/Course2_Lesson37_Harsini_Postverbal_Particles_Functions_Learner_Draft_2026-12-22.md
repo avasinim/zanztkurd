@@ -149,4 +149,3 @@ Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude ling
 
 **گردەکۆ و کۆکردنەوە: سابیر ژاکاو**
 
-گردەکۆ و کۆکردنەوە: سابیر ژاکاو
