@@ -367,3 +367,11 @@ These sources extend the descriptive base with formal morphology, clitic analysi
 ## Archived editorial and validation appendix (2027-01)
 - The course-development record, 20-lesson terminology inventory, Persian equivalents and definitions, lesson-by-lesson editorial decisions, repository-content validation, and latest revision identifiers are archived in [Appendix A — Course development, terminology, and validation record](appendices/appendix-a-course-development-and-validation.md).
 - Appendix A is an internal audit record. It does not add a lesson, replace the bibliography in lesson 20, or move source references into lessons 1–19.
+
+## Ali Rakhzadi source audit (2027-01)
+- The title *آواشناسی و دستور زبان کردی* and attribution to Dr. Ali Rakhzadi are corroborated by the existing user-library bibliography and independent bibliographic records.
+- The first-edition record identifies Tehran, Tرفند, 1379, 320 pages. Later citations identify a Sanandaj/Kurdistan edition dated 1389 or 1390; do not merge these edition records without checking the title page.
+- A public Telegram post advertises a 19.3 MB PDF, but the authorization status of that copy could not be established. The complete book text was not directly inspected in this review.
+- An academic index identifies a conference paper by Rakhzadi on attached pronouns and person markers in Sorani Kurdish and their comparison with Standard Persian. The index record confirms the topic and attribution, not the full argument or page-level details.
+- **Evidence status:** identified bibliographically; not yet directly consulted. Do not attribute specific phonetic or grammatical claims to the book, or claim that it has been fully used in lessons 1–20, until an authorized readable copy is inspected.
+- See [Appendix B — Bibliographic audit and evidence limits: Ali Rakhzadi](appendices/appendix-b-rakhzadi-source-audit.md) for the edition discrepancy, relevance map, safeguards and completion conditions.
