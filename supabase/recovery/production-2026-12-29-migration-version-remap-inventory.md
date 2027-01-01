@@ -448,3 +448,50 @@ The other shared version prefixes were name-checked in the same comparison; this
 - Resolve this collision only in a separately reviewed reconciliation design that accounts for the complete migration order and the actual Supabase CLI/integration matching semantics.
 
 This was a read-only comparison. No migration file, database object, migration-history row, policy, grant, data, project setting, or secret was changed.
+
+
+---
+
+## Crosswalk of the name-only sets to existing SQL evidence — 2027-01-01
+
+This section adds the already-established SQL-body and recovery-archive evidence to the name-only counts above. It supersedes any reading of the 44 remote-only and 15 local-only basename sets as wholly unresolved.
+
+The sets reconcile as follows:
+
+- **44 Production entries without a same-basename local file** comprise:
+  - **10** entries whose full stored SQL statement arrays were previously confirmed byte-exact matches to differently named local files (listed in the existing “Final batch” section above).
+  - **34** entries represented by non-executable recovered statement archives under `supabase/recovery/production-2026-12-28/`. These are reconstructions from the Production ledger's `statements` arrays, not original migration file bytes; one has redacted email literals and is explicitly not executable.
+- **15 local filenames without a same-basename Production entry** comprise:
+  - **10** local counterparts for those differently named, byte-exact SQL matches.
+  - **5** local-only files for which this inventory has not established a Production counterpart.
+
+### Ten different-name exact SQL counterparts
+
+| Production version and name | Local file |
+|---|---|
+| `20261123082224_correct_kurmanji_course2_lesson11_word_order_20261123` | `20261123120000_correct_kurmanji_course2_lesson11_word_order.sql` |
+| `20261123082827_classify_kurmanji_course2_lesson12_as_review_20261123` | `20261123124000_classify_kurmanji_course2_lesson12_as_review.sql` |
+| `20261123082959_narrow_kurmanji_course2_lesson06_scope_20261123` | `20261123130000_narrow_kurmanji_course2_lesson06_scope.sql` |
+| `20261123083123_clarify_kurmanji_course2_lesson10_nonverbal_negation_20261123` | `20261123132000_clarify_kurmanji_course2_lesson10_nonverbal_negation.sql` |
+| `20261123083316_standardize_kurmanji_course2_lesson09_aspect_gloss_20261123` | `20261123134000_standardize_kurmanji_course2_lesson09_aspect_gloss.sql` |
+| `20261123084235_add_course2_lesson01_morpheme_segmentation_20261123` | `20261123140000_add_course2_lesson01_morpheme_segmentation.sql` |
+| `20261123084505_enrich_course2_lesson02_affix_examples_20261123` | `20261123150000_enrich_course2_lesson02_affix_examples.sql` |
+| `20261123084749_enrich_course2_lesson03_gender_number_ezafe_20261123` | `20261123160000_enrich_course2_lesson03_gender_number_ezafe.sql` |
+| `20261123084926_correct_course2_lesson04_case_ezafe_20261123` | `20261123170000_correct_course2_lesson04_case_ezafe.sql` |
+| `20261124112806_activate_kurmanji_dengnasi_course_production` | `20261124130000_activate_kurmanji_dengnasi_course.sql` |
+
+### Five local-only files with no established Production counterpart
+
+- `20261010060000_repair_site_owner_email_fallback.sql`
+- `20261010110000_standardize_sabir_source_cards.sql`
+- `20261123235900_correct_course1_lesson19_question_glosses.sql`
+- `20261124001000_correct_course1_lesson14_spi_gloss.sql`
+- `20261124003000_standardize_course2_sorani_spelling.sql`
+
+These five must not be assumed unrun, redundant, or safe to apply. Their history and effects remain separate review items.
+
+### Count interpretation
+
+The 34 archived statement records are not 34 missing live schema effects, and the ten exact SQL matches are not automatic permission to change migration history. The 22 same-basename pairs, ten different-name exact SQL matches, 34 archived records, and five local-only files are distinct crosswalk categories. The duplicate local timestamp and the shared-prefix content collision documented above remain hard stops for any mechanical remap.
+
+No database, migration history, executable migration file, project setting, policy, grant, student data, or secret was changed in this clarification.
