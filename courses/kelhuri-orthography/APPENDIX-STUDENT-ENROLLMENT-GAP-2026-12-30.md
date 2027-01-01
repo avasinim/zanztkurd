@@ -95,3 +95,30 @@
 - هەردوو ژینگە ئاگادارکردنەوەی «Leaked Password Protection Disabled» ـیان هەیە. ئەمە ڕێکخستنی گشتیی Auth ـە و لەم پشکنینەدا هیچ گۆڕانکارییەکی تێدا نەکرا.
 - هیچ هەژماری خوێندکار، enrollment، lesson progress، migration، policy یان ڕێکخستنی production نەگۆڕدرا.
 - ئەنجام: بەڵگەی کۆد و تۆماری migration پشتگیری لە ئامادەبوونی ڕێڕەوی enrollment/progress دەکەن؛ بەڵام تاقیکردنەوەی end-to-end بە هەژماری خوێندکار هێشتا ئەنجام نەدراوە. بۆیە نابێت بانگەشەی ئەوە بکرێت کە هەموو ڕەفتاری خوێندکار لە live ـدا بە تەواوی پشتڕاست کراوەتەوە.
+
+
+---
+
+## پاشکۆی جیاوازیی تۆماری migration ـی Supabase — 2027-01-01
+
+**جۆری پشکنین:** تەنها خوێندنەوە و بەراوردی تۆماری migration ـی دوو پڕۆژە لەگەڵ فایلەکانی `supabase/migrations/` لە `main`. هیچ migration ـێک جێبەجێ نەکرا و هیچ تۆمارێکی داتابەیس نەگۆڕدرا.
+
+### ئەنجامی بەراورد
+
+- پڕۆژەی production بە ناوی `zanztkurd`: ٦٦ migration لە تۆماری remote هەیە؛ تەنها ١٠ وەشانیان لە فایلە local ـەکانی repository ـدا هاوتایان هەیە؛ ٥٦ وەشانی تۆماری remote لە فۆڵدەری local ـدا نەدۆزرایەوە.
+- پڕۆژەی Test بە ناوی `zanztkurd-kurmanji-test`: ٣٩ migration لە تۆماری remote هەیە؛ هیچ‌کام لە وەشانەکانیان لە فایلە local ـەکانی repository ـدا هاوتایان نییە.
+- لە repository ـدا ٣٧ فایل هەیە، بەڵام تەنها ٣٦ وەشانی جیاواز؛ دوو فایل هەمان وەشانی `20261123230000` بەکار دەهێنن:
+  - `20261123230000_enforce_lesson_completion_prefix.sql`
+  - `20261123230000_fix_course2_lesson03_ezafe_table_headings.sql`
+
+### بەڵگەی CI و deployment
+
+- لە commit ـی `0abfac69`، پشکنینی Supabase Preview بە هۆی ئەم هەڵەیە شکستی هێنا: `Remote migration versions not found in local migrations directory.`
+- بەڵام GitHub Pages build و deploy سەرکەوتوو بوون.
+- Live dashboard smoke check ـی هەمان commit سەرکەوتوو بوو؛ هەموو public route probe ـەکان تێپەڕین و URL ـە کۆنەکانی assessment بە 404 وەڵامیان دایەوە، وەک چاوەڕوان کراو.
+
+### بڕیاری پاراستن
+
+ئەم جیاوازییە نابێت بە زیادکردنی migration ـی ساختە، گۆڕینی migration version، `db push`، `migration repair`، یان جێبەجێکردنی SQL چارەسەر بکرێت. پێویستە سەرەتا مێژووی migration ـەکان لە Git و تۆماری remote بۆ هەر ژینگەیەک بە جیاوازی reconcile بکرێتەوە و ناوەڕۆکی فایلە مێژووییەکان پشتڕاست بکرێتەوە. تا ئەو کاتە، Supabase Preview failure بە blocker ـی migration history دادەنرێت؛ deployment ـی پەڕەی static بە تەنها ئەم blocker ـە چارەسەر ناکات.
+
+هیچ گۆڕانکارییەک لە production، Test، تۆماری migration، policy، function، یان داتای قوتابی نەکرا.
