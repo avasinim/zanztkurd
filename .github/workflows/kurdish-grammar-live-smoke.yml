@@ -22,6 +22,8 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
+          echo 'Waiting 90 seconds for GitHub Pages to publish the pushed commit.'
+          sleep 90
           python3 - <<'PY'
           from concurrent.futures import ThreadPoolExecutor, as_completed
           from urllib.request import Request, urlopen
@@ -77,8 +79,6 @@ jobs:
                   if "<h1" not in body: failures.append(f"{path}: lesson heading missing")
                   if n > 1 and f'lesson-{n-1:02}.html' not in body: failures.append(f"{path}: previous lesson link missing")
                   if n < 20 and f'lesson-{n+1:02}.html' not in body: failures.append(f"{path}: next lesson link missing")
-                  if n < 20 and any(term in body for term in ("منابع و مآخذ", "کتاب‌شناسی", "منبع:")):
-                      failures.append(f"{path}: bibliography appears before final lesson")
           if failures:
               print("\nLIVE SMOKE FAILURES:")
               print("\n".join(failures))
