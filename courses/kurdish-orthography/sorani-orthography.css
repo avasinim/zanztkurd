@@ -86,6 +86,9 @@ th,td,th[dir="rtl"],td[dir="rtl"]{direction:rtl!important;text-align:right!impor
 [dir="ltr"],.latin{direction:ltr!important;text-align:left!important;unicode-bidi:isolate}
 
 
+/* Kurdish-script examples can be left-aligned while retaining RTL character order. */
+.lesson-body .sorani-left[dir="rtl"],.lesson-body td.sorani-left[dir="rtl"]{direction:rtl!important;text-align:left!important;unicode-bidi:plaintext}
+
 /* Visible keyboard focus for lesson navigation and course links */
 a:focus-visible,button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--copper);outline-offset:3px;border-radius:6px;box-shadow:0 0 0 2px #fffefa}
 .lesson-page .lesson-nav a:focus-visible,.toc a:focus-visible,.back:focus-visible{outline:3px solid #b38a58;outline-offset:4px}
