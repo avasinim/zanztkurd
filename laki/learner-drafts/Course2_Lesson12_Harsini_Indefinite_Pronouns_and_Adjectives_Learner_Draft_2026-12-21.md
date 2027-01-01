@@ -144,7 +144,7 @@ C) دەبێت بەڵگەی کۆرپەس لە بەڵگەی سەرچاوەی نا�
 D) هارسین بەڵگەی گشتیی هەموو لەکییە.
 
 ### سەرچاوەکان
-- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.6، لاپەڕەکانی چاپکراوی 111–118؛ §3.6.1، لاپەڕەکانی 118–120. DOI: 10.20378/irb-51703.
+- Belelli, Sara. 2021. *The Laki Variety of Harsin: Grammar, Texts, Lexicon*. Bamberg Studies in Kurdish Linguistics 2. University of Bamberg Press. §3.3.3، لاپەڕەکانی چاپکراوی 100–103 (بۆ ئەرکی دابەشکەری yak و واتای هاوبەشی)؛ §3.6، لاپەڕەکانی چاپکراوی 111–118؛ §3.6.1، لاپەڕەکانی 118–120. DOI: 10.20378/irb-51703.
 - Fattah, Ismaïl Kamandâr. 2000. *Les dialectes kurdes méridionaux: étude linguistique et dialectologique*. Acta Iranica 37. Leuven: Peeters، xxii + 919 لاپەڕە. پەیوەندیی فۆرمی tirik بە ناوبژیوانی بێلەلی (2021) باس کراوە؛ پێویستی بە پشکنینی سەرچاوەی سەرەکی هەیە.
 
 **دۆخی بەڵگە:** دەقی فێرخواز بە سۆرانی ئامادەیە. پشکنینی لاپەڕە چاپکراوەکانی 111–120 و دەنگ/کۆرپەس تەنیا بۆ وردەکاریی فۆرمە تایبەتەکان و بەڵگەی گومانلێکراو دەمێننەوە؛ پەسەندی قسەکەر و WAV مەرجی گشتیی تەواوکردنی وانە نین.
