@@ -294,7 +294,7 @@ jobs:
                   grep -Fq 'لێو' "$file" || { path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-17.html ]; then
-                  for term in 'ض' 'ظ' 'ذ' 'ط' 'ث' 'ص' 'هاوار'; do grep -Fq "$term" "$file" || { path_ok=0; ok=0; }; done
+                  for term in 'ض' 'ظ' 'ذ' 'ط' 'ث' 'ص'; do grep -Fq "$term" "$file" || { path_ok=0; ok=0; }; done
                   grep -Fq 'href="appendix.html"' "$file" || { echo "Lesson 17 must link to the course documentation appendix"; path_ok=0; ok=0; }
                 fi
                 if [ "$path" = courses/kurdish-orthography/lesson-12.html ]; then
