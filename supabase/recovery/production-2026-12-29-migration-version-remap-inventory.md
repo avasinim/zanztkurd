@@ -420,3 +420,31 @@ A fresh read-only comparison of the Production migration ledger with the filenam
 - This inventory does not replace the earlier SQL-body comparison (22 byte-exact candidates plus one normalized SQL-equivalence candidate) or the current-catalog reconciliation. Those are separate evidence classes and must not be added together as if they were independent migration counts.
 - No migration was renamed, fabricated, replayed, repaired, applied, or deleted. No database object, setting, grant, policy, student record, or secret was changed or queried for this filename comparison.
 
+
+
+---
+
+## Critical shared-version prefix content collision — 2027-01-01
+
+A further read-only comparison checked not only which version prefixes are shared, but also whether the local filename migration name agrees with the Production ledger name for each shared prefix.
+
+**One shared prefix is a confirmed different-migration collision:**
+
+| Version prefix | Production ledger name | Local file name |
+|---|---|---|
+| `20261010090000` | `secure_public_academic_feedback_and_totals` | `align_lesson_content_owner_rls` |
+
+The Production ledger's `20261010090000` statement array creates the public academic-feedback projection and aggregate reaction totals, changes grants/policies, and installs the aggregate-maintenance trigger. The local file `supabase/migrations/20261010090000_align_lesson_content_owner_rls.sql` instead replaces the SELECT policy on `public.lesson_content`. These are different migration operations, not alternate formatting of the same SQL.
+
+The local `align_lesson_content_owner_rls` file is already a same-name candidate for Production version `20261010053830`; its local prefix `20261010090000` therefore collides with an unrelated Production migration version. A mechanical timestamp remap of that file to its same-name Production record would create a version collision with the Production academic-feedback migration.
+
+The other shared version prefixes were name-checked in the same comparison; this was the only shared-prefix case where the Production ledger migration name differed from the local filename basename.
+
+### Consequences
+
+- Do not treat all ten shared version prefixes as proof of same-name or same-content history.
+- Do not rename `20261010090000_align_lesson_content_owner_rls.sql` to a Production version or run migration repair on the basis of the basename match.
+- Preserve the Production academic-feedback statement and the local lesson-content policy file as distinct evidence.
+- Resolve this collision only in a separately reviewed reconciliation design that accounts for the complete migration order and the actual Supabase CLI/integration matching semantics.
+
+This was a read-only comparison. No migration file, database object, migration-history row, policy, grant, data, project setting, or secret was changed.
