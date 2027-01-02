@@ -35,6 +35,7 @@ jobs:
               "courses/kurdish-grammar/index.html",
               "learning.html",
               "lessons/catalog.html",
+              "courses/kurdish-grammar/kurdish-grammar-progress.js",
           ] + [f"courses/kurdish-grammar/lesson-{n:02}.html" for n in range(1, 21)]
 
           def fetch(path):
@@ -85,8 +86,13 @@ jobs:
               elif path == "lessons/catalog.html":
                   if "COURSE 02 · ACTIVE" not in body or "٢٠ وانە · تەواو و چالاک" not in body:
                       failures.append(f"{path}: course is not marked active/completed")
+              elif path.endswith("kurdish-grammar-progress.js"):
+                  for token in ('kurdish-grammar-20', 'complete_lesson', 'lesson-(0[1-9]|1\\\\d|20)\\\\.html'):
+                      if token not in body: failures.append(f"{path}: missing progress-client guard or RPC token {token}")
               else:
                   n = int(path.split("lesson-")[1][:2])
+                  if "supabase-config.js" not in body or "kurdish-grammar-progress.js" not in body:
+                      failures.append(f"{path}: course-specific progress client scripts missing")
                   if '<html lang="fa" dir="rtl">' not in body: failures.append(f"{path}: Persian RTL document marker missing")
                   if "گردآوری: سابیر ژاکاو" not in body: failures.append(f"{path}: compiler credit missing")
                   if body.count("گردآوری: سابیر ژاکاو") != 1: failures.append(f"{path}: compiler credit count is not exactly one")
