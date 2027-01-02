@@ -62,6 +62,11 @@ jobs:
               if [[ "$path" == laki/assessments/*.json ]]; then
                 if [ "$status" != 404 ]; then echo "Retired assessment URL must return HTTP 404: $path ($status)"; path_ok=0; ok=0; fi
               elif [ "$status" != 200 ]; then echo "Unexpected HTTP status for $path: $status"; path_ok=0; ok=0; fi
+              if [[ "$path" == student-dashboard.html ]]; then
+                grep -Fq 'id="kurdishGrammarCourseCard"' "$file" || { echo "Student dashboard is missing the 20-lesson Kurdish grammar course card"; path_ok=0; ok=0; }
+                grep -Fq 'href="courses/kurdish-grammar/index.html"' "$file" || { echo "Student dashboard is missing the Kurdish grammar course link"; path_ok=0; ok=0; }
+                grep -Fq 'خۆتۆمارکردن و پێشکەوتنی تایبەتی ئەم کۆرسە' "$file" || { echo "Student dashboard must disclose that Kurdish grammar enrollment/progress is not yet integrated"; path_ok=0; ok=0; }
+              fi
               if [[ "$path" == kelhuri-orthography* ]]; then
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
                 grep -q "ئاڤاشین" "$file" || { path_ok=0; ok=0; }
