@@ -30,4 +30,4 @@ Appendix B establishes that the inspected PDF is the 1379 first edition, that it
 
 ## C.4 Current outcome
 
-This pass inspected the current repository versions of lessons 1, 10, 16, 19 and 20 and the source audit in Appendix B. It confirmed that the course's Persian instructional text, Kurdish-script examples and English scientific terminology are present in the reviewed pages. It also identified the source-sensitive claims listed above for further verification. No linguistic correction is made on the basis of incomplete OCR or the contents list alone.
+This pass reviewed selected portions of the current repository versions of lessons 1, 10, and 16–20, together with the source audit in Appendix B. The detailed priority table above covers lessons 10 and 16–19; lessons 1 and 20 were checked for course framing and bibliography placement, not subjected to a full linguistic audit. The review confirms the intended Persian instructional language and identifies source-sensitive claims for further verification; it does not certify every example or every page. No linguistic correction is made on the basis of incomplete OCR or the contents list alone.
