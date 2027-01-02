@@ -219,3 +219,14 @@
 - Live dashboard smoke run `53277871445` و job `164993514263` بە success تەواو بوون؛ لۆگ کۆتایی «All live probes passed»ی تۆمار کرد.
 - پشکنینی کۆدی `kurdish-grammar-progress.js` پشتڕاستی کردەوە کە تەنها وانەکانی ئەم فولدەرە دەگرێتەوە، Supabase singletonی هاوبەش بەکاردەهێنێت، خوێندنەوەی وانەکان قوفڵ ناکات، و completion بە RPCی `complete_lesson` پاشەکەوت دەکات.
 - **سنووری بەڵگە:** smoke testەکان HTTP، ناوەڕۆک، ڕێڕەوی گشتی داشبۆرد و فایلەکان پشتڕاست دەکەنەوە؛ بەڵام چوونەژوورەوەی خوێندکار، تۆمارکردنی ڕاستەقینە، completionی ٢٠ وانە بە هەژماری خوێندکار و نوێبوونەوەی progress لە UIدا end-to-end تاقی نەکراونەتەوە. ئەم تاقیکردنەوەیە نابێت بە بێ بەکارهێنەری synthetic/test یان هەژماری تاقیکردنەوەی ڕێگەپێدراو بانگەشە بکرێت.
+
+
+## Checkpointی دواهەمی readiness و live smoke — 2027-01-02، دوای PR #965
+
+- PR #965 بە commitی `dcbe34eae42aaf9ee9b1c6ca4d94f87df01b97a5` لە `main` یەکخرا؛ بەڵگەنامەی readiness نوێ کرایەوە بۆ ئەوەی دۆخی دوای PR #963 و #964 و migrationی Production بە ڕوونی تۆمار بکرێت.
+- پشکنینی دواهەمی branchی `main` هەمان SHAی سەرەوە پشتڕاست کردەوە. هەموو workflowەکانی ئەم commitە سەرکەوتوون: `Validate lesson navigation`، `Validate Avasin Laki pathway integration`، `Validate Laki test-only runtime preview`، `Enforce protected lesson noindex`، `Kurdish grammar course live smoke check` و `Live dashboard smoke check`.
+- Kurdish grammar live smoke run `53278299568` بە success تەواو بوو؛ هەموو ٢٣ ڕێڕەوی پەڕەی کۆرس و ٢٠ وانە HTTP 200یان وەرگرت و پشکنینی ناوەڕۆک، زمان/RTL، ناونیشان، ژمارەی یەکجاری دەقی `گردآوری: سابیر ژاکاو` و لینکەکانی وانەی پێشوو/دواتر PASS بوو.
+- Live dashboard smoke run `53278299502` بە success تەواو بوو؛ `dashboard.html`، `student-dashboard.html`، `learning.html` و indexی کۆرسی دستور HTTP 200یان وەرگرت. هەموو live probes ـەکانی dashboard بە PASS کۆتاییان هات.
+- Workflowی `Enforce protected lesson noindex` run `53278299504` بە success بوو و لۆگ «No lesson SEO changes needed»ی تۆمار کرد؛ پەڕە گشتییەکانی کۆرسی دستور لە scopeی noindexی وانە پارێزراوەکاندا نین.
+- **دۆخی بەڵگە:** ئەم پشکنینانە deployment، HTTP routes و ناوەڕۆکی گشتی پشتڕاست دەکەنەوە؛ هێشتا browser test بە هەژماری synthetic خوێندکار، enrollmentی نوێ، completionی ڕاستەقینەی ٢٠ وانە و نوێبوونەوەی progress لە UIدا نەکراوە. تۆمارەکانی Productionی خوێندکار بێ گۆڕان ماون؛ هیچ enrollment یان lesson_progress بۆ ئەم کۆرسە دروست نەکراوە.
+- **ڕوونکردنەوەی مێژوویی:** هەموو checkpointەکانی پێش ئەم بەشە تۆماری کاتی خۆیانن. ئەو دێڕانەی باس لە PRی نەmergeکراو، UIی نەبڵاوکراوە، یان migrationی نەکراو لە Production دەکەن، تەنها دۆخی ئەو کاتە پیشان دەدەن و نابێت وەک دۆخی ئێستا بخوێندرێنەوە. دۆخی ئێستا لە checkpointی «دوای PR #964» و ئەم checkpointەی دواوەدا کۆکراوەتەوە.
