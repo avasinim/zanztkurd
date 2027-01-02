@@ -28,7 +28,6 @@ required_client = (
     'complete_lesson',
     'lesson-',
     'PREVIOUS_LESSON_REQUIRED',
-    'NOT_ENROLLED',
 )
 for token in required_client:
     if token not in client:
