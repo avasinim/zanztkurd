@@ -407,3 +407,9 @@ Lesson 17 now labels the non-adposition/non-conjunction inventory as other gramm
 - The source sections 3-39 to 3-41 document the imperative definition, second-person singular/plural construction, irregular roots and copular imperative; sections 5-19 to 5-21 document the negative and prohibitive markers. The source also describes object-clitic placement in negative/prohibitive transitive clauses.
 - Updated lesson 15 to include the copular imperative of بوون (e.g. «تۆ مامۆستا ببە», «ئێوە مامۆستا ببن») and corrected the source-form citation «خۆاردن» /xwārdin/ to «خواردن» /xiwārdin/ in the infinitive table.
 - The source's variety labels and paradigms are attributed to the book's Sorani description and are not generalized to all Kurdish varieties. Lesson 15 retains exactly one closing credit. See Appendix C, section C.11.
+
+## Lesson 14 source verification and scope refinement (2027-01-02)
+
+- Directly inspected *دستور زبان کردی3.pdf*, digital pp. 100–104 (printed pp. 90–94). The source's sections 3-32 to 3-37 support the indicative present's shared present/future reference, the distinct future copula forms, and the /bi/ marker for the subjunctive present.
+- The lesson title previously promised coverage of conditional constructions without providing a sourced conditional clause paradigm or clause-level examples. Renamed the lesson to focus on future reference and the tense–mood distinction, and explicitly scoped conditional syntax out of this lesson rather than inventing examples.
+- Removed a duplicated closing comparison block; retained the sourced examples, comparison table and terminology. Closing credit count remains one. See Appendix C, section C.12.
