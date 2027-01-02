@@ -387,3 +387,7 @@ These sources extend the descriptive base with formal morphology, clitic analysi
 ## Lesson 19 conceptual clarification (2027-01-02)
 
 The student-facing distinction between «جملهٔ سالم و ناسالم» and context-supported ellipsis was corrected. The section now distinguishes complete clauses from elliptical constructions and explicitly separates structural omission from grammatical ill-formedness. This is a course-level conceptual clarification; it is not attributed to Ali Rakhzadi and does not rely on the PDF OCR. See Appendix C, section C.5.
+
+## Lessons 17–18 category and constituency clarifications (2027-01-02)
+
+Lesson 17 now labels the non-adposition/non-conjunction inventory as other grammatical particles and markers, explicitly noting that the items do not necessarily belong to one lexical class. Lesson 18 now distinguishes clause-level complements/adjuncts from adjective and genitive dependents internal to noun phrases, and qualifies the status of vocatives. These are analytical clarifications in the course text; they are not attributed to Rakhzadi. See Appendix C, section C.6 for the lesson 18 review note.
