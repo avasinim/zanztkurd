@@ -110,3 +110,12 @@
 - Migration ledgerی Test بە خوێندنەوە پشکنرا: تا ئێستا ٣٨ migration هەیە؛ کۆتاییین `20261230135316_add_kelhuri_orthography_12_progress` ـە. هیچ migrationی `kurdish-grammar-20` تێدا نییە.
 - Advisorsی نوێی Test: هیچ health finding نییە؛ Security هەمان ٧ SECURITY DEFINER function ـی پێشتر تۆمارکراو و هۆشداریی Leaked Password Protectionی ناچالاک پیشان دەدات؛ Performance دوو unused index پیشان دەدات. هیچ‌کام لەم پشکنینەدا نەگۆڕدراون، چونکە لە scopeی چالاککردنی کۆرسدا نین و گۆڕینیان پێویستی بە پشکنینی جیاواز هەیە.
 - هیچ migration، schema change، seed insert، enrollment، یان student progress write لەم قۆناغەدا نەکراوە. پشکنینەکان read-only بوون.
+
+## CLI migration scaffold و تاقیکردنەوەی isolated replay — 2027-01-02
+
+- GitHub Actions runner بە `supabase/setup-cli@v3`، CLIی stable `3.8.0` دابەزاند. فەرمانەکانی `supabase --help`، `supabase migration --help` و `supabase migration new --help` پشکنران.
+- CLI بە فەرمانی فەرمی `supabase migration new add_kurdish_grammar_20_progress` فایلەکەی دروست کرد: `supabase/migrations/20270102070735_add_kurdish_grammar_20_progress.sql`. timestamp لەلایەن CLI دروست کرا؛ خۆمان نەمان‌دانا.
+- Migration تەنها course rowی `kurdish-grammar-20` زیاد دەکات و helperی ناوخۆیی `private.complete_lesson_impl` بە ناسنامەی جیاواز بۆ ٢٠ وانە نوێ دەکاتەوە. wrapperی گشتی `public.complete_lesson` وەک `SECURITY INVOKER` دەمێنێتەوە؛ helper ـەکەش `SECURITY DEFINER`، `search_path=''`، و مۆڵەتەکانی `authenticated/service_role` دەپارێزێت. `enroll_in_course` دەستکاری نەکرا.
+- Workflowی `Validate Kurdish grammar progress migration` لە PostgreSQL `17.12`ی disposable بە سەرکەوتوویی replayی کرد. تاقیکردنەوەکان: course seed، ACLی anon/authenticated، wrapperی invoker، ڕەتکردنەوەی وانەی ٢ پێش وانەی ١، ڕەتکردنەوەی وانەی ٢١، تەواوکردنی هەموو ٢٠ وانە و دۆخی `completed`، و پشتڕاستکردنەوەی ئەوەی branchی `kelhuri-grammar-20` هێشتا کار دەکات. کۆتایی log: `KURDISH_GRAMMAR_PROGRESS_REPLAY_OK`.
+- بەڵگەی CLI generation: [GitHub Actions run 53264134604](https://github.com/avasinim/zanztkurd/actions/runs/53264134604). بەڵگەی replayی migration: [GitHub Actions run 53264276289](https://github.com/avasinim/zanztkurd/actions/runs/53264276289).
+- هەموو ئەم کارانە لە branchی `work/kurdish-grammar-cli-scaffold-20270102` ئەنجام دراون. هیچ migrationێک بۆ Supabase Test یان Production نەچووە؛ هیچ enrollment یان student progressی ڕاستەقینە دروست نەکراوە. ئەم replay ـە تەنها PostgreSQLی disposable بوو، نەک پەسەندکردنی remote database.
