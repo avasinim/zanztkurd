@@ -11,6 +11,9 @@ on:
       - "scripts/kurdish-grammar-progress-production-replay-setup.sql"
       - "scripts/kurdish-grammar-progress-production-replay-assertions.sql"
       - ".github/workflows/validate-kurdish-grammar-progress.yml"
+      - "courses/kurdish-grammar/**"
+      - "student-dashboard.html"
+      - "scripts/validate_kurdish_grammar_progress_frontend.py"
   workflow_dispatch:
 
 permissions:
@@ -37,6 +40,10 @@ jobs:
       DATABASE_URL: postgresql://postgres:postgres@localhost:5432/kurdish_grammar_replay
     steps:
       - uses: actions/checkout@v4
+      - name: Validate frontend JavaScript syntax and 20 lesson wiring
+        run: |
+          node --check courses/kurdish-grammar/kurdish-grammar-progress.js
+          python3 scripts/validate_kurdish_grammar_progress_frontend.py
       - name: Install PostgreSQL client
         run: sudo apt-get update && sudo apt-get install -y postgresql-client
       - name: Create isolated Supabase-compatible test schema
