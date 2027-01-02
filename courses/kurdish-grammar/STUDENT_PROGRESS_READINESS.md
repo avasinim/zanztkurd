@@ -190,3 +190,12 @@
 - validatorی `scripts/validate_kurdish_grammar_progress_frontend.py` فراوان کرایەوە: جیاوازیی ناسنامەی دوو کۆرس، ژمارەی ٢٠ وانە، بەستەری index، integration contract ـەکانی client و ڕیزبەندیی script ـەکان بە شێوەی static دەپشکنێت.
 - Commitی validator: `f40d5fe8db291f218e6dc9f50217387f3d1a3dfd`. هەموو ٧ پشکنینی CI سەرکەوتوون؛ replay ـی Test و Production architecture هەردووکیان success بوون. Supabase Preview skipped ـە چونکە preview integration ناچالاکە.
 - ئەم پشکنینە کۆدی repository و CI تاقی دەکاتەوە؛ تاقیکردنەوەی browserی بەکارهێنەری ڕاستەقینە و enrollment/progressی Production نییە. هیچ Production migration، deployment، student data write یان enrollment ـێک لەم checkpoint ـەدا نەکراوە.
+
+## Checkpointی دواهەمی CI و پشکنینی PR — 2027-01-02
+
+- Commitی پشکنراو: `920494ee1977f2ee8b4cb7a38fb9b46540fd96de`؛ PR #963 هێشتا `open` و `mergeable` ـە و merge نەکراوە.
+- Workflowی `Validate Kurdish grammar progress migration`، run `53273437241`: هەردوو jobی `replay` و `replay-production-architecture` بە `success` تەواو بوون. ئەمانە تەنها لە PostgreSQLی disposable بوون.
+- لە PR checksدا browser redirect smoke run `53273440868` بە `success` تەواو بوو؛ `Check Kelhuri student release`، `Validate lesson navigation`، `Validate Avasin Laki pathway integration` و `Validate Laki test-only runtime preview`یش هەموویان success بوون.
+- پشکنینی review threads هیچ threadێکی ماوەی reviewی نەدۆزییەوە. پشکنینی فایلە گۆڕدراوەکان ٣٣ فایل نیشان دا؛ scope ـەکە لە کۆرسی دستور زمانی کوردی، dashboard، migration، validator و workflow ـە پەیوەندیدارەکاندا سنووردارە.
+- ئەم CI ـە پشکنینی static، replayی disposable و browser redirectی live دەکات؛ بەڵگەی تاقیکردنەوەی enrollmentی قوتابیی ڕاستەقینە یان deploymentی UIی نوێ نییە.
+- سنووری release هەر وەک خۆیە: PR merge و deployment تا مۆڵەتی جیاوازی بەکارهێنەر بۆ migrationی Production دواخراون. هیچ Production migration، DDL/DML یان student-data write لەم checkpoint ـەدا نەکراوە.
