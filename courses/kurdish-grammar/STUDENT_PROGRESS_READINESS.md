@@ -151,3 +151,12 @@
 - لە Testدا migration تۆمار کراوە و پشکنینی دوای جێبەجێکردن دڵنیایی دا: course row = 1؛ helperی private `SECURITY DEFINER` و `search_path`ی بەتاڵ؛ anon = no execute؛ authenticated = execute؛ wrapperی public `SECURITY INVOKER`؛ enrollment = 0 و progress rows = 0.
 - لە Productionدا تەنها خوێندنەوە و بەراوردی function body کراوە. Migration وەک کۆد لە PRدا دەتوانێت functionی `public.complete_lesson`ی Production نوێ بکاتەوە و ناسنامەی کۆرس زیاد بکات؛ بەڵام هیچ جێبەجێکردن، merge یان deploymentێک ڕێگەپێدراو نییە تا مۆڵەتی جیاوازی بەکارهێنەر بۆ migrationی Production وەرنەگیرێت.
 - `learning.html` هێشتا ئاگادارییەکەی پێشوو هەڵدەگرێت، چونکە deploymentی گشتی و Production DB هێشتا چالاک نەکراون. دوای مۆڵەتی Production و deploymentی بەڵگەدار، ئەو ئاگادارییە دەبێت بە شێوەی جیاواز نوێ بکرێتەوە.
+
+## Checkpointی کۆتایی frontend + backend CI — 2027-01-02
+
+- Commitی سەرەکیی ئەم checkpoint ـە: `05473fe3f3f56541f6ad7769871553f433889afe`؛ PR #963 کراوە و merge نەکراوە.
+- Workflowی `Validate Kurdish grammar progress migration`، run `53270450040`: jobی `replay` success و jobی `replay-production-architecture` success. هەردووکیان migrationیان لە PostgreSQLی disposableدا جێبەجێ کرد و assertions ـەکانی خۆیان تێپەڕاند.
+- لە هەمان runدا `node --check` و `scripts/validate_kurdish_grammar_progress_frontend.py` success بوون؛ validator هەموو ٢٠ پەڕە، script tags، ناسنامەی کۆرس و UIی dashboard پشتڕاست کردەوە.
+- Check ـەکانی PR لەسەر commitی سەرەکی: `browser-smoke`, `check-release`, `validate-laki-pathway`, `validate`, `preview-adapter`, `replay` و `replay-production-architecture` هەموویان success؛ `Supabase Preview` skipped ـە چونکە integrationی preview branch ناچالاکە.
+- پشکنینی دووبارەی داتابەیس: Test course row = 1، enrollment = 0، progress = 0؛ helperی Test `SECURITY DEFINER`، anon execute = false، authenticated execute = true. Production course row = 0، enrollment = 0، progress = 0؛ RPCی Production هەر `SECURITY DEFINER` و `search_path=""` ـە.
+- دۆخی release: frontend و migration لە PRدا تەواو و CI ـیان سەرکەوتووە؛ بەڵام `main` و GitHub Pages/live هێشتا نەگۆڕدراون. تا مۆڵەتی جیاواز بۆ migrationی Production وەرنەگیرێت، PR merge و deployment ناکرێت.
