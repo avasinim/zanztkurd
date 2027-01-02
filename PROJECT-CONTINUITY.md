@@ -517,3 +517,13 @@
 - وەرگرتنی وێبی سەربەخۆ هێشتا لە هەندێک snapshotدا دەقی کۆنی learning پیشان دەدات؛ ئەمە وەک جیاوازیی crawler/cache تۆمار دەکرێت، چونکە live smokeی GitHub بە داواکاریی HTTPی ڕاستەوخۆ و assertionی ناوەڕۆک success ـە. Deploymentی سەربەخۆی Pages لەم بەڵگەیەدا run IDی جیاوازی نییە.
 - بەڵگەنامەی پێداچوونەوەی ئامادەیی پێشکەوتن نوێ کرایەوە: `courses/kurdish-grammar/STUDENT_PROGRESS_READINESS.md`، کۆمیت `7e9c51512f8593a79e62c2a9dedaccf5c40ff4dc`.
 - دۆخی فەرمی: ٢٠ وانە بۆ خوێندنەوە بەردەستن؛ کارتی داشبۆرد بەستەرە؛ خۆتۆمارکردن و پێشکەوتنی تایبەتی چالاک نین. هیچ production Supabase/database، migration، هەژمار، داتای قوتابی، secret یان setting دەست‌کاری نەکرا.
+
+
+## پاشکۆی 2027-01-02 — پشکنینی read-only ـی test backend بۆ کۆرسی دستور زمانی کوردی
+
+- پڕۆژەی Supabaseی `zanztkurd-kurmanji-test` بە `ACTIVE_HEALTHY` دۆزرایەوە؛ ئەم پشکنینە تەنها خوێندنەوە بوو و production بەکارنەهاتووە.
+- لیستی `public.courses` کۆرسی کورمانجی و کەڵهوڕی تێدایە؛ `kurdish-grammar-20`ی نوێ لەو لیستەدا نییە. `enrollments`، `lesson_progress` و `profiles` لە پشکنینی خشتەکاندا ٠ ڕیزیان هەبوو.
+- لە Testدا `public.complete_lesson` wrapperی `SECURITY INVOKER` ـە و بانگی `private.complete_lesson_impl` دەکات؛ implementation ـەکە `SECURITY DEFINER` و `search_path`ی بەتاڵی هەیە. نابێت implementationی production بەسەر ئەم جیاوازییەدا بنووسرێتەوە.
+- کلیلی وانەکانی `courses/kurdish-grammar/lesson-01.html` تا `lesson-20.html` و ناسنامەی courseی تایبەت بە ئەم کۆرسە لە helperی Testدا نییە؛ کۆرسی کەڵهوڕ هەمان کۆرس نییە و نابێت IDی ئەو بەکاربهێنرێت.
+- هیچ SQLی گۆڕانکار، migration، ڕیزی کۆرس، هەژمار یان داتای خوێندکار لە Testدا نەگۆڕدراوە. بەڵگەنامەی readiness بە کۆمیت `ca0a1dc50ba945ef3305a024b9f18d22fb0729a0` نوێ کرایەوە.
+- هەنگاوی داهاتوو: migrationی additive و تاقیکردنەوەی isolated بۆ ناسنامەی نوێ و ٢٠ کلیلی وانە؛ پێش هەر کاری production پشکنینی security و مۆڵەتی جیاواز پێویستە.
