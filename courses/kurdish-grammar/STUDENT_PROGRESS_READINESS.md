@@ -60,3 +60,12 @@
 - `script.js` لیستی وانە پارێزراوەکانی خۆی بە pattern ـی ناوی فایل دەناسێت؛ `lesson-01.html`ی کۆرسی نوێ لەو لیستەدا نییە. نابێت بە شێوەی گشتی ئەم pattern ـە زیاد بکرێت، چونکە ناوی `lesson-01.html` لە کۆرسی کەڵهوڕیشدا بەکاردێت و پەڕەکانی کۆرسی نوێ دەبێت بۆ خوێندنەوەی گشتی بمێننەوە.
 - هەر progress clientێکی داهاتوو دەبێت بە ڕێڕەوی فولدەری کۆرسەکە ناسنامەی کۆرس دیاری بکات، نەک تەنها بە basename؛ ئەمە ڕێگری دەکات لە تێکەڵکردنی `lesson-01.html`ی کەڵهوڕی و `lesson-01.html`ی کۆرسی دستور زمانی کوردی.
 - پێش چالاککردنی frontend، پێویستە backendی تایبەت بە `kurdish-grammar-20` لە Testدا بە شێوەی پارێزراو و بە synthetic learner تاقی بکرێتەوە. تا ئەو کاتە، کارتی ستاتیکی و دەستگەیشتنی خوێندنەوە دەبێت وەک خۆی بمێنێتەوە و هیچ دوگمەیەکی خۆتۆمارکردنی کارنەکراو زیاد نەکرێت.
+
+## پشکنینی Security Advisorsی پڕۆژەی Test — 2027-01-02
+
+- Security Advisor لە `zanztkurd-kurmanji-test`دا ٢ جۆر تێبینیی هەبوو: ٧ فەنکشنی `SECURITY DEFINER` لە schemaی `public` کە `authenticated` دەتوانێت بانگیان بکات؛ هەروەها چالاک‌نەبوونی Leaked Password Protection.
+- فەنکشنەکانی دۆزراوە بریتین لە `admin_list_enrollments`، `admin_list_progress`، `admin_list_users`، `admin_set_enrollment_status`، `enroll_in_course`، `is_site_owner` و `student_has_enrollment`.
+- پشکنینی read-onlyی definition و privilege پشتڕاستی کردەوە کە هەموو ئەم فەنکشنانە `search_path`ی بەتاڵیان هەیە و `anon` مۆڵەتی `EXECUTE`ی نییە؛ `authenticated` مۆڵەتی بانگکردنیان هەیە. فەنکشنە admin ـەکان پێش گەڕاندنەوەی داتا `is_site_owner()` پشکنین دەکەن؛ `enroll_in_course`ش `auth.uid()` و پشتڕاستکردنەوەی هەژمار پشکنین دەکات و تەنها بۆ خاوەن هەژمارەکە تۆمار دروست دەکات.
+- ئەم Advisor warning ـە بەخۆی بەڵگەی exploit نییە، بەڵام هەر فەنکشنی `SECURITY DEFINER`ی public دەبێت بە چاودێری و reviewی authorization بمێنێتەوە. بەتایبەتی پێش بەکارهێنانی `enroll_in_course` بۆ کۆرسی نوێ، دەبێت authorization و course existence لە Testدا بە synthetic learner تاقی بکرێنەوە.
+- دوو تێبینیی performance لەسەر indexی بەکارهێنەنەکراوی `enrollments_course_id_idx` و `lesson_progress_course_id_idx` تۆمار کرا؛ لە پەیوەندی بە کارەکەی ئێمەدا هیچ indexێک نەسڕدرایەوە.
+- ئەم Advisor ـانە تەنها بۆ Test و لە 2027-01-02 کۆکراونەتەوە؛ هیچ ڕێکخستنێک، function، password policy یان schema نەگۆڕدرا. هەمان پشکنین بۆ production جیاوازە و بە مۆڵەتی جیاواز پێویستە.
