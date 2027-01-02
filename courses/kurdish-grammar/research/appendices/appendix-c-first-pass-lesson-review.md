@@ -1,0 +1,33 @@
+# Appendix C — First-pass lesson review priorities for the Rakhzadi comparison
+
+**Project:** Avasin Academy — Kurdish grammar course  
+**Review date:** 2027-01-02  
+**Scope:** Structural and terminology review of selected published lesson files against the verified contents map of Ali Rakhzadi's *آواشناسی و دستور زبان کردی*.  
+**Status:** Preliminary review register only. No student-facing lesson text was changed in this pass because the relevant scanned book pages and paradigms have not yet been visually verified.
+
+## C.1 Evidence boundary
+
+Appendix B establishes that the inspected PDF is the 1379 first edition, that its grammar section begins at printed page 101, and that its contents include noun structure, adjectives, attached and detached pronouns, verbal morphology, adverbs and particles. The OCR extraction is not reliable enough for exact paradigms or examples. Therefore, the items below are questions for verification, not findings that the lessons are wrong or that Rakhzadi supports a particular alternative.
+
+## C.2 Priority items identified in the current lessons
+
+| Lesson | Current lesson material observed | Why it needs a source-level check | Required evidence before editing |
+|---|---|---|---|
+| 10 — Person and number in verb inflection | Tables for intransitive past forms of «کەوتن», transitive past forms of «خستن», and a compound-verb pattern «ڕا کردن» | The lesson makes specific claims about person markers, syncretism in second/third person plural, and the position of markers in compound verbs. These are exactly the kinds of claims that must be checked against the source's actual paradigms and variety. | Visually verify the relevant printed pages; record the complete paradigm, context, source terminology and whether the construction is the same variety and tense as the lesson. |
+| 16 — Adjectives and adjectival constructions | Distinguishes simple adjectives from compound/derived forms; includes «نووسەر», «خەوتوو» and «ناوبراو»; describes a past-result adjective pattern with forms such as «خواردوو» | The boundary between adjective, participle, deverbal noun and lexicalized form is analytical, not just orthographic. The lesson's category labels and segmentation should be checked rather than inferred from translation glosses. | Verify the author's treatment of adjective formation and participial forms, including examples and printed pages; distinguish the author's labels from the course's analysis. |
+| 17 — Adverbs and particles | Covers adverbial meanings and grammatical particles | The contents list confirms that adverbs and particles occur in the book, but does not establish their exact taxonomy or distribution. | Compare the author's category inventory and examples with the lesson; record any taxonomy differences without forcing a single classification. |
+| 18 — Sentence functions and grammatical relations | Includes grammatical roles such as subject, object, complement and adverbial | The contents map alone does not prove that the book provides a full syntactic account or uses the same role distinctions. | Inspect the relevant grammar pages and confirm whether each role is explicitly discussed before attributing it to Rakhzadi. |
+| 19 — Sentence types and relations between clauses | Uses a framework including declarative/insentential, complete/incomplete and regular/irregular sentence distinctions, plus clause relations | These labels may reflect a particular descriptive or pedagogical framework. They should not be attributed to Rakhzadi from the table of contents, and the definition of incomplete sentences requires independent conceptual review. | Check the book's actual syntax discussion, if present; separately validate the course's definitions and examples against a recognized grammar framework. |
+
+## C.3 Confirmed editorial constraints for the next pass
+
+1. Do not add Rakhzadi as evidence for a particular form or rule unless the printed page and passage have been checked visually.
+2. Preserve the exact Kurdish example as printed in the source when recording evidence; do not silently normalize spelling or reconstruct OCR-damaged forms.
+3. Keep the author's label «کرمانجی جنوبی (سورانی)» explicitly attributed to the author. Do not generalize it as a current universal classification.
+4. Separate three outcomes in the audit: direct agreement, a difference in terminology/analysis, and a topic not covered or not yet verified.
+5. Keep bibliography and source details in lesson 20 only. Lessons 1–19 remain free of source lists and printed-page references.
+6. Do not add a twenty-first lesson. This review is an internal evidence appendix, not a change to the 20-lesson course structure.
+
+## C.4 Current outcome
+
+This pass inspected the current repository versions of lessons 1, 10, 16, 19 and 20 and the source audit in Appendix B. It confirmed that the course's Persian instructional text, Kurdish-script examples and English scientific terminology are present in the reviewed pages. It also identified the source-sensitive claims listed above for further verification. No linguistic correction is made on the basis of incomplete OCR or the contents list alone.
