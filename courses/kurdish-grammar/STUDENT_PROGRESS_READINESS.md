@@ -199,3 +199,11 @@
 - پشکنینی review threads هیچ threadێکی ماوەی reviewی نەدۆزییەوە. پشکنینی فایلە گۆڕدراوەکان ٣٣ فایل نیشان دا؛ scope ـەکە لە کۆرسی دستور زمانی کوردی، dashboard، migration، validator و workflow ـە پەیوەندیدارەکاندا سنووردارە.
 - ئەم CI ـە پشکنینی static، replayی disposable و browser redirectی live دەکات؛ بەڵگەی تاقیکردنەوەی enrollmentی قوتابیی ڕاستەقینە یان deploymentی UIی نوێ نییە.
 - سنووری release هەر وەک خۆیە: PR merge و deployment تا مۆڵەتی جیاوازی بەکارهێنەر بۆ migrationی Production دواخراون. هیچ Production migration، DDL/DML یان student-data write لەم checkpoint ـەدا نەکراوە.
+
+## Checkpointی پشکنینی سنووری دەستگەیشتن — 2027-01-02
+
+- بۆ زیادکردنی تاقیکردنەوەی ڕەتکردنەوەی دەستگەیشتن، لە هەردوو replay ـی Test و Production architecture ـدا دوو دۆخی نوێ زیاد کران: خوێندکاری تۆمارنەکراو دەبێت `NOT_ENROLLED` وەربگرێت؛ هەژماری پشتڕاست‌نەکراوی ئیمەیڵ/مۆبایل دەبێت `EMAIL_NOT_VERIFIED` وەربگرێت.
+- تاقیکردنەوەکان لە ژینگەی PostgreSQLی disposableدا بە `SET ROLE authenticated` جێبەجێ دەکرێن؛ هیچ هەژماری ڕاستەقینە یان داتای قوتابی بەکارنەهاتووە.
+- Workflowی `Validate Kurdish grammar progress migration`، run `53274518874`: هەردوو jobی `replay` و `replay-production-architecture` بە `success` تەواو بوون؛ لەوانەش frontend syntax/wiring، migration replay، پشکنینی SECURITY DEFINER/INVOKER، sequence guard، completionی ٢٠ وانە و جیاوازیی کۆرسی کەڵهوڕ.
+- لە PR #963 هیچ review threadێکی کراوە و هیچ reviewێکی نوێ نییە. هەموو ٥ workflowی pull_request بۆ ئەم commit ـە success بوون.
+- ئەم زیادکردنە تەنها test و documentation ـە. هیچ Production DB، migration، deployment یان student data نەگۆڕدراوە. تاقیکردنەوەی browserی قوتابیی ڕاستەقینە هێشتا نەکراوە.
