@@ -5,7 +5,7 @@ on:
     branches:
       - work/kurdish-grammar-cli-scaffold-20270102
     paths:
-      - "supabase/migrations/20270102070735_add_kurdish_grammar_20_progress.sql"
+      - "supabase/migrations/20270102071116_add_kurdish_grammar_20_progress.sql"
       - "scripts/kurdish-grammar-progress-replay-setup.sql"
       - "scripts/kurdish-grammar-progress-replay-assertions.sql"
       - ".github/workflows/validate-kurdish-grammar-progress.yml"
@@ -40,6 +40,6 @@ jobs:
       - name: Create isolated Supabase-compatible test schema
         run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/kurdish-grammar-progress-replay-setup.sql
       - name: Apply migration to disposable PostgreSQL only
-        run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f supabase/migrations/20270102070735_add_kurdish_grammar_20_progress.sql
+        run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f supabase/migrations/20270102071116_add_kurdish_grammar_20_progress.sql
       - name: Verify access controls, 20-lesson completion, and Kelhuri isolation
         run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/kurdish-grammar-progress-replay-assertions.sql
