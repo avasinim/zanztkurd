@@ -93,3 +93,12 @@
 - ڕێنمایی فەرمیی CLI پشتڕاست دەکاتەوە کە `supabase migration new <name>` فایلێکی بە timestamp لە `supabase/migrations/` دروست دەکات. هەروەها ڕێنمایی CLI دەڵێت پێش هەر فەرمانێک `--help` بپشکنرێت، چونکە ڕێکخستنی v3 جیاوازیی هەیە.
 - هەوڵی بانگکردنی CLI لە ژینگەی کارکردندا بە timeout کۆتایی هات؛ باینەری `supabase` بەردەست نەبوو و فەرمانی `migration new` جێبەجێ نەکرا. بۆیە هیچ ناوی migrationێک بە دەستی دانەنرا و هیچ فایلێکی SQL بە ناوی timestampی خەیاڵی دروست نەکرا.
 - هەنگاوی دروست: دابینکردنی CLIی فەرمی و پشتڕاستکردنەوەی وەشان و `migration new --help`؛ پاشان دروستکردنی فایل، نووسینی SQLی زیادکەرەوە، reviewی function/security، و تاقیکردنەوەی replay. تا ئەو کاتە هیچ migrationێک بۆ Test یان Production نەنێردراوە.
+
+## پشکنینی کۆتایی enrollment و سنووری migration — 2027-01-02
+
+- `public.enroll_in_course(text)` بە شێوەی گشتی کار دەکات: `auth.uid()` پشکنین دەکات، بۆ هەژماری پشتڕاستکراو enrollment دروست/نوێ دەکاتەوە، و پێش ئەوە دڵنیادەبێتەوە کە `course_id` لە `public.courses` هەیە. لەبەر ئەوە بۆ کۆرسی نوێ پێویست ناکات ئەم فەنکشنە بگۆڕدرێت؛ زیادکردنی rowی کۆرس بە transaction و branchی تایبەت لە `private.complete_lesson_impl` پێویستە.
+- Schemaی Test پشتڕاستی کردەوە: `courses` کلیلی `id`ی `text` هەیە؛ `enrollments` و `lesson_progress` بە `(user_id, course_id)` و `(user_id, course_id, lesson_key)` یەکتا دەبن. هەردوو خشتە foreign keyیان بۆ `courses.id` هەیە و status تەنها `active`، `completed` یان `cancelled` دەبێت.
+- پێشنیاری rowی کۆرس بۆ migrationی داهاتوو: `id='kurdish-grammar-20'`، ناونیشانی `آموزش زبان کوردی`، `total_lessons=20`؛ بەڵام ئەم row ـە هێشتا نەخراوەتە ناو Test. دەقی description پێش نووسینی migration دەبێت لەگەڵ metadataی کۆرس لە catalog یەکسان بکرێتەوە.
+- بۆ completion، کلیلی وانەکان بە شێوەی `lesson-01.html` تا `lesson-20.html` دیاری دەکرێن؛ پێویستە هەمان ناسنامە لە branchی `lesson_order` و لیستی کۆرسانی ژماردنی `completed_count` زیاد بکرێت. لەبەر ئەوەی `enroll_in_course` generic ـە، لە migrationی نوێدا نابێت بە بێ پێویستی دووبارە پێناسە بکرێت.
+- پشکنینی ڕێنمایی Supabase CLI لە ڕێگای ژینگەی کاردا بەردەوام نەبوو: `npx --yes supabase@latest --version`یش دوای ٦٠ چرکە timeout بوو. CLI بەردەست نییە و هیچ migration file دروست نەکراوە. هەنگاوی داهاتوو دەبێت CLI لە CI/runnerێکی پشتڕاستکراو دابین بکرێت و `supabase migration new` بەڕاستی جێبەجێ بکرێت؛ تا ئەو کاتە migration بە دەستی ناونیشان‌نەکراو دروست ناکرێت.
+- هیچ queryی نووسین، `INSERT`، `UPDATE`، `DELETE`، `apply_migration` یان گۆڕانکارییەکی schema لەم قۆناغەدا ئەنجام نەدراوە. هەموو پشکنینەکانی ئەم بەشە read-only بوون.
