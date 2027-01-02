@@ -40,3 +40,7 @@ A focused reread identified a terminology problem in the section previously titl
 ## C.6 Clause-level roles versus noun-phrase dependents in lesson 18 (2027-01-02)
 
 The section previously grouped indirect complements, adverbials, vocatives, appositives, emphasis, adjectives, and genitives together as «secondary sentence constituents». This blurred clause-level functions with relations internal to a noun phrase. The revised lesson now distinguishes clause-/utterance-level adjuncts and complements from adjective and genitive dependents inside a noun phrase, and notes that vocatives need not be syntactic constituents of the clause. This is a framework clarification, not a source attribution.
+
+## C.7 Lexical class versus grammatical function in lesson 17 (2027-01-02)
+
+The former heading «دیگر گروه‌های حرف» and its inventory could imply that interrogative, conditional, negative, prohibitive, exception, response, and vocative elements all belong to one lexical category. The lesson now uses «دیگر ادات و نشانگرهای دستوری» and explicitly distinguishes independent words, particles, bound morphemes, and syntactic constructions. The examples are retained, but their labels are presented as functional descriptions rather than a claim that all items are one part of speech. This is a course-level classification clarification, not a claim about Rakhzadi's terminology.
