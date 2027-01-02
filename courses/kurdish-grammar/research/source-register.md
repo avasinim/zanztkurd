@@ -419,3 +419,10 @@ Lesson 17 now labels the non-adposition/non-conjunction inventory as other gramm
 - Reviewed *دستور زبان کردی3.pdf*, digital pp. 88–98 (printed pp. 78–88), including scanned page images.
 - Corrected the glossary equivalence for `Past participle`: «اسم مفعول» was removed as a default synonym; the lesson now uses «صفت ماضی‌ساز / وجه وصفی گذشته» and explicitly distinguishes the derived participial form from the lexical category اسم مفعول.
 - Rephrased the opening tense/aspect statement to avoid treating all compound perfect constructions as a single undifferentiated tense/aspect category. See Appendix C, section C.13.
+
+## Lesson 12 source review (2027-01-02)
+
+- Visually inspected *دستور زبان کردی3.pdf*, digital pp. 78–88 (printed pp. 68–78), including original paradigms on printed pp. 69–71.
+- Confirmed the simple intransitive paradigm of کەوتن and simple transitive active paradigm of خستن; source records syncretic second- and third-person plural forms for the intransitive pattern.
+- Source differentiates simple intransitive, transitive active and passive paradigms. It also specifies that compound intransitives with transitive bases use transitive-person markers on the first component, while compounds with intransitive bases use the intransitive pattern on the final component.
+- Revised lesson 12 to scope its tables to simple active verbs, clarify that passive and compound patterns are not covered by those tables, and avoid defining Preterite as inherently bounded/completed. See Appendix C, section C.14.
