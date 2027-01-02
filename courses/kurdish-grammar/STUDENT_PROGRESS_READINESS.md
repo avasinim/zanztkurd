@@ -119,3 +119,13 @@
 - Workflowی `Validate Kurdish grammar progress migration` لە PostgreSQL `17.12`ی disposable بە سەرکەوتوویی replayی کرد. تاقیکردنەوەکان: course seed، ACLی anon/authenticated، wrapperی invoker، ڕەتکردنەوەی وانەی ٢ پێش وانەی ١، ڕەتکردنەوەی وانەی ٢١، تەواوکردنی هەموو ٢٠ وانە و دۆخی `completed`، و پشتڕاستکردنەوەی ئەوەی branchی `kelhuri-grammar-20` هێشتا کار دەکات. کۆتایی log: `KURDISH_GRAMMAR_PROGRESS_REPLAY_OK`.
 - بەڵگەی CLI generation: [GitHub Actions run 53264134604](https://github.com/avasinim/zanztkurd/actions/runs/53264134604). بەڵگەی replayی migration: [GitHub Actions run 53264276289](https://github.com/avasinim/zanztkurd/actions/runs/53264276289).
 - هەموو ئەم کارانە لە branchی `work/kurdish-grammar-cli-scaffold-20270102` ئەنجام دراون. هیچ migrationێک بۆ Supabase Test یان Production نەچووە؛ هیچ enrollment یان student progressی ڕاستەقینە دروست نەکراوە. ئەم replay ـە تەنها PostgreSQLی disposable بوو، نەک پەسەندکردنی remote database.
+
+
+## پشکنینی جیاوازیی معماریی Production و Test — 2027-01-02
+
+- پشکنینی read-onlyی Production دۆزییەوە کە لەو پڕۆژەیەدا public.complete_lesson(text,text) خۆی SECURITY DEFINER ـە و search_path=''ی هەیە؛ helperی private.complete_lesson_impl لە Production بوونی نییە.
+- لە Test بە پێچەوانەوە، public.complete_lesson وەک SECURITY INVOKER دەمێنێتەوە و helperی private.complete_lesson_impl بە SECURITY DEFINER کار دەکات. هەردوو پڕۆژەکە anon لە EXECUTEی RPC ڕادەگرن و authenticated مۆڵەتیان هەیە.
+- بۆیە migration بە شێوەی conditional نوێ کرایەوە: ئەگەر helperی private هەبێت، تەنها helperەکە نوێ دەکاتەوە و wrapperی INVOKER دەپارێزێت؛ ئەگەر helper نەبێت، خودی public RPC نوێ دەکاتەوە و SECURITY DEFINER، search_path='' و ACLی پێشووی function دەپارێزێت.
+- دوو جۆری replayی جیاواز زیاد کرا: Test/helper architecture و Production/public-definer architecture. هەردووکیان لە PostgreSQLی disposable تاقی دەکرێنەوە؛ هیچ‌کام لە Production یان Testی بەکارهێنراوی ڕاستەقینەدا synthetic learner دروست ناکەن.
+- پشکنینی Production تەنها metadata و function definition/privilege ـی خوێندنەوە بوو. هیچ migration، DDL، DML، enrollment یان progress write لە Production نەکراوە.
+- PR #963 بەهۆی ئەم جیاوازییەوە تا سەرکەوتنی هەردوو replay و reviewی کۆتایی merge ناکرێت. بەستنی frontendیش تا کاتی ڕێککەوتنی جیاوازیی deploymentی backend و مۆڵەتی گونجاو بۆ Production چالاک ناکرێت.
