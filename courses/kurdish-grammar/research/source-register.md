@@ -399,3 +399,11 @@ Lesson 17 now labels the non-adposition/non-conjunction inventory as other gramm
 - See Appendix C, sections C.8–C.9. The changes do not alter the 20-lesson structure or add source references to student-facing lesson bodies.
 
 - Lesson 16 follow-up (2027-01-02): direct inspection of the source PDF's digital pp. 121–123 (printed pp. 111–113) confirms the active past-participial formation: /ū/ after past markers /d, t/ and /w/ after /ā, ī, ū/. The lesson now states this conditioning and includes چوو → چووو. The source distinguishes passive past participle and object participle semantically despite identical /w/-final morphology; the lesson attributes this taxonomy to the source and cautions against assuming one-to-one equivalence with English labels across grammatical frameworks. See Appendix C.10.
+
+
+## Lesson 15 source verification and correction (2027-01-02)
+
+- Directly inspected the user-library source *دستور زبان کردی3.pdf*, digital pp. 104–112 (printed pp. 94–102), including the scanned image of printed p. 100.
+- The source sections 3-39 to 3-41 document the imperative definition, second-person singular/plural construction, irregular roots and copular imperative; sections 5-19 to 5-21 document the negative and prohibitive markers. The source also describes object-clitic placement in negative/prohibitive transitive clauses.
+- Updated lesson 15 to include the copular imperative of بوون (e.g. «تۆ مامۆستا ببە», «ئێوە مامۆستا ببن») and corrected the source-form citation «خۆاردن» /xwārdin/ to «خواردن» /xiwārdin/ in the infinitive table.
+- The source's variety labels and paradigms are attributed to the book's Sorani description and are not generalized to all Kurdish varieties. Lesson 15 retains exactly one closing credit. See Appendix C, section C.11.
