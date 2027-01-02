@@ -22,12 +22,11 @@ BEGIN
 END
 $course_guard$;
 
-CREATE OR REPLACE FUNCTION private.complete_lesson_impl(p_course_id text, p_lesson_key text)
-RETURNS jsonb
-LANGUAGE plpgsql
-SECURITY DEFINER
-SET search_path TO ''
-AS $function$
+DO $migration$
+DECLARE
+  target_schema text;
+  target_function text;
+  function_body text := $body$
 DECLARE
   uid uuid := auth.uid();
   total_count integer;
@@ -146,7 +145,35 @@ BEGIN
   RETURN jsonb_build_object('status', new_status, 'completed_count', completed_count,
     'total_lessons', total_count, 'course_completed', (new_status='completed'));
 END;
-$function$;
+$body$;
+BEGIN
+  -- Test uses a private SECURITY DEFINER helper behind a public INVOKER wrapper.
+  -- Production currently exposes public.complete_lesson as SECURITY DEFINER.
+  -- Preserve either architecture; never convert the public wrapper's security mode.
+  IF to_regprocedure('private.complete_lesson_impl(text,text)') IS NOT NULL THEN
+    target_schema := 'private';
+    target_function := 'complete_lesson_impl';
+  ELSIF to_regprocedure('public.complete_lesson(text,text)') IS NOT NULL THEN
+    target_schema := 'public';
+    target_function := 'complete_lesson';
+  ELSE
+    RAISE EXCEPTION 'COMPLETE_LESSON_FUNCTION_NOT_FOUND';
+  END IF;
+
+  EXECUTE format(
+    'CREATE OR REPLACE FUNCTION %I.%I(p_course_id text, p_lesson_key text) RETURNS jsonb LANGUAGE plpgsql SECURITY DEFINER SET search_path TO %L AS $function$%s$function$',
+    target_schema,
+    target_function,
+    '',
+    function_body
+  );
+
+  IF target_schema = 'private' THEN
+    REVOKE ALL ON FUNCTION private.complete_lesson_impl(text,text) FROM PUBLIC, anon;
+    GRANT EXECUTE ON FUNCTION private.complete_lesson_impl(text,text) TO authenticated, service_role;
+  END IF;
+END
+$migration$;
 
 REVOKE ALL ON FUNCTION private.complete_lesson_impl(text,text) FROM PUBLIC, anon;
 GRANT EXECUTE ON FUNCTION private.complete_lesson_impl(text,text) TO authenticated, service_role;
