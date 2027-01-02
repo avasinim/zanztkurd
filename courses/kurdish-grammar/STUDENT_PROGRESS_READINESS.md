@@ -129,3 +129,5 @@
 - دوو جۆری replayی جیاواز زیاد کرا: Test/helper architecture و Production/public-definer architecture. هەردووکیان لە PostgreSQLی disposable تاقی دەکرێنەوە؛ هیچ‌کام لە Production یان Testی بەکارهێنراوی ڕاستەقینەدا synthetic learner دروست ناکەن.
 - پشکنینی Production تەنها metadata و function definition/privilege ـی خوێندنەوە بوو. هیچ migration، DDL، DML، enrollment یان progress write لە Production نەکراوە.
 - PR #963 بەهۆی ئەم جیاوازییەوە تا سەرکەوتنی هەردوو replay و reviewی کۆتایی merge ناکرێت. بەستنی frontendیش تا کاتی ڕێککەوتنی جیاوازیی deploymentی backend و مۆڵەتی گونجاو بۆ Production چالاک ناکرێت.
+
+- CIی دو-معماری لە run `53265110060` بە سەرکەوتوویی تەواو بوو: هەم شێوازی Test (helperی private + wrapperی INVOKER) و هەم شێوازی Production (RPCی publicی DEFINER) لە PostgreSQLی disposableدا replay کران؛ هەردووکیان ڕیزبەندیی ٢٠ وانە، ڕەتکردنەوەی وانەی ٢١، دۆخی completion، ACL و پاراستنی branchی کەڵهوڕیان تاقی کردەوە.
