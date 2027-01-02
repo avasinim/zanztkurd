@@ -10,7 +10,8 @@ GRANT EXECUTE ON FUNCTION public.complete_lesson(text,text) TO authenticated, se
 
 INSERT INTO auth.users(id,email,email_confirmed_at) VALUES
  ('11111111-1111-4111-8111-111111111111','learner1@example.test',now()),
- ('22222222-2222-4222-8222-222222222222','learner2@example.test',now());
+ ('22222222-2222-4222-8222-222222222222','learner2@example.test',now()),
+ ('33333333-3333-4333-8333-333333333333','unverified@example.test',NULL);
 INSERT INTO public.enrollments(user_id,course_id,status) VALUES
  ('11111111-1111-4111-8111-111111111111','kurdish-grammar-20','active'),
  ('22222222-2222-4222-8222-222222222222','kelhuri-grammar-20','active');
@@ -76,6 +77,30 @@ BEGIN
   END IF;
 END
 $learner1$;
+
+SELECT set_config('request.jwt.claim.sub','22222222-2222-4222-8222-222222222222',false);
+DO $not_enrolled$
+BEGIN
+  BEGIN
+    PERFORM public.complete_lesson('kurdish-grammar-20','lesson-01.html');
+    RAISE EXCEPTION 'NON_ENROLLED_LEARNER_WAS_ALLOWED';
+  EXCEPTION WHEN OTHERS THEN
+    IF SQLERRM <> 'NOT_ENROLLED' THEN RAISE; END IF;
+  END;
+END
+$not_enrolled$;
+
+SELECT set_config('request.jwt.claim.sub','33333333-3333-4333-8333-333333333333',false);
+DO $unverified$
+BEGIN
+  BEGIN
+    PERFORM public.complete_lesson('kurdish-grammar-20','lesson-01.html');
+    RAISE EXCEPTION 'UNVERIFIED_LEARNER_WAS_ALLOWED';
+  EXCEPTION WHEN OTHERS THEN
+    IF SQLERRM <> 'EMAIL_NOT_VERIFIED' THEN RAISE; END IF;
+  END;
+END
+$unverified$;
 
 SELECT set_config('request.jwt.claim.sub','22222222-2222-4222-8222-222222222222',false);
 DO $learner2$
