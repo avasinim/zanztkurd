@@ -69,3 +69,27 @@
 - ئەم Advisor warning ـە بەخۆی بەڵگەی exploit نییە، بەڵام هەر فەنکشنی `SECURITY DEFINER`ی public دەبێت بە چاودێری و reviewی authorization بمێنێتەوە. بەتایبەتی پێش بەکارهێنانی `enroll_in_course` بۆ کۆرسی نوێ، دەبێت authorization و course existence لە Testدا بە synthetic learner تاقی بکرێنەوە.
 - دوو تێبینیی performance لەسەر indexی بەکارهێنەنەکراوی `enrollments_course_id_idx` و `lesson_progress_course_id_idx` تۆمار کرا؛ لە پەیوەندی بە کارەکەی ئێمەدا هیچ indexێک نەسڕدرایەوە.
 - ئەم Advisor ـانە تەنها بۆ Test و لە 2027-01-02 کۆکراونەتەوە؛ هیچ ڕێکخستنێک، function، password policy یان schema نەگۆڕدرا. هەمان پشکنین بۆ production جیاوازە و بە مۆڵەتی جیاواز پێویستە.
+
+## پشکنینی ژوورتر بۆ schema و ڕێڕەوی completion — 2027-01-02
+
+### دۆخی ڕاستەقینەی تۆماری کۆرسەکان لە Test
+
+- Queryی ڕاستەوخۆی `public.courses` ٧ کۆرسی تۆمارکراوی دۆزییەوە: `kelhuri-grammar-20`، `kelhuri-orthography-12`، دوو کۆرسی کورمانجی، `kurmanji-dengnasi-27`، `orthography-kurdik` و `phonetics-phonology-kurdik`.
+- `kurdish-grammar-20` لەو ٧ ناسنامەیەدا نییە؛ ئەمە بە queryی ناوەڕۆکی خشتە پشتڕاست کراوەتەوە، نەک تەنها بە پێشبینی یان لە ژماردنی rowsی metadata.
+- `public.courses.id` کلیلی سەرەکیی `text`ە؛ `enrollments` و `lesson_progress` هەردووکیان foreign keyیان بۆ `courses.id` هەیە. بۆیە تۆماری کۆرس دەبێت پێش هەر خۆتۆمارکردن یان completion زیاد بکرێت.
+
+### شێوازی پارێزراوی completion لە Test
+
+- `public.complete_lesson(text,text)` فەنکشنێکی `SECURITY INVOKER`ە و `search_path`ی بەتاڵی هەیە؛ تەنها بانگکردنی `private.complete_lesson_impl` دەکات.
+- `private.complete_lesson_impl(text,text)` فەنکشنی `SECURITY DEFINER`ە، `search_path`ی بەتاڵی هەیە، `anon` ناتوانێت بانگی بکات و `authenticated` دەتوانێت. لە ناوەوە `auth.uid()`، پشتڕاستکردنەوەی هەژمار، تۆماربوونی خوێندکار و پێش‌تێپەڕاندنی وانەکان بە ڕیز پشکنین دەکات.
+- helper ـەکە هێشتا branchی `kurdish-grammar-20`ی تێدا نییە. branchی کەڵهوڕی `lesson-01.html` تا `lesson-20.html` بەکاردهێنێت؛ کۆرسی فارسی‌زمانی نوێش هەمان شێوازی ناوی فایلەکان بەکاردهێنێت، بەڵام دەبێت بە course IDی جیاواز بناسرێت. لە `lesson_progress`دا ناسنامەی کۆرس بەشێکە لە primary key، بۆیە دوو کۆرس بە هەمان lesson key تێکەڵ نابن.
+- helper ـەکە لە کۆتایی، ژمارەی تەواوکردن لە `lesson_progress` دەژمێرێت و تەنها ئەو کۆرسانەی لە لیستی completion ـدا هەن دەتوانن enrollment ـیان بگۆڕدرێت بۆ `completed`. بۆ کۆرسی نوێ، زیادکردنی branch لە دروستکردنی `lesson_order`دا بەس نییە؛ دەبێت ناسنامەکە لە لیستی کۆرسانی ژماردنی completion ـیش زیاد بکرێت.
+- `has_completed_lesson_prefix` فەنکشنێکی `SECURITY INVOKER` و `IMMUTABLE`ە؛ پێش‌تێپەڕاندنی هەموو وانە پێشووەکان بە ڕیز دڵنیادەکاتەوە. دەتوانرێت هەمان یاسا بۆ ٢٠ وانەی ئەم کۆرسە بەکاربهێنرێت، بە مەرجی ئەوەی `lesson_order`ی دروست بۆ ناسنامەی نوێ پێناسە بکرێت.
+- RLS لەسەر `courses`، `enrollments`، `lesson_progress` و `lesson_content` چالاکە. سیاسەتەکانی `enrollments` و `lesson_progress` خوێندنەوە بە خاوەن `auth.uid()` یان خاوەنماڵپەڕ سنوردار دەکەن. هیچ policy، grant یان function لەم پشکنینەدا نەگۆڕدرا.
+- پەڕەکانی ئەم کۆرسە HTMLی ئاشکران، نەک `lesson_content`ی داتابەیس؛ بۆیە نابێت بە زیادکردنی ڕیزی `lesson_content` ناوەڕۆکی وانەکان قوفڵ بکرێت. ڕێڕەوی پێشکەوتن دەبێت تەنها enrollment و lesson completion تۆمار بکات، بەبێ گۆڕینی دەستگەیشتنی خوێندنەوە.
+
+### ڕێگریکردن لە migrationی نادروست
+
+- ڕێنمایی فەرمیی CLI پشتڕاست دەکاتەوە کە `supabase migration new <name>` فایلێکی بە timestamp لە `supabase/migrations/` دروست دەکات. هەروەها ڕێنمایی CLI دەڵێت پێش هەر فەرمانێک `--help` بپشکنرێت، چونکە ڕێکخستنی v3 جیاوازیی هەیە.
+- هەوڵی بانگکردنی CLI لە ژینگەی کارکردندا بە timeout کۆتایی هات؛ باینەری `supabase` بەردەست نەبوو و فەرمانی `migration new` جێبەجێ نەکرا. بۆیە هیچ ناوی migrationێک بە دەستی دانەنرا و هیچ فایلێکی SQL بە ناوی timestampی خەیاڵی دروست نەکرا.
+- هەنگاوی دروست: دابینکردنی CLIی فەرمی و پشتڕاستکردنەوەی وەشان و `migration new --help`؛ پاشان دروستکردنی فایل، نووسینی SQLی زیادکەرەوە، reviewی function/security، و تاقیکردنەوەی replay. تا ئەو کاتە هیچ migrationێک بۆ Test یان Production نەنێردراوە.
