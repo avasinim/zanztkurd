@@ -36,3 +36,7 @@ This pass reviewed selected portions of the current repository versions of lesso
 ## C.5 Targeted conceptual correction in lesson 19 (2027-01-02)
 
 A focused reread identified a terminology problem in the section previously titled «جملهٔ سالم و ناسالم». Its definition described an utterance with recoverable omitted material as «ناسالم», even though the example was an ordinary context-supported short answer. This conflated structural ellipsis with grammatical ill-formedness. The student-facing section was therefore retitled «جملهٔ کامل و ساختِ حذفی» and now distinguishes a contextually licensed elliptical response from a grammatical error. The terms *Ellipsis* and *Fragment* are supplied as analytical labels, not as claims about Rakhzadi's terminology. This is an internal conceptual clarification; it is not attributed to the source book.
+
+## C.6 Clause-level roles versus noun-phrase dependents in lesson 18 (2027-01-02)
+
+The section previously grouped indirect complements, adverbials, vocatives, appositives, emphasis, adjectives, and genitives together as «secondary sentence constituents». This blurred clause-level functions with relations internal to a noun phrase. The revised lesson now distinguishes clause-/utterance-level adjuncts and complements from adjective and genitive dependents inside a noun phrase, and notes that vocatives need not be syntactic constituents of the clause. This is a framework clarification, not a source attribution.
