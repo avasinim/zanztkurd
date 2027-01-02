@@ -131,3 +131,13 @@
 - PR #963 بەهۆی ئەم جیاوازییەوە تا سەرکەوتنی هەردوو replay و reviewی کۆتایی merge ناکرێت. بەستنی frontendیش تا کاتی ڕێککەوتنی جیاوازیی deploymentی backend و مۆڵەتی گونجاو بۆ Production چالاک ناکرێت.
 
 - CIی دو-معماری لە run `53265110060` بە سەرکەوتوویی تەواو بوو: هەم شێوازی Test (helperی private + wrapperی INVOKER) و هەم شێوازی Production (RPCی publicی DEFINER) لە PostgreSQLی disposableدا replay کران؛ هەردووکیان ڕیزبەندیی ٢٠ وانە، ڕەتکردنەوەی وانەی ٢١، دۆخی completion، ACL و پاراستنی branchی کەڵهوڕیان تاقی کردەوە.
+
+## پشکنینی دوو-ئەندامەیی و بەراوردی Production — 2027-01-02
+
+- مایگرەیشنی `20270102071116_add_kurdish_grammar_20_progress.sql` لە Supabase Test جێبەجێ کرا و وەشانی migration لە ledgerدا تۆمارکرا.
+- پشکنینی دوای جێبەجێکردن: ڕیزی کۆرسی `kurdish-grammar-20` بە `total_lessons=20` هەیە؛ helperی `private.complete_lesson_impl` هەر `SECURITY DEFINER` و `search_path=""` ـە؛ `anon` مۆڵەتی EXECUTE نییە و `authenticated` هەیە؛ wrapperی `public.complete_lesson` هەر `SECURITY INVOKER` ـە. هیچ enrollment یان lesson_progress ـێک بۆ ئەم course ID ـە دروست نەکراوە.
+- لە Production تەنها SQLی خوێندنەوە بەکاربرا: `public.complete_lesson(text,text)` هەر `SECURITY DEFINER` و `search_path=""` ـە؛ `anon` بانگی ناکات و `authenticated` دەتوانێت بانگی بکات. کۆرس و تۆمارەکانی بەشداری/پێشکەوتنی ئەم ناسنامەیە هێشتا بوونیان نییە.
+- بەراوردی دەقی function بە شێوەی خۆکار پشتڕاستی کردەوە کە ناوەڕۆکی function bodyی مایگرەیشن، لەگەڵ function bodyی Production یەکسانە بەجگە لە دوو زیادکردنی مەبەستدار: ناساندنی `kurdish-grammar-20` لە لیستی ڕیزبەندیی وانەکان و زیادکردنی لە completion-count allowlist. هیچ جیاوازییەکی تر لە function bodyدا نەدۆزرایەوە.
+- لە PRدا دوو شێوازی پشتەوە بە شێوەی جیاواز پارێزراون: Test ـەکە helperی تایبەتی `SECURITY DEFINER` لە پشت wrapperی `SECURITY INVOKER` بەکاردەهێنێت؛ Production ـەکە functionی گشتیی `SECURITY DEFINER` بەکاردەهێنێت. مایگرەیشن لە هەر ژینگەیەکدا functionی هەمان شوێن نوێ دەکاتەوە و دۆخی security و `search_path`ی بەتاڵ دەپارێزێت.
+- CIی PR #963: `Validate Kurdish grammar progress migration` run `53265110060` success؛ `Validate lesson navigation` run `53264636102` success؛ `Validate Avasin Laki pathway integration` و `Validate Laki test-only runtime preview` هەردووکیان success. Supabase Preview check skipped چونکە preview branches لە project integrationدا ناچالاکن.
+- PR #963 هێشتا کراوەیە. چونکە repository ـەکە migrationی Supabase بە هۆی merge ـی PR دەتوانێت بۆ Production جێبەجێ بکات، PR ـەکە merge ناکرێت تا مۆڵەتی جیاوازی بەکارهێنەر بۆ migrationی Production وەرنەگیرێت. هیچ deployment یان Production write نەکراوە.
