@@ -433,3 +433,10 @@ Lesson 17 now labels the non-adposition/non-conjunction inventory as other gramm
 - Confirmed the source's /de/ + present stem + person ending construction, shared transitive/intransitive person-ending pattern, the six-person paradigm for بیستن, and the vowel-final stem example for بردن.
 - Corrected a secondary recap typo «ئێمە دەبیسمین» to «ئێمە دەبیسین» so it matches the main paradigm. Lesson 11 retains exactly one closing credit.
 - This is a targeted check, not a certification of every example or statement in the lesson. See Appendix C, section C.15.
+
+
+## Lesson 9 transitivity terminology refinement (2027-01-02)
+
+- Clarified that transitive valency means a verb licenses a direct-object position, not that every clause must contain an overt direct object. Contextually recoverable objects may be omitted.
+- Retained the distinction between direct objects and prepositional complements; this is a general syntactic clarification, not attributed to a specific source example.
+- See Appendix C, section C.16. Lesson 9's closing credit remains exactly once.
