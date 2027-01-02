@@ -44,3 +44,11 @@ The section previously grouped indirect complements, adverbials, vocatives, appo
 ## C.7 Lexical class versus grammatical function in lesson 17 (2027-01-02)
 
 The former heading «دیگر گروه‌های حرف» and its inventory could imply that interrogative, conditional, negative, prohibitive, exception, response, and vocative elements all belong to one lexical category. The lesson now uses «دیگر ادات و نشانگرهای دستوری» and explicitly distinguishes independent words, particles, bound morphemes, and syntactic constructions. The examples are retained, but their labels are presented as functional descriptions rather than a claim that all items are one part of speech. This is a course-level classification clarification, not a claim about Rakhzadi's terminology.
+
+## C.8 Agent, subject and indexation in lesson 10 (2027-01-02)
+
+The transitive past paradigm was reread against the lesson 10 source audit and the advanced Sorani alignment literature already listed in the source register. The student-facing explanation now distinguishes the semantic role Agent, the syntactic function Subject, grammatical case/alignment, and person indexation on the verb. It also explicitly limits the claim to the Sorani pattern under discussion and avoids treating the transitive past markers as ordinary subject agreement without further analysis. The paradigms themselves were retained because they match the inspected primary source (Mufti-Zadeh, PDF pp. 79–81).
+ 
+## C.9 Derivation versus adjective function in lesson 16 (2027-01-02)
+
+The examples under the structural classification were reviewed for a possible conflation between morphological derivation and lexical category. «نووسەر» means ‘writer’ and is ordinarily a noun in that use; its derivational structure alone does not make it an adjective. The student-facing section now states that word formation and syntactic adjective function must be distinguished, and that derived forms can function nominally or adjectivally depending on use. This qualification preserves the source's broader inventory while avoiding the claim that every derived form is automatically an adjective. The underlying participle paradigms and examples remain unchanged.
