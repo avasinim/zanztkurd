@@ -102,3 +102,11 @@
 - بۆ completion، کلیلی وانەکان بە شێوەی `lesson-01.html` تا `lesson-20.html` دیاری دەکرێن؛ پێویستە هەمان ناسنامە لە branchی `lesson_order` و لیستی کۆرسانی ژماردنی `completed_count` زیاد بکرێت. لەبەر ئەوەی `enroll_in_course` generic ـە، لە migrationی نوێدا نابێت بە بێ پێویستی دووبارە پێناسە بکرێت.
 - پشکنینی ڕێنمایی Supabase CLI لە ڕێگای ژینگەی کاردا بەردەوام نەبوو: `npx --yes supabase@latest --version`یش دوای ٦٠ چرکە timeout بوو. CLI بەردەست نییە و هیچ migration file دروست نەکراوە. هەنگاوی داهاتوو دەبێت CLI لە CI/runnerێکی پشتڕاستکراو دابین بکرێت و `supabase migration new` بەڕاستی جێبەجێ بکرێت؛ تا ئەو کاتە migration بە دەستی ناونیشان‌نەکراو دروست ناکرێت.
 - هیچ queryی نووسین، `INSERT`، `UPDATE`، `DELETE`، `apply_migration` یان گۆڕانکارییەکی schema لەم قۆناغەدا ئەنجام نەدراوە. هەموو پشکنینەکانی ئەم بەشە read-only بوون.
+
+## پشکنینی نوێی CLI، migration ledger و advisors — 2027-01-02
+
+- Changelog و ڕێنمایی فەرمی CLI پشتڕاست کرانەوە. CLI v3 بە شێوەی بنەڕەتی فەرمانەکانی `db push`، `db pull` و `migration list` بۆ local stack دەبات؛ بۆ hosted project دەبێت flag ـی نوێی `--remote` بە ئاگایی بەکاربهێنرێت. هیچ فەرمانی remote لەم کارەدا جێبەجێ نەکرا.
+- ژینگەی container: Node.js `v22.16.0` و npm `10.9.2` هەن؛ بەڵام binaryی `supabase` نییە. هەوڵی دووەمی دابینکردن بە installerی فەرمیی GitHub بەهۆی نەبوونی DNS/network (`Could not resolve host: raw.githubusercontent.com`) سەرکەوتوو نەبوو. دووبارەکردنەوەی هەمان ڕێگا بێ‌سوودە؛ پێویستە CI runnerێکی network-enabled بەکاربهێنرێت.
+- Migration ledgerی Test بە خوێندنەوە پشکنرا: تا ئێستا ٣٨ migration هەیە؛ کۆتاییین `20261230135316_add_kelhuri_orthography_12_progress` ـە. هیچ migrationی `kurdish-grammar-20` تێدا نییە.
+- Advisorsی نوێی Test: هیچ health finding نییە؛ Security هەمان ٧ SECURITY DEFINER function ـی پێشتر تۆمارکراو و هۆشداریی Leaked Password Protectionی ناچالاک پیشان دەدات؛ Performance دوو unused index پیشان دەدات. هیچ‌کام لەم پشکنینەدا نەگۆڕدراون، چونکە لە scopeی چالاککردنی کۆرسدا نین و گۆڕینیان پێویستی بە پشکنینی جیاواز هەیە.
+- هیچ migration، schema change، seed insert، enrollment، یان student progress write لەم قۆناغەدا نەکراوە. پشکنینەکان read-only بوون.
