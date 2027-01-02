@@ -382,3 +382,8 @@ These sources extend the descriptive base with formal morphology, clitic analysi
 - Appendix C records a selective structural and terminology review of lessons 1, 10, and 16–20. Its detailed priority table covers lessons 10 and 16–19; lessons 1 and 20 were checked for course framing and bibliography placement. Source-sensitive claims require visual verification against Rakhzadi's scanned pages.
 - No lesson text was changed in this pass. Appendix C distinguishes observed lesson content from questions that remain unverified; it must not be cited as evidence that Rakhzadi supports any particular example or paradigm.
 - See [Appendix C — First-pass lesson review priorities](appendices/appendix-c-first-pass-lesson-review.md).
+
+
+## Lesson 19 conceptual clarification (2027-01-02)
+
+The student-facing distinction between «جملهٔ سالم و ناسالم» and context-supported ellipsis was corrected. The section now distinguishes complete clauses from elliptical constructions and explicitly separates structural omission from grammatical ill-formedness. This is a course-level conceptual clarification; it is not attributed to Ali Rakhzadi and does not rely on the PDF OCR. See Appendix C, section C.5.
