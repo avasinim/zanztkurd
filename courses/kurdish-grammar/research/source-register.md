@@ -376,3 +376,9 @@ These sources extend the descriptive base with formal morphology, clitic analysi
 - **Evidence status:** the user's 314-page PDF `ڕۆخزادی.pdf` was found in GitHub at commit `5593f6c2da8b05ddab22dc6f235c27937fa5e66b` and directly inspected at title-page and contents level. It identifies the first Tehran/Tرفند edition (1379) and prints ISBN 964-92684-9-9. OCR is imperfect; individual examples and detailed claims still require visual page verification before lesson edits. Lesson 20 now includes the inspected edition in its student-facing bibliography.
 - A catalogue page exposes a sample-PDF endpoint, but it could not be retrieved in this environment; the seller catalogue also reports its own shop inactive. Other digital-format entries are listed at third-party platforms, but current purchase availability was not verified.
 - See [Appendix B — Bibliographic audit and evidence limits: Ali Rakhzadi](appendices/appendix-b-rakhzadi-source-audit.md) for the PDF inspection record, edition/ISBN discrepancy, contents map, OCR limits and lesson-by-lesson comparison plan.
+
+
+## First-pass review of selected lesson claims (2027-01-02)
+- Appendix C records a structural and terminology review of lessons 1, 10, 16, 19 and 20, including source-sensitive claims requiring visual verification against Rakhzadi's scanned pages.
+- No lesson text was changed in this pass. Appendix C distinguishes observed lesson content from questions that remain unverified; it must not be cited as evidence that Rakhzadi supports any particular example or paradigm.
+- See [Appendix C — First-pass lesson review priorities](appendices/appendix-c-first-pass-lesson-review.md).
