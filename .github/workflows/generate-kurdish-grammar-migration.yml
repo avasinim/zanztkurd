@@ -33,6 +33,7 @@ jobs:
           supabase --version
           supabase --help
           supabase migration --help
+          supabase migration new --help
           tmpdir="$(mktemp -d)"
           cd "$tmpdir"
           supabase init
