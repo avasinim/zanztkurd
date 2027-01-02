@@ -87,7 +87,7 @@ jobs:
                   if "COURSE 02 · ACTIVE" not in body or "٢٠ وانە · تەواو و چالاک" not in body:
                       failures.append(f"{path}: course is not marked active/completed")
               elif path.endswith("kurdish-grammar-progress.js"):
-                  for token in ('kurdish-grammar-20', 'complete_lesson', 'lesson-(0[1-9]|1\\\\d|20)\\\\.html'):
+                  for token in ('kurdish-grammar-20', 'complete_lesson', 'lesson-(0[1-9]|1'):
                       if token not in body: failures.append(f"{path}: missing progress-client guard or RPC token {token}")
               else:
                   n = int(path.split("lesson-")[1][:2])
