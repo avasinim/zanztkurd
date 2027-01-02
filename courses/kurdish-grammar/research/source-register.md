@@ -391,3 +391,9 @@ The student-facing distinction between «جملهٔ سالم و ناسالم» a
 ## Lessons 17–18 category and constituency clarifications (2027-01-02)
 
 Lesson 17 now labels the non-adposition/non-conjunction inventory as other grammatical particles and markers, explicitly noting that the items do not necessarily belong to one lexical class. Lesson 18 now distinguishes clause-level complements/adjuncts from adjective and genitive dependents internal to noun phrases, and qualifies the status of vocatives. These are analytical clarifications in the course text; they are not attributed to Rakhzadi. See Appendix C, section C.6 for the lesson 18 review note.
+
+## Lessons 10 and 16 conceptual refinements (2027-01-02)
+
+- Lesson 10 now separates semantic Agent, syntactic Subject, case/alignment and verbal person indexation when describing the transitive simple-past paradigm. The paradigm remains grounded in Mufti-Zadeh, PDF pp. 79–81. The theoretical distinction is supported by the advanced Sorani alignment discussion already listed above (Akkuş, Embick & Salih 2025); it is explicitly scoped to the Sorani pattern and is not generalized to all Kurdish varieties.
+- Lesson 16 now distinguishes derivational structure from adjective word class. «نووسەر» in the meaning ‘writer’ is ordinarily nominal; a derived form is not automatically an adjective. Its syntactic function depends on use and context. The primary source's broader inventory is preserved, with this qualification added to the student-facing explanation.
+- See Appendix C, sections C.8–C.9. The changes do not alter the 20-lesson structure or add source references to student-facing lesson bodies.
