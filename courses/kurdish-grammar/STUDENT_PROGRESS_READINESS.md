@@ -160,3 +160,12 @@
 - Check ـەکانی PR لەسەر commitی سەرەکی: `browser-smoke`, `check-release`, `validate-laki-pathway`, `validate`, `preview-adapter`, `replay` و `replay-production-architecture` هەموویان success؛ `Supabase Preview` skipped ـە چونکە integrationی preview branch ناچالاکە.
 - پشکنینی دووبارەی داتابەیس: Test course row = 1، enrollment = 0، progress = 0؛ helperی Test `SECURITY DEFINER`، anon execute = false، authenticated execute = true. Production course row = 0، enrollment = 0، progress = 0؛ RPCی Production هەر `SECURITY DEFINER` و `search_path=""` ـە.
 - دۆخی release: frontend و migration لە PRدا تەواو و CI ـیان سەرکەوتووە؛ بەڵام `main` و GitHub Pages/live هێشتا نەگۆڕدراون. تا مۆڵەتی جیاواز بۆ migrationی Production وەرنەگیرێت، PR merge و deployment ناکرێت.
+
+## پشکنینی نوێی Security Advisors لە Test و Production — 2027-01-02
+
+- لە پڕۆژەی Test، Security Advisor دوو جۆر ئاگادارکردنەوەی warning دا: ٧ فەنکشنی SECURITY DEFINER لە schemaی public کە roleی authenticated مۆڵەتی EXECUTEیان هەیە، و ناچالاک‌بوونی Leaked Password Protection.
+- لە Production، هەمان جۆر ئاگادارکردنەوە هەیە؛ بەڵام ژمارەی فەنکشنە SECURITY DEFINER ـە public ـەکان ١١ە. ناوی ئەو فەنکشنانەی Advisor نیشانی دا: admin_list_enrollments، admin_list_progress، admin_list_site_feedback، admin_list_users، admin_moderate_site_feedback، admin_set_enrollment_status، can_read_lesson_content، complete_lesson، enroll_in_course، is_site_owner و student_has_enrollment.
+- پشکنینی read-onlyی privilege و definition بۆ complete_lesson، enroll_in_course و is_site_owner لە هەردوو ژینگەدا پشتڕاستی کردەوە کە search_path بە شێوەی بەتاڵ ڕێکخراوە و anon مۆڵەتی EXECUTEی نییە؛ authenticated مۆڵەتی هەیە. لە Testدا complete_lesson wrapperی SECURITY INVOKER ـە؛ لە Productionدا خودی RPC ـەکە SECURITY DEFINER ـە. ئەم جیاوازییە لە پشکنینی migration/replayدا بە ئاگایی پارێزراوە.
+- ئاگادارکردنەوەی Advisor بە تەنها بەڵگەی exploit یان شکستی authorization نییە؛ بەڵام دەبێت هەر فەنکشنی publicی SECURITY DEFINER بە پشکنینی ناوەڕۆکی authorization و ACL چاودێری بکرێت. هیچ grant، function، policy، password setting یان schema لەم پشکنینەدا نەگۆڕدرا.
+- Leaked Password Protection لە هەردوو ژینگەدا ناچالاکە. چالاککردنی ئەم settingە گۆڕانکاریی Auth/Production ـە و لە scopeی ئەم PR ـەدا نییە؛ بۆیە تەنها وەک کاری جیاواز تۆمار کراوە.
+- ئەم Advisor ـانە بە شێوەی read-only و لە 2027-01-02 وەرگیراون. هیچ Production migration، DDL، DML، enrollment یان student progress write نەکراوە. PR #963 هێشتا merge نەکراوە و بڵاوکردنەوەی frontend تا یەکلاکەرەوەی مۆڵەتی جیاوازی Production دواخراوە.
