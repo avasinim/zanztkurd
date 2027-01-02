@@ -1,11 +1,11 @@
 # پێداچوونەوەی تەکنیکی بۆ تۆمارکردن و پێشکەوتنی کۆرسی دستور زمانی کوردی
 
-**دۆخی ئێستا — 2027-01-02:** ٢٠ وانە و پەڕەی کۆرس بۆ خوێندنەوە بەردەستن؛ کارتی ستاتیکی داشبۆردیش بەستەرەکە پیشان دەدات. خۆتۆمارکردن و تۆمارکردنی پێشکەوتنی تایبەتی ئەم کۆرسە هێشتا چالاک نەکراون. ئەم فایلە تۆماری پشکنینی کۆدە؛ مۆڵەتی migration یان دەستکاریی production نییە.
+**دۆخی ئێستا — 2027-01-02، دوای زیادکردنی frontend:** کۆرسی ٢٠ وانەیی لە Test DBدا تۆمار کراوە؛ UIی خۆتۆمارکردن و پێشکەوتن بۆ داشبۆرد و هەموو ٢٠ پەڕەی وانە لە branchی PR #963 زیاد کراوە و CIی static بۆی دانراوە. ئەم UI ـە هێشتا لە main/live نییە؛ Production DB و deployment هیچ گۆڕانکارییان بەسەردا نەهاتووە. ئەم بەڵگەنامەیە تۆماری پشکنینی کۆدە، نە مۆڵەتی جێبەجێکردنی Production.
 
 ## بەڵگەی پشکنینی کۆد
 
-- `courses/kurdish-grammar/lesson-01.html` و `lesson-20.html` تەنها `script.js` بار دەکەن؛ `supabase-config.js` یان کۆدی تایبەتی پێشکەوتنی کۆرس لەوانەدا نییە.
-- `student-dashboard.html` کارتی `kurdishGrammarCourseCard`ی هەیە، بەڵام لە `COURSES`ی جاڤاسکریپتەکەدا هیچ ڕێکخستنێکی بۆ کۆرسی دستور زمانی کوردی نییە. بۆیە کارتەکە تەنها بەستەری خوێندنەوەیە.
+- `courses/kurdish-grammar/lesson-01.html` تا `lesson-20.html` لە branchی کاردا هەموویان CDNی Supabase، `supabase-config.js`، `script.js` و `kurdish-grammar-progress.js` بار دەکەن؛ ئەم پەیوەستکردنە لە main/liveدا هێشتا نییە.
+- کارتی `kurdishGrammarCourseCard` لە branchی کاردا status، progress bar، enrollment button و mappingی `COURSES` بە ناسنامەی `kurdish-grammar-20`ی هەیە؛ main/live هێشتا وەشانی پێشووی static ـە.
 - `supabase/schema.sql` فەنکشنی `enroll_in_course(text)` بە پشکنینی بوونی کۆرس لە `public.courses` بەکاردەهێنێت.
 - `complete_lesson(text,text)` لیستی ناسراوی course ID و lesson key هەیە؛ بۆیە زیادکردنی کارت یان جاڤاسکریپت بە تەنها بەس نییە.
 - نموونەی پێشکەوتنی کەڵهوڕی `courses/kelhuri-grammar/kelhuri-progress.js` ـە؛ دەتوانرێت وەک نموونەی UI بخوێندرێتەوە، بەڵام ID، ڕێڕەوی فایل و کلیلی وانەکانی نابێت بۆ کۆرسی جیاواز کۆپی بکرێن.
@@ -25,7 +25,7 @@
 - `public.enrollments`، `public.lesson_progress` و `public.profiles` لە پشکنینی خشتەکاندا ٠ ڕیزیان هەبوو؛ هیچ داتای خوێندکاری تاقیکردنەوەیی لەوانەدا نەبوو.
 - لە Testدا `public.complete_lesson(text,text)` تەنها wrapperێکی `SECURITY INVOKER` ـە و بانگی `private.complete_lesson_impl(text,text)` دەکات؛ implementation ـەکە `SECURITY DEFINER` و `search_path` ـی بەتاڵی هەیە. ئەمە لە وەشانی production جیاوازە؛ نابێت functionی production بەسەر Testدا بنووسرێتەوە.
 - Implementationی ئێستا کلیلی وانەکانی کورمانجی و کەڵهوڕ دەناسێت، بەڵام کۆرسی نوێی `آموزش زبان کوردی` و کلیلی `lesson-01.html` تا `lesson-20.html`ی ئەو پەڕانەی `courses/kurdish-grammar/` بە ناوی course IDی سەربەخۆ تێدا نییە.
-- تەنها پشکنینی خوێندنەوە کراوە؛ هیچ SQLی گۆڕانکار، migration، ڕیزی کۆرس، هەژمار یان داتای خوێندکار لە Testدا نەگۆڕدراوە.
+- لە 2027-01-02 migrationی زیادکردنی `kurdish-grammar-20` لە Test جێبەجێ کرا؛ هیچ enrollment، lesson_progress، profile یان داتای قوتابی دروست/گۆڕدراوە نییە.
 
 ## پشکنینی وردی ڕێڕەوی پێشکەوتن — 2027-01-02
 
@@ -141,3 +141,13 @@
 - لە PRدا دوو شێوازی پشتەوە بە شێوەی جیاواز پارێزراون: Test ـەکە helperی تایبەتی `SECURITY DEFINER` لە پشت wrapperی `SECURITY INVOKER` بەکاردەهێنێت؛ Production ـەکە functionی گشتیی `SECURITY DEFINER` بەکاردەهێنێت. مایگرەیشن لە هەر ژینگەیەکدا functionی هەمان شوێن نوێ دەکاتەوە و دۆخی security و `search_path`ی بەتاڵ دەپارێزێت.
 - CIی PR #963: `Validate Kurdish grammar progress migration` run `53265110060` success؛ `Validate lesson navigation` run `53264636102` success؛ `Validate Avasin Laki pathway integration` و `Validate Laki test-only runtime preview` هەردووکیان success. Supabase Preview check skipped چونکە preview branches لە project integrationدا ناچالاکن.
 - PR #963 هێشتا کراوەیە. چونکە repository ـەکە migrationی Supabase بە هۆی merge ـی PR دەتوانێت بۆ Production جێبەجێ بکات، PR ـەکە merge ناکرێت تا مۆڵەتی جیاوازی بەکارهێنەر بۆ migrationی Production وەرنەگیرێت. هیچ deployment یان Production write نەکراوە.
+
+## زیادکردنی UIی enrollment و progress — 2027-01-02
+
+- فایلە نوێیەکە: `courses/kurdish-grammar/kurdish-grammar-progress.js`. بە ناسنامەی تایبەتی `kurdish-grammar-20` کار دەکات و تەنها کلیلی `lesson-01.html` تا `lesson-20.html` دەناسێت؛ پاتەرنی گشتیی `script.js` بۆ ناوی فایلەکان نەگۆڕدراوە.
+- هەموو ٢٠ پەڕەی وانە لە branchدا CDNی Supabase، configی publishable-keyی پێشوو، scriptی گشتی و progress clientی تایبەتی کۆرس بار دەکەن. خوێندنەوەی وانەکان گشتی دەمێنێتەوە؛ تۆمارکردن و پاشەکەوتکردنی پێشکەوتن تەنها بۆ هەژماری چوونەژوورەوە و بەشداربووی کۆرس کار دەکات.
+- داشبۆرد `COURSES`، status، progress bar، enrollment action و requested-course highlightی `kurdish-grammar-20` وەرگرتووە. کلیلەکانی پێشکەوتن `lesson-01.html` تا `lesson-20.html`ن و لە `kelhuri-grammar-20` جیاوازن بە `course_id`.
+- `scripts/validate_kurdish_grammar_progress_frontend.py` پشکنینی staticی dashboard و ٢٠ پەڕە ئەنجام دەدات؛ workflowی migration/replayیش `node --check` و ئەم validatorە جێبەجێ دەکات. CIی کۆمیتی نوێ پێویستە تەواو بێت پێش هەر داواکاریی merge.
+- لە Testدا migration تۆمار کراوە و پشکنینی دوای جێبەجێکردن دڵنیایی دا: course row = 1؛ helperی private `SECURITY DEFINER` و `search_path`ی بەتاڵ؛ anon = no execute؛ authenticated = execute؛ wrapperی public `SECURITY INVOKER`؛ enrollment = 0 و progress rows = 0.
+- لە Productionدا تەنها خوێندنەوە و بەراوردی function body کراوە. Migration وەک کۆد لە PRدا دەتوانێت functionی `public.complete_lesson`ی Production نوێ بکاتەوە و ناسنامەی کۆرس زیاد بکات؛ بەڵام هیچ جێبەجێکردن، merge یان deploymentێک ڕێگەپێدراو نییە تا مۆڵەتی جیاوازی بەکارهێنەر بۆ migrationی Production وەرنەگیرێت.
+- `learning.html` هێشتا ئاگادارییەکەی پێشوو هەڵدەگرێت، چونکە deploymentی گشتی و Production DB هێشتا چالاک نەکراون. دوای مۆڵەتی Production و deploymentی بەڵگەدار، ئەو ئاگادارییە دەبێت بە شێوەی جیاواز نوێ بکرێتەوە.
