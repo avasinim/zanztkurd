@@ -1,4 +1,5 @@
 name: Validate Kurdish grammar progress migration
+# Also validates the student-facing progress client and all 20 lesson integrations.
 
 on:
   push:
