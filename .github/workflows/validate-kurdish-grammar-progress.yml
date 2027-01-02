@@ -51,6 +51,8 @@ jobs:
         run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/kurdish-grammar-progress-replay-setup.sql
       - name: Apply migration to disposable PostgreSQL only
         run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f supabase/migrations/20270102071116_add_kurdish_grammar_20_progress.sql
+      - name: Reapply migration to verify idempotency
+        run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f supabase/migrations/20270102071116_add_kurdish_grammar_20_progress.sql
       - name: Verify access controls, 20-lesson completion, and Kelhuri isolation
         run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/kurdish-grammar-progress-replay-assertions.sql
 
@@ -79,6 +81,8 @@ jobs:
       - name: Create disposable Production-architecture baseline
         run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/kurdish-grammar-progress-production-replay-setup.sql
       - name: Apply migration to disposable PostgreSQL only
+        run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f supabase/migrations/20270102071116_add_kurdish_grammar_20_progress.sql
+      - name: Reapply migration to verify idempotency
         run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f supabase/migrations/20270102071116_add_kurdish_grammar_20_progress.sql
       - name: Verify Production SECURITY DEFINER RPC, access controls, completion, and Kelhuri isolation
         run: psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f scripts/kurdish-grammar-progress-production-replay-assertions.sql
