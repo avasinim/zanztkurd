@@ -8,7 +8,7 @@
 - `student-dashboard.html` کارتی `kurdishGrammarCourseCard`ی هەیە، بەڵام لە `COURSES`ی جاڤاسکریپتەکەدا هیچ ڕێکخستنێکی بۆ کۆرسی دستور زمانی کوردی نییە. بۆیە کارتەکە تەنها بەستەری خوێندنەوەیە.
 - `supabase/schema.sql` فەنکشنی `enroll_in_course(text)` بە پشکنینی بوونی کۆرس لە `public.courses` بەکاردەهێنێت.
 - `complete_lesson(text,text)` لیستی ناسراوی course ID و lesson key هەیە؛ بۆیە زیادکردنی کارت یان جاڤاسکریپت بە تەنها بەس نییە.
-- نموونەی پێشکەوتنی کەڵهوڕی `kelhuri-progress.js` ـە، بەڵام ID، ناوی فایلی وانەکان و دەروازەی SQL ـی تایبەتی خۆی هەیە؛ نابێت بە بێ گونجاندن کۆپی بکرێتەوە.
+- نموونەی پێشکەوتنی کەڵهوڕی `courses/kelhuri-grammar/kelhuri-progress.js` ـە؛ دەتوانرێت وەک نموونەی UI بخوێندرێتەوە، بەڵام ID، ڕێڕەوی فایل و کلیلی وانەکانی نابێت بۆ کۆرسی جیاواز کۆپی بکرێن.
 
 ## بەڵگەی live و CI
 
@@ -18,15 +18,24 @@
 - Workflowی navigation `53262367526` و پشکنینی isolated Laki preview `53262367559` هەردووکیان success بوون.
 - وەرگرتنی وێبی سەربەخۆ لە هەمان کاتدا هێشتا دەقی کۆنی ئاگادارکردنەوەی پیشان دا؛ ئەم جیاوازییە وەک crawler/cache discrepancy تۆمار دەکرێت، نەک بەڵگەی deployment failure. لۆگی live smokeی GitHub بە داواکاریی HTTPی ڕاستەوخۆ و ناوەڕۆکی نوێ success ـە.
 
+## پشکنینی ژینگەی تاقیکردنەوە — read-only
+
+- پڕۆژەی `zanztkurd-kurmanji-test` لە Supabase بە دۆخی `ACTIVE_HEALTHY` دۆزرایەوە؛ پڕۆژەی production بە هیچ شێوەیەک بۆ ئەم پشکنینە بەکارنەهاتووە.
+- `public.courses` لە testدا کۆرسی کورمانجی و کەڵهوڕی تێدایە؛ `kelhuri-grammar-20` و `kelhuri-orthography-12` ناسنامەی جیاوازن. ناسنامەی پێشنیارکراوی `kurdish-grammar-20` لە لیستی ئێستای کۆرسەکاندا نییە.
+- `public.enrollments`، `public.lesson_progress` و `public.profiles` لە پشکنینی خشتەکاندا ٠ ڕیزیان هەبوو؛ هیچ داتای خوێندکاری تاقیکردنەوەیی لەوانەدا نەبوو.
+- لە Testدا `public.complete_lesson(text,text)` تەنها wrapperێکی `SECURITY INVOKER` ـە و بانگی `private.complete_lesson_impl(text,text)` دەکات؛ implementation ـەکە `SECURITY DEFINER` و `search_path` ـی بەتاڵی هەیە. ئەمە لە وەشانی production جیاوازە؛ نابێت functionی production بەسەر Testدا بنووسرێتەوە.
+- Implementationی ئێستا کلیلی وانەکانی کورمانجی و کەڵهوڕ دەناسێت، بەڵام کۆرسی نوێی `آموزش زبان کوردی` و کلیلی `lesson-01.html` تا `lesson-20.html`ی ئەو پەڕانەی `courses/kurdish-grammar/` بە ناوی course IDی سەربەخۆ تێدا نییە.
+- تەنها پشکنینی خوێندنەوە کراوە؛ هیچ SQLی گۆڕانکار، migration، ڕیزی کۆرس، هەژمار یان داتای خوێندکار لە Testدا نەگۆڕدراوە.
+
 ## پێویستییەکانی جێبەجێکردن
 
-1. دیاریکردنی course IDی یەکتا؛ پێشنیاری کۆدی ناوخۆیی: `kurdish-grammar-20`، بە مەرجی پشتڕاستکردنەوەی نەبوونی دووبارەبوونەوە لە داتابەیس.
-2. زیادکردنی ڕێکخستنی کۆرس لە `student-dashboard.html`، بە total برابر 20، بەستەری فێربوون، و دۆخی تۆماربوون/پێشکەوتن.
-3. زیادکردنی `supabase-config.js` و کلایەنتی پێشکەوتن بۆ هەموو 20 پەڕەی وانە؛ تەنها بۆ هەژماری پشتڕاستکراو و خوێندکاری تۆمارکراو.
-4. زیادکردنی course row و پشتیوانیی 20 lesson key لە فەنکشنی completion؛ پاراستنی RLS، پشکنینی sequential completion، و نەبوونی دەستگەیشتنی anon.
-5. زیادکردنی migrationی additive و تاقیکردنەوەی replay لە test project، پێش هەر بڕیارێکی production.
-6. زیادکردنی validator و smoke test بۆ کارتی داشبۆرد، 20 lesson key، تەنها یەک credit، و گەڕانەوەی دۆخی پێشکەوتن.
-7. پشکنینی end-to-end بە هەژماری تاقیکردنەوەی ڕێگەپێدراو؛ هیچ زانیاریی خوێندکاری ڕاستەقینە نابێت بۆ تاقیکردنەوە بەکاربهێنرێت.
+1. پشتڕاستکردنەوەی ناسنامەی یەکتای کۆرس؛ `kurdish-grammar-20` تەنها پێشنیارە تا لە Test و schemaی بنەڕەتی دووبارەبوونەوەی نەبێت.
+2. زیادکردنی ڕیزی کۆرس بە کۆی ٢٠ وانە و کلیلی `lesson-01.html` تا `lesson-20.html`.
+3. لە Testدا زیادکردنی branchی ئەم course IDیە لە `private.complete_lesson_impl`؛ پاراستنی wrapperی `SECURITY INVOKER`، دۆخی `SECURITY DEFINER`ی helper، `search_path`ی بەتاڵ، گەڕانەوەی تەنها بۆ خاوەن داتا، و پشکنینی تەواوکردنی وانەکان بە ڕیز.
+4. زیادکردنی ڕێکخستنی کۆرس لە `student-dashboard.html`، بە total برابر 20، بەستەری فێربوون، و دۆخی تۆماربوون/پێشکەوتن.
+5. زیادکردنی کلایەنتی پێشکەوتن بۆ هەموو ٢٠ پەڕە؛ تەنها بۆ هەژماری پشتڕاستکراو و خوێندکاری تۆمارکراو. هیچ ناوەڕۆکی وانە نابێت بە هۆی تۆمارکردنی پێشکەوتن قوفڵ بکرێت.
+6. تاقیکردنەوەی migration replay و sequential completion بە synthetic learner لە ژینگەی disposable/test؛ پاشان validator و live smoke نوێ بکرێنەوە.
+7. پێش هەر گواستنەوەیەک بۆ production، پشکنینی security و approvalی جیاواز پێویستە؛ هیچ production migration بە مۆڵەتی بەردەوامی گشتیی repo ڕێگەپێدراو نییە.
 
 ## سنووری پاراستن
 
