@@ -31,3 +31,8 @@ Appendix B establishes that the inspected PDF is the 1379 first edition, that it
 ## C.4 Current outcome
 
 This pass reviewed selected portions of the current repository versions of lessons 1, 10, and 16–20, together with the source audit in Appendix B. The detailed priority table above covers lessons 10 and 16–19; lessons 1 and 20 were checked for course framing and bibliography placement, not subjected to a full linguistic audit. The review confirms the intended Persian instructional language and identifies source-sensitive claims for further verification; it does not certify every example or every page. No linguistic correction is made on the basis of incomplete OCR or the contents list alone.
+
+
+## C.5 Targeted conceptual correction in lesson 19 (2027-01-02)
+
+A focused reread identified a terminology problem in the section previously titled «جملهٔ سالم و ناسالم». Its definition described an utterance with recoverable omitted material as «ناسالم», even though the example was an ordinary context-supported short answer. This conflated structural ellipsis with grammatical ill-formedness. The student-facing section was therefore retitled «جملهٔ کامل و ساختِ حذفی» and now distinguishes a contextually licensed elliptical response from a grammatical error. The terms *Ellipsis* and *Fragment* are supplied as analytical labels, not as claims about Rakhzadi's terminology. This is an internal conceptual clarification; it is not attributed to the source book.
