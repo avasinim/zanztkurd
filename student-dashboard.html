@@ -90,8 +90,10 @@
 <article class="card course-card" id="kurdishGrammarCourseCard">
 <h2 class="course-title">کۆرسی ٢ — دستور زبان کوردی</h2>
 <p>٢٠ وانە · صرف‌شناسی، ساخت‌واژه و نحو · دەقی وانەکان بە فارسی و نموونە زمانەوانییەکان بە کوردی.</p>
-<p class="muted" role="status">خوێندنەوە و پلانی ٢٠ وانە بەردەستن. خۆتۆمارکردن و پێشکەوتنی تایبەتی ئەم کۆرسە لە پەنێڵدا هێشتا بە سیستەمی تۆمارکردنەوە نەبەستراوەتەوە.</p>
-<div class="course-actions"><a class="primary" href="courses/kurdish-grammar/index.html">بینینی کۆرس و وانەکان</a></div>
+<p id="kurdishGrammarStatus" role="status">پشکنین...</p>
+<div class="progress" role="progressbar" aria-label="پێشکەوتنی کۆرسی دستور زمانی کوردی" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><span id="kurdishGrammarBar"></span></div>
+<p id="kurdishGrammarText">٠٪ ـی ڕێڕەو تەواو کراوە</p>
+<div class="course-actions"><a id="kurdishGrammarLearn" class="primary" href="courses/kurdish-grammar/index.html">بینینی کۆرس و وانەکان</a><button id="kurdishGrammarEnroll" hidden>خۆتۆمارکردن لە کۆرس</button></div>
 </article>
 <article class="card course-card">
 <h2 class="course-title">کۆرسی ١ — ڕێنووسی سەرەتاییی کورمانجی</h2>
@@ -174,6 +176,7 @@ else{
   kurmanji2:{id:'kurmanji-course-2',total:12,status:'kurmanji2Status',bar:'kurmanji2Bar',text:'kurmanji2Text',enroll:'kurmanji2Enroll',learn:'kurmanji2Learn',learnHref:'kurmanji-course-2.html',lessonKeyPrefix:'kurmanji-course-2-lesson-'},
   dengnasi27:{id:'kurmanji-dengnasi-27',total:27,status:'dengnasiStatus',bar:'dengnasiBar',text:'dengnasiText',enroll:'dengnasiEnroll',learn:'dengnasiLearn',learnHref:'kurmanji-dengnasi-course.html',lessonKeyPrefix:'kurmanji-dengnasi-lesson-'},
   kelhuriGrammar20:{id:'kelhuri-grammar-20',total:20,status:'kelhuriGrammarStatus',bar:'kelhuriGrammarBar',text:'kelhuriGrammarText',enroll:'kelhuriGrammarEnroll',learn:'kelhuriGrammarLearn',learnHref:'courses/kelhuri-grammar/index.html',lessonKeyPrefix:'lesson-'},
+  kurdishGrammar20:{id:'kurdish-grammar-20',total:20,status:'kurdishGrammarStatus',bar:'kurdishGrammarBar',text:'kurdishGrammarText',enroll:'kurdishGrammarEnroll',learn:'kurdishGrammarLearn',learnHref:'courses/kurdish-grammar/index.html',lessonKeyPrefix:'lesson-'},
   kelhuriOrthography12:{id:'kelhuri-orthography-12',total:12,status:'kelhuriOrthographyStatus',bar:'kelhuriOrthographyBar',text:'kelhuriOrthographyText',enroll:'kelhuriOrthographyEnroll',learn:'kelhuriOrthographyLearn',learnHref:'kelhuri-orthography.html',lessonKeyPrefix:'kelhuri-orthography-lesson-'}
  };
  const $=id=>document.getElementById(id);
@@ -309,7 +312,7 @@ else{
     }
   }));
   const requestedCourse=new URLSearchParams(location.search).get('course');
-  const requestedCard=requestedCourse==='kurmanji-course-1'?'kurmanji1Enroll':requestedCourse==='kurmanji-course-2'?'kurmanji2Enroll':requestedCourse==='kurmanji-dengnasi-27'?'dengnasiEnroll':requestedCourse==='kelhuri-grammar-20'?'kelhuriGrammarEnroll':requestedCourse==='kelhuri-orthography-12'?'kelhuriOrthographyEnroll':null;
+  const requestedCard=requestedCourse==='kurmanji-course-1'?'kurmanji1Enroll':requestedCourse==='kurmanji-course-2'?'kurmanji2Enroll':requestedCourse==='kurmanji-dengnasi-27'?'dengnasiEnroll':requestedCourse==='kelhuri-grammar-20'?'kelhuriGrammarEnroll':requestedCourse==='kurdish-grammar-20'?'kurdishGrammarEnroll':requestedCourse==='kelhuri-orthography-12'?'kelhuriOrthographyEnroll':null;
   if(requestedCard){
     const card=$(requestedCard)?.closest('.course-card');
     if(card){

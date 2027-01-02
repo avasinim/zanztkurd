@@ -65,7 +65,10 @@ jobs:
               if [[ "$path" == student-dashboard.html ]]; then
                 grep -Fq 'id="kurdishGrammarCourseCard"' "$file" || { echo "Student dashboard is missing the 20-lesson Kurdish grammar course card"; path_ok=0; ok=0; }
                 grep -Fq 'href="courses/kurdish-grammar/index.html"' "$file" || { echo "Student dashboard is missing the Kurdish grammar course link"; path_ok=0; ok=0; }
-                grep -Fq 'خۆتۆمارکردن و پێشکەوتنی تایبەتی ئەم کۆرسە' "$file" || { echo "Student dashboard must disclose that Kurdish grammar enrollment/progress is not yet integrated"; path_ok=0; ok=0; }
+                grep -Fq 'id="kurdishGrammarStatus"' "$file" || { echo "Student dashboard is missing Kurdish grammar enrollment status"; path_ok=0; ok=0; }
+                grep -Fq 'id="kurdishGrammarBar"' "$file" || { echo "Student dashboard is missing Kurdish grammar progress bar"; path_ok=0; ok=0; }
+                grep -Fq 'id="kurdishGrammarEnroll"' "$file" || { echo "Student dashboard is missing Kurdish grammar enrollment action"; path_ok=0; ok=0; }
+                grep -Fq "id:'kurdish-grammar-20'" "$file" || { echo "Student dashboard is missing the isolated Kurdish grammar course config"; path_ok=0; ok=0; }
               fi
               if [[ "$path" == kelhuri-orthography* ]]; then
                 grep -q "کەڵهوڕی" "$file" || { path_ok=0; ok=0; }
