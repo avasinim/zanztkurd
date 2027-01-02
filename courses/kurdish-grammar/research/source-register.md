@@ -413,3 +413,9 @@ Lesson 17 now labels the non-adposition/non-conjunction inventory as other gramm
 - Directly inspected *دستور زبان کردی3.pdf*, digital pp. 100–104 (printed pp. 90–94). The source's sections 3-32 to 3-37 support the indicative present's shared present/future reference, the distinct future copula forms, and the /bi/ marker for the subjunctive present.
 - The lesson title previously promised coverage of conditional constructions without providing a sourced conditional clause paradigm or clause-level examples. Renamed the lesson to focus on future reference and the tense–mood distinction, and explicitly scoped conditional syntax out of this lesson rather than inventing examples.
 - Removed a duplicated closing comparison block; retained the sourced examples, comparison table and terminology. Closing credit count remains one. See Appendix C, section C.12.
+
+## Lesson 13 terminology review (2027-01-02)
+
+- Reviewed *دستور زبان کردی3.pdf*, digital pp. 88–98 (printed pp. 78–88), including scanned page images.
+- Corrected the glossary equivalence for `Past participle`: «اسم مفعول» was removed as a default synonym; the lesson now uses «صفت ماضی‌ساز / وجه وصفی گذشته» and explicitly distinguishes the derived participial form from the lexical category اسم مفعول.
+- Rephrased the opening tense/aspect statement to avoid treating all compound perfect constructions as a single undifferentiated tense/aspect category. See Appendix C, section C.13.
