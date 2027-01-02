@@ -1,6 +1,6 @@
 # پێداچوونەوەی تەکنیکی بۆ تۆمارکردن و پێشکەوتنی کۆرسی دستور زمانی کوردی
 
-**دۆخی ئێستا — 2027-01-02، دوای زیادکردنی frontend:** کۆرسی ٢٠ وانەیی لە Test DBدا تۆمار کراوە؛ UIی خۆتۆمارکردن و پێشکەوتن بۆ داشبۆرد و هەموو ٢٠ پەڕەی وانە لە branchی PR #963 زیاد کراوە و CIی static بۆی دانراوە. ئەم UI ـە هێشتا لە main/live نییە؛ Production DB و deployment هیچ گۆڕانکارییان بەسەردا نەهاتووە. ئەم بەڵگەنامەیە تۆماری پشکنینی کۆدە، نە مۆڵەتی جێبەجێکردنی Production.
+**دۆخی ئێستا — 2027-01-02، دوای PR #963 و #964:** کۆرسی ٢٠ وانەیی لە main و GitHub Pages چالاکە؛ پەڕەکانی وانە بۆ خوێندنەوە گشتییە و UIی خۆتۆمارکردن/پێشکەوتن بۆ داشبۆرد و پەڕەکانی وانە زیاد کراوە. Migrationی `20270102071116_add_kurdish_grammar_20_progress` لە Test و Production جێبەجێ و پشتڕاست کراوەتەوە. پشکنینی liveی دوای PR #964 هەموو ٢٣ ڕێڕەوی کۆرس و پشکنینی داشبۆردی گشتی بە PASS تەواو کردووە. هێشتا هیچ تاقیکردنەوەی end-to-end بە هەژماری خوێندکاری ڕاستەقینە نەکراوە؛ هیچ enrollment یان lesson_progressی خوێندکار دروست نەکراوە. ئەم بەڵگەنامەیە تۆماری پشکنینی کۆدە و سنووری تاقیکردنەوەکانە.
 
 > **تێبینیی کاتی و مێژوویی:** بەشەکانی خوارەوە تۆماری قۆناغە جیاوازەکانی پشکنینن؛ هەندێک لە دێڕە کۆنەکان وەک «هێشتا نییە» یان «هیچ migrationێک نەکراوە» تەنها بۆ کاتی نووسینی ئەو بەشە دروست بوون. دۆخی ئێستا لە سەرەوە و لە دوا checkpoint ـەکاندا دیاری کراوە: migration لە Test جێبەجێ و پشتڕاست کراوەتەوە، بەڵام لە Production نەکراوە؛ UI لە branch/PR #963 ـە و هێشتا لە main/live نییە. بەشی «CLI migration scaffold» تەنها قۆناغی دروستکردنی فایل و replayی disposable تۆمار دەکات؛ دێڕەکانی «هیچ migrationێک بۆ Test نەچووە» پێش جێبەجێکردنی دواتری Test نووسراون و نابێت وەک دۆخی ئێستا بخوێندرێنەوە.
 
@@ -207,3 +207,15 @@
 - Workflowی `Validate Kurdish grammar progress migration`، run `53274518874`: هەردوو jobی `replay` و `replay-production-architecture` بە `success` تەواو بوون؛ لەوانەش frontend syntax/wiring، migration replay، پشکنینی SECURITY DEFINER/INVOKER، sequence guard، completionی ٢٠ وانە و جیاوازیی کۆرسی کەڵهوڕ.
 - لە PR #963 هیچ review threadێکی کراوە و هیچ reviewێکی نوێ نییە. هەموو ٥ workflowی pull_request بۆ ئەم commit ـە success بوون.
 - ئەم زیادکردنە تەنها test و documentation ـە. هیچ Production DB، migration، deployment یان student data نەگۆڕدراوە. تاقیکردنەوەی browserی قوتابیی ڕاستەقینە هێشتا نەکراوە.
+
+
+## Checkpointی نوێی live و Production — 2027-01-02، دوای PR #964
+
+- PR #963 بە commitی `fb592f8b77497c7fde9351106818aaa54ececb60` لە `main` یەکخرا؛ UIی کۆرس و بەستەری پێشکەوتن بۆ ٢٠ وانە و داشبۆرد زیاد کرا.
+- Migrationی `20270102071116_add_kurdish_grammar_20_progress.sql` لە Test و Production جێبەجێ کرا. لە Production تەنها ڕیزی کۆرسی `kurdish-grammar-20` و ڕێکخستنی completion helper گۆڕدرا؛ هیچ enrollment یان lesson_progressی خوێندکار زیاد نەکرا.
+- پشکنینی read-onlyی Production پشتڕاستی کردەوە: کۆرسەکە یەک ڕیزی هەیە بە `total_lessons=20`؛ enrollment و lesson_progressی ئەم کۆرسە هەردووکیان سفرن؛ کۆرسی `kelhuri-grammar-20` پارێزراوە. `public.complete_lesson` لە Production `SECURITY DEFINER` و `search_path=''`ی پاراستووە؛ `anon` مۆڵەتی EXECUTEی نییە و `authenticated` هەیە.
+- PR #964 بە commitی `8a6eec5e4b84207551401c21c0f38b9fd3b2cfc5` لە `main` یەکخرا؛ ئاماژەی سەرچاوە لە وانەکانی ١–١٩ لابرا و لیستی سەرچاوەکان تەنها لە وانەی ٢٠ ماوەتەوە.
+- Pages deployment run `53277869535` بە success تەواو بوو. Kurdish grammar live smoke run `53277871081` و job `164993513097` بە success تەواو بوون؛ هەموو ٢٣ ڕێڕەوی پشکنراو HTTP 200 و ناوەڕۆکی چاوەڕوانکراویان هەبوو.
+- Live dashboard smoke run `53277871445` و job `164993514263` بە success تەواو بوون؛ لۆگ کۆتایی «All live probes passed»ی تۆمار کرد.
+- پشکنینی کۆدی `kurdish-grammar-progress.js` پشتڕاستی کردەوە کە تەنها وانەکانی ئەم فولدەرە دەگرێتەوە، Supabase singletonی هاوبەش بەکاردەهێنێت، خوێندنەوەی وانەکان قوفڵ ناکات، و completion بە RPCی `complete_lesson` پاشەکەوت دەکات.
+- **سنووری بەڵگە:** smoke testەکان HTTP، ناوەڕۆک، ڕێڕەوی گشتی داشبۆرد و فایلەکان پشتڕاست دەکەنەوە؛ بەڵام چوونەژوورەوەی خوێندکار، تۆمارکردنی ڕاستەقینە، completionی ٢٠ وانە بە هەژماری خوێندکار و نوێبوونەوەی progress لە UIدا end-to-end تاقی نەکراونەتەوە. ئەم تاقیکردنەوەیە نابێت بە بێ بەکارهێنەری synthetic/test یان هەژماری تاقیکردنەوەی ڕێگەپێدراو بانگەشە بکرێت.
