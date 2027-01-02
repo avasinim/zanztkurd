@@ -426,3 +426,10 @@ Lesson 17 now labels the non-adposition/non-conjunction inventory as other gramm
 - Confirmed the simple intransitive paradigm of کەوتن and simple transitive active paradigm of خستن; source records syncretic second- and third-person plural forms for the intransitive pattern.
 - Source differentiates simple intransitive, transitive active and passive paradigms. It also specifies that compound intransitives with transitive bases use transitive-person markers on the first component, while compounds with intransitive bases use the intransitive pattern on the final component.
 - Revised lesson 12 to scope its tables to simple active verbs, clarify that passive and compound patterns are not covered by those tables, and avoid defining Preterite as inherently bounded/completed. See Appendix C, section C.14.
+
+## Lesson 11 present-simple source check (2027-01-02)
+
+- Visually inspected *آموزش زبان کردی.pdf*, digital pp. 44–46 (source lesson 7), including the scanned paradigm tables and vowel-final present-stem examples.
+- Confirmed the source's /de/ + present stem + person ending construction, shared transitive/intransitive person-ending pattern, the six-person paradigm for بیستن, and the vowel-final stem example for بردن.
+- Corrected a secondary recap typo «ئێمە دەبیسمین» to «ئێمە دەبیسین» so it matches the main paradigm. Lesson 11 retains exactly one closing credit.
+- This is a targeted check, not a certification of every example or statement in the lesson. See Appendix C, section C.15.
