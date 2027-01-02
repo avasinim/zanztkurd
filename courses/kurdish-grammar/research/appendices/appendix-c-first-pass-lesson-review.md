@@ -30,7 +30,7 @@ Appendix B establishes that the inspected PDF is the 1379 first edition, that it
 
 ## C.4 Current outcome
 
-This pass reviewed selected portions of the current repository versions of lessons 1, 10, and 16–20, together with the source audit in Appendix B. The detailed priority table above covers lessons 10 and 16–19; lessons 1 and 20 were checked for course framing and bibliography placement, not subjected to a full linguistic audit. The review confirms the intended Persian instructional language and identifies source-sensitive claims for further verification; it does not certify every example or every page. No linguistic correction is made on the basis of incomplete OCR or the contents list alone.
+This pass reviewed selected portions of the current repository versions of lessons 1, 10, and 16–20, together with the source audit in Appendix B. The detailed priority table above covers lessons 10 and 16–19; lessons 1 and 20 were checked for course framing and bibliography placement, not subjected to a full linguistic audit. The initial review confirmed the intended Persian instructional language and identified source-sensitive claims for further verification; it did not certify every example or every page. At that stage, no linguistic correction was made on the basis of incomplete OCR or the contents list alone. A later, independently justified course-level conceptual correction to lesson 19 is documented separately in section C.5 and was not attributed to the source book.
 
 
 ## C.5 Targeted conceptual correction in lesson 19 (2027-01-02)
