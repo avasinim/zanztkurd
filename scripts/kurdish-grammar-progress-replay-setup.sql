@@ -54,3 +54,10 @@ $$;
 GRANT USAGE ON SCHEMA public, auth, private TO authenticated, service_role;
 GRANT EXECUTE ON FUNCTION auth.uid(), auth.email() TO authenticated, service_role;
 GRANT SELECT ON public.courses, public.enrollments, public.lesson_progress TO authenticated, service_role;
+
+-- Test architecture baseline: private SECURITY DEFINER helper behind an INVOKER wrapper.
+CREATE FUNCTION private.complete_lesson_impl(p_course_id text, p_lesson_key text)
+RETURNS jsonb LANGUAGE plpgsql SECURITY DEFINER SET search_path TO ''
+AS $$ BEGIN RAISE EXCEPTION 'BASELINE_PLACEHOLDER'; END; $$;
+REVOKE ALL ON FUNCTION private.complete_lesson_impl(text,text) FROM PUBLIC, anon;
+GRANT EXECUTE ON FUNCTION private.complete_lesson_impl(text,text) TO authenticated, service_role;
