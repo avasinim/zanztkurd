@@ -175,5 +175,3 @@ BEGIN
 END
 $migration$;
 
-REVOKE ALL ON FUNCTION private.complete_lesson_impl(text,text) FROM PUBLIC, anon;
-GRANT EXECUTE ON FUNCTION private.complete_lesson_impl(text,text) TO authenticated, service_role;
